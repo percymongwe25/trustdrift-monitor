@@ -19,17 +19,18 @@ def parse(t): return datetime.fromisoformat(t.replace("Z", "+00:00"))
 def get(url, timeout=40): return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout)
 def enc(n): return urllib.parse.quote(n, safe="@")
 def tags_hash(t): return hashlib.sha1(json.dumps(t, sort_keys=True).encode()).hexdigest()[:10]
-def fetch_tags(name, tries=3):
+def fetch_tags(name, tries=2, deadline=None):
     last = "failed"
     for k in range(tries):
-        try: return json.load(get("https://registry.npmjs.org/-/package/" + enc(name) + "/dist-tags"))
+        if deadline and time.time() > deadline: raise RuntimeError("skipped_deadline")
+        try: return json.load(get("https://registry.npmjs.org/-/package/" + enc(name) + "/dist-tags", timeout=25))
         except urllib.error.HTTPError as e:
             if e.code == 404: return None
             last = f"HTTP {e.code}"
             if e.code == 429:
                 try: wait = min(60, int(e.headers.get("Retry-After", 10 * (k + 1))))
                 except Exception: wait = 10 * (k + 1)
-                time.sleep(wait); continue
+                time.sleep(min(wait, 20)); continue
         except Exception as e: last = type(e).__name__
         time.sleep(2 * (k + 1))
     raise RuntimeError(last)
@@ -63,22 +64,25 @@ def append_csv(path, header, row):
         if new: w.writerow(header)
         w.writerow(row)
 def check_chunked(names, workers, budget_s, t_start):
-    """Ask npm for dist-tags in chunks of 250, printing progress, backing off when many requests fail, and stopping when the time budget is used.
-    Returns (tags found, error counts, number of names processed)."""
-    res, errs = {}, collections.Counter(); i = 0; w = workers
+    """Ask npm for dist-tags in chunks of 100 with a STRICT deadline: no request starts after the budget is used and requests give up quickly.
+    Returns (tags found, error counts, number of names actually attempted, in order, so the next round can continue from there)."""
+    deadline = t_start + budget_s; res, errs = {}, collections.Counter(); i = 0; w = workers
     def one(p):
-        try: return p, fetch_tags(p), None
+        if time.time() > deadline: return p, None, "skipped_deadline"
+        try: return p, fetch_tags(p, deadline=deadline), None
         except Exception as e: return p, None, str(e)
-    while i < len(names):
-        if time.time() - t_start > budget_s: print(f"  time budget used after {i} of {len(names)} packages; the rest are checked next round", flush=True); break
-        chunk = names[i:i + 250]; bad = 0
+    while i < len(names) and time.time() < deadline:
+        chunk = names[i:i + 100]; bad = attempted = 0
         with cf.ThreadPoolExecutor(max_workers=w) as ex:
             for p, t, err in ex.map(one, chunk):
+                if err == "skipped_deadline": continue
+                attempted += 1
                 if err: errs[err] += 1; bad += 1
                 elif t is not None: res[p] = t
-        i += len(chunk)
-        print(f"  checked {i}/{len(names)} packages, {sum(errs.values())} errors so far, {time.time() - t_start:.0f} s elapsed, {w} workers", flush=True)
-        if bad > len(chunk) * 0.2: w = max(2, w // 2); print(f"  many requests failed; slowing down to {w} workers", flush=True); time.sleep(15)
+        i += attempted
+        if i % 500 < 100 or attempted < len(chunk): print(f"  checked {i}/{len(names)} packages, {sum(errs.values())} errors so far, {time.time() - t_start:.0f} s elapsed, {w} workers", flush=True)
+        if attempted < len(chunk): print(f"  time budget used after {i} of {len(names)} packages; the rest are checked next round", flush=True); break
+        if bad > len(chunk) * 0.2: w = max(2, w // 2); print(f"  many requests failed ({bad} of {len(chunk)}); slowing down to {w} workers", flush=True); time.sleep(10)
     return res, errs, i
 def run_round(a):
     D = a.data_dir; os.makedirs(os.path.join(D, "snapshots"), exist_ok=True)
@@ -87,13 +91,14 @@ def run_round(a):
     t0 = now(); hb = os.path.join(D, "heartbeat.json")
     prev = json.load(open(hb))["last_round_utc"] if os.path.exists(hb) else None
     gap = (t0 - parse(prev)).total_seconds() / 60 if prev else None
+    K = min(a.priority, len(names)); head, rest = names[:K], names[K:]
     cursor = json.load(open(hb)).get("cursor", 0) if os.path.exists(hb) else 0
-    cursor %= max(1, len(names)); order = names[cursor:] + names[:cursor]; ts = time.time()
+    cursor %= max(1, len(rest)); order = head + rest[cursor:] + rest[:cursor]; ts = time.time()
     tags, errs, done_n = check_chunked(order, a.workers, a.max_minutes * 60, ts)
     first = scored = 0; alerts = []
     for p in order:
         if p not in tags: continue
-        if time.time() - ts > (a.max_minutes + 6) * 60: print("scoring time budget used; remaining changed packages are retried next round", flush=True); break
+        if time.time() - ts > (a.max_minutes + 4) * 60: print("scoring time budget used; remaining changed packages are retried next round", flush=True); break
         h = tags_hash(tags[p])
         if p not in st: st[p] = (h, iso(t0 - timedelta(minutes=2))); first += 1; continue
         if st[p][0] == h: continue
@@ -114,8 +119,8 @@ def run_round(a):
                 alerts.append(f"### {r['tier']}: [{p}@{v}](https://www.npmjs.com/package/{p}/v/{v})\n- published {iso(pub)}, detected {iso(det)} (lag {lag:.0f} min)\n- path score {r['path_score']}, content score {r['content_score']}; signals: {', '.join(sig) or 'none'}; publisher: {r.get('publisher')}\n- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.\n")
         st[p] = (h, iso(newest))
     write_tags(os.path.join(D, "tags.tsv"), st)
-    json.dump({"last_round_utc": iso(t0), "cursor": (cursor + done_n) % max(1, len(names))}, open(hb, "w"))
-    append_csv(os.path.join(D, "live_rounds.csv"), ["round_start_utc", "gap_since_previous_round_min", "packages", "unreachable", "new_scored", "first_seen"], [iso(t0), "" if gap is None else round(gap, 1), len(names), sum(errs.values()), scored, first])
+    json.dump({"last_round_utc": iso(t0), "cursor": (cursor + max(0, done_n - K)) % max(1, len(rest))}, open(hb, "w"))
+    append_csv(os.path.join(D, "live_rounds.csv"), ["round_start_utc", "gap_since_previous_round_min", "packages", "unreachable", "new_scored", "first_seen"], [iso(t0), "" if gap is None else round(gap, 1), done_n, sum(errs.values()), scored, first])
     af = a.alerts_file
     if alerts and af: open(af, "w", encoding="utf-8").write("# TrustDrift alert(s)\n\n" + "\n".join(alerts))
     msg = f"{iso(now())} round done: {done_n} of {len(names)} packages checked, {scored} new release(s) scored, {first} recorded for the first time, {len(alerts)} alert(s)"
@@ -124,5 +129,5 @@ def run_round(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data-dir", default="data"); ap.add_argument("--watch", default="watchlist.txt"); ap.add_argument("--workers", type=int, default=8)
-    ap.add_argument("--snapshots", action="store_true", help="also keep our own archive of each new release's manifest"); ap.add_argument("--alerts-file", default=""); ap.add_argument("--scorer", default="collector_v4"); ap.add_argument("--max-minutes", type=float, default=20, help="time budget for checking packages in one round")
+    ap.add_argument("--snapshots", action="store_true", help="also keep our own archive of each new release's manifest"); ap.add_argument("--alerts-file", default=""); ap.add_argument("--scorer", default="collector_v4"); ap.add_argument("--max-minutes", type=float, default=12, help="time budget for checking packages in one round"); ap.add_argument("--priority", type=int, default=1000, help="the first N names in the watchlist are checked every round (the rest rotate)")
     run_round(ap.parse_args())
