@@ -938,3 +938,61 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-29T01:42:41Z,2026-11-27T17:25:40Z,1937.0,@strapi/typescript-utils,0.0.0-experimental.1fc7d114df6121a364695f739ce379908ca1fcb7,OK,line,0,0,,bassel17,False,False,463.0
 2026-11-29T01:42:41Z,2026-11-28T00:30:53Z,1511.8,@strapi/typescript-utils,0.0.0-next.a8555e1bded71bd5b33734296c7a83a00bec0e57,OK,line,0,0,,bassel17,False,False,463.0
 2026-11-29T01:42:41Z,2026-11-28T23:25:38Z,137.0,@strapi/typescript-utils,0.0.0-experimental.898ca17fdc380f670f306be159b15cd4ef13f123,OK,line,0,0,,bassel17,False,False,463.0
+2026-11-29T09:38:49Z,2026-11-29T03:28:34Z,370.2,lru-cache,11.5.4,OK,line,3,0,publisher_new,GitHub Actions,True,True,469.2
+2026-11-29T09:38:50Z,2026-11-28T08:20:28Z,1518.4,typescript,7.1.0-dev.20261128.1,OK,line,0,0,,microsoft1es,False,False,469.2
+2026-11-29T09:38:50Z,2026-11-29T08:14:58Z,83.9,typescript,7.1.0-dev.20261129.1,OK,line,0,0,,microsoft1es,False,False,469.2
+2026-11-29T09:38:51Z,2026-11-28T05:18:23Z,1700.5,playwright,1.66.0-alpha-2026-11-28,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:38:51Z,2026-11-29T05:17:26Z,261.4,playwright,1.66.0-alpha-2026-11-29,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:38:53Z,2026-11-28T06:13:25Z,1645.5,lucide-react,1.83.0,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:38:53Z,2026-11-29T06:11:17Z,207.6,lucide-react,1.84.0,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:38:53Z,2026-11-29T05:17:10Z,261.7,@playwright/test,1.66.0-alpha-2026-11-29,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:38:56Z,2026-11-29T05:41:50Z,237.1,turbo,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:38:59Z,2026-11-28T04:03:37Z,1775.4,@react-native/normalize-colors,0.90.0-nightly-20261128-32260ddbe,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:38:59Z,2026-11-29T04:17:24Z,321.6,@react-native/normalize-colors,0.90.0-nightly-20261129-94aee19ac,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:38:59Z,2026-11-29T05:41:23Z,237.6,@turbo/linux-64,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:00Z,2026-11-28T04:04:16Z,1774.7,@react-native/codegen,0.90.0-nightly-20261128-32260ddbe,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:00Z,2026-11-29T04:18:13Z,320.8,@react-native/codegen,0.90.0-nightly-20261129-94aee19ac,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:00Z,2026-11-28T04:03:41Z,1775.3,@react-native/js-polyfills,0.90.0-nightly-20261128-32260ddbe,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:00Z,2026-11-29T04:17:58Z,321.0,@react-native/js-polyfills,0.90.0-nightly-20261129-94aee19ac,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:01Z,2026-11-28T04:02:43Z,1776.3,@react-native/babel-plugin-codegen,0.90.0-nightly-20261128-32260ddbe,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:01Z,2026-11-29T04:16:13Z,322.8,@react-native/babel-plugin-codegen,0.90.0-nightly-20261129-94aee19ac,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:01Z,2026-11-29T02:59:33Z,399.5,raindrop-ai,2.0.0,OK,overall,0,0,,GitHub Actions,True,False,469.2
+2026-11-29T09:39:01Z,2026-11-29T03:01:10Z,397.9,raindrop-ai,2.0.0-otelv2,OK,overall,0,0,,GitHub Actions,True,False,469.2
+2026-11-29T09:39:04Z,2026-11-29T01:23:51Z,495.2,@prisma/orm-family-sql,8.0.1-dev.4,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:04Z,2026-11-29T03:47:12Z,351.9,@prisma/orm-family-sql,8.0.1-dev.5,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:05Z,2026-11-29T05:17:34Z,261.5,@materializeinc/sql-pretty,26.54.0-dev.0.25610,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T05:18:47Z,260.3,@materializeinc/sql-pretty,26.54.0-dev.0.25611,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T05:26:09Z,252.9,@materializeinc/sql-pretty,26.54.0-dev.0.25612,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T05:26:30Z,252.6,@materializeinc/sql-pretty,26.54.0-dev.0.25613,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T05:27:04Z,252.0,@materializeinc/sql-pretty,26.54.0-dev.0.25615,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T05:27:46Z,251.3,@materializeinc/sql-pretty,26.54.0-dev.0.25617,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T05:28:26Z,250.7,@materializeinc/sql-pretty,26.54.0-dev.0.25616,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T05:31:15Z,247.8,@materializeinc/sql-pretty,26.54.0-dev.0.25618,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T05:54:40Z,224.4,@materializeinc/sql-pretty,26.54.0-dev.0.25619,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T05:54:57Z,224.1,@materializeinc/sql-pretty,26.54.0-dev.0.25620,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T06:07:44Z,211.3,@materializeinc/sql-pretty,26.54.0-dev.0.25621,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T06:09:24Z,209.7,@materializeinc/sql-pretty,26.54.0-dev.0.25622,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T06:15:23Z,203.7,@materializeinc/sql-pretty,26.54.0-dev.0.25623,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T06:38:42Z,180.4,@materializeinc/sql-pretty,26.54.0-dev.0.25624,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T06:43:33Z,175.5,@materializeinc/sql-pretty,26.54.0-dev.0.25625,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T06:43:54Z,175.2,@materializeinc/sql-pretty,26.54.0-dev.0.25626,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T06:48:34Z,170.5,@materializeinc/sql-pretty,26.54.0-dev.0.25627,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T06:49:28Z,169.6,@materializeinc/sql-pretty,26.54.0-dev.0.25628,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T06:56:44Z,162.3,@materializeinc/sql-pretty,26.54.0-dev.0.25630,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T06:59:18Z,159.8,@materializeinc/sql-pretty,26.54.0-dev.0.25631,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T07:01:55Z,157.2,@materializeinc/sql-pretty,26.54.0-dev.0.25632,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T07:04:35Z,154.5,@materializeinc/sql-pretty,26.54.0-dev.0.25633,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T07:05:41Z,153.4,@materializeinc/sql-pretty,26.54.0-dev.0.25634,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T07:05:59Z,153.1,@materializeinc/sql-pretty,26.54.0-dev.0.25635,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T07:23:29Z,135.6,@materializeinc/sql-pretty,26.54.0-dev.0.25636,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T07:34:33Z,124.5,@materializeinc/sql-pretty,26.54.0-dev.0.25637,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T08:39:18Z,59.8,@materializeinc/sql-pretty,26.54.0-dev.0.25638,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T08:39:59Z,59.1,@materializeinc/sql-pretty,26.54.0-dev.0.25640,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T08:40:14Z,58.9,@materializeinc/sql-pretty,26.54.0-dev.0.25639,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:05Z,2026-11-29T09:18:27Z,20.6,@materializeinc/sql-pretty,26.54.0-dev.0.25641,OK,line,0,0,,def-,False,False,469.2
+2026-11-29T09:39:10Z,2026-11-29T02:44:34Z,414.6,@hughescr/stryker-bun-runner,1.8.1,OK,line,0,0,,hughescr,False,False,469.2
+2026-11-29T09:39:10Z,2026-11-29T04:09:29Z,329.7,@hughescr/stryker-bun-runner,1.8.2,OK,line,0,0,,hughescr,False,False,469.2
+2026-11-29T09:39:10Z,2026-11-28T04:03:03Z,1776.1,@react-native/dev-middleware,0.90.0-nightly-20261128-32260ddbe,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:10Z,2026-11-29T04:17:22Z,321.8,@react-native/dev-middleware,0.90.0-nightly-20261129-94aee19ac,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:11Z,2026-11-28T04:06:49Z,1772.4,@react-native/debugger-frontend,0.90.0-nightly-20261128-32260ddbe,OK,line,0,0,,GitHub Actions,True,True,469.2
+2026-11-29T09:39:11Z,2026-11-29T04:19:16Z,319.9,@react-native/debugger-frontend,0.90.0-nightly-20261129-94aee19ac,OK,line,0,0,,GitHub Actions,True,True,469.2
