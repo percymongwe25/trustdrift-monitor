@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	48e48b8e00	2026-11-30T13:50:55Z
-@clerk/react-router	029873728f	2026-11-30T13:52:12Z
+@clerk/react-router	53092bf694	2026-11-30T14:03:39Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	a2f00a1961	2026-11-30T13:09:28Z
+@materializeinc/sql-pretty	6a277ff5af	2026-11-30T14:10:35Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	c65e42c1ce	2026-11-27T05:00:24Z
@@ -1968,11 +1968,11 @@
 @remix-run/session-storage-redis	05a4b223f2	2026-11-27T08:52:51Z
 @remix-run/test	845d7d0f5a	2026-11-27T08:52:51Z
 @remix-run/web-file	8b306ab28e	2026-11-29T01:35:38Z
-@remotion/bundler	c7a476604a	2026-11-27T08:52:51Z
+@remotion/bundler	f4cde412d4	2026-11-30T14:10:31Z
 @remotion/lambda	c7a476604a	2026-11-27T08:52:51Z
-@remotion/renderer	c7a476604a	2026-11-27T08:52:51Z
-@remotion/studio-server	96cc9d818c	2026-11-27T08:52:51Z
-@remotion/web-renderer	96cc9d818c	2026-11-27T08:52:51Z
+@remotion/renderer	f4cde412d4	2026-11-30T14:11:22Z
+@remotion/studio-server	a9fbc7b445	2026-11-30T14:11:43Z
+@remotion/web-renderer	a9fbc7b445	2026-11-30T14:11:47Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
 @renovatebot/base-image	a92421effe	2026-11-28T18:36:36Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	9906c503c2	2026-11-30T13:04:42Z
+@supabase/cli-linux-x64	809bf7552c	2026-11-30T14:18:49Z
 @supabase/cli-linux-x64-musl	9906c503c2	2026-11-30T13:04:39Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	3caac2f9bc	2026-11-28T07:10:41Z
+groq	5a14e66aed	2026-11-30T14:12:23Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -4612,7 +4612,7 @@ http-headers	d6a3a85be4	2026-11-29T01:35:38Z
 http-https	b642f7bd9c	2026-11-27T18:37:23Z
 http-link-header	d2359bb670	2026-11-27T18:37:23Z
 http-message-sig	b3a51962bf	2026-11-27T18:37:23Z
-http-message-signatures	62c215752a	2026-11-29T01:35:38Z
+http-message-signatures	0fff78a841	2026-11-30T14:28:23Z
 http-parser-js	aab655fac3	2026-11-27T18:37:23Z
 http-post-message	b3a51962bf	2026-11-27T18:37:23Z
 http-proxy	3819b69441	2026-11-27T18:37:23Z
@@ -5920,7 +5920,7 @@ react-native-url-polyfill	67f8d112d8	2026-11-29T01:35:38Z
 react-native-uuid	ada7a57f4e	2026-11-28T01:43:37Z
 react-native-view-shot	031ef7cbec	2026-11-28T13:33:51Z
 react-native-web	ab748b2b4a	2026-11-28T01:43:37Z
-react-native-worklets	7a3bb600ae	2026-11-28T01:43:37Z
+react-native-worklets	aa13d6acd2	2026-11-30T14:32:12Z
 react-native-zip-archive	e4775af20b	2026-11-28T01:43:37Z
 react-number-format	e26a27cf6d	2026-11-28T01:43:37Z
 react-onclickoutside	73f10e7456	2026-11-28T01:43:37Z
@@ -6347,7 +6347,7 @@ split-string	8795968f77	2026-11-28T01:43:37Z
 split2	c366a58e90	2026-11-28T01:43:37Z
 sponge-case	5a169d1af2	2026-11-28T01:43:37Z
 sql-escape-string	f24908651f	2026-11-28T01:43:37Z
-sql-escaper	845be22990	2026-11-29T06:32:47Z
+sql-escaper	3708ae22d3	2026-11-30T14:25:52Z
 sql-formatter	2653cf310f	2026-11-28T01:43:37Z
 sql-highlight	8c4688229c	2026-11-28T01:43:37Z
 sql-parse	0ff471f5e2	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	e4cb6d2c6d	2026-11-30T13:09:04Z
+supabase	9fa9491a4c	2026-11-30T14:18:53Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z

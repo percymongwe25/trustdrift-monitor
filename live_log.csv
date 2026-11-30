@@ -1877,3 +1877,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T13:54:06Z,2026-11-30T13:50:57Z,3.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130134745-0a2feb48560d8f31a9239fd32f51c30dcd6a31b3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T13:54:07Z,2026-11-30T13:14:01Z,40.1,@medusajs/test-utils,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T13:54:07Z,2026-11-30T13:45:17Z,8.8,@medusajs/test-utils,2.23.2-snapshot-20261130133824,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:36Z,2026-11-30T13:52:12Z,40.4,@clerk/react-router,3.7.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:36Z,2026-11-30T14:03:39Z,28.9,@clerk/react-router,2.4.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:37Z,2026-11-30T13:09:28Z,83.2,@materializeinc/sql-pretty,26.54.0-dev.0.25686,OK,line,0,0,,def-,False,False,30.0
+2026-11-30T14:32:37Z,2026-11-30T14:10:35Z,22.0,@materializeinc/sql-pretty,26.54.0-dev.0.25687,OK,line,0,0,,def-,False,False,30.0
+2026-11-30T14:32:38Z,2026-11-30T14:28:23Z,4.3,http-message-signatures,1.1.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:38Z,2026-11-29T06:32:47Z,1919.9,sql-escaper,1.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:38Z,2026-11-30T14:25:52Z,6.8,sql-escaper,1.10.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:39Z,2026-11-30T14:09:02Z,23.6,react-native-worklets,0.10.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:39Z,2026-11-30T14:32:12Z,0.4,react-native-worklets,0.11.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:40Z,2026-11-30T13:09:04Z,83.6,supabase,4.0.0-next.62,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:40Z,2026-11-30T14:18:53Z,13.8,supabase,3.5.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:43Z,2026-11-30T13:04:42Z,88.0,@supabase/cli-linux-x64,4.0.0-next.62,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:43Z,2026-11-30T14:16:02Z,16.7,@supabase/cli-linux-x64,3.5.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:43Z,2026-11-30T14:18:49Z,13.9,@supabase/cli-linux-x64,4.0.0-next.63,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T14:32:44Z,2026-11-30T14:11:22Z,21.4,@remotion/renderer,4.0.548,OK,line,0,0,,jonny,False,False,30.0
+2026-11-30T14:32:46Z,2026-11-30T14:10:31Z,22.3,@remotion/bundler,4.0.548,OK,line,0,0,,jonny,False,False,30.0
+2026-11-30T14:32:50Z,2026-11-30T14:11:47Z,21.1,@remotion/web-renderer,4.0.548,OK,line,0,0,,jonny,False,False,30.0
+2026-11-30T14:32:51Z,2026-11-30T14:11:43Z,21.1,@remotion/studio-server,4.0.548,OK,line,0,0,,jonny,False,False,30.0
+2026-11-30T14:32:52Z,2026-11-28T07:10:41Z,3322.2,groq,6.26.0-next.66,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-11-30T14:32:52Z,2026-11-30T14:08:12Z,24.7,groq,7.0.0-next-major.20261130140537,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-11-30T14:32:52Z,2026-11-30T14:12:23Z,20.5,groq,6.26.0-next.85,OK,line,0,0,,sanity-svc.npm,False,True,30.0
