@@ -1737,3 +1737,59 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T13:03:23Z,2026-11-30T12:52:05Z,11.3,@pulumi/docker-build,0.1.0-alpha.1796041750,OK,line,0,0,,pulumi-bot,False,False,29.8
 2026-11-30T13:03:24Z,2026-11-30T12:55:40Z,7.7,@scalar/api-reference-react,0.9.99,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-11-30T13:03:24Z,2026-11-30T12:57:01Z,6.4,@scalar/asyncapi-to-markdown,0.2.17,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:32:36Z,2026-11-29T23:48:04Z,824.5,@next/eslint-plugin-next,16.5.0-canary.73,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:36Z,2026-11-30T12:29:49Z,62.8,@next/eslint-plugin-next,16.5.0-canary.74,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:37Z,2026-11-30T12:54:29Z,38.1,@scalar/nestjs-api-reference,1.2.44,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:37Z,2026-11-29T16:29:28Z,1263.2,@mastra/libsql,1.33.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:37Z,2026-11-30T13:03:35Z,29.0,@mastra/libsql,0.0.0-connect-event-types-20261130125423,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:38Z,2026-11-30T12:57:24Z,35.2,@scalar/fastify-api-reference,1.86.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:38Z,2026-11-30T10:33:44Z,178.9,@mastra/client-js,0.0.0-playground-snapshot-20261130-102737-20261130103113,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:38Z,2026-11-30T12:57:48Z,34.8,@mastra/client-js,0.0.0-connect-event-types-20261130125423,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:40Z,2026-11-30T12:54:13Z,38.5,@scalar/nextjs-api-reference,0.12.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:41Z,2026-11-27T10:56:05Z,4476.6,@medusajs/cache-redis,2.23.2-snapshot-20261127104753,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-11-30T13:32:41Z,2026-11-30T13:13:33Z,19.1,@medusajs/cache-redis,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:41Z,2026-11-30T13:13:36Z,19.1,@medusajs/event-bus-redis,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:42Z,2026-11-27T10:55:44Z,4477.0,@medusajs/cache-inmemory,2.23.2-snapshot-20261127104753,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-11-30T13:32:42Z,2026-11-30T13:14:04Z,18.6,@medusajs/cache-inmemory,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:42Z,2026-11-27T10:57:08Z,4475.6,@medusajs/event-bus-local,2.23.2-snapshot-20261127104753,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-11-30T13:32:42Z,2026-11-30T13:16:07Z,16.6,@medusajs/event-bus-local,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:43Z,2026-11-30T10:50:12Z,162.5,@contentful/f36-image,6.35.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T13:32:43Z,2026-11-30T12:57:48Z,34.9,@contentful/f36-image,6.36.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T13:32:43Z,2026-11-27T10:56:45Z,4476.0,@medusajs/file-s3,2.23.2-snapshot-20261127104753,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-11-30T13:32:43Z,2026-11-30T13:14:16Z,18.5,@medusajs/file-s3,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:44Z,2026-11-27T10:55:43Z,4477.0,@medusajs/api-key,2.23.2-snapshot-20261127104753,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-11-30T13:32:44Z,2026-11-30T13:17:03Z,15.7,@medusajs/api-key,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:44Z,2026-11-27T10:56:35Z,4476.1,@medusajs/auth,2.23.2-snapshot-20261127104753,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-11-30T13:32:44Z,2026-11-30T13:13:32Z,19.2,@medusajs/auth,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:45Z,2026-11-27T10:55:59Z,4476.8,@medusajs/workflow-engine-redis,2.23.2-snapshot-20261127104753,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-11-30T13:32:45Z,2026-11-30T13:14:24Z,18.4,@medusajs/workflow-engine-redis,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:45Z,2026-11-30T13:15:20Z,17.4,@medusajs/locking-redis,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:46Z,2026-11-30T13:14:15Z,18.5,@medusajs/file-local,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:46Z,2026-11-27T10:56:09Z,4476.6,@medusajs/file,2.23.2-snapshot-20261127104753,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-11-30T13:32:46Z,2026-11-30T13:16:08Z,16.6,@medusajs/file,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:46Z,2026-11-27T10:55:53Z,4476.9,@medusajs/caching-redis,2.23.2-snapshot-20261127104753,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-11-30T13:32:46Z,2026-11-30T13:14:46Z,18.0,@medusajs/caching-redis,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:47Z,2026-11-30T12:31:07Z,61.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130122720-e2362a34d9bd04a354a3a021ce7a050a40e35b7d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:47Z,2026-11-30T12:34:23Z,58.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130122942-cd47e80d4e00ad82fbf87fc79b22aff5af5c44ca,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:47Z,2026-11-30T12:39:51Z,52.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130123646-6252d82ee5bae9266de354785254571a246e85ed,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:47Z,2026-11-30T12:48:48Z,44.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130124414-61a4340dee9b04e5a2450ebcc8f75441a8417d38,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:47Z,2026-11-30T12:50:50Z,42.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130124653-bd9c0fac1ef930d19271be5a9e2a63e730f5de2e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:47Z,2026-11-30T12:54:54Z,37.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130125125-fc2b769ba3b0a2c374aba2771cc27d30f47c259e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:47Z,2026-11-30T13:04:21Z,28.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130125921-64b92aa6efac1328b890975be6942f3339af9e81,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:47Z,2026-11-30T13:23:05Z,9.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130131856-b908bcf3799669fd62909deb86fdb9ee4940dcdb,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:47Z,2026-11-30T13:24:01Z,8.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130131826-e5ca0e6fff8bf0c838cedd88e48f86f6c2da3e23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:48Z,2026-11-30T10:08:27Z,204.4,@strapi/logger,0.0.0-experimental.628f142491e0ea7bf63ace050dcb9c53043277db,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T13:32:48Z,2026-11-30T13:08:57Z,23.9,@strapi/logger,0.0.0-experimental.0cbce72577e67f38417d1d94b1ed3322c25460c4,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T13:32:48Z,2026-11-30T13:19:55Z,12.9,@strapi/logger,0.0.0-experimental.b0fe85c3b9947d109aa61ac449336f2abe03921d,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T13:32:48Z,2026-11-30T13:23:33Z,9.3,@strapi/logger,0.0.0-experimental.a18849a9f11bf2db902de6a9f799fa2efdc4e07e,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T13:32:49Z,2026-11-30T10:08:57Z,203.9,@strapi/typescript-utils,0.0.0-experimental.628f142491e0ea7bf63ace050dcb9c53043277db,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T13:32:49Z,2026-11-30T13:06:04Z,26.7,@strapi/typescript-utils,0.0.0-experimental.0cbce72577e67f38417d1d94b1ed3322c25460c4,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T13:32:49Z,2026-11-30T13:17:53Z,14.9,@strapi/typescript-utils,0.0.0-experimental.b0fe85c3b9947d109aa61ac449336f2abe03921d,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T13:32:49Z,2026-11-30T13:23:33Z,9.3,@strapi/typescript-utils,0.0.0-experimental.a18849a9f11bf2db902de6a9f799fa2efdc4e07e,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T13:32:50Z,2026-11-27T10:57:33Z,4475.3,@medusajs/test-utils,2.23.2-snapshot-20261127104753,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-11-30T13:32:50Z,2026-11-30T13:14:01Z,18.8,@medusajs/test-utils,2.23.2-snapshot-20261130130543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:51Z,2026-11-30T13:25:53Z,7.0,@callstack/repack-dev-server,5.4.5,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-11-30T13:32:51Z,2026-11-30T12:16:22Z,76.5,@prisma/orm-family-sql,8.0.1-dev.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:51Z,2026-11-30T12:33:36Z,59.3,@prisma/orm-family-sql,8.0.1-dev.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:51Z,2026-11-30T12:59:26Z,33.4,@prisma/orm-family-sql,8.0.1-dev.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:32:51Z,2026-11-30T13:17:18Z,15.6,@prisma/orm-family-sql,8.0.1-dev.20,OK,line,0,0,,GitHub Actions,True,True,30.0
