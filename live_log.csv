@@ -1987,3 +1987,34 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T16:03:02Z,2026-11-30T15:12:06Z,50.9,@trpc/client,11.35.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T16:03:03Z,2026-11-30T09:49:25Z,373.6,@redocly/cli,2.85.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T16:03:03Z,2026-11-30T15:45:32Z,17.5,@redocly/cli,2.86.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:37Z,2026-11-30T16:19:19Z,13.3,react,19.3.0-canary-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:37Z,2026-11-30T16:21:12Z,11.4,react,0.0.0-experimental-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:38Z,2026-11-30T16:19:27Z,13.2,eslint-plugin-react-hooks,7.1.1-canary-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:38Z,2026-11-30T16:20:59Z,11.7,eslint-plugin-react-hooks,0.0.0-experimental-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:40Z,2026-11-30T16:20:02Z,12.6,react-refresh,0.19.0-canary-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:40Z,2026-11-30T16:22:58Z,9.7,react-refresh,0.0.0-experimental-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:40Z,2026-11-30T16:30:30Z,2.2,image-size,2.3.0,OK,line,0,0,,netroy,False,False,30.0
+2026-11-30T16:32:40Z,2026-11-30T09:52:22Z,400.3,@solana/subscribable,8.7.0-canary-20261130094624,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:40Z,2026-11-30T14:57:01Z,95.6,@solana/subscribable,8.7.0-canary-20261130145109,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:41Z,2026-11-30T09:53:35Z,399.1,@solana/rpc-transport-http,8.7.0-canary-20261130094624,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:41Z,2026-11-30T15:02:03Z,90.6,@solana/rpc-transport-http,8.7.0-canary-20261130145109,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:42Z,2026-11-30T14:11:22Z,141.3,@remotion/renderer,4.0.548,OK,line,0,0,,jonny,False,False,30.0
+2026-11-30T16:32:44Z,2026-11-30T16:19:55Z,12.8,react-server-dom-webpack,19.3.0-canary-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:44Z,2026-11-30T16:23:01Z,9.7,react-server-dom-webpack,0.0.0-experimental-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:45Z,2026-11-30T14:10:31Z,142.2,@remotion/bundler,4.0.548,OK,line,0,0,,jonny,False,False,30.0
+2026-11-30T16:32:47Z,2026-11-30T14:11:47Z,141.0,@remotion/web-renderer,4.0.548,OK,line,0,0,,jonny,False,False,30.0
+2026-11-30T16:32:48Z,2026-11-30T16:09:08Z,23.7,@nuxt/nitro-server,4.7.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:48Z,2026-11-30T14:11:43Z,141.1,@remotion/studio-server,4.0.548,OK,line,0,0,,jonny,False,False,30.0
+2026-11-30T16:32:50Z,2026-11-30T14:56:39Z,96.2,ts-proto,2.23.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:50Z,2026-11-30T15:25:36Z,67.2,ts-proto,2.23.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:50Z,2026-11-30T14:50:59Z,101.9,@supabase/cli-linux-x64-musl,3.5.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:50Z,2026-11-30T15:06:15Z,86.6,@supabase/cli-linux-x64-musl,4.0.0-next.65,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:50Z,2026-11-30T16:21:56Z,10.9,@supabase/cli-linux-x64-musl,3.5.0-beta.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:50Z,2026-11-30T16:27:24Z,5.4,@supabase/cli-linux-x64-musl,4.0.0-next.66,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:51Z,2026-11-30T16:09:04Z,23.8,@nuxt/vite-server,4.7.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:51Z,2026-11-30T15:37:08Z,55.7,i18next-cli,1.96.0,OK,line,0,0,,adrai,False,False,30.0
+2026-11-30T16:32:53Z,2026-11-30T12:52:05Z,220.8,@pulumi/docker-build,0.1.0-alpha.1796041750,OK,line,0,0,,pulumi-bot,False,False,30.0
+2026-11-30T16:32:53Z,2026-11-30T15:46:02Z,46.8,@pulumi/docker-build,0.1.0-alpha.1796052014,OK,line,0,0,,pulumi-bot,False,False,30.0
+2026-11-30T16:32:53Z,2026-11-30T15:48:55Z,44.0,@solana-program/token-2022,0.20.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:54Z,2026-11-30T09:44:49Z,408.1,@redocly/respect-core,2.85.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:32:54Z,2026-11-30T15:42:00Z,50.9,@redocly/respect-core,2.86.0,OK,line,0,0,,GitHub Actions,True,True,30.0
