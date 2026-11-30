@@ -2117,3 +2117,69 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T19:02:46Z,2026-11-30T17:43:01Z,79.7,groq,6.26.0-next.96,OK,line,0,0,,sanity-svc.npm,False,True,29.8
 2026-11-30T19:02:46Z,2026-11-30T18:30:38Z,32.1,groq,6.26.0-next.100,OK,line,0,0,,sanity-svc.npm,False,True,29.8
 2026-11-30T19:02:46Z,2026-11-30T18:42:37Z,20.1,groq,7.0.0-next-major.20261130183808,OK,line,0,0,,sanity-svc.npm,False,True,29.8
+2026-11-30T19:32:37Z,2026-11-29T08:14:58Z,2117.7,typescript,7.1.0-dev.20261129.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-11-30T19:32:37Z,2026-11-30T19:15:23Z,17.2,typescript,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-11-30T19:32:39Z,2026-11-29T08:10:04Z,2122.6,@typescript/typescript-linux-x64,7.1.0-dev.20261129.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-11-30T19:32:39Z,2026-11-30T19:09:33Z,23.1,@typescript/typescript-linux-x64,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-11-30T19:32:40Z,2026-11-30T08:56:22Z,636.3,storybook,11.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:40Z,2026-11-30T19:29:48Z,2.9,storybook,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:44Z,2026-11-30T08:50:38Z,642.1,@storybook/react,11.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:44Z,2026-11-30T19:24:09Z,8.6,@storybook/react,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:51Z,2026-11-30T08:49:08Z,643.7,@storybook/builder-vite,11.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:51Z,2026-11-30T19:23:07Z,9.7,@storybook/builder-vite,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:55Z,2026-11-30T08:50:12Z,642.7,@storybook/react-vite,11.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:55Z,2026-11-30T19:22:20Z,10.6,@storybook/react-vite,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:56Z,2026-11-30T12:58:42Z,394.2,@mastra/pg,0.0.0-connect-event-types-20261130125423,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:56Z,2026-11-30T18:41:18Z,51.6,@mastra/pg,1.39.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:57Z,2026-11-30T08:51:01Z,641.9,@storybook/vue3,11.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:57Z,2026-11-30T19:22:38Z,10.3,@storybook/vue3,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:58Z,2026-11-27T16:37:35Z,4495.4,@sanity/cli,8.36.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:32:58Z,2026-11-30T19:24:31Z,8.4,@sanity/cli,8.37.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:10Z,2026-11-29T08:09:50Z,2123.3,@typescript/typescript-darwin-x64,7.1.0-dev.20261129.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-11-30T19:33:10Z,2026-11-30T19:08:49Z,24.3,@typescript/typescript-darwin-x64,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-11-30T19:33:10Z,2026-11-30T18:32:08Z,61.0,remove-markdown,0.8.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:10Z,2026-11-29T05:40:45Z,2272.4,@turbo/darwin-arm64,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:10Z,2026-11-30T18:38:16Z,54.9,@turbo/darwin-arm64,2.11.14-canary.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:11Z,2026-11-29T05:40:53Z,2272.3,turbo-ignore,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:11Z,2026-11-30T18:38:24Z,54.8,turbo-ignore,2.11.14-canary.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:11Z,2026-11-30T15:46:02Z,227.2,@pulumi/docker-build,0.1.0-alpha.1796052014,OK,line,0,0,,pulumi-bot,False,False,30.0
+2026-11-30T19:33:11Z,2026-11-30T18:11:49Z,81.4,@pulumi/docker-build,0.1.0-alpha.1796060859,OK,line,0,0,,pulumi-bot,False,False,30.0
+2026-11-30T19:33:11Z,2026-11-27T16:36:27Z,4496.7,@sanity/cli-core,3.17.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:11Z,2026-11-30T19:24:53Z,8.3,@sanity/cli-core,3.18.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:12Z,2026-11-30T08:50:36Z,642.6,@storybook/cli,11.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:12Z,2026-11-30T19:23:11Z,10.0,@storybook/cli,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:15Z,2026-11-29T05:40:51Z,2272.4,eslint-config-turbo,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:15Z,2026-11-30T18:38:12Z,55.0,eslint-config-turbo,2.11.14-canary.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:15Z,2026-11-30T13:06:51Z,386.4,mastra,0.0.0-connect-event-types-20261130125423,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:15Z,2026-11-30T18:48:09Z,45.1,mastra,1.41.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:23Z,2026-11-29T08:12:13Z,2121.2,@typescript/typescript-win32-arm64,7.1.0-dev.20261129.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-11-30T19:33:23Z,2026-11-30T19:09:47Z,23.6,@typescript/typescript-win32-arm64,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-11-30T19:33:23Z,2026-11-29T05:41:07Z,2272.3,@turbo/windows-64,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:23Z,2026-11-30T19:01:15Z,32.1,@turbo/windows-64,2.11.14-canary.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:24Z,2026-11-29T05:42:40Z,2270.7,@turbo/darwin-64,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:24Z,2026-11-30T18:37:36Z,55.8,@turbo/darwin-64,2.11.14-canary.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:24Z,2026-11-29T08:09:56Z,2123.5,@typescript/typescript-linux-arm,7.1.0-dev.20261129.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-11-30T19:33:24Z,2026-11-30T19:08:55Z,24.5,@typescript/typescript-linux-arm,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-11-30T19:33:25Z,2026-11-30T18:13:25Z,80.0,@analogjs/vite-plugin-angular,3.0.1-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:25Z,2026-11-30T18:28:35Z,64.8,@analogjs/vite-plugin-angular,3.0.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:26Z,2026-11-29T05:41:13Z,2272.2,@turbo/windows-arm64,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:26Z,2026-11-30T18:38:16Z,55.2,@turbo/windows-arm64,2.11.14-canary.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:26Z,2026-11-30T08:49:04Z,644.4,@storybook/angular,11.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:26Z,2026-11-30T19:21:43Z,11.7,@storybook/angular,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:29Z,2026-11-30T17:44:25Z,109.1,@mintlify/cli,4.1.99,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T19:33:29Z,2026-11-30T18:27:14Z,66.2,@mintlify/cli,4.1.100,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T19:33:29Z,2026-11-30T18:47:15Z,46.2,@mintlify/cli,4.1.101,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T19:33:33Z,2026-11-27T22:23:03Z,4150.5,@analogjs/vitest-angular,3.0.1-beta.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:33Z,2026-11-30T18:13:04Z,80.5,@analogjs/vitest-angular,3.0.1-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:33Z,2026-11-30T18:27:53Z,65.7,@analogjs/vitest-angular,3.0.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:33Z,2026-11-30T19:25:28Z,8.1,@google/gemini-cli,0.73.0-nightly.20261130.g60f8082b1,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-11-30T19:33:36Z,2026-11-30T13:03:35Z,390.0,@mastra/libsql,0.0.0-connect-event-types-20261130125423,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:36Z,2026-11-30T18:40:46Z,52.8,@mastra/libsql,1.33.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:36Z,2026-11-30T13:34:39Z,359.0,@dynamic-labs/sdk-api-core,0.194.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T19:33:36Z,2026-11-30T18:50:31Z,43.1,@dynamic-labs/sdk-api-core,0.195.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T19:33:37Z,2026-11-30T17:43:54Z,109.7,mint,4.3.99,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T19:33:37Z,2026-11-30T18:25:52Z,67.7,mint,4.3.100,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T19:33:37Z,2026-11-30T18:46:26Z,47.2,mint,4.3.101,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T19:33:37Z,2026-11-30T12:57:48Z,395.8,@mastra/client-js,0.0.0-connect-event-types-20261130125423,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:37Z,2026-11-30T18:40:15Z,53.4,@mastra/client-js,1.63.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T19:33:38Z,2026-11-30T19:02:49Z,30.8,@dprint/markdown,0.29.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
