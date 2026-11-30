@@ -2408,3 +2408,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T22:02:49Z,2026-11-30T21:39:33Z,23.3,@react-native/jest-preset,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T22:02:50Z,2026-11-30T19:02:53Z,179.9,@clerk/react,6.19.8-canary.v20261130185755,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T22:02:50Z,2026-11-30T21:59:40Z,3.2,@clerk/react,6.19.8-canary.v20261130215354,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T22:32:37Z,2026-11-30T21:48:38Z,44.0,@prisma/client,7.11.0-dev.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T22:32:37Z,2026-11-30T22:13:42Z,18.9,@prisma/client,7.11.0-dev.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T22:32:37Z,2026-11-30T22:26:47Z,5.8,@prisma/client,7.11.0-dev.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T22:32:39Z,2026-11-30T21:37:12Z,55.4,workflow,5.8.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T22:32:39Z,2026-11-30T22:01:57Z,30.7,workflow,4.8.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T22:32:41Z,2026-11-30T19:47:15Z,165.4,groq,7.0.0-next-major.20261130194446,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-11-30T22:32:41Z,2026-11-30T22:20:49Z,11.9,groq,7.0.0-next-major.20261130221931,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-11-30T22:32:42Z,2026-11-30T04:19:25Z,1093.3,@react-native/eslint-plugin,0.90.0-nightly-20261130-868828f0d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T22:32:42Z,2026-11-30T21:40:50Z,51.9,@react-native/eslint-plugin,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T22:32:42Z,2026-11-30T04:20:22Z,1092.3,@react-native/typescript-config,0.90.0-nightly-20261130-868828f0d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T22:32:42Z,2026-11-30T21:41:42Z,51.0,@react-native/typescript-config,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T22:32:43Z,2026-11-30T04:17:28Z,1095.2,@react-native/eslint-config,0.90.0-nightly-20261130-868828f0d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T22:32:43Z,2026-11-30T21:41:13Z,51.5,@react-native/eslint-config,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
