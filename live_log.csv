@@ -2291,3 +2291,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T20:33:12Z,2026-11-30T18:20:03Z,133.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130181638-ca846965b8fb1a86f3b71c35628110161eb001a3,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-11-30T20:33:12Z,2026-11-30T20:12:51Z,20.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130200851-4428c70ce752ebb89aee800446ad170bd7c22bc4,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-11-30T20:33:12Z,2026-11-30T20:19:13Z,14.0,@web/dev-server,1.0.2,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-11-30T21:02:37Z,2026-11-30T16:40:26Z,262.2,@next/env,16.5.0-canary.75,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:37Z,2026-11-30T20:50:07Z,12.5,@next/env,16.5.0-rc.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:38Z,2026-11-30T20:28:30Z,34.1,@prisma/client,7.11.0-dev.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:38Z,2026-11-30T20:46:16Z,16.4,@prisma/client,7.11.0-dev.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:40Z,2026-11-30T19:54:50Z,67.8,@prisma/orm-family-sql,8.0.1-dev.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:40Z,2026-11-30T20:26:09Z,36.5,@prisma/orm-family-sql,8.0.1-dev.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:40Z,2026-11-29T23:38:40Z,1284.0,@kubb/plugin-faker,5.7.0-canary.20261129T233605,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:40Z,2026-11-30T20:21:03Z,41.6,@kubb/plugin-faker,5.7.0-canary.20261130T201920,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:41Z,2026-11-30T08:21:10Z,761.5,@kubb/plugin-client,6.7.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:41Z,2026-11-30T20:21:24Z,41.3,@kubb/plugin-client,6.8.0-canary.20261130T201920,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:42Z,2026-11-30T18:41:26Z,141.3,@stripe/cli,1.55.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:42Z,2026-11-30T20:32:54Z,29.8,@stripe/cli,1.55.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:42Z,2026-11-30T19:35:56Z,86.8,@materializeinc/sql-pretty,26.54.0-dev.0.25689,OK,line,0,0,,def-,False,False,30.0
+2026-11-30T21:02:42Z,2026-11-30T20:06:05Z,56.6,@materializeinc/sql-pretty,26.54.0-dev.0.25690,OK,line,0,0,,def-,False,False,30.0
+2026-11-30T21:02:42Z,2026-11-30T20:47:37Z,15.1,@materializeinc/sql-pretty,26.54.0-dev.0.25691,OK,line,0,0,,def-,False,False,30.0
+2026-11-30T21:02:43Z,2026-11-30T20:16:32Z,46.2,@prisma/client-runtime-utils,7.11.0-dev.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:43Z,2026-11-30T20:32:37Z,30.1,@prisma/client-runtime-utils,7.11.0-dev.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:43Z,2026-11-30T20:50:36Z,12.1,@prisma/client-runtime-utils,7.11.0-dev.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:44Z,2026-11-30T16:40:17Z,262.4,@next/bundle-analyzer,16.5.0-canary.75,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T21:02:44Z,2026-11-30T20:49:59Z,12.7,@next/bundle-analyzer,16.5.0-rc.1,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -1262,8 +1262,8 @@
 @koa/router	e0015c11cf	2026-11-27T05:00:24Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	21e9e2c1b7	2026-11-30T08:21:10Z
-@kubb/plugin-faker	e30ef88ca0	2026-11-29T23:38:40Z
+@kubb/plugin-client	09b7c31f4d	2026-11-30T20:21:24Z
+@kubb/plugin-faker	e6ae5c810e	2026-11-30T20:21:03Z
 @kubernetes/client-node	2c802da93a	2026-11-29T01:35:38Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	501c66c767	2026-11-30T19:35:56Z
+@materializeinc/sql-pretty	2d313bf0dc	2026-11-30T20:47:37Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	c65e42c1ce	2026-11-27T05:00:24Z
@@ -1547,8 +1547,8 @@
 @netlify/zip-it-and-ship-it	97aad8da45	2026-11-27T05:00:24Z
 @nevware21/ts-async	a2bef8a4c4	2026-11-27T05:00:24Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	9987726a5e	2026-11-30T16:40:17Z
-@next/env	9987726a5e	2026-11-30T16:40:26Z
+@next/bundle-analyzer	eec8653bbb	2026-11-30T20:49:59Z
+@next/env	eec8653bbb	2026-11-30T20:50:07Z
 @next/eslint-plugin-next	9987726a5e	2026-11-30T16:39:21Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
@@ -1785,12 +1785,12 @@
 @primeicons/vue	a2c2bf4fb5	2026-11-27T08:52:51Z
 @primer/css	2e6bd8be19	2026-11-27T08:52:51Z
 @prisma/cli-engine	dd97d7556e	2026-11-29T01:35:38Z
-@prisma/client	2c845b2c75	2026-11-30T20:28:30Z
-@prisma/client-runtime-utils	f78731655b	2026-11-30T20:16:32Z
+@prisma/client	d86cd57bf0	2026-11-30T20:46:16Z
+@prisma/client-runtime-utils	0e72d7210d	2026-11-30T20:50:36Z
 @prisma/dev	3be19eb6e7	2026-11-29T01:35:38Z
 @prisma/management-api-sdk	e07689a742	2026-11-29T17:35:01Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	965a66386e	2026-11-30T19:54:50Z
+@prisma/orm-family-sql	1e63048c14	2026-11-30T20:26:09Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -2341,7 +2341,7 @@
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
 @stricli/core	35fef34cb8	2026-11-27T08:52:51Z
-@stripe/cli	fe516047b4	2026-11-30T18:41:26Z
+@stripe/cli	6f415c57e4	2026-11-30T20:32:54Z
 @stripe/crypto	788e9cc368	2026-11-29T01:35:38Z
 @stripe/formspec-build	dcd48346f4	2026-11-27T08:52:51Z
 @stripe/react-stripe-js	0b4133877f	2026-11-27T08:52:51Z
