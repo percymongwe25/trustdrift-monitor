@@ -1557,3 +1557,76 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T11:33:19Z,2026-11-29T19:07:07Z,986.2,hyperframes,0.9.107,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T11:33:19Z,2026-11-30T03:27:09Z,486.2,hyperframes,0.10.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T11:33:19Z,2026-11-30T09:01:08Z,152.2,hyperframes,0.10.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T12:02:48Z,2026-11-30T11:26:36Z,36.2,flatted,3.5.0,OK,line,0,0,,webreflection,False,False,30.2
+2026-11-30T12:02:48Z,2026-11-30T08:50:36Z,192.2,@storybook/cli,11.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:02:53Z,2026-11-27T19:47:21Z,3855.5,@aws-sdk/client-cloudtrail,3.1179.0,OK,line,0,0,,aws-sdk-bot,False,False,30.2
+2026-11-30T12:02:53Z,2026-11-29T22:06:11Z,836.7,@aws-sdk/client-cloudtrail,3.1180.0,OK,line,0,0,,aws-sdk-bot,False,False,30.2
+2026-11-30T12:02:53Z,2026-11-30T07:00:13Z,302.7,@aws-sdk/client-cloudtrail,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.2
+2026-11-30T12:02:58Z,2026-11-29T04:17:31Z,1905.4,@react-native/eslint-plugin,0.90.0-nightly-20261129-94aee19ac,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:02:58Z,2026-11-30T04:19:25Z,463.6,@react-native/eslint-plugin,0.90.0-nightly-20261130-868828f0d,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:02:58Z,2026-11-29T04:17:35Z,1905.4,@react-native/typescript-config,0.90.0-nightly-20261129-94aee19ac,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:02:58Z,2026-11-30T04:20:22Z,462.6,@react-native/typescript-config,0.90.0-nightly-20261130-868828f0d,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:02:58Z,2026-11-29T04:16:56Z,1906.0,@react-native/eslint-config,0.90.0-nightly-20261129-94aee19ac,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:02:58Z,2026-11-30T04:17:28Z,465.5,@react-native/eslint-config,0.90.0-nightly-20261130-868828f0d,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:02:59Z,2026-11-29T16:39:58Z,1163.0,mastra,1.40.3-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:02:59Z,2026-11-30T04:33:57Z,449.0,mastra,1.40.3-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:08Z,2026-11-30T11:27:42Z,35.4,@daytona/analytics-api-client,0.234.1,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:08Z,2026-11-30T11:25:13Z,37.9,@trigger.dev/schema-to-json,0.0.0-rc-20261130112301,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:08Z,2026-11-30T08:54:30Z,188.6,@redocly/respect-core,0.0.0-snapshot.1796028687,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:08Z,2026-11-30T09:44:49Z,138.3,@redocly/respect-core,2.85.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:09Z,2026-11-28T23:42:37Z,2180.5,react-native-enriched-markdown,1.3.0-nightly-20261128-418a03ee7,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:09Z,2026-11-29T23:40:59Z,742.2,react-native-enriched-markdown,1.3.0-nightly-20261129-9431c819f,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:10Z,2026-11-29T01:14:56Z,2088.2,@ckeditor/ckeditor5-image,0.0.0-nightly-20261129.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:10Z,2026-11-30T00:14:33Z,708.6,@ckeditor/ckeditor5-image,49.2.0-alpha.5,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:10Z,2026-11-30T01:15:24Z,647.8,@ckeditor/ckeditor5-image,0.0.0-nightly-20261130.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:12Z,2026-11-29T01:14:58Z,2088.2,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261129.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:12Z,2026-11-30T00:13:15Z,709.9,@ckeditor/ckeditor5-remove-format,49.2.0-alpha.5,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:12Z,2026-11-30T01:14:29Z,648.7,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261130.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:13Z,2026-11-30T02:25:34Z,577.6,@textlint/markdown-to-ast,16.1.4,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:13Z,2026-11-29T01:14:13Z,2089.0,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261129.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:13Z,2026-11-30T00:13:27Z,709.8,@ckeditor/ckeditor5-markdown-gfm,49.2.0-alpha.5,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:13Z,2026-11-30T01:14:21Z,648.9,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261130.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:15Z,2026-11-29T01:15:07Z,2088.1,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261129.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:15Z,2026-11-30T00:14:18Z,709.0,@ckeditor/ckeditor5-easy-image,49.2.0-alpha.5,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:15Z,2026-11-30T01:15:08Z,648.1,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261130.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-11-30T12:03:16Z,2026-11-29T19:38:20Z,984.9,appium-remote-debugger,19.1.35,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:16Z,2026-11-30T10:31:24Z,91.9,appium-remote-debugger,19.1.36,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:16Z,2026-11-30T11:17:55Z,45.4,appium-remote-debugger,19.1.37,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:18Z,2026-11-30T08:49:04Z,194.2,@storybook/angular,11.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:22Z,2026-11-27T17:08:54Z,4014.5,@sentry/esbuild-plugin,11.20.0,OK,line,0,0,,sentry-bot,False,False,30.2
+2026-11-30T12:03:22Z,2026-11-30T10:58:59Z,64.4,@sentry/esbuild-plugin,11.21.0,OK,line,0,0,,sentry-bot,False,False,30.2
+2026-11-30T12:03:23Z,2026-11-27T17:07:05Z,4016.3,@sentry/angular,11.20.0,OK,line,0,0,,sentry-bot,False,False,30.2
+2026-11-30T12:03:23Z,2026-11-30T10:56:49Z,66.6,@sentry/angular,11.21.0,OK,line,0,0,,sentry-bot,False,False,30.2
+2026-11-30T12:03:24Z,2026-11-29T19:56:20Z,967.1,apps,2.0.0-next.2,OK,overall,0,0,,rhyssullivan,False,False,30.2
+2026-11-30T12:03:24Z,2026-11-30T06:02:37Z,360.8,apps,2.0.0-next.3,OK,line,0,0,,rhyssullivan,False,False,30.2
+2026-11-30T12:03:25Z,2026-11-30T02:27:42Z,575.7,@textlint/source-code-fixer,16.1.4,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:25Z,2026-11-27T09:49:35Z,4453.8,apify-client,3.0.0-beta.119,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:25Z,2026-11-30T07:26:24Z,277.0,apify-client,3.0.0-beta.120,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:26Z,2026-11-27T17:09:17Z,4014.1,@sentry/react-router,11.20.0,OK,line,0,0,,sentry-bot,False,False,30.2
+2026-11-30T12:03:26Z,2026-11-30T10:58:51Z,64.6,@sentry/react-router,11.21.0,OK,line,0,0,,sentry-bot,False,False,30.2
+2026-11-30T12:03:27Z,2026-11-30T02:24:57Z,578.5,@textlint/textlint-plugin-markdown,16.1.4,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:27Z,2026-11-30T04:30:38Z,452.8,@fluentui/react-image,0.0.0-nightly-20261130-0407.1,OK,line,0,0,,uifabricteam,False,False,30.2
+2026-11-30T12:03:29Z,2026-11-29T02:39:44Z,2003.8,@salesforce/cli,2.161.10,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:29Z,2026-11-30T02:36:04Z,567.4,@salesforce/cli,2.161.11,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:39Z,2026-11-29T22:06:01Z,837.6,@aws-sdk/client-config-service,3.1180.0,OK,line,0,0,,aws-sdk-bot,False,False,30.2
+2026-11-30T12:03:39Z,2026-11-30T07:01:04Z,302.6,@aws-sdk/client-config-service,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.2
+2026-11-30T12:03:39Z,2026-11-30T11:56:20Z,7.3,@supabase/gotrue-js,2.120.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:40Z,2026-11-30T10:54:21Z,69.3,fs-native-extensions,1.6.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:40Z,2026-11-29T16:28:59Z,1174.7,@mastra/client-js,1.63.0-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:40Z,2026-11-30T04:31:33Z,452.1,@mastra/client-js,1.63.0-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:40Z,2026-11-30T10:33:44Z,89.9,@mastra/client-js,0.0.0-playground-snapshot-20261130-102737-20261130103113,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:41Z,2026-11-28T08:03:35Z,3120.1,@iconify/json,2.2.563,OK,line,0,0,,cyberalien,False,False,30.2
+2026-11-30T12:03:41Z,2026-11-30T07:50:59Z,252.7,@iconify/json,2.2.564,OK,line,0,0,,cyberalien,False,False,30.2
+2026-11-30T12:03:42Z,2026-11-30T00:19:11Z,704.5,react-native-audio-api,1.1.0-nightly-f93376f-20261130,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:42Z,2026-11-30T08:30:06Z,213.6,react-native-audio-api,1.0.2,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:42Z,2026-11-28T05:57:26Z,3246.3,react-native-css,0.0.0-nightly.550394c,OK,line,0,0,,onlydans,False,False,30.2
+2026-11-30T12:03:42Z,2026-11-30T03:10:18Z,533.4,react-native-css,4.0.0-rc.1,OK,overall,0,0,,onlydans,False,False,30.2
+2026-11-30T12:03:42Z,2026-11-30T05:47:26Z,376.3,react-native-css,0.0.0-nightly.9227c9d,OK,line,0,0,,onlydans,False,False,30.2
+2026-11-30T12:03:43Z,2026-11-30T08:05:34Z,238.2,fumadocs-typescript,5.6.3,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:44Z,2026-11-30T02:24:56Z,578.8,@textlint/config-loader,16.1.4,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:44Z,2026-11-29T22:03:30Z,840.2,@aws-sdk/dsql-signer,3.1180.0,OK,line,0,0,,aws-sdk-bot,False,False,30.2
+2026-11-30T12:03:44Z,2026-11-30T06:59:24Z,304.3,@aws-sdk/dsql-signer,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.2
+2026-11-30T12:03:44Z,2026-11-30T07:25:56Z,277.8,@payloadcms/plugin-seo,4.0.0-canary.20261130,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T12:03:45Z,2026-11-30T07:22:46Z,281.0,@iconify-json/tabler,1.2.48,OK,line,0,0,,cyberalien,False,False,30.2
+2026-11-30T12:03:45Z,2026-11-27T10:49:56Z,4393.8,@contentful/f36-image,6.34.0,OK,line,0,0,,GitHub Actions,True,False,30.2
+2026-11-30T12:03:45Z,2026-11-30T10:50:12Z,73.6,@contentful/f36-image,6.35.0,OK,line,0,0,,GitHub Actions,True,False,30.2
