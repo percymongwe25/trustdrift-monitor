@@ -1130,3 +1130,52 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-29T20:34:23Z,2026-11-27T19:56:35Z,2917.8,apps,2.0.0-next.0,OK,overall,0,0,,rhyssullivan,False,False,125.0
 2026-11-29T20:34:23Z,2026-11-29T10:44:00Z,590.4,apps,2.0.0-next.1,OK,overall,0,0,,rhyssullivan,False,False,125.0
 2026-11-29T20:34:23Z,2026-11-29T19:56:20Z,38.0,apps,2.0.0-next.2,OK,overall,0,0,,rhyssullivan,False,False,125.0
+2026-11-30T00:58:28Z,2026-11-27T19:45:43Z,3192.8,@aws-sdk/token-providers,3.1179.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:58:28Z,2026-11-29T22:04:28Z,174.0,@aws-sdk/token-providers,3.1180.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:58:32Z,2026-11-28T23:43:58Z,1514.6,@next/env,16.5.0-canary.72,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:58:32Z,2026-11-29T23:46:55Z,71.6,@next/env,16.5.0-canary.73,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:58:33Z,2026-11-28T23:55:47Z,1502.8,next,16.5.0-canary.72,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:58:33Z,2026-11-29T23:59:49Z,58.7,next,16.5.0-canary.73,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:58:58Z,2026-11-27T19:45:39Z,3193.3,@aws-sdk/client-s3,3.1179.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:58:58Z,2026-11-29T22:06:30Z,172.5,@aws-sdk/client-s3,3.1180.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:59:06Z,2026-11-28T23:43:46Z,1515.3,@next/eslint-plugin-next,16.5.0-canary.72,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:06Z,2026-11-29T23:48:04Z,71.0,@next/eslint-plugin-next,16.5.0-canary.73,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:06Z,2026-11-29T23:47:31Z,71.6,eslint-config-next,16.5.0-canary.73,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:08Z,2026-11-27T19:50:12Z,3188.9,@aws-sdk/client-sts,3.1179.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:59:08Z,2026-11-29T22:10:30Z,168.6,@aws-sdk/client-sts,3.1180.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:59:11Z,2026-11-27T19:51:56Z,3187.3,@aws-sdk/client-sso,3.1179.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:59:11Z,2026-11-29T22:09:33Z,169.6,@aws-sdk/client-sso,3.1180.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:59:11Z,2026-11-27T19:45:07Z,3194.1,@aws-sdk/client-bedrock-runtime,3.1179.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:59:11Z,2026-11-29T22:07:20Z,171.9,@aws-sdk/client-bedrock-runtime,3.1180.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:59:12Z,2026-11-29T20:35:44Z,263.5,ava,8.6.0,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:23Z,2026-11-27T22:47:27Z,3011.9,@mastra/libsql,1.33.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:23Z,2026-11-29T16:29:28Z,509.9,@mastra/libsql,1.33.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:24Z,2026-11-28T02:34:41Z,2784.7,@salesforce/cli,2.161.9,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:24Z,2026-11-29T02:39:44Z,1339.7,@salesforce/cli,2.161.10,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:37Z,2026-11-29T22:06:01Z,173.6,@aws-sdk/client-config-service,3.1180.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:59:37Z,2026-11-29T20:14:22Z,285.2,stylelint-config-sass-guidelines,14.0.0,OK,overall,0,0,,bjankord,False,False,264.8
+2026-11-30T00:59:37Z,2026-11-29T01:05:56Z,1433.7,@mastra/client-js,1.63.0-alpha.9,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:37Z,2026-11-29T02:41:54Z,1337.7,@mastra/client-js,1.63.0-alpha.10,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:37Z,2026-11-29T15:23:55Z,575.7,@mastra/client-js,0.0.0-chart-card-refusal-20261129152156,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:37Z,2026-11-29T16:28:59Z,510.6,@mastra/client-js,1.63.0-alpha.11,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:40Z,2026-11-29T11:26:59Z,812.7,rollup-plugin-webpack-stats,4.0.3,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:40Z,2026-11-29T00:21:04Z,1478.6,react-native-audio-api,1.1.0-nightly-f93376f-20261129,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:40Z,2026-11-30T00:19:11Z,40.5,react-native-audio-api,1.1.0-nightly-f93376f-20261130,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:40Z,2026-11-29T22:20:08Z,159.5,objection,4.4.6,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:40Z,2026-11-29T22:22:41Z,157.0,objection,3.9.6,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:41Z,2026-11-29T22:03:30Z,176.2,@aws-sdk/dsql-signer,3.1180.0,OK,line,0,0,,aws-sdk-bot,False,False,264.8
+2026-11-30T00:59:42Z,2026-11-29T01:40:45Z,1398.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129013724-d27b20c78e6a10eaee37332ae638f5480e04be2b,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T02:10:38Z,1369.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129020728-935b3fbfbab8ca798e374f2af4685d318b677cf7,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T08:25:08Z,994.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129082040-b8a8816a6e9fe7c36a33f602faf5fe14e7bef349,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T09:10:52Z,948.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129090724-bb63eba6fc0b11e601b14985fdd6143c35d50ec2,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T10:03:46Z,895.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129095951-76868d3558563c84c8db2ba1e39aa7dfb7c203a3,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T10:23:16Z,876.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129101845-bb3f5c5598195ae66c7db049a6bc0dc469b93fa4,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T10:29:56Z,869.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129102651-990d79113b0e864b6f0e1ce8f64d9dfa436d005f,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T10:46:09Z,853.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129104036-ee758a0022767ea7e3447236e578c5245cd083c3,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T11:16:18Z,823.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129111241-b3407e6c78e8807c35e3dc0bde49f9d9093aae34,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T19:47:04Z,312.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129194345-8b2962d0ebf932c94dc2f3ba90dbe0452a1b4415,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T20:00:05Z,299.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129195537-d77335bcca6f654e8f578760b6409f133fd3c642,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T20:52:36Z,247.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129204855-3617b42efe1085a06818c6339aa9c5dd53901ea4,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T23:26:37Z,93.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129232144-4c19888a96422790c3cbf9095cf6f527694a9949,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:42Z,2026-11-29T23:49:01Z,70.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261129234505-f91a4a9857d6eed865efd49526bb229144c7a60c,OK,line,0,0,,GitHub Actions,True,True,264.8
+2026-11-30T00:59:44Z,2026-11-29T02:42:48Z,1336.9,@deck.gl/json,10.0.0-alpha.3,OK,overall,0,0,,GitHub Actions,True,True,264.8
