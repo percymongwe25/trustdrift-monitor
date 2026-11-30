@@ -1923,3 +1923,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T15:02:43Z,2026-11-30T13:57:14Z,65.5,@swagger-api/apidom-parser-adapter-arazzo-yaml-1,1.16.0,OK,line,0,0,,swagger-api,False,True,30.0
 2026-11-30T15:02:44Z,2026-11-30T13:59:52Z,62.9,@swagger-api/apidom-parser-adapter-asyncapi-yaml-3,1.16.0,OK,line,0,0,,swagger-api,False,True,30.0
 2026-11-30T15:02:44Z,2026-11-30T13:59:00Z,63.7,@swagger-api/apidom-parser-adapter-openapi-yaml-3-2,1.16.0,OK,line,0,0,,swagger-api,False,True,30.0
+2026-11-30T15:32:39Z,2026-11-30T15:04:06Z,28.5,@mistralai/mistralai,4.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T15:32:39Z,2026-11-30T13:56:37Z,96.0,@swagger-api/apidom-parser-adapter-a2a-yaml-1,1.16.0,OK,line,0,0,,swagger-api,False,True,30.0
+2026-11-30T15:32:40Z,2026-11-30T14:25:09Z,67.5,@argos-ci/api-client,0.37.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T15:32:40Z,2026-11-30T14:13:14Z,79.4,@remotion/lambda,4.0.548,OK,line,0,0,,jonny,False,False,30.0
