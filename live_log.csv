@@ -2066,3 +2066,37 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T17:33:03Z,2026-11-30T15:07:47Z,145.3,@supabase/cli-linux-x64,4.0.0-next.65,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T17:33:03Z,2026-11-30T16:22:23Z,70.7,@supabase/cli-linux-x64,3.5.0-beta.16,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T17:33:03Z,2026-11-30T16:28:04Z,65.0,@supabase/cli-linux-x64,4.0.0-next.66,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:39Z,2026-11-30T12:29:50Z,332.8,@next/bundle-analyzer,16.5.0-canary.74,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:39Z,2026-11-30T16:40:17Z,82.4,@next/bundle-analyzer,16.5.0-canary.75,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:40Z,2026-11-30T16:45:45Z,76.9,@eslint/css-tree,4.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:40Z,2026-11-30T13:50:55Z,251.8,@clerk/react,6.19.8-canary.v20261130134644,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:40Z,2026-11-30T16:45:22Z,77.3,@clerk/react,6.19.8-canary.v20261130163820,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:41Z,2026-11-29T04:52:30Z,2230.2,@openclaw/brave-plugin,2026.11.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:41Z,2026-11-30T17:34:07Z,28.6,@openclaw/brave-plugin,2026.12.1-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:41Z,2026-11-30T14:57:01Z,185.7,@solana/subscribable,8.7.0-canary-20261130145109,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:41Z,2026-11-30T17:33:45Z,28.9,@solana/subscribable,8.7.0-canary-20261130172553,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:42Z,2026-11-30T15:02:03Z,180.6,@solana/rpc-transport-http,8.7.0-canary-20261130145109,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:42Z,2026-11-30T17:35:50Z,26.9,@solana/rpc-transport-http,8.7.0-canary-20261130172553,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:42Z,2026-11-30T14:12:23Z,230.3,groq,6.26.0-next.85,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-11-30T18:02:42Z,2026-11-30T17:43:01Z,19.7,groq,6.26.0-next.96,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-11-30T18:02:43Z,2026-11-30T17:02:53Z,59.8,cf,1.0.0-rc.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:44Z,2026-11-30T16:59:03Z,63.7,react-native-quick-crypto,2.0.0-alpha.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:45Z,2026-11-27T20:58:05Z,4144.7,@mintlify/cli,4.1.97,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T18:02:45Z,2026-11-30T17:15:27Z,47.3,@mintlify/cli,4.1.98,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T18:02:45Z,2026-11-30T17:44:25Z,18.3,@mintlify/cli,4.1.99,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T18:02:49Z,2026-11-30T17:44:00Z,18.8,@mintlify/mdx,4.0.11,OK,line,0,0,,dks333,False,False,30.0
+2026-11-30T18:02:50Z,2026-11-27T20:57:34Z,4145.3,mint,4.3.97,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T18:02:50Z,2026-11-30T17:13:36Z,49.2,mint,4.3.98,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T18:02:50Z,2026-11-30T17:43:54Z,18.9,mint,4.3.99,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T18:02:51Z,2026-11-30T16:42:55Z,79.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130163934-0c2c3359de2b99352bd877b341d5098ff56c0a4a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:51Z,2026-11-30T17:06:16Z,56.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130170141-c2500554e781ff438f055213dbde88d1c42631ad,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:51Z,2026-11-30T17:19:44Z,43.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130171453-aefd5882d07cee762214a4829edbcb7ec0091235,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:51Z,2026-11-27T17:18:47Z,4364.1,@prismicio/client,7.23.1-canary.516a98b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:51Z,2026-11-30T17:14:32Z,48.3,@prismicio/client,7.23.1-pr.502.3e946f1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:53Z,2026-11-28T14:05:56Z,3116.9,eslint-plugin-ember,13.11.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:53Z,2026-11-30T17:48:08Z,14.7,eslint-plugin-ember,13.11.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:55Z,2026-11-30T17:35:15Z,27.7,@jupyterlab/nbformat,4.7.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:55Z,2026-11-30T10:24:30Z,458.4,imagescript,4.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:55Z,2026-11-30T17:47:51Z,15.1,imagescript,4.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T18:02:55Z,2026-11-27T16:31:31Z,4411.4,@archildata/api-types,0.0.107,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-11-30T18:02:55Z,2026-11-30T17:59:10Z,3.8,@archildata/api-types,0.0.108,OK,line,0,0,,GitHub Actions,True,False,30.0
