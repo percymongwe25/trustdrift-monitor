@@ -2018,3 +2018,33 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T16:32:53Z,2026-11-30T15:48:55Z,44.0,@solana-program/token-2022,0.20.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T16:32:54Z,2026-11-30T09:44:49Z,408.1,@redocly/respect-core,2.85.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T16:32:54Z,2026-11-30T15:42:00Z,50.9,@redocly/respect-core,2.86.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:39Z,2026-11-30T16:21:12Z,41.4,react-is,19.3.0-canary-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:39Z,2026-11-30T16:22:16Z,40.4,react-is,0.0.0-experimental-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:39Z,2026-11-30T16:21:12Z,41.5,react,0.0.0-experimental-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:41Z,2026-11-30T16:20:55Z,41.8,react-dom,19.3.0-canary-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:41Z,2026-11-30T16:23:59Z,38.7,react-dom,0.0.0-experimental-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:41Z,2026-11-30T16:20:59Z,41.7,eslint-plugin-react-hooks,0.0.0-experimental-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:42Z,2026-11-30T16:22:58Z,39.7,react-refresh,0.0.0-experimental-a1612768-20261130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:43Z,2026-11-30T12:29:08Z,273.6,@next/env,16.5.0-canary.74,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:43Z,2026-11-30T16:40:26Z,22.3,@next/env,16.5.0-canary.75,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:43Z,2026-11-30T12:29:49Z,272.9,@next/eslint-plugin-next,16.5.0-canary.74,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:43Z,2026-11-30T16:39:21Z,23.4,@next/eslint-plugin-next,16.5.0-canary.75,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:44Z,2026-11-30T12:29:50Z,272.9,eslint-config-next,16.5.0-canary.74,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:44Z,2026-11-30T16:42:04Z,20.7,eslint-config-next,16.5.0-canary.75,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:46Z,2026-11-30T15:29:54Z,92.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130152340-fe71f1465922acbc405dbcbf2964c354064be5ff,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:46Z,2026-11-30T16:04:35Z,58.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130160106-dbaf9170345d02f6ba765a4d2e3ca595b1a9f487,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:46Z,2026-11-30T16:07:23Z,55.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130160357-ad8f83386ef40d89b7b4d237ea1689ae069a105e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:46Z,2026-11-30T16:16:20Z,46.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130161223-cdd692111b47f1078c85d3f2efbb2123e3887b88,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:46Z,2026-11-30T16:36:04Z,26.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130163153-36728419e2b62c701beeb2eac13d69666bb8f746,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:46Z,2026-11-30T16:42:46Z,20.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130163835-c51794603da005499c5949e4be03fec1a80eeee2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:46Z,2026-11-30T16:42:55Z,19.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130163934-0c2c3359de2b99352bd877b341d5098ff56c0a4a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:48Z,2026-11-30T15:47:41Z,75.1,@strapi/logger,0.0.0-experimental.ccc6a7a9d8bc7e636d66b44fc4bb70ca2fa1a705,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T17:02:48Z,2026-11-30T16:05:48Z,57.0,@strapi/logger,0.0.0-experimental.12739560be98c2219190e0858125ecd37afd2833,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T17:02:48Z,2026-11-30T16:07:45Z,55.1,@strapi/logger,0.0.0-experimental.249d31cc9617b498a8f5a4a17cd2f723da751283,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T17:02:48Z,2026-11-30T16:33:05Z,29.7,@strapi/logger,0.0.0-experimental.8b2a02f3a155b55c95db2f537b88535941f3ce9c,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T17:02:49Z,2026-11-30T15:47:42Z,75.1,@strapi/typescript-utils,0.0.0-experimental.ccc6a7a9d8bc7e636d66b44fc4bb70ca2fa1a705,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T17:02:49Z,2026-11-30T16:03:54Z,58.9,@strapi/typescript-utils,0.0.0-experimental.12739560be98c2219190e0858125ecd37afd2833,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T17:02:49Z,2026-11-30T16:07:47Z,55.0,@strapi/typescript-utils,0.0.0-experimental.249d31cc9617b498a8f5a4a17cd2f723da751283,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T17:02:49Z,2026-11-30T16:31:05Z,31.7,@strapi/typescript-utils,0.0.0-experimental.8b2a02f3a155b55c95db2f537b88535941f3ce9c,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T17:02:50Z,2026-11-30T15:56:34Z,66.3,@progress/kendo-theme-default,14.11.1-dev.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T17:02:50Z,2026-11-30T16:27:10Z,35.7,@progress/kendo-theme-default,14.11.1,OK,line,0,0,,GitHub Actions,True,True,30.0
