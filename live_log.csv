@@ -1927,3 +1927,63 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T15:32:39Z,2026-11-30T13:56:37Z,96.0,@swagger-api/apidom-parser-adapter-a2a-yaml-1,1.16.0,OK,line,0,0,,swagger-api,False,True,30.0
 2026-11-30T15:32:40Z,2026-11-30T14:25:09Z,67.5,@argos-ci/api-client,0.37.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T15:32:40Z,2026-11-30T14:13:14Z,79.4,@remotion/lambda,4.0.548,OK,line,0,0,,jonny,False,False,30.0
+2026-11-30T16:02:37Z,2026-11-30T13:50:57Z,131.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130134745-0a2feb48560d8f31a9239fd32f51c30dcd6a31b3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:37Z,2026-11-30T14:16:26Z,106.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130141149-6b679f798fa45cf733eb0276564f41cdcd69e562,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:37Z,2026-11-30T14:31:11Z,91.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130142758-4de77ad04b26d1f2099a6e6c4d6d0e7eb786be4f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:37Z,2026-11-30T14:35:12Z,87.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130143055-f24f692cdf10a36221ca9d4e6b2fd94529f774da,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:37Z,2026-11-30T14:41:08Z,81.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130143723-2208dc72ea4898d9911704a107c79c18681fbb64,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:37Z,2026-11-30T14:48:40Z,74.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130144501-a8627a87b1957585be2dcffe50a3e71c67ace212,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:37Z,2026-11-30T14:49:40Z,73.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130144319-b5998371281f089fce2e683929a824801cafcc65,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:37Z,2026-11-30T14:56:58Z,65.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130145230-603914987b065797ca9586ddb44bae6647dcced7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:37Z,2026-11-30T15:22:53Z,39.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130151841-f0d312d4b65be0907ccd86ec91d2126070718153,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:37Z,2026-11-30T15:29:54Z,32.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130152340-fe71f1465922acbc405dbcbf2964c354064be5ff,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:39Z,2026-11-30T13:23:33Z,159.1,@strapi/logger,0.0.0-experimental.a18849a9f11bf2db902de6a9f799fa2efdc4e07e,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T16:02:39Z,2026-11-30T14:00:31Z,122.1,@strapi/logger,0.0.0-experimental.1951003fde72465abc43e0b0a5d4808de663fc15,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T16:02:39Z,2026-11-30T15:47:41Z,15.0,@strapi/logger,0.0.0-experimental.ccc6a7a9d8bc7e636d66b44fc4bb70ca2fa1a705,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T16:02:40Z,2026-11-30T13:23:33Z,159.1,@strapi/typescript-utils,0.0.0-experimental.a18849a9f11bf2db902de6a9f799fa2efdc4e07e,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T16:02:40Z,2026-11-30T14:00:53Z,121.8,@strapi/typescript-utils,0.0.0-experimental.1951003fde72465abc43e0b0a5d4808de663fc15,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T16:02:40Z,2026-11-30T15:47:42Z,15.0,@strapi/typescript-utils,0.0.0-experimental.ccc6a7a9d8bc7e636d66b44fc4bb70ca2fa1a705,OK,line,0,0,,bassel17,False,False,30.0
+2026-11-30T16:02:41Z,2026-11-30T15:17:53Z,44.8,@shopify/liquid-html-parser,2.12.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:41Z,2026-11-29T00:44:12Z,2358.5,@oh-my-pi/pi-coding-agent,19.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:41Z,2026-11-30T14:58:08Z,64.6,@oh-my-pi/pi-coding-agent,19.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:47Z,2026-11-30T13:57:27Z,125.3,@swagger-api/apidom-parser-adapter-json-schema-yaml-2020-12,1.16.0,OK,line,0,0,,swagger-api,False,True,30.0
+2026-11-30T16:02:47Z,2026-11-30T13:57:05Z,125.7,@swagger-api/apidom-parser-adapter-json-schema-json-2020-12,1.16.0,OK,line,0,0,,swagger-api,False,True,30.0
+2026-11-30T16:02:47Z,2026-11-30T13:56:05Z,126.7,@progress/kendo-theme-default,14.11.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:47Z,2026-11-30T15:56:34Z,6.2,@progress/kendo-theme-default,14.11.1-dev.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:48Z,2026-11-30T08:38:53Z,443.9,@limrun/api,0.80.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:48Z,2026-11-30T14:05:27Z,117.3,@limrun/api,0.80.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:48Z,2026-11-30T14:45:09Z,77.6,@limrun/api,0.81.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:49Z,2026-11-30T12:21:51Z,221.0,hostinger-api-mcp,6.5.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:49Z,2026-11-30T14:00:12Z,122.6,hostinger-api-mcp,6.6.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:49Z,2026-11-30T13:25:53Z,156.9,@callstack/repack-dev-server,5.4.5,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-11-30T16:02:49Z,2026-11-30T15:10:14Z,52.6,@callstack/repack-dev-server,5.4.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:50Z,2026-11-30T13:17:18Z,165.5,@prisma/orm-family-sql,8.0.1-dev.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:50Z,2026-11-30T14:04:15Z,118.6,@prisma/orm-family-sql,8.0.1-dev.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:51Z,2026-11-30T14:26:23Z,96.5,@argos-ci/cli,6.16.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:51Z,2026-11-30T14:13:33Z,109.3,@taquito/utils,25.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:52Z,2026-11-27T20:00:58Z,4081.9,@cornerstonejs/dicom-image-loader,5.22.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:52Z,2026-11-30T14:08:36Z,114.3,@cornerstonejs/dicom-image-loader,5.23.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:52Z,2026-11-30T15:08:34Z,54.3,@cornerstonejs/dicom-image-loader,5.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:53Z,2026-11-30T09:45:20Z,377.5,@redocly/openapi-core,2.85.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:53Z,2026-11-30T15:42:58Z,19.9,@redocly/openapi-core,2.86.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:54Z,2026-11-30T14:32:12Z,90.7,react-native-worklets,0.11.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:54Z,2026-11-30T15:47:32Z,15.4,react-native-worklets,0.12.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:55Z,2026-11-29T23:29:42Z,993.2,viem,0.0.0-pr-5695-e455617,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:55Z,2026-11-30T15:57:10Z,5.7,viem,0.0.0-pr-5697-eb4f329,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:56Z,2026-11-30T14:18:53Z,104.1,supabase,3.5.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:56Z,2026-11-30T14:32:30Z,90.4,supabase,4.0.0-next.63,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:56Z,2026-11-30T14:41:57Z,81.0,supabase,3.5.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:56Z,2026-11-30T14:49:29Z,73.5,supabase,4.0.0-next.64,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:56Z,2026-11-30T15:04:31Z,58.4,supabase,3.5.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:02:56Z,2026-11-30T15:12:10Z,50.8,supabase,4.0.0-next.65,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:03:00Z,2026-11-30T13:16:40Z,166.3,@trpc/server,11.35.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:03:00Z,2026-11-30T15:13:23Z,49.6,@trpc/server,11.35.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:03:01Z,2026-11-30T14:18:49Z,104.2,@supabase/cli-linux-x64,4.0.0-next.63,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:03:01Z,2026-11-30T14:37:17Z,85.7,@supabase/cli-linux-x64,3.5.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:03:01Z,2026-11-30T14:46:55Z,76.1,@supabase/cli-linux-x64,4.0.0-next.64,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:03:01Z,2026-11-30T14:55:34Z,67.4,@supabase/cli-linux-x64,3.5.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:03:01Z,2026-11-30T15:07:47Z,55.2,@supabase/cli-linux-x64,4.0.0-next.65,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:03:02Z,2026-11-30T13:16:43Z,166.3,@trpc/client,11.35.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:03:02Z,2026-11-30T15:12:06Z,50.9,@trpc/client,11.35.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:03:03Z,2026-11-30T09:49:25Z,373.6,@redocly/cli,2.85.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T16:03:03Z,2026-11-30T15:45:32Z,17.5,@redocly/cli,2.86.0,OK,line,0,0,,GitHub Actions,True,True,30.0
