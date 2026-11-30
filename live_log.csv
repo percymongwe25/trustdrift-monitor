@@ -2104,3 +2104,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T18:32:49Z,2026-11-30T17:47:01Z,45.8,hermes-compiler,260318099.0.9,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-11-30T18:32:50Z,2026-11-30T15:47:32Z,165.3,react-native-worklets,0.12.4,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-11-30T18:32:50Z,2026-11-30T18:27:33Z,5.3,react-native-worklets,0.13.2,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-11-30T19:02:39Z,2026-11-29T05:41:50Z,2240.8,turbo,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T19:02:39Z,2026-11-30T18:39:23Z,23.3,turbo,2.11.14-canary.5,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T19:02:43Z,2026-11-29T05:41:23Z,2241.3,@turbo/linux-64,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T19:02:43Z,2026-11-30T18:41:56Z,20.8,@turbo/linux-64,2.11.14-canary.5,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T19:02:43Z,2026-11-30T01:25:22Z,1057.3,livekit-client,2.26.0-rc.1,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T19:02:43Z,2026-11-30T18:52:35Z,10.1,livekit-client,2.26.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T19:02:45Z,2026-11-29T05:41:01Z,2241.7,@turbo/linux-arm64,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T19:02:45Z,2026-11-30T18:38:31Z,24.2,@turbo/linux-arm64,2.11.14-canary.5,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T19:02:45Z,2026-11-29T05:41:07Z,2241.6,eslint-plugin-turbo,2.11.14-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T19:02:45Z,2026-11-30T18:38:07Z,24.6,eslint-plugin-turbo,2.11.14-canary.5,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T19:02:46Z,2026-11-30T17:43:01Z,79.7,groq,6.26.0-next.96,OK,line,0,0,,sanity-svc.npm,False,True,29.8
+2026-11-30T19:02:46Z,2026-11-30T18:30:38Z,32.1,groq,6.26.0-next.100,OK,line,0,0,,sanity-svc.npm,False,True,29.8
+2026-11-30T19:02:46Z,2026-11-30T18:42:37Z,20.1,groq,7.0.0-next-major.20261130183808,OK,line,0,0,,sanity-svc.npm,False,True,29.8

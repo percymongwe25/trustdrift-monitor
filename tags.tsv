@@ -2598,8 +2598,8 @@
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
 @turbo/darwin-64	db98202a7a	2026-11-29T05:42:40Z
 @turbo/darwin-arm64	db98202a7a	2026-11-29T05:40:45Z
-@turbo/linux-64	db98202a7a	2026-11-29T05:41:23Z
-@turbo/linux-arm64	db98202a7a	2026-11-29T05:41:01Z
+@turbo/linux-64	e64928e61c	2026-11-30T18:41:56Z
+@turbo/linux-arm64	e64928e61c	2026-11-30T18:38:31Z
 @turbo/windows-64	db98202a7a	2026-11-29T05:41:07Z
 @turbo/windows-arm64	db98202a7a	2026-11-29T05:41:13Z
 @turf/shortest-path	6bb4fbead3	2026-11-27T08:52:51Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	c4497352de	2026-11-29T05:41:07Z
+eslint-plugin-turbo	ec6d9b763c	2026-11-30T18:38:07Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	d4f16ff3b0	2026-11-29T01:35:38Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	beee1f976d	2026-11-30T17:43:01Z
+groq	9a8ceb571e	2026-11-30T18:42:37Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -4986,7 +4986,7 @@ listhen	3708ae22d3	2026-11-27T18:37:23Z
 lite-emit	1e2a2dc6ff	2026-11-27T18:37:23Z
 litmus-cli	30fb0ea689	2026-11-27T18:37:23Z
 live-server	513805eb04	2026-11-27T18:37:23Z
-livekit-client	37adc50966	2026-11-30T01:25:22Z
+livekit-client	cf4641648f	2026-11-30T18:52:35Z
 livekit-server-sdk	5126bd1735	2026-11-29T01:35:38Z
 livereload	25d8b3d7b5	2026-11-29T01:35:38Z
 lmnr-cli	cb27e893c0	2026-11-27T18:37:23Z
@@ -6671,7 +6671,7 @@ ttest	1e2a2dc6ff	2026-11-28T01:43:37Z
 ttl	551f503d8e	2026-11-28T01:43:37Z
 tunnel	84ecd06228	2026-11-28T01:43:37Z
 tunnel-agent	cca4616641	2026-11-28T01:43:37Z
-turbo	ad5491ee81	2026-11-29T05:41:50Z
+turbo	23f2164c31	2026-11-30T18:39:23Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
 turbo-ignore	c4497352de	2026-11-29T05:40:53Z
