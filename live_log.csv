@@ -1685,3 +1685,55 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-11-30T12:33:04Z,2026-11-30T01:55:37Z,637.4,@clerk/react-router,3.7.12-canary.v20261130015017,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T12:33:04Z,2026-11-30T10:33:56Z,119.1,@clerk/react-router,3.7.12-canary.v20261130102937,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-11-30T12:33:04Z,2026-11-30T10:45:41Z,107.4,@clerk/react-router,3.7.12-canary.v20261130104106,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-11-30T13:02:37Z,2026-11-29T23:46:55Z,795.7,@next/env,16.5.0-canary.73,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:02:37Z,2026-11-30T12:29:08Z,33.5,@next/env,16.5.0-canary.74,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:02:37Z,2026-11-29T23:59:49Z,782.8,next,16.5.0-canary.73,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:02:37Z,2026-11-30T12:41:04Z,21.6,next,16.5.0-canary.74,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:01Z,2026-11-30T12:53:35Z,9.4,@scalar/json-magic,0.24.0,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:01Z,2026-11-30T11:00:28Z,122.5,supabase,4.0.0-next.60,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:01Z,2026-11-30T12:25:59Z,37.0,supabase,3.5.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:01Z,2026-11-30T12:30:09Z,32.9,supabase,4.0.0-next.61,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:04Z,2026-11-27T16:55:51Z,4087.2,@trpc/server,11.32.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:04Z,2026-11-30T12:36:39Z,26.4,@trpc/server,11.33.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:04Z,2026-11-30T12:56:17Z,6.8,@trpc/server,11.34.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:07Z,2026-11-30T10:56:41Z,126.4,@supabase/cli-linux-x64,4.0.0-next.60,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:07Z,2026-11-30T12:20:51Z,42.3,@supabase/cli-linux-x64,3.5.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:07Z,2026-11-30T12:25:39Z,37.5,@supabase/cli-linux-x64,4.0.0-next.61,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:07Z,2026-11-30T12:59:44Z,3.4,@supabase/cli-linux-x64,3.5.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:07Z,2026-11-30T12:36:14Z,26.9,@trpc/client,11.33.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:07Z,2026-11-30T12:57:22Z,5.8,@trpc/client,11.34.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:08Z,2026-11-30T07:27:32Z,335.6,@tanstack/vue-virtual,3.13.56,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:08Z,2026-11-30T12:19:16Z,43.9,@tanstack/vue-virtual,3.13.57,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:08Z,2026-11-29T23:47:05Z,796.0,@next/bundle-analyzer,16.5.0-canary.73,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:08Z,2026-11-30T12:29:50Z,33.3,@next/bundle-analyzer,16.5.0-canary.74,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:09Z,2026-11-30T12:54:14Z,8.9,@scalar/openapi-parser,0.29.30,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:09Z,2026-11-30T12:07:57Z,55.2,@tanstack/ai-event-client,1.2.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:10Z,2026-11-30T10:09:09Z,174.0,discord-api-types,0.38.61-next.38f2c2b6.1796033127,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:10Z,2026-11-30T11:44:30Z,78.7,discord-api-types,0.38.61-next.0d0f0f48.1796038845,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:10Z,2026-11-30T12:00:13Z,62.9,discord-api-types,0.38.61-next.b5cb176a.1796039837,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:10Z,2026-11-30T12:11:05Z,52.1,discord-api-types,0.38.61,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:10Z,2026-11-30T12:45:39Z,17.5,discord-api-types,0.38.62-next.5f36f97a.1796042605,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:10Z,2026-11-30T12:49:02Z,14.1,discord-api-types,0.38.62,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:11Z,2026-11-30T12:54:36Z,8.6,@scalar/client-side-rendering,0.4.26,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:12Z,2026-11-30T12:53:35Z,9.6,@scalar/json-schema-validator,0.1.27,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:12Z,2026-11-30T10:56:14Z,127.0,@supabase/cli-linux-x64-musl,4.0.0-next.60,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:12Z,2026-11-30T12:22:22Z,40.8,@supabase/cli-linux-x64-musl,3.5.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:12Z,2026-11-30T12:25:39Z,37.6,@supabase/cli-linux-x64-musl,4.0.0-next.61,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:12Z,2026-11-30T13:00:15Z,2.9,@supabase/cli-linux-x64-musl,3.5.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:13Z,2026-11-30T12:54:00Z,9.2,@scalar/use-toasts,0.10.12,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:14Z,2026-11-30T12:57:28Z,5.8,@scalar/oas-utils,0.20.30,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:15Z,2026-11-30T12:56:36Z,6.7,@scalar/api-client,3.30.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:20Z,2026-11-30T12:55:49Z,7.5,@scalar/blocks,0.11.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:20Z,2026-11-30T12:55:06Z,8.2,@scalar/hono-api-reference,0.12.27,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:21Z,2026-11-30T12:56:33Z,6.8,oxlint-plugin-eslint,1.96.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:21Z,2026-11-29T16:29:59Z,1233.4,@mastra/pg,1.39.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:21Z,2026-11-30T12:58:42Z,4.7,@mastra/pg,0.0.0-connect-event-types-20261130125423,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:22Z,2026-11-30T09:01:08Z,242.2,hyperframes,0.10.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:22Z,2026-11-30T11:35:28Z,87.9,hyperframes,0.10.2,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:23Z,2026-11-30T12:55:03Z,8.3,@scalar/openapi-to-markdown,1.7.15,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:23Z,2026-11-27T18:01:42Z,4021.7,@pulumi/docker-build,0.1.0-alpha.1795801240,OK,line,0,0,,pulumi-bot,False,False,29.8
+2026-11-30T13:03:23Z,2026-11-30T12:26:29Z,36.9,@pulumi/docker-build,0.1.0-alpha.1796040042,OK,line,0,0,,pulumi-bot,False,False,29.8
+2026-11-30T13:03:23Z,2026-11-30T12:43:20Z,20.1,@pulumi/docker-build,0.1.0-alpha.1796040983,OK,line,0,0,,pulumi-bot,False,False,29.8
+2026-11-30T13:03:23Z,2026-11-30T12:52:05Z,11.3,@pulumi/docker-build,0.1.0-alpha.1796041750,OK,line,0,0,,pulumi-bot,False,False,29.8
+2026-11-30T13:03:24Z,2026-11-30T12:55:40Z,7.7,@scalar/api-reference-react,0.9.99,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-11-30T13:03:24Z,2026-11-30T12:57:01Z,6.4,@scalar/asyncapi-to-markdown,0.2.17,OK,line,0,0,,GitHub Actions,True,True,29.8
