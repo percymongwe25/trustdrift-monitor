@@ -487,7 +487,7 @@
 @callstack/reassure-logger	ddbe2ff426	2026-11-27T05:00:24Z
 @callstack/repack-dev-server	dd4c6e969d	2026-11-30T15:10:14Z
 @canton-network/core-token-standard	5871d57452	2026-11-27T05:00:24Z
-@canton-network/core-token-standard-service	92b7116675	2026-11-27T05:00:24Z
+@canton-network/core-token-standard-service	8a8b8077f9	2026-11-30T17:28:29Z
 @canton-network/core-token-standard-v2	7498adc58a	2026-11-27T05:00:24Z
 @capacitor-community/file-opener	fee997cb3a	2026-11-27T05:00:24Z
 @capgo/cli	3eba51f2eb	2026-11-27T15:24:38Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	48e48b8e00	2026-11-30T13:50:55Z
-@clerk/react-router	53092bf694	2026-11-30T14:03:39Z
+@clerk/react-router	d8b89fa73c	2026-11-30T16:42:32Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -2126,7 +2126,7 @@
 @serverless/cli	d01af4cf9a	2026-11-27T08:52:51Z
 @serverless/dashboard-plugin	f44e615ab3	2026-11-27T08:52:51Z
 @serverless/event-mocks	62c215752a	2026-11-27T08:52:51Z
-@serverless/typescript	9007ce29ce	2026-11-27T08:52:51Z
+@serverless/typescript	b726c892f7	2026-11-30T17:21:19Z
 @servie/events	ada7a57f4e	2026-11-27T08:52:51Z
 @serwist/build	d3ff3bef9c	2026-11-27T08:52:51Z
 @serwist/webpack-plugin	d3ff3bef9c	2026-11-27T08:52:51Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	8793619524	2026-11-30T15:07:47Z
+@supabase/cli-linux-x64	afaf166e68	2026-11-30T16:28:04Z
 @supabase/cli-linux-x64-musl	afaf166e68	2026-11-30T16:27:24Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
@@ -5103,7 +5103,7 @@ markdown-to-text	045f1e29ca	2026-11-27T18:37:23Z
 markdown-to-txt	8ba95b50ef	2026-11-27T18:37:23Z
 markdown-toc	845d7d0f5a	2026-11-27T18:37:23Z
 markdownlint	c9eb88a447	2026-11-27T18:37:23Z
-marked	764f93fc77	2026-11-27T18:37:23Z
+marked	1e8976e68a	2026-11-30T17:06:49Z
 marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	a9c77beed2	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	2917030dfe	2026-11-30T12:41:04Z
+next	9987726a5e	2026-11-30T16:52:29Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -5914,7 +5914,7 @@ react-native-reanimated	ace34e36a5	2026-11-28T01:43:37Z
 react-native-screens	f3869f0bd6	2026-11-28T01:43:37Z
 react-native-shake	0469fc1c9d	2026-11-29T01:35:38Z
 react-native-streamdown	b3a51962bf	2026-11-28T01:43:37Z
-react-native-svg	8c3d9fc284	2026-11-29T01:35:38Z
+react-native-svg	cb597632f2	2026-11-30T17:17:57Z
 react-native-ui-datepicker	e5d30422d1	2026-11-28T01:43:37Z
 react-native-url-polyfill	67f8d112d8	2026-11-29T01:35:38Z
 react-native-uuid	ada7a57f4e	2026-11-28T01:43:37Z
@@ -5934,7 +5934,7 @@ react-promise-suspense	fc7a33aa7b	2026-11-28T01:43:37Z
 react-property	3de527eb58	2026-11-29T01:35:38Z
 react-qr-code	4492737c0e	2026-11-28T01:43:37Z
 react-quill	541df6cc89	2026-11-28T01:43:37Z
-react-reconciler	0d9728828b	2026-11-28T01:43:37Z
+react-reconciler	3a2585c054	2026-11-30T16:21:32Z
 react-redux	11b7ab5c6e	2026-11-28T01:43:37Z
 react-refresh	244d0abfc5	2026-11-30T16:22:58Z
 react-refresh-typescript	45af723e65	2026-11-29T01:35:38Z
@@ -5967,7 +5967,7 @@ react-spinners	144d86101b	2026-11-28T01:43:37Z
 react-stately	fb17d0a2c0	2026-11-28T01:43:37Z
 react-string-replace	5a18edcc81	2026-11-28T01:43:37Z
 react-swipeable	663717e2af	2026-11-28T01:43:37Z
-react-test-renderer	35b6551102	2026-11-28T01:43:37Z
+react-test-renderer	06417f7c43	2026-11-30T16:21:43Z
 react-textarea-autosize	73654f1849	2026-11-29T01:35:38Z
 react-time-ago	162ef188fb	2026-11-29T01:35:38Z
 react-to-print	4b3291d985	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	6a791f3abe	2026-11-30T15:12:10Z
+supabase	a910d4773b	2026-11-30T16:38:27Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
