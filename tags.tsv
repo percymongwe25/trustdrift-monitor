@@ -193,8 +193,8 @@
 @appium/logger	1429bdefab	2026-11-27T05:00:24Z
 @appium/tsconfig	79d32c915a	2026-11-29T01:35:38Z
 @apple/app-store-server-library	2cf98bf3cc	2026-11-27T05:00:24Z
-@applitools/image	506b58cccb	2026-11-27T05:00:24Z
-@applitools/logger	4ed5617e74	2026-11-29T01:35:38Z
+@applitools/image	52feb3c58c	2026-12-01T11:36:02Z
+@applitools/logger	4797723dd8	2026-12-01T11:36:44Z
 @aptos-labs/aptos-cli	246b46aea8	2026-11-29T01:35:38Z
 @aptos-labs/aptos-client	90147a7ff5	2026-11-29T01:35:38Z
 @archildata/api-types	26f74c92fa	2026-12-01T01:43:48Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	c768fa6d87	2026-11-27T05:00:24Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	cac5c397b7	2026-12-01T11:25:46Z
+@graphql-mesh/string-interpolation	61c9a52445	2026-12-01T12:35:06Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1178,7 +1178,7 @@
 @img/colour	4339f966b9	2026-11-29T01:35:38Z
 @indoorequal/vue-maplibre-gl	2118dc9761	2026-11-27T05:00:24Z
 @infisical/cli	70f0e179fd	2026-11-27T05:00:24Z
-@influxdata/influxdb-client	3c1c2694e7	2026-12-01T11:31:26Z
+@influxdata/influxdb-client	4c8d420643	2026-12-01T11:44:24Z
 @inlang/plugin-message-format	2812f59326	2026-11-27T05:00:24Z
 @inquirer/core	171ce1cf47	2026-11-27T05:00:24Z
 @instantdb/react	f104e15603	2026-11-29T01:35:38Z
