@@ -3951,3 +3951,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T21:54:38Z,2026-12-01T21:19:17Z,35.3,@clerk/react,6.19.8-canary.v20261201211338,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-01T21:54:38Z,2026-12-01T21:32:54Z,21.7,@clerk/react,6.19.8-canary.v20261201212809,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-01T21:54:38Z,2026-12-01T21:43:51Z,10.8,@clerk/react,6.19.8-canary.v20261201213901,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-01T22:32:44Z,2026-12-01T21:52:33Z,40.2,tailwind-merge,3.7.2-dev.1761138b8205bbba06ba6446ce56ffb74f97e528,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T22:32:44Z,2026-12-01T22:07:36Z,25.1,tailwind-merge,3.7.2-dev.dba929afc0fa95b250ed879c38002d8056b9988b,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T22:32:44Z,2026-12-01T22:22:51Z,9.9,tailwind-merge,3.7.2-dev.d315aa80dd235f501f66febeb004e0c4d8b6d142,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T22:32:44Z,2026-12-01T22:28:06Z,4.6,tailwind-merge,3.7.2-dev.f7147e8a5561eac869021169f807742518ea0d27,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T22:32:44Z,2026-12-01T22:30:09Z,2.6,tailwind-merge,3.7.3-dev.3831d9bf8b11ce1bfce8feb85596319f865c4922,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T22:32:44Z,2026-11-29T15:39:35Z,3293.2,angular-eslint,22.8.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T22:32:44Z,2026-12-01T22:00:14Z,32.5,angular-eslint,22.8.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T22:32:45Z,2026-12-01T20:18:03Z,134.7,@nx/webpack,24.1.0-canary.20261201-b10f762,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T22:32:45Z,2026-12-01T22:27:40Z,5.1,@nx/webpack,24.2.0-beta.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T22:32:46Z,2026-12-01T22:07:52Z,24.9,@angular/language-service,22.3.2,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-01T22:32:46Z,2026-12-01T22:12:51Z,19.9,@angular/language-service,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-01T22:32:47Z,2026-12-01T22:08:24Z,24.4,@angular/localize,22.3.2,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-01T22:32:47Z,2026-12-01T22:12:53Z,19.9,@angular/localize,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-01T22:32:47Z,2026-12-01T21:17:25Z,75.4,@sanity/runtime-cli,17.24.0-next.g5324be6,OK,line,0,0,,sanity-svc.npm,False,False,30.1
+2026-12-01T22:32:47Z,2026-12-01T22:18:00Z,14.8,@sanity/runtime-cli,17.24.0-next.g9b7c8d2,OK,line,0,0,,sanity-svc.npm,False,False,30.1
+2026-12-01T22:32:49Z,2026-12-01T20:18:31Z,134.3,@nx/angular,24.1.0-canary.20261201-b10f762,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T22:32:49Z,2026-12-01T22:28:38Z,4.2,@nx/angular,24.2.0-beta.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T22:32:51Z,2026-12-01T22:07:55Z,24.9,@angular/service-worker,22.3.2,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-01T22:32:51Z,2026-12-01T22:13:16Z,19.6,@angular/service-worker,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-01T22:32:51Z,2026-12-01T22:08:40Z,24.2,@angular/platform-server,22.3.2,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-01T22:32:51Z,2026-12-01T22:13:59Z,18.9,@angular/platform-server,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.1
