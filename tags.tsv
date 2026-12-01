@@ -6,7 +6,7 @@
 @11ty/eleventy-dev-server	c8283bc936	2026-11-27T05:00:24Z
 @11ty/gray-matter	ada7a57f4e	2026-11-27T05:00:24Z
 @a2a-js/sdk	310b662883	2026-11-29T01:35:38Z
-@a2ui/markdown-it	cb34599f50	2026-11-27T05:00:24Z
+@a2ui/markdown-it	9ffbc82a6d	2026-12-01T22:19:22Z
 @accio-ai/cli	83d2c17981	2026-11-27T05:00:24Z
 @accounter/server	45c708bfcc	2026-11-28T07:07:57Z
 @acemir/cssom	d2d5f293eb	2026-11-27T05:00:24Z
@@ -126,7 +126,7 @@
 @angular/compiler	440d8dfccc	2026-11-27T05:00:24Z
 @angular/compiler-cli	440d8dfccc	2026-11-29T01:35:38Z
 @angular/core	440d8dfccc	2026-11-27T05:00:24Z
-@angular/elements	bb693bb16c	2026-11-29T01:35:38Z
+@angular/elements	1d8fc6d26e	2026-12-01T22:12:59Z
 @angular/fire	6f7f7d710c	2026-12-01T00:29:54Z
 @angular/forms	440d8dfccc	2026-11-27T05:00:24Z
 @angular/google-maps	4930c911d3	2026-11-27T05:00:24Z
@@ -847,7 +847,7 @@
 @durable-streams/client	58fc342d15	2026-11-27T05:00:24Z
 @durable-streams/server	c0c10bca57	2026-11-27T05:00:24Z
 @dynamic-labs-wallet/forward-mpc-client	3de527eb58	2026-11-27T05:00:24Z
-@dynamic-labs/sdk-api-core	ecfaf700ca	2026-12-01T20:51:35Z
+@dynamic-labs/sdk-api-core	ef8baceb1d	2026-12-01T22:33:51Z
 @e18e/eslint-plugin	a0606cdb43	2026-11-29T01:35:38Z
 @e2b/cli	4d06537dbb	2026-11-28T09:41:03Z
 @earendil-works/pi-client	f24908651f	2026-11-29T01:35:38Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	c4c15e0b1d	2026-11-28T07:13:35Z
 @milkdown/plugin-trailing	c4c15e0b1d	2026-11-28T07:14:00Z
 @milkdown/plugin-upload	c4c15e0b1d	2026-11-28T07:13:44Z
-@mintlify/cli	6c6b637ceb	2026-12-01T19:33:11Z
+@mintlify/cli	2b30a4d5bd	2026-12-01T22:58:00Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	d8a97a9698	2026-12-01T19:38:35Z
+@openai/codex-responses-api-proxy	a19162d13e	2026-12-01T22:12:55Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1715,7 +1715,7 @@
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
 @payloadcms/plugin-redirects	463d56ed38	2026-12-01T07:30:58Z
 @payloadcms/plugin-search	463d56ed38	2026-12-01T07:31:02Z
-@payloadcms/plugin-seo	463d56ed38	2026-12-01T07:31:15Z
+@payloadcms/plugin-seo	071c5c75d3	2026-12-01T22:37:18Z
 @peculiar/json-schema	ada7a57f4e	2026-11-27T05:00:24Z
 @percy/cli	723e9d7bc0	2026-12-01T14:07:05Z
 @percy/cli-app	723e9d7bc0	2026-12-01T14:06:00Z
@@ -5220,7 +5220,7 @@ minimizer-webpack-plugin	f1f1d76b6c	2026-11-27T18:37:23Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
-mint	d86718fb36	2026-12-01T19:29:41Z
+mint	4d7d1a8083	2026-12-01T22:55:29Z
 mitt	22db5c53a8	2026-11-29T01:35:38Z
 mjml-image	def6b8fd12	2026-11-29T01:35:38Z
 mjml-migrate	bc6f1edb98	2026-11-27T18:37:23Z
@@ -5424,7 +5424,7 @@ number-to-words	6386c43a5a	2026-11-28T01:43:37Z
 numbro	bdd38d5aac	2026-11-28T01:43:37Z
 numeral	836a706cf4	2026-11-28T01:43:37Z
 nunjitsu	3e0ecdd3a7	2026-11-28T01:43:37Z
-nuxt-og-image	a88fc0f0d2	2026-11-30T03:44:32Z
+nuxt-og-image	4d4b379bb8	2026-12-01T22:46:28Z
 nwsapi	8ec9c1b9ca	2026-11-28T01:43:37Z
 oauth2-mock-server	bed77069b3	2026-11-28T01:43:37Z
 oauth2-server	0f71a79f0d	2026-11-28T01:43:37Z
@@ -6531,7 +6531,7 @@ table	1b183998c5	2026-11-29T01:35:38Z
 tagged-comment-parser	25639a8cb1	2026-11-29T01:35:38Z
 tailwind-api-utils	8a9376301d	2026-11-28T01:43:37Z
 tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
-tailwind-merge	851521af84	2026-12-01T22:30:09Z
+tailwind-merge	4b63a4ed48	2026-12-01T22:37:40Z
 tailwindcss	53dc09db20	2026-11-29T01:35:38Z
 takumi-js	6ad2fdc0d4	2026-11-28T01:43:37Z
 takumi-pdf	45a50a8c12	2026-11-28T01:43:37Z
