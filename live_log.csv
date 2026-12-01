@@ -2518,3 +2518,43 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T00:32:57Z,2026-11-30T21:59:40Z,153.3,@clerk/react,6.19.8-canary.v20261130215354,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T00:32:57Z,2026-12-01T00:16:53Z,16.1,@clerk/react,6.19.8-canary.v20261201001253,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T00:32:57Z,2026-12-01T00:29:07Z,3.8,@clerk/react,6.19.8-canary.v20261201002303,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:53:05Z,2026-12-01T00:24:51Z,28.2,ssh2-sftp-client,13.0.1,OK,overall,0,0,,theophilusx,False,False,30.0
+2026-12-01T00:53:06Z,2026-11-30T17:34:07Z,439.0,@openclaw/brave-plugin,2026.12.1-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:53:06Z,2026-12-01T00:15:51Z,37.3,@openclaw/brave-plugin,2026.11.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:53:07Z,2026-12-01T00:48:30Z,4.6,@apollo/server,5.5.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:53:12Z,2026-11-30T23:13:09Z,100.1,groq,7.0.0-next-major.20261130231108,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T00:53:12Z,2026-11-30T23:35:22Z,77.8,groq,7.0.0-next-major.20261130233340,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T00:53:12Z,2026-12-01T00:05:55Z,47.3,groq,7.0.0-next-major.20261201000418,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T00:53:12Z,2026-12-01T00:47:29Z,5.7,groq,7.0.0-next-major.20261201004544,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T00:53:13Z,2026-12-01T00:04:35Z,48.6,@discordjs/formatters,1.0.0-dev.1796083369-4f18e1534,OK,line,0,0,,crawl,False,True,30.0
+2026-12-01T00:53:14Z,2026-11-30T22:45:49Z,127.4,mastra,1.41.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:53:14Z,2026-11-30T23:51:01Z,62.2,mastra,1.41.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:53:33Z,2026-11-30T01:15:24Z,1418.2,@ckeditor/ckeditor5-image,0.0.0-nightly-20261130.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T00:53:33Z,2026-12-01T00:13:48Z,39.8,@ckeditor/ckeditor5-image,49.2.0-alpha.6,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T00:53:38Z,2026-11-30T01:14:29Z,1419.1,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261130.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T00:53:38Z,2026-12-01T00:13:00Z,40.6,@ckeditor/ckeditor5-remove-format,49.2.0-alpha.6,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T00:53:39Z,2026-11-30T01:14:21Z,1419.3,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261130.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T00:53:39Z,2026-12-01T00:13:16Z,40.4,@ckeditor/ckeditor5-markdown-gfm,49.2.0-alpha.6,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T00:53:43Z,2026-11-30T01:15:08Z,1418.6,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261130.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T00:53:43Z,2026-12-01T00:14:06Z,39.6,@ckeditor/ckeditor5-easy-image,49.2.0-alpha.6,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T00:53:45Z,2026-11-30T23:20:43Z,93.0,@neon/config,1.14.10,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T00:53:45Z,2026-12-01T00:46:12Z,7.5,@neon/config,1.14.11,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T00:53:45Z,2026-11-30T23:26:43Z,87.0,@mintlify/cli,4.1.110,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T00:53:45Z,2026-12-01T00:18:37Z,35.1,@mintlify/cli,4.1.111,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T00:53:53Z,2026-11-30T23:27:13Z,86.7,mint,4.3.110,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T00:53:53Z,2026-12-01T00:18:38Z,35.3,mint,4.3.111,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T00:53:54Z,2026-11-30T08:30:06Z,983.8,react-native-audio-api,1.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:53:54Z,2026-12-01T00:22:57Z,31.0,react-native-audio-api,1.1.0-nightly-c5cf7d7-20261201,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:53:55Z,2026-11-30T16:33:05Z,500.8,@strapi/logger,0.0.0-experimental.8b2a02f3a155b55c95db2f537b88535941f3ce9c,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-01T00:53:55Z,2026-12-01T00:45:18Z,8.6,@strapi/logger,0.0.0-next.cde86ea8b690429a74e996fdad7df967c090816d,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-01T00:53:56Z,2026-11-30T16:31:05Z,502.8,@strapi/typescript-utils,0.0.0-experimental.8b2a02f3a155b55c95db2f537b88535941f3ce9c,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-01T00:53:56Z,2026-12-01T00:42:24Z,11.5,@strapi/typescript-utils,0.0.0-next.cde86ea8b690429a74e996fdad7df967c090816d,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-01T00:53:57Z,2026-12-01T00:22:35Z,31.4,@prisma/orm-family-sql,8.0.1-dev.27,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:53:57Z,2026-12-01T00:50:01Z,3.9,@prisma/orm-family-sql,8.0.1-dev.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:53:58Z,2026-12-01T00:28:36Z,25.4,@clerk/react-router,3.7.13-canary.v20261201002303,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:53:58Z,2026-12-01T00:39:23Z,14.6,@clerk/react-router,3.7.13-canary.v20261201003512,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:54:00Z,2026-12-01T00:42:49Z,11.2,eta,4.6.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:54:00Z,2026-11-30T00:31:34Z,1462.4,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261130002937,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:54:00Z,2026-12-01T00:38:59Z,15.0,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261201003656,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:54:01Z,2026-12-01T00:29:07Z,24.9,@clerk/react,6.19.8-canary.v20261201002303,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T00:54:01Z,2026-12-01T00:39:22Z,14.7,@clerk/react,6.19.8-canary.v20261201003512,OK,line,0,0,,GitHub Actions,True,True,30.0
