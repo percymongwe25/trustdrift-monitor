@@ -197,7 +197,7 @@
 @applitools/logger	4ed5617e74	2026-11-29T01:35:38Z
 @aptos-labs/aptos-cli	246b46aea8	2026-11-29T01:35:38Z
 @aptos-labs/aptos-client	90147a7ff5	2026-11-29T01:35:38Z
-@archildata/api-types	625ad706ed	2026-11-30T17:59:10Z
+@archildata/api-types	26f74c92fa	2026-12-01T01:43:48Z
 @architect/asap	16a8296241	2026-11-27T05:00:24Z
 @architect/parser	e07d1cde91	2026-11-27T05:00:24Z
 @arcjet/cache	1fc030947c	2026-11-27T05:00:24Z
@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	d9a4ec5388	2026-12-01T01:16:51Z
-@ckeditor/ckeditor5-format-painter	d2114df519	2026-12-01T00:15:50Z
+@ckeditor/ckeditor5-format-painter	d9a4ec5388	2026-12-01T01:15:28Z
 @ckeditor/ckeditor5-image	d9a4ec5388	2026-12-01T01:13:45Z
 @ckeditor/ckeditor5-markdown-gfm	d9a4ec5388	2026-12-01T01:13:32Z
 @ckeditor/ckeditor5-remove-format	d9a4ec5388	2026-12-01T01:14:19Z
@@ -531,8 +531,8 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	accd956854	2026-12-01T00:39:22Z
-@clerk/react-router	0f075713f0	2026-12-01T00:39:23Z
+@clerk/react	3300004568	2026-12-01T01:19:44Z
+@clerk/react-router	e97f189fdb	2026-12-01T01:17:13Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	3be19eb6e7	2026-11-29T01:35:38Z
 @prisma/management-api-sdk	e07689a742	2026-11-29T17:35:01Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	5e643fd8ff	2026-12-01T00:50:01Z
+@prisma/orm-family-sql	2a0fdb5ece	2026-12-01T01:31:22Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -4473,9 +4473,9 @@ good-listener	f3e45a7060	2026-11-27T18:37:23Z
 google-ads-api	f527057831	2026-11-27T18:37:23Z
 google-artifactregistry-auth	e5c8f2d5da	2026-11-27T18:37:23Z
 google-auth-library	ae6bd2d879	2026-11-29T01:35:38Z
-google-closure-compiler	f1efbaaa38	2026-11-27T18:37:23Z
-google-closure-compiler-java	f1efbaaa38	2026-11-27T18:37:23Z
-google-closure-compiler-linux	f1efbaaa38	2026-11-27T18:37:23Z
+google-closure-compiler	9fef81d380	2026-12-01T01:41:11Z
+google-closure-compiler-java	9fef81d380	2026-12-01T01:43:21Z
+google-closure-compiler-linux	9fef81d380	2026-12-01T01:39:31Z
 google-gax	a8db3a40d3	2026-11-27T18:37:23Z
 google-libphonenumber	bf05dae31c	2026-11-27T18:37:23Z
 google-logging-utils	5fbc23121e	2026-11-27T18:37:23Z
@@ -6904,7 +6904,7 @@ vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	41307ae76a	2026-11-29T01:35:38Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	11e9fa36c5	2026-11-30T01:30:40Z
-vue-component-type-helpers	11e9fa36c5	2026-11-30T01:30:43Z
+vue-component-type-helpers	2f65f4cfaa	2026-12-01T01:41:51Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z
