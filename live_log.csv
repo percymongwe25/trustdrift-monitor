@@ -2927,3 +2927,120 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T09:32:54Z,2026-12-01T09:28:52Z,4.0,@storybook/angular,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T10:02:39Z,2026-11-30T19:29:48Z,872.8,storybook,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T10:02:39Z,2026-12-01T09:33:31Z,29.1,storybook,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T10:32:42Z,2026-12-01T08:46:52Z,105.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201084236-38b0e118f6b304ae719d97d6472f217c6624721e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T09:04:43Z,88.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201090002-330193d9c7d90c3fa287652ae6e854cceb5d02c1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T09:05:10Z,87.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201090034-f4feb43f2b4d751f347a1744146ea2130749c6c1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T09:05:33Z,87.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201090126-bc07285a634932781e3528e393f90a9ebfa5a40c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T09:09:25Z,83.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201090042-6c4f560984a3e94d52f5a3328801ecd3c903fd27,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T09:14:42Z,78.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201090937-80830720b0d1fa1ad63de6077285fbe02e5f531e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T09:15:21Z,77.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201090528-5ff06dc34fe666f7c7263b2aab113e8b8a65d156,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T09:21:35Z,71.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201091808-921fdab4434feb5239fa43f11c4eba8d6dae629a,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T09:23:37Z,69.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201091732-1e1e79ef5a0a71e9079e5ca97fb4bddbfb22f78e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T09:24:26Z,68.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201091945-9ecf0e07438f10149e13b8fda49a57ac55cc05a1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T10:26:07Z,6.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201102206-1f12ace58ef84872459b16ff12c2bcc2c98d360d,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T10:28:34Z,4.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201102447-57fdfc44314dcdf4d22772ada8910cf8a4332840,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:42Z,2026-12-01T10:31:02Z,1.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201102639-26c0dbe10f4417d3ef681719157c2f4dfa101d37,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:44Z,2026-12-01T00:45:18Z,587.4,@strapi/logger,0.0.0-next.cde86ea8b690429a74e996fdad7df967c090816d,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-01T10:32:44Z,2026-12-01T09:22:18Z,70.4,@strapi/logger,0.0.0-experimental.c2698ab49d6e31daab3a3f2286ca34e71fa032b3,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-01T10:32:44Z,2026-12-01T10:05:48Z,26.9,@strapi/logger,0.0.0-experimental.0cc3c29f665651df209c141dc0b86217076fa24a,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-01T10:32:45Z,2026-12-01T00:42:24Z,590.3,@strapi/typescript-utils,0.0.0-next.cde86ea8b690429a74e996fdad7df967c090816d,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-01T10:32:45Z,2026-12-01T09:19:46Z,73.0,@strapi/typescript-utils,0.0.0-experimental.c2698ab49d6e31daab3a3f2286ca34e71fa032b3,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-01T10:32:45Z,2026-12-01T10:04:47Z,28.0,@strapi/typescript-utils,0.0.0-experimental.0cc3c29f665651df209c141dc0b86217076fa24a,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-01T10:32:45Z,2026-11-30T19:22:33Z,910.2,@storybook/tanstack-react,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:45Z,2026-12-01T09:32:04Z,60.7,@storybook/tanstack-react,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:46Z,2026-11-30T19:22:36Z,910.2,@storybook/angular-vite,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:46Z,2026-12-01T09:26:54Z,65.9,@storybook/angular-vite,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:46Z,2026-12-01T07:57:04Z,155.7,@prisma/orm-family-sql,8.0.1-dev.35,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:46Z,2026-12-01T09:23:32Z,69.2,@prisma/orm-family-sql,8.0.1-dev.36,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:47Z,2026-11-30T14:26:23Z,1206.4,@argos-ci/cli,6.16.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:47Z,2026-12-01T10:16:07Z,16.7,@argos-ci/cli,6.16.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:47Z,2026-12-01T07:55:28Z,157.3,@materializeinc/sql-pretty,26.54.0-dev.0.25698,OK,line,0,0,,def-,False,False,30.1
+2026-12-01T10:32:47Z,2026-12-01T08:54:15Z,98.5,@materializeinc/sql-pretty,26.54.0-dev.0.25699,OK,line,0,0,,def-,False,False,30.1
+2026-12-01T10:32:47Z,2026-12-01T08:55:08Z,97.7,@materializeinc/sql-pretty,26.54.0-dev.0.25700,OK,line,0,0,,def-,False,False,30.1
+2026-12-01T10:32:47Z,2026-12-01T08:57:53Z,94.9,@materializeinc/sql-pretty,26.54.0-dev.0.25701,OK,line,0,0,,def-,False,False,30.1
+2026-12-01T10:32:47Z,2026-12-01T10:07:11Z,25.6,@materializeinc/sql-pretty,26.54.0-dev.0.25702,OK,line,0,0,,def-,False,False,30.1
+2026-12-01T10:32:48Z,2026-11-30T19:21:48Z,911.0,@storybook/addon-a11y,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:48Z,2026-12-01T09:26:32Z,66.3,@storybook/addon-a11y,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:52Z,2026-11-30T23:42:29Z,650.4,react-native-worklets,0.15.0-nightly-20261130-1ca1270a3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:52Z,2026-12-01T10:18:04Z,14.8,react-native-worklets,0.14.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:53Z,2026-11-30T19:22:46Z,910.1,eslint-plugin-storybook,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:53Z,2026-12-01T09:27:28Z,65.4,eslint-plugin-storybook,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:54Z,2026-12-01T10:15:17Z,17.6,vue-eslint-parser,10.5.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:55Z,2026-12-01T03:17:08Z,435.8,supabase,4.0.0-next.68,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:55Z,2026-12-01T10:00:21Z,32.6,supabase,3.5.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:55Z,2026-12-01T10:08:43Z,24.2,supabase,4.0.0-next.69,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:57Z,2026-12-01T03:04:48Z,448.2,@supabase/cli-linux-x64,4.0.0-next.68,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:57Z,2026-12-01T09:57:49Z,35.1,@supabase/cli-linux-x64,3.5.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:57Z,2026-12-01T10:01:46Z,31.2,@supabase/cli-linux-x64,4.0.0-next.69,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:58Z,2026-11-30T19:21:48Z,911.2,@storybook/builder-webpack5,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:32:58Z,2026-12-01T09:28:00Z,65.0,@storybook/builder-webpack5,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-11-30T19:24:48Z,908.2,vite-plugin-storybook-nextjs,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:30:29Z,62.5,vite-plugin-storybook-nextjs,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:20:22Z,72.7,oxlint-plugin-react-doctor,0.9.23-dev.b55ed61,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:21:29Z,71.5,oxlint-plugin-react-doctor,0.9.23-dev.9413f2d,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:24:56Z,68.1,oxlint-plugin-react-doctor,0.9.23-dev.fc7bdef,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:25:26Z,67.6,oxlint-plugin-react-doctor,0.9.23-dev.b45886c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:31:30Z,61.5,oxlint-plugin-react-doctor,0.9.23-dev.7309d70,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:33:52Z,59.2,oxlint-plugin-react-doctor,0.9.23-dev.d2368eb,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:35:42Z,57.3,oxlint-plugin-react-doctor,0.9.23-dev.1cdd786,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:36:54Z,56.1,oxlint-plugin-react-doctor,0.9.23-dev.931427e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:38:11Z,54.8,oxlint-plugin-react-doctor,0.9.23-dev.92a67db,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:41:34Z,51.5,oxlint-plugin-react-doctor,0.9.23-dev.da97966,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:42:22Z,50.7,oxlint-plugin-react-doctor,0.9.23-dev.4d87215,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:44:59Z,48.0,oxlint-plugin-react-doctor,0.9.23-dev.23bad1e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:46:18Z,46.7,oxlint-plugin-react-doctor,0.9.23-dev.591be59,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:51:26Z,41.6,oxlint-plugin-react-doctor,0.9.23-dev.4628244,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:52:32Z,40.5,oxlint-plugin-react-doctor,0.9.23-dev.d558ba8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:54:40Z,38.4,oxlint-plugin-react-doctor,0.9.23-dev.ed93f67,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:57:02Z,36.0,oxlint-plugin-react-doctor,0.9.23-dev.8661add,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T09:58:43Z,34.3,oxlint-plugin-react-doctor,0.9.23-dev.990b1ba,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T10:02:28Z,30.6,oxlint-plugin-react-doctor,0.9.23-dev.a9f8f5e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T10:05:26Z,27.6,oxlint-plugin-react-doctor,0.9.23-dev.2f08bec,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T10:09:57Z,23.1,oxlint-plugin-react-doctor,0.9.23-dev.eeff4d4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T10:15:49Z,17.2,oxlint-plugin-react-doctor,0.9.23-dev.97e8627,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T10:17:16Z,15.8,oxlint-plugin-react-doctor,0.9.23-dev.9603f65,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T10:19:10Z,13.9,oxlint-plugin-react-doctor,0.9.23-dev.c8141a6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:01Z,2026-12-01T10:21:49Z,11.2,oxlint-plugin-react-doctor,0.9.23-dev.4cfdb9c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:04Z,2026-11-30T19:22:32Z,910.5,@storybook/preset-react-webpack,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:04Z,2026-12-01T09:30:33Z,62.5,@storybook/preset-react-webpack,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:06Z,2026-11-30T19:03:37Z,929.5,@solana/subscribable,8.7.0-canary-20261130185617,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:06Z,2026-12-01T09:55:59Z,37.1,@solana/subscribable,8.7.0-canary-20261201094853,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:06Z,2026-12-01T09:58:02Z,35.1,@solana/subscribable,8.7.0-canary-20261201095256,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:06Z,2026-12-01T10:01:18Z,31.8,@solana/subscribable,8.7.0-canary-20261201095352,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:07Z,2026-11-30T19:04:32Z,928.6,@solana/rpc-transport-http,8.7.0-canary-20261130185617,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:07Z,2026-12-01T09:58:44Z,34.4,@solana/rpc-transport-http,8.7.0-canary-20261201094853,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:07Z,2026-12-01T10:01:28Z,31.6,@solana/rpc-transport-http,8.7.0-canary-20261201095256,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:07Z,2026-12-01T10:02:25Z,30.7,@solana/rpc-transport-http,8.7.0-canary-20261201095352,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:22:33Z,70.6,react-doctor,0.9.23-dev.b55ed61,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:23:39Z,69.5,react-doctor,0.9.23-dev.9413f2d,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:25:34Z,67.6,react-doctor,0.9.23-dev.b45886c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:29:36Z,63.5,react-doctor,0.9.23-dev.fc7bdef,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:32:51Z,60.3,react-doctor,0.9.23-dev.1cdd786,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:34:41Z,58.5,react-doctor,0.9.23-dev.7309d70,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:37:06Z,56.0,react-doctor,0.9.23-dev.931427e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:39:19Z,53.8,react-doctor,0.9.23-dev.92a67db,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:40:00Z,53.1,react-doctor,0.9.23-dev.4d87215,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:42:06Z,51.0,react-doctor,0.9.23-dev.d2368eb,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:42:18Z,50.8,react-doctor,0.9.23-dev.da97966,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:44:40Z,48.5,react-doctor,0.9.23-dev.23bad1e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:47:02Z,46.1,react-doctor,0.9.23-dev.591be59,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:50:39Z,42.5,react-doctor,0.9.23-dev.d558ba8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:53:10Z,40.0,react-doctor,0.9.23-dev.4628244,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:56:39Z,36.5,react-doctor,0.9.23-dev.8661add,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:57:52Z,35.3,react-doctor,0.9.23-dev.ed93f67,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T09:59:23Z,33.7,react-doctor,0.9.23-dev.990b1ba,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T10:02:38Z,30.5,react-doctor,0.9.23-dev.a9f8f5e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T10:08:39Z,24.5,react-doctor,0.9.23-dev.2f08bec,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T10:10:07Z,23.0,react-doctor,0.9.23-dev.eeff4d4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T10:15:04Z,18.1,react-doctor,0.9.23-dev.97e8627,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T10:17:29Z,15.6,react-doctor,0.9.23-dev.9603f65,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T10:20:21Z,12.8,react-doctor,0.9.23-dev.c8141a6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T10:24:31Z,8.6,react-doctor,0.9.23-dev.4cfdb9c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:08Z,2026-12-01T10:31:16Z,1.9,react-doctor,0.9.23-dev.1ddd822,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:12Z,2026-12-01T07:20:27Z,192.8,groq,6.26.0-next.116,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-01T10:33:12Z,2026-12-01T09:35:39Z,57.6,groq,6.26.0-next.120,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-01T10:33:13Z,2026-11-30T03:01:01Z,1892.2,@rsbuild/core,2.3.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:13Z,2026-12-01T09:31:52Z,61.3,@rsbuild/core,2.3.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:14Z,2026-12-01T03:04:47Z,448.5,@supabase/cli-linux-x64-musl,4.0.0-next.68,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:14Z,2026-12-01T09:56:21Z,36.9,@supabase/cli-linux-x64-musl,3.5.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T10:33:14Z,2026-12-01T10:01:49Z,31.4,@supabase/cli-linux-x64-musl,4.0.0-next.69,OK,line,0,0,,GitHub Actions,True,True,30.1
