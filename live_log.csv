@@ -2575,3 +2575,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T01:32:48Z,2026-12-01T01:28:14Z,4.6,@mintlify/cli,4.1.112,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-01T01:32:54Z,2026-12-01T00:18:38Z,74.3,mint,4.3.111,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-01T01:32:54Z,2026-12-01T01:26:24Z,6.5,mint,4.3.112,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T02:02:43Z,2026-12-01T01:04:26Z,58.3,@syncfusion/ej2-calendars,35.2.15,OK,line,3,0,publisher_new,essentialjs2,False,False,30.1
+2026-12-01T02:02:43Z,2026-11-30T22:52:57Z,189.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261130224853-44cd7c2c021575abdd423a09dbc6e004ba2fcdcb,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T02:02:43Z,2026-12-01T01:12:19Z,50.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201010900-70c82d42cf7227795170bc0931844b1581e93427,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T02:02:43Z,2026-12-01T01:45:28Z,17.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201014050-a3cdec7eaa9d35b7de612b909cac1010b54a73af,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T02:02:43Z,2026-12-01T01:46:41Z,16.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201014111-eb1c2830575e9988d28117a5e136ac09f8825634,OK,line,0,0,,GitHub Actions,True,True,30.1

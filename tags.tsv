@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	c768fa6d87	2026-11-27T05:00:24Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	3f9fe0b07b	2026-11-30T22:52:57Z
+@graphql-mesh/string-interpolation	0a1a9788c1	2026-12-01T01:46:41Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -2419,7 +2419,7 @@
 @swc/core-win32-ia32-msvc	e224d7e7a4	2026-11-27T08:52:51Z
 @swc/core-win32-x64-msvc	e224d7e7a4	2026-11-27T08:52:51Z
 @symfony/webpack-encore	b1b9f7da5d	2026-11-27T08:52:51Z
-@syncfusion/ej2-calendars	981c71be20	2026-11-27T08:52:51Z
+@syncfusion/ej2-calendars	e53f09a89d	2026-12-01T01:04:26Z
 @syncfusion/ej2-file-utils	9e88a4997f	2026-11-27T08:52:51Z
 @syncfusion/ej2-markdown-converter	9e88a4997f	2026-11-27T08:52:51Z
 @szmarczak/http-timer	9a34bce565	2026-11-27T08:52:51Z
