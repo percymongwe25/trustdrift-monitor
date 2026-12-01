@@ -3339,3 +3339,82 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T14:54:14Z,2026-12-01T14:47:22Z,6.9,@materializeinc/sql-pretty,26.54.0-dev.0.25705,OK,line,0,0,,def-,False,False,30.0
 2026-12-01T14:54:15Z,2026-11-30T19:12:39Z,1181.6,@progress/kendo-angular-grid,27.0.0-develop.13,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-01T14:54:15Z,2026-12-01T14:46:26Z,7.8,@progress/kendo-angular-grid,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T15:23:59Z,2026-12-01T14:08:14Z,75.7,tailwind-merge,3.7.2-dev.fdbd121d5cff11ba32c9be3032561808d2e597bd,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:23:59Z,2026-12-01T15:06:37Z,17.4,tailwind-merge,3.7.2-dev.ec89282d89e180d002c8c1e2161605e93a0183a4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:23:59Z,2026-12-01T15:07:14Z,16.8,tailwind-merge,3.7.2-dev.97fc68f55f6204f4081d420006bce04c975def78,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:00Z,2026-12-01T14:15:09Z,68.9,@storybook/react,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:00Z,2026-12-01T15:17:06Z,6.9,@storybook/react,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:15Z,2026-12-01T14:11:58Z,72.3,@storybook/builder-vite,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:15Z,2026-12-01T15:18:34Z,5.7,@storybook/builder-vite,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:25Z,2026-12-01T14:16:14Z,68.2,@storybook/react-vite,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:25Z,2026-12-01T15:16:22Z,8.0,@storybook/react-vite,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:26Z,2026-12-01T14:11:35Z,72.9,@storybook/addon-a11y,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:26Z,2026-12-01T15:15:25Z,9.0,@storybook/addon-a11y,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:30Z,2026-12-01T15:00:24Z,24.1,@algolia/client-common,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:31Z,2026-12-01T14:57:11Z,27.3,@algolia/client-search,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:32Z,2026-12-01T14:55:35Z,29.0,@algolia/requester-node-http,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:33Z,2026-12-01T14:55:35Z,29.0,@algolia/requester-browser-xhr,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:33Z,2026-12-01T14:56:34Z,28.0,@algolia/client-analytics,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:34Z,2026-12-01T14:57:09Z,27.4,@algolia/client-personalization,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:35Z,2026-12-01T14:57:13Z,27.4,@algolia/recommend,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:35Z,2026-12-01T14:55:41Z,28.9,@algolia/client-abtesting,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:36Z,2026-12-01T14:56:27Z,28.1,@algolia/requester-fetch,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:37Z,2026-12-01T14:56:09Z,28.5,@algolia/ingestion,1.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:38Z,2026-12-01T14:56:36Z,28.0,@algolia/client-query-suggestions,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:39Z,2026-12-01T14:56:41Z,28.0,@algolia/monitoring,1.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:40Z,2026-12-01T14:58:35Z,26.1,@algolia/client-insights,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:41Z,2026-12-01T14:55:39Z,29.0,@algolia/abtesting,1.31.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:41Z,2026-12-01T14:12:32Z,72.1,@storybook/builder-webpack5,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:41Z,2026-12-01T15:15:48Z,8.9,@storybook/builder-webpack5,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:44Z,2026-12-01T14:13:02Z,71.7,vite-plugin-storybook-nextjs,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:44Z,2026-12-01T15:17:01Z,7.7,vite-plugin-storybook-nextjs,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:45Z,2026-12-01T14:15:02Z,69.7,@storybook/preset-react-webpack,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:45Z,2026-12-01T15:17:01Z,7.7,@storybook/preset-react-webpack,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:47Z,2026-12-01T14:52:26Z,32.3,slate-react,0.147.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:50Z,2026-11-28T23:04:45Z,3860.1,@fallow-cli/linux-x64-gnu,3.51.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:50Z,2026-12-01T15:08:41Z,16.1,@fallow-cli/linux-x64-gnu,3.52.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:50Z,2026-12-01T14:55:36Z,29.2,@algolia/logger-console,5.65.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:51Z,2026-11-30T22:40:19Z,1004.5,@mastra/pg,1.39.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:51Z,2026-12-01T15:02:14Z,22.6,@mastra/pg,0.0.0-native-evented-20261201145635,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:52Z,2026-12-01T14:00:35Z,84.3,@trigger.dev/build,0.0.0-prerelease-20261201135625,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-01T15:24:52Z,2026-12-01T15:09:43Z,15.1,@trigger.dev/build,4.9.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:53Z,2026-12-01T14:13:01Z,71.9,@storybook/vue3,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:53Z,2026-12-01T15:19:32Z,5.3,@storybook/vue3,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:56Z,2026-12-01T15:09:04Z,15.9,@fallow-cli/linux-x64-musl,3.52.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:56Z,2026-12-01T14:12:02Z,72.9,@storybook/cli,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:24:56Z,2026-12-01T15:18:40Z,6.3,@storybook/cli,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:04Z,2026-12-01T05:30:01Z,595.0,mastra,1.41.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:04Z,2026-12-01T15:10:04Z,15.0,mastra,0.0.0-native-evented-20261201145635,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:22Z,2026-12-01T13:59:41Z,85.7,@trigger.dev/schema-to-json,0.0.0-prerelease-20261201135625,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-01T15:25:22Z,2026-12-01T15:09:45Z,15.6,@trigger.dev/schema-to-json,4.9.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:23Z,2026-12-01T14:13:23Z,72.0,@storybook/angular,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:23Z,2026-12-01T15:16:31Z,8.9,@storybook/angular,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:27Z,2026-12-01T04:13:11Z,672.3,@copilotkit/a2ui-renderer,1.88.1-canary.openbot-thread-after,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:27Z,2026-12-01T15:02:06Z,23.4,@copilotkit/a2ui-renderer,1.91.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:29Z,2026-12-01T14:52:27Z,33.0,apify-client,3.0.0-beta.124,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:29Z,2026-12-01T15:11:29Z,14.0,apify-client,3.0.0-beta.125,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:33Z,2026-11-30T22:39:49Z,1005.7,@mastra/libsql,1.33.0-alpha.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:33Z,2026-12-01T15:03:31Z,22.0,@mastra/libsql,0.0.0-native-evented-20261201145635,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:33Z,2026-12-01T05:25:06Z,600.5,@mastra/client-js,1.63.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:33Z,2026-12-01T15:01:45Z,23.8,@mastra/client-js,0.0.0-native-evented-20261201145635,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:36Z,2026-12-01T14:41:47Z,43.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201143741-0c6fcb083e9b71643841b60d1f896fd098343abf,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:36Z,2026-12-01T15:03:20Z,22.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201145745-b9685026335f796f1210fbf17ba4fb481aaf07a7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:36Z,2026-12-01T15:16:37Z,9.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201151159-d8d751b43445161027f7414a4e7d744ee4050b0a,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:37Z,2026-12-01T10:05:48Z,319.8,@strapi/logger,0.0.0-experimental.0cc3c29f665651df209c141dc0b86217076fa24a,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-01T15:25:37Z,2026-12-01T15:21:04Z,4.5,@strapi/logger,0.0.0-experimental.1677faee8a888398519c2e721228bb596101efc9,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-01T15:25:38Z,2026-12-01T10:04:47Z,320.8,@strapi/typescript-utils,0.0.0-experimental.0cc3c29f665651df209c141dc0b86217076fa24a,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-01T15:25:38Z,2026-12-01T15:22:09Z,3.5,@strapi/typescript-utils,0.0.0-experimental.1677faee8a888398519c2e721228bb596101efc9,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-01T15:25:39Z,2026-12-01T14:14:28Z,71.2,@storybook/tanstack-react,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:39Z,2026-12-01T15:16:36Z,9.0,@storybook/tanstack-react,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:40Z,2026-12-01T14:12:26Z,73.2,@storybook/angular-vite,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:40Z,2026-12-01T15:16:32Z,9.1,@storybook/angular-vite,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:40Z,2026-12-01T11:12:10Z,253.5,hostinger-api-mcp,6.8.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:40Z,2026-12-01T15:00:16Z,25.4,hostinger-api-mcp,6.8.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:41Z,2026-12-01T14:55:41Z,30.0,@vonage/auth,1.19.2,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-01T15:25:42Z,2026-12-01T01:17:13Z,848.5,@clerk/react-router,3.7.13-canary.v20261201011246,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:42Z,2026-12-01T15:20:44Z,5.0,@clerk/react-router,3.7.13-canary.v20261201151632,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T15:25:43Z,2026-11-30T19:23:53Z,1201.8,@progress/kendo-angular-intl,27.0.0-develop.13,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-01T15:25:43Z,2026-12-01T14:58:40Z,27.1,@progress/kendo-angular-intl,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-01T15:25:46Z,2026-12-01T14:47:22Z,38.4,@materializeinc/sql-pretty,26.54.0-dev.0.25705,OK,line,0,0,,def-,False,False,30.1
+2026-12-01T15:25:46Z,2026-12-01T15:00:47Z,25.0,@materializeinc/sql-pretty,26.54.0-dev.0.25706,OK,line,0,0,,def-,False,False,30.1
+2026-12-01T15:25:46Z,2026-12-01T15:18:53Z,6.9,@materializeinc/sql-pretty,26.54.0-dev.0.25707,OK,line,0,0,,def-,False,False,30.1
