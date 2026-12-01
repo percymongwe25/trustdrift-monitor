@@ -3747,3 +3747,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T19:03:05Z,2026-11-30T14:58:08Z,1685.0,@oh-my-pi/pi-coding-agent,19.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T19:03:05Z,2026-12-01T18:53:25Z,9.7,@oh-my-pi/pi-coding-agent,19.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T19:03:11Z,2026-12-01T18:07:07Z,56.1,@privy-io/expo,0.81.0-snapshot-20261201175549,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T19:32:38Z,2026-12-01T18:34:37Z,58.0,tailwind-merge,3.7.2-dev.85af478a33a91e9273f452003488d23281765e22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T19:32:38Z,2026-12-01T19:15:32Z,17.1,tailwind-merge,3.7.2-dev.9ddd74c85c22d2e23c2fb33df7bd43206c3a14f9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T19:32:38Z,2026-12-01T19:18:12Z,14.4,tailwind-merge,3.7.2-dev.2de807314bab03bee6a86df8a1749c3189248d4a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T19:32:38Z,2026-12-01T19:27:56Z,4.7,tailwind-merge,3.7.2-dev.1a087841b2de9921e615a7368c01f824cc34f75e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T19:32:39Z,2026-12-01T17:38:33Z,114.1,@backstage/test-utils,1.8.1-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-01T19:32:42Z,2026-12-01T18:56:04Z,36.6,@salesforce/plugin-api,2.0.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T19:32:42Z,2026-12-01T19:28:06Z,4.6,graphile-build,5.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T19:32:43Z,2026-12-01T18:42:35Z,50.1,mockserver-client,9.4.1,OK,line,0,0,,jamesdbloom,False,False,30.0
+2026-12-01T19:32:43Z,2026-12-01T18:25:11Z,67.5,@langchain/langgraph-api,1.8.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T19:32:44Z,2026-12-01T19:28:03Z,4.7,graphile-utils,5.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T19:32:44Z,2026-12-01T19:28:56Z,3.8,graphile-build-pg,5.2.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T19:32:44Z,2026-12-01T15:50:04Z,222.7,@clerk/react-router,3.7.13-canary.v20261201154613,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T19:32:44Z,2026-12-01T19:25:33Z,7.2,@clerk/react-router,3.7.13-canary.v20261201192120,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T19:32:45Z,2026-12-01T17:14:33Z,138.2,@materializeinc/sql-pretty,26.54.0-dev.0.25719,OK,line,0,0,,def-,False,False,30.0
+2026-12-01T19:32:45Z,2026-12-01T18:33:09Z,59.6,@materializeinc/sql-pretty,26.54.0-dev.0.25720,OK,line,0,0,,def-,False,False,30.0
+2026-12-01T19:32:45Z,2026-12-01T18:59:14Z,33.5,@materializeinc/sql-pretty,26.54.0-dev.0.25721,OK,line,0,0,,def-,False,False,30.0
+2026-12-01T19:32:45Z,2026-12-01T19:02:30Z,30.3,@materializeinc/sql-pretty,26.54.0-dev.0.25722,OK,line,0,0,,def-,False,False,30.0
+2026-12-01T19:32:46Z,2026-11-29T04:09:29Z,3803.3,@hughescr/stryker-bun-runner,1.8.2,OK,line,0,0,,hughescr,False,False,30.0
+2026-12-01T19:32:46Z,2026-12-01T18:18:40Z,74.1,@hughescr/stryker-bun-runner,1.8.3,OK,line,0,0,,hughescr,False,False,30.0
