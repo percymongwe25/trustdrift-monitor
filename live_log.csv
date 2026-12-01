@@ -3277,3 +3277,65 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T14:33:11Z,2026-12-01T13:17:26Z,75.8,@excalidraw/math,0.18.0-ea74995,OK,line,0,0,,dwelle,False,False,30.0
 2026-12-01T14:33:11Z,2026-12-01T11:04:32Z,208.7,@materializeinc/sql-pretty,26.54.0-dev.0.25703,OK,line,0,0,,def-,False,False,30.0
 2026-12-01T14:33:11Z,2026-12-01T13:36:46Z,56.4,@materializeinc/sql-pretty,26.54.0-dev.0.25704,OK,line,0,0,,def-,False,False,30.0
+2026-12-01T14:53:25Z,2026-11-30T19:11:07Z,1182.3,@progress/kendo-angular-dialog,27.0.0-develop.13,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:53:25Z,2026-12-01T14:45:29Z,7.9,@progress/kendo-angular-dialog,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:53:27Z,2026-11-30T19:11:55Z,1181.5,@progress/kendo-angular-icons,27.0.0-develop.13,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:53:27Z,2026-12-01T14:46:07Z,7.3,@progress/kendo-angular-icons,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:53:28Z,2026-12-01T09:26:32Z,326.9,@storybook/addon-a11y,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:28Z,2026-12-01T14:11:35Z,41.9,@storybook/addon-a11y,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:32Z,2026-12-01T13:08:15Z,105.3,@vitejs/plugin-vue,6.1.0,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-01T14:53:33Z,2026-12-01T09:27:28Z,326.1,eslint-plugin-storybook,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:33Z,2026-12-01T14:12:51Z,40.7,eslint-plugin-storybook,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:34Z,2026-11-30T08:11:39Z,1841.9,eslint-plugin-jsdoc,65.6.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:34Z,2026-12-01T13:33:29Z,80.1,eslint-plugin-jsdoc,65.6.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:36Z,2026-12-01T09:28:00Z,325.6,@storybook/builder-webpack5,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:36Z,2026-12-01T14:12:32Z,41.1,@storybook/builder-webpack5,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:40Z,2026-12-01T09:30:29Z,323.2,vite-plugin-storybook-nextjs,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:40Z,2026-12-01T14:13:02Z,40.6,vite-plugin-storybook-nextjs,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:40Z,2026-12-01T13:54:29Z,59.2,juice,12.2.7,OK,line,0,0,,cossssmin,False,False,30.0
+2026-12-01T14:53:41Z,2026-12-01T09:30:33Z,323.1,@storybook/preset-react-webpack,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:41Z,2026-12-01T14:15:02Z,38.7,@storybook/preset-react-webpack,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:43Z,2026-12-01T06:42:39Z,491.1,slate-react,0.147.7-20261201063822,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:43Z,2026-12-01T14:30:09Z,23.6,slate-react,0.147.7-20261201142751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:43Z,2026-12-01T14:46:56Z,6.8,slate-react,0.147.7-20261201144510,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:43Z,2026-12-01T14:50:04Z,3.6,slate-react,0.147.7-20261201144548,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:43Z,2026-12-01T14:52:26Z,1.3,slate-react,0.147.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:45Z,2026-12-01T12:15:19Z,158.4,groq,7.0.0-next-major.20261201121320,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T14:53:45Z,2026-12-01T14:11:50Z,41.9,groq,7.0.0-next-major.20261201140611,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T14:53:45Z,2026-12-01T14:40:39Z,13.1,groq,6.26.0-next.134,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T14:53:46Z,2026-11-30T13:02:25Z,1551.4,@scalar/api-reference,1.86.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:46Z,2026-12-01T13:40:23Z,73.4,@scalar/api-reference,1.86.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:54Z,2026-11-30T12:57:28Z,1556.4,@scalar/oas-utils,0.20.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:54Z,2026-12-01T13:34:34Z,79.3,@scalar/oas-utils,0.20.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:54Z,2026-11-30T12:56:36Z,1557.3,@scalar/api-client,3.30.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:54Z,2026-12-01T13:34:03Z,79.9,@scalar/api-client,3.30.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:57Z,2026-11-30T07:17:21Z,1896.6,@iconify-json/lucide,1.2.162,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-01T14:53:57Z,2026-12-01T14:04:29Z,49.5,@iconify-json/lucide,1.2.163,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-01T14:53:58Z,2026-12-01T09:30:07Z,323.8,@storybook/vue3,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:58Z,2026-12-01T14:13:01Z,40.9,@storybook/vue3,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:59Z,2026-12-01T09:28:03Z,325.9,@storybook/cli,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:53:59Z,2026-12-01T14:12:02Z,42.0,@storybook/cli,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:54:04Z,2026-11-30T21:11:16Z,1062.8,@analogjs/vite-plugin-angular,3.0.2-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:54:04Z,2026-12-01T14:38:04Z,16.0,@analogjs/vite-plugin-angular,3.0.2-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:54:05Z,2026-12-01T09:28:52Z,325.2,@storybook/angular,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:54:05Z,2026-12-01T14:13:23Z,40.7,@storybook/angular,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:54:08Z,2026-11-30T21:10:54Z,1063.2,@analogjs/vitest-angular,3.0.2-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:54:08Z,2026-12-01T14:40:13Z,13.9,@analogjs/vitest-angular,3.0.2-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:54:09Z,2026-12-01T14:04:47Z,49.4,apify-client,3.0.0-beta.123,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:54:09Z,2026-12-01T14:52:27Z,1.7,apify-client,3.0.0-beta.124,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:54:10Z,2026-11-30T19:11:50Z,1182.3,@progress/kendo-angular-schematics,27.0.0-develop.13,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:54:10Z,2026-12-01T14:49:36Z,4.6,@progress/kendo-angular-schematics,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:54:11Z,2026-12-01T14:31:09Z,23.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201142728-be5a0515b00950947fdeba17da1530d100704ccb,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:54:11Z,2026-12-01T14:41:47Z,12.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201143741-0c6fcb083e9b71643841b60d1f896fd098343abf,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T14:54:11Z,2026-11-30T19:10:52Z,1183.3,@progress/kendo-angular-common,27.0.0-develop.13,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:54:11Z,2026-12-01T14:45:14Z,9.0,@progress/kendo-angular-common,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:54:12Z,2026-11-30T19:13:29Z,1180.7,@progress/kendo-angular-buttons,27.0.0-develop.13,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:54:12Z,2026-12-01T14:45:42Z,8.5,@progress/kendo-angular-buttons,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:54:13Z,2026-11-30T19:11:22Z,1182.9,@progress/kendo-angular-l10n,27.0.0-develop.13,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:54:13Z,2026-12-01T14:45:16Z,9.0,@progress/kendo-angular-l10n,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:54:14Z,2026-11-30T19:10:36Z,1183.6,@progress/kendo-angular-popup,27.0.0-develop.13,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:54:14Z,2026-12-01T14:45:20Z,8.9,@progress/kendo-angular-popup,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:54:14Z,2026-12-01T13:36:46Z,77.5,@materializeinc/sql-pretty,26.54.0-dev.0.25704,OK,line,0,0,,def-,False,False,30.0
+2026-12-01T14:54:14Z,2026-12-01T14:47:22Z,6.9,@materializeinc/sql-pretty,26.54.0-dev.0.25705,OK,line,0,0,,def-,False,False,30.0
+2026-12-01T14:54:15Z,2026-11-30T19:12:39Z,1181.6,@progress/kendo-angular-grid,27.0.0-develop.13,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T14:54:15Z,2026-12-01T14:46:26Z,7.8,@progress/kendo-angular-grid,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.0
