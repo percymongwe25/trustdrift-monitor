@@ -531,8 +531,8 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	02d1bafc5d	2026-12-01T19:43:35Z
-@clerk/react-router	7862345332	2026-12-01T19:40:43Z
+@clerk/react	37377f8564	2026-12-01T21:19:17Z
+@clerk/react-router	9be2071d2c	2026-12-01T21:17:55Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -681,7 +681,7 @@
 @cubejs-backend/api-gateway	ba1994e54c	2026-11-27T17:12:53Z
 @cubejs-backend/server	ba1994e54c	2026-11-27T17:13:12Z
 @cubejs-client/core	6753c2196a	2026-12-01T13:30:28Z
-@cucumber/gherkin	e43c2b01cf	2026-11-27T05:00:24Z
+@cucumber/gherkin	f01bcc0348	2026-12-01T21:04:20Z
 @currents/mcp	c3651a1299	2026-11-27T05:00:24Z
 @cush/relative	b642f7bd9c	2026-11-27T05:00:24Z
 @customerio/jist	acb6110978	2026-11-29T01:35:38Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	c768fa6d87	2026-11-27T05:00:24Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	49f77535ea	2026-12-01T19:04:40Z
+@graphql-mesh/string-interpolation	241a9fe3c4	2026-12-01T20:22:53Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	2f4b75119d	2026-12-01T20:20:47Z
+@materializeinc/sql-pretty	1d2cbc87c6	2026-12-01T21:25:43Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	c65e42c1ce	2026-11-27T05:00:24Z
@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	97aad8da45	2026-11-27T05:00:24Z
 @nevware21/ts-async	a2bef8a4c4	2026-11-27T05:00:24Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	7d1ec1eece	2026-12-01T17:28:09Z
+@next/bundle-analyzer	19889c5c62	2026-12-01T21:18:26Z
 @next/env	7d1ec1eece	2026-12-01T17:28:49Z
 @next/eslint-plugin-next	7d1ec1eece	2026-12-01T17:28:04Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -1796,7 +1796,7 @@
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
 @prismicio/client	64252a1c08	2026-12-01T17:18:48Z
 @privy-io/api-types	5aa2d924fa	2026-11-27T08:52:51Z
-@privy-io/expo	8f606f132b	2026-12-01T18:07:07Z
+@privy-io/expo	dd80eceb03	2026-12-01T21:17:32Z
 @privy-io/js-sdk-core	2a51d7e7af	2026-12-01T18:06:06Z
 @privy-io/react-auth	8197dea846	2026-12-01T18:09:13Z
 @probot/octokit-plugin-config	90147a7ff5	2026-11-27T08:52:51Z
@@ -5354,7 +5354,7 @@ ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
 nitro	e89412a0b4	2026-11-28T01:43:37Z
-nitro-nightly	87c47e7976	2026-12-01T20:00:53Z
+nitro-nightly	29259ec9a2	2026-12-01T20:27:17Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
 nock	f321708ea8	2026-11-28T14:16:18Z
@@ -6347,7 +6347,7 @@ split-string	8795968f77	2026-11-28T01:43:37Z
 split2	c366a58e90	2026-11-28T01:43:37Z
 sponge-case	5a169d1af2	2026-11-28T01:43:37Z
 sql-escape-string	f24908651f	2026-11-28T01:43:37Z
-sql-escaper	3708ae22d3	2026-11-30T14:25:52Z
+sql-escaper	0428218755	2026-12-01T21:14:39Z
 sql-formatter	2653cf310f	2026-11-28T01:43:37Z
 sql-highlight	8c4688229c	2026-11-28T01:43:37Z
 sql-parse	0ff471f5e2	2026-11-28T01:43:37Z
