@@ -203,7 +203,7 @@
 @arcjet/cache	1fc030947c	2026-11-27T05:00:24Z
 @arco-design/color	c2f7a112b8	2026-11-27T05:00:24Z
 @arethetypeswrong/cli	03761e15d2	2026-11-27T05:00:24Z
-@argos-ci/api-client	8e5d549a0e	2026-11-30T14:25:09Z
+@argos-ci/api-client	088914a8c3	2026-12-01T10:14:05Z
 @argos-ci/cli	c6c83fbb89	2026-12-01T10:16:07Z
 @ariakit/react-components	d580e0fd77	2026-11-27T05:00:24Z
 @ariakit/react-store	5fcb6ceace	2026-11-27T05:00:24Z
@@ -2009,7 +2009,7 @@
 @rsbuild/core	899e31e4b4	2026-12-01T09:31:52Z
 @rsbuild/plugin-babel	ec7d28a0ca	2026-11-27T08:52:51Z
 @rsbuild/plugin-react	d69268675b	2026-11-27T08:52:51Z
-@rsbuild/plugin-sass	1820e429e9	2026-11-27T08:52:51Z
+@rsbuild/plugin-sass	f565c4cc4d	2026-12-01T10:36:44Z
 @rsbuild/plugin-svgr	d1daa8bc8e	2026-11-27T08:52:51Z
 @rsbuild/plugin-vue	d5e815a27a	2026-11-27T08:52:51Z
 @rsdoctor/rspack-plugin	5a268624a9	2026-11-27T08:52:51Z
@@ -5733,7 +5733,7 @@ proxy	90147a7ff5	2026-11-28T01:43:37Z
 proxy-addr	9ea910fb13	2026-11-29T01:35:38Z
 proxy-agent	b3e983dd01	2026-11-28T01:43:37Z
 proxy-agent-negotiate	f24908651f	2026-11-28T01:43:37Z
-proxy-chain	281b18034c	2026-11-28T01:43:37Z
+proxy-chain	0aa56bb4f3	2026-12-01T10:38:21Z
 proxy-compare	246b46aea8	2026-11-28T01:43:37Z
 proxy-from-env	1acd5deb30	2026-11-28T01:43:37Z
 proxy-memoize	246b46aea8	2026-11-28T01:43:37Z
