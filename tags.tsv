@@ -1529,7 +1529,7 @@
 @nestjs/cli	4a9eb61208	2026-11-27T05:00:24Z
 @nestjs/sequelize	b9b8262df5	2026-11-27T05:00:24Z
 @netlify/api	e57ea25236	2026-11-27T05:00:24Z
-@netlify/build	d00c4a99b5	2026-11-29T01:35:38Z
+@netlify/build	83db5c51fb	2026-12-01T12:04:54Z
 @netlify/build-info	1f03823b79	2026-11-29T01:35:38Z
 @netlify/cache	1bcaca31ad	2026-11-27T05:00:24Z
 @netlify/cache-utils	addb48217b	2026-11-27T05:00:24Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	33632531db	2026-11-30T14:11:47Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	c8ab3b7f8d	2026-12-01T10:54:32Z
+@renovatebot/base-image	7dd24ac035	2026-12-01T11:41:02Z
 @renovatebot/osv-offline-db	4d9c869a95	2026-11-27T08:52:51Z
 @reown/appkit	ee58625eaf	2026-11-27T08:52:51Z
 @reown/appkit-common	ee58625eaf	2026-11-27T08:52:51Z

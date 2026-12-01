@@ -3112,3 +3112,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T12:02:59Z,2026-12-01T11:20:02Z,43.0,@supabase/server,1.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T12:03:00Z,2026-11-29T08:19:42Z,3103.3,@cloudflare/build-output-utils,1.0.0-rc.6,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T12:03:00Z,2026-12-01T11:54:49Z,8.2,@cloudflare/build-output-utils,1.0.0-rc.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T12:23:22Z,2026-12-01T12:04:54Z,18.5,@netlify/build,37.9.0,OK,line,0,0,,GitHub Actions,True,True,20.7
+2026-12-01T12:23:30Z,2026-12-01T10:54:32Z,89.0,@renovatebot/base-image,14.3.0,OK,line,0,0,,GitHub Actions,True,True,20.7
+2026-12-01T12:23:30Z,2026-12-01T11:41:02Z,42.5,@renovatebot/base-image,14.4.0,OK,line,0,0,,GitHub Actions,True,True,20.7
