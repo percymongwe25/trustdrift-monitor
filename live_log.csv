@@ -2925,3 +2925,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T09:32:50Z,2026-12-01T09:28:03Z,4.8,@storybook/cli,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T09:32:54Z,2026-11-30T19:21:43Z,851.2,@storybook/angular,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T09:32:54Z,2026-12-01T09:28:52Z,4.0,@storybook/angular,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T10:02:39Z,2026-11-30T19:29:48Z,872.8,storybook,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T10:02:39Z,2026-12-01T09:33:31Z,29.1,storybook,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
