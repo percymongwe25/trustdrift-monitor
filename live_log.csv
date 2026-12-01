@@ -2660,3 +2660,79 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T04:02:48Z,2026-12-01T03:04:59Z,57.8,@aws-sdk/client-lambda,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-01T04:02:50Z,2026-11-30T07:02:10Z,1260.7,@aws-sdk/client-dynamodb,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-01T04:02:50Z,2026-12-01T03:03:34Z,59.3,@aws-sdk/client-dynamodb,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:36Z,2026-11-30T21:39:43Z,412.9,@react-native/normalize-colors,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:36Z,2026-12-01T04:05:10Z,27.4,@react-native/normalize-colors,0.90.0-nightly-20261201-13d48c3d8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:37Z,2026-11-30T21:41:54Z,410.7,@react-native/codegen,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:37Z,2026-12-01T04:05:31Z,27.1,@react-native/codegen,0.90.0-nightly-20261201-13d48c3d8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:37Z,2026-11-30T21:40:29Z,412.1,@react-native/js-polyfills,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:37Z,2026-12-01T04:05:45Z,26.9,@react-native/js-polyfills,0.90.0-nightly-20261201-13d48c3d8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:38Z,2026-11-30T21:40:09Z,412.5,@react-native/babel-plugin-codegen,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:38Z,2026-12-01T04:04:44Z,27.9,@react-native/babel-plugin-codegen,0.90.0-nightly-20261201-13d48c3d8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:38Z,2026-11-30T21:40:37Z,412.0,@react-native/babel-preset,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:38Z,2026-12-01T04:04:59Z,27.7,@react-native/babel-preset,0.90.0-nightly-20261201-13d48c3d8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:39Z,2026-11-30T07:00:25Z,1292.2,@aws-sdk/client-cognito-identity,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:39Z,2026-12-01T03:02:19Z,90.3,@aws-sdk/client-cognito-identity,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:43Z,2026-11-30T07:05:28Z,1287.2,@aws-sdk/client-ssm,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:43Z,2026-12-01T03:08:10Z,84.5,@aws-sdk/client-ssm,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:44Z,2026-11-30T21:40:15Z,412.5,@react-native/metro-babel-transformer,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:44Z,2026-12-01T04:05:54Z,26.8,@react-native/metro-babel-transformer,0.90.0-nightly-20261201-13d48c3d8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:44Z,2026-11-30T07:03:02Z,1289.7,@aws-sdk/client-kms,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:44Z,2026-12-01T03:08:52Z,83.9,@aws-sdk/client-kms,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:44Z,2026-11-30T21:41:56Z,410.8,@react-native/metro-config,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:44Z,2026-12-01T04:05:32Z,27.2,@react-native/metro-config,0.90.0-nightly-20261201-13d48c3d8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:45Z,2026-11-30T07:04:50Z,1287.9,@aws-sdk/client-sesv2,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:45Z,2026-12-01T03:07:55Z,84.8,@aws-sdk/client-sesv2,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:45Z,2026-11-30T07:00:19Z,1292.4,@aws-sdk/client-cloudwatch-logs,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:45Z,2026-12-01T03:02:38Z,90.1,@aws-sdk/client-cloudwatch-logs,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:46Z,2026-12-01T03:23:38Z,69.1,@solid-primitives/event-listener,2.4.8,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-01T04:32:46Z,2026-12-01T03:23:56Z,68.8,@solid-primitives/static-store,0.1.6,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-01T04:32:46Z,2026-11-30T02:39:37Z,1553.2,@lexical/markdown,0.53.1-nightly.20261130.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:46Z,2026-12-01T02:45:49Z,107.0,@lexical/markdown,0.53.1-nightly.20261201.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:47Z,2026-11-30T19:31:48Z,541.0,supabase,4.0.0-next.67,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:47Z,2026-12-01T03:04:28Z,88.3,supabase,3.5.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:47Z,2026-12-01T03:17:08Z,75.6,supabase,4.0.0-next.68,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:49Z,2026-11-30T21:39:18Z,413.5,@react-native/asset-utils,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:49Z,2026-12-01T04:04:09Z,28.7,@react-native/asset-utils,0.90.0-nightly-20261201-13d48c3d8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:50Z,2026-11-30T06:59:52Z,1293.0,@aws-sdk/client-cloudwatch,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:50Z,2026-12-01T03:02:07Z,90.7,@aws-sdk/client-cloudwatch,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:50Z,2026-11-30T02:40:31Z,1552.3,@lexical/react,0.53.1-nightly.20261130.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:50Z,2026-12-01T02:45:43Z,107.1,@lexical/react,0.53.1-nightly.20261201.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:52Z,2026-11-30T07:00:37Z,1292.2,@aws-sdk/client-cloudfront,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:52Z,2026-12-01T03:03:31Z,89.4,@aws-sdk/client-cloudfront,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:53Z,2026-11-30T07:04:57Z,1287.9,@aws-sdk/client-sns,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:53Z,2026-12-01T03:07:30Z,85.4,@aws-sdk/client-sns,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:53Z,2026-11-30T07:01:50Z,1291.1,@aws-sdk/client-ecs,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:53Z,2026-12-01T03:04:37Z,88.3,@aws-sdk/client-ecs,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:53Z,2026-11-30T19:26:25Z,546.5,@supabase/cli-linux-x64,4.0.0-next.67,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:53Z,2026-12-01T03:00:17Z,92.6,@supabase/cli-linux-x64,3.5.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:53Z,2026-12-01T03:04:48Z,88.1,@supabase/cli-linux-x64,4.0.0-next.68,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:54Z,2026-12-01T03:41:03Z,51.8,@unhead/vue,3.5.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:54Z,2026-11-30T07:04:42Z,1288.2,@aws-sdk/client-sso-oidc,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:54Z,2026-12-01T03:09:45Z,83.2,@aws-sdk/client-sso-oidc,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:55Z,2026-11-30T07:02:06Z,1290.8,@aws-sdk/client-cognito-identity-provider,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:55Z,2026-12-01T03:02:50Z,90.1,@aws-sdk/client-cognito-identity-provider,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:55Z,2026-11-30T07:02:59Z,1289.9,@aws-sdk/client-iam,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:55Z,2026-12-01T03:06:26Z,86.5,@aws-sdk/client-iam,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:56Z,2026-11-30T07:03:45Z,1289.2,@aws-sdk/client-ec2,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:56Z,2026-12-01T03:07:39Z,85.3,@aws-sdk/client-ec2,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:56Z,2026-11-30T07:05:19Z,1287.6,@aws-sdk/client-ses,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:56Z,2026-12-01T03:07:24Z,85.5,@aws-sdk/client-ses,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:57Z,2026-11-30T07:01:32Z,1291.4,@aws-sdk/client-firehose,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:57Z,2026-12-01T03:04:34Z,88.4,@aws-sdk/client-firehose,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:57Z,2026-11-30T07:00:30Z,1292.4,@aws-sdk/rds-signer,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:57Z,2026-12-01T03:01:17Z,91.7,@aws-sdk/rds-signer,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:58Z,2026-11-30T21:39:33Z,413.4,@react-native/jest-preset,0.89.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:58Z,2026-12-01T04:04:57Z,28.0,@react-native/jest-preset,0.90.0-nightly-20261201-13d48c3d8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T04:32:58Z,2026-11-30T07:02:02Z,1290.9,@aws-sdk/client-eventbridge,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:58Z,2026-12-01T03:03:20Z,89.6,@aws-sdk/client-eventbridge,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:59Z,2026-11-30T07:02:20Z,1290.7,@aws-sdk/client-ecr,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:32:59Z,2026-12-01T03:03:34Z,89.4,@aws-sdk/client-ecr,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:33:00Z,2026-11-30T07:00:36Z,1292.4,@aws-sdk/client-cloudformation,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:33:00Z,2026-12-01T03:02:30Z,90.5,@aws-sdk/client-cloudformation,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:33:00Z,2026-11-30T07:04:48Z,1288.2,@aws-sdk/client-sfn,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:33:00Z,2026-12-01T03:07:56Z,85.1,@aws-sdk/client-sfn,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:33:01Z,2026-11-30T07:02:25Z,1290.6,@aws-sdk/client-kinesis,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:33:01Z,2026-12-01T03:04:15Z,88.8,@aws-sdk/client-kinesis,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:33:01Z,2026-11-30T07:04:32Z,1288.5,@aws-sdk/client-rds,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:33:01Z,2026-12-01T03:08:37Z,84.4,@aws-sdk/client-rds,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T04:33:02Z,2026-12-01T03:39:21Z,53.7,@unhead/bundler,3.5.5,OK,line,0,0,,GitHub Actions,True,True,30.0
