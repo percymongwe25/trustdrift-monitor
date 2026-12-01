@@ -2558,3 +2558,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T00:54:00Z,2026-12-01T00:38:59Z,15.0,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261201003656,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T00:54:01Z,2026-12-01T00:29:07Z,24.9,@clerk/react,6.19.8-canary.v20261201002303,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T00:54:01Z,2026-12-01T00:39:22Z,14.7,@clerk/react,6.19.8-canary.v20261201003512,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T01:32:37Z,2026-12-01T01:29:57Z,2.7,@marsidev/react-turnstile,1.6.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T01:32:38Z,2026-12-01T00:47:29Z,45.1,groq,7.0.0-next-major.20261201004544,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T01:32:38Z,2026-12-01T00:56:54Z,35.7,groq,7.0.0-next-major.20261201005510,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T01:32:39Z,2026-12-01T00:13:48Z,78.8,@ckeditor/ckeditor5-image,49.2.0-alpha.6,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T01:32:39Z,2026-12-01T01:13:45Z,18.9,@ckeditor/ckeditor5-image,0.0.0-nightly-20261201.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T01:32:42Z,2026-12-01T00:13:00Z,79.7,@ckeditor/ckeditor5-remove-format,49.2.0-alpha.6,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T01:32:42Z,2026-12-01T01:14:19Z,18.4,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261201.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T01:32:43Z,2026-12-01T00:13:16Z,79.4,@ckeditor/ckeditor5-markdown-gfm,49.2.0-alpha.6,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T01:32:43Z,2026-12-01T01:13:32Z,19.2,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261201.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T01:32:46Z,2026-12-01T00:14:06Z,78.7,@ckeditor/ckeditor5-easy-image,49.2.0-alpha.6,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T01:32:46Z,2026-12-01T01:16:51Z,15.9,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261201.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-01T01:32:48Z,2026-11-30T23:12:35Z,140.2,@openai/codex-responses-api-proxy,0.174.0-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T01:32:48Z,2026-12-01T01:31:11Z,1.6,@openai/codex-responses-api-proxy,0.174.0-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T01:32:48Z,2026-12-01T00:18:37Z,74.2,@mintlify/cli,4.1.111,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T01:32:48Z,2026-12-01T01:28:14Z,4.6,@mintlify/cli,4.1.112,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T01:32:54Z,2026-12-01T00:18:38Z,74.3,mint,4.3.111,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T01:32:54Z,2026-12-01T01:26:24Z,6.5,mint,4.3.112,OK,line,0,0,,GitHub Actions,True,False,30.0
