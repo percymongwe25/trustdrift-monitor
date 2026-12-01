@@ -3418,3 +3418,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T15:25:46Z,2026-12-01T14:47:22Z,38.4,@materializeinc/sql-pretty,26.54.0-dev.0.25705,OK,line,0,0,,def-,False,False,30.1
 2026-12-01T15:25:46Z,2026-12-01T15:00:47Z,25.0,@materializeinc/sql-pretty,26.54.0-dev.0.25706,OK,line,0,0,,def-,False,False,30.1
 2026-12-01T15:25:46Z,2026-12-01T15:18:53Z,6.9,@materializeinc/sql-pretty,26.54.0-dev.0.25707,OK,line,0,0,,def-,False,False,30.1
+2026-12-01T16:02:39Z,2026-12-01T14:19:53Z,102.8,storybook,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T16:02:39Z,2026-12-01T15:23:53Z,38.8,storybook,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T16:02:43Z,2026-12-01T14:45:29Z,77.2,@progress/kendo-angular-dialog,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T16:02:43Z,2026-12-01T15:41:48Z,20.9,@progress/kendo-angular-dialog,27.0.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T16:02:45Z,2026-12-01T14:46:07Z,76.6,@progress/kendo-angular-icons,27.0.0-develop.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T16:02:45Z,2026-12-01T15:42:54Z,19.8,@progress/kendo-angular-icons,27.0.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T16:02:45Z,2026-12-01T14:12:51Z,109.9,eslint-plugin-storybook,11.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T16:02:45Z,2026-12-01T15:23:45Z,39.0,eslint-plugin-storybook,11.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T16:02:46Z,2026-12-01T03:01:17Z,781.5,@aws-sdk/rds-signer,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T16:02:46Z,2026-12-01T16:01:07Z,1.6,@aws-sdk/rds-signer,3.1183.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T16:02:47Z,2026-12-01T01:19:44Z,883.0,@clerk/react,6.19.8-canary.v20261201011246,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T16:02:47Z,2026-12-01T15:23:13Z,39.6,@clerk/react,6.19.8-canary.v20261201151632,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T16:02:47Z,2026-12-01T15:38:06Z,24.7,@clerk/react,6.19.8-canary.v20261201153157,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T16:02:47Z,2026-12-01T15:50:24Z,12.4,@clerk/react,6.19.8-canary.v20261201154613,OK,line,0,0,,GitHub Actions,True,True,30.0
