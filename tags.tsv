@@ -567,7 +567,7 @@
 @codemirror/lang-yaml	e2fd1a2ce5	2026-11-27T05:00:24Z
 @codemirror/streamparser	d36d1dd956	2026-11-27T05:00:24Z
 @codetrix-studio/capacitor-google-auth	892e3f9047	2026-11-27T05:00:24Z
-@codingame/monaco-vscode-api	e44b66d861	2026-11-27T05:00:24Z
+@codingame/monaco-vscode-api	99db631f66	2026-12-01T11:23:45Z
 @colordx/core	f98e014d64	2026-11-27T05:00:24Z
 @comark/markdown-it	c2f7a112b8	2026-11-27T05:00:24Z
 @commercetools/sdk-client-v2	90147a7ff5	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	c768fa6d87	2026-11-27T05:00:24Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	daed95d6e9	2026-12-01T10:31:02Z
+@graphql-mesh/string-interpolation	cac5c397b7	2026-12-01T11:25:46Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1178,7 +1178,7 @@
 @img/colour	4339f966b9	2026-11-29T01:35:38Z
 @indoorequal/vue-maplibre-gl	2118dc9761	2026-11-27T05:00:24Z
 @infisical/cli	70f0e179fd	2026-11-27T05:00:24Z
-@influxdata/influxdb-client	97a4c9617f	2026-11-30T10:01:53Z
+@influxdata/influxdb-client	3c1c2694e7	2026-12-01T11:31:26Z
 @inlang/plugin-message-format	2812f59326	2026-11-27T05:00:24Z
 @inquirer/core	171ce1cf47	2026-11-27T05:00:24Z
 @instantdb/react	f104e15603	2026-11-29T01:35:38Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	33632531db	2026-11-30T14:11:47Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	26f4648e03	2026-12-01T08:43:20Z
+@renovatebot/base-image	c8ab3b7f8d	2026-12-01T10:54:32Z
 @renovatebot/osv-offline-db	4d9c869a95	2026-11-27T08:52:51Z
 @reown/appkit	ee58625eaf	2026-11-27T08:52:51Z
 @reown/appkit-common	ee58625eaf	2026-11-27T08:52:51Z
@@ -4585,7 +4585,7 @@ hono-pino	25d8b3d7b5	2026-11-27T18:37:23Z
 hookdeck-cli	bddd818cea	2026-11-27T18:37:23Z
 hookified	234ed9807b	2026-11-27T18:37:23Z
 hoopy	82a107aca2	2026-11-27T18:37:23Z
-hostinger-api-mcp	26f021580d	2026-11-30T14:00:12Z
+hostinger-api-mcp	283c9471dc	2026-12-01T11:12:10Z
 hot-formula-parser	1e2a2dc6ff	2026-11-27T18:37:23Z
 hsl-to-hex	b642f7bd9c	2026-11-27T18:37:23Z
 hsts	ada7a57f4e	2026-11-27T18:37:23Z
