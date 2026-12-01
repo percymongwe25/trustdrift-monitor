@@ -90,8 +90,8 @@
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	c213de7cf6	2026-12-01T02:40:53Z
-@analogjs/vite-plugin-angular	919f06060c	2026-12-01T16:35:56Z
-@analogjs/vitest-angular	919f06060c	2026-12-01T16:35:14Z
+@analogjs/vite-plugin-angular	b99cb0dbc7	2026-12-01T17:08:02Z
+@analogjs/vitest-angular	b99cb0dbc7	2026-12-01T17:07:47Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -386,7 +386,7 @@
 @babel/traverse	8b85be5e56	2026-11-29T01:35:38Z
 @babel/types	8b5bd1a101	2026-11-27T05:00:24Z
 @backstage/backend-app-api	77f4cf521e	2026-11-27T05:00:24Z
-@backstage/backend-plugin-api	0c225811fb	2026-11-27T05:00:24Z
+@backstage/backend-plugin-api	1b8574b4a1	2026-12-01T17:22:45Z
 @backstage/backend-test-utils	1b8574b4a1	2026-12-01T17:23:53Z
 @backstage/catalog-client	ad19f62fc8	2026-11-27T05:00:24Z
 @backstage/cli	92b6fe69ae	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	c768fa6d87	2026-11-27T05:00:24Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	01ad8c1c73	2026-12-01T16:54:12Z
+@graphql-mesh/string-interpolation	e411744646	2026-12-01T18:31:15Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1268,7 +1268,7 @@
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
 @kwsites/promise-deferred	62c215752a	2026-11-27T05:00:24Z
-@langchain/google-gauth	3572f54557	2026-11-29T01:35:38Z
+@langchain/google-gauth	798552bea9	2026-12-01T18:21:17Z
 @langchain/langgraph-api	a692722fd6	2026-11-27T05:00:24Z
 @langfuse/client	5a58d33868	2026-11-27T05:00:24Z
 @larksuite/cli	02c46feade	2026-11-27T05:00:24Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	c4c15e0b1d	2026-11-28T07:13:35Z
 @milkdown/plugin-trailing	c4c15e0b1d	2026-11-28T07:14:00Z
 @milkdown/plugin-upload	c4c15e0b1d	2026-11-28T07:13:44Z
-@mintlify/cli	65be0abdfe	2026-12-01T03:29:15Z
+@mintlify/cli	4416c811eb	2026-12-01T17:59:32Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	11e32f62f0	2026-11-29T01:35:38Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	4a4d80fd6d	2026-11-30T14:58:08Z
+@oh-my-pi/pi-coding-agent	71afb580b4	2026-12-01T18:53:25Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	8973406f37	2026-12-01T16:53:23Z
+@openai/codex-responses-api-proxy	cec690006e	2026-12-01T17:34:47Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	3b038f37c8	2026-11-27T05:00:24Z
 @platejs/math	149b9c1e42	2026-11-27T05:00:24Z
 @playwright/cli	3a7ca47169	2026-11-27T05:00:24Z
-@playwright/test	936786557c	2026-12-01T17:55:19Z
+@playwright/test	d051196832	2026-12-01T17:55:19Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -1796,9 +1796,9 @@
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
 @prismicio/client	64252a1c08	2026-12-01T17:18:48Z
 @privy-io/api-types	5aa2d924fa	2026-11-27T08:52:51Z
-@privy-io/expo	9771b2e6fd	2026-11-29T01:35:38Z
-@privy-io/js-sdk-core	99d711f994	2026-11-27T08:52:51Z
-@privy-io/react-auth	cc6550d530	2026-11-27T08:52:51Z
+@privy-io/expo	8f606f132b	2026-12-01T18:07:07Z
+@privy-io/js-sdk-core	2a51d7e7af	2026-12-01T18:06:06Z
+@privy-io/react-auth	8197dea846	2026-12-01T18:09:13Z
 @probot/octokit-plugin-config	90147a7ff5	2026-11-27T08:52:51Z
 @progress/kendo-angular-buttons	cd1414d6a2	2026-12-01T15:41:59Z
 @progress/kendo-angular-common	fa3b06522f	2026-12-01T15:42:54Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	33632531db	2026-11-30T14:11:47Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	a89afe46ca	2026-12-01T13:34:34Z
+@renovatebot/base-image	3a4ef6b854	2026-12-01T18:47:22Z
 @renovatebot/osv-offline-db	4d9c869a95	2026-11-27T08:52:51Z
 @reown/appkit	ee58625eaf	2026-11-27T08:52:51Z
 @reown/appkit-common	ee58625eaf	2026-11-27T08:52:51Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	09004b2917	2026-11-27T08:52:51Z
 @vercel/cli-exec	05a4b223f2	2026-11-27T08:52:51Z
-@vercel/cli-support	e26eb6899f	2026-11-30T20:33:27Z
+@vercel/cli-support	0afe1ee628	2026-12-01T18:55:27Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	8e0eccb7d8	2026-11-29T01:35:38Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	5d91219fba	2026-11-27T16:23:48Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	b155751cbd	2026-11-29T01:35:38Z
+babel-plugin-relay	d9d18877c5	2026-12-01T18:20:38Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -5124,7 +5124,7 @@ matrix-widget-api	e479e97469	2026-11-29T01:35:38Z
 maxstache	3fc7e1f357	2026-11-29T01:35:38Z
 maxstache-stream	7b736f5fec	2026-11-29T01:35:38Z
 maybe-random-string	b642f7bd9c	2026-11-27T18:37:23Z
-mcp-proxy	962a7c7fae	2026-12-01T16:15:43Z
+mcp-proxy	21868bdf65	2026-12-01T17:48:40Z
 md5-file	db20a940e3	2026-11-27T18:37:23Z
 md5-typescript	0ae94227bd	2026-11-27T18:37:23Z
 md5hex	b642f7bd9c	2026-11-27T18:37:23Z
@@ -5220,7 +5220,7 @@ minimizer-webpack-plugin	f1f1d76b6c	2026-11-27T18:37:23Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
-mint	46782d58b9	2026-12-01T03:28:44Z
+mint	4188e19920	2026-12-01T17:52:37Z
 mitt	22db5c53a8	2026-11-29T01:35:38Z
 mjml-image	def6b8fd12	2026-11-29T01:35:38Z
 mjml-migrate	bc6f1edb98	2026-11-27T18:37:23Z
@@ -5436,7 +5436,7 @@ oc-client-browser	5045fd5a62	2026-11-28T01:43:37Z
 oci-queue	f80adf164c	2026-11-28T01:43:37Z
 oci-redis	f80adf164c	2026-11-28T01:43:37Z
 oci-servicemanagerproxy	f80adf164c	2026-11-29T01:35:38Z
-oclif	77828d11a7	2026-11-28T01:43:37Z
+oclif	3d91fbf13f	2026-12-01T18:43:15Z
 octokit-auth-probot	db406499e2	2026-11-28T01:43:37Z
 odata-v4-parser	f5f2a593d9	2026-11-28T01:43:37Z
 odiff-bin	3216ec26ac	2026-11-28T01:43:37Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	936786557c	2026-12-01T17:53:45Z
+playwright	d051196832	2026-12-01T17:53:45Z
 playwright-ctrf-json-reporter	efe83a316a	2026-11-29T01:35:38Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
@@ -6531,7 +6531,7 @@ table	1b183998c5	2026-11-29T01:35:38Z
 tagged-comment-parser	25639a8cb1	2026-11-29T01:35:38Z
 tailwind-api-utils	8a9376301d	2026-11-28T01:43:37Z
 tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
-tailwind-merge	1861098103	2026-12-01T18:15:03Z
+tailwind-merge	5d25e9fc72	2026-12-01T18:34:37Z
 tailwindcss	53dc09db20	2026-11-29T01:35:38Z
 takumi-js	6ad2fdc0d4	2026-11-28T01:43:37Z
 takumi-pdf	45a50a8c12	2026-11-28T01:43:37Z
