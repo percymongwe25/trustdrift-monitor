@@ -3141,3 +3141,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T13:02:43Z,2026-12-01T11:43:34Z,79.1,@supabase/cli-linux-x64,3.5.0-beta.20,OK,line,0,0,,GitHub Actions,True,True,26.9
 2026-12-01T13:02:43Z,2026-12-01T12:19:40Z,43.0,@supabase/cli-linux-x64,3.5.0-beta.21,OK,line,0,0,,GitHub Actions,True,True,26.9
 2026-12-01T13:02:43Z,2026-12-01T12:23:14Z,39.5,@supabase/cli-linux-x64,4.0.0-next.72,OK,line,0,0,,GitHub Actions,True,True,26.9
+2026-12-01T13:32:37Z,2026-12-01T11:33:32Z,119.1,tailwind-merge,3.7.2-dev.5620213d03f9b70b35dd5847f160fd2bba2aabbd,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:37Z,2026-12-01T13:13:56Z,18.7,tailwind-merge,3.7.2-dev.780dc75e8f68c0dba9feae6726d870a2059a714d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:37Z,2026-11-30T12:54:14Z,1478.4,@scalar/openapi-parser,0.29.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:37Z,2026-12-01T13:31:13Z,1.4,@scalar/openapi-parser,0.29.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:38Z,2026-12-01T13:06:14Z,26.4,@vitejs/plugin-vue-jsx,5.1.7,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-01T13:32:38Z,2026-11-30T12:54:36Z,1478.0,@scalar/client-side-rendering,0.4.26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:38Z,2026-12-01T13:30:45Z,1.9,@scalar/client-side-rendering,0.4.27,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:39Z,2026-11-30T13:22:32Z,1450.1,@aws-amplify/auth,6.22.0-unstable-25ceae1-20261130131920,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:39Z,2026-12-01T12:59:48Z,32.9,@aws-amplify/auth,6.22.0-unstable-8676943-20261201125509,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:40Z,2026-11-30T13:24:35Z,1448.1,@aws-amplify/api-graphql,4.10.3-unstable-25ceae1-20261130131920,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:40Z,2026-12-01T12:59:45Z,32.9,@aws-amplify/api-graphql,4.10.3-unstable-8676943-20261201125509,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:42Z,2026-11-30T12:53:35Z,1479.1,@scalar/json-schema-validator,0.1.27,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:42Z,2026-12-01T13:30:22Z,2.3,@scalar/json-schema-validator,0.1.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:42Z,2026-11-30T13:22:02Z,1450.7,@aws-amplify/api-rest,4.7.2-unstable-25ceae1-20261130131920,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:42Z,2026-12-01T12:59:46Z,32.9,@aws-amplify/api-rest,4.7.2-unstable-8676943-20261201125509,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:43Z,2026-12-01T11:35:53Z,116.8,groq,6.26.0-next.133,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T13:32:43Z,2026-12-01T12:04:56Z,87.8,groq,7.0.0-next-major.20261201120226,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T13:32:43Z,2026-12-01T12:15:19Z,77.4,groq,7.0.0-next-major.20261201121320,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-01T13:32:44Z,2026-11-30T13:22:02Z,1450.7,@aws-amplify/api,6.4.4-unstable-25ceae1-20261130131920,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:44Z,2026-12-01T12:59:46Z,33.0,@aws-amplify/api,6.4.4-unstable-8676943-20261201125509,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:45Z,2026-12-01T11:44:53Z,107.9,@supabase/cli-linux-x64-musl,4.0.0-next.71,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:45Z,2026-12-01T12:21:15Z,71.5,@supabase/cli-linux-x64-musl,3.5.0-beta.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:45Z,2026-12-01T12:22:43Z,70.0,@supabase/cli-linux-x64-musl,4.0.0-next.72,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:46Z,2026-11-30T12:55:49Z,1476.9,@scalar/blocks,0.11.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T13:32:46Z,2026-12-01T13:32:18Z,0.5,@scalar/blocks,0.11.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
