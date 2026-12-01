@@ -2874,3 +2874,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T08:02:58Z,2026-12-01T07:09:54Z,53.1,@materializeinc/sql-pretty,26.54.0-dev.0.25696,OK,line,0,0,,def-,False,False,30.0
 2026-12-01T08:02:58Z,2026-12-01T07:44:16Z,18.7,@materializeinc/sql-pretty,26.54.0-dev.0.25697,OK,line,0,0,,def-,False,False,30.0
 2026-12-01T08:02:58Z,2026-12-01T07:55:28Z,7.5,@materializeinc/sql-pretty,26.54.0-dev.0.25698,OK,line,0,0,,def-,False,False,30.0
+2026-12-01T08:32:36Z,2026-11-30T19:15:23Z,797.2,typescript,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-01T08:32:36Z,2026-12-01T08:13:44Z,18.9,typescript,7.1.0-dev.20261201.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-01T08:32:38Z,2026-11-30T19:09:33Z,803.1,@typescript/typescript-linux-x64,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-01T08:32:38Z,2026-12-01T08:07:35Z,25.0,@typescript/typescript-linux-x64,7.1.0-dev.20261201.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-01T08:32:39Z,2026-12-01T08:00:14Z,32.4,fork-ts-checker-webpack-plugin,9.2.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-01T08:32:39Z,2026-12-01T08:29:45Z,2.9,fork-ts-checker-webpack-plugin,9.2.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-01T08:32:40Z,2026-12-01T07:58:04Z,34.6,@prisma/client,7.11.0-dev.15,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-01T08:32:40Z,2026-12-01T08:19:23Z,13.3,@prisma/client,7.11.0-dev.16,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-01T08:32:42Z,2026-12-01T07:25:52Z,66.8,@prisma/client-runtime-utils,7.11.0-dev.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-01T08:32:42Z,2026-12-01T07:44:56Z,47.8,@prisma/client-runtime-utils,7.11.0-dev.15,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-01T08:32:42Z,2026-12-01T08:05:28Z,27.2,@prisma/client-runtime-utils,7.11.0-dev.16,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-01T08:32:42Z,2026-12-01T08:21:44Z,11.0,@prisma/client-runtime-utils,7.11.0-dev.17,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-01T08:32:43Z,2026-11-30T19:08:58Z,803.7,@typescript/typescript-linux-arm64,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-01T08:32:43Z,2026-12-01T08:08:01Z,24.7,@typescript/typescript-linux-arm64,7.1.0-dev.20261201.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-01T08:32:43Z,2026-11-30T19:08:43Z,804.0,@typescript/typescript-darwin-arm64,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-01T08:32:43Z,2026-12-01T08:07:16Z,25.4,@typescript/typescript-darwin-arm64,7.1.0-dev.20261201.1,OK,line,0,0,,microsoft1es,False,False,29.9
