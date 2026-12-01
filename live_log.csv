@@ -2816,3 +2816,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T05:53:43Z,2026-12-01T05:30:01Z,23.7,mastra,1.41.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T05:54:01Z,2026-12-01T03:40:48Z,133.2,@openai/codex-responses-api-proxy,0.174.0-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T05:54:01Z,2026-12-01T05:50:18Z,3.7,@openai/codex-responses-api-proxy,0.174.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T06:32:38Z,2026-11-29T06:11:17Z,2901.3,lucide-react,1.84.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T06:32:38Z,2026-12-01T06:14:13Z,18.4,lucide-react,1.85.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T06:32:38Z,2026-12-01T00:06:24Z,386.2,@materializeinc/sql-pretty,26.54.0-dev.0.25694,OK,line,0,0,,def-,False,False,30.0
+2026-12-01T06:32:38Z,2026-12-01T06:27:09Z,5.5,@materializeinc/sql-pretty,26.54.0-dev.0.25695,OK,line,0,0,,def-,False,False,30.0
+2026-12-01T06:32:38Z,2026-11-30T20:20:39Z,612.0,@module-federation/webpack-bundler-runtime,0.0.0-main-20261130201655,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T06:32:38Z,2026-12-01T05:56:33Z,36.1,@module-federation/webpack-bundler-runtime,0.0.0-feat-mf-deployment-sdk-20261201055247,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T06:32:39Z,2026-11-30T20:21:04Z,611.6,@module-federation/manifest,0.0.0-main-20261130201655,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T06:32:39Z,2026-12-01T05:57:44Z,34.9,@module-federation/manifest,0.0.0-feat-mf-deployment-sdk-20261201055247,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T06:32:40Z,2026-12-01T06:28:49Z,3.8,slate-react,0.147.7-20261201062603,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T06:32:41Z,2026-11-30T20:20:48Z,611.9,@module-federation/cli,0.0.0-main-20261130201655,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T06:32:41Z,2026-12-01T05:58:05Z,34.6,@module-federation/cli,0.0.0-feat-mf-deployment-sdk-20261201055247,OK,line,0,0,,GitHub Actions,True,True,30.0

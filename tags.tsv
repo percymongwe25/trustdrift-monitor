@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	1ede580ac9	2026-12-01T00:06:24Z
+@materializeinc/sql-pretty	d05e4afe02	2026-12-01T06:27:09Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	c65e42c1ce	2026-11-27T05:00:24Z
@@ -1481,9 +1481,9 @@
 @modelcontextprotocol/server-memory	f7af49a963	2026-11-29T01:35:38Z
 @modelcontextprotocol/server-pdf	ed4de2be20	2026-11-27T05:00:24Z
 @modelcontextprotocol/server-sequential-thinking	4492737c0e	2026-11-27T05:00:24Z
-@module-federation/cli	1128b047a7	2026-11-30T20:20:48Z
-@module-federation/manifest	1128b047a7	2026-11-30T20:21:04Z
-@module-federation/webpack-bundler-runtime	a1cee1d035	2026-11-30T20:20:39Z
+@module-federation/cli	e364ef4310	2026-12-01T05:58:05Z
+@module-federation/manifest	e364ef4310	2026-12-01T05:57:44Z
+@module-federation/webpack-bundler-runtime	e72fa59160	2026-12-01T05:56:33Z
 @modyfi/vite-plugin-yaml	62c215752a	2026-11-27T05:00:24Z
 @mollie/api-client	c80b675fad	2026-11-27T09:49:41Z
 @monaco-editor/react	8a95eb5b13	2026-11-29T01:35:38Z
@@ -5038,7 +5038,7 @@ lru-cache	4f1e391c69	2026-11-29T03:28:34Z
 lru-memoizer	ada7a57f4e	2026-11-29T01:35:38Z
 lru-queue	32e66ce198	2026-11-27T18:37:23Z
 lru.min	5b4584953b	2026-11-27T18:37:23Z
-lucide-react	4affd22116	2026-11-29T06:11:17Z
+lucide-react	9f113895a1	2026-12-01T06:14:13Z
 luxon	83c1cab065	2026-11-27T18:37:23Z
 lws-body-parser	246b46aea8	2026-11-27T18:37:23Z
 lws-compress	97aac7ab45	2026-11-27T18:37:23Z
@@ -6303,7 +6303,7 @@ sitemap	ac96a18dcd	2026-11-28T01:43:37Z
 size-limit	c8ab3b7f8d	2026-11-28T01:43:37Z
 sjcl	886b91b3b2	2026-11-28T01:43:37Z
 slackify-markdown	db20a940e3	2026-11-29T01:35:38Z
-slate-react	bd6c13fba4	2026-11-29T01:35:38Z
+slate-react	fb582c033d	2026-12-01T06:28:49Z
 slate-react-placeholder	439094ab5d	2026-11-29T01:35:38Z
 sleep-promise	797e5869a2	2026-11-28T01:43:37Z
 slice-ansi	a829943a45	2026-11-28T01:43:37Z
