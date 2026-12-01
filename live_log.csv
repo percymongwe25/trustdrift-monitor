@@ -2602,3 +2602,31 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T03:02:36Z,2026-12-01T01:42:38Z,80.0,vue-component-meta,4.0.0-alpha.6,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T03:02:37Z,2026-11-30T07:00:07Z,1202.5,@aws-sdk/client-acm,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-01T03:02:37Z,2026-12-01T03:00:38Z,2.0,@aws-sdk/client-acm,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:38Z,2026-11-30T06:59:00Z,1233.6,@aws-sdk/token-providers,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:38Z,2026-12-01T03:03:24Z,29.2,@aws-sdk/token-providers,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:42Z,2026-12-01T03:00:20Z,32.4,@aws-sdk/credential-provider-http,3.972.89,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:43Z,2026-11-30T07:00:03Z,1232.7,@aws-sdk/client-s3,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:43Z,2026-12-01T03:02:21Z,30.4,@aws-sdk/client-s3,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:49Z,2026-11-30T07:04:48Z,1228.0,@aws-sdk/client-sts,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:49Z,2026-12-01T03:08:44Z,24.1,@aws-sdk/client-sts,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:50Z,2026-11-30T07:06:04Z,1226.8,@aws-sdk/client-sso,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:50Z,2026-12-01T03:08:14Z,24.6,@aws-sdk/client-sso,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:51Z,2026-11-30T06:59:30Z,1233.3,@aws-sdk/client-bedrock-runtime,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:51Z,2026-12-01T03:02:14Z,30.6,@aws-sdk/client-bedrock-runtime,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:32:52Z,2026-12-01T01:28:14Z,124.6,@mintlify/cli,4.1.112,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T03:32:52Z,2026-12-01T03:19:45Z,13.1,@mintlify/cli,4.1.113,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T03:32:52Z,2026-12-01T03:29:15Z,3.6,@mintlify/cli,4.1.114,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T03:32:58Z,2026-11-30T06:02:37Z,1290.4,apps,2.0.0-next.3,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-01T03:32:58Z,2026-12-01T01:43:02Z,109.9,apps,2.0.0-next.4,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-01T03:32:59Z,2026-11-30T19:25:28Z,487.5,@google/gemini-cli,0.73.0-nightly.20261130.g60f8082b1,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-01T03:32:59Z,2026-12-01T01:43:28Z,109.5,@google/gemini-cli,0.73.0-nightly.20261201.g60f8082b1,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-01T03:33:03Z,2026-11-30T02:36:04Z,1497.0,@salesforce/cli,2.161.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T03:33:03Z,2026-12-01T02:40:38Z,52.4,@salesforce/cli,2.161.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T03:33:16Z,2026-11-30T07:01:04Z,1232.2,@aws-sdk/client-config-service,3.1181.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:33:16Z,2026-12-01T03:03:59Z,29.3,@aws-sdk/client-config-service,3.1182.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-01T03:33:16Z,2026-11-30T22:42:33Z,290.7,@dynamic-labs/sdk-api-core,0.197.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T03:33:16Z,2026-12-01T02:12:37Z,80.7,@dynamic-labs/sdk-api-core,0.198.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T03:33:17Z,2026-12-01T01:26:24Z,126.9,mint,4.3.112,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T03:33:17Z,2026-12-01T03:20:48Z,12.5,mint,4.3.113,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T03:33:17Z,2026-12-01T03:28:44Z,4.5,mint,4.3.114,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T03:33:17Z,2026-12-01T03:23:39Z,9.6,@solid-primitives/event-bus,1.1.6,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
