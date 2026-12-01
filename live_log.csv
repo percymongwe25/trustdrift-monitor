@@ -2912,3 +2912,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T08:53:31Z,2026-12-01T08:46:52Z,6.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201084236-38b0e118f6b304ae719d97d6472f217c6624721e,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-01T08:53:33Z,2026-12-01T06:41:14Z,132.3,@libp2p/crypto,5.2.1-ca7815e44,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-01T08:53:33Z,2026-12-01T08:06:17Z,47.3,@libp2p/crypto,5.2.1-849f0a5eb,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T09:32:38Z,2026-11-30T19:24:09Z,848.5,@storybook/react,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:38Z,2026-12-01T09:29:40Z,3.0,@storybook/react,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:44Z,2026-11-30T19:23:07Z,849.6,@storybook/builder-vite,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:44Z,2026-12-01T09:28:58Z,3.8,@storybook/builder-vite,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:48Z,2026-11-30T19:22:20Z,850.5,@storybook/react-vite,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:48Z,2026-12-01T09:30:45Z,2.0,@storybook/react-vite,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:48Z,2026-11-30T19:22:38Z,850.2,@storybook/vue3,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:48Z,2026-12-01T09:30:07Z,2.7,@storybook/vue3,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:49Z,2026-12-01T09:17:44Z,15.1,@intlify/unplugin-vue-i18n,11.2.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:50Z,2026-11-30T19:23:11Z,849.6,@storybook/cli,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:50Z,2026-12-01T09:28:03Z,4.8,@storybook/cli,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:54Z,2026-11-30T19:21:43Z,851.2,@storybook/angular,11.0.0-rc.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T09:32:54Z,2026-12-01T09:28:52Z,4.0,@storybook/angular,10.6.10,OK,line,0,0,,GitHub Actions,True,True,30.0
