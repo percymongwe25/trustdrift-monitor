@@ -2890,3 +2890,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T08:32:43Z,2026-12-01T08:08:01Z,24.7,@typescript/typescript-linux-arm64,7.1.0-dev.20261201.1,OK,line,0,0,,microsoft1es,False,False,29.9
 2026-12-01T08:32:43Z,2026-11-30T19:08:43Z,804.0,@typescript/typescript-darwin-arm64,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,29.9
 2026-12-01T08:32:43Z,2026-12-01T08:07:16Z,25.4,@typescript/typescript-darwin-arm64,7.1.0-dev.20261201.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-01T08:53:19Z,2026-12-01T08:19:23Z,33.9,@prisma/client,7.11.0-dev.16,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:19Z,2026-12-01T08:35:12Z,18.1,@prisma/client,7.11.0-dev.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:23Z,2026-11-30T19:10:23Z,823.0,@typescript/typescript-win32-x64,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-01T08:53:23Z,2026-12-01T08:11:52Z,41.5,@typescript/typescript-win32-x64,7.1.0-dev.20261201.1,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-01T08:53:23Z,2026-11-30T19:08:49Z,824.6,@typescript/typescript-darwin-x64,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-01T08:53:23Z,2026-12-01T08:08:23Z,45.0,@typescript/typescript-darwin-x64,7.1.0-dev.20261201.1,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-01T08:53:24Z,2026-11-30T19:09:47Z,823.6,@typescript/typescript-win32-arm64,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-01T08:53:24Z,2026-12-01T08:09:45Z,43.6,@typescript/typescript-win32-arm64,7.1.0-dev.20261201.1,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-01T08:53:25Z,2026-11-30T19:08:55Z,824.5,@typescript/typescript-linux-arm,7.1.0-dev.20261130.1,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-01T08:53:25Z,2026-12-01T08:07:26Z,46.0,@typescript/typescript-linux-arm,7.1.0-dev.20261201.1,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-01T08:53:25Z,2026-12-01T05:50:18Z,183.1,@openai/codex-responses-api-proxy,0.174.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:25Z,2026-12-01T08:18:51Z,34.6,@openai/codex-responses-api-proxy,0.174.0-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:26Z,2026-12-01T08:33:15Z,20.2,@deepseek-ai/libreoffice-kit,0.2.5,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-01T08:53:27Z,2026-12-01T07:54:37Z,58.8,apify-client,3.0.0-beta.121,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:27Z,2026-12-01T08:21:32Z,31.9,apify-client,3.0.0-beta.122,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:31Z,2026-12-01T07:44:55Z,68.6,@renovatebot/base-image,14.2.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:31Z,2026-12-01T08:43:20Z,10.2,@renovatebot/base-image,14.2.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:31Z,2026-12-01T05:31:26Z,202.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201052455-158b87a3d9549fe91ba1ba6296c12c423ebec6b7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:31Z,2026-12-01T08:45:00Z,8.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201083949-018ea42e342552b18eb6993bd47b0c95ae8d8ac0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:31Z,2026-12-01T08:46:52Z,6.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201084236-38b0e118f6b304ae719d97d6472f217c6624721e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:33Z,2026-12-01T06:41:14Z,132.3,@libp2p/crypto,5.2.1-ca7815e44,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T08:53:33Z,2026-12-01T08:06:17Z,47.3,@libp2p/crypto,5.2.1-849f0a5eb,OK,line,0,0,,GitHub Actions,True,True,30.1
