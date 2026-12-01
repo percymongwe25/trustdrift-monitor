@@ -2770,3 +2770,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T05:02:50Z,2026-12-01T04:06:10Z,56.7,@react-native/eslint-config,0.90.0-nightly-20261201-13d48c3d8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T05:02:51Z,2026-11-30T23:51:01Z,311.8,mastra,1.41.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-01T05:02:51Z,2026-12-01T04:46:50Z,16.0,mastra,1.41.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:37Z,2026-12-01T00:46:12Z,286.4,@neon/config,1.14.11,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T05:32:37Z,2026-12-01T04:34:37Z,58.0,@neon/config,1.14.13,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-01T05:32:38Z,2026-12-01T01:31:11Z,241.4,@openai/codex-responses-api-proxy,0.174.0-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:38Z,2026-12-01T03:40:48Z,111.8,@openai/codex-responses-api-proxy,0.174.0-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:38Z,2026-12-01T04:13:11Z,79.4,@copilotkit/a2ui-renderer,1.88.1-canary.openbot-thread-after,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:39Z,2026-11-30T04:30:38Z,1502.0,@fluentui/react-image,0.0.0-nightly-20261130-0407.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-01T05:32:39Z,2026-12-01T04:30:06Z,62.6,@fluentui/react-image,0.0.0-nightly-20261201-0406.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-01T05:32:42Z,2026-11-28T18:36:36Z,3536.1,@renovatebot/base-image,14.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:42Z,2026-12-01T05:03:53Z,28.8,@renovatebot/base-image,14.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:42Z,2026-11-30T23:45:06Z,347.6,@mastra/client-js,1.63.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:42Z,2026-12-01T04:39:22Z,53.3,@mastra/client-js,1.63.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:42Z,2026-12-01T05:25:06Z,7.6,@mastra/client-js,1.63.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:44Z,2026-12-01T03:38:55Z,113.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201033424-d7ace31fe0aa1cca0428a8d82c696e8408dfbd7a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:44Z,2026-12-01T04:04:58Z,87.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201040058-0420bf8eb05625c9f8f493d24cd8344903df4ce0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:44Z,2026-12-01T04:34:52Z,57.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201043132-fd50982a720d80a830eb6ddcc78a453188df0148,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:44Z,2026-12-01T05:02:46Z,30.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201045758-6b46b33a95a535879ad63fc51824e798d578e30f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:44Z,2026-12-01T05:31:26Z,1.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261201052455-158b87a3d9549fe91ba1ba6296c12c423ebec6b7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:45Z,2026-11-30T21:06:20Z,506.4,windmill-client,1.894.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:45Z,2026-12-01T04:22:26Z,70.3,windmill-client,1.894.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:46Z,2026-12-01T03:34:21Z,118.4,@prisma/orm-family-sql,8.0.1-dev.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-01T05:32:46Z,2026-12-01T04:11:42Z,81.1,@prisma/orm-family-sql,8.0.1-dev.33,OK,line,0,0,,GitHub Actions,True,True,30.0
