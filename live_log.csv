@@ -2836,3 +2836,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T07:02:59Z,2026-12-01T06:41:14Z,21.8,@libp2p/crypto,5.2.1-ca7815e44,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-01T07:03:01Z,2026-12-01T04:11:42Z,171.3,@prisma/orm-family-sql,8.0.1-dev.33,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-01T07:03:01Z,2026-12-01T06:41:11Z,21.8,@prisma/orm-family-sql,8.0.1-dev.34,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T07:32:45Z,2026-12-01T07:20:48Z,12.0,fork-ts-checker-webpack-plugin,9.2.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T07:32:47Z,2026-11-30T07:25:46Z,1447.0,@payloadcms/plugin-search,4.0.0-canary.20261130,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T07:32:47Z,2026-12-01T07:31:02Z,1.7,@payloadcms/plugin-search,4.0.0-canary.20261201,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T07:32:48Z,2026-12-01T07:24:32Z,8.3,@unkey/api,3.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T07:32:48Z,2026-12-01T06:27:09Z,65.7,@materializeinc/sql-pretty,26.54.0-dev.0.25695,OK,line,0,0,,def-,False,False,30.1
+2026-12-01T07:32:48Z,2026-12-01T07:09:54Z,22.9,@materializeinc/sql-pretty,26.54.0-dev.0.25696,OK,line,0,0,,def-,False,False,30.1
+2026-12-01T07:32:49Z,2026-12-01T07:30:54Z,1.9,ts-loader,10.0.0-beta.2,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T07:32:49Z,2026-11-30T23:06:53Z,505.9,@prisma/client-runtime-utils,7.11.0-dev.13,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T07:32:49Z,2026-12-01T07:25:52Z,7.0,@prisma/client-runtime-utils,7.11.0-dev.14,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T07:32:50Z,2026-12-01T06:28:49Z,64.0,slate-react,0.147.7-20261201062603,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T07:32:50Z,2026-12-01T06:35:34Z,57.3,slate-react,0.147.7-20261201063217,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-01T07:32:50Z,2026-12-01T06:42:39Z,50.2,slate-react,0.147.7-20261201063822,OK,line,0,0,,GitHub Actions,True,True,30.1
