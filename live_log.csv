@@ -4312,3 +4312,51 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T06:33:04Z,2026-12-01T23:51:14Z,401.8,eslint-config-next,16.5.0-canary.77,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T06:33:04Z,2026-12-02T06:03:47Z,29.3,eslint-config-next,16.5.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T06:33:05Z,2026-12-02T06:02:55Z,30.2,@tanstack/db,1.0.0-rc.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:49Z,2026-12-01T23:51:19Z,431.5,@next/eslint-plugin-next,16.5.0-canary.77,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:49Z,2026-12-02T06:02:03Z,60.8,@next/eslint-plugin-next,16.5.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:50Z,2026-12-02T06:00:12Z,62.6,@tanstack/react-db,1.0.0-rc.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:50Z,2026-12-02T06:00:19Z,62.5,@tanstack/db-ivm,1.0.0-rc.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:50Z,2026-12-02T05:37:32Z,85.3,bole,6.0.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:50Z,2026-12-01T21:00:44Z,602.1,@pulumi/docker-build,0.1.0-alpha.1796157373,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-02T07:02:50Z,2026-12-02T06:15:49Z,47.0,@pulumi/docker-build,0.1.0-alpha.1796190918,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:51Z,2026-12-01T06:12:50Z,1490.0,@lucide/vue,1.85.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:51Z,2026-12-02T06:17:15Z,45.6,@lucide/vue,1.86.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:51Z,2026-12-02T02:54:31Z,248.3,@oclif/plugin-update,5.0.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:51Z,2026-12-02T05:52:37Z,70.2,@oclif/plugin-update,5.0.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:52Z,2026-12-02T06:00:41Z,62.2,@tanstack/query-db-collection,1.5.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:52Z,2026-12-02T01:13:47Z,349.1,@ckeditor/ckeditor5-image,0.0.0-nightly-20261202.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T07:02:52Z,2026-12-02T06:30:33Z,32.3,@ckeditor/ckeditor5-image,49.2.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T07:02:54Z,2026-12-02T01:13:42Z,349.2,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261202.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T07:02:54Z,2026-12-02T06:29:15Z,33.6,@ckeditor/ckeditor5-remove-format,49.2.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T07:02:54Z,2026-12-02T01:13:36Z,349.3,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261202.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T07:02:54Z,2026-12-02T06:29:30Z,33.4,@ckeditor/ckeditor5-markdown-gfm,49.2.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T07:02:56Z,2026-12-02T01:14:44Z,348.2,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261202.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T07:02:56Z,2026-12-02T06:30:21Z,32.6,@ckeditor/ckeditor5-easy-image,49.2.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T07:02:57Z,2026-12-01T04:34:37Z,1588.3,@neon/config,1.14.13,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T07:02:57Z,2026-12-02T06:58:42Z,4.3,@neon/config,1.14.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T07:02:58Z,2026-12-02T02:23:07Z,279.8,@openai/codex-responses-api-proxy,0.173.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:58Z,2026-12-02T06:33:38Z,29.3,@openai/codex-responses-api-proxy,0.175.0-alpha.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:02:58Z,2026-12-02T01:36:00Z,327.0,@google/gemini-cli,0.73.0-nightly.20261202.ge98c23e8a,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-02T07:02:58Z,2026-12-02T05:47:23Z,75.6,@google/gemini-cli,0.72.0,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-02T07:02:58Z,2026-12-02T06:20:24Z,42.6,@google/gemini-cli,0.73.0-preview.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T07:03:01Z,2026-12-02T06:01:22Z,61.6,@tanstack/electric-db-collection,1.0.0-rc.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:01Z,2026-12-02T06:35:42Z,27.3,@tsdown/css,0.23.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:01Z,2026-12-02T05:24:04Z,99.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202051924-59192252910cfbee3356393f18e6e2a5395a083a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:01Z,2026-12-02T06:27:29Z,35.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202062223-93a199de82b8a41b13c3928abcb3236464a70903,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:01Z,2026-12-02T06:37:51Z,25.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202063347-a313044884f4f021abc35b10cd8c579cb2d7ce74,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:02Z,2026-12-01T06:20:54Z,1482.1,@ionic/angular,9.0.15-nightly.20261201,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:02Z,2026-12-02T06:20:12Z,42.8,@ionic/angular,9.0.15-nightly.20261202,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:03Z,2026-12-02T06:48:50Z,14.2,@expressots/cli,4.3.1,OK,line,0,0,,rsaz,False,False,30.0
+2026-12-02T07:03:04Z,2026-12-02T01:57:41Z,305.4,@prisma/orm-family-sql,8.0.1-dev.40,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:04Z,2026-12-02T06:13:15Z,49.8,@prisma/orm-family-sql,8.0.1-dev.41,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:05Z,2026-12-02T01:16:41Z,346.4,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261202.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T07:03:05Z,2026-12-02T06:32:45Z,30.3,@ckeditor/ckeditor5-format-painter,49.2.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T07:03:05Z,2026-12-02T05:43:25Z,79.7,@materializeinc/sql-pretty,26.54.0-dev.0.25731,OK,line,0,0,,def-,False,False,30.0
+2026-12-02T07:03:05Z,2026-12-02T06:45:37Z,17.5,@materializeinc/sql-pretty,26.54.0-dev.0.25732,OK,line,0,0,,def-,False,False,30.0
+2026-12-02T07:03:06Z,2026-11-27T14:47:42Z,6735.4,@vaadin/date-picker,25.4.0-beta3,OK,line,0,0,,vaadin-owner,False,False,30.0
+2026-12-02T07:03:06Z,2026-12-02T06:36:05Z,27.0,@vaadin/date-picker,25.4.0-rc1,OK,line,0,0,,vaadin-owner,False,False,30.0
+2026-12-02T07:03:07Z,2026-12-01T10:39:43Z,1223.4,viem,0.0.0-pr-5702-3ec1aab,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:07Z,2026-12-02T06:04:18Z,58.8,viem,0.0.0-b83347c8b2f0be56e45c56c74ecbd289be50b942,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:07Z,2026-12-02T06:32:26Z,30.7,viem,0.0.0-pr-5708-d018de6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:07Z,2026-12-02T07:00:29Z,2.6,viem,0.0.0-pr-5709-bc99c92,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:03:08Z,2026-12-02T06:28:16Z,34.9,rolldown-plugin-dts,0.30.3,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	2a8e061c28	2026-12-02T01:14:44Z
-@ckeditor/ckeditor5-format-painter	2a8e061c28	2026-12-02T01:16:41Z
-@ckeditor/ckeditor5-image	2a8e061c28	2026-12-02T01:13:47Z
-@ckeditor/ckeditor5-markdown-gfm	2a8e061c28	2026-12-02T01:13:36Z
-@ckeditor/ckeditor5-remove-format	2a8e061c28	2026-12-02T01:13:42Z
+@ckeditor/ckeditor5-easy-image	25a18c1ee8	2026-12-02T06:30:21Z
+@ckeditor/ckeditor5-format-painter	25a18c1ee8	2026-12-02T06:32:45Z
+@ckeditor/ckeditor5-image	25a18c1ee8	2026-12-02T06:30:33Z
+@ckeditor/ckeditor5-markdown-gfm	25a18c1ee8	2026-12-02T06:29:30Z
+@ckeditor/ckeditor5-remove-format	25a18c1ee8	2026-12-02T06:29:15Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -964,7 +964,7 @@
 @expo/template-file	80beaadb9f	2026-11-27T05:00:24Z
 @expo/turtle-spawn	e99ab66f12	2026-11-27T05:00:24Z
 @expo/xcpretty	6e06eec5ac	2026-11-27T05:00:24Z
-@expressots/cli	8546022c9b	2026-11-29T01:35:38Z
+@expressots/cli	f3a9ea3a7b	2026-12-02T06:48:50Z
 @factorialco/specbandit	c5f119dcf9	2026-11-27T05:00:24Z
 @fal-ai/client	43e96273a9	2026-11-29T01:35:38Z
 @fallow-cli/linux-x64-gnu	a5fbd82ac7	2026-12-01T15:08:41Z
@@ -1071,7 +1071,7 @@
 @google-cloud/sql	d897171621	2026-11-27T05:00:24Z
 @google-cloud/storage	073714c559	2026-11-29T01:35:38Z
 @google-cloud/tasks	23d78ae339	2026-11-29T01:35:38Z
-@google/gemini-cli	2f0314f724	2026-12-02T01:36:00Z
+@google/gemini-cli	cd6ad10b05	2026-12-02T06:20:24Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
 @grafana/e2e-selectors	805c6aa52f	2026-12-02T02:09:00Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	c768fa6d87	2026-11-27T05:00:24Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	ccc574877f	2026-12-02T05:24:04Z
+@graphql-mesh/string-interpolation	6af92ad682	2026-12-02T06:37:51Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	145372aaac	2026-11-29T01:35:38Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	34924687f5	2026-12-01T06:20:54Z
+@ionic/angular	77b1c7585c	2026-12-02T06:20:12Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1341,7 +1341,7 @@
 @lovable.dev/vite-plugin-dev-server-bridge	06d71764aa	2026-11-27T05:00:24Z
 @lovable.dev/vite-tanstack-config	6614a27d94	2026-11-27T05:00:24Z
 @lucide/angular	5dc2bdcee0	2026-11-28T06:08:14Z
-@lucide/vue	64567955f6	2026-12-01T06:12:50Z
+@lucide/vue	461cd5dcd7	2026-12-02T06:17:15Z
 @lukeed/uuid	8ba95b50ef	2026-11-29T01:35:38Z
 @lwc/babel-plugin-component	c4437012a5	2026-11-29T01:35:38Z
 @lwc/engine-server	75948ea237	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	c92d9f2317	2026-12-02T05:43:25Z
+@materializeinc/sql-pretty	5dc9790cf8	2026-12-02T06:45:37Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	c65e42c1ce	2026-11-27T05:00:24Z
@@ -1519,7 +1519,7 @@
 @native-html/transient-render-engine	dfd1adac99	2026-11-27T05:00:24Z
 @neoconfetti/react	b642f7bd9c	2026-11-29T01:35:38Z
 @neon/auth	f128bbf670	2026-11-27T05:00:24Z
-@neon/config	79f0b5e598	2026-12-01T04:34:37Z
+@neon/config	058946ebe9	2026-12-02T06:58:42Z
 @neondatabase/api-client	00477211de	2026-11-27T05:00:24Z
 @neondatabase/auth	5210ed2d61	2026-11-27T05:00:24Z
 @neondatabase/auth-ui	dfe3273f80	2026-11-27T05:00:24Z
@@ -1549,7 +1549,7 @@
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	513a9c0488	2026-12-02T06:02:08Z
 @next/env	513a9c0488	2026-12-02T06:02:16Z
-@next/eslint-plugin-next	728997ff82	2026-12-01T23:51:19Z
+@next/eslint-plugin-next	513a9c0488	2026-12-02T06:02:03Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -1608,7 +1608,7 @@
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
 @oclif/plugin-plugins	7e73d13579	2026-11-27T05:00:24Z
-@oclif/plugin-update	b49c819c31	2026-12-02T02:54:31Z
+@oclif/plugin-update	ae3c2007be	2026-12-02T05:52:37Z
 @oclif/test	aa16173b23	2026-11-27T05:00:24Z
 @octokit/auth-action	470ddfb862	2026-11-29T01:35:38Z
 @octokit/auth-token	d116c77fe0	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	416b1152d8	2026-12-02T02:23:07Z
+@openai/codex-responses-api-proxy	421c6191cf	2026-12-02T06:33:38Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	3be19eb6e7	2026-11-29T01:35:38Z
 @prisma/management-api-sdk	1327c3a169	2026-12-01T15:46:50Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	421d8d2a2c	2026-12-02T01:57:41Z
+@prisma/orm-family-sql	b5a94b5567	2026-12-02T06:13:15Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -1834,7 +1834,7 @@
 @protobufjs/eventemitter	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/fetch	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/path	0fff78a841	2026-11-27T08:52:51Z
-@pulumi/docker-build	10d7631581	2026-12-01T21:00:44Z
+@pulumi/docker-build	8a2609af3b	2026-12-02T06:15:49Z
 @pushforge/builder	049f1cb6f1	2026-11-27T08:52:51Z
 @qdrant/openapi-typescript-fetch	6abaa09dce	2026-11-27T08:52:51Z
 @quasar/vite-plugin	3de527eb58	2026-11-27T08:52:51Z
@@ -2437,11 +2437,11 @@
 @tanstack/arktype-adapter	637f9b7710	2026-11-27T08:52:51Z
 @tanstack/browser-db-sqlite-persistence	33d4b5b66d	2026-12-02T06:01:24Z
 @tanstack/db	33d4b5b66d	2026-12-02T06:02:55Z
-@tanstack/db-ivm	0144d72801	2026-11-29T01:35:38Z
+@tanstack/db-ivm	e89c7acd49	2026-12-02T06:00:19Z
 @tanstack/db-sqlite-persistence-core	33d4b5b66d	2026-12-02T06:00:53Z
 @tanstack/devtools-event-bus	7a24385a7a	2026-11-27T08:52:51Z
 @tanstack/devtools-event-client	d55890442d	2026-11-29T01:35:38Z
-@tanstack/electric-db-collection	88b27d09e5	2026-11-27T08:52:51Z
+@tanstack/electric-db-collection	33d4b5b66d	2026-12-02T06:01:22Z
 @tanstack/eslint-config	73e0add001	2026-11-27T08:52:51Z
 @tanstack/eslint-plugin-query	e68e634ccd	2026-11-29T01:35:38Z
 @tanstack/eslint-plugin-router	a2a5b7480e	2026-11-27T08:52:51Z
@@ -2451,9 +2451,9 @@
 @tanstack/markdown	3da1a629af	2026-11-29T01:35:38Z
 @tanstack/nitro-v2-vite-plugin	4a785bd963	2026-11-27T08:52:51Z
 @tanstack/offline-transactions	3da1a629af	2026-11-27T08:52:51Z
-@tanstack/query-db-collection	66abc25dea	2026-11-27T08:52:51Z
+@tanstack/query-db-collection	740cc5e9c5	2026-12-02T06:00:41Z
 @tanstack/query-devtools	90afc44494	2026-11-27T08:52:51Z
-@tanstack/react-db	88b27d09e5	2026-11-27T08:52:51Z
+@tanstack/react-db	33d4b5b66d	2026-12-02T06:00:12Z
 @tanstack/react-form	53bb0a7634	2026-11-27T08:52:51Z
 @tanstack/react-query	5370c06dfb	2026-11-29T01:35:38Z
 @tanstack/react-query-devtools	b4d4f8a7cb	2026-11-27T08:52:51Z
@@ -2585,7 +2585,7 @@
 @ts-stack/markdown	bdb8d6c656	2026-11-27T08:52:51Z
 @tscircuit/image-utils	c99e1c3469	2026-11-27T08:52:51Z
 @tsd/typescript	6b198ed66b	2026-11-27T08:52:51Z
-@tsdown/css	a1c4e31baf	2026-11-27T08:52:51Z
+@tsdown/css	4c6e361fb7	2026-12-02T06:35:42Z
 @tslab/typescript-for-tslab	2cb92278a5	2026-11-27T08:52:51Z
 @tsoa/cli	eb1d511041	2026-11-29T01:35:38Z
 @tsparticles/plugin-blend	af9fbb7139	2026-11-27T08:52:51Z
@@ -2968,7 +2968,7 @@
 @usewaypoint/document-core	84ecd06228	2026-11-27T08:52:51Z
 @usewaypoint/email-builder	c64aead384	2026-11-27T08:52:51Z
 @uwdata/mosaic-sql	5a52f2ae57	2026-11-27T08:52:51Z
-@vaadin/date-picker	9d739e968f	2026-11-27T14:47:42Z
+@vaadin/date-picker	d074b11046	2026-12-02T06:36:05Z
 @vaadin/date-time-picker	9d739e968f	2026-11-27T14:48:25Z
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	09004b2917	2026-11-27T08:52:51Z
@@ -3554,7 +3554,7 @@ blueimp-file-upload	4b367a4aa5	2026-11-27T18:37:23Z
 blueimp-load-image	004ae03132	2026-11-27T18:37:23Z
 bnf-parser	4a094a52de	2026-11-27T18:37:23Z
 body-parser-xml	b0b165340c	2026-11-27T18:37:23Z
-bole	abf1e23d6d	2026-11-29T01:35:38Z
+bole	bea6dc54b9	2026-12-02T05:37:32Z
 bootstrap-daterangepicker	2cf98bf3cc	2026-11-27T18:37:23Z
 bootstrap-sass	45a15d85fb	2026-11-27T18:37:23Z
 bootstrap.native	de2e1dafa3	2026-11-29T01:35:38Z
@@ -6168,7 +6168,7 @@ roarr	227528464a	2026-11-28T01:43:37Z
 robots-parser	f49924474c	2026-11-28T01:43:37Z
 robust-compress	b642f7bd9c	2026-11-28T01:43:37Z
 rocambole-token	3da1a629af	2026-11-29T01:35:38Z
-rolldown-plugin-dts	16eda3be9b	2026-11-28T01:43:37Z
+rolldown-plugin-dts	f683579638	2026-12-02T06:28:16Z
 rolldown-string	acb6110978	2026-11-28T01:43:37Z
 rollup-plugin-brotli	2cf98bf3cc	2026-11-28T01:43:37Z
 rollup-plugin-dts	3f7b8b12e7	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	e5519d2c6f	2026-12-01T10:39:43Z
+viem	37b9ede06d	2026-12-02T07:00:29Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
