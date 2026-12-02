@@ -1575,7 +1575,7 @@
 @node-redis/time-series	63498e83a9	2026-11-27T05:00:24Z
 @nodelib/fs.stat	1e2a2dc6ff	2026-11-27T05:00:24Z
 @nomicfoundation/hardhat-mocha	a2eab543d5	2026-11-27T05:00:24Z
-@notionhq/client	a83a954d87	2026-12-01T17:03:13Z
+@notionhq/client	856060f180	2026-12-02T01:56:48Z
 @notionhq/notion-mcp-server	8779a2c26a	2026-11-29T01:35:38Z
 @npmcli/agent	d1e793fb35	2026-11-27T05:00:24Z
 @npmcli/config	3c805e9d6a	2026-11-29T01:35:38Z
@@ -1608,7 +1608,7 @@
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
 @oclif/plugin-plugins	7e73d13579	2026-11-27T05:00:24Z
-@oclif/plugin-update	935225cdb8	2026-12-01T20:04:29Z
+@oclif/plugin-update	b49c819c31	2026-12-02T02:54:31Z
 @oclif/test	aa16173b23	2026-11-27T05:00:24Z
 @octokit/auth-action	470ddfb862	2026-11-29T01:35:38Z
 @octokit/auth-token	d116c77fe0	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	a19162d13e	2026-12-01T22:12:55Z
+@openai/codex-responses-api-proxy	416b1152d8	2026-12-02T02:23:07Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2035,7 +2035,7 @@
 @rx-angular/template	2271cb7dea	2026-11-27T08:52:51Z
 @sagold/json-pointer	b1b9f7da5d	2026-11-27T08:52:51Z
 @sagold/json-query	e86d595027	2026-11-27T08:52:51Z
-@salesforce/cli	ed56800b75	2026-12-01T02:40:38Z
+@salesforce/cli	0ba2a039d1	2026-12-02T02:52:58Z
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	3ed35334d2	2026-12-01T18:42:09Z
+groq	f1c1cb39e4	2026-12-02T02:08:18Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	a9c77beed2	2026-11-27T18:37:23Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	f7085d4db8	2026-12-01T23:37:46Z
+mastra	a5f482e40c	2026-12-02T02:11:36Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -5436,7 +5436,7 @@ oc-client-browser	5045fd5a62	2026-11-28T01:43:37Z
 oci-queue	f80adf164c	2026-11-28T01:43:37Z
 oci-redis	f80adf164c	2026-11-28T01:43:37Z
 oci-servicemanagerproxy	f80adf164c	2026-11-29T01:35:38Z
-oclif	c4bf2102c0	2026-12-01T19:07:00Z
+oclif	f858df55ca	2026-12-02T02:36:51Z
 octokit-auth-probot	db406499e2	2026-11-28T01:43:37Z
 odata-v4-parser	f5f2a593d9	2026-11-28T01:43:37Z
 odiff-bin	3216ec26ac	2026-11-28T01:43:37Z
@@ -5450,7 +5450,7 @@ onecolor	90147a7ff5	2026-11-28T01:43:37Z
 oneline	8020a1a0ec	2026-11-28T01:43:37Z
 onnxruntime-common	77076a3afa	2026-11-28T01:43:37Z
 open-color	8d6dbc581c	2026-11-28T01:43:37Z
-openai	3740ff0732	2026-12-01T23:10:55Z
+openai	6b0554d36d	2026-12-02T02:47:48Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
@@ -6903,7 +6903,7 @@ vue-clipboard3	0ff4cd303a	2026-11-28T01:43:37Z
 vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	41307ae76a	2026-11-29T01:35:38Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
-vue-component-meta	2f65f4cfaa	2026-12-01T01:42:38Z
+vue-component-meta	b4599f64d3	2026-12-02T02:40:39Z
 vue-component-type-helpers	2f65f4cfaa	2026-12-01T01:41:51Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z

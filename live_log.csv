@@ -4180,3 +4180,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T02:32:39Z,2026-12-02T01:16:41Z,76.0,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261202.0,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-02T02:32:40Z,2026-12-02T00:07:03Z,145.6,@materializeinc/sql-pretty,26.54.0-dev.0.25728,OK,line,0,0,,def-,False,False,30.0
 2026-12-02T02:32:40Z,2026-12-02T01:08:10Z,84.5,@materializeinc/sql-pretty,26.54.0-dev.0.25729,OK,line,0,0,,def-,False,False,30.0
+2026-12-02T03:02:37Z,2026-12-01T23:10:55Z,231.7,openai,7.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:37Z,2026-12-02T02:47:48Z,14.8,openai,7.68.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:39Z,2026-12-01T18:42:09Z,500.5,groq,6.26.0,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-02T03:02:39Z,2026-12-02T01:32:07Z,90.5,groq,6.26.1-next.14,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-02T03:02:39Z,2026-12-02T01:33:34Z,89.1,groq,7.0.0-next-major.20261202013027,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-02T03:02:39Z,2026-12-02T02:06:34Z,56.1,groq,6.27.0-next.16,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-02T03:02:39Z,2026-12-02T02:08:18Z,54.3,groq,7.0.0-next-major.20261202020339,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-02T03:02:41Z,2026-12-01T17:03:13Z,599.5,@notionhq/client,5.33.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:41Z,2026-12-02T01:56:48Z,65.9,@notionhq/client,5.34.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:41Z,2026-12-01T01:42:38Z,1520.0,vue-component-meta,4.0.0-alpha.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:41Z,2026-12-02T02:40:39Z,22.0,vue-component-meta,4.0.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:42Z,2026-12-01T23:37:46Z,204.9,mastra,1.41.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:42Z,2026-12-02T02:11:36Z,51.1,mastra,1.41.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:54Z,2026-12-01T20:04:29Z,418.4,@oclif/plugin-update,5.0.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:54Z,2026-12-02T02:54:31Z,8.4,@oclif/plugin-update,5.0.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:55Z,2026-12-01T22:12:55Z,290.0,@openai/codex-responses-api-proxy,0.174.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:55Z,2026-12-02T02:23:07Z,39.8,@openai/codex-responses-api-proxy,0.173.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:56Z,2026-12-01T02:40:38Z,1462.3,@salesforce/cli,2.161.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:02:56Z,2026-12-02T02:52:58Z,10.0,@salesforce/cli,2.161.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:03:08Z,2026-12-01T19:07:00Z,476.1,oclif,6.0.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:03:08Z,2026-12-02T02:36:51Z,26.3,oclif,6.0.18,OK,line,0,0,,GitHub Actions,True,True,30.0
