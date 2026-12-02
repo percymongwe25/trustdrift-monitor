@@ -5485,3 +5485,29 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T19:33:21Z,2026-12-02T17:51:33Z,101.8,@medusajs/test-utils,2.23.2-snapshot-20261202174351,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
 2026-12-02T19:33:21Z,2026-12-02T17:57:07Z,96.2,@medusajs/test-utils,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T19:33:21Z,2026-12-02T18:21:01Z,72.3,@infisical/cli,0.45.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T20:02:48Z,2026-12-02T19:56:00Z,6.8,@opentelemetry/propagator-b3,3.1.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:48Z,2026-12-02T19:57:55Z,4.9,@opentelemetry/exporter-logs-otlp-proto,0.302.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:48Z,2026-12-02T18:41:41Z,81.1,@buoy-gg/highlight-updates,7.0.108,OK,line,0,0,,lovesworking,False,False,30.1
+2026-12-02T20:02:49Z,2026-12-02T16:17:27Z,225.4,@clerk/react-router,3.7.13-canary.v20261202161021,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:49Z,2026-12-02T19:08:33Z,54.3,@clerk/react-router,3.7.13-canary.v20261202190326,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:49Z,2026-12-02T19:21:53Z,40.9,@clerk/react-router,3.7.13-canary.v20261202191612,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:49Z,2026-12-02T19:35:33Z,27.3,@clerk/react-router,3.7.13-canary.v20261202193015,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:49Z,2026-12-02T19:50:38Z,12.2,@clerk/react-router,3.7.13-canary.v20261202194512,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:50Z,2026-12-02T17:55:57Z,126.9,@materializeinc/sql-pretty,26.53.0,OK,line,0,0,,def-,False,False,30.1
+2026-12-02T20:02:50Z,2026-12-02T19:13:44Z,49.1,@materializeinc/sql-pretty,26.54.0-dev.0.25744,OK,line,0,0,,def-,False,False,30.1
+2026-12-02T20:02:51Z,2026-12-02T19:58:18Z,4.5,@opentelemetry/instrumentation-xml-http-request,0.302.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:51Z,2026-12-02T00:01:37Z,1201.2,@nx/eslint-plugin,24.2.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:51Z,2026-12-02T19:40:13Z,22.6,@nx/eslint-plugin,24.2.0-canary.20261202-701a4ff,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:52Z,2026-12-02T16:17:26Z,225.4,@clerk/react,6.19.8-canary.v20261202161021,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:52Z,2026-12-02T19:08:34Z,54.3,@clerk/react,6.19.8-canary.v20261202190326,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:52Z,2026-12-02T19:20:02Z,42.8,@clerk/react,6.19.8-canary.v20261202191612,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:52Z,2026-12-02T19:35:12Z,27.7,@clerk/react,6.19.8-canary.v20261202193015,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:52Z,2026-12-02T19:53:09Z,9.7,@clerk/react,6.19.8-canary.v20261202194512,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:53Z,2026-12-02T19:10:06Z,52.8,groq,6.27.0,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T20:02:53Z,2026-12-02T19:43:37Z,19.3,groq,7.0.0-next-major.20261202194155,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T20:02:53Z,2026-12-02T19:50:45Z,12.1,groq,7.0.0-next-major.20261202194838,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T20:02:54Z,2026-12-02T00:01:08Z,1201.8,@nx/webpack,24.2.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:54Z,2026-12-02T19:41:14Z,21.7,@nx/webpack,24.2.0-canary.20261202-701a4ff,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:56Z,2026-12-02T00:02:06Z,1200.8,@nx/angular,24.2.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:56Z,2026-12-02T19:40:43Z,22.2,@nx/angular,24.2.0-canary.20261202-701a4ff,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T20:02:58Z,2026-12-02T19:56:54Z,6.1,@amplitude/experiment-js-client,1.25.0,OK,line,0,0,,GitHub Actions,True,True,30.1

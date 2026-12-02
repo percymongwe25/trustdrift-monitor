@@ -84,7 +84,7 @@
 @alwaysmeticulous/session-filters	87708f60e0	2026-11-27T16:28:33Z
 @alwaysmeticulous/tunnels-client	990351a65f	2026-11-27T05:00:24Z
 @amplitude/ampli	0a55666fcf	2026-11-27T05:00:24Z
-@amplitude/experiment-js-client	50f1068b1a	2026-11-27T05:00:24Z
+@amplitude/experiment-js-client	46ccba46b7	2026-12-02T19:56:54Z
 @amplitude/experiment-node-server	694d48f5fe	2026-11-29T01:35:38Z
 @amplitude/plugin-session-replay-react-native	49da99669c	2026-11-27T05:00:24Z
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
@@ -471,7 +471,7 @@
 @bundle-stats/plugin-webpack-validate	a9da11687c	2026-11-27T05:00:24Z
 @bundled-es-modules/cookie	8ba95b50ef	2026-11-27T05:00:24Z
 @bundled-es-modules/tough-cookie	54cb2f2d8b	2026-11-29T01:35:38Z
-@buoy-gg/highlight-updates	33782b6bf9	2026-11-29T01:35:38Z
+@buoy-gg/highlight-updates	197bda4342	2026-12-02T18:41:41Z
 @bytedance/doudian-open-cli	7367370aeb	2026-11-29T01:35:38Z
 @c15t/astro	e741a01051	2026-11-27T05:00:24Z
 @c15t/nextjs	ee83a650a4	2026-11-27T05:00:24Z
@@ -531,8 +531,8 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	7dc04d0571	2026-12-02T16:17:26Z
-@clerk/react-router	86d5bca930	2026-12-02T16:17:27Z
+@clerk/react	07976b2e48	2026-12-02T19:53:09Z
+@clerk/react-router	ecf628ceee	2026-12-02T19:50:38Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	003c15e059	2026-12-02T17:55:57Z
+@materializeinc/sql-pretty	bdcd0900ac	2026-12-02T19:13:44Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -1601,9 +1601,9 @@
 @nuxt/vite-server	82a54d155f	2026-11-30T16:09:04Z
 @nuxtjs/eslint-config	aa2e535413	2026-11-29T01:35:38Z
 @nuxtjs/eslint-module	f97c2cc858	2026-11-27T05:00:24Z
-@nx/angular	eccd531be0	2026-12-02T00:02:06Z
-@nx/eslint-plugin	eccd531be0	2026-12-02T00:01:37Z
-@nx/webpack	eccd531be0	2026-12-02T00:01:08Z
+@nx/angular	a70deddda7	2026-12-02T19:40:43Z
+@nx/eslint-plugin	a70deddda7	2026-12-02T19:40:13Z
+@nx/webpack	a70deddda7	2026-12-02T19:41:14Z
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
@@ -1651,7 +1651,7 @@
 @opentelemetry/api	a2f534ed41	2026-11-27T05:00:24Z
 @opentelemetry/api-logs	35b34f9f62	2026-11-27T05:00:24Z
 @opentelemetry/browser-api	b3a51962bf	2026-12-02T05:29:33Z
-@opentelemetry/exporter-logs-otlp-proto	4dea36f018	2026-11-27T05:00:24Z
+@opentelemetry/exporter-logs-otlp-proto	3a944b7b5d	2026-12-02T19:57:55Z
 @opentelemetry/instrumentation-bunyan	53095d0895	2026-11-29T01:35:38Z
 @opentelemetry/instrumentation-connect	77931bce1b	2026-11-27T05:00:24Z
 @opentelemetry/instrumentation-express	913b02b4e8	2026-11-29T01:35:38Z
@@ -1666,9 +1666,9 @@
 @opentelemetry/instrumentation-router	9a638ab4f2	2026-11-27T05:00:24Z
 @opentelemetry/instrumentation-tedious	9319cf23bd	2026-11-27T05:00:24Z
 @opentelemetry/instrumentation-winston	53095d0895	2026-11-27T05:00:24Z
-@opentelemetry/instrumentation-xml-http-request	8e43213383	2026-11-27T05:00:24Z
+@opentelemetry/instrumentation-xml-http-request	c18102e611	2026-12-02T19:58:18Z
 @opentelemetry/propagator-aws-xray	ada7a57f4e	2026-11-27T05:00:24Z
-@opentelemetry/propagator-b3	fedba65d25	2026-11-27T05:00:24Z
+@opentelemetry/propagator-b3	ece4a4a550	2026-12-02T19:56:00Z
 @opentelemetry/redis-common	15ee16d2b6	2026-11-27T05:00:24Z
 @opentelemetry/sql-common	9261643042	2026-11-27T05:00:24Z
 @openuidev/observability	31f857e27b	2026-11-27T05:00:24Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	789259330e	2026-12-02T19:10:06Z
+groq	c97b0d1cb9	2026-12-02T19:50:45Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
