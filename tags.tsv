@@ -531,7 +531,7 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	4e6d1b0cfb	2026-12-02T10:37:56Z
+@clerk/react	abe68b6cd2	2026-12-02T13:20:09Z
 @clerk/react-router	defd3df92c	2026-12-02T13:20:40Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -2111,11 +2111,11 @@
 @sentry/mcp-server	401687bb3a	2026-11-27T08:52:51Z
 @sentry/react-native	b2ffb0ced9	2026-11-29T01:35:38Z
 @sentry/react-router	0b0704c9d5	2026-12-01T20:11:13Z
-@sentry/rollup-plugin	7cfb63f519	2026-12-01T20:11:03Z
-@sentry/server-runtime-injection	0b18cc0270	2026-12-01T20:09:17Z
-@sentry/server-utils	acea7a0e89	2026-12-01T20:12:07Z
-@sentry/vite-plugin	7cfb63f519	2026-12-01T20:11:05Z
-@sentry/webpack-plugin	7cfb63f519	2026-12-01T20:12:59Z
+@sentry/rollup-plugin	8be3747a21	2026-12-02T13:59:38Z
+@sentry/server-runtime-injection	75e1c28dce	2026-12-02T14:00:43Z
+@sentry/server-utils	c1edb87ba7	2026-12-02T14:01:41Z
+@sentry/vite-plugin	8be3747a21	2026-12-02T14:01:03Z
+@sentry/webpack-plugin	8be3747a21	2026-12-02T14:02:35Z
 @serialport/binding-mock	2514035230	2026-11-27T08:52:51Z
 @serialport/parser-cctalk	7c7889fa40	2026-11-27T08:52:51Z
 @serialport/parser-delimiter	7c7889fa40	2026-11-29T01:35:38Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	11da0e41d4	2026-12-02T12:32:07Z
-@supabase/cli-linux-x64-musl	11da0e41d4	2026-12-02T12:32:39Z
+@supabase/cli-linux-x64	cbc665511d	2026-12-02T13:10:23Z
+@supabase/cli-linux-x64-musl	cbc665511d	2026-12-02T13:10:17Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
 @supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
@@ -3449,7 +3449,7 @@ babel-plugin-preval	3939af18b8	2026-11-27T08:52:51Z
 babel-plugin-prismjs	1acd5deb30	2026-11-27T08:52:51Z
 babel-plugin-react-compiler	598bf82845	2026-11-29T01:35:38Z
 babel-plugin-react-docgen	421131c8ca	2026-11-27T08:52:51Z
-babel-plugin-react-native-web	5d91219fba	2026-11-27T16:23:48Z
+babel-plugin-react-native-web	531b70d741	2026-12-02T13:59:08Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	cedb90f64e	2026-12-02T12:59:38Z
+groq	f37fd2377b	2026-12-02T14:31:32Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	a9c77beed2	2026-11-27T18:37:23Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	5f60b91bfd	2026-12-02T12:22:19Z
+mastra	dbad9977d9	2026-12-02T12:22:19Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -5919,7 +5919,7 @@ react-native-ui-datepicker	e5d30422d1	2026-11-28T01:43:37Z
 react-native-url-polyfill	67f8d112d8	2026-11-29T01:35:38Z
 react-native-uuid	ada7a57f4e	2026-11-28T01:43:37Z
 react-native-view-shot	031ef7cbec	2026-11-28T13:33:51Z
-react-native-web	ab748b2b4a	2026-11-28T01:43:37Z
+react-native-web	4f78b7b38d	2026-12-02T13:58:36Z
 react-native-worklets	b97eaa67d0	2026-12-01T23:42:57Z
 react-native-zip-archive	e4775af20b	2026-11-28T01:43:37Z
 react-number-format	e26a27cf6d	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	498fc27b8e	2026-12-02T12:31:00Z
+supabase	df999b3b4c	2026-12-02T13:12:56Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6937,7 +6937,7 @@ vue-quill-editor	68fe4db304	2026-11-28T01:43:37Z
 vue-recaptcha	b7e5d8a1c2	2026-11-28T01:43:37Z
 vue-recaptcha-v3	8ba95b50ef	2026-11-28T01:43:37Z
 vue-resizable	970a8897c5	2026-11-28T01:43:37Z
-vue-router	8f2a71a7c9	2026-11-30T13:23:39Z
+vue-router	5a77af3467	2026-12-02T14:13:30Z
 vue-router-mock	3de527eb58	2026-11-28T01:43:37Z
 vue-runtime-helpers	0fff78a841	2026-11-28T01:43:37Z
 vue-server-renderer	a50b8d1e38	2026-11-28T01:43:37Z

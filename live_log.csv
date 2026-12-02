@@ -4737,3 +4737,42 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T14:02:39Z,2026-12-02T13:20:40Z,42.0,@clerk/react-router,3.7.13-canary.v20261202131537,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T14:02:42Z,2026-12-02T07:31:02Z,391.7,@payloadcms/plugin-search,4.0.0-canary.20261202,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T14:02:42Z,2026-12-02T13:53:12Z,9.5,@payloadcms/plugin-search,4.0.0-internal.ce3afac,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-02T14:32:42Z,2026-12-01T20:12:07Z,1100.6,@sentry/server-utils,11.22.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-02T14:32:42Z,2026-12-02T14:01:41Z,31.0,@sentry/server-utils,11.23.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-02T14:32:43Z,2026-11-27T16:23:48Z,7088.9,babel-plugin-react-native-web,0.22.0-canary-20261127-a5a05f9,OK,line,0,0,,zoontek,False,False,30.1
+2026-12-02T14:32:43Z,2026-12-02T13:21:54Z,70.8,babel-plugin-react-native-web,0.22.0-canary-20261202-7ecb792,OK,line,0,0,,zoontek,False,False,30.1
+2026-12-02T14:32:43Z,2026-12-02T13:59:08Z,33.6,babel-plugin-react-native-web,0.22.0-canary-20261202-18668de,OK,line,0,0,,zoontek,False,False,30.1
+2026-12-02T14:32:43Z,2026-12-01T20:12:59Z,1099.7,@sentry/webpack-plugin,11.22.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-02T14:32:43Z,2026-12-02T14:02:35Z,30.1,@sentry/webpack-plugin,11.23.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-02T14:32:44Z,2026-12-01T20:09:17Z,1103.5,@sentry/server-runtime-injection,11.22.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-02T14:32:44Z,2026-12-02T14:00:43Z,32.0,@sentry/server-runtime-injection,11.23.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-02T14:32:45Z,2026-11-30T13:23:39Z,2949.1,vue-router,5.6.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:45Z,2026-12-02T14:13:30Z,19.3,vue-router,5.6.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:46Z,2026-12-01T20:11:05Z,1101.7,@sentry/vite-plugin,11.22.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-02T14:32:46Z,2026-12-02T14:01:03Z,31.7,@sentry/vite-plugin,11.23.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-02T14:32:46Z,2026-12-02T13:21:52Z,70.9,react-native-web,0.22.0-canary-20261202-7ecb792,OK,line,0,0,,zoontek,False,False,30.1
+2026-12-02T14:32:46Z,2026-12-02T13:58:36Z,34.2,react-native-web,0.22.0-canary-20261202-18668de,OK,line,0,0,,zoontek,False,False,30.1
+2026-12-02T14:32:48Z,2026-12-02T12:31:00Z,121.8,supabase,3.6.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:48Z,2026-12-02T12:36:26Z,116.4,supabase,4.0.0-next.81,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:48Z,2026-12-02T13:10:34Z,82.2,supabase,3.6.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:48Z,2026-12-02T13:12:56Z,79.9,supabase,4.0.0-next.82,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:52Z,2026-12-02T12:32:07Z,120.7,@supabase/cli-linux-x64,4.0.0-next.81,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:52Z,2026-12-02T13:05:37Z,87.3,@supabase/cli-linux-x64,3.6.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:52Z,2026-12-02T13:10:23Z,82.5,@supabase/cli-linux-x64,4.0.0-next.82,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:53Z,2026-12-02T10:37:56Z,234.9,@clerk/react,6.19.8-canary.v20261202103252,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:53Z,2026-12-02T13:20:09Z,72.7,@clerk/react,6.19.8-canary.v20261202131537,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:54Z,2026-12-02T12:59:38Z,93.3,groq,6.27.0-next.33,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T14:32:54Z,2026-12-02T13:06:09Z,86.8,groq,7.0.0-next-major.20261202130429,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T14:32:54Z,2026-12-02T13:21:28Z,71.4,groq,7.0.0-next-major.20261202131754,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T14:32:54Z,2026-12-02T13:48:59Z,43.9,groq,7.0.0-next-major.20261202134714,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T14:32:54Z,2026-12-02T14:08:14Z,24.7,groq,7.0.0-next-major.20261202140634,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T14:32:54Z,2026-12-02T14:15:27Z,17.5,groq,7.0.0-next-major.20261202141322,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T14:32:54Z,2026-12-02T14:15:53Z,17.0,groq,6.27.0-next.41,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T14:32:54Z,2026-12-02T14:29:15Z,3.6,groq,6.27.0-next.43,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T14:32:54Z,2026-12-02T14:31:32Z,1.4,groq,7.0.0-next-major.20261202142656,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T14:32:56Z,2026-12-01T20:11:03Z,1101.9,@sentry/rollup-plugin,11.22.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-02T14:32:56Z,2026-12-02T13:59:38Z,33.3,@sentry/rollup-plugin,11.23.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-02T14:32:57Z,2026-12-02T12:32:39Z,120.3,@supabase/cli-linux-x64-musl,4.0.0-next.81,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:57Z,2026-12-02T13:06:38Z,86.3,@supabase/cli-linux-x64-musl,3.6.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:57Z,2026-12-02T13:10:17Z,82.7,@supabase/cli-linux-x64-musl,4.0.0-next.82,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T14:32:57Z,2026-12-02T12:22:19Z,130.6,mastra,1.41.0,OK,line,0,0,,GitHub Actions,True,True,30.1
