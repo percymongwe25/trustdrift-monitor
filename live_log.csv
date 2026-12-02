@@ -4145,3 +4145,31 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T01:32:39Z,2026-12-01T23:51:14Z,101.4,eslint-config-next,16.5.0-canary.77,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T01:32:41Z,2026-12-01T00:38:59Z,1493.7,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261201003656,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T01:32:41Z,2026-12-02T00:36:53Z,55.8,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261202003353,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:38Z,2026-12-02T01:40:01Z,22.6,css-what,8.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:38Z,2026-12-02T00:27:58Z,94.7,@analogjs/vite-plugin-angular,3.1.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:38Z,2026-12-02T01:29:43Z,32.9,@analogjs/vite-plugin-angular,3.1.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:39Z,2026-12-02T00:15:15Z,107.4,@ckeditor/ckeditor5-image,49.2.0-alpha.7,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T02:02:39Z,2026-12-02T01:13:47Z,48.9,@ckeditor/ckeditor5-image,0.0.0-nightly-20261202.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T02:02:41Z,2026-12-02T00:14:47Z,107.9,@ckeditor/ckeditor5-remove-format,49.2.0-alpha.7,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T02:02:41Z,2026-12-02T01:13:42Z,49.0,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261202.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T02:02:41Z,2026-12-02T00:15:04Z,107.6,@ckeditor/ckeditor5-markdown-gfm,49.2.0-alpha.7,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T02:02:41Z,2026-12-02T01:13:36Z,49.1,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261202.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T02:02:43Z,2026-12-02T00:14:58Z,107.7,@ckeditor/ckeditor5-easy-image,49.2.0-alpha.7,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T02:02:43Z,2026-12-02T01:14:44Z,48.0,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261202.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T02:02:44Z,2026-12-01T23:24:21Z,158.4,@mintlify/cli,4.1.120,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T02:02:44Z,2026-12-02T00:59:45Z,63.0,@mintlify/cli,4.1.121,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T02:02:47Z,2026-12-02T00:26:46Z,96.0,@analogjs/vitest-angular,3.1.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:47Z,2026-12-02T01:29:52Z,32.9,@analogjs/vitest-angular,3.1.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:48Z,2026-12-01T20:17:42Z,345.1,@google/gemini-cli,0.72.0-preview.1,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-02T02:02:48Z,2026-12-02T01:36:00Z,26.8,@google/gemini-cli,0.73.0-nightly.20261202.ge98c23e8a,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-02T02:02:49Z,2026-12-01T21:41:35Z,261.2,babel-plugin-relay,0.0.0-main-238846b7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:49Z,2026-12-02T01:50:13Z,12.6,babel-plugin-relay,0.0.0-main-36e20dbf,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:50Z,2026-12-01T13:12:56Z,769.9,proxy-chain,3.0.4-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:50Z,2026-12-02T01:40:05Z,22.7,proxy-chain,3.0.4-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:51Z,2026-12-01T23:23:52Z,159.0,mint,4.3.120,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T02:02:51Z,2026-12-02T00:54:54Z,68.0,mint,4.3.121,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T02:02:51Z,2026-12-01T23:30:54Z,152.0,@mastra/client-js,1.63.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:51Z,2026-12-02T02:01:38Z,1.2,@mastra/client-js,1.63.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:53Z,2026-12-02T01:03:54Z,59.0,@azure/msal-angular,6.4.0,OK,line,0,0,,azuread,False,False,30.0
+2026-12-02T02:02:53Z,2026-12-01T08:06:17Z,1076.6,@libp2p/crypto,5.2.1-849f0a5eb,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:02:53Z,2026-12-02T01:41:18Z,21.6,@libp2p/crypto,5.2.1-c4cc9a150,OK,line,0,0,,GitHub Actions,True,True,30.0
