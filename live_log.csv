@@ -4114,3 +4114,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T00:33:58Z,2026-12-02T00:30:30Z,3.5,@dynamic-labs/sdk-api-core,0.202.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
 2026-12-02T00:33:58Z,2026-12-01T22:55:29Z,98.5,mint,4.3.119,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-02T00:33:58Z,2026-12-01T23:23:52Z,70.1,mint,4.3.120,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T01:02:37Z,2026-12-01T15:01:45Z,600.9,@mastra/client-js,0.0.0-native-evented-20261201145635,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:37Z,2026-12-01T23:30:54Z,91.7,@mastra/client-js,1.63.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:40Z,2026-12-01T00:22:57Z,1479.7,react-native-audio-api,1.1.0-nightly-c5cf7d7-20261201,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:40Z,2026-12-02T00:22:03Z,40.6,react-native-audio-api,1.1.0-nightly-d873856-20261202,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:40Z,2026-12-01T15:21:04Z,581.6,@strapi/logger,0.0.0-experimental.1677faee8a888398519c2e721228bb596101efc9,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-02T01:02:40Z,2026-12-02T00:37:31Z,25.2,@strapi/logger,0.0.0-next.00e3bf3476cb42f51a8f344293c0c0b6e41319bd,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-02T01:02:41Z,2026-12-01T15:22:09Z,580.5,@strapi/typescript-utils,0.0.0-experimental.1677faee8a888398519c2e721228bb596101efc9,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-02T01:02:41Z,2026-12-02T00:37:31Z,25.2,@strapi/typescript-utils,0.0.0-next.00e3bf3476cb42f51a8f344293c0c0b6e41319bd,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-02T01:02:42Z,2026-12-01T17:18:48Z,463.9,@prismicio/client,7.23.1-canary.7de7952,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:42Z,2026-12-01T23:13:06Z,109.6,@prismicio/client,7.23.1-pr.503.1f59601,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:44Z,2026-11-30T17:48:08Z,1874.6,eslint-plugin-ember,13.11.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:44Z,2026-12-01T23:26:46Z,96.0,eslint-plugin-ember,13.11.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:47Z,2026-12-02T00:24:50Z,37.9,@cesium/core,0.1.2,NO-BASELINE,none,0,0,,jjhembd,False,False,30.0
+2026-12-02T01:02:47Z,2026-12-01T21:17:32Z,225.3,@privy-io/expo,0.81.0-snapshot-20261201210808,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T01:02:47Z,2026-12-02T00:04:03Z,58.7,@privy-io/expo,0.81.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T01:02:49Z,2026-12-01T00:29:54Z,1472.9,@angular/fire,22.0.1-canary.20261127012158.sha-07d7ee4,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T01:02:49Z,2026-12-02T00:29:31Z,33.3,@angular/fire,22.0.1-canary.20261201193929.sha-4627bab,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T01:02:51Z,2026-12-01T04:22:26Z,1240.4,windmill-client,1.894.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:51Z,2026-12-02T00:42:05Z,20.8,windmill-client,1.895.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:52Z,2026-12-01T17:11:40Z,471.2,@prisma/orm-family-sql,8.0.1-dev.37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:52Z,2026-12-02T00:49:40Z,13.2,@prisma/orm-family-sql,8.0.1-dev.38,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:02:52Z,2026-12-01T01:15:28Z,1427.4,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261201.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T01:02:52Z,2026-12-02T00:16:31Z,46.4,@ckeditor/ckeditor5-format-painter,49.2.0-alpha.7,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T01:02:54Z,2026-12-01T22:04:10Z,178.7,@materializeinc/sql-pretty,26.54.0-dev.0.25727,OK,line,0,0,,def-,False,False,30.0
+2026-12-02T01:02:54Z,2026-12-02T00:07:03Z,55.9,@materializeinc/sql-pretty,26.54.0-dev.0.25728,OK,line,0,0,,def-,False,False,30.0
