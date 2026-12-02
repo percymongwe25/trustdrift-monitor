@@ -5664,3 +5664,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T23:02:39Z,2026-12-02T22:54:38Z,8.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202225009-a8f5887bff015fe0b68b9b8092f1231542a96cae,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T23:02:40Z,2026-12-02T00:24:50Z,1357.8,@cesium/core,0.1.2,NO-BASELINE,none,0,0,,jjhembd,False,False,30.0
 2026-12-02T23:02:40Z,2026-12-02T22:40:54Z,21.8,@cesium/core,0.1.3,OK,line,0,0,,jjhembd,False,False,30.0
+2026-12-02T23:32:40Z,2026-12-02T23:02:59Z,29.7,fresh,3.0.0,OK,overall,3,1,publisher_new;maint_added,GitHub Actions,True,True,30.0
+2026-12-02T23:32:41Z,2026-12-02T20:00:34Z,212.1,raindrop-ai,3.0.1-otelv2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T23:32:41Z,2026-12-02T23:14:54Z,17.8,raindrop-ai,3.0.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T23:32:41Z,2026-12-02T23:15:02Z,17.6,raindrop-ai,3.0.2-otelv2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T23:32:43Z,2026-12-02T07:30:02Z,962.7,windmill-client,1.895.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T23:32:43Z,2026-12-02T22:24:13Z,68.5,windmill-client,1.896.0,OK,line,0,0,,GitHub Actions,True,True,30.0
