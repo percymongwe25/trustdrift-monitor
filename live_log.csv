@@ -4009,3 +4009,44 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-01T23:32:44Z,2026-12-01T21:25:43Z,127.0,@materializeinc/sql-pretty,26.54.0-dev.0.25725,OK,line,0,0,,def-,False,False,29.9
 2026-12-01T23:32:44Z,2026-12-01T22:02:22Z,90.4,@materializeinc/sql-pretty,26.54.0-dev.0.25726,OK,line,0,0,,def-,False,False,29.9
 2026-12-01T23:32:44Z,2026-12-01T22:04:10Z,88.6,@materializeinc/sql-pretty,26.54.0-dev.0.25727,OK,line,0,0,,def-,False,False,29.9
+2026-12-02T00:02:37Z,2026-12-01T21:21:38Z,161.0,@next/env,16.5.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:37Z,2026-12-01T23:50:40Z,11.9,@next/env,16.5.0-canary.77,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:38Z,2026-11-30T21:31:16Z,1591.4,openai,7.66.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:38Z,2026-12-01T23:10:55Z,51.7,openai,7.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:39Z,2026-11-29T01:19:49Z,4242.8,@cloudflare/workers-types,5.20261129.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:39Z,2026-12-01T23:30:49Z,31.8,@cloudflare/workers-types,5.20261201.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:39Z,2026-12-01T23:34:16Z,28.4,react-native-screens,4.31.0-nightly-20261201-e9f33c4be,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:39Z,2026-11-30T23:39:10Z,1463.5,react-native-reanimated,4.9.0-nightly-20261130-1ca1270a3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:39Z,2026-12-01T23:38:22Z,24.3,react-native-reanimated,4.9.0-nightly-20261201-5dab12ac4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:41Z,2026-12-01T10:18:04Z,824.6,react-native-worklets,0.14.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:41Z,2026-12-01T23:42:57Z,19.7,react-native-worklets,0.15.0-nightly-20261201-5dab12ac4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:41Z,2026-12-01T22:09:22Z,113.3,@electron-internal/extract-zip,1.0.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:42Z,2026-12-01T22:08:36Z,114.1,@angular/core,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:42Z,2026-12-01T22:15:28Z,107.2,@angular/core,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:42Z,2026-12-01T22:07:24Z,115.3,@angular/compiler,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:42Z,2026-12-01T22:13:14Z,109.5,@angular/compiler,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:42Z,2026-12-01T22:08:51Z,113.9,@angular/common,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:42Z,2026-12-01T22:14:09Z,108.6,@angular/common,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:43Z,2026-12-01T22:08:28Z,114.3,@angular/platform-browser,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:43Z,2026-12-01T22:14:18Z,108.4,@angular/platform-browser,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:43Z,2026-12-01T22:07:59Z,114.7,@angular/compiler-cli,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:43Z,2026-12-01T22:13:51Z,108.9,@angular/compiler-cli,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:44Z,2026-12-01T22:07:44Z,115.0,@angular/forms,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:44Z,2026-12-01T22:12:43Z,110.0,@angular/forms,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:45Z,2026-12-01T22:07:50Z,114.9,@angular/router,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:45Z,2026-12-01T22:14:03Z,108.7,@angular/router,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:45Z,2026-12-01T21:18:26Z,164.3,@next/bundle-analyzer,16.5.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:45Z,2026-12-01T23:51:24Z,11.4,@next/bundle-analyzer,16.5.0-canary.77,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:45Z,2026-12-01T22:06:52Z,115.9,@angular/animations,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:45Z,2026-12-01T22:13:00Z,109.8,@angular/animations,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:46Z,2026-12-01T20:16:33Z,226.2,@nx/eslint-plugin,24.1.0-canary.20261201-b10f762,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:46Z,2026-12-01T22:27:08Z,95.6,@nx/eslint-plugin,24.2.0-beta.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:46Z,2026-12-02T00:01:37Z,1.2,@nx/eslint-plugin,24.2.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:47Z,2026-11-29T15:36:21Z,3386.4,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:47Z,2026-12-01T21:59:29Z,123.3,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:47Z,2026-11-29T15:39:27Z,3383.3,@angular-eslint/eslint-plugin,22.8.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:47Z,2026-12-01T21:59:44Z,123.1,@angular-eslint/eslint-plugin,22.8.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:48Z,2026-12-01T22:09:02Z,113.8,@angular/platform-browser-dynamic,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:48Z,2026-12-01T22:15:54Z,106.9,@angular/platform-browser-dynamic,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T00:02:48Z,2026-11-29T15:36:56Z,3385.9,@angular-eslint/eslint-plugin-template,22.8.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T00:02:48Z,2026-12-01T21:59:44Z,123.1,@angular-eslint/eslint-plugin-template,22.8.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
