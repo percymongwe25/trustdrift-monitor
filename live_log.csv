@@ -4622,3 +4622,48 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T11:43:42Z,2026-12-02T10:44:24Z,59.3,google-closure-compiler-java,20261130.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.4
 2026-12-02T11:43:42Z,2026-12-02T08:44:44Z,179.0,@materializeinc/sql-pretty,26.54.0-dev.0.25733,OK,line,0,0,,def-,False,False,12.4
 2026-12-02T11:43:42Z,2026-12-02T11:00:30Z,43.2,@materializeinc/sql-pretty,26.54.0-dev.0.25734,OK,line,0,0,,def-,False,False,12.4
+2026-12-02T12:02:39Z,2026-12-01T16:10:13Z,1192.4,@storybook/react,11.1.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:39Z,2026-12-02T11:59:58Z,2.7,@storybook/react,11.0.1,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:45Z,2026-12-01T16:09:25Z,1193.3,@storybook/react-vite,11.1.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:45Z,2026-12-02T12:00:13Z,2.5,@storybook/react-vite,11.0.1,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:47Z,2026-12-02T10:49:45Z,73.0,@supabase/cli-linux-x64,4.0.0-next.78,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:47Z,2026-12-02T11:50:12Z,12.6,@supabase/cli-linux-x64,4.0.0-next.79,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:47Z,2026-12-02T11:53:49Z,9.0,@supabase/cli-linux-x64,3.6.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:47Z,2026-12-01T16:10:41Z,1192.1,@storybook/builder-webpack5,11.1.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:47Z,2026-12-02T11:59:27Z,3.3,@storybook/builder-webpack5,11.0.1,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:50Z,2026-12-01T16:10:01Z,1192.8,vite-plugin-storybook-nextjs,11.1.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:50Z,2026-12-02T12:00:39Z,2.2,vite-plugin-storybook-nextjs,11.0.1,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:50Z,2026-12-01T16:09:17Z,1193.6,@storybook/preset-react-webpack,11.1.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:50Z,2026-12-02T11:59:53Z,3.0,@storybook/preset-react-webpack,11.0.1,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:51Z,2026-12-02T07:20:16Z,282.6,groq,6.27.0-next.20,OK,line,0,0,,sanity-svc.npm,False,True,19.1
+2026-12-02T12:02:51Z,2026-12-02T11:51:31Z,11.3,groq,6.27.0-next.27,OK,line,0,0,,sanity-svc.npm,False,True,19.1
+2026-12-02T12:02:51Z,2026-12-02T11:51:50Z,11.0,groq,7.0.0-next-major.20261202114802,OK,line,0,0,,sanity-svc.npm,False,True,19.1
+2026-12-02T12:02:52Z,2026-12-02T10:48:16Z,74.6,@supabase/cli-linux-x64-musl,4.0.0-next.78,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:52Z,2026-12-02T11:50:15Z,12.6,@supabase/cli-linux-x64-musl,4.0.0-next.79,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:52Z,2026-12-02T11:52:52Z,10.0,@supabase/cli-linux-x64-musl,3.6.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:53Z,2026-12-01T16:09:43Z,1193.2,@storybook/vue3,11.1.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:53Z,2026-12-02T12:00:42Z,2.2,@storybook/vue3,11.0.1,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:54Z,2026-12-02T05:18:57Z,403.9,hyperframes,0.10.8,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:54Z,2026-12-02T11:56:48Z,6.1,hyperframes,0.10.9,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:55Z,2026-12-01T16:10:13Z,1192.7,@storybook/cli,11.1.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:55Z,2026-12-02T11:59:50Z,3.1,@storybook/cli,11.0.1,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:58Z,2026-12-02T10:30:09Z,92.8,mastra,1.41.0-alpha.21,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:02:58Z,2026-12-02T11:33:20Z,29.6,mastra,1.41.0-alpha.22,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:06Z,2026-12-02T08:53:55Z,189.2,@oclif/plugin-update,5.0.14,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:06Z,2026-12-02T11:51:14Z,11.9,@oclif/plugin-update,5.0.15,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:06Z,2026-12-01T16:10:05Z,1193.0,@storybook/angular,11.1.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:06Z,2026-12-02T11:59:40Z,3.4,@storybook/angular,11.0.1,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:08Z,2026-12-02T10:33:45Z,89.4,@openai/codex-responses-api-proxy,0.175.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:08Z,2026-12-02T11:55:14Z,7.9,@openai/codex-responses-api-proxy,0.175.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:09Z,2026-12-02T11:08:37Z,54.5,@graphql-hive/cli,0.69.1-alpha-20261202110551-e120169f78d9425e30011b14965b33bcfc8b4fc2,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:09Z,2026-12-02T11:31:15Z,31.9,@graphql-hive/cli,0.69.1-alpha-20261202112911-faa6e296f56a123e0e549a0f6dc89933323f318f,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:09Z,2026-12-02T11:34:13Z,28.9,@graphql-hive/cli,0.69.1-alpha-20261202113159-7233f85ea5ebc8605e048dfd24318c3dcf887c19,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:11Z,2026-12-02T11:29:55Z,33.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202112621-240e54abe3eb0dd25d6900b3516157845948fedb,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:11Z,2026-12-02T11:57:47Z,5.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202115110-9a0702c9a79365cff2055c35a0cf6b8b9c788889,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:12Z,2026-12-01T16:12:30Z,1190.7,@storybook/tanstack-react,11.1.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:12Z,2026-12-02T12:00:25Z,2.8,@storybook/tanstack-react,11.0.1,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:12Z,2026-12-01T16:12:40Z,1190.5,@storybook/angular-vite,11.1.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:12Z,2026-12-02T11:59:22Z,3.8,@storybook/angular-vite,11.0.1,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:12Z,2026-12-02T05:24:04Z,399.1,hostinger-api-mcp,6.8.2,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:12Z,2026-12-02T11:52:39Z,10.6,hostinger-api-mcp,6.8.3,OK,line,0,0,,GitHub Actions,True,True,19.1
+2026-12-02T12:03:12Z,2026-12-02T11:55:01Z,8.2,hostinger-api-mcp,6.8.4,OK,line,0,0,,GitHub Actions,True,True,19.1
