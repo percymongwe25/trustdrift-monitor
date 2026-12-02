@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	07976b2e48	2026-12-02T19:53:09Z
-@clerk/react-router	ecf628ceee	2026-12-02T19:50:38Z
+@clerk/react-router	d1c075587d	2026-12-02T20:21:43Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -2884,7 +2884,7 @@
 @typescript/typescript6	ef45ba3635	2026-11-27T08:52:51Z
 @typescript/vfs	aea83dea0b	2026-11-27T08:52:51Z
 @typespec/http	e45fe99690	2026-11-27T08:52:51Z
-@typespec/json-schema	afba9bf825	2026-11-27T08:52:51Z
+@typespec/json-schema	ebbd9693c8	2026-12-02T20:44:34Z
 @typespec/ts-http-runtime	2610011a63	2026-11-27T08:52:51Z
 @ucast/mongo	ada7a57f4e	2026-11-27T08:52:51Z
 @udecode/react-utils	f1093e31b8	2026-11-27T08:52:51Z
