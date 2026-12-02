@@ -232,7 +232,7 @@
 @atlaskit/datetime-picker	8355c3e867	2026-11-27T07:34:58Z
 @atlaskit/editor-markdown-transformer	c9ebebf96e	2026-11-27T05:00:24Z
 @atlaskit/feature-gate-js-client	a2c2bf4fb5	2026-11-27T05:00:24Z
-@atlaskit/primitives	3c5cc3c797	2026-11-27T05:00:24Z
+@atlaskit/primitives	85ee7527c9	2026-12-02T03:56:04Z
 @atlassian/atlassian-jwt	8d0946b083	2026-11-27T05:00:24Z
 @atproto/lex-json	c19b018f19	2026-11-27T05:00:24Z
 @atproto/oauth-client-node	a636c4d99f	2026-11-30T21:24:49Z
@@ -1013,7 +1013,7 @@
 @fluent-org/logger	8c9ed1dfeb	2026-11-27T05:00:24Z
 @fluentui/date-time-utilities	b3a2b6dcce	2026-11-27T05:00:24Z
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
-@fluentui/react-image	e897f7c302	2026-12-01T04:30:06Z
+@fluentui/react-image	b033dbe499	2026-12-02T04:29:18Z
 @fontsource/stix-two-math	f862809e8c	2026-11-27T05:00:24Z
 @forge/api	d738432654	2026-11-30T05:45:09Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
@@ -1871,9 +1871,9 @@
 @react-native-masked-view/masked-view	35a3e69dd0	2026-11-27T08:52:51Z
 @react-native/asset-utils	b061c22953	2026-12-01T04:04:09Z
 @react-native/assets-registry	3ed82e8665	2026-11-27T08:52:51Z
-@react-native/babel-plugin-codegen	48487c1b31	2026-12-01T04:04:44Z
+@react-native/babel-plugin-codegen	b22c830715	2026-12-02T04:47:14Z
 @react-native/babel-preset	48487c1b31	2026-12-01T04:04:59Z
-@react-native/codegen	48487c1b31	2026-12-01T04:05:31Z
+@react-native/codegen	b22c830715	2026-12-02T04:50:26Z
 @react-native/community-cli-plugin	48487c1b31	2026-12-01T04:04:18Z
 @react-native/debugger-frontend	48487c1b31	2026-12-01T04:05:57Z
 @react-native/debugger-shell	43c9392574	2026-12-01T04:04:10Z
@@ -1882,11 +1882,11 @@
 @react-native/eslint-plugin	48487c1b31	2026-12-01T04:04:43Z
 @react-native/gradle-plugin	48487c1b31	2026-12-01T04:07:25Z
 @react-native/jest-preset	b60cc7a4bd	2026-12-01T04:04:57Z
-@react-native/js-polyfills	48487c1b31	2026-12-01T04:05:45Z
+@react-native/js-polyfills	b22c830715	2026-12-02T04:48:40Z
 @react-native/metro-babel-transformer	48487c1b31	2026-12-01T04:05:54Z
 @react-native/metro-config	48487c1b31	2026-12-01T04:05:32Z
 @react-native/normalize-color	1acd5deb30	2026-11-27T08:52:51Z
-@react-native/normalize-colors	48487c1b31	2026-12-01T04:05:10Z
+@react-native/normalize-colors	b22c830715	2026-12-02T04:49:06Z
 @react-native/typescript-config	48487c1b31	2026-12-01T04:08:16Z
 @react-native/virtualized-lists	48487c1b31	2026-12-01T04:06:19Z
 @react-navigation/elements	227d5f215b	2026-11-27T08:52:51Z
@@ -4010,7 +4010,7 @@ edgejs-parser	20269c9eaa	2026-11-27T18:37:23Z
 edit-json-file	2a6bcb38bf	2026-11-27T18:37:23Z
 editorconfig	cd798d5043	2026-11-29T19:41:18Z
 ee-first	62c215752a	2026-11-29T01:35:38Z
-effect	4cfbcfe9fb	2026-12-02T03:20:01Z
+effect	90bb82e8e9	2026-12-02T04:38:43Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
 electron	0d9d15e174	2026-11-30T22:34:50Z
