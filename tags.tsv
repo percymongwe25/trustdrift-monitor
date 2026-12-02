@@ -1048,7 +1048,7 @@
 @gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
-@github/copilot-language-server-darwin-arm64	6a95053fa0	2026-11-27T05:00:24Z
+@github/copilot-language-server-darwin-arm64	9e62aebd37	2026-12-02T03:11:30Z
 @github/copilot-language-server-win32-x64	6a95053fa0	2026-11-27T05:00:24Z
 @github/markdown-toolbar-element	e1763e8a44	2026-11-27T05:00:24Z
 @glimmer/runtime	c7ca526cb9	2026-11-27T05:00:24Z
@@ -1282,8 +1282,8 @@
 @launchdarkly/session-replay	f47ddea537	2026-11-27T05:00:24Z
 @ledgerhq/cryptoassets-evm-signatures	5be3363583	2026-11-27T05:00:24Z
 @lexical/file	69445a3aec	2026-11-27T05:00:24Z
-@lexical/markdown	4a2bb9ed99	2026-12-01T02:45:49Z
-@lexical/react	4a2bb9ed99	2026-12-01T02:45:43Z
+@lexical/markdown	263f7ebe68	2026-12-02T02:46:33Z
+@lexical/react	263f7ebe68	2026-12-02T02:46:58Z
 @lezer/common	a07c57332c	2026-11-27T05:00:24Z
 @lezer/css	25639a8cb1	2026-11-27T05:00:24Z
 @lezer/generator	2a6bcb38bf	2026-11-27T05:00:24Z
@@ -6385,7 +6385,7 @@ stopcock	f24908651f	2026-11-28T01:43:37Z
 storyblok	0947aceffc	2026-11-28T01:43:37Z
 storybook	2c2bc99b49	2026-12-01T16:15:53Z
 storybook-addon-mock	50f26e8aa3	2026-11-28T01:43:37Z
-storybook-addon-mock-date	62cc26b89f	2026-11-28T01:43:37Z
+storybook-addon-mock-date	397e042821	2026-12-02T02:37:39Z
 storybook-addon-module-mock	6c1513a85d	2026-11-28T01:43:37Z
 storybook-addon-remix-react-router	afd58a86c3	2026-11-28T01:43:37Z
 storybook-design-token	c9775e7493	2026-11-28T01:43:37Z
@@ -6837,7 +6837,7 @@ viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
 vinyl-fs	329d809338	2026-11-28T01:43:37Z
-vite	9e93711399	2026-11-28T01:43:37Z
+vite	71b79d2bc8	2026-12-02T03:26:07Z
 vite-compatible-readable-stream	8e7b3939b0	2026-11-28T01:43:37Z
 vite-css-modules	ba080c75e6	2026-11-28T01:43:37Z
 vite-plugin-babel	8f3fa6c687	2026-11-28T01:43:37Z
@@ -6904,7 +6904,7 @@ vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	41307ae76a	2026-11-29T01:35:38Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	b4599f64d3	2026-12-02T02:40:39Z
-vue-component-type-helpers	2f65f4cfaa	2026-12-01T01:41:51Z
+vue-component-type-helpers	b4599f64d3	2026-12-02T02:40:43Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z
