@@ -4713,3 +4713,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T13:03:02Z,2026-12-02T12:15:01Z,48.0,@redocly/respect-core,0.0.0-snapshot.1796213547,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T13:03:03Z,2026-12-02T11:55:14Z,67.8,@openai/codex-responses-api-proxy,0.175.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T13:03:03Z,2026-12-02T12:39:36Z,23.5,@openai/codex-responses-api-proxy,0.175.0-alpha.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T13:32:39Z,2026-12-02T10:24:06Z,188.6,@mastra/libsql,1.33.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:32:39Z,2026-12-02T12:17:59Z,74.7,@mastra/libsql,1.33.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:32:40Z,2026-12-02T11:26:23Z,126.3,@mastra/client-js,1.63.0-alpha.22,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:32:40Z,2026-12-02T12:17:52Z,74.8,@mastra/client-js,1.63.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:32:43Z,2026-12-02T12:24:59Z,67.7,@matrix-org/matrix-sdk-crypto-wasm,19.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:32:43Z,2026-12-02T12:22:13Z,70.5,sanity-plugin-internationalized-array,5.3.12,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:33:30Z,2026-12-02T13:04:13Z,29.3,@unovis/vue,1.8.2-beta.20261202.gea127128e467,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:33:30Z,2026-12-02T11:57:47Z,95.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202115110-9a0702c9a79365cff2055c35a0cf6b8b9c788889,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:33:30Z,2026-12-02T12:12:58Z,80.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202120913-f3f2cba256c024016e30090c221fa28df26e392d,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:33:30Z,2026-12-02T12:33:36Z,59.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202122925-4aff62bde4ea61cc73ceca47e600cf4ce0175388,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:33:30Z,2026-12-02T12:37:25Z,56.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202123103-a8651448362fd62ceae2b815e88ef9a0ea3885c9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:33:30Z,2026-12-02T12:40:46Z,52.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202123426-49cdafb0902a4298aba5ee8b91f52d733d0f4527,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:33:30Z,2026-12-02T12:59:18Z,34.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202125410-a00d1287ca8ba596027478905c2e0d9a7358d943,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-02T13:33:32Z,2026-12-02T00:37:31Z,776.0,@strapi/logger,0.0.0-next.00e3bf3476cb42f51a8f344293c0c0b6e41319bd,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-02T13:33:32Z,2026-12-02T13:17:29Z,16.1,@strapi/logger,5.65.0,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-02T13:33:32Z,2026-12-02T13:20:50Z,12.7,@strapi/logger,0.0.0-experimental.ea6258ed47449df31986196368efb8437a2c0fc3,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-02T13:33:33Z,2026-12-02T00:37:31Z,776.0,@strapi/typescript-utils,0.0.0-next.00e3bf3476cb42f51a8f344293c0c0b6e41319bd,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-02T13:33:33Z,2026-12-02T13:12:36Z,20.9,@strapi/typescript-utils,5.65.0,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-02T13:33:33Z,2026-12-02T13:21:20Z,12.2,@strapi/typescript-utils,0.0.0-experimental.ea6258ed47449df31986196368efb8437a2c0fc3,OK,line,0,0,,bassel17,False,False,29.9
