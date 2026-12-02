@@ -635,14 +635,14 @@
 @cropper/element-image	b9abc29591	2026-11-27T05:00:24Z
 @crowdin/crowdin-api-client	d61d15a434	2026-11-29T01:35:38Z
 @crxjs/vite-plugin	4d6d883281	2026-11-29T01:35:38Z
-@cspell/cspell-json-reporter	41c7761845	2026-11-28T08:48:16Z
+@cspell/cspell-json-reporter	873a1b137d	2026-12-02T07:50:26Z
 @cspell/dict-css	2191373cfd	2026-11-27T05:00:24Z
 @cspell/dict-markdown	416cdb62de	2026-11-27T05:00:24Z
 @cspell/dict-sql	5ad5df61e6	2026-11-27T05:00:24Z
 @cspell/dict-typescript	a092ffd5eb	2026-11-29T01:35:38Z
 @cspell/dict-vue	91bde58963	2026-11-29T01:35:38Z
 @cspell/eslint-plugin	41c7761845	2026-11-29T01:35:38Z
-@cspell/filetypes	4ad0f6455d	2026-11-29T01:35:38Z
+@cspell/filetypes	72138cef34	2026-12-02T07:47:20Z
 @css-inline/css-inline	561ea1a78c	2026-11-27T05:00:24Z
 @css-inline/css-inline-linux-arm64-gnu	561ea1a78c	2026-11-27T05:00:24Z
 @css-inline/css-inline-linux-x64-gnu	561ea1a78c	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	421c6191cf	2026-12-02T06:33:38Z
+@openai/codex-responses-api-proxy	c83a901994	2026-12-02T07:55:49Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	f0e02bf60f	2026-12-01T16:54:57Z
-@supabase/cli-linux-x64-musl	f0e02bf60f	2026-12-01T16:54:56Z
+@supabase/cli-linux-x64	bcbd73598a	2026-12-02T07:30:20Z
+@supabase/cli-linux-x64-musl	bcbd73598a	2026-12-02T07:29:18Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
 @supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
@@ -2997,7 +2997,7 @@
 @visx/mock-data	19e529e7a2	2026-11-27T08:52:51Z
 @vite-pwa/assets-generator	0ff4cd303a	2026-11-27T08:52:51Z
 @vitejs/plugin-basic-ssl	25e75b9266	2026-11-27T08:52:51Z
-@vitejs/plugin-react	46a0306cd2	2026-11-27T08:52:51Z
+@vitejs/plugin-react	cc2994247f	2026-12-02T07:43:16Z
 @vitejs/plugin-rsc	aa04470604	2026-12-01T03:48:43Z
 @vitejs/plugin-vue	5e252ac8f3	2026-12-02T04:33:45Z
 @vitejs/plugin-vue-jsx	11993ede0e	2026-12-01T13:06:14Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	588961c620	2026-11-30T11:17:55Z
-appium-uiautomator2-server	63fd49e678	2026-11-29T17:13:24Z
+appium-uiautomator2-server	3146d8668d	2026-12-02T07:43:51Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	dcbaae5d1a	2026-12-01T01:43:02Z
@@ -3812,7 +3812,7 @@ crypto-hash	db20a940e3	2026-11-27T18:37:23Z
 crypto-md5	b642f7bd9c	2026-11-27T18:37:23Z
 crypto-random-string	d36d1dd956	2026-11-27T18:37:23Z
 crypto-randomuuid	b642f7bd9c	2026-11-29T01:35:38Z
-cspell-config-lib	4ad0f6455d	2026-11-28T08:46:53Z
+cspell-config-lib	72138cef34	2026-12-02T07:48:54Z
 csrf-csrf	90147a7ff5	2026-11-27T18:37:23Z
 csrf-sync	777ad0dfe6	2026-11-27T18:37:23Z
 css	ada7a57f4e	2026-11-27T18:37:23Z
