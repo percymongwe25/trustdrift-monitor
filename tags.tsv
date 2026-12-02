@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	25a18c1ee8	2026-12-02T06:30:21Z
-@ckeditor/ckeditor5-format-painter	25a18c1ee8	2026-12-02T06:32:45Z
-@ckeditor/ckeditor5-image	25a18c1ee8	2026-12-02T06:30:33Z
-@ckeditor/ckeditor5-markdown-gfm	25a18c1ee8	2026-12-02T06:29:30Z
-@ckeditor/ckeditor5-remove-format	25a18c1ee8	2026-12-02T06:29:15Z
+@ckeditor/ckeditor5-easy-image	9a82706807	2026-12-02T06:30:21Z
+@ckeditor/ckeditor5-format-painter	9a82706807	2026-12-02T06:32:45Z
+@ckeditor/ckeditor5-image	9a82706807	2026-12-02T06:30:33Z
+@ckeditor/ckeditor5-markdown-gfm	9a82706807	2026-12-02T06:29:30Z
+@ckeditor/ckeditor5-remove-format	9a82706807	2026-12-02T06:29:15Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	3be19eb6e7	2026-11-29T01:35:38Z
 @prisma/management-api-sdk	1327c3a169	2026-12-01T15:46:50Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	b5a94b5567	2026-12-02T06:13:15Z
+@prisma/orm-family-sql	60ddd05977	2026-12-02T07:19:01Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -3953,7 +3953,7 @@ detective-sass	8643b548f9	2026-11-29T01:35:38Z
 detective-scss	d0318a8cab	2026-11-27T18:37:23Z
 detective-typescript	195206cb04	2026-11-27T18:37:23Z
 devextreme-angular	24286c6ee0	2026-11-27T18:37:23Z
-devtools-protocol	4437db4870	2026-12-01T04:38:45Z
+devtools-protocol	6360ff2ece	2026-12-02T04:37:11Z
 dezalgo	7b736f5fec	2026-11-27T18:37:23Z
 diagnostic-channel	62c215752a	2026-11-27T18:37:23Z
 diagnostics	76ebd7e8e1	2026-11-27T18:37:23Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	2287e1b61c	2026-12-02T03:09:00Z
+groq	851cac1e1b	2026-12-02T07:20:16Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z

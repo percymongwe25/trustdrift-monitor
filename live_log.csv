@@ -4360,3 +4360,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T07:03:07Z,2026-12-02T06:32:26Z,30.7,viem,0.0.0-pr-5708-d018de6,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T07:03:07Z,2026-12-02T07:00:29Z,2.6,viem,0.0.0-pr-5709-bc99c92,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T07:03:08Z,2026-12-02T06:28:16Z,34.9,rolldown-plugin-dts,0.30.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T07:25:29Z,2026-12-01T04:38:45Z,1606.7,devtools-protocol,0.0.1758431,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T07:25:29Z,2026-12-02T04:37:11Z,168.3,devtools-protocol,0.0.1759784,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T07:25:29Z,2026-12-02T03:09:00Z,256.5,groq,6.27.0-next.18,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T07:25:29Z,2026-12-02T07:14:46Z,10.7,groq,7.0.0-next-major.20261202071208,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T07:25:29Z,2026-12-02T07:20:16Z,5.2,groq,6.27.0-next.20,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T07:25:31Z,2026-12-02T06:30:33Z,55.0,@ckeditor/ckeditor5-image,49.2.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-02T07:25:35Z,2026-12-02T06:29:15Z,56.3,@ckeditor/ckeditor5-remove-format,49.2.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-02T07:25:36Z,2026-12-02T06:29:30Z,56.1,@ckeditor/ckeditor5-markdown-gfm,49.2.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-02T07:25:40Z,2026-12-02T06:30:21Z,55.3,@ckeditor/ckeditor5-easy-image,49.2.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-02T07:25:41Z,2026-12-02T06:13:15Z,72.4,@prisma/orm-family-sql,8.0.1-dev.41,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T07:25:41Z,2026-12-02T07:16:55Z,8.8,@prisma/orm-family-sql,8.0.0-rc.26,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T07:25:41Z,2026-12-02T07:19:01Z,6.7,@prisma/orm-family-sql,8.0.1-dev.42,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T07:25:42Z,2026-12-02T06:32:45Z,53.0,@ckeditor/ckeditor5-format-painter,49.2.0,OK,line,0,0,,CircleCI,True,False,30.1
