@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	4e6d1b0cfb	2026-12-02T10:37:56Z
-@clerk/react-router	e40e03eed8	2026-12-01T22:05:07Z
+@clerk/react-router	de0e82a5bd	2026-12-02T10:38:28Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	6568efd490	2026-12-02T08:44:44Z
+@materializeinc/sql-pretty	f3ba2a6104	2026-12-02T11:00:30Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	c65e42c1ce	2026-11-27T05:00:24Z
@@ -4473,9 +4473,9 @@ good-listener	f3e45a7060	2026-11-27T18:37:23Z
 google-ads-api	f527057831	2026-11-27T18:37:23Z
 google-artifactregistry-auth	e5c8f2d5da	2026-11-27T18:37:23Z
 google-auth-library	ae6bd2d879	2026-11-29T01:35:38Z
-google-closure-compiler	9fef81d380	2026-12-01T01:41:11Z
-google-closure-compiler-java	9fef81d380	2026-12-01T01:43:21Z
-google-closure-compiler-linux	9fef81d380	2026-12-01T01:39:31Z
+google-closure-compiler	8ea52f3aa0	2026-12-02T10:47:21Z
+google-closure-compiler-java	8ea52f3aa0	2026-12-02T10:44:24Z
+google-closure-compiler-linux	8ea52f3aa0	2026-12-02T10:44:08Z
 google-gax	a8db3a40d3	2026-11-27T18:37:23Z
 google-libphonenumber	bf05dae31c	2026-11-27T18:37:23Z
 google-logging-utils	5fbc23121e	2026-11-27T18:37:23Z
