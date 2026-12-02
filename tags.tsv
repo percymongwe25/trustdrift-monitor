@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	fd2285d52a	2026-12-01T05:08:34Z
+@openclaw/brave-plugin	d83a4f8a47	2026-12-02T03:53:25Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	c2f7a112b8	2026-11-27T05:00:24Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -2051,7 +2051,7 @@
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
 @sanity/color-input	01fe25501a	2026-11-27T16:03:25Z
 @sanity/image-url	5cb3711759	2026-11-27T08:52:51Z
-@sanity/runtime-cli	d189979439	2026-12-01T23:56:31Z
+@sanity/runtime-cli	e090746267	2026-12-02T03:27:01Z
 @sanity/template-validator	f80ef0ae9b	2026-11-27T08:52:51Z
 @sanity/uuid	d8c756f1c7	2026-11-27T08:52:51Z
 @sap-cloud-sdk/http-client	263838a8ee	2026-11-29T01:35:38Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	f1c1cb39e4	2026-12-02T02:08:18Z
+groq	2287e1b61c	2026-12-02T03:09:00Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
