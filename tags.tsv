@@ -1548,7 +1548,7 @@
 @nevware21/ts-async	a2bef8a4c4	2026-11-27T05:00:24Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	513a9c0488	2026-12-02T06:02:08Z
-@next/env	728997ff82	2026-12-01T23:50:40Z
+@next/env	513a9c0488	2026-12-02T06:02:16Z
 @next/eslint-plugin-next	728997ff82	2026-12-01T23:51:19Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	3b038f37c8	2026-11-27T05:00:24Z
 @platejs/math	149b9c1e42	2026-11-27T05:00:24Z
 @playwright/cli	3a7ca47169	2026-11-27T05:00:24Z
-@playwright/test	9ebd81b2af	2026-12-02T05:23:43Z
+@playwright/test	5436dc1857	2026-12-02T05:23:43Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -2436,7 +2436,7 @@
 @tanstack/ai-event-client	845d7d0f5a	2026-11-30T12:07:57Z
 @tanstack/arktype-adapter	637f9b7710	2026-11-27T08:52:51Z
 @tanstack/browser-db-sqlite-persistence	33d4b5b66d	2026-12-02T06:01:24Z
-@tanstack/db	88b27d09e5	2026-11-27T08:52:51Z
+@tanstack/db	33d4b5b66d	2026-12-02T06:02:55Z
 @tanstack/db-ivm	0144d72801	2026-11-29T01:35:38Z
 @tanstack/db-sqlite-persistence-core	33d4b5b66d	2026-12-02T06:00:53Z
 @tanstack/devtools-event-bus	7a24385a7a	2026-11-27T08:52:51Z
@@ -4010,7 +4010,7 @@ edgejs-parser	20269c9eaa	2026-11-27T18:37:23Z
 edit-json-file	2a6bcb38bf	2026-11-27T18:37:23Z
 editorconfig	cd798d5043	2026-11-29T19:41:18Z
 ee-first	62c215752a	2026-11-29T01:35:38Z
-effect	90bb82e8e9	2026-12-02T04:38:43Z
+effect	792405a7e7	2026-12-02T04:38:43Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
 electron	208df148e3	2026-12-02T05:30:49Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	a0c0867fa4	2026-11-29T01:35:38Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	728997ff82	2026-12-01T23:51:14Z
+eslint-config-next	513a9c0488	2026-12-02T06:03:47Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -5038,7 +5038,7 @@ lru-cache	4f1e391c69	2026-11-29T03:28:34Z
 lru-memoizer	ada7a57f4e	2026-11-29T01:35:38Z
 lru-queue	32e66ce198	2026-11-27T18:37:23Z
 lru.min	5b4584953b	2026-11-27T18:37:23Z
-lucide-react	9f113895a1	2026-12-01T06:14:13Z
+lucide-react	c315e239c5	2026-12-02T06:14:09Z
 luxon	83c1cab065	2026-11-27T18:37:23Z
 lws-body-parser	246b46aea8	2026-11-27T18:37:23Z
 lws-compress	97aac7ab45	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	728997ff82	2026-12-02T00:04:35Z
+next	513a9c0488	2026-12-02T06:15:12Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	9ebd81b2af	2026-12-02T05:24:00Z
+playwright	5436dc1857	2026-12-02T05:24:00Z
 playwright-ctrf-json-reporter	efe83a316a	2026-11-29T01:35:38Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z

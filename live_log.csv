@@ -4300,3 +4300,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T06:02:50Z,2026-12-01T10:39:43Z,1163.1,viem,0.0.0-pr-5702-3ec1aab,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T06:02:52Z,2026-12-01T23:51:24Z,371.5,@next/bundle-analyzer,16.5.0-canary.77,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T06:02:52Z,2026-12-02T06:02:08Z,0.7,@next/bundle-analyzer,16.5.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:32:38Z,2026-12-02T05:24:00Z,68.6,playwright,1.66.0-alpha-2026-12-02,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:32:40Z,2026-12-01T06:14:13Z,1458.4,lucide-react,1.85.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:32:40Z,2026-12-02T06:14:09Z,18.5,lucide-react,1.86.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:32:40Z,2026-12-02T05:23:43Z,69.0,@playwright/test,1.66.0-alpha-2026-12-02,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:32:43Z,2026-12-01T23:50:40Z,402.0,@next/env,16.5.0-canary.77,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:32:43Z,2026-12-02T06:02:16Z,30.5,@next/env,16.5.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:32:44Z,2026-12-02T00:04:35Z,388.1,next,16.5.0-canary.77,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:32:44Z,2026-12-02T06:15:12Z,17.5,next,16.5.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:33:01Z,2026-12-02T04:38:43Z,114.3,effect,4.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:33:04Z,2026-12-01T23:51:14Z,401.8,eslint-config-next,16.5.0-canary.77,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:33:04Z,2026-12-02T06:03:47Z,29.3,eslint-config-next,16.5.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T06:33:05Z,2026-12-02T06:02:55Z,30.2,@tanstack/db,1.0.0-rc.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
