@@ -239,7 +239,7 @@
 @audio/decode-caf	1664e228ea	2026-11-29T01:35:38Z
 @auth/pg-adapter	13cb58beb5	2026-11-27T05:00:24Z
 @auth0/angular-jwt	2a1b7082a9	2026-11-27T05:00:24Z
-@auth0/auth0-angular	3e78430cc1	2026-11-27T05:00:24Z
+@auth0/auth0-angular	05d26f2ab9	2026-12-02T13:21:03Z
 @aws-amplify/amplify-cli-logger	71c10aaef5	2026-11-27T05:00:24Z
 @aws-amplify/api	d0cabc2384	2026-12-01T12:59:46Z
 @aws-amplify/api-graphql	e978111149	2026-12-01T12:59:45Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	4e6d1b0cfb	2026-12-02T10:37:56Z
-@clerk/react-router	de0e82a5bd	2026-12-02T10:38:28Z
+@clerk/react-router	defd3df92c	2026-12-02T13:20:40Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -1714,7 +1714,7 @@
 @parcel/transformer-babel	2723663dba	2026-11-29T18:41:26Z
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
 @payloadcms/plugin-redirects	763e655aad	2026-12-02T07:30:06Z
-@payloadcms/plugin-search	763e655aad	2026-12-02T07:31:02Z
+@payloadcms/plugin-search	da6cb21b0e	2026-12-02T13:53:12Z
 @payloadcms/plugin-seo	763e655aad	2026-12-02T07:32:15Z
 @peculiar/json-schema	ada7a57f4e	2026-11-27T05:00:24Z
 @percy/cli	723e9d7bc0	2026-12-01T14:07:05Z
