@@ -4441,3 +4441,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T09:02:48Z,2026-12-02T06:29:15Z,153.5,@ckeditor/ckeditor5-remove-format,49.2.0,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-02T09:02:48Z,2026-12-02T06:29:30Z,153.3,@ckeditor/ckeditor5-markdown-gfm,49.2.0,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-02T09:02:50Z,2026-12-02T06:30:21Z,152.5,@ckeditor/ckeditor5-easy-image,49.2.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T09:32:39Z,2026-12-01T16:28:53Z,1023.8,apify-client,3.0.0-beta.127,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T09:32:39Z,2026-12-02T08:37:40Z,55.0,apify-client,3.0.0-beta.128,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T09:32:41Z,2026-11-28T10:21:53Z,5710.8,@microsoft/teamsfx-api,0.24.5-alpha.fd11249344.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-02T09:32:41Z,2026-12-02T09:27:06Z,5.6,@microsoft/teamsfx-api,0.24.5-beta.2026120209.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-02T09:32:41Z,2026-11-28T10:21:38Z,5711.1,@microsoft/m365-spec-parser,0.3.5-alpha.fd11249344.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-02T09:32:41Z,2026-12-02T09:24:58Z,7.7,@microsoft/m365-spec-parser,0.3.5-beta.2026120209.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-02T09:32:42Z,2026-11-28T10:25:45Z,5706.9,@microsoft/m365agentstoolkit-cli,1.1.20-alpha.fd11249344.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-02T09:32:42Z,2026-12-02T09:28:04Z,4.6,@microsoft/m365agentstoolkit-cli,1.1.20-beta.2026120209.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-02T09:32:42Z,2026-12-02T08:27:16Z,65.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202082300-e71b31e6d9cb58aedfcf1ce63318811bbffb4fa6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T09:32:42Z,2026-12-02T08:39:35Z,53.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202083625-6e969f8e2ab2dcb752692ddd1dc540b6922c727e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T09:32:42Z,2026-12-02T08:45:03Z,47.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202083821-821a80f4177f74954665014a1110a26460ccd3d1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T09:32:42Z,2026-12-02T08:46:59Z,45.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202084154-4322bfeca10fc3d43cdc580888b7efa1bc21dbd4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T09:32:42Z,2026-12-02T09:19:15Z,13.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202091437-d92955194eebbbfd33788a3a18c270f8b16dbc4e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T09:32:43Z,2026-11-30T14:45:09Z,2567.6,@limrun/api,0.81.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T09:32:43Z,2026-12-02T09:06:10Z,26.6,@limrun/api,0.82.0,OK,overall,0,0,,GitHub Actions,True,True,30.0

@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	c768fa6d87	2026-11-27T05:00:24Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	c859c32458	2026-12-02T08:27:16Z
+@graphql-mesh/string-interpolation	a5e72bcc60	2026-12-02T09:19:15Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1305,7 +1305,7 @@
 @liff/util	ec427fcdbe	2026-11-29T01:35:38Z
 @liff/verify-id-token	ec427fcdbe	2026-11-27T05:00:24Z
 @likashefqet/react-native-image-zoom	27787c6c11	2026-11-27T05:00:24Z
-@limrun/api	7fe37e0c71	2026-11-30T14:45:09Z
+@limrun/api	566c3c3a95	2026-12-02T09:06:10Z
 @lingui/babel-plugin-extract-messages	59e39162f9	2026-11-29T01:35:38Z
 @lingui/babel-plugin-lingui-macro	59e39162f9	2026-11-27T05:00:24Z
 @lingui/cli	59e39162f9	2026-11-27T05:00:24Z
@@ -1431,12 +1431,12 @@
 @microsoft/fast-colors	5b1b77c2d6	2026-11-27T05:00:24Z
 @microsoft/fetch-event-source	144c6bd50b	2026-11-27T05:00:24Z
 @microsoft/kiota-serialization-json	8e91aa60fc	2026-11-27T05:00:24Z
-@microsoft/m365-spec-parser	23cbe93050	2026-11-28T10:21:38Z
-@microsoft/m365agentstoolkit-cli	428bc4c742	2026-11-28T10:25:45Z
+@microsoft/m365-spec-parser	8bf74be345	2026-12-02T09:24:58Z
+@microsoft/m365agentstoolkit-cli	1629afe06d	2026-12-02T09:28:04Z
 @microsoft/microsoft-graph-client	4ecd46e1db	2026-11-27T05:00:24Z
 @microsoft/recognizers-text-date-time	65c8f5065e	2026-11-27T05:00:24Z
 @microsoft/sp-image-helper	88f62e0a3f	2026-11-27T05:00:24Z
-@microsoft/teamsfx-api	ebd4c204c5	2026-11-28T10:21:53Z
+@microsoft/teamsfx-api	b817d60070	2026-12-02T09:27:06Z
 @microsoft/tsdoc	cab2782eb7	2026-11-27T05:00:24Z
 @microsoft/tsdoc-config	850d648b90	2026-11-27T05:00:24Z
 @microsoft/vally-cli	a88bac398c	2026-11-27T05:00:24Z
@@ -3262,7 +3262,7 @@ apache-arrow	4ac16c5c4f	2026-11-27T08:52:51Z
 apg-lite	c15d0194dc	2026-11-29T01:35:38Z
 api	fb51d1092a	2026-11-27T08:52:51Z
 api-ref-bundler	b642f7bd9c	2026-11-27T08:52:51Z
-apify-client	eb9de8c701	2026-12-01T16:28:53Z
+apify-client	17af18c4f4	2026-12-02T08:37:40Z
 apollo-angular	7b7c3f3e92	2026-11-27T08:52:51Z
 apollo-client	aedb8e74c5	2026-11-29T01:35:38Z
 apollo-codegen-typescript	384e5f194a	2026-11-27T08:52:51Z
