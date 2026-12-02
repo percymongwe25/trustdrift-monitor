@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	f3ba2a6104	2026-12-02T11:00:30Z
+@materializeinc/sql-pretty	8496f7ec5d	2026-12-02T11:54:07Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	c65e42c1ce	2026-11-27T05:00:24Z
@@ -1940,10 +1940,10 @@
 @redis/time-series	7d85e173ae	2026-11-27T08:52:51Z
 @redocly/ajv	a6e650ecee	2026-11-27T08:52:51Z
 @redocly/api-docs	7094ab10e8	2026-11-27T14:30:35Z
-@redocly/cli	6fa3775ba0	2026-11-30T15:45:32Z
+@redocly/cli	9f6d384b54	2026-12-02T12:19:36Z
 @redocly/cli-otel	5e492b137d	2026-12-02T10:31:38Z
 @redocly/mock-server	7c3074c46b	2026-11-27T14:30:04Z
-@redocly/openapi-core	6fa3775ba0	2026-11-30T15:42:58Z
+@redocly/openapi-core	9f6d384b54	2026-12-02T12:14:45Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
 @redocly/respect-core	6fa3775ba0	2026-11-30T15:42:00Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
@@ -2307,7 +2307,7 @@
 @stoplight/yaml	88355c9835	2026-11-27T08:52:51Z
 @stoplight/yaml-ast-parser	685d4faff6	2026-11-27T08:52:51Z
 @storyblok/management-api-client	962500798f	2026-11-27T08:52:51Z
-@storybook/addon-a11y	503fe11855	2026-12-01T16:10:19Z
+@storybook/addon-a11y	32cf2079b6	2026-12-02T11:59:05Z
 @storybook/addon-interactions	9bce807554	2026-11-27T08:52:51Z
 @storybook/addon-mdx-gfm	5858a83451	2026-11-27T08:52:51Z
 @storybook/addon-ondevice-actions	1b3a520e89	2026-12-01T23:40:14Z
@@ -2317,7 +2317,7 @@
 @storybook/angular	15d31e2086	2026-12-02T11:59:40Z
 @storybook/angular-vite	e04383f35e	2026-12-02T11:59:22Z
 @storybook/api	c2bc5b20bd	2026-11-27T08:52:51Z
-@storybook/builder-vite	5534ea5621	2026-12-01T16:09:39Z
+@storybook/builder-vite	f1b782959e	2026-12-02T12:00:45Z
 @storybook/builder-webpack5	7921136ce5	2026-12-02T11:59:27Z
 @storybook/cli	15d31e2086	2026-12-02T11:59:50Z
 @storybook/client-api	c2bc5b20bd	2026-11-29T01:35:38Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	ebbd8cf5b4	2026-12-02T11:53:49Z
+@supabase/cli-linux-x64	11da0e41d4	2026-12-02T12:32:07Z
 @supabase/cli-linux-x64-musl	ebbd8cf5b4	2026-12-02T11:52:52Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
@@ -4198,7 +4198,7 @@ eslint-plugin-solid	2ee1a8fe6f	2026-11-27T18:37:23Z
 eslint-plugin-sonarjs	865b43f6d0	2026-11-27T18:37:23Z
 eslint-plugin-sort-class-members	bb09196c95	2026-11-29T01:35:38Z
 eslint-plugin-sql	d35d1fdbc5	2026-11-29T01:35:38Z
-eslint-plugin-storybook	9329135eea	2026-12-01T16:10:43Z
+eslint-plugin-storybook	2726e75553	2026-12-02T12:00:51Z
 eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
@@ -6383,7 +6383,7 @@ stealthy-require	62c215752a	2026-11-29T01:35:38Z
 steno	a2eab543d5	2026-11-28T01:43:37Z
 stopcock	f24908651f	2026-11-28T01:43:37Z
 storyblok	0947aceffc	2026-11-28T01:43:37Z
-storybook	2c2bc99b49	2026-12-01T16:15:53Z
+storybook	3624ff7f03	2026-12-02T12:05:30Z
 storybook-addon-mock	50f26e8aa3	2026-11-28T01:43:37Z
 storybook-addon-mock-date	397e042821	2026-12-02T02:37:39Z
 storybook-addon-module-mock	6c1513a85d	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	44e8d80bf3	2026-12-02T10:54:52Z
+supabase	498fc27b8e	2026-12-02T12:31:00Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
