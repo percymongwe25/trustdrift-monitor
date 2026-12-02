@@ -4173,3 +4173,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T02:02:53Z,2026-12-02T01:03:54Z,59.0,@azure/msal-angular,6.4.0,OK,line,0,0,,azuread,False,False,30.0
 2026-12-02T02:02:53Z,2026-12-01T08:06:17Z,1076.6,@libp2p/crypto,5.2.1-849f0a5eb,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T02:02:53Z,2026-12-02T01:41:18Z,21.6,@libp2p/crypto,5.2.1-c4cc9a150,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:32:38Z,2026-12-02T00:49:40Z,103.0,@prisma/orm-family-sql,8.0.1-dev.38,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:32:38Z,2026-12-02T01:09:56Z,82.7,@prisma/orm-family-sql,8.0.1-dev.39,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:32:38Z,2026-12-02T01:57:41Z,34.9,@prisma/orm-family-sql,8.0.1-dev.40,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T02:32:39Z,2026-12-02T00:16:31Z,136.1,@ckeditor/ckeditor5-format-painter,49.2.0-alpha.7,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T02:32:39Z,2026-12-02T01:16:41Z,76.0,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261202.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T02:32:40Z,2026-12-02T00:07:03Z,145.6,@materializeinc/sql-pretty,26.54.0-dev.0.25728,OK,line,0,0,,def-,False,False,30.0
+2026-12-02T02:32:40Z,2026-12-02T01:08:10Z,84.5,@materializeinc/sql-pretty,26.54.0-dev.0.25729,OK,line,0,0,,def-,False,False,30.0

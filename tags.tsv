@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	2a8e061c28	2026-12-02T01:14:44Z
-@ckeditor/ckeditor5-format-painter	342106ca94	2026-12-02T00:16:31Z
+@ckeditor/ckeditor5-format-painter	2a8e061c28	2026-12-02T01:16:41Z
 @ckeditor/ckeditor5-image	2a8e061c28	2026-12-02T01:13:47Z
 @ckeditor/ckeditor5-markdown-gfm	2a8e061c28	2026-12-02T01:13:36Z
 @ckeditor/ckeditor5-remove-format	2a8e061c28	2026-12-02T01:13:42Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	84f73549ae	2026-12-02T00:07:03Z
+@materializeinc/sql-pretty	145e45728b	2026-12-02T01:08:10Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	c65e42c1ce	2026-11-27T05:00:24Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	3be19eb6e7	2026-11-29T01:35:38Z
 @prisma/management-api-sdk	1327c3a169	2026-12-01T15:46:50Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	543a11af7e	2026-12-02T00:49:40Z
+@prisma/orm-family-sql	421d8d2a2c	2026-12-02T01:57:41Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
