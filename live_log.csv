@@ -4139,3 +4139,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T01:02:52Z,2026-12-02T00:16:31Z,46.4,@ckeditor/ckeditor5-format-painter,49.2.0-alpha.7,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-02T01:02:54Z,2026-12-01T22:04:10Z,178.7,@materializeinc/sql-pretty,26.54.0-dev.0.25727,OK,line,0,0,,def-,False,False,30.0
 2026-12-02T01:02:54Z,2026-12-02T00:07:03Z,55.9,@materializeinc/sql-pretty,26.54.0-dev.0.25728,OK,line,0,0,,def-,False,False,30.0
+2026-12-02T01:32:39Z,2026-12-01T21:18:52Z,253.8,@next/eslint-plugin-next,16.5.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:32:39Z,2026-12-01T23:51:19Z,101.3,@next/eslint-plugin-next,16.5.0-canary.77,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:32:39Z,2026-12-01T21:18:24Z,254.3,eslint-config-next,16.5.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:32:39Z,2026-12-01T23:51:14Z,101.4,eslint-config-next,16.5.0-canary.77,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:32:41Z,2026-12-01T00:38:59Z,1493.7,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261201003656,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T01:32:41Z,2026-12-02T00:36:53Z,55.8,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261202003353,OK,line,0,0,,GitHub Actions,True,True,30.0

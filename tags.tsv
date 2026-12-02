@@ -1549,7 +1549,7 @@
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	728997ff82	2026-12-01T23:51:24Z
 @next/env	728997ff82	2026-12-01T23:50:40Z
-@next/eslint-plugin-next	19889c5c62	2026-12-01T21:18:52Z
+@next/eslint-plugin-next	728997ff82	2026-12-01T23:51:19Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -2957,7 +2957,7 @@
 @uppy/image-editor	6fce56b358	2026-11-27T08:52:51Z
 @upstash/core-analytics	20d422dda4	2026-11-27T08:52:51Z
 @upstash/realtime	02c7e7c019	2026-11-27T08:52:51Z
-@upstash/redis	039c9266e3	2026-12-01T00:38:59Z
+@upstash/redis	0313c820a5	2026-12-02T00:36:53Z
 @upstash/vector	3ab3750600	2026-11-27T08:52:51Z
 @urql/exchange-auth	7ac2d25a2d	2026-11-27T08:52:51Z
 @urql/exchange-graphcache	ef7f30a4cf	2026-11-27T08:52:51Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	a0c0867fa4	2026-11-29T01:35:38Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	19889c5c62	2026-12-01T21:18:24Z
+eslint-config-next	728997ff82	2026-12-01T23:51:14Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
