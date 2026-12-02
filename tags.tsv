@@ -433,7 +433,7 @@
 @better-auth/drizzle-adapter	8f4bfc52ad	2026-11-28T18:13:52Z
 @better-auth/electron	8f4bfc52ad	2026-11-28T18:13:21Z
 @better-auth/expo	636a99ff42	2026-11-28T18:13:21Z
-@better-auth/infra	3d57a0aa03	2026-12-01T21:42:10Z
+@better-auth/infra	0a4c9e4ade	2026-12-02T03:23:56Z
 @better-auth/kysely-adapter	8f4bfc52ad	2026-11-28T18:15:57Z
 @better-auth/mcp	bc98c9ff15	2026-11-28T18:13:04Z
 @better-auth/memory-adapter	8f4bfc52ad	2026-11-28T18:13:54Z
@@ -1074,7 +1074,7 @@
 @google/gemini-cli	2f0314f724	2026-12-02T01:36:00Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
-@grafana/e2e-selectors	e421e6edbc	2026-12-01T02:14:08Z
+@grafana/e2e-selectors	805c6aa52f	2026-12-02T02:09:00Z
 @grafana/eslint-config	aabe361044	2026-11-27T05:00:24Z
 @grafana/faro-instrumentation-replay	eac40fa5f8	2026-11-27T05:00:24Z
 @grafana/tsconfig	d28319aac1	2026-11-27T05:00:24Z
@@ -2039,7 +2039,7 @@
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
-@salesforce/plugin-api	384df93950	2026-12-01T18:56:04Z
+@salesforce/plugin-api	a7cdd0369f	2026-12-02T03:00:11Z
 @salesforce/plugin-auth	1876aad0ef	2026-11-27T08:52:51Z
 @salesforce/plugin-data	29e7b8420c	2026-11-27T08:52:51Z
 @sanity-labs/groq-wasm	551f503d8e	2026-11-27T08:52:51Z
@@ -4010,7 +4010,7 @@ edgejs-parser	20269c9eaa	2026-11-27T18:37:23Z
 edit-json-file	2a6bcb38bf	2026-11-27T18:37:23Z
 editorconfig	cd798d5043	2026-11-29T19:41:18Z
 ee-first	62c215752a	2026-11-29T01:35:38Z
-effect	14ff616e23	2026-11-27T18:37:23Z
+effect	4cfbcfe9fb	2026-12-02T03:20:01Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
 electron	0d9d15e174	2026-11-30T22:34:50Z

@@ -4201,3 +4201,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T03:02:56Z,2026-12-02T02:52:58Z,10.0,@salesforce/cli,2.161.13,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T03:03:08Z,2026-12-01T19:07:00Z,476.1,oclif,6.0.17,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T03:03:08Z,2026-12-02T02:36:51Z,26.3,oclif,6.0.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:32:38Z,2026-12-02T03:20:01Z,12.6,effect,3.22.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:32:41Z,2026-12-01T21:42:10Z,350.5,@better-auth/infra,0.4.33,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T03:32:41Z,2026-12-02T03:23:56Z,8.8,@better-auth/infra,0.4.34,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T03:32:42Z,2026-12-01T02:14:08Z,1518.6,@grafana/e2e-selectors,13.4.0-46545194460,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:32:42Z,2026-12-02T02:09:00Z,83.7,@grafana/e2e-selectors,13.4.0-46778322177,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:32:44Z,2026-12-01T18:56:04Z,516.7,@salesforce/plugin-api,2.0.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T03:32:44Z,2026-12-02T03:00:11Z,32.5,@salesforce/plugin-api,2.0.33,OK,line,0,0,,GitHub Actions,True,True,30.0
