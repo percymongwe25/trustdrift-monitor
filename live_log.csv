@@ -4456,3 +4456,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T09:32:42Z,2026-12-02T09:19:15Z,13.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202091437-d92955194eebbbfd33788a3a18c270f8b16dbc4e,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T09:32:43Z,2026-11-30T14:45:09Z,2567.6,@limrun/api,0.81.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T09:32:43Z,2026-12-02T09:06:10Z,26.6,@limrun/api,0.82.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:02:38Z,2026-12-02T08:07:13Z,115.4,@kubb/plugin-faker,5.7.0-canary.20261202T080330,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:02:38Z,2026-12-02T08:35:42Z,86.9,@kubb/plugin-faker,5.7.0-canary.20261202T083400,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:02:38Z,2026-12-02T09:14:29Z,48.2,@kubb/plugin-faker,5.7.0-canary.20261202T091219,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:02:39Z,2026-12-01T15:39:21Z,1103.3,@argos-ci/cli,7.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:02:39Z,2026-12-02T09:43:45Z,18.9,@argos-ci/cli,7.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:02:40Z,2026-12-02T08:07:13Z,115.5,@kubb/plugin-client,6.8.0-canary.20261202T080331,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:02:40Z,2026-12-02T08:37:03Z,85.6,@kubb/plugin-client,6.8.0-canary.20261202T083401,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:02:40Z,2026-12-02T09:14:59Z,47.7,@kubb/plugin-client,6.8.0-canary.20261202T091220,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:02:42Z,2026-12-02T09:51:29Z,11.2,@angular/material-luxon-adapter,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:02:42Z,2026-12-02T09:59:05Z,3.6,@angular/material-luxon-adapter,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:02:42Z,2026-12-02T09:49:54Z,12.8,@angular/material-date-fns-adapter,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:02:42Z,2026-12-02T09:57:59Z,4.7,@angular/material-date-fns-adapter,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:02:43Z,2026-12-01T15:43:15Z,1099.5,@progress/kendo-react-dateinputs,18.0.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T10:02:43Z,2026-12-02T09:52:24Z,10.3,@progress/kendo-react-dateinputs,18.0.1-develop.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T10:02:45Z,2026-12-02T06:32:45Z,210.0,@ckeditor/ckeditor5-format-painter,49.2.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-02T10:02:46Z,2026-12-02T06:45:37Z,197.2,@materializeinc/sql-pretty,26.54.0-dev.0.25732,OK,line,0,0,,def-,False,False,30.0
+2026-12-02T10:02:46Z,2026-12-02T08:44:44Z,78.0,@materializeinc/sql-pretty,26.54.0-dev.0.25733,OK,line,0,0,,def-,False,False,30.0
