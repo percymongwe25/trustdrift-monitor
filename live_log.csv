@@ -4473,3 +4473,50 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T10:02:45Z,2026-12-02T06:32:45Z,210.0,@ckeditor/ckeditor5-format-painter,49.2.0,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-02T10:02:46Z,2026-12-02T06:45:37Z,197.2,@materializeinc/sql-pretty,26.54.0-dev.0.25732,OK,line,0,0,,def-,False,False,30.0
 2026-12-02T10:02:46Z,2026-12-02T08:44:44Z,78.0,@materializeinc/sql-pretty,26.54.0-dev.0.25733,OK,line,0,0,,def-,False,False,30.0
+2026-12-02T10:23:21Z,2026-12-02T07:34:51Z,168.5,supabase,4.0.0-next.74,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:21Z,2026-12-02T08:55:35Z,87.8,supabase,4.0.0-next.75,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:21Z,2026-12-02T09:47:48Z,35.6,supabase,3.6.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:21Z,2026-12-02T10:02:37Z,20.7,supabase,4.0.0-next.76,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:24Z,2026-12-02T07:30:20Z,173.1,@supabase/cli-linux-x64,4.0.0-next.74,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:24Z,2026-12-02T08:52:39Z,90.8,@supabase/cli-linux-x64,4.0.0-next.75,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:24Z,2026-12-02T09:45:48Z,37.6,@supabase/cli-linux-x64,3.6.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:24Z,2026-12-02T09:46:22Z,37.0,@supabase/cli-linux-x64,4.0.0-next.76,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:25Z,2026-12-02T09:51:07Z,32.3,@angular/cdk,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:23:25Z,2026-12-02T09:58:11Z,25.2,@angular/cdk,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:23:26Z,2026-12-02T00:18:52Z,604.6,@solana/subscribable,8.7.0-canary-20261202001134,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:26Z,2026-12-02T09:35:16Z,48.2,@solana/subscribable,8.7.0-canary-20261202092821,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:27Z,2026-12-02T00:20:43Z,602.7,@solana/rpc-transport-http,8.7.0-canary-20261202001134,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:27Z,2026-12-02T09:35:58Z,47.5,@solana/rpc-transport-http,8.7.0-canary-20261202092821,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:28Z,2026-12-02T09:53:45Z,29.7,@angular/material,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:23:28Z,2026-12-02T10:01:28Z,22.0,@angular/material,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:23:56Z,2026-12-02T09:32:35Z,51.4,@langfuse/client,6.2.0,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-02T10:23:56Z,2026-12-02T08:52:41Z,91.3,@supabase/cli-linux-x64-musl,4.0.0-next.75,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:56Z,2026-12-02T09:40:15Z,43.7,@supabase/cli-linux-x64-musl,3.6.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:56Z,2026-12-02T09:47:20Z,36.6,@supabase/cli-linux-x64-musl,4.0.0-next.76,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:58Z,2026-12-02T10:00:58Z,23.0,@univerjs/sheets-numfmt,1.7.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:59Z,2026-12-01T13:16:11Z,1267.8,stream-chat,10.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:23:59Z,2026-12-02T10:05:37Z,18.4,stream-chat,10.5.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:14Z,2026-12-02T09:59:02Z,25.2,@univerjs/sheets-numfmt-ui,1.7.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:14Z,2026-12-02T09:24:08Z,60.1,@netlify/open-api,2.64.0,OK,line,0,0,,netlify-bot,False,False,30.0
+2026-12-02T10:24:15Z,2026-12-02T09:51:32Z,32.7,@angular/material-moment-adapter,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:24:15Z,2026-12-02T10:00:41Z,23.6,@angular/material-moment-adapter,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:24:15Z,2026-12-02T07:55:49Z,148.4,@openai/codex-responses-api-proxy,0.175.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:15Z,2026-12-02T09:16:44Z,67.5,@openai/codex-responses-api-proxy,0.175.0-alpha.3,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:16Z,2026-12-01T15:46:50Z,1117.4,@prisma/management-api-sdk,1.108.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T10:24:16Z,2026-12-02T10:12:22Z,11.9,@prisma/management-api-sdk,1.109.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T10:24:17Z,2026-12-02T09:50:06Z,34.2,@angular/google-maps,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:24:17Z,2026-12-02T09:58:18Z,26.0,@angular/google-maps,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:24:18Z,2026-12-02T09:19:15Z,65.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202091437-d92955194eebbbfd33788a3a18c270f8b16dbc4e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:18Z,2026-12-02T09:32:36Z,51.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202092848-1cf5ac9e7d4060e358e74597ec8f66272e6033bc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:18Z,2026-12-02T09:38:35Z,45.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202093509-baac3bfcdba4a3f14e3cea51a5f312e896d71547,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:18Z,2026-12-02T09:52:42Z,31.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202094853-2870f755f3c0945fa17f2d0bb4c6eba627c7c2e0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:18Z,2026-12-02T09:52:59Z,31.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202094754-b31ab39ff8ec024f61f0a43390aa3f71da8d6535,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:18Z,2026-12-02T09:58:48Z,25.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202095448-5bb969096e5476b90bcf761255c5f7063088af17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:18Z,2026-12-02T10:07:56Z,16.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202100133-2275930a1a1eea2f0e18f8512ef3302ecc4c5545,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:18Z,2026-12-02T10:10:05Z,14.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202100516-7835fac8dd962d42cd7ec175fc6a46ec8a87669d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:18Z,2026-12-02T10:18:57Z,5.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202101528-396030c6044e66c92403ac3a43eb20ea07b1022c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:18Z,2026-12-02T10:23:40Z,0.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202101832-aae97d201a1addf4a771642dc49a2d7f3e45e8df,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T10:24:22Z,2026-12-02T09:50:26Z,33.9,@angular/aria,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:24:22Z,2026-12-02T09:58:36Z,25.8,@angular/aria,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:24:22Z,2026-12-02T09:49:43Z,34.6,@angular/cdk-experimental,22.3.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-02T10:24:22Z,2026-12-02T09:57:23Z,27.0,@angular/cdk-experimental,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
