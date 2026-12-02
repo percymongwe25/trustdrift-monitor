@@ -4824,3 +4824,100 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T14:53:55Z,2026-12-02T14:31:32Z,22.4,groq,7.0.0-next-major.20261202142656,OK,line,0,0,,sanity-svc.npm,False,True,29.9
 2026-12-02T14:53:55Z,2026-12-02T14:42:45Z,11.2,groq,7.0.0-next-major.20261202143933,OK,line,0,0,,sanity-svc.npm,False,True,29.9
 2026-12-02T14:53:55Z,2026-12-02T14:45:43Z,8.2,groq,6.27.0-next.44,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-02T15:23:19Z,2026-12-02T14:44:15Z,39.1,@analogjs/vite-plugin-angular,3.1.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:19Z,2026-12-02T15:14:13Z,9.1,@analogjs/vite-plugin-angular,3.1.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:21Z,2026-12-02T10:35:21Z,288.0,@netlify/config,25.8.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:21Z,2026-12-02T15:09:57Z,13.4,@netlify/config,25.8.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:23Z,2026-12-02T15:12:24Z,11.0,@eslint-react/kit,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:24Z,2026-12-02T14:44:24Z,39.0,@analogjs/vitest-angular,3.1.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:24Z,2026-12-02T15:15:07Z,8.3,@analogjs/vitest-angular,3.1.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:24Z,2026-12-02T15:09:02Z,14.4,@netlify/api,15.1.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:25Z,2026-12-01T13:30:28Z,1552.9,@cubejs-client/core,1.8.36,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:25Z,2026-12-02T15:14:34Z,8.8,@cubejs-client/core,1.8.37,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:26Z,2026-12-02T10:35:02Z,288.4,@netlify/build,37.10.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:26Z,2026-12-02T15:09:12Z,14.2,@netlify/build,37.10.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:31Z,2026-12-02T11:21:04Z,242.4,@medusajs/cache-redis,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:31Z,2026-12-02T15:16:16Z,7.3,@medusajs/cache-redis,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:31Z,2026-12-02T11:21:07Z,242.4,@medusajs/event-bus-redis,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:31Z,2026-12-02T15:17:50Z,5.7,@medusajs/event-bus-redis,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:32Z,2026-12-02T13:55:12Z,88.3,@payloadcms/plugin-seo,4.0.0-internal.ce3afac,OK,line,0,0,,elliotpayload,False,False,30.1
+2026-12-02T15:23:32Z,2026-12-02T15:03:00Z,20.5,@payloadcms/plugin-seo,4.0.0-internal.4285b06,OK,line,0,0,,elliotpayload,False,False,30.1
+2026-12-02T15:23:32Z,2026-12-02T11:22:56Z,240.6,@medusajs/cache-inmemory,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:32Z,2026-12-02T15:14:55Z,8.6,@medusajs/cache-inmemory,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:33Z,2026-12-02T11:21:06Z,242.4,@medusajs/event-bus-local,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:33Z,2026-12-02T15:17:49Z,5.7,@medusajs/event-bus-local,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:34Z,2026-12-02T11:21:19Z,242.2,@medusajs/file-s3,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:34Z,2026-12-02T15:16:01Z,7.5,@medusajs/file-s3,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:34Z,2026-12-02T11:21:22Z,242.2,@medusajs/api-key,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:34Z,2026-12-02T15:17:44Z,5.8,@medusajs/api-key,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:34Z,2026-12-02T11:21:03Z,242.5,@medusajs/auth,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:34Z,2026-12-02T15:16:46Z,6.8,@medusajs/auth,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:35Z,2026-12-02T11:22:17Z,241.3,@medusajs/workflow-engine-redis,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:35Z,2026-12-02T15:18:12Z,5.4,@medusajs/workflow-engine-redis,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:36Z,2026-12-02T11:21:38Z,242.0,@medusajs/locking-redis,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:36Z,2026-12-02T15:16:01Z,7.6,@medusajs/locking-redis,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:36Z,2026-12-02T11:21:36Z,242.0,@medusajs/file-local,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:36Z,2026-12-02T15:15:08Z,8.5,@medusajs/file-local,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:37Z,2026-12-02T11:21:58Z,241.7,@medusajs/file,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:37Z,2026-12-02T15:15:00Z,8.6,@medusajs/file,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:38Z,2026-12-02T11:23:09Z,240.5,@medusajs/caching-redis,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:38Z,2026-12-02T15:15:59Z,7.6,@medusajs/caching-redis,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:38Z,2026-12-02T15:18:03Z,5.6,remix-i18next,8.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:38Z,2026-12-02T11:21:22Z,242.3,@medusajs/test-utils,2.23.2-snapshot-20261202111139,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:38Z,2026-12-02T15:21:45Z,1.9,@medusajs/test-utils,2.23.2-preview-20261202150735,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:39Z,2026-12-01T23:26:46Z,956.9,eslint-plugin-ember,13.11.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:39Z,2026-12-02T14:54:05Z,29.6,eslint-plugin-ember,13.11.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:41Z,2026-12-02T15:13:32Z,10.1,eslint-plugin-react-debug,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:42Z,2026-12-02T14:56:25Z,27.3,eas-build-cache-provider,28.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:42Z,2026-12-02T13:53:59Z,89.7,@payloadcms/plugin-redirects,4.0.0-internal.ce3afac,OK,line,0,0,,elliotpayload,False,False,30.1
+2026-12-02T15:23:42Z,2026-12-02T15:05:40Z,18.0,@payloadcms/plugin-redirects,4.0.0-internal.4285b06,OK,line,0,0,,elliotpayload,False,False,30.1
+2026-12-02T15:23:43Z,2026-12-02T14:49:32Z,34.2,@clerk/react-router,3.7.13-canary.v20261202144521,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:43Z,2026-12-02T15:01:01Z,22.7,@clerk/react-router,3.7.13-canary.v20261202145506,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:43Z,2026-12-02T15:22:42Z,1.0,@clerk/react-router,3.7.13-canary.v20261202151755,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:44Z,2026-12-02T13:53:12Z,90.5,@payloadcms/plugin-search,4.0.0-internal.ce3afac,OK,line,0,0,,elliotpayload,False,False,30.1
+2026-12-02T15:23:44Z,2026-12-02T15:03:42Z,20.0,@payloadcms/plugin-search,4.0.0-internal.4285b06,OK,line,0,0,,elliotpayload,False,False,30.1
+2026-12-02T15:23:44Z,2026-12-02T12:14:45Z,189.0,@redocly/openapi-core,0.0.0-snapshot.1796213547,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:44Z,2026-12-02T14:52:24Z,31.3,@redocly/openapi-core,0.0.0-snapshot.1796222975,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:45Z,2026-12-02T15:20:14Z,3.5,@prisma/dev,0.26.0,OK,overall,0,0,,GitHub Actions,True,False,30.1
+2026-12-02T15:23:47Z,2026-12-02T06:28:16Z,535.5,rolldown-plugin-dts,0.30.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:47Z,2026-12-02T15:08:17Z,15.5,rolldown-plugin-dts,0.30.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:48Z,2026-12-02T12:19:36Z,184.2,@redocly/cli,0.0.0-snapshot.1796213547,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:48Z,2026-12-02T14:55:46Z,28.0,@redocly/cli,0.0.0-snapshot.1796222975,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:49Z,2026-12-02T14:49:31Z,34.3,@clerk/react,6.19.8-canary.v20261202144521,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:49Z,2026-12-02T15:00:30Z,23.3,@clerk/react,6.19.8-canary.v20261202145506,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:49Z,2026-12-02T15:21:48Z,2.0,@clerk/react,6.19.8-canary.v20261202151755,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:50Z,2026-12-01T19:33:22Z,1190.5,@react-native-community/cli,22.0.0-alpha.1,OK,overall,0,0,,thymikee,False,False,30.1
+2026-12-02T15:23:50Z,2026-12-02T15:06:09Z,17.7,@react-native-community/cli,21.1.1,OK,line,0,0,,thymikee,False,False,30.1
+2026-12-02T15:23:50Z,2026-12-02T15:09:54Z,13.9,@react-native-community/cli,22.0.0-alpha.2,OK,overall,0,0,,thymikee,False,False,30.1
+2026-12-02T15:23:53Z,2026-11-28T05:00:58Z,6382.9,@eslint-react/shared,5.30.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:53Z,2026-12-02T15:11:01Z,12.9,@eslint-react/shared,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:54Z,2026-11-28T05:01:01Z,6382.9,@eslint-react/ast,5.30.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:54Z,2026-12-02T15:09:54Z,14.0,@eslint-react/ast,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:55Z,2026-11-28T05:01:08Z,6382.8,@eslint-react/core,5.30.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:55Z,2026-12-02T15:12:18Z,11.6,@eslint-react/core,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:56Z,2026-11-28T05:01:14Z,6382.7,eslint-plugin-react-dom,5.30.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:56Z,2026-12-02T15:11:54Z,12.0,eslint-plugin-react-dom,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:57Z,2026-12-02T15:12:25Z,11.5,eslint-plugin-react-web-api,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:57Z,2026-11-28T05:01:37Z,6382.3,eslint-plugin-react-naming-convention,5.30.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:57Z,2026-12-02T15:11:11Z,12.8,eslint-plugin-react-naming-convention,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:58Z,2026-12-02T14:45:43Z,38.2,groq,6.27.0-next.44,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T15:23:58Z,2026-12-02T14:59:45Z,24.2,groq,6.27.0-next.46,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T15:23:58Z,2026-12-02T15:02:00Z,22.0,groq,7.0.0-next-major.20261202145722,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T15:23:58Z,2026-12-02T15:11:08Z,12.8,groq,7.0.0-next-major.20261202150631,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-02T15:23:59Z,2026-11-28T05:01:58Z,6382.0,@eslint-react/eslint-plugin,5.30.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:23:59Z,2026-12-02T15:15:05Z,8.9,@eslint-react/eslint-plugin,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:03Z,2026-12-02T14:55:12Z,28.8,@expo/eas-build-job,28.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:03Z,2026-11-28T05:03:33Z,6380.5,eslint-plugin-react-rsc,5.30.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:03Z,2026-12-02T15:11:57Z,12.1,eslint-plugin-react-rsc,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:04Z,2026-12-02T14:55:06Z,29.0,@expo/logger,28.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:04Z,2026-11-28T05:01:06Z,6383.0,@eslint-react/eslint,5.30.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:04Z,2026-12-02T15:12:52Z,11.2,@eslint-react/eslint,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:04Z,2026-11-28T05:01:30Z,6382.6,eslint-plugin-react-jsx,5.30.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:04Z,2026-12-02T15:12:42Z,11.4,eslint-plugin-react-jsx,5.30.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:05Z,2026-12-02T14:55:28Z,28.6,@expo/turtle-spawn,28.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:05Z,2026-12-02T03:27:01Z,717.1,@sanity/runtime-cli,17.25.0-next.geb3c7d7,OK,line,0,0,,sanity-svc.npm,False,False,30.1
+2026-12-02T15:24:05Z,2026-12-02T14:53:53Z,30.2,@sanity/runtime-cli,17.25.0-next.ge086e4f,OK,line,0,0,,sanity-svc.npm,False,False,30.1
+2026-12-02T15:24:07Z,2026-12-02T11:56:48Z,207.3,hyperframes,0.10.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:07Z,2026-12-02T14:58:18Z,25.8,hyperframes,0.10.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:08Z,2026-12-02T12:15:01Z,189.1,@redocly/respect-core,0.0.0-snapshot.1796213547,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-02T15:24:08Z,2026-12-02T14:53:09Z,31.0,@redocly/respect-core,0.0.0-snapshot.1796222975,OK,line,0,0,,GitHub Actions,True,True,30.1
