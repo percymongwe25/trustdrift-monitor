@@ -5202,3 +5202,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T17:33:06Z,2026-12-02T16:28:04Z,65.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202162435-429518c4ce6e77ee717aa40649949d0e523f37aa,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T17:33:07Z,2026-12-02T16:32:51Z,60.3,@wordpress/babel-preset-default,10.3.0,OK,line,0,0,,gutenbergplugin,False,False,30.0
 2026-12-02T17:33:08Z,2026-12-02T16:36:05Z,57.1,@wordpress/eslint-plugin,29.0.0,OK,overall,0,0,,gutenbergplugin,False,False,30.0
+2026-12-02T18:02:38Z,2026-12-02T16:42:38Z,80.0,@babel/compat-data,8.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:38Z,2026-12-02T17:27:05Z,35.6,@babel/compat-data,7.29.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:39Z,2026-12-02T16:43:18Z,79.3,@babel/helper-compilation-targets,8.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:39Z,2026-12-02T17:26:40Z,36.0,@babel/helper-compilation-targets,7.29.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:41Z,2026-12-02T16:42:59Z,79.7,@babel/helper-validator-option,8.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:41Z,2026-12-02T17:26:49Z,35.9,@babel/helper-validator-option,7.29.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:42Z,2026-12-02T16:42:47Z,79.9,@babel/helper-globals,8.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:42Z,2026-12-02T17:26:57Z,35.7,@babel/helper-globals,7.29.17,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:42Z,2026-12-02T16:50:25Z,72.3,@babel/plugin-syntax-typescript,8.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:42Z,2026-12-02T17:20:49Z,41.9,@babel/plugin-syntax-typescript,7.29.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:43Z,2026-12-02T17:27:11Z,35.5,@babel/plugin-transform-typescript,8.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:44Z,2026-12-02T17:27:07Z,35.6,@babel/preset-typescript,8.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:45Z,2026-12-02T17:27:19Z,35.4,@babel/plugin-transform-class-properties,8.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:45Z,2026-12-02T17:27:51Z,34.9,@babel/plugin-transform-template-literals,8.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:46Z,2026-12-02T16:34:38Z,88.1,@wordpress/dependency-extraction-webpack-plugin,7.3.0,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-02T18:02:46Z,2026-12-02T01:41:18Z,981.5,@libp2p/crypto,5.2.1-c4cc9a150,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:46Z,2026-12-02T16:45:30Z,77.3,@libp2p/crypto,5.2.1-6c208de84,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T18:02:49Z,2026-12-02T16:33:04Z,89.7,@wordpress/stylelint-config,27.3.0,OK,line,0,0,,gutenbergplugin,False,False,30.0
