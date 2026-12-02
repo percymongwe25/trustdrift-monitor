@@ -5560,3 +5560,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T21:32:50Z,2026-12-02T21:28:28Z,4.4,@clerk/react,6.19.9-canary.v20261202212304,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T21:32:51Z,2026-11-27T21:51:45Z,7181.1,eslint-plugin-expo,1.2.2-canary-20261127212423-7d73b0a5db5929e44ff85806b12f925fcf7b731c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T21:32:51Z,2026-12-02T21:15:28Z,17.4,eslint-plugin-expo,1.2.2-canary-20261202201704-0a54c1b2aa55839ae9b668e6412fa888ee8e7ac9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:02:39Z,2026-12-02T21:30:16Z,32.4,tailwind-merge,3.7.3-dev.dcbccd44b622f0e86d2107dabc7941ddac4c464b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:02:39Z,2026-12-02T21:43:00Z,19.7,tailwind-merge,3.7.3-dev.38adb5731ce3bf3825feeb8ee1bd576d49052cfe,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:02:39Z,2026-12-02T21:46:22Z,16.3,tailwind-merge,3.7.3-dev.74c854dd4183a8a112630ad9642ca62b72d43e7f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:02:40Z,2026-11-29T11:00:58Z,4981.7,fast-json-stringify,7.3.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:02:40Z,2026-12-02T21:37:53Z,24.8,fast-json-stringify,7.3.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:02:42Z,2026-12-02T19:50:45Z,132.0,groq,7.0.0-next-major.20261202194838,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-02T22:02:42Z,2026-12-02T21:56:43Z,6.0,groq,7.0.0-next-major.20261202215504,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-02T22:02:43Z,2026-12-02T20:45:57Z,76.8,@loaders.gl/images,5.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:02:43Z,2026-12-02T20:41:21Z,81.4,cz-conventional-changelog,4.0.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-02T22:02:45Z,2026-11-27T21:52:29Z,7210.3,expo-app-metrics,59.0.0-canary-20261127212423-7d73b0a5db5929e44ff85806b12f925fcf7b731c,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:02:45Z,2026-12-02T21:13:11Z,49.6,expo-app-metrics,59.0.0-canary-20261202201704-0a54c1b2aa55839ae9b668e6412fa888ee8e7ac9,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:02:45Z,2026-12-01T06:25:23Z,2377.4,@shopify/cli,0.0.0-nightly-20261201061635,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:02:45Z,2026-12-02T20:31:12Z,91.5,@shopify/cli,5.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:03:05Z,2026-12-02T16:50:54Z,312.2,@dynamic-labs/sdk-api-core,0.203.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T22:03:05Z,2026-12-02T20:55:40Z,67.4,@dynamic-labs/sdk-api-core,0.204.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-02T22:03:05Z,2026-12-01T15:40:36Z,1822.5,@argos-ci/api-client,0.39.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-02T22:03:05Z,2026-12-02T21:04:38Z,58.5,@argos-ci/api-client,0.39.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
