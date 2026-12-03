@@ -6696,3 +6696,40 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T21:02:55Z,2026-12-03T19:59:59Z,62.9,@kubb/plugin-faker,5.7.0-canary.20261203T195817,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-03T21:02:56Z,2026-12-03T10:34:43Z,628.2,@kubb/plugin-client,6.8.0-canary.20261203T103235,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-03T21:02:56Z,2026-12-03T20:01:52Z,61.1,@kubb/plugin-client,6.8.0-canary.20261203T195817,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T21:32:42Z,2026-12-02T16:49:55Z,1722.8,@archildata/api-types,0.0.113,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-03T21:32:42Z,2026-12-03T20:10:45Z,82.0,@archildata/api-types,0.0.114,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-03T21:32:43Z,2026-12-03T16:32:23Z,300.3,@dprint/typescript,0.102.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:43Z,2026-12-03T19:33:52Z,118.8,@dprint/typescript,0.103.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:43Z,2026-12-03T19:45:54Z,106.8,@dprint/typescript,0.103.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:43Z,2026-12-03T18:54:57Z,157.8,@react-three/test-renderer,10.0.0-canary.72b029c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:43Z,2026-12-03T19:19:20Z,133.4,@react-three/test-renderer,10.0.0-canary.a0cfdc1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:44Z,2026-12-03T18:08:19Z,204.4,@clerk/react-router,3.7.15-canary.v20261203180304,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:44Z,2026-12-03T20:51:38Z,41.1,@clerk/react-router,3.7.15-canary.v20261203204606,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:44Z,2026-12-03T20:53:24Z,39.3,@clerk/react-router,3.7.14-snapshot.v20261203204906,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:44Z,2026-12-03T21:02:09Z,30.6,@clerk/react-router,3.7.15-canary.v20261203205814,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:44Z,2026-12-03T21:16:21Z,16.4,@clerk/react-router,3.7.15-canary.v20261203210828,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:45Z,2026-12-03T17:03:03Z,269.7,@materializeinc/sql-pretty,26.54.0-dev.0.25761,OK,line,0,0,,def-,False,False,30.1
+2026-12-03T21:32:45Z,2026-12-03T19:52:49Z,99.9,@materializeinc/sql-pretty,26.54.0-dev.0.25762,OK,line,0,0,,def-,False,False,30.1
+2026-12-03T21:32:45Z,2026-12-03T20:09:18Z,83.5,@materializeinc/sql-pretty,26.54.0-dev.0.25763,OK,line,0,0,,def-,False,False,30.1
+2026-12-03T21:32:45Z,2026-12-03T20:47:36Z,45.2,@materializeinc/sql-pretty,26.54.0-dev.0.25764,OK,line,0,0,,def-,False,False,30.1
+2026-12-03T21:32:45Z,2026-12-03T20:48:06Z,44.7,@materializeinc/sql-pretty,26.54.0-dev.0.25765,OK,line,0,0,,def-,False,False,30.1
+2026-12-03T21:32:47Z,2026-12-03T17:24:41Z,248.1,@cloudflare/vite-plugin,1.72.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:47Z,2026-12-03T20:03:20Z,89.4,@cloudflare/vite-plugin,2.0.0-rc.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:49Z,2026-12-03T18:09:18Z,203.5,@clerk/react,6.20.1-canary.v20261203180304,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:49Z,2026-12-03T20:52:07Z,40.7,@clerk/react,6.20.1-canary.v20261203204606,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:49Z,2026-12-03T20:56:54Z,35.9,@clerk/react,6.20.0-snapshot.v20261203204906,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:49Z,2026-12-03T21:02:31Z,30.3,@clerk/react,6.20.1-canary.v20261203205814,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:49Z,2026-12-03T21:14:21Z,18.5,@clerk/react,6.20.1-canary.v20261203210828,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:50Z,2026-12-03T16:06:00Z,326.8,@openclaw/brave-plugin,2026.12.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:50Z,2026-12-03T16:00:42Z,332.1,@solana/subscribable,8.7.0-canary-20261203154939,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:50Z,2026-12-03T20:41:34Z,51.3,@solana/subscribable,8.7.0-canary-20261203203350,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:51Z,2026-12-03T21:12:08Z,20.7,@workflow/swc-plugin,5.1.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:51Z,2026-12-03T15:56:04Z,336.8,@solana/rpc-transport-http,8.7.0-canary-20261203154939,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:51Z,2026-12-03T20:41:53Z,51.0,@solana/rpc-transport-http,8.7.0-canary-20261203203350,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:52Z,2026-12-01T20:41:41Z,2931.2,workflow,5.8.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:52Z,2026-12-03T21:11:24Z,21.5,workflow,5.9.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:54Z,2026-12-03T19:59:40Z,93.2,groq,7.0.0-next-major.20261203195501,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-03T21:32:54Z,2026-12-03T20:15:42Z,77.2,groq,7.0.0-next-major.20261203201341,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-03T21:32:55Z,2026-12-02T20:41:21Z,1491.6,cz-conventional-changelog,4.0.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.1
+2026-12-03T21:32:55Z,2026-12-03T20:55:16Z,37.7,cz-conventional-changelog,4.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T21:32:56Z,2026-12-03T20:32:03Z,60.9,convex-test,0.0.76,OK,line,0,0,,GitHub Actions,True,True,30.1

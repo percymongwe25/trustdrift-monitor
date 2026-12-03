@@ -197,7 +197,7 @@
 @applitools/logger	4797723dd8	2026-12-01T11:36:44Z
 @aptos-labs/aptos-cli	246b46aea8	2026-11-29T01:35:38Z
 @aptos-labs/aptos-client	90147a7ff5	2026-11-29T01:35:38Z
-@archildata/api-types	773b0fd776	2026-12-02T16:49:55Z
+@archildata/api-types	e80c8696d7	2026-12-03T20:10:45Z
 @architect/asap	16a8296241	2026-11-27T05:00:24Z
 @architect/parser	e07d1cde91	2026-11-27T05:00:24Z
 @arcjet/cache	1fc030947c	2026-11-27T05:00:24Z
@@ -531,8 +531,8 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	5a26c17f11	2026-12-03T18:09:18Z
-@clerk/react-router	1c05fef352	2026-12-03T18:08:19Z
+@clerk/react	c71e0e5033	2026-12-03T21:14:21Z
+@clerk/react-router	b68b4ac68d	2026-12-03T21:16:21Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -548,7 +548,7 @@
 @cloudflare/util-logger	ed9994d4ac	2026-11-27T05:00:24Z
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
-@cloudflare/vite-plugin	cb6f5a09b0	2026-12-03T17:24:41Z
+@cloudflare/vite-plugin	6917fe2846	2026-12-03T20:03:20Z
 @cloudflare/workers-types	fa5a0a63eb	2026-12-03T18:04:58Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
@@ -840,7 +840,7 @@
 @dot/log	2945ae7976	2026-11-27T05:00:24Z
 @dprint/json	0cae5c15c5	2026-11-27T05:00:24Z
 @dprint/markdown	ec0292c5fb	2026-11-30T19:02:49Z
-@dprint/typescript	3f117868cd	2026-12-03T16:32:23Z
+@dprint/typescript	900f5f563e	2026-12-03T19:45:54Z
 @dsnp/parquetjs	aca83c8577	2026-11-29T01:35:38Z
 @duckdb/node-api	e1cb4af65b	2026-11-27T05:00:24Z
 @duffel/api	85bfa2d2ef	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	563dfa4612	2026-12-03T17:03:03Z
+@materializeinc/sql-pretty	46efdfe4e4	2026-12-03T20:48:06Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	f43e20bb96	2026-12-03T16:06:00Z
+@openclaw/brave-plugin	40af4bc4c0	2026-12-03T16:06:00Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	c2f7a112b8	2026-11-27T05:00:24Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -1923,7 +1923,7 @@
 @react-three/drei	61196dfe04	2026-12-03T18:11:36Z
 @react-three/fiber	c20c224a4d	2026-12-03T19:20:01Z
 @react-three/postprocessing	304b066dc7	2026-11-27T08:52:51Z
-@react-three/test-renderer	87919c53c3	2026-12-03T18:54:57Z
+@react-three/test-renderer	0d42f94493	2026-12-03T19:19:20Z
 @react-types/button	50c077b98a	2026-11-29T01:35:38Z
 @react-types/checkbox	bf974879ab	2026-11-29T01:35:38Z
 @react-types/overlays	bcedbe959f	2026-11-29T01:35:38Z
@@ -2189,12 +2189,12 @@
 @softr/lint	d21afef3cb	2026-11-27T08:52:51Z
 @solana-program/token	fb183c22da	2026-11-27T08:52:51Z
 @solana-program/token-2022	d353ef1295	2026-11-30T15:48:55Z
-@solana/rpc-transport-http	2da44bc8af	2026-12-03T15:56:04Z
+@solana/rpc-transport-http	c505336ac5	2026-12-03T20:41:53Z
 @solana/spl-token	b7c47c61ae	2026-11-27T08:52:51Z
 @solana/spl-token-group	05cb237f7b	2026-11-27T08:52:51Z
 @solana/spl-token-metadata	54cb2f2d8b	2026-11-29T01:35:38Z
 @solana/spl-token-registry	4ae05f9b98	2026-11-27T08:52:51Z
-@solana/subscribable	483ed1c5fb	2026-12-03T16:00:42Z
+@solana/subscribable	9e7ca21526	2026-12-03T20:41:34Z
 @solana/web3.js	9237664d18	2026-11-27T08:52:51Z
 @solid-primitives/event-bus	9c15b37ca5	2026-12-01T03:23:39Z
 @solid-primitives/event-listener	d02dd6bf63	2026-12-01T03:23:38Z
@@ -3142,7 +3142,7 @@
 @wordpress/router	0bf14c3acc	2026-11-27T08:52:51Z
 @wordpress/server-side-render	96b47d5da7	2026-12-02T16:35:12Z
 @wordpress/stylelint-config	61f3392060	2026-12-02T16:33:04Z
-@workflow/swc-plugin	4ac2c0f666	2026-11-27T08:52:51Z
+@workflow/swc-plugin	ccd1f9df09	2026-12-03T21:12:08Z
 @workflow/typescript-plugin	cd02a79306	2026-11-27T08:52:51Z
 @workos-inc/authkit-nextjs	2dd2dfa582	2026-11-30T20:13:18Z
 @wp-playground/cli	5afa298b28	2026-11-30T09:41:15Z
@@ -3781,7 +3781,7 @@ conventional-changelog-angular	009608878d	2026-11-27T18:37:23Z
 conventional-changelog-config-spec	1acd5deb30	2026-11-27T18:37:23Z
 convert-csv-to-json	eb335da6e4	2026-11-27T18:37:23Z
 convert-to-spaces	8ba95b50ef	2026-11-27T18:37:23Z
-convex-test	ea2ba92963	2026-11-27T18:37:23Z
+convex-test	ec65e46a75	2026-12-03T20:32:03Z
 cookie	3de527eb58	2026-11-27T18:37:23Z
 cookie-es	73b3e32b17	2026-11-27T18:37:23Z
 cookie-jar	b3a51962bf	2026-11-27T18:37:23Z
@@ -3894,7 +3894,7 @@ cypress-plugin-api	aca0c5fa90	2026-11-27T18:37:23Z
 cypress-plugin-tab	0ff4cd303a	2026-11-27T18:37:23Z
 cypress-rspack-dev-server	6ebcda5902	2026-11-27T18:37:23Z
 cypress-terminal-report	f98e014d64	2026-11-27T18:37:23Z
-cz-conventional-changelog	1e2a2dc6ff	2026-12-02T20:41:21Z
+cz-conventional-changelog	292975deb0	2026-12-03T20:55:16Z
 d3-array	cd4ef021e0	2026-11-27T18:37:23Z
 d3-color	97aac7ab45	2026-11-27T18:37:23Z
 d3-format	9334e41592	2026-11-27T18:37:23Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	ef68913ce0	2026-12-03T19:59:40Z
+groq	8adb2b5894	2026-12-03T20:15:42Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -7032,7 +7032,7 @@ workbox-cli	46bb0f7db0	2026-11-28T01:43:37Z
 workbox-webpack-plugin	46bb0f7db0	2026-11-29T01:35:38Z
 worker-loader	b2df4fffea	2026-11-28T01:43:37Z
 workers-tagged-logger	0ff4cd303a	2026-11-28T01:43:37Z
-workflow	d3cf1e239c	2026-12-01T20:41:41Z
+workflow	65d62965d4	2026-12-03T21:11:24Z
 world-countries	3939af18b8	2026-11-28T01:43:37Z
 wouter	39bfba2e6d	2026-11-28T01:43:37Z
 wouter-preact	0cca846dc8	2026-11-28T01:43:37Z
