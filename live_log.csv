@@ -5730,3 +5730,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T00:33:21Z,2026-12-02T23:52:26Z,40.9,@clerk/react-router,3.7.14-canary.v20261202234643,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-03T00:33:21Z,2026-12-03T00:17:34Z,15.8,@clerk/react-router,3.7.14-canary.v20261203001217,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-03T00:33:21Z,2026-12-03T00:19:05Z,14.3,@clerk/react-router,3.7.14-snapshot.v20261203001351,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T01:02:38Z,2026-12-02T22:21:44Z,160.9,@materializeinc/sql-pretty,26.54.0-dev.0.25746,OK,line,0,0,,def-,False,False,30.0
+2026-12-03T01:02:38Z,2026-12-03T00:05:51Z,56.8,@materializeinc/sql-pretty,26.54.0-dev.0.25747,OK,line,0,0,,def-,False,False,30.0
+2026-12-03T01:02:39Z,2026-12-03T00:17:32Z,45.1,@vercel/cli-exec,1.1.0-snapshot-24d117b8c08a,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T01:02:39Z,2026-12-03T00:55:39Z,7.0,@vercel/cli-exec,1.1.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T01:02:39Z,2026-12-02T23:52:58Z,69.7,@clerk/react,6.20.0-canary.v20261202234643,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T01:02:39Z,2026-12-03T00:18:32Z,44.1,@clerk/react,6.20.0-snapshot.v20261203001351,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T01:02:39Z,2026-12-03T00:20:25Z,42.2,@clerk/react,6.20.0-canary.v20261203001217,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T01:02:39Z,2026-12-03T00:33:54Z,28.7,@clerk/react,6.20.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T01:02:39Z,2026-12-03T00:37:15Z,25.4,@clerk/react,6.20.1-canary.v20261203002900,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T01:02:39Z,2026-12-03T00:48:00Z,14.7,@clerk/react,6.20.1-canary.v20261203004308,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T01:02:41Z,2026-12-02T22:06:53Z,175.8,@vercel/gatsby-plugin-vercel-builder,2.2.92-snapshot-4bb5562899c1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T01:02:41Z,2026-12-03T00:17:14Z,45.4,@vercel/gatsby-plugin-vercel-builder,2.2.92-snapshot-24d117b8c08a,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T01:02:41Z,2026-12-03T00:54:43Z,8.0,@vercel/gatsby-plugin-vercel-builder,2.2.92,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T01:02:41Z,2026-12-02T23:52:11Z,70.5,groq,7.0.0-next-major.20261202235021,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T01:02:41Z,2026-12-03T00:34:58Z,27.7,groq,7.0.0-next-major.20261203003223,OK,line,0,0,,sanity-svc.npm,False,True,30.0

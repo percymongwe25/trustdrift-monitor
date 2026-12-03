@@ -531,7 +531,7 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	22d4138b6c	2026-12-02T23:52:58Z
+@clerk/react	f18dc443b6	2026-12-03T00:48:00Z
 @clerk/react-router	685b09711f	2026-12-03T00:19:05Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	44c9d3d3a2	2026-12-02T22:21:44Z
+@materializeinc/sql-pretty	f43406c2f9	2026-12-03T00:05:51Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -2972,10 +2972,10 @@
 @vaadin/date-time-picker	9d739e968f	2026-11-27T14:48:25Z
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	09004b2917	2026-11-27T08:52:51Z
-@vercel/cli-exec	05a4b223f2	2026-11-27T08:52:51Z
+@vercel/cli-exec	96746b28b2	2026-12-03T00:55:39Z
 @vercel/cli-support	549a100976	2026-12-03T00:24:47Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	7016339979	2026-12-02T22:06:53Z
+@vercel/gatsby-plugin-vercel-builder	410eabe00b	2026-12-03T00:54:43Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	e7481d3284	2026-11-30T19:30:53Z
 @vercel/react-router	8bf573df28	2026-11-27T08:52:51Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	327b63a55d	2026-12-02T23:52:11Z
+groq	62e851504b	2026-12-03T00:34:58Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
