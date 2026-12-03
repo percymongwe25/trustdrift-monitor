@@ -5934,3 +5934,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T08:02:39Z,2026-12-03T06:35:42Z,87.0,appium-remote-debugger,19.1.38,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T08:02:41Z,2026-12-03T06:03:53Z,118.8,@openai/codex-responses-api-proxy,0.175.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T08:02:41Z,2026-12-03T07:33:46Z,28.9,@openai/codex-responses-api-proxy,0.175.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T08:32:37Z,2026-12-03T01:25:57Z,426.7,@payloadcms/plugin-seo,4.0.0-internal.2698a3b,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-03T08:32:37Z,2026-12-03T07:31:15Z,61.4,@payloadcms/plugin-seo,4.0.0-canary.20261203,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T08:32:37Z,2026-11-27T09:14:46Z,8597.9,@vue/compat,3.6.0-rc.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T08:32:37Z,2026-12-03T07:11:44Z,80.9,@vue/compat,3.5.47,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T08:32:38Z,2026-12-03T01:25:15Z,427.4,@payloadcms/plugin-redirects,4.0.0-internal.2698a3b,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-03T08:32:38Z,2026-12-03T07:31:16Z,61.4,@payloadcms/plugin-redirects,4.0.0-canary.20261203,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T08:32:39Z,2026-12-03T08:12:57Z,19.7,@web/test-runner-mocha,1.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T08:32:40Z,2026-12-03T00:41:48Z,470.9,@prisma/orm-family-sql,8.0.1-dev.45,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T08:32:40Z,2026-12-03T01:24:31Z,428.2,@payloadcms/plugin-search,4.0.0-internal.2698a3b,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-03T08:32:40Z,2026-12-03T07:31:53Z,60.8,@payloadcms/plugin-search,4.0.0-canary.20261203,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T08:32:41Z,2026-12-03T05:46:17Z,166.4,@materializeinc/sql-pretty,26.54.0-dev.0.25748,OK,line,0,0,,def-,False,False,30.0
+2026-12-03T08:32:41Z,2026-12-03T07:35:33Z,57.1,@materializeinc/sql-pretty,26.54.0-dev.0.25749,OK,line,0,0,,def-,False,False,30.0
+2026-12-03T08:32:42Z,2026-12-03T08:24:46Z,7.9,@sveltejs/vite-plugin-svelte,7.3.3,OK,line,0,0,,GitHub Actions,True,True,30.0
