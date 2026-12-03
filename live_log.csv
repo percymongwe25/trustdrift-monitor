@@ -6274,3 +6274,34 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T13:33:35Z,2026-12-03T13:03:39Z,29.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203125920-35fa43f9798bf907cbedbe8dcd39fb2d8bab42a7,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-03T13:33:35Z,2026-12-03T13:11:14Z,22.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203130634-40bff0428771fd811f9fbcc0f9d7ac6b828c585d,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-03T13:33:35Z,2026-12-03T13:20:04Z,13.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203131625-f2d2eaf451ace2411bbcd7eaf26632a4ea7c6bfb,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T14:02:30Z,2026-12-03T10:45:05Z,197.4,@prisma/orm-family-sql,8.0.1-dev.46,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:30Z,2026-12-03T13:40:01Z,22.5,@prisma/orm-family-sql,8.0.1-dev.47,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:31Z,2026-12-03T13:25:40Z,36.8,@envelop/response-cache,10.0.2-rc-20261203132149-c9f47d6468291d31de7e3c68bd9cf62dbd348d93,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:31Z,2026-12-03T13:37:19Z,25.2,@envelop/response-cache,10.0.2-alpha-20261203133306-8513ad36ab4eaa2bb59124d96597b49edd9564dd,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:31Z,2026-12-03T13:51:51Z,10.7,@envelop/response-cache,10.0.2-rc-20261203134810-5cec0ac145a51c9a863e9f90db01cd93738df3ac,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:32Z,2026-12-03T10:17:32Z,225.0,@materializeinc/sql-pretty,26.54.0-dev.0.25754,OK,line,0,0,,def-,False,False,29.8
+2026-12-03T14:02:32Z,2026-12-03T13:49:21Z,13.2,@materializeinc/sql-pretty,26.54.0-dev.0.25755,OK,line,0,0,,def-,False,False,29.8
+2026-12-03T14:02:33Z,2026-11-30T12:53:35Z,4389.0,@scalar/json-magic,0.24.0,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:33Z,2026-12-03T13:53:07Z,9.4,@scalar/json-magic,0.24.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:34Z,2026-12-03T13:22:04Z,40.5,supabase,3.6.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:34Z,2026-12-03T13:36:29Z,26.1,supabase,4.0.0-next.83,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:34Z,2026-12-03T13:43:19Z,19.3,supabase,3.6.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:36Z,2026-12-03T13:30:45Z,31.8,@supabase/cli-linux-x64,4.0.0-next.83,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:36Z,2026-12-03T13:40:50Z,21.8,@supabase/cli-linux-x64,3.6.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:37Z,2026-12-01T13:31:13Z,2911.4,@scalar/openapi-parser,0.29.31,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:37Z,2026-12-03T13:55:35Z,7.0,@scalar/openapi-parser,0.29.32,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:38Z,2026-12-01T13:30:45Z,2911.9,@scalar/client-side-rendering,0.4.27,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:38Z,2026-12-03T13:54:05Z,8.5,@scalar/client-side-rendering,0.4.28,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:38Z,2026-12-01T13:30:22Z,2912.3,@scalar/json-schema-validator,0.1.28,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:38Z,2026-12-03T13:54:46Z,7.9,@scalar/json-schema-validator,0.1.29,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:39Z,2026-12-03T03:49:59Z,612.7,groq,6.28.0-next.10,OK,line,0,0,,sanity-svc.npm,False,True,29.8
+2026-12-03T14:02:39Z,2026-12-03T13:46:25Z,16.2,groq,6.28.0-next.25,OK,line,0,0,,sanity-svc.npm,False,True,29.8
+2026-12-03T14:02:39Z,2026-12-03T13:48:35Z,14.1,groq,7.0.0-next-major.20261203134529,OK,line,0,0,,sanity-svc.npm,False,True,29.8
+2026-12-03T14:02:39Z,2026-12-03T13:54:58Z,7.7,groq,6.28.0-next.27,OK,line,0,0,,sanity-svc.npm,False,True,29.8
+2026-12-03T14:02:39Z,2026-12-03T13:55:38Z,7.0,groq,7.0.0-next-major.20261203135350,OK,line,0,0,,sanity-svc.npm,False,True,29.8
+2026-12-03T14:02:40Z,2026-12-03T13:27:42Z,35.0,@supabase/cli-linux-x64-musl,4.0.0-next.83,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:40Z,2026-12-03T13:36:46Z,25.9,@supabase/cli-linux-x64-musl,3.6.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:41Z,2026-12-01T13:34:34Z,2908.1,@scalar/oas-utils,0.20.31,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:41Z,2026-12-03T13:55:01Z,7.7,@scalar/oas-utils,0.20.32,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:42Z,2026-12-01T13:34:03Z,2908.7,@scalar/api-client,3.30.1,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:02:42Z,2026-12-03T13:56:30Z,6.2,@scalar/api-client,3.30.2,OK,line,0,0,,GitHub Actions,True,True,29.8
