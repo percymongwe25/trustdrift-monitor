@@ -6508,3 +6508,69 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T17:03:29Z,2026-12-03T16:25:54Z,37.6,@mastra/client-js,0.0.0-playground-snapshot-20261203-161544-20261203162114,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-03T17:03:32Z,2026-12-03T15:33:47Z,89.7,redis-memory-server,0.18.0,OK,overall,0,0,,mhassan1,False,False,30.2
 2026-12-03T17:03:32Z,2026-12-03T16:35:48Z,27.7,redis-memory-server,0.18.1,OK,overall,0,0,,mhassan1,False,False,30.2
+2026-12-03T17:23:11Z,2026-12-03T15:28:25Z,114.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203152344-b664362fc59a11c916e9bdb482dcded342b67a72,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:11Z,2026-12-03T15:43:40Z,99.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203153957-03f9041734841a4ccd186e360707ebdbb90e53c3,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:11Z,2026-12-03T15:52:21Z,90.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203154842-793951a6ebae0273bdcd427523e0173b27ae37b9,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:11Z,2026-12-03T15:53:51Z,89.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203154908-656ecda9efcd1082305ca0ded617f20f18d6f46c,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:11Z,2026-12-03T16:04:05Z,79.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203155941-370ed6533d8a5524ecb1fa981ee308fa43b4712c,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:11Z,2026-12-03T16:13:51Z,69.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203160938-978defaec9f859cfe6c626d0910a744801acb5c6,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:11Z,2026-12-03T16:31:47Z,51.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203162623-7b090663519dae3f3b6eb9ed8d05abcb0422d67f,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:11Z,2026-12-03T16:44:01Z,39.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203163632-978defaec9f859cfe6c626d0910a744801acb5c6,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:13Z,2026-12-03T15:05:12Z,138.0,@strapi/logger,0.0.0-experimental.36e1eec2fd8b6dd65109511ff5f731f22ec4f384,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:13Z,2026-12-03T15:48:37Z,94.6,@strapi/logger,0.0.0-experimental.09b95baa1be268840ddc6621a6b9507a953645ae,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:13Z,2026-12-03T16:02:26Z,80.8,@strapi/logger,0.0.0-experimental.85a983ba5b48db0e7b9d2c0d57e54db3d7ea2899,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:13Z,2026-12-03T16:28:57Z,54.3,@strapi/logger,0.0.0-experimental.1d6f74a9a40ac3d6f80669750015dba17255b3fe,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:13Z,2026-12-03T16:53:49Z,29.4,@strapi/logger,0.0.0-experimental.66d54d583a2a6b95f0840ce4494666ff9a5d4511,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:13Z,2026-12-03T17:02:16Z,21.0,@strapi/logger,0.0.0-experimental.e54c3df0e726e06f7732a8e335eeea8fffa00e51,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:13Z,2026-12-03T17:22:36Z,0.6,@strapi/logger,0.0.0-experimental.fef9ad31ceb237ab64a7b19a08c7ca24311e0e84,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:15Z,2026-12-03T16:56:45Z,26.5,@amplitude/ampli,1.36.8,OK,line,0,0,,GitHub Actions,True,False,29.8
+2026-12-03T17:23:17Z,2026-12-03T15:08:05Z,135.2,@strapi/typescript-utils,0.0.0-experimental.36e1eec2fd8b6dd65109511ff5f731f22ec4f384,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:17Z,2026-12-03T15:52:39Z,90.6,@strapi/typescript-utils,0.0.0-experimental.09b95baa1be268840ddc6621a6b9507a953645ae,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:17Z,2026-12-03T16:02:59Z,80.3,@strapi/typescript-utils,0.0.0-experimental.85a983ba5b48db0e7b9d2c0d57e54db3d7ea2899,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:17Z,2026-12-03T16:29:48Z,53.5,@strapi/typescript-utils,0.0.0-experimental.1d6f74a9a40ac3d6f80669750015dba17255b3fe,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:17Z,2026-12-03T16:52:58Z,30.3,@strapi/typescript-utils,0.0.0-experimental.66d54d583a2a6b95f0840ce4494666ff9a5d4511,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:17Z,2026-12-03T17:02:16Z,21.0,@strapi/typescript-utils,0.0.0-experimental.e54c3df0e726e06f7732a8e335eeea8fffa00e51,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:17Z,2026-12-03T17:21:35Z,1.7,@strapi/typescript-utils,0.0.0-experimental.fef9ad31ceb237ab64a7b19a08c7ca24311e0e84,OK,line,0,0,,bassel17,False,False,29.8
+2026-12-03T17:23:19Z,2026-12-02T17:58:01Z,1405.3,@prismicio/client,7.23.1-canary.e4ca9f3,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:19Z,2026-12-03T17:15:07Z,8.2,@prismicio/client,7.23.1-pr.504.c489ab0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:22Z,2026-12-01T18:53:25Z,2790.0,@oh-my-pi/pi-coding-agent,19.4.1,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:22Z,2026-12-03T16:36:26Z,46.9,@oh-my-pi/pi-coding-agent,19.4.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:33Z,2026-12-03T05:09:24Z,734.2,@cornerstonejs/dicom-image-loader,5.27.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:33Z,2026-12-03T16:14:01Z,69.5,@cornerstonejs/dicom-image-loader,5.27.3,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:35Z,2026-12-03T13:51:51Z,211.7,@envelop/response-cache,10.0.2-rc-20261203134810-5cec0ac145a51c9a863e9f90db01cd93738df3ac,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:35Z,2026-12-03T16:44:28Z,39.1,@envelop/response-cache,10.0.2-rc-20261203164151-3c130b4bc78658c0316fc5d1124330602ec99e4f,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:37Z,2026-12-03T16:44:01Z,39.6,@henrygd/queue,1.2.1,OK,line,0,0,,henrygd,False,False,29.8
+2026-12-03T17:23:37Z,2026-12-03T16:32:23Z,51.2,@dprint/typescript,0.102.0,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:38Z,2026-12-03T15:28:13Z,115.4,@clerk/react-router,3.7.15-canary.v20261203152305,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:38Z,2026-12-03T15:44:09Z,99.5,@clerk/react-router,3.7.15-canary.v20261203153516,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:38Z,2026-12-03T16:15:18Z,68.3,@clerk/react-router,3.7.15-canary.v20261203161000,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:38Z,2026-12-03T16:45:20Z,38.3,@clerk/react-router,3.7.15-canary.v20261203164024,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:38Z,2026-12-03T16:57:53Z,25.7,@clerk/react-router,3.7.15-canary.v20261203165222,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:38Z,2026-12-03T17:15:43Z,7.9,@clerk/react-router,3.7.15-canary.v20261203170936,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:39Z,2026-12-03T14:42:26Z,161.2,@materializeinc/sql-pretty,26.54.0-dev.0.25759,OK,line,0,0,,def-,False,False,29.8
+2026-12-03T17:23:39Z,2026-12-03T15:57:49Z,85.8,@materializeinc/sql-pretty,26.54.0-dev.0.25760,OK,line,0,0,,def-,False,False,29.8
+2026-12-03T17:23:39Z,2026-12-03T17:03:03Z,20.6,@materializeinc/sql-pretty,26.54.0-dev.0.25761,OK,line,0,0,,def-,False,False,29.8
+2026-12-03T17:23:41Z,2026-12-02T16:30:50Z,1492.9,react-reconciler,0.0.0-experimental-7d301100-20261202,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:41Z,2026-12-03T16:26:21Z,57.3,react-reconciler,0.34.0-canary-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:41Z,2026-12-03T16:28:36Z,55.1,react-reconciler,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:42Z,2026-12-03T16:07:20Z,76.4,@opentelemetry/instrumentation-redis,0.74.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:43Z,2026-12-03T16:06:17Z,77.4,@opentelemetry/instrumentation-bunyan,0.71.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:43Z,2026-12-03T16:07:50Z,75.9,@opentelemetry/instrumentation-pino,0.72.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:44Z,2026-12-03T16:07:29Z,76.3,@opentelemetry/instrumentation-winston,0.71.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:45Z,2026-12-03T16:07:20Z,76.4,@opentelemetry/instrumentation-router,0.70.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:45Z,2026-12-02T16:33:05Z,1490.7,react-test-renderer,0.0.0-experimental-7d301100-20261202,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:45Z,2026-12-03T16:26:08Z,57.6,react-test-renderer,19.3.0-canary-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:45Z,2026-12-03T16:30:37Z,53.1,react-test-renderer,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:46Z,2026-12-03T16:09:48Z,74.0,@opentelemetry/instrumentation-oracledb,0.51.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:47Z,2026-12-03T14:57:50Z,146.0,electron,45.6.1,OK,line,0,0,,electron-nightly,False,False,29.8
+2026-12-03T17:23:47Z,2026-12-03T16:52:16Z,31.5,electron,43.9.0,OK,line,0,0,,electron-nightly,False,False,29.8
+2026-12-03T17:23:48Z,2026-12-03T16:12:28Z,71.3,builder-util,27.0.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:49Z,2026-12-03T16:13:48Z,70.0,dmg-builder,27.0.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:50Z,2026-12-03T16:12:57Z,70.9,electron-builder-squirrel-windows,27.0.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:51Z,2026-12-03T15:42:09Z,101.7,@clerk/react,6.20.1-canary.v20261203153516,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:51Z,2026-12-03T16:15:14Z,68.6,@clerk/react,6.20.1-canary.v20261203161000,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:51Z,2026-12-03T16:45:19Z,38.5,@clerk/react,6.20.1-canary.v20261203164024,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:51Z,2026-12-03T16:58:55Z,24.9,@clerk/react,6.20.1-canary.v20261203165222,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:51Z,2026-12-03T17:15:43Z,8.1,@clerk/react,6.20.1-canary.v20261203170936,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:53Z,2026-12-02T03:53:25Z,2250.5,@openclaw/brave-plugin,2026.12.1,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T17:23:53Z,2026-12-03T16:06:00Z,77.9,@openclaw/brave-plugin,2026.12.2,OK,line,0,0,,GitHub Actions,True,True,29.8
