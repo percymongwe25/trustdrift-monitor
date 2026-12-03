@@ -5766,3 +5766,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T01:32:59Z,2026-12-03T01:00:58Z,32.0,proxy-chain,3.0.4-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T01:33:00Z,2026-12-02T23:36:11Z,116.8,mint,4.3.123,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-03T01:33:00Z,2026-12-03T01:25:02Z,8.0,mint,4.3.124,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T02:02:48Z,2026-12-02T22:04:10Z,238.6,@mastra/client-js,0.0.0-annotations-20261202220135,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T02:02:48Z,2026-12-03T01:33:10Z,29.6,@mastra/client-js,1.64.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T02:02:50Z,2026-12-03T00:24:47Z,98.1,@vercel/cli-support,68.3.0-snapshot-24d117b8c08a,OK,line,0,0,,GitHub Actions,True,False,30.2
+2026-12-03T02:02:50Z,2026-12-03T00:59:56Z,62.9,@vercel/cli-support,68.3.0,OK,line,0,0,,GitHub Actions,True,False,30.2
+2026-12-03T02:02:50Z,2026-12-02T15:03:00Z,659.8,@payloadcms/plugin-seo,4.0.0-internal.4285b06,OK,line,0,0,,elliotpayload,False,False,30.2
+2026-12-03T02:02:50Z,2026-12-03T01:25:57Z,36.9,@payloadcms/plugin-seo,4.0.0-internal.2698a3b,OK,line,0,0,,elliotpayload,False,False,30.2
+2026-12-03T02:02:51Z,2026-12-03T01:55:14Z,7.6,storybook-addon-remix-react-router,7.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T02:02:52Z,2026-12-02T13:20:50Z,762.0,@strapi/logger,0.0.0-experimental.ea6258ed47449df31986196368efb8437a2c0fc3,OK,line,0,0,,bassel17,False,False,30.2
+2026-12-03T02:02:52Z,2026-12-03T00:43:06Z,79.8,@strapi/logger,0.0.0-next.ad6cbdb61b1aff0ccb3f7a217e766065f6315b90,OK,line,0,0,,bassel17,False,False,30.2
+2026-12-03T02:02:52Z,2026-12-02T13:21:20Z,761.5,@strapi/typescript-utils,0.0.0-experimental.ea6258ed47449df31986196368efb8437a2c0fc3,OK,line,0,0,,bassel17,False,False,30.2
+2026-12-03T02:02:52Z,2026-12-03T00:40:34Z,82.3,@strapi/typescript-utils,0.0.0-next.ad6cbdb61b1aff0ccb3f7a217e766065f6315b90,OK,line,0,0,,bassel17,False,False,30.2
+2026-12-03T02:02:53Z,2026-12-03T01:46:27Z,16.4,@alchemy.run/test,2.0.0-beta.88,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T02:02:53Z,2026-12-02T16:45:30Z,557.4,@libp2p/crypto,5.2.1-6c208de84,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T02:02:53Z,2026-12-03T00:49:02Z,73.9,@libp2p/crypto,5.2.1-096e3d05e,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T02:02:53Z,2026-12-03T01:27:48Z,35.1,@libp2p/crypto,5.2.1-fad447b2d,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T02:02:54Z,2026-12-02T15:05:40Z,657.2,@payloadcms/plugin-redirects,4.0.0-internal.4285b06,OK,line,0,0,,elliotpayload,False,False,30.2
+2026-12-03T02:02:54Z,2026-12-03T01:25:15Z,37.7,@payloadcms/plugin-redirects,4.0.0-internal.2698a3b,OK,line,0,0,,elliotpayload,False,False,30.2
+2026-12-03T02:02:55Z,2026-12-02T14:22:04Z,700.8,@prisma/orm-family-sql,8.0.1-dev.44,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T02:02:55Z,2026-12-03T00:37:01Z,85.9,@prisma/orm-family-sql,8.0.0-rc.28,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T02:02:55Z,2026-12-03T00:41:48Z,81.1,@prisma/orm-family-sql,8.0.1-dev.45,OK,line,0,0,,GitHub Actions,True,True,30.2
