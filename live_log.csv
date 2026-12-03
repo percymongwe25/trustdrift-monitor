@@ -6353,3 +6353,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T14:32:56Z,2026-12-03T14:11:24Z,21.5,@materializeinc/sql-pretty,26.54.0-dev.0.25757,OK,line,0,0,,def-,False,False,17.8
 2026-12-03T14:32:56Z,2026-12-03T14:12:22Z,20.6,@materializeinc/sql-pretty,26.54.0-dev.0.25756,OK,line,0,0,,def-,False,False,17.8
 2026-12-03T14:32:56Z,2026-12-03T14:12:44Z,20.2,@materializeinc/sql-pretty,26.54.0-dev.0.25758,OK,line,0,0,,def-,False,False,17.8
+2026-12-03T15:02:45Z,2026-12-03T13:40:50Z,81.9,@supabase/cli-linux-x64,3.6.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T15:02:45Z,2026-12-03T14:58:40Z,4.1,@supabase/cli-linux-x64,3.6.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T15:02:45Z,2026-12-03T14:07:46Z,55.0,@sentry/react-native,8.38.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-03T15:02:47Z,2026-12-03T08:41:03Z,381.7,@clerk/react,6.20.1-canary.v20261203083527,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T15:02:47Z,2026-12-03T14:50:57Z,11.8,@clerk/react,6.20.1-canary.v20261203144550,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T15:02:47Z,2026-12-02T19:00:19Z,1202.5,@solana/subscribable,8.7.0-canary-20261202185340,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T15:02:47Z,2026-12-03T14:58:59Z,3.8,@solana/subscribable,8.7.0-canary-20261203145410,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T15:02:48Z,2026-12-02T19:02:30Z,1200.3,@solana/rpc-transport-http,8.7.0-canary-20261202185340,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T15:02:48Z,2026-12-03T15:00:03Z,2.7,@solana/rpc-transport-http,8.7.0-canary-20261203145410,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T15:02:49Z,2026-12-03T13:36:46Z,86.0,@supabase/cli-linux-x64-musl,3.6.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T15:02:49Z,2026-12-03T14:58:03Z,4.8,@supabase/cli-linux-x64-musl,3.6.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T15:02:50Z,2026-12-03T14:41:38Z,21.2,@nevware21/ts-async,0.7.0,OK,overall,0,0,,nevware21bot,False,False,30.0
+2026-12-03T15:02:50Z,2026-12-02T14:53:53Z,1448.9,@sanity/runtime-cli,17.25.0-next.ge086e4f,OK,line,0,0,,sanity-svc.npm,False,False,30.0
+2026-12-03T15:02:50Z,2026-12-03T14:43:28Z,19.4,@sanity/runtime-cli,17.25.0-next.g26a5cdb,OK,line,0,0,,sanity-svc.npm,False,False,30.0
+2026-12-03T15:02:50Z,2026-12-03T14:49:10Z,13.7,@sanity/runtime-cli,17.25.0-next.gfc08595,OK,line,0,0,,sanity-svc.npm,False,False,30.0
