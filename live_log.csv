@@ -5856,3 +5856,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T04:32:43Z,2026-12-03T04:24:06Z,8.6,@openai/codex-responses-api-proxy,0.175.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T04:32:44Z,2026-12-02T04:29:18Z,1443.4,@fluentui/react-image,0.0.0-nightly-20261202-0407.1,OK,line,0,0,,uifabricteam,False,False,30.0
 2026-12-03T04:32:44Z,2026-12-03T04:29:23Z,3.3,@fluentui/react-image,0.0.0-nightly-20261203-0407.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-03T05:02:40Z,2026-12-02T23:15:02Z,347.6,raindrop-ai,3.0.2-otelv2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T05:02:40Z,2026-12-03T04:16:18Z,46.4,raindrop-ai,3.0.3-otelv2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T05:02:40Z,2026-12-03T04:16:34Z,46.1,raindrop-ai,3.0.3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T05:02:44Z,2026-12-01T21:14:39Z,1908.1,sql-escaper,1.10.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T05:02:44Z,2026-12-03T04:51:49Z,10.9,sql-escaper,1.10.3,OK,line,0,0,,GitHub Actions,True,True,30.0
