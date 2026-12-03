@@ -6160,3 +6160,34 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T12:02:39Z,2026-12-02T04:48:02Z,1874.6,@react-native/jest-preset,0.90.0-nightly-20261202-056e7ee25,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T12:02:39Z,2026-12-03T11:18:37Z,44.0,@react-native/jest-preset,0.89.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T12:02:39Z,2026-12-03T10:34:33Z,88.1,@eloqnt/format-json,0.1.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:39Z,2026-12-01T00:04:35Z,3628.1,@discordjs/formatters,1.0.0-dev.1796083369-4f18e1534,OK,line,0,0,,crawl,False,True,30.0
+2026-12-03T12:32:39Z,2026-12-03T12:04:55Z,27.7,@discordjs/formatters,1.0.0-dev.1796299384-321636e9d,OK,line,0,0,,crawl,False,True,30.0
+2026-12-03T12:32:40Z,2026-12-03T10:39:08Z,113.5,client-zip,1.8.0,OK,line,0,0,,touffy,False,False,30.0
+2026-12-03T12:32:40Z,2026-12-03T10:46:41Z,106.0,client-zip,2.6.0,OK,line,0,0,,touffy,False,False,30.0
+2026-12-03T12:32:40Z,2026-12-03T11:37:20Z,55.3,@mui/x-date-pickers-pro,9.19.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:41Z,2026-12-02T04:49:09Z,1903.5,@react-native/eslint-plugin,0.90.0-nightly-20261202-056e7ee25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:41Z,2026-12-03T11:19:23Z,73.3,@react-native/eslint-plugin,0.89.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:41Z,2026-12-02T04:49:36Z,1903.1,@react-native/typescript-config,0.90.0-nightly-20261202-056e7ee25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:41Z,2026-12-03T11:16:32Z,76.1,@react-native/typescript-config,0.89.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:41Z,2026-12-02T04:48:35Z,1904.1,@react-native/eslint-config,0.90.0-nightly-20261202-056e7ee25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:41Z,2026-12-03T11:18:57Z,73.7,@react-native/eslint-config,0.89.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:42Z,2026-11-28T21:54:49Z,6637.9,@graphql-yoga/plugin-defer-stream,4.2.0-alpha-20261128215215-f5c2b4496421cc6a5d7ab05963a2fcd9f764a3f6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:42Z,2026-12-03T11:21:03Z,71.6,@graphql-yoga/plugin-defer-stream,4.1.2-alpha-20261203111833-0666649d685f4c47569ce6167aada0cd9e19b00c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:42Z,2026-12-03T11:22:41Z,70.0,@graphql-yoga/plugin-defer-stream,4.1.2-alpha-20261203111844-b63fbf43f44bbf63bc9921ab5b3067f43287e331,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:42Z,2026-12-03T11:29:54Z,62.8,@graphql-yoga/plugin-defer-stream,4.1.2-rc-20261203112729-cbb7016fdd29c478c30b6e82e0577b7349728c77,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:42Z,2026-12-03T11:32:00Z,60.7,@graphql-yoga/plugin-defer-stream,4.1.2-alpha-20261203112632-b63fbf43f44bbf63bc9921ab5b3067f43287e331,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:42Z,2026-12-03T11:35:23Z,57.3,@graphql-yoga/plugin-defer-stream,4.1.2-rc-20261203113242-63648cfd51041b30192b12720775f9fd97f47887,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:42Z,2026-12-03T11:40:57Z,51.7,@graphql-yoga/plugin-defer-stream,4.1.2-alpha-20261203113828-4face879e03f60a127ab66fea91eaf8906d9ac4b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:42Z,2026-12-03T11:49:19Z,43.4,@graphql-yoga/plugin-defer-stream,4.1.2-rc-20261203114702-12b5e64c126523d61e98714867749947f1cfbfaf,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:42Z,2026-12-03T12:02:08Z,30.6,@graphql-yoga/plugin-defer-stream,4.1.2-alpha-20261203115915-e512496a0a4f3d0304728565dd94d488af7318ac,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:42Z,2026-12-03T12:20:55Z,11.8,@graphql-yoga/plugin-defer-stream,4.1.2-alpha-20261203121435-2a8ddef3256907f5d1f60c836111105900596cd6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:43Z,2026-12-03T10:36:01Z,116.7,@openai/codex-responses-api-proxy,0.175.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:43Z,2026-12-03T11:31:01Z,61.7,@openai/codex-responses-api-proxy,0.175.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T12:32:43Z,2026-12-02T10:12:22Z,1580.3,@prisma/management-api-sdk,1.109.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T12:32:43Z,2026-12-03T11:13:26Z,79.3,@prisma/management-api-sdk,1.110.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T12:32:44Z,2026-12-01T14:06:57Z,2785.8,@percy/cli-command,1.33.2-beta.1,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-03T12:32:44Z,2026-12-03T11:10:19Z,82.4,@percy/cli-command,1.33.2-beta.2,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-03T12:32:45Z,2026-12-01T14:07:05Z,2785.7,@percy/cli,1.33.2-beta.1,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-03T12:32:45Z,2026-12-03T11:10:53Z,81.9,@percy/cli,1.33.2-beta.2,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-03T12:32:45Z,2026-12-01T14:05:53Z,2786.9,@percy/logger,1.33.2-beta.1,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-03T12:32:45Z,2026-12-03T11:09:55Z,82.8,@percy/logger,1.33.2-beta.2,OK,line,0,0,,percy-admin,False,False,30.0
