@@ -6764,3 +6764,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T22:32:41Z,2026-12-03T22:22:27Z,10.2,googleapis,191.0.0,OK,overall,0,0,,google-wombot,False,False,30.0
 2026-12-03T22:32:42Z,2026-12-03T21:14:21Z,78.4,@clerk/react,6.20.1-canary.v20261203210828,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T22:32:42Z,2026-12-03T22:24:09Z,8.6,@clerk/react,6.20.1-canary.v20261203221941,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T23:02:39Z,2026-12-03T20:15:42Z,166.9,groq,7.0.0-next-major.20261203201341,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T23:02:39Z,2026-12-03T22:36:00Z,26.6,groq,7.0.0-next-major.20261203223328,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T23:02:39Z,2026-12-03T22:40:05Z,22.6,groq,6.28.0-next.50,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T23:02:40Z,2026-12-02T19:41:14Z,1641.4,@nx/webpack,24.2.0-canary.20261202-701a4ff,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T23:02:40Z,2026-12-03T22:52:54Z,9.8,@nx/webpack,24.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T23:02:42Z,2026-12-03T20:24:41Z,158.0,@sanity/runtime-cli,17.26.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T23:02:42Z,2026-12-03T22:50:48Z,11.9,@sanity/runtime-cli,17.26.0-next.geaa66b0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T23:02:46Z,2026-12-03T05:30:29Z,1052.3,hyperframes,0.10.11-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T23:02:46Z,2026-12-03T22:31:33Z,31.2,hyperframes,0.10.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T23:02:48Z,2026-12-02T19:40:43Z,1642.1,@nx/angular,24.2.0-canary.20261202-701a4ff,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T23:02:48Z,2026-12-03T22:54:57Z,7.9,@nx/angular,24.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0

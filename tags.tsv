@@ -1601,9 +1601,9 @@
 @nuxt/vite-server	82a54d155f	2026-11-30T16:09:04Z
 @nuxtjs/eslint-config	aa2e535413	2026-11-29T01:35:38Z
 @nuxtjs/eslint-module	f97c2cc858	2026-11-27T05:00:24Z
-@nx/angular	a70deddda7	2026-12-02T19:40:43Z
+@nx/angular	a6433990cf	2026-12-03T22:54:57Z
 @nx/eslint-plugin	a70deddda7	2026-12-02T19:40:13Z
-@nx/webpack	a70deddda7	2026-12-02T19:41:14Z
+@nx/webpack	a6433990cf	2026-12-03T22:52:54Z
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
@@ -2051,7 +2051,7 @@
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
 @sanity/color-input	83234243ca	2026-12-03T03:21:22Z
 @sanity/image-url	5cb3711759	2026-11-27T08:52:51Z
-@sanity/runtime-cli	6698c2cde6	2026-12-03T20:24:41Z
+@sanity/runtime-cli	22c35a2872	2026-12-03T22:50:48Z
 @sanity/template-validator	f80ef0ae9b	2026-11-27T08:52:51Z
 @sanity/uuid	d8c756f1c7	2026-11-27T08:52:51Z
 @sap-cloud-sdk/http-client	263838a8ee	2026-11-29T01:35:38Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	8adb2b5894	2026-12-03T20:15:42Z
+groq	b711f46ee2	2026-12-03T22:40:05Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	a547977c88	2026-12-03T07:22:56Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	ef373a001b	2026-12-03T05:30:29Z
+hyperframes	078a5102ab	2026-12-03T22:31:33Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	71bec331f7	2026-12-01T12:00:56Z
