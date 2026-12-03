@@ -5670,3 +5670,29 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-02T23:32:41Z,2026-12-02T23:15:02Z,17.6,raindrop-ai,3.0.2-otelv2,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-02T23:32:43Z,2026-12-02T07:30:02Z,962.7,windmill-client,1.895.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-02T23:32:43Z,2026-12-02T22:24:13Z,68.5,windmill-client,1.896.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:38Z,2026-12-02T23:26:43Z,35.9,@herb-tools/analysis,0.11.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:38Z,2026-12-02T21:47:46Z,134.9,@clerk/react-router,3.7.14-canary.v20261202214251,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:38Z,2026-12-02T22:44:22Z,78.3,@clerk/react-router,3.7.14-canary.v20261202223944,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:38Z,2026-12-02T23:05:43Z,56.9,@clerk/react-router,3.7.14-canary.v20261202230036,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:38Z,2026-12-02T23:18:38Z,44.0,@clerk/react-router,3.7.14-canary.v20261202231355,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:38Z,2026-12-02T23:52:26Z,10.2,@clerk/react-router,3.7.14-canary.v20261202234643,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:40Z,2026-12-01T23:00:24Z,1502.3,@cypress/webpack-dev-server,6.2.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-03T00:02:40Z,2026-12-02T23:09:22Z,53.3,@cypress/webpack-dev-server,6.2.3,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-03T00:02:42Z,2026-12-02T22:21:44Z,101.0,@materializeinc/sql-pretty,26.54.0-dev.0.25746,OK,line,0,0,,def-,False,False,30.0
+2026-12-03T00:02:43Z,2026-11-29T19:41:18Z,4581.4,editorconfig,4.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:43Z,2026-12-02T22:41:06Z,81.6,editorconfig,4.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:44Z,2026-12-02T15:44:29Z,498.3,@expo/metro-config,58.0.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:44Z,2026-12-02T22:22:19Z,100.4,@expo/metro-config,59.0.0-canary-20261202212253-0a54c1b2aa55839ae9b668e6412fa888ee8e7ac9,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:49Z,2026-12-01T23:34:16Z,1468.6,react-native-screens,4.31.0-nightly-20261201-e9f33c4be,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:49Z,2026-12-02T23:39:28Z,23.3,react-native-screens,4.31.0-nightly-20261202-9d848775e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:50Z,2026-12-01T23:38:22Z,1464.5,react-native-reanimated,4.9.0-nightly-20261201-5dab12ac4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:50Z,2026-12-02T23:40:46Z,22.1,react-native-reanimated,4.9.0-nightly-20261202-ff5695f9a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:53Z,2026-12-01T23:42:57Z,1459.9,react-native-worklets,0.15.0-nightly-20261201-5dab12ac4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:53Z,2026-12-02T23:47:09Z,15.7,react-native-worklets,0.15.0-nightly-20261202-ff5695f9a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:54Z,2026-12-02T15:57:06Z,485.8,@next/bundle-analyzer,16.5.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:54Z,2026-12-03T00:01:04Z,1.8,@next/bundle-analyzer,16.6.0-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:54Z,2026-12-02T21:49:39Z,133.3,@clerk/react,6.19.9-canary.v20261202214251,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:54Z,2026-12-02T22:44:42Z,78.2,@clerk/react,6.20.0-canary.v20261202223944,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:54Z,2026-12-02T23:06:34Z,56.3,@clerk/react,6.20.0-canary.v20261202230036,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:54Z,2026-12-02T23:20:00Z,42.9,@clerk/react,6.20.0-canary.v20261202231355,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T00:02:54Z,2026-12-02T23:52:58Z,9.9,@clerk/react,6.20.0-canary.v20261202234643,OK,line,0,0,,GitHub Actions,True,True,30.0

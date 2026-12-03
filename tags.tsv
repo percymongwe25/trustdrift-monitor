@@ -531,8 +531,8 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	9f087f18d4	2026-12-02T21:49:39Z
-@clerk/react-router	268239f4dd	2026-12-02T21:47:46Z
+@clerk/react	22d4138b6c	2026-12-02T23:52:58Z
+@clerk/react-router	02af4f660c	2026-12-02T23:52:26Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -690,7 +690,7 @@
 @cypress/request	292975deb0	2026-11-27T05:00:24Z
 @cypress/request-promise	db20a940e3	2026-11-27T05:00:24Z
 @cypress/vite-dev-server	9d856d435e	2026-11-27T05:00:24Z
-@cypress/webpack-dev-server	2470a6763a	2026-12-01T23:00:24Z
+@cypress/webpack-dev-server	962e01f88d	2026-12-02T23:09:22Z
 @cypress/webpack-preprocessor	9d856d435e	2026-11-27T05:00:24Z
 @d-fischer/logger	e1a34bd377	2026-11-27T05:00:24Z
 @d-fischer/typed-event-emitter	3834688cfc	2026-11-27T05:00:24Z
@@ -955,7 +955,7 @@
 @expo/json-file	b5428775b6	2026-12-02T22:10:25Z
 @expo/local-build-cache-provider	226e12c636	2026-12-02T22:20:02Z
 @expo/logger	4d9a8b4757	2026-12-02T14:55:06Z
-@expo/metro-config	d8893dd296	2026-12-02T15:44:29Z
+@expo/metro-config	5bf42c5a8a	2026-12-02T22:22:19Z
 @expo/metro-file-map	d7f2e42f46	2026-12-02T22:09:27Z
 @expo/prebuild-config	488f0c4cd2	2026-12-02T22:19:36Z
 @expo/router-server	1dd9aa58be	2026-12-02T22:20:16Z
@@ -1118,7 +1118,7 @@
 @hcaptcha/react-hcaptcha	4492737c0e	2026-11-27T05:00:24Z
 @headlessui/vue	38c4458b31	2026-11-27T05:00:24Z
 @henrygd/queue	555a28fc19	2026-11-27T05:00:24Z
-@herb-tools/analysis	1cf47c83c7	2026-11-27T05:00:24Z
+@herb-tools/analysis	8dfdcf3a4e	2026-12-02T23:26:43Z
 @heroku-cli/color	eb69aff6a2	2026-11-27T05:00:24Z
 @heroui/calendar	b1c0a6baee	2026-11-27T05:00:24Z
 @heroui/date-input	b6244de92e	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	be2ffa109f	2026-12-02T22:21:44Z
+@materializeinc/sql-pretty	44c9d3d3a2	2026-12-02T22:21:44Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	6bf8e0b1d5	2026-12-02T10:34:35Z
 @nevware21/ts-async	a2bef8a4c4	2026-11-27T05:00:24Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	f99a8395a4	2026-12-02T15:57:06Z
+@next/bundle-analyzer	3278b07b6b	2026-12-03T00:01:04Z
 @next/env	f99a8395a4	2026-12-02T15:56:16Z
 @next/eslint-plugin-next	f99a8395a4	2026-12-02T16:00:03Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -4008,7 +4008,7 @@ edge-parser	2a109bb745	2026-11-27T18:37:23Z
 edge.js	c3a568af0c	2026-11-27T18:37:23Z
 edgejs-parser	20269c9eaa	2026-11-27T18:37:23Z
 edit-json-file	2a6bcb38bf	2026-11-27T18:37:23Z
-editorconfig	cd798d5043	2026-11-29T19:41:18Z
+editorconfig	565c546bfb	2026-12-02T22:41:06Z
 ee-first	62c215752a	2026-11-29T01:35:38Z
 effect	792405a7e7	2026-12-02T04:38:43Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
@@ -5910,8 +5910,8 @@ react-native-paper-dates	7fba58d133	2026-11-28T01:43:37Z
 react-native-portalize	3fc7e1f357	2026-11-28T01:43:37Z
 react-native-promise-rejection-utils	16d68b32f5	2026-11-28T01:43:37Z
 react-native-quick-crypto	e9ec3010c8	2026-11-30T16:59:03Z
-react-native-reanimated	85abd4c1ca	2026-12-01T23:38:22Z
-react-native-screens	cd591aae6b	2026-12-01T23:34:16Z
+react-native-reanimated	2343fa0f90	2026-12-02T23:40:46Z
+react-native-screens	6003f223a4	2026-12-02T23:39:28Z
 react-native-shake	0469fc1c9d	2026-11-29T01:35:38Z
 react-native-streamdown	b3a51962bf	2026-11-28T01:43:37Z
 react-native-svg	cb597632f2	2026-11-30T17:17:57Z
@@ -5920,7 +5920,7 @@ react-native-url-polyfill	67f8d112d8	2026-11-29T01:35:38Z
 react-native-uuid	ada7a57f4e	2026-11-28T01:43:37Z
 react-native-view-shot	031ef7cbec	2026-11-28T13:33:51Z
 react-native-web	4f78b7b38d	2026-12-02T13:58:36Z
-react-native-worklets	b97eaa67d0	2026-12-01T23:42:57Z
+react-native-worklets	2ff0a4c952	2026-12-02T23:47:09Z
 react-native-zip-archive	e4775af20b	2026-11-28T01:43:37Z
 react-number-format	e26a27cf6d	2026-11-28T01:43:37Z
 react-onclickoutside	73f10e7456	2026-11-28T01:43:37Z
