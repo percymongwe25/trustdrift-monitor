@@ -1921,7 +1921,7 @@
 @react-stately/tree	37e0bfde15	2026-11-29T01:35:38Z
 @react-stately/utils	5ed186f015	2026-11-27T08:52:51Z
 @react-three/drei	61196dfe04	2026-12-03T18:11:36Z
-@react-three/fiber	87f27af951	2026-11-27T08:52:51Z
+@react-three/fiber	c20c224a4d	2026-12-03T19:20:01Z
 @react-three/postprocessing	304b066dc7	2026-11-27T08:52:51Z
 @react-three/test-renderer	87919c53c3	2026-12-03T18:54:57Z
 @react-types/button	50c077b98a	2026-11-29T01:35:38Z
@@ -2344,7 +2344,7 @@
 @stripe/cli	b8431357f2	2026-12-03T18:40:28Z
 @stripe/crypto	788e9cc368	2026-11-29T01:35:38Z
 @stripe/formspec-build	dcd48346f4	2026-11-27T08:52:51Z
-@stripe/react-stripe-js	0b4133877f	2026-11-27T08:52:51Z
+@stripe/react-stripe-js	3815358d4d	2026-12-03T18:47:47Z
 @stryker-mutator/api	51def1f1e8	2026-11-27T08:52:51Z
 @stryker-mutator/typescript-checker	51def1f1e8	2026-11-27T08:52:51Z
 @styled-system/css	0614e4863c	2026-11-27T08:52:51Z
