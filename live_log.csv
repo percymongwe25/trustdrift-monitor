@@ -6368,3 +6368,68 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T15:02:50Z,2026-12-02T14:53:53Z,1448.9,@sanity/runtime-cli,17.25.0-next.ge086e4f,OK,line,0,0,,sanity-svc.npm,False,False,30.0
 2026-12-03T15:02:50Z,2026-12-03T14:43:28Z,19.4,@sanity/runtime-cli,17.25.0-next.g26a5cdb,OK,line,0,0,,sanity-svc.npm,False,False,30.0
 2026-12-03T15:02:50Z,2026-12-03T14:49:10Z,13.7,@sanity/runtime-cli,17.25.0-next.gfc08595,OK,line,0,0,,sanity-svc.npm,False,False,30.0
+2026-12-03T15:32:39Z,2026-12-03T13:55:35Z,97.1,@pulumi/docker-build,0.1.0-alpha.1796304699,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:39Z,2026-12-03T15:07:31Z,25.1,@pulumi/docker-build,0.1.0-alpha.1796308914,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:40Z,2026-12-03T15:00:47Z,31.9,@sanity/blueprints-parser,0.5.1,OK,overall,3,0,publisher_new,GitHub Actions,True,True,29.9
+2026-12-03T15:32:41Z,2026-12-02T16:04:25Z,1408.3,@analogjs/vite-plugin-angular,3.1.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:41Z,2026-12-03T15:02:00Z,30.7,@analogjs/vite-plugin-angular,3.1.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:42Z,2026-12-02T16:03:43Z,1409.0,@analogjs/vitest-angular,3.1.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:42Z,2026-12-03T15:01:40Z,31.0,@analogjs/vitest-angular,3.1.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:42Z,2026-12-03T10:15:20Z,317.4,@medusajs/cache-redis,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:42Z,2026-12-03T14:50:33Z,42.1,@medusajs/cache-redis,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:43Z,2026-12-03T10:12:21Z,320.4,@medusajs/event-bus-redis,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:43Z,2026-12-03T14:50:07Z,42.6,@medusajs/event-bus-redis,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:43Z,2026-12-03T10:12:18Z,320.4,@medusajs/cache-inmemory,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:43Z,2026-12-03T14:49:32Z,43.2,@medusajs/cache-inmemory,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:43Z,2026-12-03T10:12:21Z,320.4,@medusajs/event-bus-local,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:43Z,2026-12-03T14:52:08Z,40.6,@medusajs/event-bus-local,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:44Z,2026-12-03T10:18:37Z,314.1,@medusajs/file-s3,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:44Z,2026-12-03T14:50:18Z,42.4,@medusajs/file-s3,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:44Z,2026-12-03T10:12:47Z,320.0,@medusajs/api-key,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:44Z,2026-12-03T14:49:15Z,43.5,@medusajs/api-key,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:44Z,2026-12-03T10:12:48Z,319.9,@medusajs/auth,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:44Z,2026-12-03T14:52:03Z,40.7,@medusajs/auth,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:45Z,2026-12-03T10:13:15Z,319.5,@medusajs/workflow-engine-redis,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:45Z,2026-12-03T14:50:01Z,42.7,@medusajs/workflow-engine-redis,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:45Z,2026-12-03T10:13:36Z,319.2,@medusajs/locking-redis,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:45Z,2026-12-03T14:49:30Z,43.3,@medusajs/locking-redis,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:46Z,2026-12-03T10:12:34Z,320.2,@medusajs/file-local,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:46Z,2026-12-03T14:50:49Z,41.9,@medusajs/file-local,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:46Z,2026-12-03T10:14:25Z,318.4,@medusajs/file,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:46Z,2026-12-03T14:50:09Z,42.6,@medusajs/file,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:47Z,2026-12-03T10:13:02Z,319.8,@medusajs/caching-redis,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:47Z,2026-12-03T14:51:19Z,41.5,@medusajs/caching-redis,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:47Z,2026-12-03T14:07:08Z,85.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203140157-78831d8003d8a7d5e85a946017f7d8c9e0c824c2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:47Z,2026-12-03T14:39:09Z,53.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203143523-fef6d8f39be7e928b9d46654c192b368edd03abf,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:47Z,2026-12-03T14:39:28Z,53.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203143541-e771cc843e25091ab92060902e7cd01e69abaddb,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:47Z,2026-12-03T14:51:26Z,41.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203144407-b664362fc59a11c916e9bdb482dcded342b67a72,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:47Z,2026-12-03T14:52:13Z,40.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203144743-537acc0db6b7942fbc3b31d63599b6626662ef8a,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:47Z,2026-12-03T15:28:25Z,4.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203152344-b664362fc59a11c916e9bdb482dcded342b67a72,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:48Z,2026-12-03T13:48:32Z,104.3,@strapi/logger,0.0.0-experimental.10a49a072ebbdd81e08f328cba6940dae505b5f3,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-03T15:32:48Z,2026-12-03T14:56:23Z,36.4,@strapi/logger,0.0.0-experimental.61c69d935e12a832461a64b38448c06f1ebf36df,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-03T15:32:48Z,2026-12-03T15:05:12Z,27.6,@strapi/logger,0.0.0-experimental.36e1eec2fd8b6dd65109511ff5f731f22ec4f384,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-03T15:32:49Z,2026-12-03T13:48:31Z,104.3,@strapi/typescript-utils,0.0.0-experimental.10a49a072ebbdd81e08f328cba6940dae505b5f3,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-03T15:32:49Z,2026-12-03T14:57:14Z,35.6,@strapi/typescript-utils,0.0.0-experimental.61c69d935e12a832461a64b38448c06f1ebf36df,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-03T15:32:49Z,2026-12-03T15:08:05Z,24.7,@strapi/typescript-utils,0.0.0-experimental.36e1eec2fd8b6dd65109511ff5f731f22ec4f384,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-03T15:32:49Z,2026-12-03T10:14:17Z,318.5,@medusajs/test-utils,2.23.2-preview-20261203100019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:49Z,2026-12-03T14:53:02Z,39.8,@medusajs/test-utils,2.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:50Z,2026-12-01T14:55:41Z,2917.1,@vonage/auth,1.19.2,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-03T15:32:50Z,2026-12-03T14:22:23Z,70.4,@vonage/auth,1.20.0,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-03T15:32:50Z,2026-12-03T15:13:18Z,19.5,@pact-foundation/pact-cli,19.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:51Z,2026-12-02T10:44:08Z,1728.7,google-closure-compiler-linux,20261130.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:51Z,2026-12-03T14:58:48Z,34.0,google-closure-compiler-linux,20261201.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:51Z,2026-12-02T10:47:21Z,1725.5,google-closure-compiler,20261130.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:51Z,2026-12-03T15:01:32Z,31.3,google-closure-compiler,20261201.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:53Z,2026-12-03T08:40:03Z,412.8,@clerk/react-router,3.7.15-canary.v20261203083527,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:53Z,2026-12-03T14:51:27Z,41.4,@clerk/react-router,3.7.15-canary.v20261203144550,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:53Z,2026-12-03T15:28:13Z,4.7,@clerk/react-router,3.7.15-canary.v20261203152305,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:54Z,2026-12-02T10:44:24Z,1728.5,google-closure-compiler-java,20261130.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:54Z,2026-12-03T15:00:38Z,32.3,google-closure-compiler-java,20261201.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:54Z,2026-12-03T14:12:44Z,80.2,@materializeinc/sql-pretty,26.54.0-dev.0.25758,OK,line,0,0,,def-,False,False,29.9
+2026-12-03T15:32:54Z,2026-12-03T14:42:26Z,50.5,@materializeinc/sql-pretty,26.54.0-dev.0.25759,OK,line,0,0,,def-,False,False,29.9
+2026-12-03T15:32:55Z,2026-12-02T05:30:49Z,2042.1,electron,45.6.0,OK,line,0,0,,electron-nightly,False,False,29.9
+2026-12-03T15:32:55Z,2026-12-03T14:52:27Z,40.5,electron,44.12.1,OK,line,0,0,,electron-nightly,False,False,29.9
+2026-12-03T15:32:55Z,2026-12-03T14:57:16Z,35.6,electron,46.0.0-alpha.16,OK,line,0,0,,electron-nightly,False,False,29.9
+2026-12-03T15:32:55Z,2026-12-03T14:57:50Z,35.1,electron,45.6.1,OK,line,0,0,,electron-nightly,False,False,29.9
+2026-12-03T15:32:56Z,2026-12-01T12:02:08Z,3090.8,@cloudflare/vite-plugin,2.0.0-rc.8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T15:32:56Z,2026-12-03T14:47:09Z,45.8,@cloudflare/vite-plugin,1.71.0,OK,line,0,0,,GitHub Actions,True,True,29.9
