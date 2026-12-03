@@ -36,9 +36,9 @@
 @aklinker1/rollup-plugin-visualizer	320dd57238	2026-11-27T05:00:24Z
 @aklinker1/zero-zip	05a4b223f2	2026-11-27T05:00:24Z
 @alchemy.run/better-auth	16d559ac19	2026-11-27T05:00:24Z
-@alchemy.run/cloudflare-runtime	9a0200aa3b	2026-11-27T05:00:24Z
+@alchemy.run/cloudflare-runtime	c74c7ba1a6	2026-12-03T01:48:06Z
 @alchemy.run/redis	60bd9ed823	2026-12-03T01:48:59Z
-@alchemy.run/sql	c8864c7cf6	2026-11-27T05:00:24Z
+@alchemy.run/sql	60bd9ed823	2026-12-03T01:46:16Z
 @alchemy.run/test	60bd9ed823	2026-12-03T01:46:27Z
 @algolia/abtesting	61ae92f689	2026-12-01T14:55:39Z
 @algolia/autocomplete-plugin-algolia-insights	c485399eeb	2026-11-27T05:00:24Z
@@ -1834,7 +1834,7 @@
 @protobufjs/eventemitter	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/fetch	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/path	0fff78a841	2026-11-27T08:52:51Z
-@pulumi/docker-build	92054a3114	2026-12-02T19:11:38Z
+@pulumi/docker-build	c79c528c76	2026-12-03T02:20:09Z
 @pushforge/builder	049f1cb6f1	2026-11-27T08:52:51Z
 @qdrant/openapi-typescript-fetch	6abaa09dce	2026-11-27T08:52:51Z
 @quasar/vite-plugin	3de527eb58	2026-11-27T08:52:51Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	a9c77beed2	2026-11-27T18:37:23Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	f66566491c	2026-12-02T17:10:54Z
+mastra	4cc435b84a	2026-12-03T01:40:11Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z

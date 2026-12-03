@@ -5812,3 +5812,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T03:02:43Z,2026-12-03T02:45:57Z,16.8,groq,7.0.0-next-major.20261203024411,OK,line,0,0,,sanity-svc.npm,False,True,30.0
 2026-12-03T03:02:43Z,2026-12-03T02:50:38Z,12.1,groq,6.28.0-next.8,OK,line,0,0,,sanity-svc.npm,False,True,30.0
 2026-12-03T03:02:43Z,2026-12-03T02:57:19Z,5.4,groq,7.0.0-next-major.20261203025449,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T03:32:48Z,2026-12-02T19:11:38Z,501.2,@pulumi/docker-build,0.1.0-alpha.1796236083,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T03:32:48Z,2026-12-03T02:20:09Z,72.6,@pulumi/docker-build,0.1.0-alpha.1796262892,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T03:32:48Z,2026-12-03T01:48:06Z,104.7,@alchemy.run/cloudflare-runtime,2.0.0-beta.88,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T03:32:48Z,2026-12-02T17:10:54Z,621.9,mastra,0.0.0-native-evented-20261202170003,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T03:32:48Z,2026-12-03T01:40:11Z,112.6,mastra,1.41.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T03:32:54Z,2026-12-03T01:46:16Z,106.6,@alchemy.run/sql,2.0.0-beta.88,OK,line,0,0,,GitHub Actions,True,True,30.2
