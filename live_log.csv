@@ -5894,3 +5894,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T06:32:46Z,2026-12-03T06:24:48Z,8.0,@shopify/cli,0.0.0-nightly-20261203061628,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T06:32:57Z,2026-12-03T04:24:06Z,128.8,@openai/codex-responses-api-proxy,0.175.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T06:32:57Z,2026-12-03T06:03:53Z,29.1,@openai/codex-responses-api-proxy,0.175.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T07:02:38Z,2026-12-02T02:47:48Z,1694.8,openai,7.68.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T07:02:38Z,2026-12-03T05:53:43Z,68.9,openai,7.69.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T07:02:39Z,2026-12-03T05:47:48Z,74.8,@vercel/cli-support,68.4.0-snapshot-12a52bb14e02,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T07:02:39Z,2026-12-03T06:08:12Z,54.4,@vercel/cli-support,68.4.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T07:02:39Z,2026-12-02T21:59:16Z,543.4,@ionic/angular,9.0.15-dev.11796248397.1d85e35e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T07:02:39Z,2026-12-03T06:19:31Z,43.1,@ionic/angular,9.0.16-nightly.20261203,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	145372aaac	2026-11-29T01:35:38Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	68b34bae2e	2026-12-02T21:59:16Z
+@ionic/angular	e35279c8bb	2026-12-03T06:19:31Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	09004b2917	2026-11-27T08:52:51Z
 @vercel/cli-exec	96746b28b2	2026-12-03T00:55:39Z
-@vercel/cli-support	b72b815bb9	2026-12-03T05:47:48Z
+@vercel/cli-support	fdf8ae6d84	2026-12-03T06:08:12Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	5fa25c1438	2026-12-03T06:04:35Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -5450,7 +5450,7 @@ onecolor	90147a7ff5	2026-11-28T01:43:37Z
 oneline	8020a1a0ec	2026-11-28T01:43:37Z
 onnxruntime-common	77076a3afa	2026-11-28T01:43:37Z
 open-color	8d6dbc581c	2026-11-28T01:43:37Z
-openai	6b0554d36d	2026-12-02T02:47:48Z
+openai	a4d581444f	2026-12-03T05:53:43Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
