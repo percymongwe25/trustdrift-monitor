@@ -624,7 +624,7 @@
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	c1b4d58a9d	2026-11-29T01:35:38Z
-@cornerstonejs/dicom-image-loader	ecfa143c01	2026-12-03T03:38:34Z
+@cornerstonejs/dicom-image-loader	7349624105	2026-12-03T05:09:24Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -1015,7 +1015,7 @@
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
 @fluentui/react-image	3c9348e2d5	2026-12-03T04:29:23Z
 @fontsource/stix-two-math	f862809e8c	2026-11-27T05:00:24Z
-@forge/api	3285cc7f27	2026-12-02T04:40:41Z
+@forge/api	66ca2d6403	2026-12-03T05:31:31Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
 @formatjs/cli	371983e1fb	2026-12-01T16:45:11Z
 @formatjs/cli-lib	a4f40e62f8	2026-12-01T16:46:32Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	f43406c2f9	2026-12-03T00:05:51Z
+@materializeinc/sql-pretty	01e3178d0d	2026-12-03T05:46:17Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	3b038f37c8	2026-11-27T05:00:24Z
 @platejs/math	149b9c1e42	2026-11-27T05:00:24Z
 @playwright/cli	3a7ca47169	2026-11-27T05:00:24Z
-@playwright/test	5436dc1857	2026-12-02T05:23:43Z
+@playwright/test	5e5fd1d926	2026-12-03T05:24:24Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -2973,9 +2973,9 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	09004b2917	2026-11-27T08:52:51Z
 @vercel/cli-exec	96746b28b2	2026-12-03T00:55:39Z
-@vercel/cli-support	bfbab699e0	2026-12-03T00:59:56Z
+@vercel/cli-support	b72b815bb9	2026-12-03T05:47:48Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	410eabe00b	2026-12-03T00:54:43Z
+@vercel/gatsby-plugin-vercel-builder	0059ec9257	2026-12-03T05:40:26Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	e7481d3284	2026-11-30T19:30:53Z
 @vercel/react-router	8bf573df28	2026-11-27T08:52:51Z
@@ -3953,7 +3953,7 @@ detective-sass	8643b548f9	2026-11-29T01:35:38Z
 detective-scss	d0318a8cab	2026-11-27T18:37:23Z
 detective-typescript	195206cb04	2026-11-27T18:37:23Z
 devextreme-angular	24286c6ee0	2026-11-27T18:37:23Z
-devtools-protocol	6360ff2ece	2026-12-02T04:37:11Z
+devtools-protocol	06cd041029	2026-12-03T04:36:40Z
 dezalgo	7b736f5fec	2026-11-27T18:37:23Z
 diagnostic-channel	62c215752a	2026-11-27T18:37:23Z
 diagnostics	76ebd7e8e1	2026-11-27T18:37:23Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	5436dc1857	2026-12-02T05:24:00Z
+playwright	5e5fd1d926	2026-12-03T05:25:10Z
 playwright-ctrf-json-reporter	efe83a316a	2026-11-29T01:35:38Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
