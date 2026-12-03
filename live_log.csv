@@ -6345,3 +6345,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T14:06:13Z,2026-12-03T14:03:37Z,2.6,@tanstack/vue-virtual,3.13.58,OK,line,0,0,,GitHub Actions,True,True,12.4
 2026-12-03T14:06:13Z,2026-12-01T13:40:23Z,2905.8,@scalar/api-reference,1.86.1,OK,line,0,0,,GitHub Actions,True,True,12.4
 2026-12-03T14:06:13Z,2026-12-03T14:02:50Z,3.4,@scalar/api-reference,1.86.2,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:32:55Z,2026-12-03T12:55:18Z,97.6,@openai/codex-responses-api-proxy,0.175.0-alpha.21,OK,line,0,0,,GitHub Actions,True,True,17.8
+2026-12-03T14:32:55Z,2026-12-03T14:19:15Z,13.7,@openai/codex-responses-api-proxy,0.175.0-alpha.22,OK,line,0,0,,GitHub Actions,True,True,17.8
+2026-12-03T14:32:55Z,2026-12-03T13:43:49Z,49.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203133954-56e7d4b640703fa866816e24212f9650fb69e099,OK,line,0,0,,GitHub Actions,True,True,17.8
+2026-12-03T14:32:55Z,2026-12-03T14:07:08Z,25.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203140157-78831d8003d8a7d5e85a946017f7d8c9e0c824c2,OK,line,0,0,,GitHub Actions,True,True,17.8
+2026-12-03T14:32:56Z,2026-12-03T13:49:21Z,43.6,@materializeinc/sql-pretty,26.54.0-dev.0.25755,OK,line,0,0,,def-,False,False,17.8
+2026-12-03T14:32:56Z,2026-12-03T14:11:24Z,21.5,@materializeinc/sql-pretty,26.54.0-dev.0.25757,OK,line,0,0,,def-,False,False,17.8
+2026-12-03T14:32:56Z,2026-12-03T14:12:22Z,20.6,@materializeinc/sql-pretty,26.54.0-dev.0.25756,OK,line,0,0,,def-,False,False,17.8
+2026-12-03T14:32:56Z,2026-12-03T14:12:44Z,20.2,@materializeinc/sql-pretty,26.54.0-dev.0.25758,OK,line,0,0,,def-,False,False,17.8
