@@ -6433,3 +6433,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T15:32:55Z,2026-12-03T14:57:50Z,35.1,electron,45.6.1,OK,line,0,0,,electron-nightly,False,False,29.9
 2026-12-03T15:32:56Z,2026-12-01T12:02:08Z,3090.8,@cloudflare/vite-plugin,2.0.0-rc.8,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-03T15:32:56Z,2026-12-03T14:47:09Z,45.8,@cloudflare/vite-plugin,1.71.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T16:02:39Z,2026-12-03T13:43:19Z,139.3,supabase,3.6.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:02:39Z,2026-12-03T15:02:37Z,60.0,supabase,3.6.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:02:39Z,2026-12-03T15:06:08Z,56.5,supabase,4.0.0-next.84,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:02:39Z,2026-12-03T15:20:35Z,42.1,supabase,3.6.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:02:39Z,2026-12-03T15:29:27Z,33.2,supabase,4.0.0-next.85,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:02:44Z,2026-12-03T14:58:40Z,64.1,@supabase/cli-linux-x64,3.6.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:02:44Z,2026-12-03T15:03:27Z,59.3,@supabase/cli-linux-x64,4.0.0-next.84,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:02:44Z,2026-12-03T15:17:44Z,45.0,@supabase/cli-linux-x64,3.6.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:02:44Z,2026-12-03T15:23:14Z,39.5,@supabase/cli-linux-x64,4.0.0-next.85,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:02:45Z,2026-12-03T14:50:57Z,71.8,@clerk/react,6.20.1-canary.v20261203144550,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:02:45Z,2026-12-03T15:30:15Z,32.5,@clerk/react,6.20.1-canary.v20261203152305,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:02:45Z,2026-12-03T15:42:09Z,20.6,@clerk/react,6.20.1-canary.v20261203153516,OK,line,0,0,,GitHub Actions,True,True,30.0
