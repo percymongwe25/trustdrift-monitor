@@ -6574,3 +6574,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T17:23:51Z,2026-12-03T17:15:43Z,8.1,@clerk/react,6.20.1-canary.v20261203170936,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-03T17:23:53Z,2026-12-02T03:53:25Z,2250.5,@openclaw/brave-plugin,2026.12.1,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-03T17:23:53Z,2026-12-03T16:06:00Z,77.9,@openclaw/brave-plugin,2026.12.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T18:02:39Z,2026-12-03T17:22:36Z,40.0,@strapi/logger,0.0.0-experimental.fef9ad31ceb237ab64a7b19a08c7ca24311e0e84,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-03T18:02:40Z,2026-12-03T17:21:35Z,41.1,@strapi/typescript-utils,0.0.0-experimental.fef9ad31ceb237ab64a7b19a08c7ca24311e0e84,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-03T18:02:40Z,2026-11-30T17:35:15Z,4347.4,@jupyterlab/nbformat,4.7.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T18:02:40Z,2026-12-03T17:58:18Z,4.4,@jupyterlab/nbformat,4.6.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T18:02:41Z,2026-12-03T13:40:01Z,262.7,@prisma/orm-family-sql,8.0.1-dev.47,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T18:02:41Z,2026-12-03T18:00:18Z,2.4,@prisma/orm-family-sql,8.0.1-dev.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T18:02:41Z,2026-12-03T16:14:01Z,108.7,@cornerstonejs/dicom-image-loader,5.27.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T18:02:41Z,2026-12-03T17:43:53Z,18.8,@cornerstonejs/dicom-image-loader,5.27.4,OK,line,0,0,,GitHub Actions,True,True,30.0
