@@ -5786,3 +5786,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T02:02:55Z,2026-12-02T14:22:04Z,700.8,@prisma/orm-family-sql,8.0.1-dev.44,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-03T02:02:55Z,2026-12-03T00:37:01Z,85.9,@prisma/orm-family-sql,8.0.0-rc.28,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-03T02:02:55Z,2026-12-03T00:41:48Z,81.1,@prisma/orm-family-sql,8.0.1-dev.45,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T02:32:51Z,2026-12-03T01:56:16Z,36.6,dom-serializer,3.1.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T02:32:51Z,2026-12-03T01:48:59Z,43.9,@alchemy.run/redis,2.0.0-beta.88,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T02:32:51Z,2026-12-02T06:32:45Z,1200.1,@ckeditor/ckeditor5-format-painter,49.2.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-03T02:32:51Z,2026-12-03T01:16:58Z,75.9,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261203.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-03T02:32:52Z,2026-12-03T00:19:05Z,133.8,@clerk/react-router,3.7.14-snapshot.v20261203001351,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T02:32:52Z,2026-12-03T00:33:04Z,119.8,@clerk/react-router,3.7.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T02:32:52Z,2026-12-03T00:33:26Z,119.4,@clerk/react-router,3.7.15-canary.v20261203002900,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T02:32:52Z,2026-12-03T00:48:23Z,104.5,@clerk/react-router,3.7.15-canary.v20261203004308,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T02:32:52Z,2026-12-03T01:16:56Z,75.9,@clerk/react-router,3.7.15-canary.v20261203011257,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T02:32:53Z,2026-12-02T15:03:42Z,689.2,@payloadcms/plugin-search,4.0.0-internal.4285b06,OK,line,0,0,,elliotpayload,False,False,29.9
+2026-12-03T02:32:53Z,2026-12-03T01:24:31Z,68.4,@payloadcms/plugin-search,4.0.0-internal.2698a3b,OK,line,0,0,,elliotpayload,False,False,29.9
+2026-12-03T02:32:54Z,2026-12-03T01:25:46Z,67.1,node-html-parser,9.0.8,OK,line,0,0,,taoqf,False,False,29.9
+2026-12-03T02:32:54Z,2026-12-03T01:59:12Z,33.7,node-html-parser,9.0.10,OK,line,3,0,publisher_new,GitHub Actions,True,True,29.9
