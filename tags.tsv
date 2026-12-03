@@ -2576,8 +2576,8 @@
 @trezor/websocket-client	fdca1adae4	2026-11-27T08:52:51Z
 @trigger.dev/build	95e25b1ffb	2026-12-02T10:27:35Z
 @trigger.dev/schema-to-json	3437eb888f	2026-12-02T10:27:36Z
-@trpc/client	9d828befb7	2026-12-02T16:03:29Z
-@trpc/server	9d828befb7	2026-12-02T16:03:47Z
+@trpc/client	489e8d5d83	2026-12-03T08:55:43Z
+@trpc/server	489e8d5d83	2026-12-03T08:53:06Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
 @tryvital/vital-core-react-native	ed2e02ad12	2026-11-27T08:52:51Z
 @ts-jison/lexer	edecdc7962	2026-11-27T08:52:51Z

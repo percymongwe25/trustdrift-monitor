@@ -6028,3 +6028,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T09:32:54Z,2026-12-03T09:04:24Z,28.5,@vaadin/date-picker,25.3.8,OK,line,0,0,,vaadin-owner,False,False,29.9
 2026-12-03T09:32:55Z,2026-12-01T11:10:19Z,2782.6,heap-js,4.0.0,OK,overall,0,0,,ignlg,False,False,29.9
 2026-12-03T09:32:55Z,2026-12-03T09:20:12Z,12.7,heap-js,4.0.1,OK,overall,0,0,,ignlg,False,False,29.9
+2026-12-03T10:02:39Z,2026-12-02T16:03:47Z,1078.9,@trpc/server,11.36.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T10:02:39Z,2026-12-03T08:53:06Z,69.6,@trpc/server,11.36.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T10:02:41Z,2026-12-02T16:03:29Z,1079.2,@trpc/client,11.36.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T10:02:41Z,2026-12-03T08:55:43Z,67.0,@trpc/client,11.36.1,OK,line,0,0,,GitHub Actions,True,True,30.0
