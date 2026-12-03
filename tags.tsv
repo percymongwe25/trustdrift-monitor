@@ -531,7 +531,7 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	333d9c68e9	2026-12-03T01:16:56Z
+@clerk/react	0450d1e866	2026-12-03T08:41:03Z
 @clerk/react-router	f9ff6691ca	2026-12-03T01:16:56Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -724,9 +724,9 @@
 @daveyplate/better-auth-tanstack	051818d427	2026-11-27T05:00:24Z
 @daveyplate/better-auth-ui	938d55a48c	2026-11-27T05:00:24Z
 @daypicker/react	5e6fabae4a	2026-11-27T05:00:24Z
-@daytona/analytics-api-client	c4ea29970f	2026-12-02T15:35:48Z
-@daytona/api-client	c4ea29970f	2026-12-02T15:37:50Z
-@daytona/toolbox-api-client	c4ea29970f	2026-12-02T15:35:17Z
+@daytona/analytics-api-client	1a7ef0e7e0	2026-12-03T08:51:58Z
+@daytona/api-client	1a7ef0e7e0	2026-12-03T08:52:31Z
+@daytona/toolbox-api-client	1a7ef0e7e0	2026-12-03T08:55:32Z
 @daytonaio/api-client	5be6e08b26	2026-12-02T15:35:57Z
 @daytonaio/toolbox-api-client	10e59fb3ce	2026-12-02T15:36:56Z
 @deck.gl/json	897f504468	2026-11-29T02:42:48Z
@@ -1705,7 +1705,7 @@
 @oxc-parser/binding-win32-ia32-msvc	99237aba7c	2026-11-30T13:30:27Z
 @oxc-parser/binding-win32-x64-msvc	99237aba7c	2026-11-30T13:32:06Z
 @oxc-resolver/binding-linux-x64-gnu	e2c379eead	2026-11-27T05:00:24Z
-@oxc-resolver/binding-linux-x64-musl	e2c379eead	2026-11-29T01:35:38Z
+@oxc-resolver/binding-linux-x64-musl	61a02cd925	2026-12-03T08:52:07Z
 @oxlint/plugins	d3435372b6	2026-11-30T12:56:29Z
 @pact-foundation/pact-cli	27651dc5a1	2026-11-27T05:00:24Z
 @pandacss/cli	a47bca6bda	2026-11-27T05:00:24Z
@@ -1774,7 +1774,7 @@
 @portabletext/to-html	d36d1dd956	2026-11-29T01:35:38Z
 @posthog/plugin-utils	1acd5deb30	2026-12-01T23:30:31Z
 @posthog/rollup-plugin	d376db037c	2026-12-01T23:30:54Z
-@posthog/webpack-plugin	d82eb1d0f1	2026-12-02T12:34:50Z
+@posthog/webpack-plugin	a169e9bdc6	2026-12-03T08:50:09Z
 @postman/tough-cookie	9e203814d7	2026-11-27T05:00:24Z
 @postman/tunnel-agent	39520f77aa	2026-11-27T05:00:24Z
 @preeternal/react-native-cookie-manager	5fe2261681	2026-11-29T01:35:38Z
@@ -3262,7 +3262,7 @@ apache-arrow	4ac16c5c4f	2026-11-27T08:52:51Z
 apg-lite	c15d0194dc	2026-11-29T01:35:38Z
 api	fb51d1092a	2026-11-27T08:52:51Z
 api-ref-bundler	f24908651f	2026-12-02T22:25:40Z
-apify-client	77caa78d54	2026-12-02T23:09:16Z
+apify-client	caa43eb5c6	2026-12-03T08:37:03Z
 apollo-angular	7b7c3f3e92	2026-11-27T08:52:51Z
 apollo-client	aedb8e74c5	2026-11-29T01:35:38Z
 apollo-codegen-typescript	384e5f194a	2026-11-27T08:52:51Z
@@ -5733,7 +5733,7 @@ proxy	90147a7ff5	2026-11-28T01:43:37Z
 proxy-addr	9ea910fb13	2026-11-29T01:35:38Z
 proxy-agent	b3e983dd01	2026-11-28T01:43:37Z
 proxy-agent-negotiate	f24908651f	2026-11-28T01:43:37Z
-proxy-chain	a64b727d4f	2026-12-03T01:00:58Z
+proxy-chain	d587b4867e	2026-12-03T08:38:00Z
 proxy-compare	246b46aea8	2026-11-28T01:43:37Z
 proxy-from-env	1acd5deb30	2026-11-28T01:43:37Z
 proxy-memoize	246b46aea8	2026-11-28T01:43:37Z
