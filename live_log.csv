@@ -6445,3 +6445,30 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T16:02:45Z,2026-12-03T14:50:57Z,71.8,@clerk/react,6.20.1-canary.v20261203144550,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T16:02:45Z,2026-12-03T15:30:15Z,32.5,@clerk/react,6.20.1-canary.v20261203152305,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T16:02:45Z,2026-12-03T15:42:09Z,20.6,@clerk/react,6.20.1-canary.v20261203153516,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:39Z,2026-12-03T16:07:06Z,25.6,@opentelemetry/instrumentation-ioredis,0.74.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:40Z,2026-12-03T16:06:41Z,26.0,@opentelemetry/instrumentation-express,0.74.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:40Z,2026-12-03T16:08:38Z,24.0,@opentelemetry/instrumentation-koa,0.74.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:41Z,2026-12-03T16:06:47Z,25.9,@opentelemetry/instrumentation-knex,0.70.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:41Z,2026-12-03T16:07:54Z,24.8,@opentelemetry/instrumentation-tedious,0.45.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:41Z,2026-12-03T16:06:19Z,26.4,@opentelemetry/instrumentation-connect,0.69.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:41Z,2026-12-03T16:10:40Z,22.0,@opentelemetry/instrumentation-lru-memoizer,0.70.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:42Z,2026-12-03T14:58:59Z,93.7,@solana/subscribable,8.7.0-canary-20261203145410,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:42Z,2026-12-03T16:00:42Z,32.0,@solana/subscribable,8.7.0-canary-20261203154939,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:42Z,2026-12-03T15:00:03Z,92.7,@solana/rpc-transport-http,8.7.0-canary-20261203145410,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:42Z,2026-12-03T15:56:04Z,36.6,@solana/rpc-transport-http,8.7.0-canary-20261203154939,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:43Z,2026-12-02T16:27:05Z,1445.6,react-server-dom-webpack,19.3.0-canary-7d301100-20261202,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:43Z,2026-12-03T16:25:57Z,6.8,react-server-dom-webpack,19.3.0-canary-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:43Z,2026-12-03T16:27:27Z,5.3,react-server-dom-webpack,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:44Z,2026-12-03T13:55:38Z,157.1,groq,7.0.0-next-major.20261203135350,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T16:32:44Z,2026-12-03T15:43:52Z,48.9,groq,6.28.0-next.32,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T16:32:44Z,2026-12-03T15:49:15Z,43.5,groq,7.0.0-next-major.20261203154442,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T16:32:44Z,2026-12-03T16:15:55Z,16.8,groq,6.28.0-next.33,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T16:32:44Z,2026-12-03T16:19:01Z,13.7,groq,7.0.0-next-major.20261203161659,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T16:32:46Z,2026-12-03T14:58:03Z,94.7,@supabase/cli-linux-x64-musl,3.6.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:46Z,2026-12-03T15:04:25Z,88.4,@supabase/cli-linux-x64-musl,4.0.0-next.84,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:46Z,2026-12-03T15:17:14Z,75.5,@supabase/cli-linux-x64-musl,3.6.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:46Z,2026-12-03T15:23:15Z,69.5,@supabase/cli-linux-x64-musl,4.0.0-next.85,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:47Z,2026-12-02T17:31:26Z,1381.3,@mastra/pg,0.0.0-native-evented-20261202172742,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:47Z,2026-12-03T16:07:28Z,25.3,@mastra/pg,1.40.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T16:32:47Z,2026-12-03T14:49:10Z,103.6,@sanity/runtime-cli,17.25.0-next.gfc08595,OK,line,0,0,,sanity-svc.npm,False,False,30.0
+2026-12-03T16:32:47Z,2026-12-03T16:02:29Z,30.3,@sanity/runtime-cli,17.25.0-next.gd65e40b,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
