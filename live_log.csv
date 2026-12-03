@@ -6077,3 +6077,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T10:35:13Z,2026-12-03T09:00:54Z,94.3,@materializeinc/sql-pretty,26.54.0-dev.0.25753,OK,line,0,0,,def-,False,False,30.0
 2026-12-03T10:35:13Z,2026-12-03T10:17:32Z,17.7,@materializeinc/sql-pretty,26.54.0-dev.0.25754,OK,line,0,0,,def-,False,False,30.0
 2026-12-03T10:35:14Z,2026-12-03T09:38:09Z,57.1,eslint-import-context,0.2.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T11:02:37Z,2026-12-03T09:11:10Z,111.4,@openai/codex-responses-api-proxy,0.175.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T11:02:37Z,2026-12-03T10:36:01Z,26.6,@openai/codex-responses-api-proxy,0.175.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T11:02:37Z,2026-11-27T16:27:14Z,8315.4,@alwaysmeticulous/api,3.13.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T11:02:37Z,2026-12-03T10:44:47Z,17.8,@alwaysmeticulous/api,3.16.0,OK,line,0,0,,GitHub Actions,True,True,30.0

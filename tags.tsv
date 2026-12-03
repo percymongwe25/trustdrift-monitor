@@ -79,7 +79,7 @@
 @allurereport/plugin-testplan	f7379e3259	2026-11-27T05:00:24Z
 @allurereport/reader-api	f7379e3259	2026-11-27T05:00:24Z
 @allurereport/static-server	f7379e3259	2026-11-29T01:35:38Z
-@alwaysmeticulous/api	79c0273603	2026-11-27T16:27:14Z
+@alwaysmeticulous/api	15f5d89267	2026-12-03T10:44:47Z
 @alwaysmeticulous/cli	d864e7c0fa	2026-12-01T21:52:14Z
 @alwaysmeticulous/session-filters	87708f60e0	2026-11-27T16:28:33Z
 @alwaysmeticulous/tunnels-client	990351a65f	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	533551c756	2026-12-03T09:11:10Z
+@openai/codex-responses-api-proxy	334abbd3f8	2026-12-03T10:36:01Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
