@@ -6210,3 +6210,67 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T13:02:54Z,2026-12-03T12:57:06Z,5.8,@storybook/angular-vite,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T13:02:55Z,2026-11-30T16:27:10Z,4115.7,@progress/kendo-theme-default,14.11.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T13:02:55Z,2026-12-03T12:26:03Z,36.9,@progress/kendo-theme-default,14.11.2-dev.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:29:44Z,2026-12-02T12:05:30Z,1524.2,storybook,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:29:44Z,2026-12-03T13:03:31Z,26.2,storybook,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:29:51Z,2026-12-03T04:16:34Z,553.3,raindrop-ai,3.0.3,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-03T13:29:51Z,2026-12-03T11:33:05Z,116.8,raindrop-ai,3.0.4,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-03T13:29:51Z,2026-12-03T11:34:19Z,115.5,raindrop-ai,3.0.4-otelv2,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-03T13:29:56Z,2026-12-03T11:30:49Z,119.1,@envelop/response-cache,10.0.2-alpha-20261203112632-b63fbf43f44bbf63bc9921ab5b3067f43287e331,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:29:56Z,2026-12-03T11:35:10Z,114.8,@envelop/response-cache,10.0.2-rc-20261203113242-63648cfd51041b30192b12720775f9fd97f47887,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:29:56Z,2026-12-03T11:41:38Z,108.3,@envelop/response-cache,10.0.2-alpha-20261203113828-4face879e03f60a127ab66fea91eaf8906d9ac4b,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:29:56Z,2026-12-03T11:49:31Z,100.4,@envelop/response-cache,10.0.2-rc-20261203114702-12b5e64c126523d61e98714867749947f1cfbfaf,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:29:56Z,2026-12-03T12:01:57Z,88.0,@envelop/response-cache,10.0.2-alpha-20261203115915-e512496a0a4f3d0304728565dd94d488af7318ac,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:29:56Z,2026-12-03T12:16:52Z,73.1,@envelop/response-cache,10.0.2-alpha-20261203121435-2a8ddef3256907f5d1f60c836111105900596cd6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:29:56Z,2026-12-03T13:20:52Z,9.1,@envelop/response-cache,10.0.2-alpha-20261203131838-6058a3f24930f2b7494df4359e81c260a489a4cd,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:29:56Z,2026-12-03T13:25:40Z,4.3,@envelop/response-cache,10.0.2-rc-20261203132149-c9f47d6468291d31de7e3c68bd9cf62dbd348d93,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:30:00Z,2026-12-03T11:39:04Z,110.9,devextreme-angular,24.2.18,OK,line,0,0,,devexpress-npm-publisher,False,False,30.1
+2026-12-03T13:30:00Z,2026-12-03T11:41:24Z,108.6,devextreme-angular,25.2.12,OK,line,0,0,,devexpress-npm-publisher,False,False,30.1
+2026-12-03T13:30:00Z,2026-12-03T11:44:23Z,105.6,devextreme-angular,25.1.16,OK,line,0,0,,devexpress-npm-publisher,False,False,30.1
+2026-12-03T13:30:00Z,2026-12-03T12:03:41Z,86.3,devextreme-angular,26.1.7,OK,line,0,0,,devexpress-npm-publisher,False,False,30.1
+2026-12-03T13:30:01Z,2026-11-27T14:30:04Z,8580.0,@redocly/mock-server,0.15.0-next.9,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-03T13:30:01Z,2026-12-03T12:04:10Z,85.9,@redocly/mock-server,0.15.0-next.10,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-03T13:30:02Z,2026-12-03T13:13:36Z,16.4,@tolgee/format-icu,7.4.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:30:03Z,2026-12-02T05:09:57Z,1940.1,react-native,0.90.0-nightly-20261202-056e7ee25,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:30:03Z,2026-12-03T13:20:40Z,9.4,react-native,0.89.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:31:08Z,2026-12-02T11:59:05Z,1532.0,@storybook/addon-a11y,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:31:08Z,2026-12-03T12:57:48Z,33.3,@storybook/addon-a11y,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:31:21Z,2026-12-02T12:00:51Z,1530.5,eslint-plugin-storybook,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:31:21Z,2026-12-03T12:57:50Z,33.5,eslint-plugin-storybook,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:31:23Z,2026-12-02T13:12:56Z,1458.5,supabase,4.0.0-next.82,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:31:23Z,2026-12-03T13:22:04Z,9.3,supabase,3.6.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:04Z,2026-12-03T11:36:59Z,115.1,@mui/x-date-pickers,9.19.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:06Z,2026-12-03T12:40:45Z,51.4,@earendil-works/pi-coding-agent,1.8.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:07Z,2026-12-02T13:10:23Z,1461.7,@supabase/cli-linux-x64,4.0.0-next.82,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:07Z,2026-12-03T13:17:31Z,14.6,@supabase/cli-linux-x64,3.6.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:07Z,2026-12-03T13:30:45Z,1.4,@supabase/cli-linux-x64,4.0.0-next.83,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:08Z,2026-12-02T11:59:27Z,1532.7,@storybook/builder-webpack5,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:08Z,2026-12-03T12:56:40Z,35.5,@storybook/builder-webpack5,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:14Z,2026-12-02T12:00:39Z,1531.6,vite-plugin-storybook-nextjs,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:14Z,2026-12-03T13:01:33Z,30.7,vite-plugin-storybook-nextjs,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:15Z,2026-12-02T11:59:53Z,1532.4,@storybook/preset-react-webpack,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:15Z,2026-12-03T12:57:08Z,35.1,@storybook/preset-react-webpack,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:17Z,2026-12-03T03:49:59Z,582.3,groq,6.28.0-next.10,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-03T13:32:18Z,2026-12-01T09:31:52Z,3120.4,@rsbuild/core,2.3.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:18Z,2026-12-03T13:03:49Z,28.5,@rsbuild/core,2.3.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:22Z,2026-12-02T13:10:17Z,1462.1,@supabase/cli-linux-x64-musl,4.0.0-next.82,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:22Z,2026-12-03T13:16:28Z,15.9,@supabase/cli-linux-x64-musl,3.6.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:22Z,2026-12-03T13:27:42Z,4.7,@supabase/cli-linux-x64-musl,4.0.0-next.83,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:23Z,2026-12-02T12:00:42Z,1531.7,@storybook/vue3,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:23Z,2026-12-03T13:00:10Z,32.2,@storybook/vue3,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:25Z,2026-12-03T04:36:57Z,535.5,@sanity/cli,8.37.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:32:25Z,2026-12-03T13:13:28Z,19.0,@sanity/cli,8.38.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:25Z,2026-12-02T11:59:50Z,1533.6,@storybook/cli,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:25Z,2026-12-03T12:57:42Z,35.7,@storybook/cli,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:29Z,2026-12-03T12:20:55Z,72.6,@graphql-yoga/plugin-defer-stream,4.1.2-alpha-20261203121435-2a8ddef3256907f5d1f60c836111105900596cd6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:29Z,2026-12-03T13:21:53Z,11.6,@graphql-yoga/plugin-defer-stream,4.1.2-alpha-20261203131838-6058a3f24930f2b7494df4359e81c260a489a4cd,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:29Z,2026-12-03T13:25:50Z,7.7,@graphql-yoga/plugin-defer-stream,4.1.2-rc-20261203132149-c9f47d6468291d31de7e3c68bd9cf62dbd348d93,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:30Z,2026-12-02T11:59:40Z,1533.8,@storybook/angular,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:30Z,2026-12-03T12:59:04Z,34.4,@storybook/angular,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:34Z,2026-12-03T11:31:01Z,122.6,@openai/codex-responses-api-proxy,0.175.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:34Z,2026-12-03T12:55:18Z,38.3,@openai/codex-responses-api-proxy,0.175.0-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:35Z,2026-12-03T08:38:00Z,295.6,proxy-chain,3.0.4-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:35Z,2026-12-03T13:14:12Z,19.4,proxy-chain,3.0.4-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:35Z,2026-12-03T12:58:43Z,34.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203125410-22bb3d309d9106a1c8909982a91cbc4a025e582d,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:35Z,2026-12-03T13:03:39Z,29.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203125920-35fa43f9798bf907cbedbe8dcd39fb2d8bab42a7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:35Z,2026-12-03T13:11:14Z,22.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203130634-40bff0428771fd811f9fbcc0f9d7ac6b828c585d,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T13:33:35Z,2026-12-03T13:20:04Z,13.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203131625-f2d2eaf451ace2411bbcd7eaf26632a4ea7c6bfb,OK,line,0,0,,GitHub Actions,True,True,30.1
