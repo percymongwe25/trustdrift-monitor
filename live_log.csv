@@ -6305,3 +6305,43 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T14:02:41Z,2026-12-03T13:55:01Z,7.7,@scalar/oas-utils,0.20.32,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-03T14:02:42Z,2026-12-01T13:34:03Z,2908.7,@scalar/api-client,3.30.1,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-03T14:02:42Z,2026-12-03T13:56:30Z,6.2,@scalar/api-client,3.30.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T14:05:51Z,2026-12-01T13:32:18Z,2913.5,@scalar/blocks,0.11.2,OK,overall,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:51Z,2026-12-03T13:55:12Z,10.7,@scalar/blocks,0.11.3,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:52Z,2026-12-01T13:32:00Z,2913.9,@scalar/hono-api-reference,0.12.28,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:52Z,2026-12-03T13:55:50Z,10.0,@scalar/hono-api-reference,0.12.29,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:54Z,2026-12-01T13:31:41Z,2914.2,@scalar/openapi-to-markdown,1.7.16,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:54Z,2026-12-03T13:55:55Z,10.0,@scalar/openapi-to-markdown,1.7.17,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:56Z,2026-12-03T02:20:09Z,705.8,@pulumi/docker-build,0.1.0-alpha.1796262892,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:56Z,2026-12-03T13:55:35Z,10.3,@pulumi/docker-build,0.1.0-alpha.1796304699,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:56Z,2026-12-01T13:34:01Z,2911.9,@scalar/api-reference-react,0.9.100,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:56Z,2026-12-03T13:56:57Z,9.0,@scalar/api-reference-react,0.9.101,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:57Z,2026-12-03T13:25:50Z,40.1,@graphql-yoga/plugin-defer-stream,4.1.2-rc-20261203132149-c9f47d6468291d31de7e3c68bd9cf62dbd348d93,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:57Z,2026-12-03T13:36:59Z,29.0,@graphql-yoga/plugin-defer-stream,4.1.2-alpha-20261203133306-8513ad36ab4eaa2bb59124d96597b49edd9564dd,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:57Z,2026-12-03T13:52:01Z,13.9,@graphql-yoga/plugin-defer-stream,4.1.2-rc-20261203134810-5cec0ac145a51c9a863e9f90db01cd93738df3ac,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:58Z,2026-12-01T13:33:25Z,2912.5,@scalar/asyncapi-to-markdown,0.2.18,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:58Z,2026-12-03T13:55:33Z,10.4,@scalar/asyncapi-to-markdown,0.2.19,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:58Z,2026-12-01T13:31:29Z,2914.5,@scalar/nestjs-api-reference,1.2.45,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:58Z,2026-12-03T13:55:50Z,10.1,@scalar/nestjs-api-reference,1.2.46,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:05:59Z,2026-12-03T08:37:03Z,328.9,apify-client,3.0.0,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:02Z,2026-12-01T13:35:25Z,2910.6,@scalar/fastify-api-reference,1.86.1,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:02Z,2026-12-03T13:57:50Z,8.2,@scalar/fastify-api-reference,1.86.2,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:03Z,2026-12-01T13:35:11Z,2910.9,@scalar/nextjs-api-reference,0.12.26,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:03Z,2026-12-03T13:55:55Z,10.1,@scalar/nextjs-api-reference,0.12.27,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:04Z,2026-12-03T07:31:15Z,394.8,@payloadcms/plugin-seo,4.0.0-canary.20261203,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:04Z,2026-12-03T13:55:07Z,11.0,@payloadcms/plugin-seo,4.0.0-internal.ef7b595,OK,line,0,0,,elliotpayload,False,False,12.4
+2026-12-03T14:06:06Z,2026-12-03T13:20:04Z,46.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203131625-f2d2eaf451ace2411bbcd7eaf26632a4ea7c6bfb,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:06Z,2026-12-03T13:37:25Z,28.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203133250-193197f209bcf2bcf347ab0ac3b397ce1e6addcc,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:06Z,2026-12-03T13:43:49Z,22.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203133954-56e7d4b640703fa866816e24212f9650fb69e099,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:07Z,2026-12-03T11:23:12Z,162.9,@strapi/logger,0.0.0-experimental.d2b394ec81ce3c4af97d0e17c945bfd63b2e7afe,OK,line,0,0,,bassel17,False,False,12.4
+2026-12-03T14:06:07Z,2026-12-03T13:48:32Z,17.6,@strapi/logger,0.0.0-experimental.10a49a072ebbdd81e08f328cba6940dae505b5f3,OK,line,0,0,,bassel17,False,False,12.4
+2026-12-03T14:06:08Z,2026-12-03T11:20:20Z,165.8,@strapi/typescript-utils,0.0.0-experimental.d2b394ec81ce3c4af97d0e17c945bfd63b2e7afe,OK,line,0,0,,bassel17,False,False,12.4
+2026-12-03T14:06:08Z,2026-12-03T13:48:31Z,17.6,@strapi/typescript-utils,0.0.0-experimental.10a49a072ebbdd81e08f328cba6940dae505b5f3,OK,line,0,0,,bassel17,False,False,12.4
+2026-12-03T14:06:09Z,2026-12-03T07:31:16Z,394.9,@payloadcms/plugin-redirects,4.0.0-canary.20261203,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:09Z,2026-12-03T13:54:56Z,11.2,@payloadcms/plugin-redirects,4.0.0-internal.ef7b595,OK,line,0,0,,elliotpayload,False,False,12.4
+2026-12-03T14:06:10Z,2026-12-03T13:51:51Z,14.3,@envelop/response-cache,10.0.2-rc-20261203134810-5cec0ac145a51c9a863e9f90db01cd93738df3ac,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:11Z,2026-12-03T07:31:53Z,394.3,@payloadcms/plugin-search,4.0.0-canary.20261203,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:11Z,2026-12-03T13:56:00Z,10.2,@payloadcms/plugin-search,4.0.0-internal.ef7b595,OK,line,0,0,,elliotpayload,False,False,12.4
+2026-12-03T14:06:13Z,2026-11-30T12:19:16Z,4426.9,@tanstack/vue-virtual,3.13.57,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:13Z,2026-12-03T14:03:37Z,2.6,@tanstack/vue-virtual,3.13.58,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:13Z,2026-12-01T13:40:23Z,2905.8,@scalar/api-reference,1.86.1,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-03T14:06:13Z,2026-12-03T14:02:50Z,3.4,@scalar/api-reference,1.86.2,OK,line,0,0,,GitHub Actions,True,True,12.4
