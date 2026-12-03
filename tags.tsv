@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	248dae6db5	2026-12-02T06:30:21Z
+@ckeditor/ckeditor5-easy-image	b4d044c227	2026-12-03T01:15:39Z
 @ckeditor/ckeditor5-format-painter	248dae6db5	2026-12-02T06:32:45Z
-@ckeditor/ckeditor5-image	248dae6db5	2026-12-02T06:30:33Z
-@ckeditor/ckeditor5-markdown-gfm	248dae6db5	2026-12-02T06:29:30Z
-@ckeditor/ckeditor5-remove-format	248dae6db5	2026-12-02T06:29:15Z
+@ckeditor/ckeditor5-image	b4d044c227	2026-12-03T01:14:19Z
+@ckeditor/ckeditor5-markdown-gfm	b4d044c227	2026-12-03T01:15:04Z
+@ckeditor/ckeditor5-remove-format	b4d044c227	2026-12-03T01:14:15Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -809,7 +809,7 @@
 @deepseek-ai/libreoffice-kit	ac617cb6c6	2026-12-01T08:33:15Z
 @definitelytyped/typescript-versions	849e4d1b40	2026-11-27T05:00:24Z
 @depay/web3-mock-evm	9a0062167a	2026-11-27T05:00:24Z
-@depot/cli	24dd4831fa	2026-11-27T05:00:24Z
+@depot/cli	2198c9c1a7	2026-12-03T00:39:41Z
 @derekstride/tree-sitter-sql	0ea0821aac	2026-11-27T05:00:24Z
 @descope/escape-markdown	7725647660	2026-11-27T05:00:24Z
 @devcontainers/cli	607df2b130	2026-11-27T05:00:24Z
@@ -1071,7 +1071,7 @@
 @google-cloud/sql	d897171621	2026-11-27T05:00:24Z
 @google-cloud/storage	073714c559	2026-11-29T01:35:38Z
 @google-cloud/tasks	23d78ae339	2026-11-29T01:35:38Z
-@google/gemini-cli	cd6ad10b05	2026-12-02T06:20:24Z
+@google/gemini-cli	d6c70b31af	2026-12-03T01:29:40Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
 @grafana/e2e-selectors	805c6aa52f	2026-12-02T02:09:00Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	c4c15e0b1d	2026-11-28T07:13:35Z
 @milkdown/plugin-trailing	c4c15e0b1d	2026-11-28T07:14:00Z
 @milkdown/plugin-upload	c4c15e0b1d	2026-11-28T07:13:44Z
-@mintlify/cli	9aa73241b2	2026-12-02T23:36:08Z
+@mintlify/cli	8bbbaa38a7	2026-12-03T01:24:59Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -1519,7 +1519,7 @@
 @native-html/transient-render-engine	dfd1adac99	2026-11-27T05:00:24Z
 @neoconfetti/react	b642f7bd9c	2026-11-29T01:35:38Z
 @neon/auth	f128bbf670	2026-11-27T05:00:24Z
-@neon/config	058946ebe9	2026-12-02T06:58:42Z
+@neon/config	dec395c14e	2026-12-03T01:19:17Z
 @neondatabase/api-client	00477211de	2026-11-27T05:00:24Z
 @neondatabase/auth	5210ed2d61	2026-11-27T05:00:24Z
 @neondatabase/auth-ui	dfe3273f80	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	0b08f4ae4f	2026-12-02T23:16:42Z
+@openai/codex-responses-api-proxy	e1fdfc6bcb	2026-12-03T01:29:11Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -5220,7 +5220,7 @@ minimizer-webpack-plugin	f1f1d76b6c	2026-11-27T18:37:23Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
-mint	ccc2a74038	2026-12-02T23:36:11Z
+mint	b3f60dc248	2026-12-03T01:25:02Z
 mitt	22db5c53a8	2026-11-29T01:35:38Z
 mjml-image	def6b8fd12	2026-11-29T01:35:38Z
 mjml-migrate	bc6f1edb98	2026-11-27T18:37:23Z
@@ -5733,7 +5733,7 @@ proxy	90147a7ff5	2026-11-28T01:43:37Z
 proxy-addr	9ea910fb13	2026-11-29T01:35:38Z
 proxy-agent	b3e983dd01	2026-11-28T01:43:37Z
 proxy-agent-negotiate	f24908651f	2026-11-28T01:43:37Z
-proxy-chain	83a034afaf	2026-12-02T01:40:05Z
+proxy-chain	a64b727d4f	2026-12-03T01:00:58Z
 proxy-compare	246b46aea8	2026-11-28T01:43:37Z
 proxy-from-env	1acd5deb30	2026-11-28T01:43:37Z
 proxy-memoize	246b46aea8	2026-11-28T01:43:37Z
