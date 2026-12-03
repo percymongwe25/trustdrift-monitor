@@ -177,7 +177,7 @@
 @apimatic/proxy	82a107aca2	2026-11-27T05:00:24Z
 @apm-js-collab/code-transformer	6eb4b00c64	2026-11-27T05:00:24Z
 @apollo/cache-control-types	f24908651f	2026-11-27T05:00:24Z
-@apollo/client	a22e6399c3	2026-11-27T05:00:24Z
+@apollo/client	6b4b54e930	2026-12-03T01:54:11Z
 @apollo/client-integration-nextjs	6a0a90c51d	2026-11-27T05:00:24Z
 @apollo/client-react-streaming	e3e6e7d156	2026-11-27T05:00:24Z
 @apollo/protobufjs	a32b878191	2026-11-27T05:00:24Z
@@ -531,7 +531,7 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	f18dc443b6	2026-12-03T00:48:00Z
+@clerk/react	333d9c68e9	2026-12-03T01:16:56Z
 @clerk/react-router	f9ff6691ca	2026-12-03T01:16:56Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1282,8 +1282,8 @@
 @launchdarkly/session-replay	f47ddea537	2026-11-27T05:00:24Z
 @ledgerhq/cryptoassets-evm-signatures	5be3363583	2026-11-27T05:00:24Z
 @lexical/file	69445a3aec	2026-11-27T05:00:24Z
-@lexical/markdown	7f0f35f08a	2026-12-02T16:48:46Z
-@lexical/react	7f0f35f08a	2026-12-02T16:49:12Z
+@lexical/markdown	56c3a8cadb	2026-12-03T02:48:17Z
+@lexical/react	56c3a8cadb	2026-12-03T02:48:45Z
 @lezer/common	a07c57332c	2026-11-27T05:00:24Z
 @lezer/css	25639a8cb1	2026-11-27T05:00:24Z
 @lezer/generator	2a6bcb38bf	2026-11-27T05:00:24Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	62e851504b	2026-12-03T00:34:58Z
+groq	493f2b7e36	2026-12-03T02:57:19Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z

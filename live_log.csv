@@ -5799,3 +5799,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T02:32:53Z,2026-12-03T01:24:31Z,68.4,@payloadcms/plugin-search,4.0.0-internal.2698a3b,OK,line,0,0,,elliotpayload,False,False,29.9
 2026-12-03T02:32:54Z,2026-12-03T01:25:46Z,67.1,node-html-parser,9.0.8,OK,line,0,0,,taoqf,False,False,29.9
 2026-12-03T02:32:54Z,2026-12-03T01:59:12Z,33.7,node-html-parser,9.0.10,OK,line,3,0,publisher_new,GitHub Actions,True,True,29.9
+2026-12-03T03:02:37Z,2026-12-02T16:48:46Z,613.8,@lexical/markdown,0.54.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T03:02:37Z,2026-12-03T02:48:17Z,14.3,@lexical/markdown,0.54.1-nightly.20261203.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T03:02:38Z,2026-12-03T01:54:11Z,68.4,@apollo/client,4.3.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T03:02:40Z,2026-12-02T16:49:12Z,613.5,@lexical/react,0.54.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T03:02:40Z,2026-12-03T02:48:45Z,13.9,@lexical/react,0.54.1-nightly.20261203.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T03:02:42Z,2026-12-03T00:48:00Z,134.7,@clerk/react,6.20.1-canary.v20261203004308,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T03:02:42Z,2026-12-03T01:16:56Z,105.8,@clerk/react,6.20.1-canary.v20261203011257,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T03:02:43Z,2026-12-03T00:34:58Z,147.8,groq,7.0.0-next-major.20261203003223,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T03:02:43Z,2026-12-03T01:28:22Z,94.4,groq,7.0.0-next-major.20261203012516,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T03:02:43Z,2026-12-03T02:12:16Z,50.5,groq,7.0.0-next-major.20261203021033,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T03:02:43Z,2026-12-03T02:45:57Z,16.8,groq,7.0.0-next-major.20261203024411,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T03:02:43Z,2026-12-03T02:50:38Z,12.1,groq,6.28.0-next.8,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T03:02:43Z,2026-12-03T02:57:19Z,5.4,groq,7.0.0-next-major.20261203025449,OK,line,0,0,,sanity-svc.npm,False,True,30.0
