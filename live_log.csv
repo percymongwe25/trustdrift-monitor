@@ -5842,3 +5842,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T04:03:00Z,2026-12-02T14:40:24Z,802.6,@cornerstonejs/dicom-image-loader,5.26.0,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-03T04:03:00Z,2026-12-03T02:40:45Z,82.2,@cornerstonejs/dicom-image-loader,5.27.0,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-03T04:03:00Z,2026-12-03T03:38:34Z,24.4,@cornerstonejs/dicom-image-loader,5.27.1,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-03T04:32:39Z,2026-11-27T16:03:25Z,7949.2,@sanity/color-input,6.1.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T04:32:39Z,2026-12-03T03:21:22Z,71.3,@sanity/color-input,7.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T04:32:40Z,2026-12-02T17:22:25Z,670.3,viem,0.0.0-f79638a28fd8ac3c6270b879c68644f6d1e76770,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T04:32:40Z,2026-12-03T04:09:59Z,22.7,viem,0.0.0-pr-5715-78bdfc6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T04:32:40Z,2026-12-03T04:28:19Z,4.4,viem,0.0.0-pr-5715-88a4511,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T04:32:42Z,2026-12-03T02:57:19Z,95.4,groq,7.0.0-next-major.20261203025449,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T04:32:42Z,2026-12-03T03:15:49Z,76.9,groq,7.0.0-next-major.20261203031406,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T04:32:42Z,2026-12-03T03:22:00Z,70.7,groq,6.28.0-next.9,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T04:32:42Z,2026-12-03T03:38:20Z,54.4,groq,7.0.0-next-major.20261203033451,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T04:32:42Z,2026-12-03T03:49:59Z,42.7,groq,6.28.0-next.10,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T04:32:43Z,2026-12-03T03:00:02Z,92.7,@openai/codex-responses-api-proxy,0.175.0-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T04:32:43Z,2026-12-03T04:24:06Z,8.6,@openai/codex-responses-api-proxy,0.175.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T04:32:44Z,2026-12-02T04:29:18Z,1443.4,@fluentui/react-image,0.0.0-nightly-20261202-0407.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-03T04:32:44Z,2026-12-03T04:29:23Z,3.3,@fluentui/react-image,0.0.0-nightly-20261203-0407.1,OK,line,0,0,,uifabricteam,False,False,30.0

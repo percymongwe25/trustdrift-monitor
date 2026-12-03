@@ -1013,7 +1013,7 @@
 @fluent-org/logger	8c9ed1dfeb	2026-11-27T05:00:24Z
 @fluentui/date-time-utilities	b3a2b6dcce	2026-11-27T05:00:24Z
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
-@fluentui/react-image	b033dbe499	2026-12-02T04:29:18Z
+@fluentui/react-image	3c9348e2d5	2026-12-03T04:29:23Z
 @fontsource/stix-two-math	f862809e8c	2026-11-27T05:00:24Z
 @forge/api	3285cc7f27	2026-12-02T04:40:41Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	6773998f8f	2026-12-03T03:00:02Z
+@openai/codex-responses-api-proxy	7c3f637100	2026-12-03T04:24:06Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2049,7 +2049,7 @@
 @sanity/cli-core	d1fbd453e6	2026-11-30T19:24:53Z
 @sanity/client	fbbff74569	2026-11-27T08:52:51Z
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
-@sanity/color-input	01fe25501a	2026-11-27T16:03:25Z
+@sanity/color-input	83234243ca	2026-12-03T03:21:22Z
 @sanity/image-url	5cb3711759	2026-11-27T08:52:51Z
 @sanity/runtime-cli	6efc3e07ad	2026-12-02T14:53:53Z
 @sanity/template-validator	f80ef0ae9b	2026-11-27T08:52:51Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	493f2b7e36	2026-12-03T02:57:19Z
+groq	5326914af6	2026-12-03T03:49:59Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	8a0b1ac237	2026-12-02T17:22:25Z
+viem	756e6e1324	2026-12-03T04:28:19Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
