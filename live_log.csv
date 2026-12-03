@@ -5963,3 +5963,68 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T09:02:49Z,2026-12-03T01:00:58Z,481.9,proxy-chain,3.0.4-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-03T09:02:49Z,2026-12-03T08:30:38Z,32.2,proxy-chain,3.0.4-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-03T09:02:49Z,2026-12-03T08:38:00Z,24.8,proxy-chain,3.0.4-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T09:32:38Z,2026-12-03T08:52:12Z,40.4,oxc-resolver,11.25.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:39Z,2026-12-03T08:52:22Z,40.3,@oxc-resolver/binding-linux-x64-gnu,11.25.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:39Z,2026-12-02T17:56:17Z,936.4,@medusajs/cache-redis,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:39Z,2026-12-03T08:46:59Z,45.7,@medusajs/cache-redis,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:39Z,2026-12-03T09:10:22Z,22.3,@medusajs/cache-redis,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:41Z,2026-12-02T17:58:12Z,934.5,@medusajs/event-bus-redis,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:41Z,2026-12-03T08:47:03Z,45.6,@medusajs/event-bus-redis,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:41Z,2026-12-03T09:10:06Z,22.6,@medusajs/event-bus-redis,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:41Z,2026-12-02T17:57:07Z,935.6,@medusajs/cache-inmemory,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:41Z,2026-12-03T08:46:59Z,45.7,@medusajs/cache-inmemory,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:41Z,2026-12-03T09:12:54Z,19.8,@medusajs/cache-inmemory,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:42Z,2026-12-02T17:58:11Z,934.5,@medusajs/event-bus-local,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:42Z,2026-12-03T08:47:55Z,44.8,@medusajs/event-bus-local,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:42Z,2026-12-03T09:10:05Z,22.6,@medusajs/event-bus-local,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:43Z,2026-12-02T17:57:24Z,935.3,@medusajs/file-s3,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:43Z,2026-12-03T08:47:33Z,45.2,@medusajs/file-s3,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:43Z,2026-12-03T09:11:09Z,21.6,@medusajs/file-s3,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:43Z,2026-12-02T17:56:17Z,936.4,@medusajs/api-key,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:43Z,2026-12-03T08:47:48Z,44.9,@medusajs/api-key,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:43Z,2026-12-03T09:10:01Z,22.7,@medusajs/api-key,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:44Z,2026-12-02T17:57:37Z,935.1,@medusajs/auth,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:44Z,2026-12-03T08:46:59Z,45.8,@medusajs/auth,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:44Z,2026-12-03T09:10:21Z,22.4,@medusajs/auth,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:45Z,2026-12-02T17:59:30Z,933.2,@medusajs/workflow-engine-redis,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:45Z,2026-12-03T08:47:43Z,45.0,@medusajs/workflow-engine-redis,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:45Z,2026-12-03T09:12:18Z,20.4,@medusajs/workflow-engine-redis,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:45Z,2026-12-02T17:56:31Z,936.2,@medusajs/locking-redis,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:45Z,2026-12-03T08:47:15Z,45.5,@medusajs/locking-redis,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:45Z,2026-12-03T09:10:18Z,22.5,@medusajs/locking-redis,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:46Z,2026-12-02T17:57:20Z,935.4,@medusajs/file-local,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:46Z,2026-12-03T08:47:14Z,45.5,@medusajs/file-local,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:46Z,2026-12-03T09:11:38Z,21.1,@medusajs/file-local,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:47Z,2026-12-02T17:59:14Z,933.5,@medusajs/file,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:47Z,2026-12-03T08:47:03Z,45.7,@medusajs/file,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:47Z,2026-12-03T09:12:58Z,19.8,@medusajs/file,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:47Z,2026-12-02T17:56:29Z,936.3,@medusajs/caching-redis,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:47Z,2026-12-03T08:49:04Z,43.7,@medusajs/caching-redis,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:47Z,2026-12-03T09:11:07Z,21.7,@medusajs/caching-redis,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:48Z,2026-12-02T22:54:38Z,638.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261202225009-a8f5887bff015fe0b68b9b8092f1231542a96cae,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:48Z,2026-12-03T08:39:16Z,53.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203083551-8b913a00f84bdef5658977d83675a28958fbeae8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:48Z,2026-12-03T08:39:57Z,52.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203083546-2f05c2df263c6bb121d10706fcec14639bc4d2c1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:48Z,2026-12-03T08:43:07Z,49.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203083851-e266e78ef379859b630f922f8640d2645d0956ac,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:48Z,2026-12-03T09:02:54Z,29.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203085811-ad30763521f2e83ab16f9c849707167ade077f50,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:48Z,2026-12-03T09:11:32Z,21.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203090802-a172066d496d2b47c25686c548ede4594c5f5a16,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:48Z,2026-12-03T09:12:10Z,20.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203090828-983a8d43673ff29df1bd156d99ae2e1c0f9c51af,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:48Z,2026-12-03T09:14:49Z,18.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203090742-b925a6c16590004ee48f04929046cd8a383e6019,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:48Z,2026-12-03T09:32:27Z,0.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203092756-b447703430b79a9f2f00a512dffe8dcd83a8e46d,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:50Z,2026-12-02T17:57:07Z,935.7,@medusajs/test-utils,2.23.2-snapshot-20261202174851,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:50Z,2026-12-03T08:46:57Z,45.9,@medusajs/test-utils,2.23.2-preview-20261203083818,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:50Z,2026-12-03T09:09:59Z,22.9,@medusajs/test-utils,2.23.2-snapshot-20261203085921,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:50Z,2026-12-02T15:35:57Z,1076.9,@daytonaio/api-client,0.234.2,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:50Z,2026-12-03T08:54:38Z,38.2,@daytonaio/api-client,0.234.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:51Z,2026-12-02T15:36:56Z,1075.9,@daytonaio/toolbox-api-client,0.234.2,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:51Z,2026-12-03T08:53:06Z,39.7,@daytonaio/toolbox-api-client,0.234.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:51Z,2026-12-03T01:16:56Z,495.9,@clerk/react-router,3.7.15-canary.v20261203011257,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:51Z,2026-12-03T08:40:03Z,52.8,@clerk/react-router,3.7.15-canary.v20261203083527,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-03T09:32:52Z,2026-12-03T07:35:33Z,117.3,@materializeinc/sql-pretty,26.54.0-dev.0.25749,OK,line,0,0,,def-,False,False,29.9
+2026-12-03T09:32:52Z,2026-12-03T08:43:43Z,49.2,@materializeinc/sql-pretty,26.54.0-dev.0.25750,OK,line,0,0,,def-,False,False,29.9
+2026-12-03T09:32:52Z,2026-12-03T08:52:19Z,40.6,@materializeinc/sql-pretty,26.54.0-dev.0.25751,OK,line,0,0,,def-,False,False,29.9
+2026-12-03T09:32:52Z,2026-12-03T08:53:33Z,39.3,@materializeinc/sql-pretty,26.54.0-dev.0.25752,OK,line,0,0,,def-,False,False,29.9
+2026-12-03T09:32:52Z,2026-12-03T09:00:54Z,32.0,@materializeinc/sql-pretty,26.54.0-dev.0.25753,OK,line,0,0,,def-,False,False,29.9
+2026-12-03T09:32:54Z,2026-12-02T06:36:05Z,1616.8,@vaadin/date-picker,25.4.0-rc1,OK,line,0,0,,vaadin-owner,False,False,29.9
+2026-12-03T09:32:54Z,2026-12-03T09:04:24Z,28.5,@vaadin/date-picker,25.3.8,OK,line,0,0,,vaadin-owner,False,False,29.9
+2026-12-03T09:32:55Z,2026-12-01T11:10:19Z,2782.6,heap-js,4.0.0,OK,overall,0,0,,ignlg,False,False,29.9
+2026-12-03T09:32:55Z,2026-12-03T09:20:12Z,12.7,heap-js,4.0.1,OK,overall,0,0,,ignlg,False,False,29.9
