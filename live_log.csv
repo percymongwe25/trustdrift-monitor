@@ -6636,3 +6636,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T19:32:38Z,2026-12-03T18:47:40Z,45.0,@react-three/fiber,10.0.0-canary.98dbd28,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T19:32:38Z,2026-12-03T18:55:48Z,36.8,@react-three/fiber,10.0.0-canary.72b029c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T19:32:38Z,2026-12-03T19:20:01Z,12.6,@react-three/fiber,10.0.0-canary.a0cfdc1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T20:02:38Z,2026-12-03T15:29:27Z,273.2,supabase,4.0.0-next.85,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T20:02:38Z,2026-12-03T19:40:45Z,21.9,supabase,3.6.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T20:02:38Z,2026-12-03T19:49:42Z,12.9,supabase,4.0.0-next.86,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T20:02:41Z,2026-12-03T08:53:06Z,669.6,@trpc/server,11.36.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T20:02:41Z,2026-12-03T18:33:41Z,89.0,@trpc/server,11.36.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T20:02:43Z,2026-12-03T15:23:14Z,279.5,@supabase/cli-linux-x64,4.0.0-next.85,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T20:02:43Z,2026-12-03T19:38:16Z,24.5,@supabase/cli-linux-x64,3.6.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T20:02:43Z,2026-12-03T19:40:41Z,22.0,@supabase/cli-linux-x64,4.0.0-next.86,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T20:02:44Z,2026-12-03T08:55:43Z,667.0,@trpc/client,11.36.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T20:02:44Z,2026-12-03T18:32:46Z,90.0,@trpc/client,11.36.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T20:02:45Z,2026-12-03T18:37:43Z,85.0,groq,7.0.0-next-major.20261203183439,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T20:02:45Z,2026-12-03T19:03:19Z,59.4,groq,6.28.0-next.41,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T20:02:45Z,2026-12-03T19:06:41Z,56.1,groq,7.0.0-next-major.20261203190501,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T20:02:45Z,2026-12-03T19:26:27Z,36.3,groq,7.0.0-next-major.20261203192451,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T20:02:45Z,2026-12-03T19:32:04Z,30.7,groq,6.28.0-next.45,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T20:02:45Z,2026-12-03T19:36:56Z,25.8,groq,6.28.0-next.47,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T20:02:45Z,2026-12-03T19:59:40Z,3.1,groq,7.0.0-next-major.20261203195501,OK,line,0,0,,sanity-svc.npm,False,True,30.0
