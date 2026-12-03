@@ -2045,7 +2045,7 @@
 @sanity-labs/groq-wasm	551f503d8e	2026-11-27T08:52:51Z
 @sanity/bifur-client	80145a1128	2026-11-29T01:35:38Z
 @sanity/blueprints-parser	73e0add001	2026-11-27T08:52:51Z
-@sanity/cli	9060f7cdfb	2026-12-01T20:55:34Z
+@sanity/cli	577b78222c	2026-12-03T04:36:57Z
 @sanity/cli-core	d1fbd453e6	2026-11-30T19:24:53Z
 @sanity/client	fbbff74569	2026-11-27T08:52:51Z
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	59553ff18c	2026-12-01T18:19:32Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	fb5646dec4	2026-12-02T22:38:56Z
+hyperframes	ef373a001b	2026-12-03T05:30:29Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	71bec331f7	2026-12-01T12:00:56Z

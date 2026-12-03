@@ -5861,3 +5861,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T05:02:40Z,2026-12-03T04:16:34Z,46.1,raindrop-ai,3.0.3,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-03T05:02:44Z,2026-12-01T21:14:39Z,1908.1,sql-escaper,1.10.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T05:02:44Z,2026-12-03T04:51:49Z,10.9,sql-escaper,1.10.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T05:32:38Z,2026-12-01T20:55:34Z,1957.1,@sanity/cli,8.37.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T05:32:38Z,2026-12-03T04:36:57Z,55.7,@sanity/cli,8.37.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T05:32:50Z,2026-12-02T22:38:56Z,413.9,hyperframes,0.10.11-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T05:32:50Z,2026-12-03T05:30:29Z,2.4,hyperframes,0.10.11-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
