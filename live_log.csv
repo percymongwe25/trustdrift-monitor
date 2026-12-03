@@ -6472,3 +6472,39 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T16:32:47Z,2026-12-03T16:07:28Z,25.3,@mastra/pg,1.40.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T16:32:47Z,2026-12-03T14:49:10Z,103.6,@sanity/runtime-cli,17.25.0-next.gfc08595,OK,line,0,0,,sanity-svc.npm,False,False,30.0
 2026-12-03T16:32:47Z,2026-12-03T16:02:29Z,30.3,@sanity/runtime-cli,17.25.0-next.gd65e40b,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
+2026-12-03T17:02:51Z,2026-12-02T16:28:12Z,1474.7,react-is,0.0.0-experimental-7d301100-20261202,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:51Z,2026-12-03T16:26:42Z,36.2,react-is,19.3.0-canary-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:51Z,2026-12-03T16:28:17Z,34.6,react-is,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:52Z,2026-12-02T16:31:14Z,1471.6,react,0.0.0-experimental-7d301100-20261202,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:52Z,2026-12-03T16:25:20Z,37.5,react,19.3.0-canary-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:52Z,2026-12-03T16:26:52Z,36.0,react,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:54Z,2026-12-02T16:30:26Z,1472.5,react-dom,0.0.0-experimental-7d301100-20261202,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:54Z,2026-12-03T16:26:28Z,36.4,react-dom,19.3.0-canary-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:54Z,2026-12-03T16:31:59Z,30.9,react-dom,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:55Z,2026-12-02T16:29:02Z,1473.9,eslint-plugin-react-hooks,0.0.0-experimental-7d301100-20261202,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:55Z,2026-12-03T16:25:27Z,37.5,eslint-plugin-react-hooks,7.1.1-canary-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:55Z,2026-12-03T16:26:36Z,36.3,eslint-plugin-react-hooks,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:58Z,2026-12-02T16:29:55Z,1473.0,react-refresh,0.0.0-experimental-7d301100-20261202,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:58Z,2026-12-03T16:28:28Z,34.5,react-refresh,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:58Z,2026-12-03T16:28:55Z,34.0,react-refresh,0.19.0-canary-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:58Z,2026-12-03T01:40:11Z,922.8,mastra,1.41.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:02:58Z,2026-12-03T16:13:29Z,49.5,mastra,1.42.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:20Z,2026-12-03T15:02:00Z,121.3,@analogjs/vite-plugin-angular,3.1.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:20Z,2026-12-03T16:29:52Z,33.5,@analogjs/vite-plugin-angular,3.1.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:23Z,2026-12-03T07:07:27Z,595.9,@depot/cli,0.0.1-cli.2.103.35,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:23Z,2026-12-03T15:46:15Z,77.1,@depot/cli,0.0.1-cli.2.103.36,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:23Z,2026-12-03T13:52:01Z,191.4,@graphql-yoga/plugin-defer-stream,4.1.2-rc-20261203134810-5cec0ac145a51c9a863e9f90db01cd93738df3ac,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:23Z,2026-12-03T16:48:29Z,14.9,@graphql-yoga/plugin-defer-stream,4.1.2-rc-20261203164151-3c130b4bc78658c0316fc5d1124330602ec99e4f,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:25Z,2026-12-03T14:19:15Z,164.2,@openai/codex-responses-api-proxy,0.175.0-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:25Z,2026-12-03T16:01:18Z,62.1,@openai/codex-responses-api-proxy,0.175.0-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:25Z,2026-12-03T15:01:40Z,121.8,@analogjs/vitest-angular,3.1.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:25Z,2026-12-03T16:31:03Z,32.4,@analogjs/vitest-angular,3.1.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:27Z,2026-12-03T16:01:55Z,61.5,bestzip,4.0.5,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:27Z,2026-12-03T01:32:39Z,930.8,@mastra/libsql,1.33.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:27Z,2026-12-03T16:05:23Z,58.1,@mastra/libsql,1.33.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:28Z,2026-12-03T16:59:00Z,4.5,@fastify/http-proxy,11.7.2,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:29Z,2026-12-03T11:10:39Z,352.8,@mastra/client-js,0.0.0-playground-snapshot-20261203-20261203110736,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:29Z,2026-12-03T16:04:47Z,58.7,@mastra/client-js,1.64.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:29Z,2026-12-03T16:25:54Z,37.6,@mastra/client-js,0.0.0-playground-snapshot-20261203-161544-20261203162114,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T17:03:32Z,2026-12-03T15:33:47Z,89.7,redis-memory-server,0.18.0,OK,overall,0,0,,mhassan1,False,False,30.2
+2026-12-03T17:03:32Z,2026-12-03T16:35:48Z,27.7,redis-memory-server,0.18.1,OK,overall,0,0,,mhassan1,False,False,30.2
