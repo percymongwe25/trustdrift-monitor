@@ -5881,3 +5881,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T05:55:41Z,2026-12-03T05:40:26Z,15.2,@vercel/gatsby-plugin-vercel-builder,2.2.93-snapshot-12a52bb14e02,OK,line,0,0,,GitHub Actions,True,False,30.1
 2026-12-03T05:55:42Z,2026-12-03T00:59:56Z,295.8,@vercel/cli-support,68.3.0,OK,line,0,0,,GitHub Actions,True,False,30.1
 2026-12-03T05:55:42Z,2026-12-03T05:47:48Z,7.9,@vercel/cli-support,68.4.0-snapshot-12a52bb14e02,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-03T06:32:41Z,2026-12-03T05:25:10Z,67.5,playwright,1.66.0-alpha-2026-12-03,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T06:32:42Z,2026-12-02T06:14:09Z,1458.5,lucide-react,1.86.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T06:32:42Z,2026-12-03T06:14:59Z,17.7,lucide-react,1.87.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T06:32:42Z,2026-12-03T05:24:24Z,68.3,@playwright/test,1.66.0-alpha-2026-12-03,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T06:32:45Z,2026-12-03T06:01:01Z,31.7,@genspark/cli,1.16.4,OK,line,0,0,,kira.mainfunc.ai,False,False,30.0
+2026-12-03T06:32:45Z,2026-12-03T05:40:26Z,52.3,@vercel/gatsby-plugin-vercel-builder,2.2.93-snapshot-12a52bb14e02,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T06:32:45Z,2026-12-03T06:04:35Z,28.2,@vercel/gatsby-plugin-vercel-builder,2.2.93,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T06:32:46Z,2026-12-02T06:17:15Z,1455.5,@lucide/vue,1.86.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T06:32:46Z,2026-12-03T06:14:00Z,18.8,@lucide/vue,1.87.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T06:32:46Z,2026-12-02T20:31:12Z,601.6,@shopify/cli,5.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T06:32:46Z,2026-12-03T06:24:48Z,8.0,@shopify/cli,0.0.0-nightly-20261203061628,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T06:32:57Z,2026-12-03T04:24:06Z,128.8,@openai/codex-responses-api-proxy,0.175.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T06:32:57Z,2026-12-03T06:03:53Z,29.1,@openai/codex-responses-api-proxy,0.175.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
