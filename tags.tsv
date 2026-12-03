@@ -531,8 +531,8 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	238d177f7f	2026-12-03T17:15:43Z
-@clerk/react-router	6e18ec6e8e	2026-12-03T17:15:43Z
+@clerk/react	5a26c17f11	2026-12-03T18:09:18Z
+@clerk/react-router	1c05fef352	2026-12-03T18:08:19Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -548,8 +548,8 @@
 @cloudflare/util-logger	ed9994d4ac	2026-11-27T05:00:24Z
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
-@cloudflare/vite-plugin	41d86ec623	2026-12-03T14:47:09Z
-@cloudflare/workers-types	10cafd1221	2026-12-01T23:30:49Z
+@cloudflare/vite-plugin	cb6f5a09b0	2026-12-03T17:24:41Z
+@cloudflare/workers-types	fa5a0a63eb	2026-12-03T18:04:58Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
 @codecov/vite-plugin	caea906e85	2026-11-27T05:00:24Z
@@ -1068,7 +1068,7 @@
 @google-cloud/pubsub-api	c01f409079	2026-11-27T05:00:24Z
 @google-cloud/secret-manager	9f04b73c2a	2026-11-27T05:00:24Z
 @google-cloud/spanner-api	9a7effe53e	2026-11-27T05:00:24Z
-@google-cloud/sql	d897171621	2026-11-27T05:00:24Z
+@google-cloud/sql	b5499096af	2026-12-03T18:31:49Z
 @google-cloud/storage	073714c559	2026-11-29T01:35:38Z
 @google-cloud/tasks	23d78ae339	2026-11-29T01:35:38Z
 @google/gemini-cli	d6c70b31af	2026-12-03T01:29:40Z
@@ -1920,7 +1920,7 @@
 @react-stately/toggle	37e0bfde15	2026-11-27T08:52:51Z
 @react-stately/tree	37e0bfde15	2026-11-29T01:35:38Z
 @react-stately/utils	5ed186f015	2026-11-27T08:52:51Z
-@react-three/drei	3161d59dea	2026-11-29T01:35:38Z
+@react-three/drei	61196dfe04	2026-12-03T18:11:36Z
 @react-three/fiber	87f27af951	2026-11-27T08:52:51Z
 @react-three/postprocessing	304b066dc7	2026-11-27T08:52:51Z
 @react-three/test-renderer	c28c7d1ee4	2026-11-29T01:35:38Z
@@ -3093,7 +3093,7 @@
 @warp-drive/build-config	fcc048d875	2026-11-27T08:52:51Z
 @wasm-fmt/clang-format	ac8ea19298	2026-11-27T08:52:51Z
 @wdio/allure-reporter	56359a34aa	2026-11-27T08:52:51Z
-@wdio/native-spy	5b22d6ea1b	2026-11-29T01:35:38Z
+@wdio/native-spy	1d5568250e	2026-12-03T18:05:26Z
 @web-std/file	69d6b79081	2026-11-27T08:52:51Z
 @web/config-loader	7716306278	2026-11-27T08:52:51Z
 @web/dev-server	ec8f60bea1	2026-11-30T20:19:13Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	756e6e1324	2026-12-03T04:28:19Z
+viem	9e7bbe50d1	2026-12-03T18:26:26Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

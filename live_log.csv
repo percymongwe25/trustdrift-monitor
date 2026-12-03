@@ -6582,3 +6582,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T18:02:41Z,2026-12-03T18:00:18Z,2.4,@prisma/orm-family-sql,8.0.1-dev.48,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T18:02:41Z,2026-12-03T16:14:01Z,108.7,@cornerstonejs/dicom-image-loader,5.27.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T18:02:41Z,2026-12-03T17:43:53Z,18.8,@cornerstonejs/dicom-image-loader,5.27.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T18:32:49Z,2026-12-03T18:05:26Z,27.4,@wdio/native-spy,2.0.0-next.1,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:49Z,2026-12-03T17:15:43Z,77.1,@clerk/react-router,3.7.15-canary.v20261203170936,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:49Z,2026-12-03T17:47:55Z,44.9,@clerk/react-router,3.7.15-canary.v20261203174318,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:49Z,2026-12-03T18:08:19Z,24.5,@clerk/react-router,3.7.15-canary.v20261203180304,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:50Z,2026-12-01T23:30:49Z,2582.0,@cloudflare/workers-types,5.20261201.1,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:50Z,2026-12-03T18:04:58Z,27.9,@cloudflare/workers-types,5.20261202.1,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:51Z,2026-12-03T14:47:09Z,225.7,@cloudflare/vite-plugin,1.71.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:51Z,2026-12-03T17:24:41Z,68.2,@cloudflare/vite-plugin,1.72.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:52Z,2026-12-03T04:28:19Z,844.6,viem,0.0.0-pr-5715-88a4511,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:52Z,2026-12-03T18:26:26Z,6.4,viem,0.0.0-pr-5720-fa8dd86,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:54Z,2026-12-03T18:11:36Z,21.3,@react-three/drei,11.0.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:56Z,2026-12-03T17:15:43Z,77.2,@clerk/react,6.20.1-canary.v20261203170936,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:56Z,2026-12-03T17:47:33Z,45.4,@clerk/react,6.20.1-canary.v20261203174318,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:56Z,2026-12-03T18:09:18Z,23.6,@clerk/react,6.20.1-canary.v20261203180304,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-03T18:32:57Z,2026-12-03T18:31:49Z,1.1,@google-cloud/sql,0.33.0,OK,overall,0,0,,google-wombot,False,False,30.2
