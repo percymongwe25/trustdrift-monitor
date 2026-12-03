@@ -6653,3 +6653,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T20:02:45Z,2026-12-03T19:32:04Z,30.7,groq,6.28.0-next.45,OK,line,0,0,,sanity-svc.npm,False,True,30.0
 2026-12-03T20:02:45Z,2026-12-03T19:36:56Z,25.8,groq,6.28.0-next.47,OK,line,0,0,,sanity-svc.npm,False,True,30.0
 2026-12-03T20:02:45Z,2026-12-03T19:59:40Z,3.1,groq,7.0.0-next-major.20261203195501,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-03T20:32:42Z,2026-12-03T15:23:15Z,309.4,@supabase/cli-linux-x64-musl,4.0.0-next.85,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T20:32:42Z,2026-12-03T19:35:35Z,57.1,@supabase/cli-linux-x64-musl,3.6.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T20:32:42Z,2026-12-03T19:40:39Z,52.0,@supabase/cli-linux-x64-musl,4.0.0-next.86,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T20:32:43Z,2026-12-03T16:02:29Z,270.2,@sanity/runtime-cli,17.25.0-next.gd65e40b,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.1
+2026-12-03T20:32:43Z,2026-12-03T19:54:46Z,37.9,@sanity/runtime-cli,17.25.0-next.g5c9d8f6,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-03T20:32:43Z,2026-12-03T20:23:01Z,9.7,@sanity/runtime-cli,17.26.0-next.g7fca636,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-03T20:32:43Z,2026-12-03T20:24:41Z,8.0,@sanity/runtime-cli,17.26.0,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-03T20:32:48Z,2026-12-01T11:54:49Z,3398.0,@cloudflare/build-output-utils,1.0.0-rc.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T20:32:48Z,2026-12-03T19:54:44Z,38.1,@cloudflare/build-output-utils,1.0.0-rc.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T20:32:48Z,2026-12-01T17:48:40Z,3044.1,mcp-proxy,6.11.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-03T20:32:48Z,2026-12-03T19:41:52Z,50.9,mcp-proxy,6.11.4,OK,line,0,0,,GitHub Actions,True,True,30.1
