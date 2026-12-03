@@ -6191,3 +6191,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T12:32:45Z,2026-12-03T11:10:53Z,81.9,@percy/cli,1.33.2-beta.2,OK,line,0,0,,percy-admin,False,False,30.0
 2026-12-03T12:32:45Z,2026-12-01T14:05:53Z,2786.9,@percy/logger,1.33.2-beta.1,OK,line,0,0,,percy-admin,False,False,30.0
 2026-12-03T12:32:45Z,2026-12-03T11:09:55Z,82.8,@percy/logger,1.33.2-beta.2,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-03T13:02:38Z,2026-12-02T11:59:58Z,1502.7,@storybook/react,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:38Z,2026-12-03T12:57:43Z,4.9,@storybook/react,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:46Z,2026-12-02T12:00:45Z,1502.0,@storybook/builder-vite,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:46Z,2026-12-03T12:57:35Z,5.2,@storybook/builder-vite,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:51Z,2026-12-02T12:00:13Z,1502.6,@storybook/react-vite,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:51Z,2026-12-03T12:57:47Z,5.1,@storybook/react-vite,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:52Z,2026-12-03T11:07:21Z,115.5,@vercel/cli-support,68.5.0-snapshot-8022e8a8fcf5,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T13:02:52Z,2026-12-03T11:41:20Z,81.5,@vercel/cli-support,68.5.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-03T13:02:52Z,2026-12-03T11:09:08Z,113.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203110225-da448bac4a21d28dc77990aa5a7cdd0c6119efb8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:52Z,2026-12-03T11:48:57Z,73.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203114458-3c40397ed1fb83d71c57691d0642358f1babeab9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:52Z,2026-12-03T12:41:55Z,20.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203123642-625ccffbe7c0ca1c69e9714158b0beab5ac2259b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:52Z,2026-12-03T12:45:43Z,17.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203124159-c75fbc0b227fbd1393e4283bc466e330c181c52e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:52Z,2026-12-03T12:58:43Z,4.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203125410-22bb3d309d9106a1c8909982a91cbc4a025e582d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:53Z,2026-12-02T12:00:25Z,1502.5,@storybook/tanstack-react,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:53Z,2026-12-03T12:58:04Z,4.8,@storybook/tanstack-react,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:54Z,2026-12-02T11:59:22Z,1503.5,@storybook/angular-vite,11.0.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:54Z,2026-12-03T12:57:06Z,5.8,@storybook/angular-vite,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:55Z,2026-11-30T16:27:10Z,4115.7,@progress/kendo-theme-default,14.11.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T13:02:55Z,2026-12-03T12:26:03Z,36.9,@progress/kendo-theme-default,14.11.2-dev.0,OK,line,0,0,,GitHub Actions,True,True,30.0
