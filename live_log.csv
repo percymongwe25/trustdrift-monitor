@@ -6755,3 +6755,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-03T22:02:59Z,2026-12-03T21:13:25Z,49.6,remix-auth,5.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T22:03:00Z,2026-12-03T18:40:28Z,202.5,@stripe/cli,1.55.19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-03T22:03:00Z,2026-12-03T21:54:45Z,8.2,@stripe/cli,1.55.20,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-03T22:32:39Z,2026-12-02T20:44:34Z,1548.1,@typespec/json-schema,1.19.0-dev.2,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-03T22:32:39Z,2026-12-03T21:32:43Z,59.9,@typespec/json-schema,1.19.0-dev.3,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-03T22:32:39Z,2026-12-03T21:16:21Z,76.3,@clerk/react-router,3.7.15-canary.v20261203210828,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T22:32:39Z,2026-12-03T22:24:39Z,8.0,@clerk/react-router,3.7.15-canary.v20261203221941,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T22:32:40Z,2026-12-03T20:48:06Z,104.6,@materializeinc/sql-pretty,26.54.0-dev.0.25765,OK,line,0,0,,def-,False,False,30.0
+2026-12-03T22:32:40Z,2026-12-03T21:48:51Z,43.8,@materializeinc/sql-pretty,26.54.0-dev.0.25766,OK,line,0,0,,def-,False,False,30.0
+2026-12-03T22:32:41Z,2026-12-03T22:22:27Z,10.2,googleapis,191.0.0,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-03T22:32:42Z,2026-12-03T21:14:21Z,78.4,@clerk/react,6.20.1-canary.v20261203210828,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-03T22:32:42Z,2026-12-03T22:24:09Z,8.6,@clerk/react,6.20.1-canary.v20261203221941,OK,line,0,0,,GitHub Actions,True,True,30.0

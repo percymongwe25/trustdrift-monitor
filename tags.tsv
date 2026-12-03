@@ -531,8 +531,8 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	c71e0e5033	2026-12-03T21:14:21Z
-@clerk/react-router	b68b4ac68d	2026-12-03T21:16:21Z
+@clerk/react	d0bb460c67	2026-12-03T22:24:09Z
+@clerk/react-router	7631ccb8dc	2026-12-03T22:24:39Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	46efdfe4e4	2026-12-03T20:48:06Z
+@materializeinc/sql-pretty	0080fd8d06	2026-12-03T21:48:51Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -2884,7 +2884,7 @@
 @typescript/typescript6	ef45ba3635	2026-11-27T08:52:51Z
 @typescript/vfs	aea83dea0b	2026-11-27T08:52:51Z
 @typespec/http	ebbd9693c8	2026-12-03T21:31:50Z
-@typespec/json-schema	ebbd9693c8	2026-12-02T20:44:34Z
+@typespec/json-schema	c1cbe92f43	2026-12-03T21:32:43Z
 @typespec/ts-http-runtime	2610011a63	2026-11-27T08:52:51Z
 @ucast/mongo	ada7a57f4e	2026-11-27T08:52:51Z
 @udecode/react-utils	f1093e31b8	2026-11-27T08:52:51Z
@@ -4482,7 +4482,7 @@ google-logging-utils	56169aa817	2026-12-03T18:28:58Z
 google-sql-syntax-ts	8a9376301d	2026-11-27T18:37:23Z
 google-translate-api-x	396f7c629d	2026-11-27T18:37:23Z
 google-trends-api	45ef66ada8	2026-11-27T18:37:23Z
-googleapis	37b512d49a	2026-11-27T18:37:23Z
+googleapis	dd04c64ec6	2026-12-03T22:22:27Z
 got	7ffad4faee	2026-11-27T18:37:23Z
 gradient-path	25e75b9266	2026-11-27T18:37:23Z
 gradient-string	ada7a57f4e	2026-11-27T18:37:23Z
