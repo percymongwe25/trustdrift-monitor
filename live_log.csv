@@ -7782,3 +7782,56 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T17:02:55Z,2026-12-04T16:59:50Z,3.1,@dynamic-labs/sdk-api-core,0.208.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
 2026-12-04T17:02:55Z,2026-12-01T20:27:17Z,4115.6,nitro-nightly,3.0.1-20261201-202156-44c7c1e8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T17:02:55Z,2026-12-04T16:23:00Z,39.9,nitro-nightly,3.0.1-20261204-162012-ccba20b7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:38Z,2026-12-04T15:35:22Z,117.3,tailwindcss,0.0.0-insiders.X8768609,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:38Z,2026-12-04T17:10:53Z,21.7,tailwindcss,0.0.0-insiders.X065131c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:43Z,2026-12-04T15:35:01Z,117.7,@tailwindcss/node,0.0.0-insiders.X8768609,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:43Z,2026-12-04T17:09:30Z,23.2,@tailwindcss/node,0.0.0-insiders.X065131c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:45Z,2026-12-04T15:36:22Z,116.4,@tailwindcss/vite,0.0.0-insiders.X8768609,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:45Z,2026-12-04T17:09:50Z,22.9,@tailwindcss/vite,0.0.0-insiders.X065131c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:45Z,2026-12-04T15:35:09Z,117.6,@tailwindcss/postcss,0.0.0-insiders.X8768609,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:45Z,2026-12-04T17:08:37Z,24.1,@tailwindcss/postcss,0.0.0-insiders.X065131c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:46Z,2026-12-04T10:46:35Z,406.2,@strapi/typescript-utils,0.0.0-experimental.72226ef31a3aea90dd6aefc6345f070312ed70a0,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-04T17:32:46Z,2026-12-04T17:15:53Z,16.9,@strapi/typescript-utils,0.0.0-experimental.1caeb12ec0cbae5ba180ac26d468894f9869f405,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-04T17:32:47Z,2026-12-03T23:13:31Z,1099.3,@prismicio/client,7.23.1-canary.0cad4ba,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:47Z,2026-12-04T17:13:39Z,19.1,@prismicio/client,7.23.1-pr.505.81a1fd6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:49Z,2026-12-04T07:29:57Z,602.9,@limrun/api,0.83.0,OK,overall,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-04T17:32:49Z,2026-12-04T16:34:07Z,58.7,@limrun/api,0.84.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:51Z,2026-12-02T00:04:03Z,3928.8,@privy-io/expo,0.81.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T17:32:51Z,2026-12-04T16:27:05Z,65.8,@privy-io/expo,0.81.1-beta-20261204161555,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T17:32:53Z,2026-12-03T19:14:44Z,1338.1,@atproto/oauth-client-node,0.5.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:53Z,2026-12-04T16:31:07Z,61.8,@atproto/oauth-client-node,0.5.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:53Z,2026-12-03T23:29:06Z,1083.8,@kubb/plugin-faker,5.6.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:53Z,2026-12-04T17:19:20Z,13.6,@kubb/plugin-faker,5.7.0-canary.20261204T171534,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:54Z,2026-12-03T23:29:00Z,1083.9,@kubb/plugin-client,6.7.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:54Z,2026-12-04T17:17:49Z,15.1,@kubb/plugin-client,6.8.0-canary.20261204T171534,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:56Z,2026-11-29T21:16:33Z,6976.4,node-opcua-alarm-condition,2.189.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:56Z,2026-12-04T17:00:02Z,32.9,node-opcua-alarm-condition,2.190.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:56Z,2026-11-29T21:11:16Z,6981.7,node-opcua-date-time,2.189.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:56Z,2026-12-04T16:53:56Z,39.0,node-opcua-date-time,2.190.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:57Z,2026-11-29T21:15:26Z,6977.5,node-opcua-pseudo-session,2.189.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:32:57Z,2026-12-04T16:57:58Z,35.0,node-opcua-pseudo-session,2.190.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:00Z,2026-11-29T21:16:39Z,6976.4,node-opcua-client,2.189.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:00Z,2026-12-04T17:00:15Z,32.8,node-opcua-client,2.190.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:03Z,2026-11-29T21:11:13Z,6981.8,node-opcua-binary-stream,2.189.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:03Z,2026-12-04T16:53:30Z,39.6,node-opcua-binary-stream,2.190.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:04Z,2026-11-29T21:13:17Z,6979.8,node-opcua-service-translate-browse-path,2.189.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:04Z,2026-12-04T16:55:26Z,37.6,node-opcua-service-translate-browse-path,2.190.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:04Z,2026-11-29T21:13:21Z,6979.7,node-opcua-service-session,2.189.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:04Z,2026-12-04T16:55:50Z,37.2,node-opcua-service-session,2.190.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:05Z,2026-12-04T15:38:31Z,114.6,@dprint/typescript,0.103.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:05Z,2026-12-04T17:21:12Z,11.9,@dprint/typescript,0.103.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:05Z,2026-12-04T14:43:48Z,169.3,@clerk/react-router,3.7.16-canary.v20261204143746,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:05Z,2026-12-04T16:52:12Z,40.9,@clerk/react-router,3.7.16-snapshot.v20261204164327,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:06Z,2026-11-29T21:19:47Z,6973.3,node-opcua-server,2.189.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:06Z,2026-12-04T17:01:24Z,31.7,node-opcua-server,2.190.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:08Z,2026-12-04T16:14:18Z,78.8,@materializeinc/sql-pretty,26.54.0-dev.0.25781,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T17:33:08Z,2026-12-04T17:29:29Z,3.7,@materializeinc/sql-pretty,26.54.0-dev.0.25783,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T17:33:08Z,2026-12-04T17:31:58Z,1.2,@materializeinc/sql-pretty,26.54.0-dev.0.25782,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T17:33:10Z,2026-11-29T21:19:43Z,6973.5,node-opcua-client-proxy,2.189.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:10Z,2026-12-04T16:59:41Z,33.5,node-opcua-client-proxy,2.190.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:11Z,2026-12-03T16:28:36Z,1504.6,react-reconciler,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:11Z,2026-12-04T16:25:38Z,67.6,react-reconciler,0.34.0-canary-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:11Z,2026-12-04T16:26:38Z,66.5,react-reconciler,0.0.0-experimental-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:12Z,2026-12-03T16:30:37Z,1502.6,react-test-renderer,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:12Z,2026-12-04T16:24:21Z,68.9,react-test-renderer,19.3.0-canary-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:33:12Z,2026-12-04T16:27:19Z,65.9,react-test-renderer,0.0.0-experimental-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
