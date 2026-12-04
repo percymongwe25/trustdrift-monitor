@@ -7706,3 +7706,41 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T16:02:55Z,2026-12-04T12:59:27Z,183.5,@materializeinc/sql-pretty,26.54.0-dev.0.25775,OK,line,0,0,,def-,False,False,30.2
 2026-12-04T16:02:55Z,2026-12-04T15:32:20Z,30.6,@materializeinc/sql-pretty,26.54.0-dev.0.25778,OK,line,0,0,,def-,False,False,30.2
 2026-12-04T16:02:55Z,2026-12-04T15:50:43Z,12.2,@materializeinc/sql-pretty,26.54.0-dev.0.25779,OK,line,0,0,,def-,False,False,30.2
+2026-12-04T16:23:17Z,2026-12-04T15:35:09Z,48.1,@tailwindcss/postcss,0.0.0-insiders.X8768609,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:18Z,2026-12-04T15:02:05Z,81.2,groq,6.28.0-next.64,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-04T16:23:18Z,2026-12-04T15:04:51Z,78.4,groq,7.0.0-next-major.20261204150307,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-04T16:23:18Z,2026-12-04T15:39:52Z,43.4,groq,7.0.0-next-major.20261204153649,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-04T16:23:18Z,2026-12-04T15:43:56Z,39.4,groq,6.28.0-next.72,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-04T16:23:18Z,2026-12-04T16:10:09Z,13.2,groq,6.28.0-next.74,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-04T16:23:18Z,2026-12-04T16:15:29Z,7.8,groq,7.0.0-next-major.20261204161056,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-04T16:23:21Z,2026-12-02T15:52:12Z,2911.1,@elevenlabs/client,1.39.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:21Z,2026-12-04T15:12:03Z,71.3,@elevenlabs/client,1.39.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:21Z,2026-12-04T10:55:58Z,327.4,@sanity/cli,8.38.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:21Z,2026-12-04T15:58:16Z,25.1,@sanity/cli,8.39.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:41Z,2026-12-03T22:50:48Z,1052.9,@sanity/runtime-cli,17.26.0-next.geaa66b0,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-04T16:23:41Z,2026-12-04T15:06:31Z,77.2,@sanity/runtime-cli,17.26.0-next.gaaa220f,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-04T16:23:41Z,2026-12-04T15:33:43Z,50.0,@sanity/runtime-cli,17.27.0-next.g3f4b531,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-04T16:23:45Z,2026-12-04T16:17:07Z,6.6,dotenv-webpack,10.0.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,29.9
+2026-12-04T16:23:45Z,2026-11-30T19:24:53Z,5578.9,@sanity/cli-core,3.18.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:45Z,2026-12-04T15:59:05Z,24.7,@sanity/cli-core,3.19.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:46Z,2026-12-02T15:51:08Z,2912.6,@elevenlabs/react,1.25.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:46Z,2026-12-04T15:12:31Z,71.3,@elevenlabs/react,1.25.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:47Z,2026-12-03T22:14:22Z,1089.4,@analogjs/vite-plugin-angular,3.1.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:47Z,2026-12-04T15:24:18Z,59.5,@analogjs/vite-plugin-angular,3.1.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:47Z,2026-12-04T15:49:34Z,34.2,@analogjs/vite-plugin-angular,3.1.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:49Z,2026-12-04T15:35:06Z,48.7,@tailwindcss/webpack,0.0.0-insiders.X8768609,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:50Z,2026-12-04T15:48:29Z,35.3,@reportportal/client-javascript,5.6.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:50Z,2026-12-04T15:23:35Z,60.3,@analogjs/vitest-angular,3.1.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:50Z,2026-12-04T15:48:21Z,35.5,@analogjs/vitest-angular,3.1.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:51Z,2026-12-03T23:08:21Z,1035.5,@dynamic-labs/sdk-api-core,0.206.0,OK,overall,0,0,,GitHub Actions,True,False,29.9
+2026-12-04T16:23:51Z,2026-12-04T15:41:30Z,42.4,@dynamic-labs/sdk-api-core,0.207.0,OK,overall,0,0,,GitHub Actions,True,False,29.9
+2026-12-04T16:23:52Z,2026-12-04T10:25:22Z,358.5,@mastra/client-js,1.64.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:52Z,2026-12-04T15:52:58Z,30.9,@mastra/client-js,0.0.0-metadata-filters-20261204155058,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:54Z,2026-11-30T19:02:49Z,5601.1,@dprint/markdown,0.29.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:54Z,2026-12-04T15:45:38Z,38.3,@dprint/markdown,0.30.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:55Z,2026-12-04T15:28:32Z,55.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204152326-68b20256ef3a5da32faee6e51faac72d67271839,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:55Z,2026-12-04T15:50:35Z,33.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204153437-1ed3a1238b7573f0ea5b90d50d30b401e5837323,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:55Z,2026-12-04T15:58:25Z,25.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204155429-a2d8fb484a7545c0cee99e3928fb34147e105c29,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T16:23:57Z,2026-12-04T15:50:43Z,33.2,@materializeinc/sql-pretty,26.54.0-dev.0.25779,OK,line,0,0,,def-,False,False,29.9
+2026-12-04T16:23:57Z,2026-12-04T16:12:39Z,11.3,@materializeinc/sql-pretty,26.54.0-dev.0.25780,OK,line,0,0,,def-,False,False,29.9
+2026-12-04T16:23:57Z,2026-12-04T16:14:18Z,9.6,@materializeinc/sql-pretty,26.54.0-dev.0.25781,OK,line,0,0,,def-,False,False,29.9
