@@ -101,12 +101,12 @@
 @angular-builders/custom-esbuild	c453d65111	2026-11-27T05:00:24Z
 @angular-builders/custom-webpack	dde0719b5f	2026-11-27T05:00:24Z
 @angular-builders/jest	107bb9ed0b	2026-11-27T05:00:24Z
-@angular-devkit/architect	8e98be9a08	2026-11-27T05:00:24Z
-@angular-devkit/build-angular	e18e4834f0	2026-11-27T05:00:24Z
-@angular-devkit/build-webpack	8e98be9a08	2026-11-27T05:00:24Z
-@angular-devkit/core	1aeece50ab	2026-11-27T05:00:24Z
-@angular-devkit/schematics	1aeece50ab	2026-11-27T05:00:24Z
-@angular-devkit/schematics-cli	e18e4834f0	2026-11-27T05:00:24Z
+@angular-devkit/architect	351d580e6c	2026-12-04T14:49:07Z
+@angular-devkit/build-angular	0266d5f3d4	2026-12-04T14:50:15Z
+@angular-devkit/build-webpack	351d580e6c	2026-12-04T14:49:46Z
+@angular-devkit/core	82e6bdaa92	2026-12-04T14:49:20Z
+@angular-devkit/schematics	82e6bdaa92	2026-12-04T14:49:53Z
+@angular-devkit/schematics-cli	0266d5f3d4	2026-12-04T14:48:35Z
 @angular-eslint/builder	5fe39ed8b1	2026-12-02T16:28:06Z
 @angular-eslint/bundled-angular-compiler	0a3d852656	2026-12-02T16:25:19Z
 @angular-eslint/eslint-plugin	5fe39ed8b1	2026-12-02T16:26:20Z
@@ -118,10 +118,10 @@
 @angular-slider/ngx-slider	cde0dff7d6	2026-11-29T01:35:38Z
 @angular/animations	8df41a3b88	2026-12-02T16:08:04Z
 @angular/aria	86c68acc2a	2026-12-02T09:58:36Z
-@angular/build	6b550f7b3a	2026-11-29T01:35:38Z
+@angular/build	5009ba0d48	2026-12-04T14:52:53Z
 @angular/cdk	a214828bc2	2026-12-02T09:58:11Z
 @angular/cdk-experimental	a214828bc2	2026-12-02T09:57:23Z
-@angular/cli	50d971145b	2026-11-27T05:00:24Z
+@angular/cli	54e1c07694	2026-12-04T14:50:56Z
 @angular/common	8df41a3b88	2026-12-02T16:08:12Z
 @angular/compiler	8df41a3b88	2026-12-02T16:07:15Z
 @angular/compiler-cli	8df41a3b88	2026-12-02T16:07:23Z
@@ -142,7 +142,7 @@
 @angular/pwa	e18e4834f0	2026-11-27T05:00:24Z
 @angular/router	94dc6091b9	2026-12-02T16:09:02Z
 @angular/service-worker	c0ec1965b3	2026-12-02T16:11:38Z
-@angular/ssr	a3d762c6d6	2026-11-29T01:35:38Z
+@angular/ssr	5d235bf7b6	2026-12-04T14:49:04Z
 @angular/upgrade	440d8dfccc	2026-11-27T05:00:24Z
 @angular/youtube-player	4930c911d3	2026-11-27T05:00:24Z
 @ankhorage/color-theory	fc7a33aa7b	2026-11-27T05:00:24Z
@@ -531,7 +531,7 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	59569b7a8f	2026-12-04T13:46:46Z
+@clerk/react	6f17e4e13c	2026-12-04T14:44:19Z
 @clerk/react-router	3ce6e22d01	2026-12-04T13:51:49Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1556,7 +1556,7 @@
 @ng-bootstrap/ng-bootstrap	ac0e49785b	2026-11-27T05:00:24Z
 @ngneat/overview	e20a6a5ecf	2026-11-27T05:00:24Z
 @ngrx/router-store	91d622c14f	2026-11-29T01:35:38Z
-@ngtools/webpack	50d971145b	2026-11-27T05:00:24Z
+@ngtools/webpack	54e1c07694	2026-12-04T14:49:28Z
 @ngx-translate/core	ca80edf5a9	2026-11-27T05:00:24Z
 @ngx-translate/http-loader	ca80edf5a9	2026-11-27T05:00:24Z
 @ngxs/logger-plugin	e6cdf9b851	2026-11-27T05:00:24Z
@@ -2081,7 +2081,7 @@
 @scalar/use-toasts	e6172dd812	2026-12-04T13:03:16Z
 @scaleleap/pg-format	b642f7bd9c	2026-11-27T08:52:51Z
 @schedule-x/event-modal	42925b22a4	2026-11-27T08:52:51Z
-@schematics/angular	1aeece50ab	2026-11-27T08:52:51Z
+@schematics/angular	82e6bdaa92	2026-12-04T14:49:34Z
 @schummar/icu-type-parser	2efbdc07b4	2026-11-29T01:35:38Z
 @secretlint/config-creator	f71a79016f	2026-11-27T08:52:51Z
 @secretlint/config-loader	f71a79016f	2026-11-27T08:52:51Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	b73d8feb00	2026-12-04T14:06:53Z
+groq	aadea6d29d	2026-12-04T15:02:05Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -5911,7 +5911,7 @@ react-native-portalize	3fc7e1f357	2026-11-28T01:43:37Z
 react-native-promise-rejection-utils	16d68b32f5	2026-11-28T01:43:37Z
 react-native-quick-crypto	e9ec3010c8	2026-11-30T16:59:03Z
 react-native-reanimated	ca93d248f3	2026-12-04T10:47:25Z
-react-native-screens	eba6660d00	2026-12-03T23:35:16Z
+react-native-screens	c258318fa7	2026-12-04T14:53:05Z
 react-native-shake	0469fc1c9d	2026-11-29T01:35:38Z
 react-native-streamdown	b3a51962bf	2026-11-28T01:43:37Z
 react-native-svg	cb597632f2	2026-11-30T17:17:57Z
