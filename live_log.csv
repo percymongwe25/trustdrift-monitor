@@ -7175,3 +7175,33 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T07:32:47Z,2026-12-04T06:32:32Z,60.2,@mdxeditor/editor,4.6.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-04T07:32:49Z,2026-12-01T14:04:29Z,3928.3,@iconify-json/lucide,1.2.163,OK,line,0,0,,cyberalien,False,False,29.9
 2026-12-04T07:32:49Z,2026-12-04T06:27:59Z,64.8,@iconify-json/lucide,1.2.164,OK,line,0,0,,cyberalien,False,False,29.9
+2026-12-04T08:02:40Z,2026-12-03T07:09:47Z,1492.9,@vue/shared,3.5.47,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:40Z,2026-12-04T07:58:11Z,4.5,@vue/shared,3.6.0-rc.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:41Z,2026-12-03T07:10:28Z,1492.2,@vue/compiler-core,3.5.47,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:41Z,2026-12-04T07:55:54Z,6.8,@vue/compiler-core,3.6.0-rc.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:41Z,2026-12-03T07:09:11Z,1493.5,@vue/compiler-dom,3.5.47,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:41Z,2026-12-04T07:56:03Z,6.6,@vue/compiler-dom,3.6.0-rc.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:42Z,2026-12-03T07:10:07Z,1492.6,@vue/compiler-sfc,3.5.47,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:42Z,2026-12-04T07:58:45Z,3.9,@vue/compiler-sfc,3.6.0-rc.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:43Z,2026-12-03T07:09:22Z,1493.3,@vue/compiler-ssr,3.5.47,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:43Z,2026-12-04T07:56:00Z,6.7,@vue/compiler-ssr,3.6.0-rc.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:43Z,2026-12-03T07:10:50Z,1491.9,@vue/reactivity,3.5.47,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:43Z,2026-12-04T07:56:34Z,6.2,@vue/reactivity,3.6.0-rc.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:44Z,2026-12-03T07:11:49Z,1490.9,vue,3.5.47,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:44Z,2026-12-04T07:59:54Z,2.8,vue,3.6.0-rc.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:45Z,2026-12-03T07:13:31Z,1489.2,@vue/runtime-dom,3.5.47,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:45Z,2026-12-04T07:57:53Z,4.9,@vue/runtime-dom,3.6.0-rc.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:45Z,2026-12-03T07:10:54Z,1491.9,@vue/runtime-core,3.5.47,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:45Z,2026-12-04T07:57:11Z,5.6,@vue/runtime-core,3.6.0-rc.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:46Z,2026-12-03T07:11:04Z,1491.7,@vue/server-renderer,3.5.47,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:46Z,2026-12-04T07:57:35Z,5.2,@vue/server-renderer,3.6.0-rc.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:46Z,2026-12-04T08:00:43Z,2.0,vite-plugin-vue-devtools,9.0.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:48Z,2026-12-04T04:40:52Z,201.9,hyperframes,0.10.12,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:48Z,2026-12-04T06:16:25Z,106.4,hyperframes,0.10.13,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:48Z,2026-12-04T07:29:18Z,33.5,hyperframes,0.10.14,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:50Z,2026-12-03T20:42:17Z,680.5,@shopify/cli,5.2.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:02:50Z,2026-12-04T06:21:50Z,101.0,@shopify/cli,0.0.0-nightly-20261204061218,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:03:03Z,2026-12-02T07:43:51Z,2899.2,appium-uiautomator2-server,11.6.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:03:03Z,2026-12-04T07:47:53Z,15.2,appium-uiautomator2-server,11.6.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:03:03Z,2026-12-04T05:34:37Z,148.4,@openai/codex-responses-api-proxy,0.176.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:03:03Z,2026-12-04T07:04:05Z,59.0,@openai/codex-responses-api-proxy,0.176.0-alpha.3,OK,overall,0,0,,GitHub Actions,True,True,30.1
