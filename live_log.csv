@@ -7678,3 +7678,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T15:03:03Z,2026-12-04T14:45:41Z,17.4,groq,7.0.0-next-major.20261204144105,OK,line,0,0,,sanity-svc.npm,False,True,30.1
 2026-12-04T15:03:03Z,2026-12-04T15:02:05Z,1.0,groq,6.28.0-next.64,OK,line,0,0,,sanity-svc.npm,False,True,30.1
 2026-12-04T15:03:04Z,2026-12-04T14:49:04Z,14.0,@angular/ssr,21.2.32,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-04T15:32:38Z,2026-12-04T14:49:38Z,43.0,@devcontainers/cli,0.92.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:38Z,2026-12-03T22:15:01Z,1037.6,@analogjs/vitest-angular,3.1.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:38Z,2026-12-04T15:23:35Z,9.1,@analogjs/vitest-angular,3.1.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:39Z,2026-12-04T00:49:16Z,883.4,babel-plugin-relay,0.0.0-main-0d365fde,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:39Z,2026-12-04T14:54:17Z,38.4,babel-plugin-relay,0.0.0-main-29abf2fc,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:40Z,2026-12-04T14:31:15Z,61.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204142540-0a4c4d3eef8f5882eb489b0c5b7729d2da87ccce,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:40Z,2026-12-04T14:37:35Z,55.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204143300-26e0201c0a741c15fc06a4b96f881d675985f031,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:40Z,2026-12-04T14:45:50Z,46.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204143907-3020963469c3ff318bd3b2e035d570949327bde9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:40Z,2026-12-04T14:46:32Z,46.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204144141-7474deecf320d612086aca4fdf56e889de4400ea,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:40Z,2026-12-04T15:12:07Z,20.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204150527-1c37a783e9c76304360cc26b11b5d9ede601405a,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:40Z,2026-12-04T15:18:01Z,14.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204151120-18435f6b2e26f4f6dd23eed1a744b35e31d2e092,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:40Z,2026-12-04T15:21:34Z,11.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204151748-347b8e142507c7ece7b0bad4d0ec7aac60afc5d0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:40Z,2026-12-04T15:28:32Z,4.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204152326-68b20256ef3a5da32faee6e51faac72d67271839,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:42Z,2026-12-03T08:12:57Z,1879.8,@web/test-runner-mocha,1.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:42Z,2026-12-04T15:02:25Z,30.3,@web/test-runner-mocha,1.1.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:43Z,2026-12-04T13:30:55Z,121.8,@prisma/orm-family-sql,8.0.1-dev.55,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T15:32:43Z,2026-12-04T14:38:59Z,53.7,@prisma/orm-family-sql,8.0.1-dev.56,OK,line,0,0,,GitHub Actions,True,True,29.9
