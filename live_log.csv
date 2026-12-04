@@ -6866,3 +6866,43 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T00:33:19Z,2026-12-03T23:51:00Z,42.3,@clerk/react,6.20.2-canary.v20261203234055,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-04T00:33:20Z,2026-12-03T06:04:35Z,1108.8,@vercel/gatsby-plugin-vercel-builder,2.2.93,OK,line,0,0,,GitHub Actions,True,False,30.2
 2026-12-04T00:33:20Z,2026-12-03T23:01:48Z,91.5,@vercel/gatsby-plugin-vercel-builder,2.2.94-snapshot-e19b51547eec,OK,line,0,0,,GitHub Actions,True,False,30.2
+2026-12-04T01:02:50Z,2026-12-04T00:45:14Z,17.6,get-tsconfig,4.14.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:02:50Z,2026-12-03T22:40:05Z,142.8,groq,6.28.0-next.50,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-04T01:02:50Z,2026-12-04T00:37:25Z,25.4,groq,7.0.0-next-major.20261204003538,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-04T01:02:51Z,2026-12-03T22:52:54Z,129.9,@nx/webpack,24.1.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:02:51Z,2026-12-04T00:16:09Z,46.7,@nx/webpack,24.2.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:02:52Z,2026-12-03T20:55:16Z,247.6,cz-conventional-changelog,4.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:02:52Z,2026-12-03T23:09:56Z,112.9,cz-conventional-changelog,5.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:02:53Z,2026-12-03T15:07:31Z,595.4,@pulumi/docker-build,0.1.0-alpha.1796308914,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:02:53Z,2026-12-04T00:08:16Z,54.6,@pulumi/docker-build,0.1.0-alpha.1796341602,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:02:53Z,2026-12-03T22:54:57Z,127.9,@nx/angular,24.1.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:02:53Z,2026-12-04T00:16:40Z,46.2,@nx/angular,24.2.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:02:56Z,2026-12-03T23:15:02Z,107.9,@mintlify/cli,4.1.129,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-04T01:02:56Z,2026-12-04T00:42:08Z,20.8,@mintlify/cli,4.1.130,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-04T01:03:01Z,2026-12-02T01:50:13Z,2832.8,babel-plugin-relay,0.0.0-main-36e20dbf,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:01Z,2026-12-04T00:49:16Z,13.8,babel-plugin-relay,0.0.0-main-0d365fde,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:02Z,2026-12-03T23:14:05Z,109.0,mint,4.3.129,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-04T01:03:02Z,2026-12-04T00:24:08Z,38.9,mint,4.3.130,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-04T01:03:02Z,2026-12-03T00:22:53Z,1480.2,react-native-audio-api,1.1.0-nightly-ccf1eb3-20261203,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:02Z,2026-12-04T00:21:49Z,41.2,react-native-audio-api,1.1.0-nightly-ccf1eb3-20261204,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:03Z,2026-12-04T00:02:14Z,60.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261203235650-48004cc36c3bba2c61907571d52cd10e70ee348a,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:03Z,2026-12-04T00:11:37Z,51.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204000807-81d682c6e98747a10aef2a3d4b7be685feaaadbe,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:03Z,2026-12-04T00:15:13Z,47.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204001135-5da07d1c3ee43ff36aa6db06044f6e7a6073c6c1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:03Z,2026-12-04T00:49:53Z,13.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204004644-2eeb59784acf70b9bf3b1158304c8b886ca2cd58,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:03Z,2026-12-04T00:57:30Z,5.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204005221-09ea848d7c531bf4da386953b79250897e224e81,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:03Z,2026-12-04T00:57:35Z,5.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204005300-08fdcd29e9db38af3925ca11ec4c409eb241aae0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:04Z,2026-12-03T18:44:18Z,378.8,@strapi/logger,0.0.0-experimental.af5c2414d51f356f5af3b58757c9315b335ab65e,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-04T01:03:04Z,2026-12-04T00:44:08Z,18.9,@strapi/logger,0.0.0-next.af5c2414d51f356f5af3b58757c9315b335ab65e,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-04T01:03:05Z,2026-12-03T18:44:17Z,378.8,@strapi/typescript-utils,0.0.0-experimental.af5c2414d51f356f5af3b58757c9315b335ab65e,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-04T01:03:05Z,2026-12-04T00:44:10Z,18.9,@strapi/typescript-utils,0.0.0-next.af5c2414d51f356f5af3b58757c9315b335ab65e,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-04T01:03:05Z,2026-12-03T01:27:48Z,1415.3,@libp2p/crypto,5.2.1-fad447b2d,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:05Z,2026-12-04T00:52:02Z,11.1,@libp2p/crypto,5.2.1-98369dce6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:07Z,2026-12-03T10:36:09Z,867.0,@angular/fire,22.0.1-canary.20261203102702.sha-9a3122c,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-04T01:03:07Z,2026-12-04T00:27:45Z,35.4,@angular/fire,22.0.1-canary.20261203184555.sha-1256182,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-04T01:03:09Z,2026-12-03T22:38:32Z,144.6,@expressots/cli,4.4.0,OK,line,0,0,,rsaz,False,False,30.1
+2026-12-04T01:03:09Z,2026-12-04T00:40:09Z,23.0,@expressots/cli,4.4.1,OK,line,0,0,,rsaz,False,False,30.1
+2026-12-04T01:03:10Z,2026-12-03T21:43:52Z,199.3,@prisma/orm-family-sql,8.0.1-dev.50,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:10Z,2026-12-04T00:08:56Z,54.2,@prisma/orm-family-sql,8.0.1-dev.51,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:10Z,2026-12-04T00:29:17Z,33.9,@prisma/orm-family-sql,8.0.1-dev.52,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T01:03:10Z,2026-12-04T00:06:17Z,56.9,@materializeinc/sql-pretty,26.54.0-dev.0.25767,OK,line,0,0,,def-,False,False,30.1
+2026-12-04T01:03:10Z,2026-12-04T00:45:29Z,17.7,@materializeinc/sql-pretty,26.54.0-dev.0.25768,OK,line,0,0,,def-,False,False,30.1
