@@ -7221,3 +7221,44 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T08:32:44Z,2026-12-04T06:29:30Z,123.2,@iconify-json/material-symbols,1.2.102,OK,line,0,0,,cyberalien,False,False,29.9
 2026-12-04T08:32:44Z,2026-12-03T23:33:21Z,539.4,@payloadcms/plugin-seo,4.0.0-internal.a3f6c98,OK,line,0,0,,elliotpayload,False,False,29.9
 2026-12-04T08:32:44Z,2026-12-04T07:23:45Z,69.0,@payloadcms/plugin-seo,4.0.0-canary.20261204,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T08:46:55Z,2026-12-02T08:19:19Z,2907.6,typescript,7.1.0-dev.20261202.1,OK,line,0,0,,microsoft1es,False,False,14.3
+2026-12-04T08:46:55Z,2026-12-04T08:28:11Z,18.7,typescript,7.2.0-dev.20261204.2,OK,line,0,0,,microsoft1es,False,False,14.3
+2026-12-04T08:46:57Z,2026-12-02T08:13:46Z,2913.2,@typescript/typescript-linux-x64,7.1.0-dev.20261202.1,OK,line,0,0,,microsoft1es,False,False,14.3
+2026-12-04T08:46:57Z,2026-12-04T08:21:26Z,25.5,@typescript/typescript-linux-x64,7.2.0-dev.20261204.2,OK,line,0,0,,microsoft1es,False,False,14.3
+2026-12-04T08:46:57Z,2026-12-01T14:08:26Z,3998.5,@iconify-json/vscode-icons,1.2.103,OK,line,0,0,,cyberalien,False,False,14.3
+2026-12-04T08:46:57Z,2026-12-04T06:35:48Z,131.2,@iconify-json/vscode-icons,1.2.104,OK,line,0,0,,cyberalien,False,False,14.3
+2026-12-04T08:46:57Z,2026-12-03T07:11:44Z,1535.2,@vue/compat,3.5.47,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:46:57Z,2026-12-04T07:57:47Z,49.2,@vue/compat,3.6.0-rc.18,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:46:58Z,2026-12-02T09:06:10Z,2860.8,@limrun/api,0.82.0,OK,overall,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:46:58Z,2026-12-04T07:29:57Z,77.0,@limrun/api,0.83.0,OK,overall,0,1,maint_added,GitHub Actions,True,True,14.3
+2026-12-04T08:46:59Z,2026-12-04T06:32:17Z,134.7,@sentry/mcp-server,4.0.0,OK,overall,0,0,,sentry-bot,False,False,14.3
+2026-12-04T08:46:59Z,2026-12-04T08:09:41Z,37.3,@sentry/mcp-server,4.0.1,OK,overall,0,0,,sentry-bot,False,False,14.3
+2026-12-04T08:47:01Z,2026-12-03T23:35:42Z,551.3,@payloadcms/plugin-redirects,4.0.0-internal.a3f6c98,OK,line,0,0,,elliotpayload,False,False,14.3
+2026-12-04T08:47:01Z,2026-12-04T07:24:38Z,82.4,@payloadcms/plugin-redirects,4.0.0-canary.20261204,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:01Z,2026-12-04T00:40:09Z,486.9,@expressots/cli,4.4.1,OK,line,0,0,,rsaz,False,False,14.3
+2026-12-04T08:47:01Z,2026-12-04T07:15:39Z,91.4,@expressots/cli,4.5.0,OK,line,0,0,,rsaz,False,False,14.3
+2026-12-04T08:47:03Z,2026-12-02T22:24:13Z,2062.8,windmill-client,1.896.0,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:03Z,2026-12-04T08:42:01Z,5.0,windmill-client,1.897.0,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:03Z,2026-12-03T23:47:23Z,539.7,@clerk/react-router,3.7.15,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:03Z,2026-12-04T07:10:40Z,96.4,@clerk/react-router,2.4.21,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:04Z,2026-12-03T23:34:16Z,552.8,@payloadcms/plugin-search,4.0.0-internal.a3f6c98,OK,line,0,0,,elliotpayload,False,False,14.3
+2026-12-04T08:47:04Z,2026-12-04T07:21:51Z,85.2,@payloadcms/plugin-search,4.0.0-canary.20261204,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:05Z,2026-12-04T05:39:20Z,187.7,@materializeinc/sql-pretty,26.54.0-dev.0.25771,OK,line,0,0,,def-,False,False,14.3
+2026-12-04T08:47:05Z,2026-12-04T07:16:13Z,90.9,@materializeinc/sql-pretty,26.54.0-dev.0.25772,OK,line,0,0,,def-,False,False,14.3
+2026-12-04T08:47:06Z,2026-12-02T03:11:30Z,3215.6,@github/copilot-language-server-darwin-arm64,1.576.0,OK,line,0,0,,GitHub Actions,True,False,14.3
+2026-12-04T08:47:06Z,2026-12-04T07:46:54Z,60.2,@github/copilot-language-server-darwin-arm64,1.577.0,OK,line,0,0,,GitHub Actions,True,False,14.3
+2026-12-04T08:47:06Z,2026-12-04T07:58:33Z,48.5,@vue/devtools-api,9.0.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:06Z,2026-12-03T16:52:16Z,954.8,electron,43.9.0,OK,line,0,0,,electron-nightly,False,False,14.3
+2026-12-04T08:47:06Z,2026-12-04T06:41:00Z,126.1,electron,43.9.1,OK,line,0,0,,electron-nightly,False,False,14.3
+2026-12-04T08:47:07Z,2026-12-04T06:55:20Z,111.8,prosemirror-markdown,1.14.1,OK,line,0,0,,marijn,False,False,14.3
+2026-12-04T08:47:07Z,2026-12-04T06:28:49Z,138.3,@module-federation/webpack-bundler-runtime,2.9.6,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:08Z,2026-12-04T06:28:14Z,138.9,viem,0.0.0-pr-5730-29e2939,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:08Z,2026-12-04T06:37:16Z,129.9,viem,0.0.0-b02201b4cffa04273e829b13ecc1793d376b59cb,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:08Z,2026-12-04T06:53:12Z,113.9,viem,0.0.0-pr-5732-2850523,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:08Z,2026-12-04T07:11:19Z,95.8,viem,0.0.0-3c0353e1f0668b4f323fe6436915ef4fa1521a80,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:08Z,2026-12-04T07:36:31Z,70.6,viem,0.0.0-c93fc31f7d7c616080a3710e74507ba4d7b48c46,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:08Z,2026-12-04T07:45:47Z,61.3,viem,0.0.0-pr-5165-6e8c463,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:08Z,2026-12-04T08:09:41Z,37.5,viem,0.0.0-pr-5165-1f33727,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:10Z,2026-12-04T06:57:57Z,109.2,@valibot/to-json-schema,1.8.1,OK,line,0,0,,GitHub Actions,True,True,14.3
+2026-12-04T08:47:10Z,2026-12-02T08:14:41Z,2912.5,@typescript/typescript-linux-arm64,7.1.0-dev.20261202.1,OK,line,0,0,,microsoft1es,False,False,14.3
+2026-12-04T08:47:10Z,2026-12-04T08:20:50Z,26.3,@typescript/typescript-linux-arm64,7.2.0-dev.20261204.2,OK,line,0,0,,microsoft1es,False,False,14.3

@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	9ea08e8552	2026-12-03T23:51:00Z
-@clerk/react-router	e6aec1a4ff	2026-12-03T23:47:23Z
+@clerk/react-router	6452c19c3f	2026-12-04T07:10:40Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -964,7 +964,7 @@
 @expo/template-file	80beaadb9f	2026-11-27T05:00:24Z
 @expo/turtle-spawn	4d9a8b4757	2026-12-02T14:55:28Z
 @expo/xcpretty	6e06eec5ac	2026-11-27T05:00:24Z
-@expressots/cli	726b374070	2026-12-04T00:40:09Z
+@expressots/cli	8fd1f977b8	2026-12-04T07:15:39Z
 @factorialco/specbandit	c5f119dcf9	2026-11-27T05:00:24Z
 @fal-ai/client	43e96273a9	2026-11-29T01:35:38Z
 @fallow-cli/linux-x64-gnu	381dedc8aa	2026-12-03T07:16:22Z
@@ -1048,7 +1048,7 @@
 @gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
-@github/copilot-language-server-darwin-arm64	9e62aebd37	2026-12-02T03:11:30Z
+@github/copilot-language-server-darwin-arm64	e6117d9e3f	2026-12-04T07:46:54Z
 @github/copilot-language-server-win32-x64	6a95053fa0	2026-11-27T05:00:24Z
 @github/markdown-toolbar-element	e1763e8a44	2026-11-27T05:00:24Z
 @glimmer/runtime	c7ca526cb9	2026-11-27T05:00:24Z
@@ -1172,7 +1172,7 @@
 @iconify-json/solar	f0abaf51a2	2026-11-30T07:20:45Z
 @iconify-json/svg-spinners	636e6c023c	2026-11-29T01:35:38Z
 @iconify-json/tabler	878774de93	2026-12-01T14:07:15Z
-@iconify-json/vscode-icons	24a8f90b2c	2026-12-01T14:08:26Z
+@iconify-json/vscode-icons	487421ef93	2026-12-04T06:35:48Z
 @iconify/json	98664e874b	2026-12-04T06:49:03Z
 @iconify/vue	a4d61a6e89	2026-11-27T05:00:24Z
 @img/colour	4339f966b9	2026-11-29T01:35:38Z
@@ -1305,7 +1305,7 @@
 @liff/util	ec427fcdbe	2026-11-29T01:35:38Z
 @liff/verify-id-token	ec427fcdbe	2026-11-27T05:00:24Z
 @likashefqet/react-native-image-zoom	27787c6c11	2026-11-27T05:00:24Z
-@limrun/api	566c3c3a95	2026-12-02T09:06:10Z
+@limrun/api	3ce4280fc7	2026-12-04T07:29:57Z
 @lingui/babel-plugin-extract-messages	59e39162f9	2026-11-29T01:35:38Z
 @lingui/babel-plugin-lingui-macro	59e39162f9	2026-11-27T05:00:24Z
 @lingui/cli	59e39162f9	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	f65553d532	2026-12-04T05:39:20Z
+@materializeinc/sql-pretty	0f60a35e73	2026-12-04T07:16:13Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -1483,7 +1483,7 @@
 @modelcontextprotocol/server-sequential-thinking	4492737c0e	2026-11-27T05:00:24Z
 @module-federation/cli	f98d3ebb87	2026-12-04T06:28:57Z
 @module-federation/manifest	f98d3ebb87	2026-12-04T06:29:46Z
-@module-federation/webpack-bundler-runtime	82f3541552	2026-12-04T06:28:49Z
+@module-federation/webpack-bundler-runtime	38133673a4	2026-12-04T06:28:49Z
 @modyfi/vite-plugin-yaml	62c215752a	2026-11-27T05:00:24Z
 @mollie/api-client	c80b675fad	2026-11-27T09:49:41Z
 @monaco-editor/react	8a95eb5b13	2026-11-29T01:35:38Z
@@ -1713,8 +1713,8 @@
 @panva/hkdf	3da1a629af	2026-11-27T05:00:24Z
 @parcel/transformer-babel	2723663dba	2026-11-29T18:41:26Z
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
-@payloadcms/plugin-redirects	600ac894f5	2026-12-03T23:35:42Z
-@payloadcms/plugin-search	600ac894f5	2026-12-03T23:34:16Z
+@payloadcms/plugin-redirects	8ea7caece8	2026-12-04T07:24:38Z
+@payloadcms/plugin-search	8ea7caece8	2026-12-04T07:21:51Z
 @payloadcms/plugin-seo	8ea7caece8	2026-12-04T07:23:45Z
 @peculiar/json-schema	ada7a57f4e	2026-11-27T05:00:24Z
 @percy/cli	bd61d75cbc	2026-12-03T11:10:53Z
@@ -2108,7 +2108,7 @@
 @sentry/cli-win32-i686	c1ae211de9	2026-11-27T08:52:51Z
 @sentry/cli-win32-x64	c1ae211de9	2026-11-27T08:52:51Z
 @sentry/esbuild-plugin	8be3747a21	2026-12-02T14:00:57Z
-@sentry/mcp-server	401687bb3a	2026-11-27T08:52:51Z
+@sentry/mcp-server	292975deb0	2026-12-04T08:09:41Z
 @sentry/react-native	f44b4b2800	2026-12-03T14:07:46Z
 @sentry/react-router	1de46b794b	2026-12-02T14:00:20Z
 @sentry/rollup-plugin	8be3747a21	2026-12-02T13:59:38Z
@@ -2867,13 +2867,13 @@
 @typescript/typescript-freebsd-arm64	87107bb4fc	2026-11-27T08:52:51Z
 @typescript/typescript-freebsd-x64	87107bb4fc	2026-11-27T08:52:51Z
 @typescript/typescript-linux-arm	004366ddc1	2026-12-02T08:19:43Z
-@typescript/typescript-linux-arm64	004366ddc1	2026-12-02T08:14:41Z
+@typescript/typescript-linux-arm64	4ff5b0fea1	2026-12-04T08:20:50Z
 @typescript/typescript-linux-loong64	87107bb4fc	2026-11-29T01:35:38Z
 @typescript/typescript-linux-mips64el	87107bb4fc	2026-11-27T08:52:51Z
 @typescript/typescript-linux-ppc64	87107bb4fc	2026-11-27T08:52:51Z
 @typescript/typescript-linux-riscv64	87107bb4fc	2026-11-27T08:52:51Z
 @typescript/typescript-linux-s390x	87107bb4fc	2026-11-29T01:35:38Z
-@typescript/typescript-linux-x64	004366ddc1	2026-12-02T08:13:46Z
+@typescript/typescript-linux-x64	4ff5b0fea1	2026-12-04T08:21:26Z
 @typescript/typescript-netbsd-arm64	87107bb4fc	2026-11-27T08:52:51Z
 @typescript/typescript-netbsd-x64	87107bb4fc	2026-11-27T08:52:51Z
 @typescript/typescript-openbsd-arm64	87107bb4fc	2026-11-27T08:52:51Z
@@ -2971,7 +2971,7 @@
 @vaadin/date-picker	5bb2184ec7	2026-12-03T09:04:24Z
 @vaadin/date-time-picker	9d739e968f	2026-11-27T14:48:25Z
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
-@valibot/to-json-schema	09004b2917	2026-11-27T08:52:51Z
+@valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	96746b28b2	2026-12-03T00:55:39Z
 @vercel/cli-support	4f50112c72	2026-12-03T23:09:57Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
@@ -3044,7 +3044,7 @@
 @vue/cli-plugin-vuex	4534a9eb99	2026-11-29T01:35:38Z
 @vue/cli-service	4534a9eb99	2026-11-27T08:52:51Z
 @vue/cli-shared-utils	4534a9eb99	2026-11-27T08:52:51Z
-@vue/compat	d2df2c9d47	2026-12-03T07:11:44Z
+@vue/compat	10acbfdd81	2026-12-04T07:57:47Z
 @vue/compiler-core	10acbfdd81	2026-12-04T07:55:54Z
 @vue/compiler-dom	10acbfdd81	2026-12-04T07:56:03Z
 @vue/compiler-sfc	83caba8544	2026-12-04T07:58:45Z
@@ -3054,7 +3054,7 @@
 @vue/component-compiler	e1a34bd377	2026-11-29T01:35:38Z
 @vue/component-compiler-utils	4b3291d985	2026-11-27T08:52:51Z
 @vue/composition-api	b51fed414b	2026-11-27T08:52:51Z
-@vue/devtools-api	12406259b2	2026-11-29T01:35:38Z
+@vue/devtools-api	ea0aef960d	2026-12-04T07:58:33Z
 @vue/devtools-core	04fbd1c0ea	2026-11-27T08:52:51Z
 @vue/devtools-shared	04fbd1c0ea	2026-11-27T08:52:51Z
 @vue/eslint-config-airbnb	9d856d435e	2026-11-27T08:52:51Z
@@ -4013,7 +4013,7 @@ ee-first	62c215752a	2026-11-29T01:35:38Z
 effect	792405a7e7	2026-12-02T04:38:43Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
-electron	ad85862f94	2026-12-03T16:52:16Z
+electron	2f1b356241	2026-12-04T06:41:00Z
 electron-builder-squirrel-windows	feaa5a82d1	2026-12-03T16:12:57Z
 electron-updater-yaml	0fff78a841	2026-11-27T18:37:23Z
 electron-vite	027282e941	2026-11-27T18:37:23Z
@@ -5724,7 +5724,7 @@ properties-file	15d3afc1fc	2026-11-28T01:43:37Z
 properties-reader	246b46aea8	2026-11-28T01:43:37Z
 property-expr	836a706cf4	2026-11-29T01:35:38Z
 prosemirror-keymap	6b9d3c8355	2026-11-28T01:43:37Z
-prosemirror-markdown	c60fefa93a	2026-11-28T01:43:37Z
+prosemirror-markdown	2b80c5ef91	2026-12-04T06:55:20Z
 prosemirror-test-builder	43d227a4ba	2026-11-28T01:43:37Z
 proto-parser	e0c0ba0197	2026-11-28T01:43:37Z
 proto3-json-serializer	a6676d28e2	2026-11-28T01:43:37Z
@@ -6702,7 +6702,7 @@ typedoc-plugin-coverage	67b5029d59	2026-11-28T01:43:37Z
 typedoc-plugin-frontmatter	8f2c3a0da1	2026-11-28T01:43:37Z
 typedoc-plugin-markdown	751b30e1cd	2026-11-28T01:43:37Z
 typesafe-path	7752b9f2a2	2026-11-28T01:43:37Z
-typescript	1a4134eb1d	2026-12-02T08:19:19Z
+typescript	7fd0e51f07	2026-12-04T08:28:11Z
 typescript-auto-import-cache	3e74d16c8d	2026-11-28T01:43:37Z
 typescript-collections	a573a96489	2026-11-28T01:43:37Z
 typescript-compare	5c98550de0	2026-11-29T01:35:38Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	dc6847637f	2026-12-04T06:28:14Z
+viem	0d3d4db13f	2026-12-04T08:09:41Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -7018,7 +7018,7 @@ which	5fe2261681	2026-11-28T01:43:37Z
 which-command	32e66ce198	2026-11-28T01:43:37Z
 which-typed-array	b51410bae2	2026-11-28T01:43:37Z
 wif	db20a940e3	2026-11-28T01:43:37Z
-windmill-client	37a0f12bcc	2026-12-02T22:24:13Z
+windmill-client	826bcd9394	2026-12-04T08:42:01Z
 wink-tokenizer	f862809e8c	2026-11-29T01:35:38Z
 winston	a0163a256d	2026-11-28T01:43:37Z
 winston-daily-rotate-file	ad8eb9bfa2	2026-11-28T01:43:37Z
