@@ -247,7 +247,7 @@
 @aws-amplify/auth	31694287ea	2026-12-01T12:59:48Z
 @aws-amplify/backend-auth	3f26ffdf08	2026-11-27T05:00:24Z
 @aws-amplify/cache	ff6e58e891	2026-11-27T05:00:24Z
-@aws-amplify/cli	c92ebb279a	2026-12-04T10:12:24Z
+@aws-amplify/cli	8f060e741b	2026-12-04T11:51:06Z
 @aws-amplify/cli-core	c09e465615	2026-11-27T05:00:24Z
 @aws-amplify/client-config	eeac9e2d08	2026-11-27T05:00:24Z
 @aws-amplify/schema-generator	4c8c7fa873	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	414d0e003f	2026-12-04T10:31:49Z
+@graphql-mesh/string-interpolation	5b108d9015	2026-12-04T11:28:50Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	990c887f93	2026-12-04T10:07:01Z
+@openai/codex-responses-api-proxy	4609f5a4e0	2026-12-04T11:48:31Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	f36f369797	2026-12-03T11:13:26Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	92d18f7dc9	2026-12-04T01:06:04Z
+@prisma/orm-family-sql	feca3c2a04	2026-12-04T12:01:32Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -1945,7 +1945,7 @@
 @redocly/mock-server	76ddd23b54	2026-12-03T12:04:10Z
 @redocly/openapi-core	114b9d82ec	2026-12-04T10:52:03Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
-@redocly/respect-core	ee6d7145ec	2026-12-02T15:55:21Z
+@redocly/respect-core	114b9d82ec	2026-12-04T10:52:47Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
 @reductoai/portable-fonts	2d5d5e8113	2026-11-27T08:52:51Z
 @refinedev/nextjs-router	88a3ef782f	2026-11-27T08:52:51Z
@@ -1976,7 +1976,7 @@
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
 @renovatebot/base-image	db319d5c05	2026-12-01T19:38:32Z
-@renovatebot/osv-offline-db	e8d8c375b5	2026-12-04T10:35:57Z
+@renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	ee58625eaf	2026-11-27T08:52:51Z
 @reown/appkit-common	ee58625eaf	2026-11-27T08:52:51Z
 @reown/appkit-controllers	ee58625eaf	2026-11-27T08:52:51Z
@@ -2017,7 +2017,7 @@
 @rspack/cli	09fdc5714b	2026-12-03T07:28:40Z
 @rspack/dev-server	03814dcc27	2026-11-28T08:09:34Z
 @rspack/plugin-react-refresh	90fb1c1b26	2026-12-04T02:13:20Z
-@rstest/core	371c42a93d	2026-11-27T11:54:06Z
+@rstest/core	76e3e3ff49	2026-12-04T11:32:03Z
 @rushstack/eslint-patch	0618f618e1	2026-11-27T08:52:51Z
 @rushstack/eslint-plugin	eb896e2844	2026-11-27T08:52:51Z
 @rushstack/heft-config-file	4e9b703343	2026-11-29T01:35:38Z
@@ -4007,7 +4007,7 @@ echarts-for-react	0bf11783e5	2026-11-29T01:35:38Z
 edge-parser	2a109bb745	2026-11-27T18:37:23Z
 edge.js	c3a568af0c	2026-11-27T18:37:23Z
 edgejs-parser	20269c9eaa	2026-11-27T18:37:23Z
-edit-json-file	2a6bcb38bf	2026-11-27T18:37:23Z
+edit-json-file	a2cc83fc84	2026-12-04T11:16:39Z
 editorconfig	565c546bfb	2026-12-02T22:41:06Z
 ee-first	62c215752a	2026-11-29T01:35:38Z
 effect	792405a7e7	2026-12-02T04:38:43Z
@@ -4585,7 +4585,7 @@ hono-pino	25d8b3d7b5	2026-11-27T18:37:23Z
 hookdeck-cli	bddd818cea	2026-11-27T18:37:23Z
 hookified	234ed9807b	2026-11-27T18:37:23Z
 hoopy	82a107aca2	2026-11-27T18:37:23Z
-hostinger-api-mcp	59eaadb1e3	2026-12-03T10:08:33Z
+hostinger-api-mcp	4199ccd7cf	2026-12-04T11:50:20Z
 hot-formula-parser	1e2a2dc6ff	2026-11-27T18:37:23Z
 hsl-to-hex	b642f7bd9c	2026-11-27T18:37:23Z
 hsts	ada7a57f4e	2026-11-27T18:37:23Z
