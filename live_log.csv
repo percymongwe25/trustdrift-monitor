@@ -7301,3 +7301,62 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T09:32:39Z,2026-12-04T09:32:11Z,0.5,apify-client,3.0.1-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T09:32:41Z,2026-12-04T09:28:10Z,4.5,@netlify/server-dev,0.1.11,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T09:32:41Z,2026-12-04T09:31:58Z,0.7,@unocss/webpack,66.13.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:03:01Z,2026-12-04T08:09:41Z,113.3,viem,0.0.0-pr-5165-1f33727,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:01Z,2026-12-04T09:09:36Z,53.4,viem,0.0.0-419c43c4b6a892894698ec8bdd8d642422515f20,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:01Z,2026-12-04T09:20:30Z,42.5,viem,2.58.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:01Z,2026-12-04T09:21:43Z,41.3,viem,0.0.0-pr-5165-239d3f8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:01Z,2026-12-04T09:40:59Z,22.0,viem,0.0.0-pr-5733-db0d6bc,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:03Z,2026-12-03T19:49:42Z,853.4,supabase,4.0.0-next.86,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:03Z,2026-12-04T09:25:33Z,37.5,supabase,3.6.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:03Z,2026-12-04T09:27:40Z,35.4,supabase,4.0.0-next.87,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:08Z,2026-12-03T18:33:41Z,929.4,@trpc/server,11.36.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:08Z,2026-12-04T09:29:14Z,33.9,@trpc/server,11.36.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:09Z,2026-12-03T19:40:41Z,862.5,@supabase/cli-linux-x64,4.0.0-next.86,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:09Z,2026-12-04T09:18:21Z,44.8,@supabase/cli-linux-x64,3.6.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:09Z,2026-12-04T09:24:08Z,39.0,@supabase/cli-linux-x64,4.0.0-next.87,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:09Z,2026-12-04T10:00:59Z,2.2,@supabase/cli-linux-x64,4.0.0-next.88,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:09Z,2026-12-04T10:02:25Z,0.7,@supabase/cli-linux-x64,3.6.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:10Z,2026-12-03T18:32:46Z,930.4,@trpc/client,11.36.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:10Z,2026-12-04T09:26:54Z,36.3,@trpc/client,11.36.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:11Z,2026-12-04T09:00:15Z,62.9,groq,7.0.0-next-major.20261204085708,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-04T10:03:11Z,2026-12-04T09:05:45Z,57.4,groq,7.0.0-next-major.20261204090103,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-04T10:03:11Z,2026-12-04T09:29:44Z,33.5,groq,7.0.0-next-major.20261204092709,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-04T10:03:11Z,2026-12-04T09:34:52Z,28.3,groq,6.28.0-next.53,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-04T10:03:11Z,2026-12-04T10:00:07Z,3.1,groq,7.0.0-next-major.20261204095727,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-04T10:03:12Z,2026-12-03T19:40:39Z,862.5,@supabase/cli-linux-x64-musl,4.0.0-next.86,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:12Z,2026-12-04T09:20:56Z,42.3,@supabase/cli-linux-x64-musl,3.6.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:12Z,2026-12-04T09:23:37Z,39.6,@supabase/cli-linux-x64-musl,4.0.0-next.87,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:12Z,2026-12-04T10:01:28Z,1.7,@supabase/cli-linux-x64-musl,4.0.0-next.88,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:12Z,2026-12-04T10:01:35Z,1.6,@supabase/cli-linux-x64-musl,3.6.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:12Z,2026-12-04T03:35:15Z,388.0,@docusaurus/logger,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:12Z,2026-12-04T09:44:54Z,18.3,@docusaurus/logger,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:13Z,2026-12-04T03:37:31Z,385.7,@docusaurus/plugin-content-docs,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:13Z,2026-12-04T09:47:20Z,15.9,@docusaurus/plugin-content-docs,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:16Z,2026-12-04T03:35:59Z,387.3,@docusaurus/plugin-content-pages,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:16Z,2026-12-04T09:46:52Z,16.4,@docusaurus/plugin-content-pages,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:17Z,2026-12-04T03:37:05Z,386.2,@docusaurus/plugin-content-blog,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:17Z,2026-12-04T09:48:45Z,14.5,@docusaurus/plugin-content-blog,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:18Z,2026-12-04T03:39:41Z,383.6,@docusaurus/plugin-sitemap,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:18Z,2026-12-04T09:47:25Z,15.9,@docusaurus/plugin-sitemap,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:19Z,2026-12-04T03:37:53Z,385.4,@docusaurus/plugin-google-gtag,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:19Z,2026-12-04T09:46:17Z,17.0,@docusaurus/plugin-google-gtag,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:19Z,2026-12-04T03:36:26Z,386.9,@docusaurus/plugin-debug,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:19Z,2026-12-04T09:46:33Z,16.8,@docusaurus/plugin-debug,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:20Z,2026-12-04T03:36:48Z,386.5,@docusaurus/bundler,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:20Z,2026-12-04T09:47:01Z,16.3,@docusaurus/bundler,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:21Z,2026-12-04T03:35:48Z,387.6,@docusaurus/babel,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:21Z,2026-12-04T09:45:30Z,17.8,@docusaurus/babel,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:22Z,2026-12-04T03:38:14Z,385.1,@docusaurus/plugin-svgr,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:22Z,2026-12-04T09:46:38Z,16.7,@docusaurus/plugin-svgr,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:22Z,2026-11-28T14:48:23Z,8355.0,@mantine/dates,9.8.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:22Z,2026-12-04T09:17:06Z,46.3,@mantine/dates,9.9.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:23Z,2026-12-04T03:37:13Z,386.2,@docusaurus/plugin-css-cascade-layers,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:23Z,2026-12-04T09:47:57Z,15.4,@docusaurus/plugin-css-cascade-layers,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:23Z,2026-12-02T10:27:35Z,2855.8,@trigger.dev/build,4.9.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:23Z,2026-12-04T09:20:11Z,43.2,@trigger.dev/build,4.9.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:24Z,2026-12-04T07:29:18Z,154.1,hyperframes,0.10.14,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:24Z,2026-12-04T09:28:55Z,34.5,hyperframes,0.10.15,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:25Z,2026-12-02T10:27:36Z,2855.8,@trigger.dev/schema-to-json,4.9.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:25Z,2026-12-04T09:22:12Z,41.2,@trigger.dev/schema-to-json,4.9.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:26Z,2026-12-04T09:30:37Z,32.8,@unocss/config,66.13.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:03:26Z,2026-12-04T09:35:28Z,28.0,@unocss/cli,66.13.1,OK,line,0,0,,GitHub Actions,True,True,30.1
