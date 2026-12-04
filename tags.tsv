@@ -318,7 +318,7 @@
 @aws-sdk/util-format-url	bd152750f3	2026-12-04T19:45:15Z
 @aws-sdk/util-locate-window	e30ccc4b1e	2026-11-27T05:00:24Z
 @aws-sdk/util-user-agent-browser	365a7c9f6b	2026-12-04T19:45:15Z
-@aws-sdk/util-user-agent-node	1d9facdb4c	2026-11-27T05:00:24Z
+@aws-sdk/util-user-agent-node	a5cdd2c558	2026-12-04T19:45:48Z
 @aws/dsql-lint	89dbf72055	2026-11-27T05:00:24Z
 @axe-core/cli	a9805f0713	2026-11-27T05:00:24Z
 @axiomhq/winston	0ff4cd303a	2026-11-27T05:00:24Z
@@ -531,8 +531,8 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	9b4b163607	2026-12-04T20:56:05Z
-@clerk/react-router	fd93eecee3	2026-12-04T20:55:06Z
+@clerk/react	387cc7e2f7	2026-12-04T22:24:30Z
+@clerk/react-router	b8f71e466e	2026-12-04T22:24:32Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	e6ecd14ed6	2026-12-04T20:21:32Z
+@materializeinc/sql-pretty	34f856f834	2026-12-04T22:19:11Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -2597,9 +2597,9 @@
 @tsparticles/shape-image	2d6b40b5d9	2026-11-27T08:52:51Z
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
 @turbo/darwin-64	6379b45c58	2026-12-02T18:44:01Z
-@turbo/darwin-arm64	6379b45c58	2026-12-02T18:52:11Z
-@turbo/linux-64	6379b45c58	2026-12-02T18:45:17Z
-@turbo/linux-arm64	6379b45c58	2026-12-02T18:44:24Z
+@turbo/darwin-arm64	ce58ecf472	2026-12-04T22:13:57Z
+@turbo/linux-64	ce58ecf472	2026-12-04T22:14:37Z
+@turbo/linux-arm64	ce58ecf472	2026-12-04T22:14:16Z
 @turbo/windows-64	6379b45c58	2026-12-02T18:44:32Z
 @turbo/windows-arm64	6379b45c58	2026-12-02T18:44:40Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	0a636a56ce	2026-12-02T18:46:09Z
+eslint-plugin-turbo	e11d6af0f9	2026-12-04T22:14:29Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	d4f16ff3b0	2026-11-29T01:35:38Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z
@@ -6674,7 +6674,7 @@ tunnel-agent	cca4616641	2026-11-28T01:43:37Z
 turbo	0d4bd8aba7	2026-12-02T18:44:33Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
-turbo-ignore	0a636a56ce	2026-12-02T18:44:53Z
+turbo-ignore	e11d6af0f9	2026-12-04T22:15:12Z
 turbo-linux-64	365fe55447	2026-11-28T01:43:37Z
 turbo-linux-arm64	365fe55447	2026-11-29T01:35:38Z
 turbo-windows-64	365fe55447	2026-11-28T01:43:37Z
@@ -7063,7 +7063,7 @@ yaml-diff-patch	0ff4cd303a	2026-11-29T01:35:38Z
 yaml-eslint-parser	9e2d3ebfcc	2026-11-28T09:41:03Z
 yaml-front-matter	69424e01c9	2026-11-28T09:41:03Z
 yaml-js	acb6110978	2026-11-28T09:41:03Z
-yaml-language-server	0b76215c61	2026-11-28T09:41:03Z
+yaml-language-server	455e2bb204	2026-12-04T21:55:22Z
 yaml-lint	7498adc58a	2026-11-28T09:41:03Z
 yaml-loader	18ce6c8279	2026-11-28T09:41:03Z
 yaml-to-momoa	32e66ce198	2026-11-28T09:41:03Z

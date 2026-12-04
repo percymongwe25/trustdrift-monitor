@@ -8178,3 +8178,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T22:02:45Z,2026-12-04T21:53:41Z,9.1,@infisical/cli,0.45.19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T22:02:45Z,2026-12-04T19:33:49Z,148.9,windmill-client,1.898.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T22:02:45Z,2026-12-04T21:56:31Z,6.2,windmill-client,1.899.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:38Z,2026-12-04T19:45:48Z,166.8,@aws-sdk/util-user-agent-node,3.973.77,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T22:32:39Z,2026-12-02T18:45:17Z,3107.4,@turbo/linux-64,2.11.14-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:39Z,2026-12-04T22:14:37Z,18.0,@turbo/linux-64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:39Z,2026-12-04T20:55:06Z,97.5,@clerk/react-router,3.7.16-canary.v20261204204914,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:39Z,2026-12-04T22:24:32Z,8.1,@clerk/react-router,3.7.16-canary.v20261204221831,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:40Z,2026-12-04T20:21:32Z,131.1,@materializeinc/sql-pretty,26.54.0-dev.0.25791,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T22:32:40Z,2026-12-04T21:05:32Z,87.1,@materializeinc/sql-pretty,26.54.0-dev.0.25793,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T22:32:40Z,2026-12-04T21:07:45Z,84.9,@materializeinc/sql-pretty,26.54.0-dev.0.25792,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T22:32:40Z,2026-12-04T21:13:38Z,79.0,@materializeinc/sql-pretty,26.54.0-dev.0.25794,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T22:32:40Z,2026-12-04T21:26:57Z,65.7,@materializeinc/sql-pretty,26.54.0-dev.0.25795,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T22:32:40Z,2026-12-04T21:29:26Z,63.2,@materializeinc/sql-pretty,26.54.0-dev.0.25797,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T22:32:40Z,2026-12-04T21:29:56Z,62.7,@materializeinc/sql-pretty,26.54.0-dev.0.25796,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T22:32:40Z,2026-12-04T21:42:03Z,50.6,@materializeinc/sql-pretty,26.54.0-dev.0.25798,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T22:32:40Z,2026-12-04T22:19:11Z,13.5,@materializeinc/sql-pretty,26.54.0-dev.0.25799,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T22:32:42Z,2026-12-04T21:55:22Z,37.3,yaml-language-server,2.1.1-dc68f67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:44Z,2026-12-02T18:44:24Z,3108.3,@turbo/linux-arm64,2.11.14-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:44Z,2026-12-04T22:14:16Z,18.5,@turbo/linux-arm64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:44Z,2026-12-04T20:56:05Z,96.7,@clerk/react,6.20.2-canary.v20261204204914,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:44Z,2026-12-04T22:24:30Z,8.2,@clerk/react,6.20.2-canary.v20261204221831,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:46Z,2026-12-02T18:46:09Z,3106.6,eslint-plugin-turbo,2.11.14-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:46Z,2026-12-04T22:14:29Z,18.3,eslint-plugin-turbo,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:46Z,2026-12-02T18:52:11Z,3100.6,@turbo/darwin-arm64,2.11.14-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:46Z,2026-12-04T22:13:57Z,18.8,@turbo/darwin-arm64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:47Z,2026-12-02T18:44:53Z,3107.9,turbo-ignore,2.11.14-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T22:32:47Z,2026-12-04T22:15:12Z,17.6,turbo-ignore,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
