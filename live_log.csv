@@ -7037,3 +7037,27 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T04:32:53Z,2026-12-04T04:30:59Z,1.9,@react-native/typescript-config,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-04T04:32:53Z,2026-12-03T11:18:57Z,1033.9,@react-native/eslint-config,0.89.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-04T04:32:53Z,2026-12-04T04:30:55Z,2.0,@react-native/eslint-config,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T05:02:37Z,2026-12-03T04:36:40Z,1466.0,devtools-protocol,0.0.1761130,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:37Z,2026-12-04T04:31:03Z,31.6,devtools-protocol,0.0.1762403,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:37Z,2026-12-03T11:16:19Z,1066.3,@react-native/normalize-colors,0.89.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:37Z,2026-12-04T04:31:27Z,31.2,@react-native/normalize-colors,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:38Z,2026-12-04T04:46:16Z,16.4,flow-parser,0.344.0,OK,overall,0,0,,flowtype,False,False,30.0
+2026-12-04T05:02:38Z,2026-12-04T01:28:10Z,214.5,@mintlify/cli,4.1.132,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T05:02:38Z,2026-12-04T03:20:17Z,102.3,@mintlify/cli,4.1.133,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T05:02:41Z,2026-12-03T04:29:23Z,1473.3,@fluentui/react-image,0.0.0-nightly-20261203-0407.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-04T05:02:41Z,2026-12-04T04:31:47Z,30.9,@fluentui/react-image,0.0.0-nightly-20261204-0408.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-04T05:02:43Z,2026-12-04T01:26:49Z,215.9,mint,4.3.132,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T05:02:43Z,2026-12-04T03:18:27Z,104.3,mint,4.3.133,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T05:02:43Z,2026-11-28T08:55:16Z,8407.5,date-and-time,4.8.0,OK,line,0,0,,knowledgecode,False,False,30.0
+2026-12-04T05:02:43Z,2026-12-04T03:46:56Z,75.8,date-and-time,4.9.0,OK,line,0,0,,knowledgecode,False,False,30.0
+2026-12-04T05:02:44Z,2026-12-04T03:36:13Z,86.5,@docusaurus/plugin-client-redirects,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:45Z,2026-12-04T02:34:49Z,147.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204023128-d0220b6c8600b27682c04a85f27bd8c04ae4d43c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:45Z,2026-12-04T03:11:17Z,111.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204030813-1f4b1b8381280b7b98162909b40f11b7020e113b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:45Z,2026-12-04T03:20:19Z,102.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204031547-fd67af98e2ae29cd422b9df338cd58b484c6cd58,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:45Z,2026-12-04T03:35:02Z,87.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204032921-ea0d676a38f5edd54d541129508780ceb5c6a6f2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:45Z,2026-12-04T03:50:52Z,71.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204034600-c7398c9485be106dfd80ef333fb2d46d4332e01d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:46Z,2026-12-04T04:00:34Z,62.2,@apollo/server-plugin-response-cache,6.0.0-alpha.0,OK,overall,3,1,publisher_new;maint_added,GitHub Actions,True,True,30.0
+2026-12-04T05:02:46Z,2026-12-03T11:19:52Z,1062.9,@react-native/dev-middleware,0.89.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:46Z,2026-12-04T04:31:21Z,31.4,@react-native/dev-middleware,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:47Z,2026-12-03T11:18:01Z,1064.8,@react-native/debugger-frontend,0.89.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T05:02:47Z,2026-12-04T04:33:15Z,29.5,@react-native/debugger-frontend,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0

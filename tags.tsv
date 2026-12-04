@@ -183,7 +183,7 @@
 @apollo/protobufjs	a32b878191	2026-11-27T05:00:24Z
 @apollo/server	75a74b5eed	2026-12-04T04:00:34Z
 @apollo/server-gateway-interface	6bf118c45a	2026-11-27T05:00:24Z
-@apollo/server-plugin-response-cache	960e3731ca	2026-11-27T05:00:24Z
+@apollo/server-plugin-response-cache	423ce02ac8	2026-12-04T04:00:34Z
 @apollo/usage-reporting-protobuf	a2f819750e	2026-11-27T05:00:24Z
 @apollo/utils.fetcher	2cf98bf3cc	2026-11-27T05:00:24Z
 @apollo/utils.keyvaluecache	1e2a2dc6ff	2026-11-29T01:35:38Z
@@ -826,7 +826,7 @@
 @docusaurus/babel	61e531dcf5	2026-12-04T03:35:48Z
 @docusaurus/bundler	61e531dcf5	2026-12-04T03:36:48Z
 @docusaurus/logger	5d0425bf43	2026-12-04T03:35:15Z
-@docusaurus/plugin-client-redirects	11b85fe402	2026-11-29T01:35:38Z
+@docusaurus/plugin-client-redirects	5d0425bf43	2026-12-04T03:36:13Z
 @docusaurus/plugin-content-blog	5d0425bf43	2026-12-04T03:37:05Z
 @docusaurus/plugin-content-docs	5d0425bf43	2026-12-04T03:37:31Z
 @docusaurus/plugin-content-pages	5d0425bf43	2026-12-04T03:35:59Z
@@ -1013,7 +1013,7 @@
 @fluent-org/logger	8c9ed1dfeb	2026-11-27T05:00:24Z
 @fluentui/date-time-utilities	b3a2b6dcce	2026-11-27T05:00:24Z
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
-@fluentui/react-image	3c9348e2d5	2026-12-03T04:29:23Z
+@fluentui/react-image	9718ca6dc3	2026-12-04T04:31:47Z
 @fontsource/stix-two-math	f862809e8c	2026-11-27T05:00:24Z
 @forge/api	66ca2d6403	2026-12-03T05:31:31Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	363d7ebdad	2026-12-04T02:34:49Z
+@graphql-mesh/string-interpolation	f531f51b1d	2026-12-04T03:50:52Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	c4c15e0b1d	2026-11-28T07:13:35Z
 @milkdown/plugin-trailing	c4c15e0b1d	2026-11-28T07:14:00Z
 @milkdown/plugin-upload	c4c15e0b1d	2026-11-28T07:13:44Z
-@mintlify/cli	cc5b7e5e57	2026-12-04T01:28:10Z
+@mintlify/cli	25dc35b879	2026-12-04T03:20:17Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -1875,9 +1875,9 @@
 @react-native/babel-preset	1ad598517d	2026-12-03T11:17:38Z
 @react-native/codegen	165dcee479	2026-12-04T04:30:25Z
 @react-native/community-cli-plugin	1ad598517d	2026-12-03T11:19:39Z
-@react-native/debugger-frontend	1ad598517d	2026-12-03T11:18:01Z
+@react-native/debugger-frontend	165dcee479	2026-12-04T04:33:15Z
 @react-native/debugger-shell	dd60424767	2026-12-03T11:15:51Z
-@react-native/dev-middleware	1ad598517d	2026-12-03T11:19:52Z
+@react-native/dev-middleware	165dcee479	2026-12-04T04:31:21Z
 @react-native/eslint-config	165dcee479	2026-12-04T04:30:55Z
 @react-native/eslint-plugin	165dcee479	2026-12-04T04:29:39Z
 @react-native/gradle-plugin	1ad598517d	2026-12-03T11:16:20Z
@@ -1886,7 +1886,7 @@
 @react-native/metro-babel-transformer	1ad598517d	2026-12-03T11:17:12Z
 @react-native/metro-config	1ad598517d	2026-12-03T11:17:02Z
 @react-native/normalize-color	1acd5deb30	2026-11-27T08:52:51Z
-@react-native/normalize-colors	1ad598517d	2026-12-03T11:16:19Z
+@react-native/normalize-colors	165dcee479	2026-12-04T04:31:27Z
 @react-native/typescript-config	165dcee479	2026-12-04T04:30:59Z
 @react-native/virtualized-lists	1ad598517d	2026-12-03T11:17:13Z
 @react-navigation/elements	227d5f215b	2026-11-27T08:52:51Z
@@ -3905,7 +3905,7 @@ d3-time-format	37749f3688	2026-11-27T18:37:23Z
 d3-timer	d6a3a85be4	2026-11-27T18:37:23Z
 dangerously-set-html-content	62c215752a	2026-11-27T18:37:23Z
 data-uri-to-buffer	9d856d435e	2026-11-27T18:37:23Z
-date-and-time	b59f1d5dd5	2026-11-28T08:55:16Z
+date-and-time	ae72a51aa7	2026-12-04T03:46:56Z
 date-arithmetic	90147a7ff5	2026-11-29T01:35:38Z
 date-extended	84ecd06228	2026-11-27T18:37:23Z
 date-fns	848416a3a0	2026-11-27T18:37:23Z
@@ -3953,7 +3953,7 @@ detective-sass	8643b548f9	2026-11-29T01:35:38Z
 detective-scss	d0318a8cab	2026-11-27T18:37:23Z
 detective-typescript	195206cb04	2026-11-27T18:37:23Z
 devextreme-angular	9fcea4bc9e	2026-12-03T12:03:41Z
-devtools-protocol	06cd041029	2026-12-03T04:36:40Z
+devtools-protocol	c0c2d009da	2026-12-04T04:31:03Z
 dezalgo	7b736f5fec	2026-11-27T18:37:23Z
 diagnostic-channel	62c215752a	2026-11-27T18:37:23Z
 diagnostics	76ebd7e8e1	2026-11-27T18:37:23Z
@@ -4375,7 +4375,7 @@ flatted	ee8504124b	2026-12-01T13:31:01Z
 flatten-vertex-data	63498e83a9	2026-11-29T01:35:38Z
 flmngr	b0e3ca4bf8	2026-11-29T01:35:38Z
 floating-vue	d15d30c42d	2026-11-29T01:35:38Z
-flow-parser	805e17a5bc	2026-11-29T01:35:38Z
+flow-parser	e2d106a37e	2026-12-04T04:46:16Z
 flru	63498e83a9	2026-11-29T01:35:38Z
 flush-write-stream	0ff4cd303a	2026-11-29T01:35:38Z
 fn-args	d36d1dd956	2026-11-29T01:35:38Z
@@ -5220,7 +5220,7 @@ minimizer-webpack-plugin	f1f1d76b6c	2026-11-27T18:37:23Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
-mint	19c1e71547	2026-12-04T01:26:49Z
+mint	de943d51bf	2026-12-04T03:18:27Z
 mitt	22db5c53a8	2026-11-29T01:35:38Z
 mjml-image	def6b8fd12	2026-11-29T01:35:38Z
 mjml-migrate	bc6f1edb98	2026-11-27T18:37:23Z
