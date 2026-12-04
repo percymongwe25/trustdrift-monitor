@@ -6989,3 +6989,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T03:02:54Z,2026-12-04T02:53:56Z,9.0,@libp2p/crypto,5.2.1-425659db5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T03:02:56Z,2026-12-03T02:10:45Z,1492.2,@grafana/e2e-selectors,13.4.0-47003038489,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T03:02:56Z,2026-12-04T02:23:07Z,39.8,@grafana/e2e-selectors,13.4.0-47235982807,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T03:32:37Z,2026-12-04T01:48:51Z,103.8,@materializeinc/sql-pretty,26.54.0-dev.0.25769,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T03:32:37Z,2026-12-04T02:47:11Z,45.4,@materializeinc/sql-pretty,26.54.0-rc.1.25770,OK,line,0,0,,def-,False,False,30.0
