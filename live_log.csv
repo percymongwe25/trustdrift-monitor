@@ -7432,3 +7432,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T10:53:57Z,2026-12-04T10:52:03Z,1.9,@redocly/openapi-core,0.0.0-snapshot.1796381384,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T10:53:59Z,2026-12-03T23:38:44Z,675.3,react-native-reanimated,4.9.0-nightly-20261203-9abf7cd47,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T10:53:59Z,2026-12-04T10:47:25Z,6.6,react-native-reanimated,4.8.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T11:32:49Z,2026-12-01T13:31:01Z,4201.8,flatted,3.5.1,OK,line,0,0,,webreflection,False,False,30.2
+2026-12-04T11:32:49Z,2026-12-04T10:52:22Z,40.4,flatted,3.6.0,OK,line,0,0,,webreflection,False,False,30.2
+2026-12-04T11:32:49Z,2026-12-04T11:09:09Z,23.7,mdast-util-to-markdown,2.2.6,OK,line,0,0,,wooorm,False,False,30.2
+2026-12-04T11:32:49Z,2026-12-04T10:49:40Z,43.2,viem,0.0.0-pr-5733-080d542,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-04T11:32:49Z,2026-12-04T11:11:08Z,21.7,viem,0.0.0-pr-5733-b614412,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-04T11:32:49Z,2026-12-04T11:28:07Z,4.7,viem,0.0.0-pr-5733-1df01e0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-04T11:32:51Z,2026-12-02T15:58:54Z,2614.0,@redocly/cli,2.87.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-04T11:32:51Z,2026-12-04T10:56:52Z,36.0,@redocly/cli,0.0.0-snapshot.1796381384,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-04T11:32:54Z,2026-12-03T06:59:24Z,1713.5,@composio/client,2.2.0,OK,line,0,1,maint_added,GitHub Actions,True,False,30.2
+2026-12-04T11:32:54Z,2026-12-04T11:09:26Z,23.5,@composio/client,2.3.0,OK,line,0,0,,GitHub Actions,True,False,30.2
+2026-12-04T11:32:54Z,2026-12-03T18:48:54Z,1004.0,@sanity/cli,8.38.1,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-04T11:32:54Z,2026-12-04T10:55:58Z,36.9,@sanity/cli,8.38.2,OK,line,0,0,,GitHub Actions,True,True,30.2
