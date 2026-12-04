@@ -461,7 +461,7 @@
 @bruits/satteri-linux-x64-gnu	940c4b5a76	2026-11-29T01:35:38Z
 @bruits/satteri-linux-x64-musl	940c4b5a76	2026-11-29T01:35:38Z
 @bufbuild/cel-spec	264dba5eb1	2026-11-27T05:00:24Z
-@bugsnag/cli	c6b7ae04f0	2026-11-27T05:00:24Z
+@bugsnag/cli	f631b5f506	2026-12-04T11:49:48Z
 @bugsnag/plugin-browser-session	5bafa76444	2026-11-27T05:00:24Z
 @bugsnag/plugin-react-native-event-sync	891de779aa	2026-11-27T05:00:24Z
 @bugsnag/plugin-react-native-session	891de779aa	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	0f60a35e73	2026-12-04T07:16:13Z
+@materializeinc/sql-pretty	e7454f20dd	2026-12-04T12:09:11Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -1629,7 +1629,7 @@
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
 @onfido/api	815c3d58d4	2026-11-28T09:41:03Z
-@oozcitak/util	e8f3e8ba63	2026-12-04T10:50:49Z
+@oozcitak/util	4f7b62a6f7	2026-12-04T11:52:29Z
 @open-draft/deferred-promise	ada7a57f4e	2026-11-28T09:41:03Z
 @open-draft/logger	b3a51962bf	2026-11-28T09:41:03Z
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
@@ -2002,7 +2002,7 @@
 @rolldown/plugin-babel	35a3e69dd0	2026-11-27T12:03:50Z
 @rolldown/pluginutils	e032f60f34	2026-11-27T08:52:51Z
 @rollup/plugin-babel	36f6a2730b	2026-11-28T05:56:17Z
-@rollup/plugin-json	8795968f77	2026-11-29T01:35:38Z
+@rollup/plugin-json	e86d595027	2026-12-04T12:14:54Z
 @rollup/plugin-typescript	0ea8f03f58	2026-11-27T08:52:51Z
 @rollup/plugin-yaml	9a34bce565	2026-11-27T08:52:51Z
 @ronradtke/react-native-markdown-display	e5283e6ea6	2026-11-27T08:52:51Z
@@ -4005,7 +4005,7 @@ eazy-logger	90147a7ff5	2026-11-27T18:37:23Z
 ebay-oauth-nodejs-client	f3e45a7060	2026-11-27T18:37:23Z
 echarts-for-react	0bf11783e5	2026-11-29T01:35:38Z
 edge-parser	2a109bb745	2026-11-27T18:37:23Z
-edge.js	c3a568af0c	2026-11-27T18:37:23Z
+edge.js	af1a174978	2026-12-04T10:56:21Z
 edgejs-parser	20269c9eaa	2026-11-27T18:37:23Z
 edit-json-file	a2cc83fc84	2026-12-04T11:16:39Z
 editorconfig	565c546bfb	2026-12-02T22:41:06Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	ef633dfdaa	2026-12-04T10:08:59Z
+supabase	8a7b5739b2	2026-12-04T12:24:59Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	76fa792e2d	2026-12-04T11:28:07Z
+viem	a4a3606ba6	2026-12-04T11:55:25Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
