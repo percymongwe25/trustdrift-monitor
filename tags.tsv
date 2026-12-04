@@ -985,7 +985,7 @@
 @fastify/secure-session	28f2e7269a	2026-11-27T05:00:24Z
 @fastify/session	b57f319bd5	2026-11-29T01:35:38Z
 @fastify/view	d7e11994e1	2026-11-27T05:00:24Z
-@feathersjs/hooks	c7e4c4629c	2026-11-27T05:00:24Z
+@feathersjs/hooks	35c46b3ce8	2026-12-04T05:16:18Z
 @feathersjs/schema	d9f3daada7	2026-11-27T05:00:24Z
 @fetch-mock/vitest	af2b86adab	2026-11-27T05:00:24Z
 @figma/plugin-typings	e366c4049d	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	498c8a5e3e	2026-12-04T02:13:37Z
+@openai/codex-responses-api-proxy	68c4c5cdc6	2026-12-04T05:34:37Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	2d33c32ed5	2026-12-04T02:24:33Z
+groq	97a73eef8f	2026-12-04T04:14:27Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	a547977c88	2026-12-03T07:22:56Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	078a5102ab	2026-12-03T22:31:33Z
+hyperframes	5adb96ae6d	2026-12-04T04:40:52Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	71bec331f7	2026-12-01T12:00:56Z
