@@ -7509,3 +7509,58 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T13:02:48Z,2026-12-04T12:51:49Z,11.0,i18next-cli,1.97.0,OK,line,0,0,,adrai,False,False,30.0
 2026-12-04T13:02:50Z,2026-12-04T12:38:10Z,24.7,@rollup/plugin-yaml,5.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T13:02:50Z,2026-12-04T12:51:22Z,11.5,bcp-47-normalize,3.0.0,OK,overall,0,0,,wooorm,False,False,30.0
+2026-12-04T13:32:38Z,2026-12-04T12:42:55Z,49.7,undici,7.30.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:38Z,2026-12-04T13:04:57Z,27.7,undici,7.30.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:38Z,2026-12-04T10:19:31Z,193.1,get-tsconfig,4.14.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:38Z,2026-12-04T12:56:26Z,36.2,get-tsconfig,4.14.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:38Z,2026-12-04T12:58:00Z,34.6,get-tsconfig,5.0.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:39Z,2026-12-03T13:55:55Z,1416.7,@scalar/nextjs-api-reference,0.12.27,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:39Z,2026-12-04T13:04:41Z,28.0,@scalar/nextjs-api-reference,0.12.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:40Z,2026-12-04T12:19:53Z,72.8,i18next-http-middleware,3.11.2,OK,line,0,0,,adrai,False,False,30.0
+2026-12-04T13:32:40Z,2026-12-03T23:21:06Z,851.6,react-native-css,0.0.0-nightly.a2095e9,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-04T13:32:40Z,2026-12-04T12:35:51Z,56.8,react-native-css,0.0.0-nightly.c39625e,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-04T13:32:41Z,2026-12-04T02:38:08Z,654.5,@medusajs/cache-redis,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:41Z,2026-12-04T13:10:04Z,22.6,@medusajs/cache-redis,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:42Z,2026-12-04T02:38:26Z,654.3,@medusajs/event-bus-redis,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:42Z,2026-12-04T13:11:30Z,21.2,@medusajs/event-bus-redis,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:42Z,2026-12-04T02:38:05Z,654.6,@medusajs/cache-inmemory,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:42Z,2026-12-04T13:10:04Z,22.6,@medusajs/cache-inmemory,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:43Z,2026-12-04T02:37:24Z,655.3,@medusajs/event-bus-local,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:43Z,2026-12-04T13:10:59Z,21.7,@medusajs/event-bus-local,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:43Z,2026-12-04T02:37:35Z,655.1,@medusajs/file-s3,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:43Z,2026-12-04T13:13:10Z,19.5,@medusajs/file-s3,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:44Z,2026-12-04T02:36:29Z,656.3,@medusajs/api-key,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:44Z,2026-12-04T13:10:03Z,22.7,@medusajs/api-key,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:44Z,2026-12-04T02:38:21Z,654.4,@medusajs/auth,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:44Z,2026-12-04T13:10:24Z,22.3,@medusajs/auth,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:46Z,2026-12-04T02:38:15Z,654.5,@medusajs/workflow-engine-redis,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:46Z,2026-12-04T13:11:19Z,21.5,@medusajs/workflow-engine-redis,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:47Z,2026-12-04T02:37:37Z,655.2,@medusajs/locking-redis,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:47Z,2026-12-04T13:10:20Z,22.4,@medusajs/locking-redis,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:47Z,2026-12-04T02:36:44Z,656.1,@medusajs/file-local,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:47Z,2026-12-04T13:11:09Z,21.6,@medusajs/file-local,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:48Z,2026-12-04T02:37:25Z,655.4,@medusajs/file,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:48Z,2026-12-04T13:10:30Z,22.3,@medusajs/file,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:48Z,2026-12-04T02:38:10Z,654.6,@medusajs/caching-redis,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:48Z,2026-12-04T13:11:08Z,21.7,@medusajs/caching-redis,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:49Z,2026-12-04T11:28:50Z,124.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204112411-ead109ffdea96df94d849a60eab88a1b93c7df2e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:49Z,2026-12-04T12:17:53Z,74.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204121325-4e54881b1a4c36b300eae7e4d15a23f464875c56,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:49Z,2026-12-04T12:23:07Z,69.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204121913-a48c15c13246597c6cee180e192bcece0ef2e3fc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:49Z,2026-12-04T12:29:04Z,63.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204122357-28fb04fcdbf7795a3dfffe1124e5cb34e61424e4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:49Z,2026-12-04T12:38:43Z,54.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204123402-ab77e0271d0c8bd5e4731ddbe5f02ce7a8eb9ea1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:49Z,2026-12-04T12:42:36Z,50.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204123820-ac0903853165962cd99a9906ab8a3f2cf960d2e5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:49Z,2026-12-04T13:13:54Z,18.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204130826-3f876982cbbf93f813d56d1adb595f835374dc54,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:49Z,2026-12-04T13:15:55Z,16.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204131157-76d02b8efe1e8db4b3df8d3ace44543e0f1b8f0b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:49Z,2026-12-04T13:24:33Z,8.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204131945-268312d08e6c492e3921fbd2de169379d3b52615,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:49Z,2026-12-04T13:28:31Z,4.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204132444-8fa518ddc67cc29b4e61143c8b030a7f0bbeb272,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:51Z,2026-12-04T13:20:48Z,12.0,ssh-config,5.3.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:51Z,2026-12-04T02:38:20Z,654.5,@medusajs/test-utils,2.24.0-preview-20261204022735,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:51Z,2026-12-04T13:10:03Z,22.8,@medusajs/test-utils,2.24.0-snapshot-20261204130135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:52Z,2026-12-04T11:50:20Z,102.5,hostinger-api-mcp,6.9.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:52Z,2026-12-04T12:13:23Z,79.5,hostinger-api-mcp,6.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:52Z,2026-12-04T12:01:32Z,91.3,@prisma/orm-family-sql,8.0.1-dev.54,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:52Z,2026-12-04T13:30:55Z,2.0,@prisma/orm-family-sql,8.0.1-dev.55,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T13:32:53Z,2026-12-04T12:09:11Z,83.7,@materializeinc/sql-pretty,26.54.0-dev.0.25774,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T13:32:53Z,2026-12-04T12:56:41Z,36.2,@materializeinc/sql-pretty,26.54.0-dev.0.25777,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T13:32:53Z,2026-12-04T12:57:14Z,35.6,@materializeinc/sql-pretty,26.54.0-dev.0.25776,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T13:32:53Z,2026-12-04T12:59:27Z,33.4,@materializeinc/sql-pretty,26.54.0-dev.0.25775,OK,line,0,0,,def-,False,False,30.0
