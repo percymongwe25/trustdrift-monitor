@@ -7152,3 +7152,26 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T07:02:49Z,2026-12-04T06:50:40Z,12.1,typescript-eslint,8.74.1-alpha.10,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-04T07:02:49Z,2026-12-04T06:55:43Z,7.1,typescript-eslint,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-04T07:02:49Z,2026-12-04T06:38:19Z,24.5,@sentry/cli,4.0.0,OK,overall,0,0,,sentry-bot,False,False,29.9
+2026-12-04T07:32:36Z,2026-12-04T06:55:48Z,36.8,@typescript-eslint/types,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:37Z,2026-12-04T06:56:01Z,36.6,@typescript-eslint/typescript-estree,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:39Z,2026-12-04T06:57:10Z,35.5,@typescript-eslint/scope-manager,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:39Z,2026-12-04T06:55:21Z,37.3,@typescript-eslint/utils,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:40Z,2026-12-04T06:56:43Z,35.9,@typescript-eslint/parser,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:41Z,2026-12-04T06:57:19Z,35.4,@typescript-eslint/type-utils,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:41Z,2026-12-04T06:56:24Z,36.3,@typescript-eslint/project-service,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:41Z,2026-12-04T06:56:29Z,36.2,@typescript-eslint/eslint-plugin,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:43Z,2026-12-04T06:55:43Z,37.0,typescript-eslint,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:43Z,2026-12-04T07:15:12Z,17.5,eslint-import-resolver-typescript,4.4.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:44Z,2026-12-04T03:30:17Z,242.4,@module-federation/manifest,0.0.0-feat-enhanced-runtime-unification-20261204032449,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:44Z,2026-12-04T06:29:46Z,63.0,@module-federation/manifest,2.9.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:45Z,2026-12-04T03:29:07Z,243.6,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261204032449,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:45Z,2026-12-04T06:28:57Z,63.8,@module-federation/cli,2.9.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:46Z,2026-12-04T06:32:23Z,60.4,@typescript-eslint/rule-tester,8.74.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:46Z,2026-12-04T06:38:25Z,54.3,@typescript-eslint/rule-tester,8.74.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:46Z,2026-12-04T06:47:19Z,45.4,@typescript-eslint/rule-tester,8.74.1-alpha.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:46Z,2026-12-04T06:56:17Z,36.5,@typescript-eslint/rule-tester,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:46Z,2026-12-04T04:14:27Z,198.3,groq,7.0.0-next-major.20261204041244,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-04T07:32:46Z,2026-12-04T07:24:32Z,8.2,groq,7.0.0-next-major.20261204072058,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-04T07:32:47Z,2026-12-04T06:32:32Z,60.2,@mdxeditor/editor,4.6.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T07:32:49Z,2026-12-01T14:04:29Z,3928.3,@iconify-json/lucide,1.2.163,OK,line,0,0,,cyberalien,False,False,29.9
+2026-12-04T07:32:49Z,2026-12-04T06:27:59Z,64.8,@iconify-json/lucide,1.2.164,OK,line,0,0,,cyberalien,False,False,29.9
