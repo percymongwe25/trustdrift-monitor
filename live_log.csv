@@ -7998,3 +7998,105 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T20:03:35Z,2026-12-04T19:33:49Z,29.8,windmill-client,1.898.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T20:03:36Z,2026-12-03T21:54:45Z,1328.8,@stripe/cli,1.55.20,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
 2026-12-04T20:03:36Z,2026-12-04T19:57:24Z,6.2,@stripe/cli,1.56.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:41Z,2026-12-03T19:19:20Z,1513.3,@react-three/test-renderer,10.0.0-canary.a0cfdc1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:41Z,2026-12-04T18:56:34Z,96.1,@react-three/test-renderer,10.0.0-canary.0aed646,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:41Z,2026-12-04T19:00:46Z,91.9,@react-three/test-renderer,10.0.0-canary.aa2be33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:41Z,2026-12-04T19:13:42Z,79.0,@react-three/test-renderer,10.0.0-canary.d8aec34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:41Z,2026-12-04T19:17:23Z,75.3,@react-three/test-renderer,10.0.0-canary.c61791f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:42Z,2026-12-01T21:33:57Z,4258.7,@excalidraw/math,0.18.0-30a4c63,OK,line,0,0,,dwelle,False,False,30.0
+2026-12-04T20:32:42Z,2026-12-04T20:18:36Z,14.1,@excalidraw/math,0.18.0-4372494,OK,line,0,0,,dwelle,False,False,30.0
+2026-12-04T20:32:42Z,2026-12-04T18:26:24Z,126.3,@clerk/react-router,3.7.16-canary.v20261204182110,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:42Z,2026-12-04T18:39:09Z,113.5,@clerk/react-router,3.7.16-canary.v20261204183449,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:43Z,2026-12-04T17:47:22Z,165.3,@materializeinc/sql-pretty,26.54.0-rc.2.25784,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T20:32:43Z,2026-12-04T19:28:05Z,64.6,@materializeinc/sql-pretty,26.54.0-dev.0.25787,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T20:32:43Z,2026-12-04T19:45:18Z,47.4,@materializeinc/sql-pretty,26.54.0-dev.0.25788,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T20:32:43Z,2026-12-04T19:54:33Z,38.2,@materializeinc/sql-pretty,26.54.0-dev.0.25789,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T20:32:43Z,2026-12-04T20:21:05Z,11.6,@materializeinc/sql-pretty,26.54.0-dev.0.25790,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T20:32:43Z,2026-12-04T20:21:32Z,11.2,@materializeinc/sql-pretty,26.54.0-dev.0.25791,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T20:32:45Z,2026-12-02T17:07:38Z,3085.1,@aws-sdk/client-secrets-manager,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:45Z,2026-12-04T19:51:15Z,41.5,@aws-sdk/client-secrets-manager,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:49Z,2026-12-02T17:08:02Z,3084.8,@aws-sdk/client-sqs,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:49Z,2026-12-04T19:52:34Z,40.2,@aws-sdk/client-sqs,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:49Z,2026-12-04T19:45:15Z,47.6,@aws-sdk/util-format-url,3.972.63,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:50Z,2026-12-02T17:05:32Z,3087.3,@aws-sdk/client-lambda,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:50Z,2026-12-04T19:51:14Z,41.6,@aws-sdk/client-lambda,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:51Z,2026-12-02T17:06:10Z,3086.7,@aws-sdk/client-dynamodb,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:51Z,2026-12-04T19:48:26Z,44.4,@aws-sdk/client-dynamodb,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:51Z,2026-12-02T17:03:21Z,3089.5,@aws-sdk/client-cognito-identity,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:51Z,2026-12-04T19:46:44Z,46.1,@aws-sdk/client-cognito-identity,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:52Z,2026-12-02T17:11:03Z,3081.8,@aws-sdk/client-ssm,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:52Z,2026-12-04T19:51:34Z,41.3,@aws-sdk/client-ssm,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:52Z,2026-12-02T17:04:55Z,3088.0,@aws-sdk/client-kms,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:52Z,2026-12-04T19:49:14Z,43.6,@aws-sdk/client-kms,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:53Z,2026-12-02T02:40:43Z,3952.2,vue-component-type-helpers,4.0.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:53Z,2026-12-04T20:29:37Z,3.3,vue-component-type-helpers,4.0.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:53Z,2026-12-02T17:07:46Z,3085.1,@aws-sdk/client-sesv2,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:53Z,2026-12-04T19:51:28Z,41.4,@aws-sdk/client-sesv2,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:53Z,2026-12-02T17:03:08Z,3089.8,@aws-sdk/client-cloudwatch-logs,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:53Z,2026-12-04T19:49:03Z,43.8,@aws-sdk/client-cloudwatch-logs,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:53Z,2026-12-04T19:01:02Z,91.9,@react-three/fiber,10.0.0-canary.aa2be33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:53Z,2026-12-04T19:12:33Z,80.3,@react-three/fiber,10.0.0-canary.d8aec34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:53Z,2026-12-04T19:17:22Z,75.5,@react-three/fiber,10.0.0-canary.c61791f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:32:55Z,2026-12-02T17:02:37Z,3090.3,@aws-sdk/client-cloudwatch,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:55Z,2026-12-04T19:49:00Z,43.9,@aws-sdk/client-cloudwatch,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:55Z,2026-12-02T17:04:01Z,3088.9,@aws-sdk/client-cloudfront,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:55Z,2026-12-04T19:47:26Z,45.5,@aws-sdk/client-cloudfront,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:56Z,2026-12-02T17:07:23Z,3085.5,@aws-sdk/client-sns,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:56Z,2026-12-04T19:51:04Z,41.9,@aws-sdk/client-sns,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:56Z,2026-12-02T17:06:12Z,3086.7,@aws-sdk/client-ecs,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:56Z,2026-12-04T19:50:07Z,42.8,@aws-sdk/client-ecs,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:56Z,2026-12-02T17:11:08Z,3081.8,@aws-sdk/client-sso-oidc,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:56Z,2026-12-04T19:51:11Z,41.8,@aws-sdk/client-sso-oidc,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:57Z,2026-12-02T17:03:23Z,3089.6,@aws-sdk/client-cognito-identity-provider,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:57Z,2026-12-04T19:47:44Z,45.2,@aws-sdk/client-cognito-identity-provider,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:57Z,2026-12-02T17:05:27Z,3087.5,@aws-sdk/client-iam,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:57Z,2026-12-04T19:49:40Z,43.3,@aws-sdk/client-iam,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:58Z,2026-12-02T17:06:16Z,3086.7,@aws-sdk/client-ec2,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:58Z,2026-12-04T19:50:00Z,43.0,@aws-sdk/client-ec2,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:58Z,2026-12-02T17:08:17Z,3084.7,@aws-sdk/client-ses,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:58Z,2026-12-04T19:54:29Z,38.5,@aws-sdk/client-ses,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:58Z,2026-12-02T17:04:31Z,3088.4,@aws-sdk/client-firehose,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:58Z,2026-12-04T19:48:17Z,44.7,@aws-sdk/client-firehose,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:58Z,2026-12-02T17:01:13Z,3091.8,@aws-sdk/rds-signer,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:58Z,2026-12-04T19:51:42Z,41.3,@aws-sdk/rds-signer,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:59Z,2026-12-02T17:04:56Z,3088.0,@aws-sdk/client-eventbridge,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:59Z,2026-12-04T19:49:19Z,43.7,@aws-sdk/client-eventbridge,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:59Z,2026-12-02T17:04:10Z,3088.8,@aws-sdk/client-ecr,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:32:59Z,2026-12-04T19:48:27Z,44.5,@aws-sdk/client-ecr,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:00Z,2026-12-04T00:15:40Z,1217.3,@nx/eslint-plugin,24.2.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:33:00Z,2026-12-04T19:55:37Z,37.4,@nx/eslint-plugin,24.2.0-canary.20261204-2074541,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:33:01Z,2026-12-02T17:02:29Z,3090.5,@aws-sdk/client-cloudformation,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:01Z,2026-12-04T19:46:53Z,46.1,@aws-sdk/client-cloudformation,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:01Z,2026-12-02T17:08:17Z,3084.7,@aws-sdk/client-sfn,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:01Z,2026-12-04T19:50:58Z,42.1,@aws-sdk/client-sfn,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:01Z,2026-12-02T17:05:47Z,3087.2,@aws-sdk/client-kinesis,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:01Z,2026-12-04T19:48:36Z,44.4,@aws-sdk/client-kinesis,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:02Z,2026-12-02T17:07:28Z,3085.6,@aws-sdk/client-rds,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:02Z,2026-12-04T19:52:42Z,40.3,@aws-sdk/client-rds,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:02Z,2026-12-02T17:10:40Z,3082.4,@aws-sdk/client-scheduler,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:02Z,2026-12-04T19:53:15Z,39.8,@aws-sdk/client-scheduler,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:02Z,2026-12-02T17:03:38Z,3089.4,@aws-sdk/client-bedrock,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:02Z,2026-12-04T19:47:34Z,45.5,@aws-sdk/client-bedrock,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:03Z,2026-12-02T17:08:43Z,3084.3,@aws-sdk/client-personalize-events,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:03Z,2026-12-04T19:50:56Z,42.1,@aws-sdk/client-personalize-events,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:03Z,2026-12-04T00:16:09Z,1216.9,@nx/webpack,24.2.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:33:03Z,2026-12-04T19:55:37Z,37.4,@nx/webpack,24.2.0-canary.20261204-2074541,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:33:04Z,2026-12-02T17:01:57Z,3091.1,@aws-sdk/client-athena,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:04Z,2026-12-04T19:47:21Z,45.7,@aws-sdk/client-athena,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:04Z,2026-12-02T17:01:33Z,3091.5,@aws-sdk/client-api-gateway,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:04Z,2026-12-04T19:46:02Z,47.0,@aws-sdk/client-api-gateway,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:04Z,2026-12-04T19:45:48Z,47.3,@aws-sdk/middleware-sdk-api-gateway,3.972.39,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:05Z,2026-12-02T02:40:39Z,3952.4,vue-component-meta,4.0.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:33:05Z,2026-12-04T20:29:14Z,3.8,vue-component-meta,4.0.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:33:05Z,2026-12-02T17:04:53Z,3088.2,@aws-sdk/client-acm,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:05Z,2026-12-04T19:45:53Z,47.2,@aws-sdk/client-acm,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:05Z,2026-12-02T17:05:21Z,3087.7,@aws-sdk/client-eks,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:05Z,2026-12-04T19:50:08Z,43.0,@aws-sdk/client-eks,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:06Z,2026-12-02T17:08:20Z,3084.8,@aws-sdk/client-kendra,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:06Z,2026-12-04T19:50:01Z,43.1,@aws-sdk/client-kendra,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:06Z,2026-12-02T17:02:38Z,3090.5,@aws-sdk/client-codebuild,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:06Z,2026-12-04T19:46:36Z,46.5,@aws-sdk/client-codebuild,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:06Z,2026-12-04T00:16:40Z,1216.4,@nx/angular,24.2.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:33:06Z,2026-12-04T19:55:08Z,38.0,@nx/angular,24.2.0-canary.20261204-2074541,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T20:33:08Z,2026-12-02T17:03:08Z,3090.0,@aws-sdk/client-cloudtrail,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T20:33:08Z,2026-12-04T19:50:04Z,43.1,@aws-sdk/client-cloudtrail,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
