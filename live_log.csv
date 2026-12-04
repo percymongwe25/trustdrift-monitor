@@ -7744,3 +7744,41 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T16:23:57Z,2026-12-04T15:50:43Z,33.2,@materializeinc/sql-pretty,26.54.0-dev.0.25779,OK,line,0,0,,def-,False,False,29.9
 2026-12-04T16:23:57Z,2026-12-04T16:12:39Z,11.3,@materializeinc/sql-pretty,26.54.0-dev.0.25780,OK,line,0,0,,def-,False,False,29.9
 2026-12-04T16:23:57Z,2026-12-04T16:14:18Z,9.6,@materializeinc/sql-pretty,26.54.0-dev.0.25781,OK,line,0,0,,def-,False,False,29.9
+2026-12-04T17:02:39Z,2026-12-03T16:28:17Z,1474.4,react-is,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:39Z,2026-12-04T16:24:32Z,38.1,react-is,19.3.0-canary-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:39Z,2026-12-04T16:25:12Z,37.4,react-is,0.0.0-experimental-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:39Z,2026-12-03T16:26:52Z,1475.8,react,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:39Z,2026-12-04T16:23:10Z,39.5,react,19.3.0-canary-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:39Z,2026-12-04T16:25:29Z,37.2,react,0.0.0-experimental-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:41Z,2026-12-03T16:31:59Z,1470.7,react-dom,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:41Z,2026-12-04T16:24:44Z,37.9,react-dom,19.3.0-canary-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:41Z,2026-12-04T16:26:15Z,36.4,react-dom,0.0.0-experimental-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:42Z,2026-12-03T16:26:36Z,1476.1,eslint-plugin-react-hooks,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:42Z,2026-12-04T16:23:48Z,38.9,eslint-plugin-react-hooks,7.1.1-canary-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:42Z,2026-12-04T16:25:48Z,36.9,eslint-plugin-react-hooks,0.0.0-experimental-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:43Z,2026-12-03T16:28:55Z,1473.8,react-refresh,0.19.0-canary-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:43Z,2026-12-04T16:25:43Z,37.0,react-refresh,0.0.0-experimental-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:43Z,2026-12-04T16:26:44Z,36.0,react-refresh,0.19.0-canary-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:44Z,2026-12-02T21:59:50Z,2582.9,standardwebhooks,1.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:44Z,2026-12-04T16:25:59Z,36.7,standardwebhooks,1.4.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:44Z,2026-12-04T16:37:28Z,25.3,@better-auth/utils,0.5.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:44Z,2026-12-03T16:27:27Z,1475.3,react-server-dom-webpack,0.0.0-experimental-f0e50bd4-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:44Z,2026-12-04T16:24:48Z,37.9,react-server-dom-webpack,19.3.0-canary-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:44Z,2026-12-04T16:26:47Z,36.0,react-server-dom-webpack,0.0.0-experimental-1b7f0e29-20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:45Z,2026-12-04T16:15:29Z,47.3,groq,7.0.0-next-major.20261204161056,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-04T17:02:45Z,2026-12-04T16:30:16Z,32.5,groq,6.28.0-next.76,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-04T17:02:45Z,2026-12-04T16:33:25Z,29.3,groq,7.0.0-next-major.20261204163019,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-04T17:02:45Z,2026-12-04T16:36:30Z,26.2,groq,7.0.0-next-major.20261204163449,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-04T17:02:45Z,2026-12-04T16:41:56Z,20.8,groq,6.28.0-next.77,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-04T17:02:46Z,2026-12-04T09:20:11Z,462.6,@trigger.dev/build,4.9.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:46Z,2026-12-04T16:37:52Z,24.9,@trigger.dev/build,4.9.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:47Z,2026-12-04T09:22:12Z,460.6,@trigger.dev/schema-to-json,4.9.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:47Z,2026-12-04T16:37:31Z,25.3,@trigger.dev/schema-to-json,4.9.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:48Z,2026-12-04T13:17:17Z,225.5,@openai/codex-responses-api-proxy,0.176.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:48Z,2026-12-04T16:49:49Z,13.0,@openai/codex-responses-api-proxy,0.176.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:48Z,2026-12-02T00:06:08Z,3896.7,@privy-io/react-auth,3.52.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T17:02:48Z,2026-12-04T16:29:41Z,33.1,@privy-io/react-auth,3.52.3-beta-20261204161555,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T17:02:55Z,2026-12-04T15:41:30Z,81.4,@dynamic-labs/sdk-api-core,0.207.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T17:02:55Z,2026-12-04T16:59:50Z,3.1,@dynamic-labs/sdk-api-core,0.208.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T17:02:55Z,2026-12-01T20:27:17Z,4115.6,nitro-nightly,3.0.1-20261201-202156-44c7c1e8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T17:02:55Z,2026-12-04T16:23:00Z,39.9,nitro-nightly,3.0.1-20261204-162012-ccba20b7,OK,line,0,0,,GitHub Actions,True,True,30.0
