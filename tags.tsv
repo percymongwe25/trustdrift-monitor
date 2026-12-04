@@ -1542,7 +1542,7 @@
 @netlify/local-functions-proxy-win32-x64	62c215752a	2026-11-27T05:00:24Z
 @netlify/open-api	810615a904	2026-12-02T14:04:36Z
 @netlify/run-utils	419b6df279	2026-11-27T05:00:24Z
-@netlify/server-dev	290ea7befe	2026-11-27T05:00:24Z
+@netlify/server-dev	f1e310f16a	2026-12-04T09:28:10Z
 @netlify/serverless-functions-api	cda80ce2e9	2026-11-29T01:35:38Z
 @netlify/zip-it-and-ship-it	6bf8e0b1d5	2026-12-02T10:34:35Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
@@ -2944,7 +2944,7 @@
 @unocss/config	78787f2475	2026-11-27T08:52:51Z
 @unocss/eslint-config	78787f2475	2026-11-27T08:52:51Z
 @unocss/eslint-plugin	78787f2475	2026-11-29T01:35:38Z
-@unocss/webpack	78787f2475	2026-11-27T08:52:51Z
+@unocss/webpack	0f08f4aa1c	2026-12-04T09:31:58Z
 @unovis/vue	7769ce1e21	2026-12-02T13:04:13Z
 @unpic/react	63498e83a9	2026-11-27T08:52:51Z
 @unrs/resolver-binding-linux-x64-gnu	cdeaef8fd7	2026-11-27T08:52:51Z
@@ -3262,7 +3262,7 @@ apache-arrow	4ac16c5c4f	2026-11-27T08:52:51Z
 apg-lite	c15d0194dc	2026-11-29T01:35:38Z
 api	fb51d1092a	2026-11-27T08:52:51Z
 api-ref-bundler	f24908651f	2026-12-02T22:25:40Z
-apify-client	e59a52da6d	2026-12-04T08:07:59Z
+apify-client	a6108aae65	2026-12-04T09:32:11Z
 apollo-angular	7b7c3f3e92	2026-11-27T08:52:51Z
 apollo-client	aedb8e74c5	2026-11-29T01:35:38Z
 apollo-codegen-typescript	384e5f194a	2026-11-27T08:52:51Z
@@ -6244,7 +6244,7 @@ satteri	940c4b5a76	2026-11-28T01:43:37Z
 sax	aa880e78bc	2026-11-28T01:43:37Z
 saxes	d9295e36e8	2026-11-28T01:43:37Z
 sb-promise-queue	2872c2eec4	2026-11-28T01:43:37Z
-schema-utils	876e4a0a29	2026-11-28T01:43:37Z
+schema-utils	73630253db	2026-12-04T08:56:37Z
 scss-tokenizer	7a24385a7a	2026-11-28T01:43:37Z
 scule	35fef34cb8	2026-11-28T01:43:37Z
 sdp-transform	ada7a57f4e	2026-11-28T01:43:37Z

@@ -7295,3 +7295,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T09:02:48Z,2026-12-04T08:25:48Z,37.0,@typescript/typescript-linux-arm,7.2.0-dev.20261204.2,OK,line,0,0,,microsoft1es,False,False,15.7
 2026-12-04T09:02:48Z,2026-12-04T07:04:05Z,118.7,@openai/codex-responses-api-proxy,0.176.0-alpha.3,OK,overall,0,0,,GitHub Actions,True,True,15.7
 2026-12-04T09:02:48Z,2026-12-04T08:39:35Z,23.2,@openai/codex-responses-api-proxy,0.176.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,15.7
+2026-12-04T09:32:38Z,2026-12-04T08:56:37Z,36.0,schema-utils,4.8.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T09:32:39Z,2026-12-04T08:07:59Z,84.7,apify-client,3.0.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T09:32:39Z,2026-12-04T09:22:19Z,10.3,apify-client,3.0.1-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T09:32:39Z,2026-12-04T09:32:11Z,0.5,apify-client,3.0.1-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T09:32:41Z,2026-12-04T09:28:10Z,4.5,@netlify/server-dev,0.1.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T09:32:41Z,2026-12-04T09:31:58Z,0.7,@unocss/webpack,66.13.1,OK,line,0,0,,GitHub Actions,True,True,30.0
