@@ -6921,3 +6921,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T01:33:11Z,2026-12-04T00:42:08Z,51.1,@mintlify/cli,4.1.130,OK,line,0,0,,GitHub Actions,True,False,30.2
 2026-12-04T01:33:11Z,2026-12-04T01:21:48Z,11.4,@mintlify/cli,4.1.131,OK,line,0,0,,GitHub Actions,True,False,30.2
 2026-12-04T01:33:11Z,2026-12-04T01:28:10Z,5.0,@mintlify/cli,4.1.132,OK,line,0,0,,GitHub Actions,True,False,30.2
+2026-12-04T02:02:45Z,2026-12-03T01:29:40Z,1473.1,@google/gemini-cli,0.73.0-nightly.20261203.gd2d10b90a,OK,line,0,0,,google-wombot,False,False,29.7
+2026-12-04T02:02:45Z,2026-12-04T01:27:57Z,34.8,@google/gemini-cli,0.73.0-nightly.20261204.gd2d10b90a,OK,line,0,0,,google-wombot,False,False,29.7
+2026-12-04T02:02:49Z,2026-12-04T00:24:08Z,98.7,mint,4.3.130,OK,line,0,0,,GitHub Actions,True,False,29.7
+2026-12-04T02:02:49Z,2026-12-04T01:20:50Z,42.0,mint,4.3.131,OK,line,0,0,,GitHub Actions,True,False,29.7
+2026-12-04T02:02:49Z,2026-12-04T01:26:49Z,36.0,mint,4.3.132,OK,line,0,0,,GitHub Actions,True,False,29.7
+2026-12-04T02:02:49Z,2026-12-03T23:37:15Z,145.6,@astryxdesign/cli,0.7.18-canary.g59db907,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-04T02:02:49Z,2026-12-04T01:18:41Z,44.1,@astryxdesign/cli,0.7.18-canary.gf9e98fe,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-04T02:02:49Z,2026-12-04T01:57:02Z,5.8,@astryxdesign/cli,0.7.18,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-04T02:02:51Z,2026-12-04T00:57:35Z,65.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204005300-08fdcd29e9db38af3925ca11ec4c409eb241aae0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-04T02:02:51Z,2026-12-04T01:37:44Z,25.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204013305-f2faba8c5c1b8ae86935f78c5addd43dac83e842,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-04T02:02:51Z,2026-12-04T01:55:13Z,7.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204015142-caaa041ee4a19fa2e42c6501e1b3fd1150118ad4,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-04T02:02:51Z,2026-12-04T02:00:09Z,2.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204015650-43befb38f97d747c0ad6dff03892e7d8d9c70daa,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-04T02:02:52Z,2026-12-04T00:29:17Z,93.6,@prisma/orm-family-sql,8.0.1-dev.52,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-04T02:02:52Z,2026-12-04T01:06:04Z,56.8,@prisma/orm-family-sql,8.0.1-dev.53,OK,line,0,0,,GitHub Actions,True,True,29.7
