@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	145372aaac	2026-11-29T01:35:38Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	2d629bb62d	2026-12-03T19:02:15Z
+@ionic/angular	de824793e8	2026-12-04T06:16:34Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	754c4e43f4	2026-12-04T02:47:11Z
+@materializeinc/sql-pretty	f65553d532	2026-12-04T05:39:20Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -1483,7 +1483,7 @@
 @modelcontextprotocol/server-sequential-thinking	4492737c0e	2026-11-27T05:00:24Z
 @module-federation/cli	adb4081ac0	2026-12-04T03:29:07Z
 @module-federation/manifest	adb4081ac0	2026-12-04T03:30:17Z
-@module-federation/webpack-bundler-runtime	5c04f6e63f	2026-12-04T03:29:19Z
+@module-federation/webpack-bundler-runtime	82f3541552	2026-12-04T06:28:49Z
 @modyfi/vite-plugin-yaml	62c215752a	2026-11-27T05:00:24Z
 @mollie/api-client	c80b675fad	2026-11-27T09:49:41Z
 @monaco-editor/react	8a95eb5b13	2026-11-29T01:35:38Z
@@ -2126,7 +2126,7 @@
 @serverless/cli	d01af4cf9a	2026-11-27T08:52:51Z
 @serverless/dashboard-plugin	f44e615ab3	2026-11-27T08:52:51Z
 @serverless/event-mocks	62c215752a	2026-11-27T08:52:51Z
-@serverless/typescript	b726c892f7	2026-11-30T17:21:19Z
+@serverless/typescript	e56c4fdb55	2026-12-04T05:41:52Z
 @servie/events	ada7a57f4e	2026-11-27T08:52:51Z
 @serwist/build	d3ff3bef9c	2026-11-27T08:52:51Z
 @serwist/webpack-plugin	d3ff3bef9c	2026-11-27T08:52:51Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	8a0b1ac237	2026-12-03T18:26:26Z
+viem	dc6847637f	2026-12-04T06:28:14Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

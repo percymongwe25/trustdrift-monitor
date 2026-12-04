@@ -7095,3 +7095,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T06:02:40Z,2026-12-04T02:13:37Z,229.0,@openai/codex-responses-api-proxy,0.174.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T06:02:40Z,2026-12-04T05:34:37Z,28.0,@openai/codex-responses-api-proxy,0.176.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T06:02:40Z,2026-12-04T05:16:18Z,46.4,@feathersjs/hooks,6.0.0-pre.3,OK,overall,0,0,,daffl,False,False,30.0
+2026-12-04T06:33:04Z,2026-12-03T19:02:15Z,690.8,@ionic/angular,9.0.15-dev.11796324133.17b57e13,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:04Z,2026-12-04T06:16:34Z,16.5,@ionic/angular,9.0.16-nightly.20261204,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:05Z,2026-11-30T17:21:19Z,5111.8,@serverless/typescript,4.47.0,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.1
+2026-12-04T06:33:05Z,2026-12-04T05:41:52Z,51.2,@serverless/typescript,4.48.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:05Z,2026-12-04T02:47:11Z,225.9,@materializeinc/sql-pretty,26.54.0-rc.1.25770,OK,line,0,0,,def-,False,False,30.1
+2026-12-04T06:33:05Z,2026-12-04T05:39:20Z,53.8,@materializeinc/sql-pretty,26.54.0-dev.0.25771,OK,line,0,0,,def-,False,False,30.1
+2026-12-04T06:33:06Z,2026-12-04T03:29:19Z,183.8,@module-federation/webpack-bundler-runtime,0.0.0-feat-enhanced-runtime-unification-20261204032449,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:06Z,2026-12-04T06:28:49Z,4.3,@module-federation/webpack-bundler-runtime,2.9.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:07Z,2026-12-03T18:26:26Z,726.7,viem,0.0.0-pr-5720-fa8dd86,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:07Z,2026-12-04T05:37:42Z,55.4,viem,0.0.0-6327aedb8c96163f1f75a535e276380b7bc60051,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:07Z,2026-12-04T05:52:49Z,40.3,viem,0.0.0-pr-5722-782f3b1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:07Z,2026-12-04T06:07:53Z,25.2,viem,0.0.0-v3-a9f202461a46f7df9b5a725969b2fe0c9eb0f4fe,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:07Z,2026-12-04T06:08:28Z,24.7,viem,0.0.0-d5a252b71dd69486579185ec45b017e71cd2cd68,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:07Z,2026-12-04T06:09:13Z,23.9,viem,0.0.0-pr-5723-f3bbe24,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:07Z,2026-12-04T06:09:47Z,23.3,viem,3.0.0-next.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T06:33:07Z,2026-12-04T06:28:14Z,4.9,viem,0.0.0-pr-5730-29e2939,OK,line,0,0,,GitHub Actions,True,True,30.1
