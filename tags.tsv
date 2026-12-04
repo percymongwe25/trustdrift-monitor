@@ -139,7 +139,7 @@
 @angular/platform-browser	8df41a3b88	2026-12-02T16:07:48Z
 @angular/platform-browser-dynamic	8df41a3b88	2026-12-02T16:09:24Z
 @angular/platform-server	8df41a3b88	2026-12-02T16:09:29Z
-@angular/pwa	e18e4834f0	2026-11-27T05:00:24Z
+@angular/pwa	0266d5f3d4	2026-12-04T14:49:03Z
 @angular/router	94dc6091b9	2026-12-02T16:09:02Z
 @angular/service-worker	c0ec1965b3	2026-12-02T16:11:38Z
 @angular/ssr	5d235bf7b6	2026-12-04T14:49:04Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	6f17e4e13c	2026-12-04T14:44:19Z
-@clerk/react-router	3ce6e22d01	2026-12-04T13:51:49Z
+@clerk/react-router	6c8bc358d5	2026-12-04T14:43:48Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -840,7 +840,7 @@
 @dot/log	2945ae7976	2026-11-27T05:00:24Z
 @dprint/json	0cae5c15c5	2026-11-27T05:00:24Z
 @dprint/markdown	ec0292c5fb	2026-11-30T19:02:49Z
-@dprint/typescript	900f5f563e	2026-12-03T19:45:54Z
+@dprint/typescript	03c2af6782	2026-12-04T15:38:31Z
 @dsnp/parquetjs	aca83c8577	2026-11-29T01:35:38Z
 @duckdb/node-api	e1cb4af65b	2026-11-27T05:00:24Z
 @duffel/api	85bfa2d2ef	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	fe5f993699	2026-12-04T12:59:27Z
+@materializeinc/sql-pretty	f88bf95ac1	2026-12-04T15:50:43Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -2425,9 +2425,9 @@
 @szmarczak/http-timer	9a34bce565	2026-11-27T08:52:51Z
 @tableau/embedding-api	7ffa872fcb	2026-11-27T08:52:51Z
 @tailwindcss/language-server	29c6778280	2026-11-27T08:52:51Z
-@tailwindcss/node	84e4071537	2026-11-29T01:35:38Z
+@tailwindcss/node	8339b05e7f	2026-12-04T15:35:01Z
 @tailwindcss/postcss	7190d036e0	2026-11-27T08:52:51Z
-@tailwindcss/vite	7190d036e0	2026-11-27T08:52:51Z
+@tailwindcss/vite	9b9a2e1c58	2026-12-04T15:36:22Z
 @tailwindcss/webpack	bb6ddcf609	2026-11-27T08:52:51Z
 @takumi-rs/core	6ad2fdc0d4	2026-11-27T08:52:51Z
 @takumi-rs/wasm	6ad2fdc0d4	2026-11-27T08:52:51Z
@@ -6532,7 +6532,7 @@ tagged-comment-parser	25639a8cb1	2026-11-29T01:35:38Z
 tailwind-api-utils	8a9376301d	2026-11-28T01:43:37Z
 tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
-tailwindcss	53dc09db20	2026-11-29T01:35:38Z
+tailwindcss	f133056545	2026-12-04T15:35:22Z
 takumi-js	6ad2fdc0d4	2026-11-28T01:43:37Z
 takumi-pdf	45a50a8c12	2026-11-28T01:43:37Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
