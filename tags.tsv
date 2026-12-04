@@ -531,8 +531,8 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	d0bb460c67	2026-12-03T22:24:09Z
-@clerk/react-router	7631ccb8dc	2026-12-03T22:24:39Z
+@clerk/react	9ea08e8552	2026-12-03T23:51:00Z
+@clerk/react-router	e6aec1a4ff	2026-12-03T23:47:23Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	0080fd8d06	2026-12-03T21:48:51Z
+@materializeinc/sql-pretty	df0a49fb9f	2026-12-04T00:06:17Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -1547,8 +1547,8 @@
 @netlify/zip-it-and-ship-it	6bf8e0b1d5	2026-12-02T10:34:35Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	3278b07b6b	2026-12-03T00:01:04Z
-@next/env	3278b07b6b	2026-12-03T00:03:14Z
+@next/bundle-analyzer	975995a847	2026-12-03T23:51:00Z
+@next/env	975995a847	2026-12-03T23:51:28Z
 @next/eslint-plugin-next	975995a847	2026-12-03T23:50:54Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
@@ -1602,7 +1602,7 @@
 @nuxtjs/eslint-config	aa2e535413	2026-11-29T01:35:38Z
 @nuxtjs/eslint-module	f97c2cc858	2026-11-27T05:00:24Z
 @nx/angular	a6433990cf	2026-12-03T22:54:57Z
-@nx/eslint-plugin	a70deddda7	2026-12-02T19:40:13Z
+@nx/eslint-plugin	53c56f8707	2026-12-04T00:15:40Z
 @nx/webpack	a6433990cf	2026-12-03T22:52:54Z
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
@@ -1714,7 +1714,7 @@
 @parcel/transformer-babel	2723663dba	2026-11-29T18:41:26Z
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
 @payloadcms/plugin-redirects	600ac894f5	2026-12-03T23:35:42Z
-@payloadcms/plugin-search	1616586862	2026-12-03T13:56:00Z
+@payloadcms/plugin-search	600ac894f5	2026-12-03T23:34:16Z
 @payloadcms/plugin-seo	600ac894f5	2026-12-03T23:33:21Z
 @peculiar/json-schema	ada7a57f4e	2026-11-27T05:00:24Z
 @percy/cli	bd61d75cbc	2026-12-03T11:10:53Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	96746b28b2	2026-12-03T00:55:39Z
 @vercel/cli-support	4f50112c72	2026-12-03T23:09:57Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	5fa25c1438	2026-12-03T06:04:35Z
+@vercel/gatsby-plugin-vercel-builder	25924f542b	2026-12-03T23:01:48Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	e7481d3284	2026-11-30T19:30:53Z
 @vercel/react-router	8bf573df28	2026-11-27T08:52:51Z
@@ -4047,7 +4047,7 @@ end-or-error	05a4b223f2	2026-11-29T01:35:38Z
 end-stream	32e66ce198	2026-11-27T18:37:23Z
 engine.io-client	f2c34629bd	2026-11-27T18:37:23Z
 engine.io-parser	8de740b227	2026-11-27T18:37:23Z
-enhanced-resolve	7adbd55011	2026-11-30T19:26:11Z
+enhanced-resolve	0fdbcf5616	2026-12-04T00:03:50Z
 ensure-posix-path	62c215752a	2026-11-27T18:37:23Z
 env-path-key	49c39a328f	2026-11-27T18:37:23Z
 env-paths	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	3278b07b6b	2026-12-03T00:13:16Z
+next	975995a847	2026-12-04T00:06:09Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -5910,8 +5910,8 @@ react-native-paper-dates	7fba58d133	2026-11-28T01:43:37Z
 react-native-portalize	3fc7e1f357	2026-11-28T01:43:37Z
 react-native-promise-rejection-utils	16d68b32f5	2026-11-28T01:43:37Z
 react-native-quick-crypto	e9ec3010c8	2026-11-30T16:59:03Z
-react-native-reanimated	2343fa0f90	2026-12-02T23:40:46Z
-react-native-screens	6003f223a4	2026-12-02T23:39:28Z
+react-native-reanimated	66c8b9dee9	2026-12-03T23:38:44Z
+react-native-screens	eba6660d00	2026-12-03T23:35:16Z
 react-native-shake	0469fc1c9d	2026-11-29T01:35:38Z
 react-native-streamdown	b3a51962bf	2026-11-28T01:43:37Z
 react-native-svg	cb597632f2	2026-11-30T17:17:57Z
@@ -5920,7 +5920,7 @@ react-native-url-polyfill	67f8d112d8	2026-11-29T01:35:38Z
 react-native-uuid	ada7a57f4e	2026-11-28T01:43:37Z
 react-native-view-shot	031ef7cbec	2026-11-28T13:33:51Z
 react-native-web	3f45388bb8	2026-12-03T10:53:19Z
-react-native-worklets	2ff0a4c952	2026-12-02T23:47:09Z
+react-native-worklets	55b4aa4abe	2026-12-03T23:42:08Z
 react-native-zip-archive	e4775af20b	2026-11-28T01:43:37Z
 react-number-format	e26a27cf6d	2026-11-28T01:43:37Z
 react-onclickoutside	73f10e7456	2026-11-28T01:43:37Z
