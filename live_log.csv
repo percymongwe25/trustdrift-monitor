@@ -8134,3 +8134,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T21:02:57Z,2026-12-04T20:54:11Z,8.8,resend,6.42.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T21:02:57Z,2026-12-04T11:55:25Z,547.5,viem,0.0.0-pr-5733-58fa756,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T21:02:57Z,2026-12-04T20:39:38Z,23.3,viem,0.0.0-pr-5733-cdb76cd,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:40Z,2026-12-04T20:42:09Z,50.5,@volar/kit,2.4.32-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:40Z,2026-12-04T20:57:59Z,34.7,@volar/kit,2.4.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:41Z,2026-12-04T18:41:05Z,171.6,@clerk/react,6.20.2-canary.v20261204183449,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:41Z,2026-12-04T20:37:14Z,55.4,@clerk/react,6.20.0-snapshot.v20261204203309,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:41Z,2026-12-04T20:43:33Z,49.1,@clerk/react,6.20.2-canary.v20261204203858,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:41Z,2026-12-04T20:56:05Z,36.6,@clerk/react,6.20.2-canary.v20261204204914,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:42Z,2026-12-02T14:55:12Z,3277.5,@expo/eas-build-job,28.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:42Z,2026-12-04T20:32:40Z,60.0,@expo/eas-build-job,28.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:43Z,2026-12-02T14:55:06Z,3277.6,@expo/logger,28.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:43Z,2026-12-04T20:32:11Z,60.5,@expo/logger,28.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:43Z,2026-12-02T17:08:14Z,3144.5,@aws-sdk/client-textract,3.1184.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T21:32:43Z,2026-12-04T20:52:57Z,39.8,@aws-sdk/client-textract,3.1185.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-04T21:32:49Z,2026-12-02T14:55:28Z,3277.4,@expo/turtle-spawn,28.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:49Z,2026-12-04T20:32:13Z,60.6,@expo/turtle-spawn,28.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:50Z,2026-12-04T17:26:18Z,246.5,@sanity/runtime-cli,17.27.0-next.gc2a5dc3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T21:32:50Z,2026-12-04T21:28:43Z,4.1,@sanity/runtime-cli,17.27.0-next.g21bb987,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T21:32:54Z,2026-12-04T15:49:34Z,343.3,@analogjs/vite-plugin-angular,3.1.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:54Z,2026-12-04T21:10:02Z,22.9,@analogjs/vite-plugin-angular,3.1.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:56Z,2026-12-04T21:11:09Z,21.8,@turnkey/api-key-stamper,0.6.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:56Z,2026-12-04T15:48:21Z,344.6,@analogjs/vitest-angular,3.1.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:56Z,2026-12-04T21:07:11Z,25.8,@analogjs/vitest-angular,3.1.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:57Z,2026-12-04T21:09:16Z,23.7,@turnkey/http,6.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T21:32:58Z,2026-12-04T16:59:50Z,273.1,@dynamic-labs/sdk-api-core,0.208.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T21:32:58Z,2026-12-04T21:14:29Z,18.5,@dynamic-labs/sdk-api-core,0.209.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-04T21:32:58Z,2026-12-04T21:16:54Z,16.1,@turnkey/webauthn-stamper,0.6.1,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.0
