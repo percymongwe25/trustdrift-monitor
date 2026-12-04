@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	95bf49065d	2026-12-04T19:37:24Z
+@astryxdesign/cli	946dbe3e45	2026-12-04T20:33:19Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	b92c3901de	2026-12-04T18:41:05Z
-@clerk/react-router	fcbe389f25	2026-12-04T18:39:09Z
+@clerk/react-router	fd93eecee3	2026-12-04T20:55:06Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -549,7 +549,7 @@
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
 @cloudflare/vite-plugin	624e47bbd8	2026-12-04T18:01:37Z
-@cloudflare/workers-types	fa5a0a63eb	2026-12-03T18:04:58Z
+@cloudflare/workers-types	ee178feb66	2026-12-04T20:55:46Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
 @codecov/vite-plugin	caea906e85	2026-11-27T05:00:24Z
@@ -690,7 +690,7 @@
 @cypress/request	292975deb0	2026-11-27T05:00:24Z
 @cypress/request-promise	db20a940e3	2026-11-27T05:00:24Z
 @cypress/vite-dev-server	9d856d435e	2026-11-27T05:00:24Z
-@cypress/webpack-dev-server	962e01f88d	2026-12-02T23:09:22Z
+@cypress/webpack-dev-server	d47ca319e7	2026-12-04T20:44:47Z
 @cypress/webpack-preprocessor	9d856d435e	2026-11-27T05:00:24Z
 @d-fischer/logger	e1a34bd377	2026-11-27T05:00:24Z
 @d-fischer/typed-event-emitter	3834688cfc	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	3611b22352	2026-12-04T18:40:11Z
+@graphql-mesh/string-interpolation	19d685ce6f	2026-12-04T20:57:25Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1294,7 +1294,7 @@
 @lezer/yaml	7b736f5fec	2026-11-27T05:00:24Z
 @lg-tools/test-harnesses	951649e7ae	2026-11-27T05:00:24Z
 @liaoliaots/nestjs-redis	74808f5191	2026-11-27T05:00:24Z
-@libp2p/crypto	309cb9cb5f	2026-12-04T19:43:04Z
+@libp2p/crypto	c78952f709	2026-12-04T20:38:02Z
 @libpg-query/parser	7f80253d7a	2026-11-29T01:35:38Z
 @libsql/hrana-client	3f7b053fba	2026-11-27T05:00:24Z
 @lifeomic/attempt	2cf98bf3cc	2026-11-27T05:00:24Z
@@ -1633,7 +1633,7 @@
 @open-draft/deferred-promise	ada7a57f4e	2026-11-28T09:41:03Z
 @open-draft/logger	b3a51962bf	2026-11-28T09:41:03Z
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
-@open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
+@open-pencil/fig	a2e21af45a	2026-12-04T20:33:50Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
 @openai/codex-responses-api-proxy	6185dd20fd	2026-12-04T19:58:53Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
@@ -3999,7 +3999,7 @@ duckdb-async	1664e228ea	2026-11-27T18:37:23Z
 dup	b642f7bd9c	2026-11-27T18:37:23Z
 duplexer	c944e07909	2026-11-27T18:37:23Z
 duplexify	4a094a52de	2026-11-27T18:37:23Z
-eas-build-cache-provider	7488f9e271	2026-12-02T14:56:25Z
+eas-build-cache-provider	1bd4bcc39b	2026-12-04T20:32:30Z
 easings-css	2872c2eec4	2026-11-27T18:37:23Z
 eazy-logger	90147a7ff5	2026-11-27T18:37:23Z
 ebay-oauth-nodejs-client	f3e45a7060	2026-11-27T18:37:23Z
@@ -4410,7 +4410,7 @@ fs-writefile-promise	d6a3a85be4	2026-11-27T18:37:23Z
 fs2	9158f826bc	2026-11-27T18:37:23Z
 fsu	3de527eb58	2026-11-27T18:37:23Z
 ftp-response-parser	05a4b223f2	2026-11-27T18:37:23Z
-fumadocs-typescript	5bc743f71d	2026-12-03T19:54:43Z
+fumadocs-typescript	c01e4be75a	2026-12-04T20:57:21Z
 fwd-stream	7b736f5fec	2026-11-27T18:37:23Z
 gather-stream	b642f7bd9c	2026-11-27T18:37:23Z
 gatsby-parcel-config	c64d2fcf0c	2026-11-27T18:37:23Z
@@ -4473,9 +4473,9 @@ good-listener	f3e45a7060	2026-11-27T18:37:23Z
 google-ads-api	f527057831	2026-11-27T18:37:23Z
 google-artifactregistry-auth	e5c8f2d5da	2026-11-27T18:37:23Z
 google-auth-library	ae6bd2d879	2026-11-29T01:35:38Z
-google-closure-compiler	69120ef0b4	2026-12-03T15:01:32Z
-google-closure-compiler-java	69120ef0b4	2026-12-03T15:00:38Z
-google-closure-compiler-linux	69120ef0b4	2026-12-03T14:58:48Z
+google-closure-compiler	62502f10ea	2026-12-04T20:52:16Z
+google-closure-compiler-java	62502f10ea	2026-12-04T20:53:28Z
+google-closure-compiler-linux	62502f10ea	2026-12-04T20:50:07Z
 google-gax	a8db3a40d3	2026-11-27T18:37:23Z
 google-libphonenumber	bf05dae31c	2026-11-27T18:37:23Z
 google-logging-utils	56169aa817	2026-12-03T18:28:58Z
@@ -5354,7 +5354,7 @@ ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
 nitro	e89412a0b4	2026-11-28T01:43:37Z
-nitro-nightly	418d4e3d57	2026-12-04T19:57:47Z
+nitro-nightly	00b7084a3f	2026-12-04T20:07:18Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
 nock	f321708ea8	2026-11-28T14:16:18Z
@@ -6141,7 +6141,7 @@ request-promise-core	d2359bb670	2026-11-28T01:43:37Z
 require-from-string	3de527eb58	2026-11-29T01:35:38Z
 require-resolve	5c98550de0	2026-11-28T01:43:37Z
 requirejs-config-file	1e2a2dc6ff	2026-11-28T01:43:37Z
-resend	cf69baa0bf	2026-11-28T01:43:37Z
+resend	a96313c890	2026-12-04T20:54:11Z
 reset-css	d1e793fb35	2026-11-28T01:43:37Z
 resize-image-data	acb6110978	2026-11-28T01:43:37Z
 resolve-cwd	ada7a57f4e	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	a4a3606ba6	2026-12-04T11:55:25Z
+viem	363fdfde02	2026-12-04T20:39:38Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
