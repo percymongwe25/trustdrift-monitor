@@ -8203,3 +8203,29 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T22:32:46Z,2026-12-04T22:13:57Z,18.8,@turbo/darwin-arm64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T22:32:47Z,2026-12-02T18:44:53Z,3107.9,turbo-ignore,2.11.14-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T22:32:47Z,2026-12-04T22:15:12Z,17.6,turbo-ignore,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T23:02:46Z,2026-11-28T15:14:34Z,9108.2,react-resizable-panels,4.27.0,OK,line,0,0,,brianvaughn,False,False,30.1
+2026-12-04T23:02:46Z,2026-12-04T22:32:22Z,30.4,react-resizable-panels,4.27.1,OK,line,0,0,,brianvaughn,False,False,30.1
+2026-12-04T23:02:46Z,2026-12-02T18:44:22Z,3138.4,eslint-config-turbo,2.11.14-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:46Z,2026-12-04T22:15:03Z,47.7,eslint-config-turbo,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:46Z,2026-12-02T18:44:32Z,3138.2,@turbo/windows-64,2.11.14-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:46Z,2026-12-04T22:14:54Z,47.9,@turbo/windows-64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:47Z,2026-12-02T18:44:01Z,3138.8,@turbo/darwin-64,2.11.14-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:47Z,2026-12-04T22:13:49Z,49.0,@turbo/darwin-64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:47Z,2026-12-04T21:10:02Z,112.8,@analogjs/vite-plugin-angular,3.1.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:47Z,2026-12-04T22:25:55Z,36.9,@analogjs/vite-plugin-angular,3.1.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:48Z,2026-12-02T18:44:40Z,3138.1,@turbo/windows-arm64,2.11.14-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:48Z,2026-12-04T22:14:31Z,48.3,@turbo/windows-arm64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:48Z,2026-12-04T19:58:53Z,183.9,@openai/codex-responses-api-proxy,0.176.0-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:48Z,2026-12-04T21:42:23Z,80.4,@openai/codex-responses-api-proxy,0.176.0-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:49Z,2026-12-04T06:38:46Z,984.0,@mintlify/cli,4.1.134,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-04T23:02:49Z,2026-12-04T21:50:19Z,72.5,@mintlify/cli,4.1.135,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-04T23:02:49Z,2026-12-04T22:41:22Z,21.5,@mintlify/cli,4.1.136,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-04T23:02:54Z,2026-12-04T21:07:11Z,115.7,@analogjs/vitest-angular,3.1.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:54Z,2026-12-04T22:26:34Z,36.3,@analogjs/vitest-angular,3.1.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:54Z,2026-12-04T06:36:56Z,986.0,mint,4.3.134,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-04T23:02:54Z,2026-12-04T21:50:50Z,72.1,mint,4.3.135,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-04T23:02:54Z,2026-12-04T22:39:51Z,23.1,mint,4.3.136,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-04T23:02:55Z,2026-12-04T20:07:18Z,175.6,nitro-nightly,3.0.1-20261204-200427-87e67e0f,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:55Z,2026-12-04T22:15:00Z,47.9,nitro-nightly,3.0.1-20261204-221211-241119ae,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:02:55Z,2026-12-04T22:47:32Z,15.4,nitro-nightly,3.0.1-20261204-224512-68b734eb,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T23:03:00Z,2026-12-04T22:04:17Z,58.7,uuid-by-string,4.1.0,OK,overall,0,0,,danakt,False,False,30.1
