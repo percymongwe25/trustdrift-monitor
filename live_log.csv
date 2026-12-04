@@ -7867,3 +7867,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T17:37:19Z,2026-12-04T17:26:45Z,10.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204171815-b6611c1ec5dfb0011a16f40571b2a2577edb4d6d,OK,line,0,0,,GitHub Actions,True,True,12.8
 2026-12-04T17:37:22Z,2026-12-04T10:45:13Z,412.1,@strapi/logger,0.0.0-experimental.72226ef31a3aea90dd6aefc6345f070312ed70a0,OK,line,0,0,,bassel17,False,False,12.8
 2026-12-04T17:37:22Z,2026-12-04T17:17:23Z,20.0,@strapi/logger,0.0.0-experimental.1caeb12ec0cbae5ba180ac26d468894f9869f405,OK,line,0,0,,bassel17,False,False,12.8
+2026-12-04T18:02:38Z,2026-12-04T17:25:20Z,37.3,groq,7.0.0-next-major.20261204172340,OK,line,0,0,,sanity-svc.npm,False,True,17.2
+2026-12-04T18:02:38Z,2026-12-04T17:54:32Z,8.1,groq,7.0.0-next-major.20261204175243,OK,line,0,0,,sanity-svc.npm,False,True,17.2
