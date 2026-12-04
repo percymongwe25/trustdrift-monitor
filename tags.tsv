@@ -306,7 +306,7 @@
 @aws-sdk/credential-provider-sso	1ab4c03924	2026-12-04T19:45:42Z
 @aws-sdk/dsql-signer	ad9bcad401	2026-12-04T19:45:18Z
 @aws-sdk/endpoint-cache	f12b740005	2026-11-29T01:35:38Z
-@aws-sdk/middleware-logger	d638ddaeb8	2026-11-29T01:35:38Z
+@aws-sdk/middleware-logger	803dc7d4d4	2026-12-04T19:44:43Z
 @aws-sdk/middleware-sdk-api-gateway	b6635e1f55	2026-12-04T19:45:48Z
 @aws-sdk/rds-signer	ad9bcad401	2026-12-04T19:51:42Z
 @aws-sdk/region-config-resolver	22475d3729	2026-12-04T19:44:46Z
@@ -6671,7 +6671,7 @@ ttest	1e2a2dc6ff	2026-11-28T01:43:37Z
 ttl	551f503d8e	2026-11-28T01:43:37Z
 tunnel	84ecd06228	2026-11-28T01:43:37Z
 tunnel-agent	cca4616641	2026-11-28T01:43:37Z
-turbo	0d4bd8aba7	2026-12-02T18:44:33Z
+turbo	22f3aa4e74	2026-12-04T22:14:23Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
 turbo-ignore	e11d6af0f9	2026-12-04T22:15:12Z
@@ -6880,10 +6880,10 @@ vitest-websocket-mock	69ec026f6f	2026-11-28T01:43:37Z
 vitest-when	b642f7bd9c	2026-11-28T01:43:37Z
 vkbeautify	0fa30b6158	2026-11-28T01:43:37Z
 void-elements	2cf98bf3cc	2026-11-28T01:43:37Z
-volar-service-css	5a06a95090	2026-11-28T01:43:37Z
-volar-service-typescript	5a06a95090	2026-11-28T01:43:37Z
-volar-service-typescript-twoslash-queries	5a06a95090	2026-11-29T01:35:38Z
-volar-service-yaml	218588a7a2	2026-11-28T01:43:37Z
+volar-service-css	6cfafa8fa6	2026-12-04T23:25:05Z
+volar-service-typescript	6cfafa8fa6	2026-12-04T23:23:51Z
+volar-service-typescript-twoslash-queries	6cfafa8fa6	2026-12-04T23:23:54Z
+volar-service-yaml	8ea955ad74	2026-12-04T23:23:50Z
 vow-queue	7a24385a7a	2026-11-28T01:43:37Z
 vscode-css-languageservice	9a5cec6de1	2026-11-28T01:43:37Z
 vscode-json-languageservice	5f50df3916	2026-11-28T01:43:37Z
