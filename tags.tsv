@@ -1547,9 +1547,9 @@
 @netlify/zip-it-and-ship-it	6bf8e0b1d5	2026-12-02T10:34:35Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	975995a847	2026-12-03T23:51:00Z
-@next/env	975995a847	2026-12-03T23:51:28Z
-@next/eslint-plugin-next	975995a847	2026-12-03T23:50:54Z
+@next/bundle-analyzer	acbdf63898	2026-12-04T13:24:53Z
+@next/env	acbdf63898	2026-12-04T13:26:03Z
+@next/eslint-plugin-next	acbdf63898	2026-12-04T13:24:50Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -2069,13 +2069,13 @@
 @scalar/client-side-rendering	d488cf1498	2026-12-03T13:54:05Z
 @scalar/fastify-api-reference	6bce638ef8	2026-12-03T13:57:50Z
 @scalar/hono-api-reference	4daca3cc75	2026-12-03T13:55:50Z
-@scalar/json-magic	2a9b93c117	2026-12-03T13:53:07Z
+@scalar/json-magic	7fba58d133	2026-12-04T13:03:45Z
 @scalar/json-schema-validator	f815b023cc	2026-12-03T13:54:46Z
 @scalar/mock-server	5cd7e4983c	2026-11-27T08:52:51Z
 @scalar/nestjs-api-reference	1b12b072bb	2026-12-03T13:55:50Z
 @scalar/nextjs-api-reference	1a5775ed63	2026-12-04T13:04:41Z
 @scalar/oas-utils	8bd9faf580	2026-12-03T13:55:01Z
-@scalar/openapi-parser	d8bdacbb5a	2026-12-03T13:55:35Z
+@scalar/openapi-parser	2f3da4bbd9	2026-12-04T13:04:21Z
 @scalar/openapi-to-markdown	0b999ed661	2026-12-03T13:55:55Z
 @scalar/use-codemirror	2f7f52aeb0	2026-11-27T08:52:51Z
 @scalar/use-toasts	ea4f84b6d0	2026-11-30T12:54:00Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	899e5f822f	2026-12-04T12:17:54Z
+@supabase/cli-linux-x64	82d76abf41	2026-12-04T13:45:32Z
 @supabase/cli-linux-x64-musl	899e5f822f	2026-12-04T12:17:19Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	b96afeadf8	2026-12-02T22:17:11Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	975995a847	2026-12-03T23:52:40Z
+eslint-config-next	acbdf63898	2026-12-04T13:25:24Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -4151,7 +4151,7 @@ eslint-plugin-jest	c9751e4849	2026-11-27T18:37:23Z
 eslint-plugin-jest-dom	320dd57238	2026-11-27T18:37:23Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
-eslint-plugin-jsdoc	4b5fcb43ac	2026-12-04T01:04:47Z
+eslint-plugin-jsdoc	f037a62396	2026-12-04T13:59:30Z
 eslint-plugin-json	d2cf622039	2026-11-29T01:35:38Z
 eslint-plugin-json-format	8ba95b50ef	2026-11-27T18:37:23Z
 eslint-plugin-jsonc	b53eb5fff1	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	975995a847	2026-12-04T00:06:09Z
+next	acbdf63898	2026-12-04T13:36:40Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -6126,7 +6126,7 @@ remove-array-items	ada7a57f4e	2026-11-28T01:43:37Z
 remove-bom-stream	0ff4cd303a	2026-11-28T01:43:37Z
 remove-markdown	4208901c97	2026-11-30T18:32:08Z
 remove-trailing-separator	f24908651f	2026-11-28T01:43:37Z
-remove-trailing-spaces	886b91b3b2	2026-11-28T01:43:37Z
+remove-trailing-spaces	8c9ed1dfeb	2026-12-04T13:55:15Z
 repeat-element	d2359bb670	2026-11-28T01:43:37Z
 repeat-string	0ec5d7b3df	2026-11-28T01:43:37Z
 repeating	1e2a2dc6ff	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	8a7b5739b2	2026-12-04T12:24:59Z
+supabase	6ad8652b23	2026-12-04T13:50:05Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z

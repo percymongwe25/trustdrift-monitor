@@ -7564,3 +7564,29 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T13:32:53Z,2026-12-04T12:56:41Z,36.2,@materializeinc/sql-pretty,26.54.0-dev.0.25777,OK,line,0,0,,def-,False,False,30.0
 2026-12-04T13:32:53Z,2026-12-04T12:57:14Z,35.6,@materializeinc/sql-pretty,26.54.0-dev.0.25776,OK,line,0,0,,def-,False,False,30.0
 2026-12-04T13:32:53Z,2026-12-04T12:59:27Z,33.4,@materializeinc/sql-pretty,26.54.0-dev.0.25775,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T14:02:39Z,2026-12-03T23:51:28Z,851.2,@next/env,16.6.0-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:02:39Z,2026-12-04T13:26:03Z,36.6,@next/env,16.6.0-canary.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:02:39Z,2026-12-04T00:06:09Z,836.5,next,16.6.0-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:02:39Z,2026-12-04T13:36:40Z,26.0,next,16.6.0-canary.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:00Z,2026-12-03T23:50:54Z,852.1,@next/eslint-plugin-next,16.6.0-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:00Z,2026-12-04T13:24:50Z,38.2,@next/eslint-plugin-next,16.6.0-canary.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:00Z,2026-12-03T23:52:40Z,850.3,eslint-config-next,16.6.0-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:00Z,2026-12-04T13:25:24Z,37.6,eslint-config-next,16.6.0-canary.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:02Z,2026-12-03T13:53:07Z,1449.9,@scalar/json-magic,0.24.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:02Z,2026-12-04T13:03:45Z,59.3,@scalar/json-magic,0.24.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:02Z,2026-12-04T13:55:15Z,7.8,remove-trailing-spaces,1.0.10,OK,line,0,0,,ionicabizau,False,False,30.0
+2026-12-04T14:03:03Z,2026-12-04T13:28:54Z,34.2,supabase,3.6.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:03Z,2026-12-04T13:29:38Z,33.4,supabase,4.0.0-next.91,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:03Z,2026-12-04T13:47:40Z,15.4,supabase,3.6.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:03Z,2026-12-04T13:50:05Z,13.0,supabase,4.0.0-next.92,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:06Z,2026-12-04T01:04:47Z,778.3,eslint-plugin-jsdoc,65.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:06Z,2026-12-04T13:59:30Z,3.6,eslint-plugin-jsdoc,65.7.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:08Z,2026-12-04T12:17:54Z,105.2,@supabase/cli-linux-x64,4.0.0-next.90,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:08Z,2026-12-04T13:21:57Z,41.2,@supabase/cli-linux-x64,3.6.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:08Z,2026-12-04T13:24:32Z,38.6,@supabase/cli-linux-x64,4.0.0-next.91,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:08Z,2026-12-04T13:42:41Z,20.4,@supabase/cli-linux-x64,3.6.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:08Z,2026-12-04T13:45:32Z,17.6,@supabase/cli-linux-x64,4.0.0-next.92,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:09Z,2026-12-03T23:51:00Z,852.2,@next/bundle-analyzer,16.6.0-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:09Z,2026-12-04T13:24:53Z,38.3,@next/bundle-analyzer,16.6.0-canary.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:10Z,2026-12-03T13:55:35Z,1447.6,@scalar/openapi-parser,0.29.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T14:03:10Z,2026-12-04T13:04:21Z,58.8,@scalar/openapi-parser,0.29.33,OK,line,0,0,,GitHub Actions,True,True,30.0
