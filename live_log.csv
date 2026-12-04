@@ -7389,3 +7389,46 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T10:32:59Z,2026-12-04T00:44:10Z,588.8,@strapi/typescript-utils,0.0.0-next.af5c2414d51f356f5af3b58757c9315b335ab65e,OK,line,0,0,,bassel17,False,False,29.9
 2026-12-04T10:32:59Z,2026-12-04T09:40:15Z,52.7,@strapi/typescript-utils,0.0.0-experimental.604b41d7a40099d3b644773c2fc28dcc45bc17ed,OK,line,0,0,,bassel17,False,False,29.9
 2026-12-04T10:33:00Z,2026-12-04T09:35:18Z,57.7,@unocss/eslint-plugin,66.13.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:53:08Z,2026-12-04T09:40:59Z,72.2,viem,0.0.0-pr-5733-db0d6bc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:08Z,2026-12-04T10:07:59Z,45.2,viem,0.0.0-pr-5733-9ba2422,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:08Z,2026-12-04T10:49:40Z,3.5,viem,0.0.0-pr-5733-080d542,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:12Z,2026-12-04T09:27:40Z,85.5,supabase,4.0.0-next.87,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:12Z,2026-12-04T10:04:07Z,49.1,supabase,3.6.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:12Z,2026-12-04T10:08:59Z,44.2,supabase,4.0.0-next.88,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:18Z,2026-12-04T10:02:25Z,50.9,@supabase/cli-linux-x64,3.6.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:19Z,2026-12-04T10:00:07Z,53.2,groq,7.0.0-next-major.20261204095727,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-04T10:53:19Z,2026-12-04T10:26:44Z,26.6,groq,6.28.0-next.54,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-04T10:53:19Z,2026-12-04T10:30:22Z,22.9,groq,7.0.0-next-major.20261204102837,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-04T10:53:20Z,2026-12-04T10:01:35Z,51.8,@supabase/cli-linux-x64-musl,3.6.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:21Z,2026-12-01T23:30:31Z,3562.8,@posthog/plugin-utils,2.1.0,OK,overall,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-04T10:53:21Z,2026-12-04T10:40:39Z,12.7,@posthog/plugin-utils,2.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:21Z,2026-12-03T16:07:28Z,1125.9,@mastra/pg,1.40.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:21Z,2026-12-04T10:24:23Z,29.0,@mastra/pg,1.40.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:23Z,2026-12-03T08:50:09Z,1563.2,@posthog/webpack-plugin,1.9.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:23Z,2026-12-04T10:40:09Z,13.2,@posthog/webpack-plugin,1.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:23Z,2026-12-03T22:50:35Z,722.8,mastra,1.42.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:23Z,2026-12-04T10:31:29Z,21.9,mastra,1.42.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:42Z,2026-12-03T06:35:42Z,1698.0,appium-remote-debugger,19.1.38,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:42Z,2026-12-04T10:42:25Z,11.3,appium-remote-debugger,19.1.39,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:45Z,2026-12-04T08:39:35Z,134.2,@openai/codex-responses-api-proxy,0.176.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:45Z,2026-12-04T10:07:01Z,46.7,@openai/codex-responses-api-proxy,0.176.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:46Z,2026-12-01T23:30:54Z,3562.9,@posthog/rollup-plugin,1.7.0,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-04T10:53:46Z,2026-12-04T10:46:53Z,6.9,@posthog/rollup-plugin,1.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:46Z,2026-12-04T10:35:57Z,17.8,@renovatebot/osv-offline-db,4.5.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:47Z,2026-12-03T13:14:12Z,1299.6,proxy-chain,3.0.4-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:47Z,2026-12-04T10:49:46Z,4.0,proxy-chain,3.0.4-beta.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:48Z,2026-11-27T09:42:24Z,10151.4,@adonisjs/http-server,9.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:48Z,2026-12-04T10:40:48Z,13.0,@adonisjs/http-server,9.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:52Z,2026-12-02T09:28:04Z,2965.8,@microsoft/m365agentstoolkit-cli,1.1.20-beta.2026120209.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-04T10:53:52Z,2026-12-04T10:32:28Z,21.4,@microsoft/m365agentstoolkit-cli,1.1.20-alpha.77b19ae6de.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-04T10:53:54Z,2026-12-04T10:31:49Z,22.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204102808-069a7c0ac0358750fcf8a2e647663c9a06a6dec6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:54Z,2026-12-04T10:32:29Z,21.4,@strapi/logger,0.0.0-experimental.cc7da2499a96443ddb42e33c5aaae16316ba6e5d,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-04T10:53:54Z,2026-12-04T10:45:13Z,8.7,@strapi/logger,0.0.0-experimental.72226ef31a3aea90dd6aefc6345f070312ed70a0,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-04T10:53:55Z,2026-12-04T09:40:15Z,73.7,@strapi/typescript-utils,0.0.0-experimental.604b41d7a40099d3b644773c2fc28dcc45bc17ed,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-04T10:53:55Z,2026-12-04T10:33:19Z,20.6,@strapi/typescript-utils,0.0.0-experimental.cc7da2499a96443ddb42e33c5aaae16316ba6e5d,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-04T10:53:55Z,2026-12-04T10:46:35Z,7.3,@strapi/typescript-utils,0.0.0-experimental.72226ef31a3aea90dd6aefc6345f070312ed70a0,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-04T10:53:56Z,2026-12-04T10:50:49Z,3.1,@oozcitak/util,11.0.1,OK,overall,0,0,,oozcitak,False,False,30.0
+2026-12-04T10:53:57Z,2026-12-02T15:59:55Z,2574.0,@redocly/openapi-core,2.87.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:57Z,2026-12-04T10:52:03Z,1.9,@redocly/openapi-core,0.0.0-snapshot.1796381384,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:59Z,2026-12-03T23:38:44Z,675.3,react-native-reanimated,4.9.0-nightly-20261203-9abf7cd47,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T10:53:59Z,2026-12-04T10:47:25Z,6.6,react-native-reanimated,4.8.1,OK,line,0,0,,GitHub Actions,True,True,30.0
