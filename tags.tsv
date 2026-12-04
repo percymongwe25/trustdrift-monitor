@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	b4d044c227	2026-12-03T01:15:39Z
+@ckeditor/ckeditor5-easy-image	28e0ea5c86	2026-12-04T01:14:12Z
 @ckeditor/ckeditor5-format-painter	b4d044c227	2026-12-03T01:16:58Z
-@ckeditor/ckeditor5-image	b4d044c227	2026-12-03T01:14:19Z
-@ckeditor/ckeditor5-markdown-gfm	b4d044c227	2026-12-03T01:15:04Z
-@ckeditor/ckeditor5-remove-format	b4d044c227	2026-12-03T01:14:15Z
+@ckeditor/ckeditor5-image	28e0ea5c86	2026-12-04T01:13:33Z
+@ckeditor/ckeditor5-markdown-gfm	28e0ea5c86	2026-12-04T01:14:40Z
+@ckeditor/ckeditor5-remove-format	28e0ea5c86	2026-12-04T01:14:25Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	c4c15e0b1d	2026-11-28T07:13:35Z
 @milkdown/plugin-trailing	c4c15e0b1d	2026-11-28T07:14:00Z
 @milkdown/plugin-upload	c4c15e0b1d	2026-11-28T07:13:44Z
-@mintlify/cli	742f59b726	2026-12-04T00:42:08Z
+@mintlify/cli	cc5b7e5e57	2026-12-04T01:28:10Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	495fb27c0d	2026-12-03T22:56:02Z
+@openai/codex-responses-api-proxy	33d0c663ac	2026-12-04T01:12:12Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -4151,7 +4151,7 @@ eslint-plugin-jest	c9751e4849	2026-11-27T18:37:23Z
 eslint-plugin-jest-dom	320dd57238	2026-11-27T18:37:23Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
-eslint-plugin-jsdoc	6575843bc2	2026-12-01T13:33:29Z
+eslint-plugin-jsdoc	4b5fcb43ac	2026-12-04T01:04:47Z
 eslint-plugin-json	d2cf622039	2026-11-29T01:35:38Z
 eslint-plugin-json-format	8ba95b50ef	2026-11-27T18:37:23Z
 eslint-plugin-jsonc	b53eb5fff1	2026-11-27T18:37:23Z
