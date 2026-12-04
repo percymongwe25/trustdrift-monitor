@@ -7360,3 +7360,32 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T10:03:25Z,2026-12-04T09:22:12Z,41.2,@trigger.dev/schema-to-json,4.9.2,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-04T10:03:26Z,2026-12-04T09:30:37Z,32.8,@unocss/config,66.13.1,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-04T10:03:26Z,2026-12-04T09:35:28Z,28.0,@unocss/cli,66.13.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T10:32:38Z,2026-12-04T00:45:14Z,587.4,get-tsconfig,4.14.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:38Z,2026-12-04T10:19:31Z,13.1,get-tsconfig,4.14.5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:38Z,2026-12-04T09:32:11Z,60.5,apify-client,3.0.1-beta.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:39Z,2026-12-02T15:09:12Z,2603.5,@netlify/build,37.10.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:39Z,2026-12-04T09:47:35Z,45.1,@netlify/build,37.10.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:45Z,2026-12-03T22:44:32Z,708.2,@mastra/client-js,1.64.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:45Z,2026-12-04T10:25:22Z,7.4,@mastra/client-js,1.64.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:46Z,2026-12-02T09:27:06Z,2945.7,@microsoft/teamsfx-api,0.24.5-beta.2026120209.0,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-04T10:32:46Z,2026-12-04T10:29:59Z,2.8,@microsoft/teamsfx-api,0.24.5-alpha.77b19ae6de.0,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-04T10:32:47Z,2026-12-04T10:12:24Z,20.4,@aws-amplify/cli,14.7.0-rc.360fc9c58b2ba8f.0,OK,line,0,0,,aws-amplify-ops,False,False,29.9
+2026-12-04T10:32:55Z,2026-12-02T09:24:58Z,2948.0,@microsoft/m365-spec-parser,0.3.5-beta.2026120209.0,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-04T10:32:55Z,2026-12-04T10:28:42Z,4.2,@microsoft/m365-spec-parser,0.3.5-alpha.77b19ae6de.0,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-04T10:32:56Z,2026-12-04T03:36:13Z,416.7,@docusaurus/plugin-client-redirects,4.0.0-canary-7177,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:56Z,2026-12-04T09:46:49Z,46.1,@docusaurus/plugin-client-redirects,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:57Z,2026-12-04T03:50:52Z,402.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204034600-c7398c9485be106dfd80ef333fb2d46d4332e01d,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:57Z,2026-12-04T09:37:27Z,55.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204093229-ce19de703827995683555fc2ac1e8f9aec8595e8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:57Z,2026-12-04T09:40:57Z,52.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204093642-38fbe2f1dacd5522372a08051dbc52b3badf2f91,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:57Z,2026-12-04T09:58:17Z,34.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204095410-b9ced6abfbe6b7ce5d571632cfa6db04d89c0701,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:57Z,2026-12-04T10:03:29Z,29.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204095924-fa3e06c5b42e139cd75c396cb173c4f1b78eeed9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:57Z,2026-12-04T10:10:59Z,22.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204100708-056358d40738f43d48fcae902ba04e87fd7d80f9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:57Z,2026-12-04T10:21:18Z,11.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204101710-9571b1ef5bf56f43807f22eda55725c46c0e0520,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:57Z,2026-12-04T10:30:50Z,2.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204102559-61e96e865cbf38d1ae19615d788a2863fc668125,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:57Z,2026-12-04T10:31:49Z,1.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204102808-069a7c0ac0358750fcf8a2e647663c9a06a6dec6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T10:32:59Z,2026-12-04T00:44:08Z,588.8,@strapi/logger,0.0.0-next.af5c2414d51f356f5af3b58757c9315b335ab65e,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-04T10:32:59Z,2026-12-04T09:38:53Z,54.1,@strapi/logger,0.0.0-experimental.604b41d7a40099d3b644773c2fc28dcc45bc17ed,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-04T10:32:59Z,2026-12-04T10:32:29Z,0.5,@strapi/logger,0.0.0-experimental.cc7da2499a96443ddb42e33c5aaae16316ba6e5d,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-04T10:32:59Z,2026-12-04T00:44:10Z,588.8,@strapi/typescript-utils,0.0.0-next.af5c2414d51f356f5af3b58757c9315b335ab65e,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-04T10:32:59Z,2026-12-04T09:40:15Z,52.7,@strapi/typescript-utils,0.0.0-experimental.604b41d7a40099d3b644773c2fc28dcc45bc17ed,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-04T10:33:00Z,2026-12-04T09:35:18Z,57.7,@unocss/eslint-plugin,66.13.1,OK,line,0,0,,GitHub Actions,True,True,29.9

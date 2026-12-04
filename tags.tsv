@@ -247,7 +247,7 @@
 @aws-amplify/auth	31694287ea	2026-12-01T12:59:48Z
 @aws-amplify/backend-auth	3f26ffdf08	2026-11-27T05:00:24Z
 @aws-amplify/cache	ff6e58e891	2026-11-27T05:00:24Z
-@aws-amplify/cli	43e5571daa	2026-11-27T05:00:24Z
+@aws-amplify/cli	c92ebb279a	2026-12-04T10:12:24Z
 @aws-amplify/cli-core	c09e465615	2026-11-27T05:00:24Z
 @aws-amplify/client-config	eeac9e2d08	2026-11-27T05:00:24Z
 @aws-amplify/schema-generator	4c8c7fa873	2026-11-27T05:00:24Z
@@ -826,7 +826,7 @@
 @docusaurus/babel	aae4c847a9	2026-12-04T09:45:30Z
 @docusaurus/bundler	aae4c847a9	2026-12-04T09:47:01Z
 @docusaurus/logger	ebb2ea3eaf	2026-12-04T09:44:54Z
-@docusaurus/plugin-client-redirects	5d0425bf43	2026-12-04T03:36:13Z
+@docusaurus/plugin-client-redirects	ebb2ea3eaf	2026-12-04T09:46:49Z
 @docusaurus/plugin-content-blog	ebb2ea3eaf	2026-12-04T09:48:45Z
 @docusaurus/plugin-content-docs	ebb2ea3eaf	2026-12-04T09:47:20Z
 @docusaurus/plugin-content-pages	ebb2ea3eaf	2026-12-04T09:46:52Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	f531f51b1d	2026-12-04T03:50:52Z
+@graphql-mesh/string-interpolation	92ea92eb49	2026-12-04T10:31:49Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1362,7 +1362,7 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	bdfee63fd5	2026-11-27T05:00:24Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	089ce36c99	2026-12-03T22:44:32Z
+@mastra/client-js	3e28dd26a2	2026-12-04T10:25:22Z
 @mastra/libsql	326624ed01	2026-12-03T16:05:23Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	b93a9b5300	2026-12-03T16:07:28Z
@@ -1431,12 +1431,12 @@
 @microsoft/fast-colors	5b1b77c2d6	2026-11-27T05:00:24Z
 @microsoft/fetch-event-source	144c6bd50b	2026-11-27T05:00:24Z
 @microsoft/kiota-serialization-json	8e91aa60fc	2026-11-27T05:00:24Z
-@microsoft/m365-spec-parser	8bf74be345	2026-12-02T09:24:58Z
+@microsoft/m365-spec-parser	eecb0445d1	2026-12-04T10:28:42Z
 @microsoft/m365agentstoolkit-cli	1629afe06d	2026-12-02T09:28:04Z
 @microsoft/microsoft-graph-client	4ecd46e1db	2026-11-27T05:00:24Z
 @microsoft/recognizers-text-date-time	65c8f5065e	2026-11-27T05:00:24Z
 @microsoft/sp-image-helper	88f62e0a3f	2026-11-27T05:00:24Z
-@microsoft/teamsfx-api	b817d60070	2026-12-02T09:27:06Z
+@microsoft/teamsfx-api	039fbe392a	2026-12-04T10:29:59Z
 @microsoft/tsdoc	cab2782eb7	2026-11-27T05:00:24Z
 @microsoft/tsdoc-config	850d648b90	2026-11-27T05:00:24Z
 @microsoft/vally-cli	86bc092917	2026-12-02T18:34:46Z
@@ -1529,7 +1529,7 @@
 @nestjs/cli	4a9eb61208	2026-11-27T05:00:24Z
 @nestjs/sequelize	b9b8262df5	2026-11-27T05:00:24Z
 @netlify/api	32e208fd5c	2026-12-02T15:09:02Z
-@netlify/build	cbb80f213f	2026-12-02T15:09:12Z
+@netlify/build	59c4d22940	2026-12-04T09:47:35Z
 @netlify/build-info	1f03823b79	2026-11-29T01:35:38Z
 @netlify/cache	1bcaca31ad	2026-11-27T05:00:24Z
 @netlify/cache-utils	addb48217b	2026-11-27T05:00:24Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	73e01e347b	2026-12-03T12:58:04Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	4707728484	2026-12-03T13:00:10Z
-@strapi/logger	9a4db789e7	2026-12-04T00:44:08Z
-@strapi/typescript-utils	9a4db789e7	2026-12-04T00:44:10Z
+@strapi/logger	0a734c4b7a	2026-12-04T10:32:29Z
+@strapi/typescript-utils	0a734c4b7a	2026-12-04T09:40:15Z
 @streamdown/math	7b736f5fec	2026-11-27T08:52:51Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
@@ -2943,7 +2943,7 @@
 @unocss/cli	0f08f4aa1c	2026-12-04T09:35:28Z
 @unocss/config	0f08f4aa1c	2026-12-04T09:30:37Z
 @unocss/eslint-config	78787f2475	2026-11-27T08:52:51Z
-@unocss/eslint-plugin	78787f2475	2026-11-29T01:35:38Z
+@unocss/eslint-plugin	0f08f4aa1c	2026-12-04T09:35:18Z
 @unocss/webpack	0f08f4aa1c	2026-12-04T09:31:58Z
 @unovis/vue	7769ce1e21	2026-12-02T13:04:13Z
 @unpic/react	63498e83a9	2026-11-27T08:52:51Z
@@ -3262,7 +3262,7 @@ apache-arrow	4ac16c5c4f	2026-11-27T08:52:51Z
 apg-lite	c15d0194dc	2026-11-29T01:35:38Z
 api	fb51d1092a	2026-11-27T08:52:51Z
 api-ref-bundler	f24908651f	2026-12-02T22:25:40Z
-apify-client	a6108aae65	2026-12-04T09:32:11Z
+apify-client	2ff71b36dc	2026-12-04T09:32:11Z
 apollo-angular	7b7c3f3e92	2026-11-27T08:52:51Z
 apollo-client	aedb8e74c5	2026-11-29T01:35:38Z
 apollo-codegen-typescript	384e5f194a	2026-11-27T08:52:51Z
@@ -4438,7 +4438,7 @@ get-ready	938d55a48c	2026-11-29T01:35:38Z
 get-source	45af723e65	2026-11-27T18:37:23Z
 get-stdin	10ec22d2f7	2026-11-27T18:37:23Z
 get-stream	2118dc9761	2026-11-27T18:37:23Z
-get-tsconfig	d099b419b1	2026-12-04T00:45:14Z
+get-tsconfig	be9354a560	2026-12-04T10:19:31Z
 get-uri	a2c2bf4fb5	2026-11-27T18:37:23Z
 get-uv-event-loop-napi-h	e1f5b0ca88	2026-11-27T18:37:23Z
 getopts	25e75b9266	2026-11-27T18:37:23Z
