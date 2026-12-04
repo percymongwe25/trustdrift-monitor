@@ -6991,3 +6991,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T03:02:56Z,2026-12-04T02:23:07Z,39.8,@grafana/e2e-selectors,13.4.0-47235982807,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-04T03:32:37Z,2026-12-04T01:48:51Z,103.8,@materializeinc/sql-pretty,26.54.0-dev.0.25769,OK,line,0,0,,def-,False,False,30.0
 2026-12-04T03:32:37Z,2026-12-04T02:47:11Z,45.4,@materializeinc/sql-pretty,26.54.0-rc.1.25770,OK,line,0,0,,def-,False,False,30.0
+2026-12-04T04:02:36Z,2026-12-01T05:56:33Z,4206.1,@module-federation/webpack-bundler-runtime,0.0.0-feat-mf-deployment-sdk-20261201055247,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T04:02:36Z,2026-12-04T03:29:19Z,33.3,@module-federation/webpack-bundler-runtime,0.0.0-feat-enhanced-runtime-unification-20261204032449,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T04:02:37Z,2026-12-03T02:48:17Z,1514.3,@lexical/markdown,0.54.1-nightly.20261203.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T04:02:37Z,2026-12-04T02:39:38Z,83.0,@lexical/markdown,0.54.1-nightly.20261204.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T04:02:38Z,2026-12-03T02:48:45Z,1513.9,@lexical/react,0.54.1-nightly.20261203.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T04:02:38Z,2026-12-04T02:42:22Z,80.3,@lexical/react,0.54.1-nightly.20261204.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T04:02:40Z,2026-12-01T05:57:44Z,4204.9,@module-federation/manifest,0.0.0-feat-mf-deployment-sdk-20261201055247,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T04:02:40Z,2026-12-04T03:30:17Z,32.4,@module-federation/manifest,0.0.0-feat-enhanced-runtime-unification-20261204032449,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T04:02:41Z,2026-12-02T16:43:20Z,2119.4,@apollo/server,5.5.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T04:02:41Z,2026-12-04T04:00:34Z,2.1,@apollo/server,6.0.0-alpha.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T04:02:43Z,2026-12-01T05:58:05Z,4204.6,@module-federation/cli,0.0.0-feat-mf-deployment-sdk-20261201055247,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-04T04:02:43Z,2026-12-04T03:29:07Z,33.6,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261204032449,OK,line,0,0,,GitHub Actions,True,True,30.0

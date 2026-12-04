@@ -181,7 +181,7 @@
 @apollo/client-integration-nextjs	6a0a90c51d	2026-11-27T05:00:24Z
 @apollo/client-react-streaming	e3e6e7d156	2026-11-27T05:00:24Z
 @apollo/protobufjs	a32b878191	2026-11-27T05:00:24Z
-@apollo/server	ce1ebef1bd	2026-12-02T16:43:20Z
+@apollo/server	75a74b5eed	2026-12-04T04:00:34Z
 @apollo/server-gateway-interface	6bf118c45a	2026-11-27T05:00:24Z
 @apollo/server-plugin-response-cache	960e3731ca	2026-11-27T05:00:24Z
 @apollo/usage-reporting-protobuf	a2f819750e	2026-11-27T05:00:24Z
@@ -1282,8 +1282,8 @@
 @launchdarkly/session-replay	f47ddea537	2026-11-27T05:00:24Z
 @ledgerhq/cryptoassets-evm-signatures	5be3363583	2026-11-27T05:00:24Z
 @lexical/file	69445a3aec	2026-11-27T05:00:24Z
-@lexical/markdown	56c3a8cadb	2026-12-03T02:48:17Z
-@lexical/react	56c3a8cadb	2026-12-03T02:48:45Z
+@lexical/markdown	be496f6a5a	2026-12-04T02:39:38Z
+@lexical/react	be496f6a5a	2026-12-04T02:42:22Z
 @lezer/common	a07c57332c	2026-11-27T05:00:24Z
 @lezer/css	25639a8cb1	2026-11-27T05:00:24Z
 @lezer/generator	2a6bcb38bf	2026-11-27T05:00:24Z
@@ -1481,9 +1481,9 @@
 @modelcontextprotocol/server-memory	f7af49a963	2026-11-29T01:35:38Z
 @modelcontextprotocol/server-pdf	ed4de2be20	2026-11-27T05:00:24Z
 @modelcontextprotocol/server-sequential-thinking	4492737c0e	2026-11-27T05:00:24Z
-@module-federation/cli	e364ef4310	2026-12-01T05:58:05Z
-@module-federation/manifest	e364ef4310	2026-12-01T05:57:44Z
-@module-federation/webpack-bundler-runtime	e72fa59160	2026-12-01T05:56:33Z
+@module-federation/cli	adb4081ac0	2026-12-04T03:29:07Z
+@module-federation/manifest	adb4081ac0	2026-12-04T03:30:17Z
+@module-federation/webpack-bundler-runtime	5c04f6e63f	2026-12-04T03:29:19Z
 @modyfi/vite-plugin-yaml	62c215752a	2026-11-27T05:00:24Z
 @mollie/api-client	c80b675fad	2026-11-27T09:49:41Z
 @monaco-editor/react	8a95eb5b13	2026-11-29T01:35:38Z
