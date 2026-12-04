@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	28e0ea5c86	2026-12-04T01:14:12Z
-@ckeditor/ckeditor5-format-painter	b4d044c227	2026-12-03T01:16:58Z
+@ckeditor/ckeditor5-format-painter	28e0ea5c86	2026-12-04T01:15:45Z
 @ckeditor/ckeditor5-image	28e0ea5c86	2026-12-04T01:13:33Z
 @ckeditor/ckeditor5-markdown-gfm	28e0ea5c86	2026-12-04T01:14:40Z
 @ckeditor/ckeditor5-remove-format	28e0ea5c86	2026-12-04T01:14:25Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	cac71f4767	2026-12-04T00:45:29Z
+@materializeinc/sql-pretty	007203b5ed	2026-12-04T01:48:51Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -1519,7 +1519,7 @@
 @native-html/transient-render-engine	dfd1adac99	2026-11-27T05:00:24Z
 @neoconfetti/react	b642f7bd9c	2026-11-29T01:35:38Z
 @neon/auth	f128bbf670	2026-11-27T05:00:24Z
-@neon/config	f904a48de0	2026-12-03T02:36:34Z
+@neon/config	6afbe21076	2026-12-04T02:31:54Z
 @neondatabase/api-client	00477211de	2026-11-27T05:00:24Z
 @neondatabase/auth	5210ed2d61	2026-11-27T05:00:24Z
 @neondatabase/auth-ui	dfe3273f80	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	937a61c8a6	2026-12-01T04:08:56Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	33d0c663ac	2026-12-04T01:12:12Z
+@openai/codex-responses-api-proxy	498c8a5e3e	2026-12-04T02:13:37Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1958,7 +1958,7 @@
 @remix-run/fetch-proxy	8a9376301d	2026-11-27T08:52:51Z
 @remix-run/fetch-router	05a4b223f2	2026-11-27T08:52:51Z
 @remix-run/file-storage-s3	62c215752a	2026-11-27T08:52:51Z
-@remix-run/node-fetch-server	05a4b223f2	2026-11-27T08:52:51Z
+@remix-run/node-fetch-server	f24908651f	2026-12-04T02:26:54Z
 @remix-run/render-middleware	62c215752a	2026-11-27T08:52:51Z
 @remix-run/route-config	9709acbf64	2026-11-27T08:52:51Z
 @remix-run/server-runtime	76d1e64c67	2026-11-27T08:52:51Z
@@ -2016,7 +2016,7 @@
 @rsdoctor/webpack-plugin	d45966acce	2026-11-27T08:52:51Z
 @rspack/cli	09fdc5714b	2026-12-03T07:28:40Z
 @rspack/dev-server	03814dcc27	2026-11-28T08:09:34Z
-@rspack/plugin-react-refresh	7cb5000b9c	2026-11-29T01:35:38Z
+@rspack/plugin-react-refresh	90fb1c1b26	2026-12-04T02:13:20Z
 @rstest/core	371c42a93d	2026-11-27T11:54:06Z
 @rushstack/eslint-patch	0618f618e1	2026-11-27T08:52:51Z
 @rushstack/eslint-plugin	eb896e2844	2026-11-27T08:52:51Z
@@ -2156,7 +2156,7 @@
 @sindresorhus/slugify	292975deb0	2026-11-29T01:35:38Z
 @size-limit/file	c8ab3b7f8d	2026-11-27T08:52:51Z
 @size-limit/webpack	c8ab3b7f8d	2026-11-27T08:52:51Z
-@slack/web-api	f80eb7a23f	2026-11-27T08:52:51Z
+@slack/web-api	aa55fdeae0	2026-12-04T01:09:09Z
 @slidev/parser	20ca91e929	2026-11-29T09:45:16Z
 @slorber/static-site-generator-webpack-plugin	d10240b030	2026-11-27T08:52:51Z
 @smithy/config-resolver	8ef9104c19	2026-11-27T08:52:51Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	595bb85964	2026-12-04T00:37:25Z
+groq	2d33c32ed5	2026-12-04T02:24:33Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z

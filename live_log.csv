@@ -6935,3 +6935,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T02:02:51Z,2026-12-04T02:00:09Z,2.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261204015650-43befb38f97d747c0ad6dff03892e7d8d9c70daa,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-04T02:02:52Z,2026-12-04T00:29:17Z,93.6,@prisma/orm-family-sql,8.0.1-dev.52,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-04T02:02:52Z,2026-12-04T01:06:04Z,56.8,@prisma/orm-family-sql,8.0.1-dev.53,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-04T02:32:39Z,2026-12-03T01:16:58Z,1515.7,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261203.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-04T02:32:39Z,2026-12-04T01:15:45Z,76.9,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261204.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-04T02:32:40Z,2026-12-04T00:45:29Z,107.2,@materializeinc/sql-pretty,26.54.0-dev.0.25768,OK,line,0,0,,def-,False,False,29.9
+2026-12-04T02:32:40Z,2026-12-04T01:48:51Z,43.8,@materializeinc/sql-pretty,26.54.0-dev.0.25769,OK,line,0,0,,def-,False,False,29.9
+2026-12-04T02:32:42Z,2026-12-04T01:09:09Z,83.5,@slack/web-api,8.6.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T02:32:42Z,2026-12-04T02:13:20Z,19.4,@rspack/plugin-react-refresh,2.0.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T02:32:42Z,2026-12-04T02:26:54Z,5.8,@remix-run/node-fetch-server,1.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T02:32:43Z,2026-12-04T00:37:25Z,115.3,groq,7.0.0-next-major.20261204003538,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-04T02:32:43Z,2026-12-04T02:23:51Z,8.9,groq,7.0.0-next-major.20261204021712,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-04T02:32:43Z,2026-12-04T02:24:33Z,8.2,groq,7.0.0-next-major.20261204022159,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-04T02:32:44Z,2026-12-03T02:36:34Z,1436.2,@neon/config,1.14.16,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-04T02:32:44Z,2026-12-04T02:31:54Z,0.8,@neon/config,1.14.17,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-04T02:32:44Z,2026-12-04T01:12:12Z,80.5,@openai/codex-responses-api-proxy,0.175.0-alpha.28,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T02:32:44Z,2026-12-04T02:03:11Z,29.5,@openai/codex-responses-api-proxy,0.176.0-alpha.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T02:32:44Z,2026-12-04T02:13:37Z,19.1,@openai/codex-responses-api-proxy,0.174.0,OK,line,0,0,,GitHub Actions,True,True,29.9
