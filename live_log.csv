@@ -7205,3 +7205,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-04T08:03:03Z,2026-12-04T07:47:53Z,15.2,appium-uiautomator2-server,11.6.5,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-04T08:03:03Z,2026-12-04T05:34:37Z,148.4,@openai/codex-responses-api-proxy,0.176.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,30.1
 2026-12-04T08:03:03Z,2026-12-04T07:04:05Z,59.0,@openai/codex-responses-api-proxy,0.176.0-alpha.3,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-04T08:32:36Z,2026-12-04T06:38:19Z,114.3,@sentry/cli,4.0.0,OK,overall,0,0,,sentry-bot,False,False,29.9
+2026-12-04T08:32:36Z,2026-12-04T08:09:40Z,22.9,@sentry/cli,4.0.1,OK,overall,0,0,,sentry-bot,False,False,29.9
+2026-12-04T08:32:37Z,2026-12-04T03:20:17Z,312.3,@mintlify/cli,4.1.133,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-04T08:32:37Z,2026-12-04T06:38:46Z,113.9,@mintlify/cli,4.1.134,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-04T08:32:41Z,2026-12-03T08:37:03Z,1435.6,apify-client,3.0.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T08:32:41Z,2026-12-04T07:58:44Z,33.9,apify-client,3.0.1-beta.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T08:32:41Z,2026-12-04T08:07:59Z,24.7,apify-client,3.0.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T08:32:43Z,2026-12-04T03:18:27Z,314.3,mint,4.3.133,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-04T08:32:43Z,2026-12-04T06:36:56Z,115.8,mint,4.3.134,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-04T08:32:43Z,2026-12-04T07:53:40Z,39.1,@asyncapi/protobuf-schema-parser,4.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T08:32:43Z,2026-12-04T08:24:37Z,8.1,typescript-native-bridge,6.0.3-bridge.20.tsgo.7.0.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-04T08:32:43Z,2026-12-01T14:24:10Z,3968.6,@iconify/json,2.2.565,OK,line,0,0,,cyberalien,False,False,29.9
+2026-12-04T08:32:43Z,2026-12-04T06:49:03Z,103.7,@iconify/json,2.2.566,OK,line,0,0,,cyberalien,False,False,29.9
+2026-12-04T08:32:44Z,2026-12-04T06:29:30Z,123.2,@iconify-json/material-symbols,1.2.102,OK,line,0,0,,cyberalien,False,False,29.9
+2026-12-04T08:32:44Z,2026-12-03T23:33:21Z,539.4,@payloadcms/plugin-seo,4.0.0-internal.a3f6c98,OK,line,0,0,,elliotpayload,False,False,29.9
+2026-12-04T08:32:44Z,2026-12-04T07:23:45Z,69.0,@payloadcms/plugin-seo,4.0.0-canary.20261204,OK,line,0,0,,GitHub Actions,True,True,29.9
