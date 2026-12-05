@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	3f68527b2c	2026-12-05T21:33:51Z
+@astryxdesign/cli	9b32ef7f6b	2026-12-05T22:31:48Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	afffe9762f	2026-12-05T20:10:31Z
+@graphql-mesh/string-interpolation	27387f49fa	2026-12-05T22:51:43Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z

@@ -9115,3 +9115,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T23:02:40Z,2026-12-05T01:06:14Z,1316.4,@expo/turtle-spawn,28.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T23:02:40Z,2026-12-05T21:41:53Z,80.8,@expo/turtle-spawn,28.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T23:25:29Z,2026-12-05T23:04:45Z,20.7,@octokit/types,19.0.0,OK,overall,0,0,,GitHub Actions,True,True,22.8
+2026-12-05T23:37:42Z,2026-12-05T21:33:51Z,123.9,@astryxdesign/cli,0.7.20-canary.g5b71ff7,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-05T23:37:42Z,2026-12-05T22:31:48Z,65.9,@astryxdesign/cli,0.7.20-canary.g2f30a88,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-05T23:37:43Z,2026-12-05T20:10:31Z,207.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205200659-f15157161df8a15fb5edb6a16af315dffc9ce89e,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-05T23:37:43Z,2026-12-05T22:06:21Z,91.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205220114-f15157161df8a15fb5edb6a16af315dffc9ce89e,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-05T23:37:43Z,2026-12-05T22:44:44Z,53.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205223958-4ac920752b4196531fe6effd82b64f2d72840c60,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-05T23:37:43Z,2026-12-05T22:51:43Z,46.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205224226-c1cbdb7c6099bcac8585cd50ce5ef14917da9b69,OK,line,0,0,,GitHub Actions,True,True,12.2
