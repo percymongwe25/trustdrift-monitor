@@ -8761,3 +8761,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T13:02:37Z,2026-12-05T12:22:57Z,39.7,@openai/codex-responses-api-proxy,0.176.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T13:02:38Z,2026-12-05T11:28:23Z,94.2,@astryxdesign/cli,0.7.20-canary.ge3e4db0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T13:02:38Z,2026-12-05T12:36:29Z,26.2,@astryxdesign/cli,0.7.20-canary.gfd1b513,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T13:32:37Z,2026-12-05T13:19:05Z,13.5,hast-util-raw,9.2.2,OK,line,0,0,,wooorm,False,False,30.0
+2026-12-05T13:32:38Z,2026-12-05T12:28:33Z,64.1,@mtcute/file-id,0.32.9,OK,overall,0,0,,teidesu,False,True,30.0
+2026-12-05T13:32:38Z,2026-12-05T11:39:15Z,113.4,node-html-parser,9.0.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T13:32:38Z,2026-12-05T12:14:51Z,77.8,node-html-parser,9.0.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T13:32:38Z,2026-12-05T01:16:51Z,735.8,viem,0.0.0-pr-5736-3215f8a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T13:32:38Z,2026-12-05T12:40:38Z,52.0,viem,0.0.0-pr-5733-89027d5,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -1495,7 +1495,7 @@
 @moq/msf	acb6110978	2026-11-27T05:00:24Z
 @msw/cloudflare	86216e164a	2026-11-27T05:00:24Z
 @msw/playwright	3e0ecdd3a7	2026-11-29T01:35:38Z
-@mtcute/file-id	84960a9ec1	2026-11-27T05:00:24Z
+@mtcute/file-id	d7aa20268e	2026-12-05T12:28:33Z
 @mtcute/html-parser	2dd6bc4d20	2026-11-27T05:00:24Z
 @mui/x-date-pickers	8ba0c3c7ad	2026-12-03T11:36:59Z
 @mui/x-date-pickers-pro	8ba0c3c7ad	2026-12-03T11:37:20Z
@@ -4549,7 +4549,7 @@ hast-util-is-element	ada7a57f4e	2026-11-27T18:37:23Z
 hast-util-is-event-handler	246b46aea8	2026-11-27T18:37:23Z
 hast-util-parse-selector	1e2a2dc6ff	2026-11-29T01:35:38Z
 hast-util-phrasing	246b46aea8	2026-11-27T18:37:23Z
-hast-util-raw	4ba8efeda2	2026-11-27T18:37:23Z
+hast-util-raw	ffc851cb52	2026-12-05T13:19:05Z
 hast-util-sanitize	d1e793fb35	2026-11-27T18:37:23Z
 hast-util-select	ed2e02ad12	2026-11-29T01:35:38Z
 hast-util-to-estree	9334e41592	2026-11-29T01:35:38Z
@@ -5373,7 +5373,7 @@ node-gyp-build	c54180f291	2026-11-28T01:43:37Z
 node-gyp-build-optional-packages	42d77b4843	2026-11-28T01:43:37Z
 node-html-better-parser	74033e9aee	2026-11-28T01:43:37Z
 node-html-markdown	0ff4cd303a	2026-11-28T01:43:37Z
-node-html-parser	b09873b3ba	2026-12-05T11:39:15Z
+node-html-parser	713d39f024	2026-12-05T12:14:51Z
 node-mock-http	0ae94227bd	2026-11-28T01:43:37Z
 node-mocks-http	3819b69441	2026-11-29T01:35:38Z
 node-opcua-alarm-condition	31b722faf5	2026-12-04T17:00:02Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	c2fa9658a0	2026-12-05T01:16:51Z
+viem	a2b3b9abcd	2026-12-05T12:40:38Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
