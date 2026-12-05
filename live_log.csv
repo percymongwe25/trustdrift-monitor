@@ -8518,3 +8518,42 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T05:02:42Z,2026-12-05T02:37:43Z,145.0,@openai/codex-responses-api-proxy,0.176.0-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T05:02:42Z,2026-12-05T04:05:12Z,57.5,@openai/codex-responses-api-proxy,0.176.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T05:02:43Z,2026-12-05T04:49:00Z,13.7,@urql/exchange-graphcache,9.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:37Z,2026-12-04T05:19:27Z,1453.2,playwright,1.66.0-alpha-2026-12-04,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:37Z,2026-12-05T05:18:11Z,14.4,playwright,1.66.0-alpha-2026-12-05,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:40Z,2026-12-04T05:18:40Z,1454.0,@playwright/test,1.66.0-alpha-2026-12-04,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:40Z,2026-12-05T05:17:14Z,15.4,@playwright/test,1.66.0-alpha-2026-12-05,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:43Z,2026-12-04T21:07:38Z,505.1,@astryxdesign/cli,0.7.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:43Z,2026-12-05T04:36:01Z,56.7,@astryxdesign/cli,0.7.20-canary.g1bf2554,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:43Z,2026-12-05T05:31:07Z,1.6,@astryxdesign/cli,0.7.20-canary.gf7d0b56,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:45Z,2026-12-04T08:09:41Z,1283.1,@sentry/mcp-server,4.0.1,OK,overall,0,0,,sentry-bot,False,False,30.0
+2026-12-05T05:32:45Z,2026-12-05T04:12:49Z,79.9,@sentry/mcp-server,4.1.0,OK,overall,0,0,,sentry-bot,False,False,30.0
+2026-12-05T05:32:47Z,2026-12-04T07:15:39Z,1337.1,@expressots/cli,4.5.0,OK,line,0,0,,rsaz,False,False,30.0
+2026-12-05T05:32:47Z,2026-12-05T05:30:38Z,2.1,@expressots/cli,4.5.1,OK,line,0,0,,rsaz,False,False,30.0
+2026-12-05T05:32:48Z,2026-12-05T03:45:49Z,107.0,@clerk/react-router,3.7.16-canary.v20261205034022,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:48Z,2026-12-05T04:04:18Z,88.5,@clerk/react-router,3.7.16-canary.v20261205035923,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:49Z,2026-12-05T03:49:16Z,103.5,@materializeinc/sql-pretty,26.54.0-dev.0.25805,OK,line,0,0,,def-,False,False,30.0
+2026-12-05T05:32:49Z,2026-12-05T04:10:22Z,82.4,@materializeinc/sql-pretty,26.54.0-dev.0.25806,OK,line,0,0,,def-,False,False,30.0
+2026-12-05T05:32:50Z,2026-12-04T04:31:21Z,1501.5,@react-native/dev-middleware,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:50Z,2026-12-05T04:14:20Z,78.5,@react-native/dev-middleware,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:51Z,2026-12-04T04:33:15Z,1499.6,@react-native/debugger-frontend,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:51Z,2026-12-05T04:17:04Z,75.8,@react-native/debugger-frontend,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:52Z,2026-12-04T04:31:34Z,1501.3,@react-native/virtualized-lists,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:52Z,2026-12-05T04:16:45Z,76.1,@react-native/virtualized-lists,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:52Z,2026-12-04T04:42:32Z,1490.3,react-native,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:32:52Z,2026-12-05T04:28:37Z,64.2,react-native,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:08Z,2026-12-04T04:30:40Z,1502.5,@react-native/gradle-plugin,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:08Z,2026-12-05T04:14:39Z,78.5,@react-native/gradle-plugin,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:08Z,2026-12-04T04:30:05Z,1503.1,@react-native/community-cli-plugin,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:08Z,2026-12-05T04:15:24Z,77.7,@react-native/community-cli-plugin,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:09Z,2026-12-04T04:29:26Z,1503.7,@react-native/debugger-shell,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:09Z,2026-12-05T04:14:14Z,78.9,@react-native/debugger-shell,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:09Z,2026-12-04T04:31:06Z,1502.1,@react-native/babel-preset,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:09Z,2026-12-05T04:15:31Z,77.6,@react-native/babel-preset,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:11Z,2026-12-04T04:30:40Z,1502.5,@react-native/metro-babel-transformer,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:11Z,2026-12-05T04:15:20Z,77.8,@react-native/metro-babel-transformer,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:11Z,2026-12-04T04:29:57Z,1503.2,@react-native/metro-config,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:11Z,2026-12-05T04:14:50Z,78.4,@react-native/metro-config,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:12Z,2026-12-04T04:29:27Z,1503.8,@react-native/asset-utils,0.90.0-nightly-20261204-82ae0577d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:12Z,2026-12-05T04:13:52Z,79.3,@react-native/asset-utils,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:12Z,2026-12-05T03:34:44Z,118.5,@swc/core-linux-arm64-gnu,1.16.29-nightly-20261205.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T05:33:12Z,2026-12-05T04:50:21Z,42.8,@swc/core-linux-arm64-gnu,1.16.30-nightly-20261205.1,OK,line,0,0,,GitHub Actions,True,True,30.0
