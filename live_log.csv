@@ -8351,3 +8351,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T02:02:41Z,2026-12-05T01:06:10Z,56.5,@expo/logger,28.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T02:02:42Z,2026-12-04T20:32:13Z,330.5,@expo/turtle-spawn,28.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T02:02:42Z,2026-12-05T01:06:14Z,56.5,@expo/turtle-spawn,28.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:32:37Z,2026-12-05T00:15:10Z,137.5,@ckeditor/ckeditor5-image,49.2.1-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-05T02:32:37Z,2026-12-05T01:13:35Z,79.0,@ckeditor/ckeditor5-image,0.0.0-nightly-20261205.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-05T02:32:39Z,2026-12-05T00:13:44Z,138.9,@ckeditor/ckeditor5-remove-format,49.2.1-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-05T02:32:39Z,2026-12-05T01:12:47Z,79.9,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261205.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-05T02:32:40Z,2026-12-02T10:00:58Z,3871.7,@univerjs/sheets-numfmt,1.7.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:32:40Z,2026-12-05T01:15:26Z,77.2,@univerjs/sheets-numfmt,1.6.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:32:43Z,2026-12-05T00:14:30Z,138.2,@ckeditor/ckeditor5-markdown-gfm,49.2.1-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-05T02:32:43Z,2026-12-05T01:13:01Z,79.7,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261205.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-05T02:32:45Z,2026-12-05T00:16:20Z,136.4,@ckeditor/ckeditor5-easy-image,49.2.1-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-05T02:32:45Z,2026-12-05T01:14:43Z,78.0,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261205.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-05T02:32:46Z,2026-12-02T09:59:02Z,3873.7,@univerjs/sheets-numfmt-ui,1.7.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:32:46Z,2026-12-05T01:16:06Z,76.7,@univerjs/sheets-numfmt-ui,1.6.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:32:47Z,2026-11-30T16:59:03Z,6333.7,react-native-quick-crypto,2.0.0-alpha.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:32:47Z,2026-12-05T01:22:44Z,70.1,react-native-quick-crypto,2.0.0-alpha.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:32:48Z,2026-12-04T22:41:22Z,231.4,@mintlify/cli,4.1.136,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-05T02:32:48Z,2026-12-05T01:42:18Z,50.5,@mintlify/cli,4.1.137,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-05T02:32:54Z,2026-12-01T01:43:02Z,5809.9,apps,2.0.0-next.4,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-05T02:32:54Z,2026-12-05T00:54:09Z,98.7,apps,0.0.1-beta.149,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-05T02:32:54Z,2026-12-05T00:59:24Z,93.5,apps,0.0.1-beta.150,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-05T02:32:56Z,2026-12-04T01:27:57Z,1505.0,@google/gemini-cli,0.73.0-nightly.20261204.gd2d10b90a,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-05T02:32:56Z,2026-12-05T01:25:00Z,67.9,@google/gemini-cli,0.73.0-nightly.20261205.g8ba1fdb29,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-05T02:33:00Z,2026-12-04T23:59:21Z,153.6,@salesforce/cli,2.162.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:33:00Z,2026-12-05T01:25:41Z,67.3,@salesforce/cli,2.161.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:33:11Z,2026-12-04T22:39:51Z,233.3,mint,4.3.136,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-05T02:33:11Z,2026-12-05T01:43:21Z,49.8,mint,4.3.137,OK,line,0,0,,GitHub Actions,True,False,30.0
