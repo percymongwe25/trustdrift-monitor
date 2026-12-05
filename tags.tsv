@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	a2e21af45a	2026-12-04T20:33:50Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	db0e85154e	2026-12-05T02:37:43Z
+@openai/codex-responses-api-proxy	c9aae66e85	2026-12-05T04:05:12Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2405,16 +2405,16 @@
 @swaggerexpert/cookie	4492737c0e	2026-11-27T08:52:51Z
 @swaggerexpert/json-pointer	69d6b79081	2026-11-29T01:35:38Z
 @swc/cli	f128bbf670	2026-11-27T08:52:51Z
-@swc/core	41a0905841	2026-12-05T03:34:18Z
+@swc/core	398d94c671	2026-12-05T04:50:05Z
 @swc/core-darwin-arm64	677d999c4b	2026-12-05T03:33:21Z
 @swc/core-darwin-x64	677d999c4b	2026-12-05T03:35:47Z
 @swc/core-linux-arm-gnueabihf	677d999c4b	2026-12-05T03:34:05Z
 @swc/core-linux-arm64-gnu	677d999c4b	2026-12-05T03:34:44Z
 @swc/core-linux-arm64-musl	677d999c4b	2026-12-05T03:34:23Z
-@swc/core-linux-ppc64-gnu	e224d7e7a4	2026-11-27T08:52:51Z
-@swc/core-linux-s390x-gnu	e224d7e7a4	2026-11-27T08:52:51Z
-@swc/core-linux-x64-gnu	e224d7e7a4	2026-11-27T08:52:51Z
-@swc/core-linux-x64-musl	677d999c4b	2026-12-05T03:34:18Z
+@swc/core-linux-ppc64-gnu	b416c566c7	2026-12-05T04:50:49Z
+@swc/core-linux-s390x-gnu	b416c566c7	2026-12-05T04:50:54Z
+@swc/core-linux-x64-gnu	677d999c4b	2026-12-05T04:52:18Z
+@swc/core-linux-x64-musl	b416c566c7	2026-12-05T04:50:26Z
 @swc/core-win32-arm64-msvc	677d999c4b	2026-12-05T03:34:04Z
 @swc/core-win32-ia32-msvc	677d999c4b	2026-12-05T03:34:59Z
 @swc/core-win32-x64-msvc	677d999c4b	2026-12-05T03:39:59Z
@@ -2960,7 +2960,7 @@
 @upstash/redis	d0ef68ada7	2026-12-05T00:28:30Z
 @upstash/vector	3ab3750600	2026-11-27T08:52:51Z
 @urql/exchange-auth	7ac2d25a2d	2026-11-27T08:52:51Z
-@urql/exchange-graphcache	ef7f30a4cf	2026-11-27T08:52:51Z
+@urql/exchange-graphcache	898614463c	2026-12-05T04:49:00Z
 @use-gesture/react	586e5e6265	2026-11-29T01:35:38Z
 @usebruno/cli	65df83df6a	2026-11-29T01:35:38Z
 @usebruno/js	c22e309b84	2026-11-27T08:52:51Z
@@ -3953,7 +3953,7 @@ detective-sass	8643b548f9	2026-11-29T01:35:38Z
 detective-scss	d0318a8cab	2026-11-27T18:37:23Z
 detective-typescript	195206cb04	2026-11-27T18:37:23Z
 devextreme-angular	9fcea4bc9e	2026-12-03T12:03:41Z
-devtools-protocol	c0c2d009da	2026-12-04T04:31:03Z
+devtools-protocol	97793ed6c8	2026-12-05T04:35:23Z
 dezalgo	7b736f5fec	2026-11-27T18:37:23Z
 diagnostic-channel	62c215752a	2026-11-27T18:37:23Z
 diagnostics	76ebd7e8e1	2026-11-27T18:37:23Z
@@ -5450,7 +5450,7 @@ onecolor	90147a7ff5	2026-11-28T01:43:37Z
 oneline	8020a1a0ec	2026-11-28T01:43:37Z
 onnxruntime-common	77076a3afa	2026-11-28T01:43:37Z
 open-color	8d6dbc581c	2026-11-28T01:43:37Z
-openai	bda5959d1f	2026-12-05T03:17:23Z
+openai	db6dab6620	2026-12-05T04:31:40Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
