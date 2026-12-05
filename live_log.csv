@@ -8655,3 +8655,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T08:09:50Z,2026-12-05T08:06:57Z,2.9,@typescript/typescript-win32-arm64,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,12.3
 2026-12-05T08:09:50Z,2026-12-04T18:18:42Z,831.1,@typescript/typescript-linux-arm,7.1.1-rc,OK,line,0,0,,microsoft1es,False,False,12.3
 2026-12-05T08:09:50Z,2026-12-05T08:08:41Z,1.2,@typescript/typescript-linux-arm,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,12.3
+2026-12-05T08:32:38Z,2026-12-04T18:25:58Z,846.7,typescript,7.1.1-rc,OK,line,0,0,,microsoft1es,False,False,22.8
+2026-12-05T08:32:38Z,2026-12-05T08:13:34Z,19.1,typescript,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,22.8
+2026-12-05T08:32:40Z,2026-12-04T18:20:17Z,852.4,@typescript/typescript-linux-x64,7.1.1-rc,OK,line,0,0,,microsoft1es,False,False,22.8
+2026-12-05T08:32:40Z,2026-12-05T08:06:50Z,25.8,@typescript/typescript-linux-x64,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,22.8
+2026-12-05T08:32:40Z,2026-12-05T06:37:37Z,115.0,@astryxdesign/cli,0.7.20-canary.g8731326,OK,line,0,0,,GitHub Actions,True,True,22.8
+2026-12-05T08:32:40Z,2026-12-05T07:30:31Z,62.1,@astryxdesign/cli,0.7.20-canary.g5b5e3ae,OK,line,0,0,,GitHub Actions,True,True,22.8
+2026-12-05T08:32:40Z,2026-12-05T08:32:02Z,0.6,@astryxdesign/cli,0.7.20-canary.g02d2bbe,OK,line,0,0,,GitHub Actions,True,True,22.8

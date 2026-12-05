@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	5a89e6f9ee	2026-12-05T06:37:37Z
+@astryxdesign/cli	6b5eece934	2026-12-05T08:32:02Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -2873,7 +2873,7 @@
 @typescript/typescript-linux-ppc64	5a720c6e95	2026-12-04T18:18:33Z
 @typescript/typescript-linux-riscv64	5a720c6e95	2026-12-04T18:20:06Z
 @typescript/typescript-linux-s390x	5a720c6e95	2026-12-04T18:18:11Z
-@typescript/typescript-linux-x64	060f4e5540	2026-12-04T18:20:17Z
+@typescript/typescript-linux-x64	5a8aef1b51	2026-12-05T08:06:50Z
 @typescript/typescript-netbsd-arm64	5a720c6e95	2026-12-04T18:18:23Z
 @typescript/typescript-netbsd-x64	5a720c6e95	2026-12-04T18:18:26Z
 @typescript/typescript-openbsd-arm64	5a720c6e95	2026-12-04T18:19:02Z
@@ -6702,7 +6702,7 @@ typedoc-plugin-coverage	67b5029d59	2026-11-28T01:43:37Z
 typedoc-plugin-frontmatter	8f2c3a0da1	2026-11-28T01:43:37Z
 typedoc-plugin-markdown	751b30e1cd	2026-11-28T01:43:37Z
 typesafe-path	7752b9f2a2	2026-11-28T01:43:37Z
-typescript	8b6e05069f	2026-12-04T18:25:58Z
+typescript	c4b606c736	2026-12-05T08:13:34Z
 typescript-auto-import-cache	3e74d16c8d	2026-11-28T01:43:37Z
 typescript-collections	a573a96489	2026-11-28T01:43:37Z
 typescript-compare	5c98550de0	2026-11-29T01:35:38Z
