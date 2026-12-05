@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	1221fb595a	2026-12-05T11:28:23Z
+@astryxdesign/cli	a7c7455119	2026-12-05T12:36:29Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	a2e21af45a	2026-12-04T20:33:50Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	6de0374029	2026-12-05T06:18:36Z
+@openai/codex-responses-api-proxy	4c6533797d	2026-12-05T12:22:57Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2489,7 +2489,7 @@
 @tanstack/valibot-adapter	637f9b7710	2026-11-27T08:52:51Z
 @tanstack/virtual-file-routes	a2a5b7480e	2026-11-27T08:52:51Z
 @tanstack/vue-form	53bb0a7634	2026-11-27T08:52:51Z
-@tanstack/vue-query	5370c06dfb	2026-11-29T01:35:38Z
+@tanstack/vue-query	5fd44545b2	2026-12-05T11:59:09Z
 @tanstack/vue-router	5a784b7874	2026-11-27T08:52:51Z
 @tanstack/vue-router-devtools	9435c4aad8	2026-11-27T08:52:51Z
 @tanstack/vue-router-ssr-query	a3f5842b90	2026-11-27T08:52:51Z
