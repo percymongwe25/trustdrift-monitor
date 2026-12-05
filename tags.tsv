@@ -107,14 +107,14 @@
 @angular-devkit/core	82e6bdaa92	2026-12-04T14:49:20Z
 @angular-devkit/schematics	82e6bdaa92	2026-12-04T14:49:53Z
 @angular-devkit/schematics-cli	0266d5f3d4	2026-12-04T14:48:35Z
-@angular-eslint/builder	5fe39ed8b1	2026-12-02T16:28:06Z
-@angular-eslint/bundled-angular-compiler	0a3d852656	2026-12-02T16:25:19Z
-@angular-eslint/eslint-plugin	5fe39ed8b1	2026-12-02T16:26:20Z
-@angular-eslint/eslint-plugin-template	5fe39ed8b1	2026-12-02T16:25:51Z
+@angular-eslint/builder	33a2a699ae	2026-12-05T10:26:32Z
+@angular-eslint/bundled-angular-compiler	c586bac845	2026-12-05T10:26:52Z
+@angular-eslint/eslint-plugin	33a2a699ae	2026-12-05T10:26:52Z
+@angular-eslint/eslint-plugin-template	33a2a699ae	2026-12-05T10:28:44Z
 @angular-eslint/schematics	5fe39ed8b1	2026-12-02T16:26:56Z
-@angular-eslint/template-parser	5fe39ed8b1	2026-12-02T16:26:42Z
+@angular-eslint/template-parser	33a2a699ae	2026-12-05T10:26:40Z
 @angular-eslint/test-utils	be74597f0c	2026-11-27T05:00:24Z
-@angular-eslint/utils	0a3d852656	2026-12-02T16:26:42Z
+@angular-eslint/utils	c586bac845	2026-12-05T10:26:40Z
 @angular-slider/ngx-slider	cde0dff7d6	2026-11-29T01:35:38Z
 @angular/animations	8df41a3b88	2026-12-02T16:08:04Z
 @angular/aria	86c68acc2a	2026-12-02T09:58:36Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	6b5eece934	2026-12-05T08:32:02Z
+@astryxdesign/cli	983e31dff9	2026-12-05T10:34:40Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -494,7 +494,7 @@
 @carbon/feature-flags	e77f89e84d	2026-11-27T05:00:24Z
 @casl/vue	82452de57d	2026-11-27T05:00:24Z
 @catladder/cli	9ed2f2678f	2026-11-27T05:00:24Z
-@cdxgen/safer-exec	35fef34cb8	2026-11-29T01:35:38Z
+@cdxgen/safer-exec	315464c71e	2026-12-05T10:17:44Z
 @cedarjs/api-server	bb9d4b1aca	2026-11-27T05:00:24Z
 @cedarjs/auth	37a480e97a	2026-11-27T05:00:24Z
 @cedarjs/auth-clerk-api	45603ea57c	2026-11-27T05:00:24Z
@@ -1262,8 +1262,8 @@
 @koa/router	e0015c11cf	2026-11-27T05:00:24Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	b90b63bfab	2026-12-05T00:35:55Z
-@kubb/plugin-faker	80ed0fe4b7	2026-12-05T00:35:06Z
+@kubb/plugin-client	0fd34a1550	2026-12-05T10:11:39Z
+@kubb/plugin-faker	dd8f623459	2026-12-05T10:12:58Z
 @kubernetes/client-node	2c802da93a	2026-11-29T01:35:38Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	a621826d6a	2026-12-05T06:51:29Z
+@materializeinc/sql-pretty	0da20681e8	2026-12-05T09:28:21Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -4917,7 +4917,7 @@ jss-plugin-template	7b14629865	2026-11-27T18:37:23Z
 jss-plugin-vendor-prefixer	7b14629865	2026-11-27T18:37:23Z
 jsx-email	0cd4ed481f	2026-11-27T18:37:23Z
 jszip	0e493d250d	2026-11-27T18:37:23Z
-juice	254f452f42	2026-12-01T13:54:29Z
+juice	14f792c1f2	2026-12-05T10:56:44Z
 junit2json	5fd0ddb735	2026-11-27T18:37:23Z
 just-unique	c366a58e90	2026-11-27T18:37:23Z
 jws	292975deb0	2026-11-29T01:35:38Z
@@ -5216,7 +5216,7 @@ minecraft-folder-path	845d7d0f5a	2026-11-27T18:37:23Z
 mini-css-extract-plugin	588a874a18	2026-11-27T18:37:23Z
 mini-html-webpack-plugin	9334e41592	2026-11-27T18:37:23Z
 minimalistic-crypto-utils	05a4b223f2	2026-11-27T18:37:23Z
-minimizer-webpack-plugin	f1f1d76b6c	2026-11-27T18:37:23Z
+minimizer-webpack-plugin	93add53ef0	2026-12-05T10:54:37Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z

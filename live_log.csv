@@ -8685,3 +8685,35 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T09:23:10Z,2026-12-05T09:18:59Z,4.2,@fastify/ajv-compiler,4.0.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T10:32:36Z,2026-12-05T10:16:41Z,15.9,stylelint-config-css-modules,4.7.0,OK,line,0,0,,pascalduez,False,False,30.0
 2026-12-05T10:32:37Z,2026-12-05T10:22:05Z,10.5,playwright-ctrf-json-reporter,0.4.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:37Z,2026-12-05T10:54:37Z,8.0,minimizer-webpack-plugin,5.15.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:38Z,2026-12-05T08:32:02Z,150.6,@astryxdesign/cli,0.7.20-canary.g02d2bbe,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:38Z,2026-12-05T09:33:04Z,89.6,@astryxdesign/cli,0.7.20-canary.g7bb5d67,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:38Z,2026-12-05T10:34:40Z,28.0,@astryxdesign/cli,0.7.20-canary.g2dbbd37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:40Z,2026-12-05T10:17:44Z,44.9,@cdxgen/safer-exec,1.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:41Z,2026-12-05T00:35:06Z,627.6,@kubb/plugin-faker,5.7.0-canary.20261205T003322,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:41Z,2026-12-05T10:12:58Z,49.7,@kubb/plugin-faker,5.7.0-canary.20261205T100956,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:42Z,2026-12-05T00:35:55Z,626.8,@kubb/plugin-client,6.8.0-canary.20261205T003322,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:42Z,2026-12-05T10:11:39Z,51.1,@kubb/plugin-client,6.8.0-canary.20261205T100956,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:43Z,2026-12-05T06:51:29Z,251.2,@materializeinc/sql-pretty,26.54.0-dev.0.25813,OK,line,0,0,,def-,False,False,30.0
+2026-12-05T11:02:43Z,2026-12-05T09:27:06Z,95.6,@materializeinc/sql-pretty,26.54.0-dev.0.25814,OK,line,0,0,,def-,False,False,30.0
+2026-12-05T11:02:43Z,2026-12-05T09:28:21Z,94.4,@materializeinc/sql-pretty,26.54.0-dev.0.25815,OK,line,0,0,,def-,False,False,30.0
+2026-12-05T11:02:44Z,2026-12-02T16:25:19Z,3997.4,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:44Z,2026-12-05T09:54:56Z,67.8,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:44Z,2026-12-05T10:26:52Z,35.9,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:45Z,2026-12-02T16:26:20Z,3996.4,@angular-eslint/eslint-plugin,22.8.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:45Z,2026-12-05T09:55:11Z,67.6,@angular-eslint/eslint-plugin,22.8.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:45Z,2026-12-05T10:26:52Z,35.9,@angular-eslint/eslint-plugin,22.8.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:46Z,2026-12-01T13:54:29Z,5588.3,juice,12.2.7,OK,line,0,0,,cossssmin,False,False,30.0
+2026-12-05T11:02:46Z,2026-12-05T10:56:44Z,6.0,juice,12.2.8,OK,line,0,0,,cossssmin,False,False,30.0
+2026-12-05T11:02:47Z,2026-12-02T16:25:51Z,3996.9,@angular-eslint/eslint-plugin-template,22.8.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:47Z,2026-12-05T09:56:02Z,66.8,@angular-eslint/eslint-plugin-template,22.8.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:47Z,2026-12-05T10:28:44Z,34.1,@angular-eslint/eslint-plugin-template,22.8.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:48Z,2026-12-02T16:26:42Z,3996.1,@angular-eslint/utils,22.8.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:48Z,2026-12-05T09:57:53Z,64.9,@angular-eslint/utils,22.8.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:48Z,2026-12-05T10:26:40Z,36.1,@angular-eslint/utils,22.8.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:49Z,2026-12-02T16:26:42Z,3996.1,@angular-eslint/template-parser,22.8.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:49Z,2026-12-05T09:55:01Z,67.8,@angular-eslint/template-parser,22.8.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:49Z,2026-12-05T10:26:40Z,36.2,@angular-eslint/template-parser,22.8.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:50Z,2026-12-02T16:28:06Z,3994.7,@angular-eslint/builder,22.8.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:50Z,2026-12-05T09:56:48Z,66.0,@angular-eslint/builder,22.8.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:02:50Z,2026-12-05T10:26:32Z,36.3,@angular-eslint/builder,22.8.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.0
