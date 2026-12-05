@@ -8346,3 +8346,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T01:32:40Z,2026-12-05T01:16:51Z,15.8,viem,0.0.0-pr-5736-3215f8a,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-05T01:32:42Z,2026-12-04T20:32:40Z,300.0,@expo/eas-build-job,28.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
 2026-12-05T01:32:42Z,2026-12-05T01:07:09Z,25.5,@expo/eas-build-job,28.1.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T02:02:37Z,2026-12-05T01:22:43Z,39.9,msw,3.0.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:02:41Z,2026-12-04T20:32:11Z,330.5,@expo/logger,28.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:02:41Z,2026-12-05T01:06:10Z,56.5,@expo/logger,28.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:02:42Z,2026-12-04T20:32:13Z,330.5,@expo/turtle-spawn,28.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T02:02:42Z,2026-12-05T01:06:14Z,56.5,@expo/turtle-spawn,28.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
