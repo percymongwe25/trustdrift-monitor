@@ -8962,3 +8962,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T17:02:40Z,2026-12-05T15:29:44Z,92.9,ts-json-schema-generator,2.10.1--canary.2573.d308f9a.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T17:02:40Z,2026-12-05T15:38:57Z,83.7,ts-json-schema-generator,2.10.1--canary.2572.748166c.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T17:02:40Z,2026-12-05T15:46:26Z,76.2,ts-json-schema-generator,2.10.1--canary.2573.0d90cfc.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T17:20:06Z,2026-12-05T15:28:50Z,111.3,@astryxdesign/cli,0.7.20-canary.gc78fecd,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:06Z,2026-12-05T16:31:14Z,48.9,@astryxdesign/cli,0.7.20-canary.g41394dd,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:08Z,2026-12-05T16:35:46Z,44.4,eslint-plugin-lit,2.4.0,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:08Z,2026-12-05T16:00:57Z,79.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205155629-6b7bce6de91910a353640734171f5710e8dfdce1,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:08Z,2026-12-05T16:05:24Z,74.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205160108-392db7d77a71e55c1b6fc07f2d5a79d4125e0300,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:08Z,2026-12-05T16:17:04Z,63.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205161227-d0468975a62bf706563e3466ae13974f3de1ffaa,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:08Z,2026-12-05T16:35:13Z,44.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205163128-b0cdea69b6970103a1494cf03b0472e782e4bf63,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:09Z,2026-12-04T22:47:32Z,1112.6,nitro-nightly,3.0.1-20261204-224512-68b734eb,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:09Z,2026-12-05T16:03:06Z,77.1,nitro-nightly,3.0.1-20261205-155947-1d521dba,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:16Z,2026-12-05T05:53:28Z,686.8,@sentry/mcp-server,4.2.0,OK,line,0,0,,sentry-bot,False,False,17.5
+2026-12-05T17:20:16Z,2026-12-05T16:29:49Z,50.4,@sentry/mcp-server,4.3.0,OK,line,0,0,,sentry-bot,False,False,17.5
+2026-12-05T17:20:17Z,2026-12-05T11:42:43Z,337.6,@kubb/plugin-faker,5.7.0-canary.20261205T114041,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:17Z,2026-12-05T16:50:05Z,30.2,@kubb/plugin-faker,5.7.0-canary.20261205T164820,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:17Z,2026-12-05T16:53:14Z,27.1,@kubb/plugin-faker,5.7.0-canary.20261205T165106,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:17Z,2026-12-05T16:53:18Z,27.0,@kubb/plugin-faker,5.6.10,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:17Z,2026-12-05T17:17:31Z,2.8,@kubb/plugin-faker,5.7.0-canary.20261205T171252,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:19Z,2026-12-05T11:43:13Z,337.1,@kubb/plugin-client,6.8.0-canary.20261205T114041,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:19Z,2026-12-05T16:50:55Z,29.4,@kubb/plugin-client,6.8.0-canary.20261205T164820,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:19Z,2026-12-05T16:53:15Z,27.1,@kubb/plugin-client,6.7.8,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:19Z,2026-12-05T16:54:46Z,25.6,@kubb/plugin-client,6.8.0-canary.20261205T165106,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:20:19Z,2026-12-05T17:14:37Z,5.7,@kubb/plugin-client,6.8.0-canary.20261205T171252,OK,line,0,0,,GitHub Actions,True,True,17.5
