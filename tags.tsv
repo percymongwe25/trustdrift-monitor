@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	d7b94ad842	2026-12-05T00:16:20Z
-@ckeditor/ckeditor5-format-painter	d7b94ad842	2026-12-05T00:17:13Z
+@ckeditor/ckeditor5-format-painter	9eed3ac21b	2026-12-05T01:15:48Z
 @ckeditor/ckeditor5-image	d7b94ad842	2026-12-05T00:15:10Z
 @ckeditor/ckeditor5-markdown-gfm	d7b94ad842	2026-12-05T00:14:30Z
 @ckeditor/ckeditor5-remove-format	d7b94ad842	2026-12-05T00:13:44Z
@@ -949,7 +949,7 @@
 @expo/cli	bf08be2902	2026-12-02T22:21:29Z
 @expo/config-plugins	4391c0cf12	2026-12-02T22:16:19Z
 @expo/config-types	b2f4217505	2026-12-02T22:09:26Z
-@expo/eas-build-job	b512883d77	2026-12-04T20:32:40Z
+@expo/eas-build-job	8287e65f3d	2026-12-05T01:07:09Z
 @expo/expo-modules-macros-plugin	57494bb9e5	2026-11-27T05:00:24Z
 @expo/image-utils	46263b3084	2026-12-02T22:15:41Z
 @expo/json-file	b5428775b6	2026-12-02T22:10:25Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	d18f82ea14	2026-12-05T00:08:47Z
+@materializeinc/sql-pretty	b4c5161d7c	2026-12-05T00:51:35Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	363fdfde02	2026-12-04T20:39:38Z
+viem	c2fa9658a0	2026-12-05T01:16:51Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

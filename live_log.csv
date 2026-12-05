@@ -8336,3 +8336,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T01:02:48Z,2026-12-05T00:35:06Z,27.7,@kubb/plugin-faker,5.7.0-canary.20261205T003322,OK,line,0,0,,GitHub Actions,True,True,27.5
 2026-12-05T01:02:48Z,2026-12-04T17:17:49Z,465.0,@kubb/plugin-client,6.8.0-canary.20261204T171534,OK,line,0,0,,GitHub Actions,True,True,27.5
 2026-12-05T01:02:48Z,2026-12-05T00:35:55Z,26.9,@kubb/plugin-client,6.8.0-canary.20261205T003322,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:32:37Z,2026-12-05T00:17:13Z,75.4,@ckeditor/ckeditor5-format-painter,49.2.1-alpha.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-05T01:32:37Z,2026-12-05T01:15:48Z,16.8,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261205.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-05T01:32:39Z,2026-12-05T00:08:47Z,83.9,@materializeinc/sql-pretty,26.54.0-dev.0.25801,OK,line,0,0,,def-,False,False,29.9
+2026-12-05T01:32:39Z,2026-12-05T00:51:35Z,41.1,@materializeinc/sql-pretty,26.54.0-dev.0.25802,OK,line,0,0,,def-,False,False,29.9
+2026-12-05T01:32:40Z,2026-12-04T20:39:38Z,293.0,viem,0.0.0-pr-5733-cdb76cd,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T01:32:40Z,2026-12-05T01:00:42Z,32.0,viem,0.0.0-pr-5733-947048a,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T01:32:40Z,2026-12-05T01:11:13Z,21.4,viem,0.0.0-pr-5733-579a4e7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T01:32:40Z,2026-12-05T01:16:51Z,15.8,viem,0.0.0-pr-5736-3215f8a,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T01:32:42Z,2026-12-04T20:32:40Z,300.0,@expo/eas-build-job,28.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T01:32:42Z,2026-12-05T01:07:09Z,25.5,@expo/eas-build-job,28.1.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
