@@ -8289,3 +8289,32 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T00:23:00Z,2026-12-04T23:41:26Z,41.6,react-native-worklets,0.15.0-nightly-20261204-1cd0ba2bc,OK,line,0,0,,GitHub Actions,True,True,20.0
 2026-12-05T00:23:00Z,2026-12-04T06:28:49Z,1074.2,@module-federation/webpack-bundler-runtime,2.9.6,OK,line,0,0,,GitHub Actions,True,True,20.0
 2026-12-05T00:23:00Z,2026-12-04T23:33:45Z,49.3,@module-federation/webpack-bundler-runtime,2.9.7,OK,line,0,0,,GitHub Actions,True,True,20.0
+2026-12-05T00:35:12Z,2026-12-04T13:24:50Z,670.4,@next/eslint-plugin-next,16.6.0-canary.3,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:12Z,2026-12-04T23:43:03Z,52.2,@next/eslint-plugin-next,16.6.0-canary.4,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:13Z,2026-12-02T00:36:53Z,4318.3,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261202003353,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:13Z,2026-12-05T00:28:30Z,6.7,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261205002602,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:13Z,2026-12-04T13:24:53Z,670.3,@next/bundle-analyzer,16.6.0-canary.3,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:13Z,2026-12-04T23:43:27Z,51.8,@next/bundle-analyzer,16.6.0-canary.4,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:14Z,2026-12-04T06:29:46Z,1085.5,@module-federation/manifest,2.9.6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:14Z,2026-12-04T23:34:28Z,60.8,@module-federation/manifest,2.9.7,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:15Z,2026-12-03T16:06:00Z,1949.3,@openclaw/brave-plugin,2026.12.2,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:15Z,2026-12-05T00:17:51Z,17.4,@openclaw/brave-plugin,2026.12.6-beta.1,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:15Z,2026-12-04T06:28:57Z,1086.3,@module-federation/cli,2.9.6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:15Z,2026-12-04T23:33:54Z,61.4,@module-federation/cli,2.9.7,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:16Z,2026-12-04T23:41:59Z,53.3,gradle-to-js,3.0.3,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:16Z,2026-12-04T21:28:43Z,186.6,@sanity/runtime-cli,17.27.0-next.g21bb987,OK,line,0,0,,GitHub Actions,True,False,12.6
+2026-12-05T00:35:16Z,2026-12-05T00:18:33Z,16.7,@sanity/runtime-cli,17.27.0-next.gf7941b7,OK,line,0,0,,GitHub Actions,True,False,12.6
+2026-12-05T00:35:19Z,2026-12-04T23:32:50Z,62.5,@analogjs/vite-plugin-angular,3.1.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:19Z,2026-12-05T00:28:55Z,6.4,@analogjs/vite-plugin-angular,3.1.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:20Z,2026-12-04T01:13:33Z,1401.8,@ckeditor/ckeditor5-image,0.0.0-nightly-20261204.0,OK,line,0,0,,CircleCI,True,False,12.6
+2026-12-05T00:35:20Z,2026-12-05T00:15:10Z,20.2,@ckeditor/ckeditor5-image,49.2.1-alpha.0,OK,line,0,0,,CircleCI,True,False,12.6
+2026-12-05T00:35:22Z,2026-12-04T01:14:25Z,1400.9,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261204.0,OK,line,0,0,,CircleCI,True,False,12.6
+2026-12-05T00:35:22Z,2026-12-05T00:13:44Z,21.6,@ckeditor/ckeditor5-remove-format,49.2.1-alpha.0,OK,line,0,0,,CircleCI,True,False,12.6
+2026-12-05T00:35:22Z,2026-12-04T01:14:40Z,1400.7,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261204.0,OK,line,0,0,,CircleCI,True,False,12.6
+2026-12-05T00:35:22Z,2026-12-05T00:14:30Z,20.9,@ckeditor/ckeditor5-markdown-gfm,49.2.1-alpha.0,OK,line,0,0,,CircleCI,True,False,12.6
+2026-12-05T00:35:24Z,2026-12-04T01:14:12Z,1401.2,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261204.0,OK,line,0,0,,CircleCI,True,False,12.6
+2026-12-05T00:35:24Z,2026-12-05T00:16:20Z,19.1,@ckeditor/ckeditor5-easy-image,49.2.1-alpha.0,OK,line,0,0,,CircleCI,True,False,12.6
+2026-12-05T00:35:25Z,2026-12-04T23:06:02Z,89.4,@openai/codex-responses-api-proxy,0.176.0-alpha.12,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:25Z,2026-12-05T00:32:02Z,3.4,@openai/codex-responses-api-proxy,0.176.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:26Z,2026-12-04T23:32:37Z,62.8,@analogjs/vitest-angular,3.1.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T00:35:26Z,2026-12-05T00:26:11Z,9.2,@analogjs/vitest-angular,3.1.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,12.6
