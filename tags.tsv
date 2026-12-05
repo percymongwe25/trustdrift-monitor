@@ -2098,12 +2098,12 @@
 @sentry/angular	566fddce20	2026-12-02T14:01:11Z
 @sentry/babel-plugin-component-annotate	06003d4cb9	2026-11-29T01:35:38Z
 @sentry/bundler-plugin-core	06003d4cb9	2026-11-27T08:52:51Z
-@sentry/cli	267ead76b0	2026-12-05T05:56:58Z
-@sentry/cli-darwin	c1ae211de9	2026-11-27T08:52:51Z
+@sentry/cli	7f1ce38754	2026-12-05T07:27:40Z
+@sentry/cli-darwin	a330670198	2026-12-05T07:26:46Z
 @sentry/cli-linux-arm	c1ae211de9	2026-11-27T08:52:51Z
-@sentry/cli-linux-arm64	c1ae211de9	2026-11-27T08:52:51Z
+@sentry/cli-linux-arm64	a330670198	2026-12-05T07:38:08Z
 @sentry/cli-linux-i686	c1ae211de9	2026-11-27T08:52:51Z
-@sentry/cli-linux-x64	c1ae211de9	2026-11-27T08:52:51Z
+@sentry/cli-linux-x64	a330670198	2026-12-05T07:27:30Z
 @sentry/cli-win32-arm64	c1ae211de9	2026-11-27T08:52:51Z
 @sentry/cli-win32-i686	c1ae211de9	2026-11-27T08:52:51Z
 @sentry/cli-win32-x64	c1ae211de9	2026-11-27T08:52:51Z

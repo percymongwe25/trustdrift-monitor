@@ -8639,3 +8639,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T07:23:17Z,2026-12-05T07:21:06Z,2.2,@payloadcms/plugin-redirects,4.0.0-canary.20261205,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T07:23:18Z,2026-12-04T07:21:51Z,1441.4,@payloadcms/plugin-search,4.0.0-canary.20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T07:23:18Z,2026-12-05T07:20:20Z,3.0,@payloadcms/plugin-search,4.0.0-canary.20261205,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:57:34Z,2026-12-05T05:56:58Z,120.6,@sentry/cli,4.2.0,OK,line,0,0,,sentry-bot,False,False,25.0
+2026-12-05T07:57:34Z,2026-12-05T07:27:40Z,29.9,@sentry/cli,3.8.3,OK,line,0,0,,sentry-bot,False,False,25.0
+2026-12-05T07:57:35Z,2026-12-05T07:27:30Z,30.1,@sentry/cli-linux-x64,3.8.3,OK,line,0,0,,sentry-bot,False,False,25.0
+2026-12-05T07:57:36Z,2026-12-05T07:38:08Z,19.5,@sentry/cli-linux-arm64,3.8.3,OK,line,0,0,,sentry-bot,False,False,25.0
+2026-12-05T07:57:36Z,2026-12-05T07:26:46Z,30.8,@sentry/cli-darwin,3.8.3,OK,line,0,0,,sentry-bot,False,False,25.0
