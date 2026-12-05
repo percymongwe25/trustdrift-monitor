@@ -8717,3 +8717,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T11:02:50Z,2026-12-02T16:28:06Z,3994.7,@angular-eslint/builder,22.8.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T11:02:50Z,2026-12-05T09:56:48Z,66.0,@angular-eslint/builder,22.8.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T11:02:50Z,2026-12-05T10:26:32Z,36.3,@angular-eslint/builder,22.8.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:32:36Z,2026-12-02T16:26:56Z,4025.7,@angular-eslint/schematics,22.8.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:32:36Z,2026-12-05T09:55:16Z,97.3,@angular-eslint/schematics,22.8.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:32:36Z,2026-12-05T10:28:21Z,64.3,@angular-eslint/schematics,22.8.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:32:36Z,2026-12-05T11:31:55Z,0.7,@angular-eslint/schematics,22.8.1-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:32:38Z,2026-12-02T16:28:32Z,4024.1,angular-eslint,22.8.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:32:38Z,2026-12-05T09:55:21Z,97.3,angular-eslint,22.8.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:32:38Z,2026-12-05T10:27:24Z,65.2,angular-eslint,22.8.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T11:32:38Z,2026-12-05T11:30:08Z,2.5,angular-eslint,22.8.1-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0

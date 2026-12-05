@@ -111,7 +111,7 @@
 @angular-eslint/bundled-angular-compiler	c586bac845	2026-12-05T10:26:52Z
 @angular-eslint/eslint-plugin	33a2a699ae	2026-12-05T10:26:52Z
 @angular-eslint/eslint-plugin-template	33a2a699ae	2026-12-05T10:28:44Z
-@angular-eslint/schematics	5fe39ed8b1	2026-12-02T16:26:56Z
+@angular-eslint/schematics	33a2a699ae	2026-12-05T11:31:55Z
 @angular-eslint/template-parser	33a2a699ae	2026-12-05T10:26:40Z
 @angular-eslint/test-utils	be74597f0c	2026-11-27T05:00:24Z
 @angular-eslint/utils	c586bac845	2026-12-05T10:26:40Z
@@ -3216,7 +3216,7 @@ android-string-resource	8faa8c5798	2026-11-27T08:52:51Z
 angular-auth-oidc-client	296e7806c1	2026-11-29T01:35:38Z
 angular-calendar	3df811fdbe	2026-11-29T01:35:38Z
 angular-draggable-droppable	ab5451b5d1	2026-11-27T08:52:51Z
-angular-eslint	d63915ddc8	2026-12-02T16:28:32Z
+angular-eslint	cc3ed2cbd1	2026-12-05T11:30:08Z
 angular-expressions	45e92f02fa	2026-11-27T08:52:51Z
 angular-fusioncharts	db20a940e3	2026-11-27T08:52:51Z
 angular-gridster2	27c3229de3	2026-11-27T08:52:51Z
