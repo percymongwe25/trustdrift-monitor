@@ -9061,3 +9061,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T20:32:37Z,2026-12-05T20:19:36Z,13.0,@turbo/darwin-64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T20:32:37Z,2026-12-04T22:14:31Z,1338.1,@turbo/windows-arm64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T20:32:37Z,2026-12-05T20:20:42Z,11.9,@turbo/windows-arm64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:37Z,2026-12-05T20:19:59Z,42.6,tabbable,6.5.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:37Z,2026-12-05T19:37:09Z,85.5,@renovatebot/base-image,14.6.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:37Z,2026-12-05T20:38:49Z,23.8,@renovatebot/base-image,14.6.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:37Z,2026-12-05T19:39:58Z,82.7,@astryxdesign/cli,0.7.20-canary.gc1f79b6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:37Z,2026-12-05T20:30:13Z,32.4,@astryxdesign/cli,0.7.20-canary.g63c6872,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:40Z,2026-12-05T16:35:13Z,267.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205163128-b0cdea69b6970103a1494cf03b0472e782e4bf63,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:40Z,2026-12-05T20:10:31Z,52.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205200659-f15157161df8a15fb5edb6a16af315dffc9ce89e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:40Z,2026-12-04T19:22:22Z,1540.3,@oh-my-pi/pi-coding-agent,19.4.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:40Z,2026-12-05T20:21:06Z,41.6,@oh-my-pi/pi-coding-agent,19.4.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:47Z,2026-12-04T22:14:16Z,1368.5,@turbo/linux-arm64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:47Z,2026-12-05T20:20:29Z,42.3,@turbo/linux-arm64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:47Z,2026-12-04T22:14:29Z,1368.3,eslint-plugin-turbo,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:02:47Z,2026-12-05T20:21:38Z,41.2,eslint-plugin-turbo,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
