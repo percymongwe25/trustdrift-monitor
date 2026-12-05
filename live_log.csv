@@ -9074,3 +9074,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T21:02:47Z,2026-12-05T20:20:29Z,42.3,@turbo/linux-arm64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T21:02:47Z,2026-12-04T22:14:29Z,1368.3,eslint-plugin-turbo,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T21:02:47Z,2026-12-05T20:21:38Z,41.2,eslint-plugin-turbo,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:32:38Z,2026-12-04T22:14:23Z,1398.2,turbo,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:32:38Z,2026-12-05T20:23:22Z,69.3,turbo,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:32:40Z,2026-12-05T16:33:49Z,298.8,@sentry/cli,4.3.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-05T21:32:40Z,2026-12-05T21:17:53Z,14.8,@sentry/cli,4.4.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-05T21:32:41Z,2026-12-04T22:13:57Z,1398.7,@turbo/darwin-arm64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:32:41Z,2026-12-05T20:20:13Z,72.5,@turbo/darwin-arm64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:32:42Z,2026-12-05T17:43:19Z,229.4,@openai/codex-responses-api-proxy,0.176.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:32:42Z,2026-12-05T20:56:07Z,36.6,@openai/codex-responses-api-proxy,0.176.0-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:32:42Z,2026-12-04T18:51:53Z,1600.8,babel-plugin-relay,0.0.0-main-667001fe,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T21:32:42Z,2026-12-05T21:20:54Z,11.8,babel-plugin-relay,0.0.0-main-c3914c1b,OK,line,0,0,,GitHub Actions,True,True,30.0

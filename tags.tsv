@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	a2e21af45a	2026-12-04T20:33:50Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	0b1bb0a263	2026-12-05T17:43:19Z
+@openai/codex-responses-api-proxy	36b4bedf35	2026-12-05T20:56:07Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2098,7 +2098,7 @@
 @sentry/angular	566fddce20	2026-12-02T14:01:11Z
 @sentry/babel-plugin-component-annotate	06003d4cb9	2026-11-29T01:35:38Z
 @sentry/bundler-plugin-core	06003d4cb9	2026-11-27T08:52:51Z
-@sentry/cli	2f2e51e78c	2026-12-05T16:33:49Z
+@sentry/cli	2ccc00623d	2026-12-05T21:17:53Z
 @sentry/cli-darwin	a330670198	2026-12-05T07:26:46Z
 @sentry/cli-linux-arm	a330670198	2026-12-05T07:26:49Z
 @sentry/cli-linux-arm64	a330670198	2026-12-05T07:38:08Z
@@ -2597,7 +2597,7 @@
 @tsparticles/shape-image	2d6b40b5d9	2026-11-27T08:52:51Z
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
 @turbo/darwin-64	56d31cced6	2026-12-05T20:19:36Z
-@turbo/darwin-arm64	ce58ecf472	2026-12-04T22:13:57Z
+@turbo/darwin-arm64	56d31cced6	2026-12-05T20:20:13Z
 @turbo/linux-64	56d31cced6	2026-12-05T20:20:51Z
 @turbo/linux-arm64	56d31cced6	2026-12-05T20:20:29Z
 @turbo/windows-64	56d31cced6	2026-12-05T20:21:37Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	374ec756f2	2026-12-03T10:52:50Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	5f7677a7e9	2026-12-04T18:51:53Z
+babel-plugin-relay	50c5d49c85	2026-12-05T21:20:54Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -6671,7 +6671,7 @@ ttest	1e2a2dc6ff	2026-11-28T01:43:37Z
 ttl	551f503d8e	2026-11-28T01:43:37Z
 tunnel	84ecd06228	2026-11-28T01:43:37Z
 tunnel-agent	cca4616641	2026-11-28T01:43:37Z
-turbo	22f3aa4e74	2026-12-04T22:14:23Z
+turbo	0e96c50580	2026-12-05T20:23:22Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
 turbo-ignore	7f69924d71	2026-12-05T20:20:54Z
