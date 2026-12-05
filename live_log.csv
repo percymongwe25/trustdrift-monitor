@@ -8672,3 +8672,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T09:02:42Z,2026-12-05T08:52:31Z,10.2,@trpc/client,11.36.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T09:02:42Z,2026-12-04T18:17:21Z,885.3,@typescript/typescript-darwin-arm64,7.1.1-rc,OK,line,0,0,,microsoft1es,False,False,30.0
 2026-12-05T09:02:42Z,2026-12-05T08:06:32Z,56.2,@typescript/typescript-darwin-arm64,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-05T09:23:03Z,2026-12-04T18:18:25Z,904.6,@typescript/typescript-win32-x64,7.1.1-rc,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-05T09:23:03Z,2026-12-05T08:07:01Z,76.0,@typescript/typescript-win32-x64,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-05T09:23:04Z,2026-12-05T08:22:06Z,61.0,@oclif/plugin-plugins,7.0.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T09:23:06Z,2026-12-05T09:12:24Z,10.7,@modelcontextprotocol/server-filesystem,2.4.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T09:23:07Z,2026-12-05T03:30:56Z,352.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205032710-cc9e1e2a7afa265a2af7da32d8295c296e6a23aa,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T09:23:07Z,2026-12-05T09:16:06Z,7.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205090659-b9e2e6928df3efacab053911b909e51f01a1740f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T09:23:09Z,2026-11-27T09:56:57Z,11486.2,@modelcontextprotocol/server-everything,2.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T09:23:09Z,2026-12-05T09:12:28Z,10.7,@modelcontextprotocol/server-everything,2.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T09:23:10Z,2026-12-05T09:12:03Z,11.1,@modelcontextprotocol/server-sequential-thinking,2.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T09:23:10Z,2026-12-05T09:12:22Z,10.8,@modelcontextprotocol/server-memory,2.2.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T09:23:10Z,2026-12-05T09:18:59Z,4.2,@fastify/ajv-compiler,4.0.9,OK,line,0,0,,GitHub Actions,True,True,30.0
