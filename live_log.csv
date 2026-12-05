@@ -8903,3 +8903,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T14:23:33Z,2026-12-05T14:07:09Z,16.4,@deepseek-ai/dsh-experimental-translator,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
 2026-12-05T14:23:33Z,2026-11-28T12:20:45Z,10202.8,@deepseek-ai/dsh-experimental-forge-session,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
 2026-12-05T14:23:33Z,2026-12-05T14:07:18Z,16.3,@deepseek-ai/dsh-experimental-forge-session,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T15:32:37Z,2026-12-02T21:37:53Z,3954.7,fast-json-stringify,7.3.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:37Z,2026-12-05T15:01:52Z,30.8,fast-json-stringify,7.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:38Z,2026-12-05T08:51:52Z,400.8,@trpc/server,11.36.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:38Z,2026-12-05T15:02:26Z,30.2,@trpc/server,11.36.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:39Z,2026-12-05T08:52:31Z,400.1,@trpc/client,11.36.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:39Z,2026-12-05T15:02:31Z,30.1,@trpc/client,11.36.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:40Z,2026-12-05T14:26:51Z,65.8,hast-util-select,7.0.0,OK,overall,0,0,,wooorm,False,False,30.0
+2026-12-05T15:32:40Z,2026-12-05T11:29:42Z,243.0,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:40Z,2026-12-05T15:28:10Z,4.5,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:41Z,2026-12-05T11:30:49Z,241.9,@angular-eslint/eslint-plugin,22.8.1-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:41Z,2026-12-05T15:27:55Z,4.8,@angular-eslint/eslint-plugin,22.8.1-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:41Z,2026-12-05T11:31:18Z,241.4,@angular-eslint/eslint-plugin-template,22.8.1-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:41Z,2026-12-05T15:27:55Z,4.8,@angular-eslint/eslint-plugin-template,22.8.1-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:42Z,2026-12-05T11:29:47Z,242.9,@angular-eslint/utils,22.8.1-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:42Z,2026-12-05T15:28:46Z,3.9,@angular-eslint/utils,22.8.1-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:43Z,2026-12-05T11:31:09Z,241.6,@angular-eslint/template-parser,22.8.1-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:43Z,2026-12-05T15:28:46Z,3.9,@angular-eslint/template-parser,22.8.1-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:43Z,2026-12-05T11:29:42Z,243.0,@angular-eslint/builder,22.8.1-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:43Z,2026-12-05T15:27:39Z,5.1,@angular-eslint/builder,22.8.1-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:44Z,2026-12-05T11:31:55Z,240.8,@angular-eslint/schematics,22.8.1-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:44Z,2026-12-05T15:27:29Z,5.2,@angular-eslint/schematics,22.8.1-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:45Z,2026-12-05T11:30:08Z,242.6,angular-eslint,22.8.1-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:45Z,2026-12-05T15:28:04Z,4.7,angular-eslint,22.8.1-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:45Z,2026-12-05T06:28:15Z,544.5,ts-json-schema-generator,2.10.1--canary.2573.76cea07.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T15:32:45Z,2026-12-05T15:29:44Z,3.0,ts-json-schema-generator,2.10.1--canary.2573.d308f9a.0,OK,line,0,0,,GitHub Actions,True,True,30.0
