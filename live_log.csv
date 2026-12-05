@@ -8767,3 +8767,54 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T13:32:38Z,2026-12-05T12:14:51Z,77.8,node-html-parser,9.0.12,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T13:32:38Z,2026-12-05T01:16:51Z,735.8,viem,0.0.0-pr-5736-3215f8a,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T13:32:38Z,2026-12-05T12:40:38Z,52.0,viem,0.0.0-pr-5733-89027d5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T14:02:37Z,2026-11-28T12:08:45Z,10193.9,@deepseek-ai/dsh-session,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:37Z,2026-12-05T13:54:45Z,7.9,@deepseek-ai/dsh-session,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:37Z,2026-11-28T12:09:40Z,10193.0,@deepseek-ai/dsh-session-projection,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:37Z,2026-12-05T13:54:53Z,7.7,@deepseek-ai/dsh-session-projection,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:38Z,2026-11-28T12:09:24Z,10193.2,@deepseek-ai/dsh-util-crypto,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:38Z,2026-12-05T13:55:24Z,7.2,@deepseek-ai/dsh-util-crypto,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:38Z,2026-12-05T13:55:20Z,7.3,@deepseek-ai/dsh-session-persistence,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:38Z,2026-12-05T13:58:52Z,3.8,@deepseek-ai/dsh-home-paths,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:39Z,2026-12-05T13:58:04Z,4.6,@deepseek-ai/dsh-workspace,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:39Z,2026-12-05T14:00:31Z,2.1,@deepseek-ai/dsh-session-query,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:39Z,2026-12-05T13:59:46Z,2.9,@deepseek-ai/dsh-api-gateway,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:40Z,2026-11-28T12:10:17Z,10192.4,@deepseek-ai/dsh-token-meter,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:40Z,2026-12-05T13:56:46Z,5.9,@deepseek-ai/dsh-token-meter,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:40Z,2026-11-28T12:12:51Z,10189.8,@deepseek-ai/dsh-tool-todo,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:40Z,2026-12-05T14:00:58Z,1.7,@deepseek-ai/dsh-tool-todo,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:40Z,2026-11-28T12:14:51Z,10187.8,@deepseek-ai/dsh-compaction-basic,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:40Z,2026-12-05T14:00:16Z,2.4,@deepseek-ai/dsh-compaction-basic,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:41Z,2026-12-05T13:59:00Z,3.7,@deepseek-ai/dsh-session-format-v0-to-v1,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:41Z,2026-11-28T12:13:18Z,10189.4,@deepseek-ai/dsh-session-format-v1-to-v2,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:41Z,2026-12-05T13:58:43Z,4.0,@deepseek-ai/dsh-session-format-v1-to-v2,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:41Z,2026-11-28T12:13:49Z,10188.9,@deepseek-ai/dsh-goal,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:41Z,2026-12-05T14:00:06Z,2.6,@deepseek-ai/dsh-goal,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:42Z,2026-11-28T12:13:00Z,10189.7,@deepseek-ai/dsh-session-format-catalog,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:42Z,2026-12-05T13:58:54Z,3.8,@deepseek-ai/dsh-session-format-catalog,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:42Z,2026-11-28T12:12:15Z,10190.5,@deepseek-ai/dsh-session-format,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:42Z,2026-12-05T13:59:22Z,3.3,@deepseek-ai/dsh-session-format,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:42Z,2026-11-28T12:12:43Z,10190.0,@deepseek-ai/dsh-session-projection-cache,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:42Z,2026-12-05T13:59:18Z,3.4,@deepseek-ai/dsh-session-projection-cache,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:43Z,2026-11-28T12:14:32Z,10188.2,@deepseek-ai/dsh-goal-round-driver,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:43Z,2026-12-05T14:00:50Z,1.9,@deepseek-ai/dsh-goal-round-driver,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:43Z,2026-11-28T12:13:58Z,10188.8,@deepseek-ai/dsh-command-compact,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:43Z,2026-12-05T13:59:53Z,2.8,@deepseek-ai/dsh-command-compact,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:44Z,2026-11-28T12:10:10Z,10192.6,@deepseek-ai/dsh-compaction-image-offload,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:44Z,2026-12-05T13:57:05Z,5.6,@deepseek-ai/dsh-compaction-image-offload,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:44Z,2026-11-28T12:14:28Z,10188.3,@deepseek-ai/dsh-session-format-v3-to-v4,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:44Z,2026-12-05T14:00:12Z,2.5,@deepseek-ai/dsh-session-format-v3-to-v4,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:44Z,2026-11-28T12:13:45Z,10189.0,@deepseek-ai/dsh-command-feedback,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:44Z,2026-12-05T14:00:01Z,2.7,@deepseek-ai/dsh-command-feedback,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:45Z,2026-11-28T12:14:13Z,10188.5,@deepseek-ai/dsh-command-goal,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:45Z,2026-12-05T14:00:08Z,2.6,@deepseek-ai/dsh-command-goal,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:45Z,2026-11-28T12:10:41Z,10192.1,@deepseek-ai/dsh-http-proxy,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:45Z,2026-12-05T13:56:15Z,6.5,@deepseek-ai/dsh-http-proxy,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:45Z,2026-12-05T13:57:04Z,5.7,@deepseek-ai/dsh-working-directory,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:46Z,2026-11-28T12:11:33Z,10191.2,@deepseek-ai/dsh-agent-preset,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:46Z,2026-12-05T13:57:48Z,5.0,@deepseek-ai/dsh-agent-preset,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:46Z,2026-11-28T12:15:20Z,10187.4,@deepseek-ai/dsh-otel,0.2.3-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:46Z,2026-12-05T14:01:16Z,1.5,@deepseek-ai/dsh-otel,0.2.3-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T14:02:46Z,2026-12-05T12:36:29Z,86.3,@astryxdesign/cli,0.7.20-canary.gfd1b513,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T14:02:46Z,2026-12-05T13:33:16Z,29.5,@astryxdesign/cli,0.7.20-canary.g0d6b881,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T14:02:48Z,2026-12-05T09:16:06Z,286.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205090659-b9e2e6928df3efacab053911b909e51f01a1740f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T14:02:48Z,2026-12-05T14:01:55Z,0.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205135807-c34143f8b8dacf4fe6a521c486052e3602aba45e,OK,line,0,0,,GitHub Actions,True,True,30.0
