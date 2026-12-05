@@ -8411,3 +8411,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T03:02:53Z,2026-12-05T01:16:16Z,106.6,@sap-cloud-sdk/http-client,4.10.1-20261205011430.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-05T03:02:54Z,2026-12-05T00:51:35Z,131.3,@materializeinc/sql-pretty,26.54.0-dev.0.25802,OK,line,0,0,,def-,False,False,30.1
 2026-12-05T03:02:54Z,2026-12-05T01:36:45Z,86.1,@materializeinc/sql-pretty,26.54.0-dev.0.25803,OK,line,0,0,,def-,False,False,30.1
+2026-12-05T03:32:37Z,2026-11-27T23:19:59Z,10332.6,@asamuzakjp/dom-selector,10.0.8,OK,line,0,0,,asamuzakjp,False,False,29.9
+2026-12-05T03:32:37Z,2026-12-05T03:10:08Z,22.5,@asamuzakjp/dom-selector,10.0.9,OK,line,0,0,,asamuzakjp,False,False,29.9
+2026-12-05T03:32:38Z,2026-12-03T05:53:43Z,2738.9,openai,7.69.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T03:32:38Z,2026-12-05T03:17:23Z,15.3,openai,7.70.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T03:32:40Z,2026-12-05T00:17:51Z,194.8,@openclaw/brave-plugin,2026.12.6-beta.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T03:32:40Z,2026-12-05T01:47:08Z,105.5,@openclaw/brave-plugin,2026.12.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T03:32:40Z,2026-12-05T00:28:55Z,183.7,@analogjs/vite-plugin-angular,3.1.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T03:32:40Z,2026-12-05T02:36:59Z,55.7,@analogjs/vite-plugin-angular,3.1.0-beta.16,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T03:32:42Z,2026-12-05T00:32:02Z,180.7,@openai/codex-responses-api-proxy,0.176.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T03:32:42Z,2026-12-05T02:37:43Z,55.0,@openai/codex-responses-api-proxy,0.176.0-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T03:32:43Z,2026-12-05T00:26:11Z,186.5,@analogjs/vitest-angular,3.1.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T03:32:43Z,2026-12-05T02:35:40Z,57.0,@analogjs/vitest-angular,3.1.0-beta.16,OK,line,0,0,,GitHub Actions,True,True,29.9

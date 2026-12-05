@@ -90,8 +90,8 @@
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	35243c880a	2026-12-04T21:37:39Z
-@analogjs/vite-plugin-angular	108443db06	2026-12-05T00:28:55Z
-@analogjs/vitest-angular	108443db06	2026-12-05T00:26:11Z
+@analogjs/vite-plugin-angular	1b74eca387	2026-12-05T02:36:59Z
+@analogjs/vitest-angular	1b74eca387	2026-12-05T02:35:40Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -210,7 +210,7 @@
 @ariakit/react-utils	439094ab5d	2026-11-27T05:00:24Z
 @arizeai/phoenix-client	b3e983dd01	2026-11-27T05:00:24Z
 @asamuzakjp/css-color	5e350ed53d	2026-11-27T05:00:24Z
-@asamuzakjp/dom-selector	6abe5f7acc	2026-11-27T23:19:59Z
+@asamuzakjp/dom-selector	995277856b	2026-12-05T03:10:08Z
 @asamuzakjp/generational-cache	06203882e6	2026-11-27T05:00:24Z
 @asamuzakjp/nwsapi	eff5d0d0cc	2026-11-27T05:00:24Z
 @assistant-ui/react-markdown	ff3e56d382	2026-11-27T05:00:24Z
@@ -1635,13 +1635,13 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	a2e21af45a	2026-12-04T20:33:50Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	44551732db	2026-12-05T00:32:02Z
+@openai/codex-responses-api-proxy	db0e85154e	2026-12-05T02:37:43Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	c9006eb9d0	2026-12-05T00:17:51Z
+@openclaw/brave-plugin	dab6242592	2026-12-05T01:47:08Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	c2f7a112b8	2026-11-27T05:00:24Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -5450,7 +5450,7 @@ onecolor	90147a7ff5	2026-11-28T01:43:37Z
 oneline	8020a1a0ec	2026-11-28T01:43:37Z
 onnxruntime-common	77076a3afa	2026-11-28T01:43:37Z
 open-color	8d6dbc581c	2026-11-28T01:43:37Z
-openai	a4d581444f	2026-12-03T05:53:43Z
+openai	bda5959d1f	2026-12-05T03:17:23Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
