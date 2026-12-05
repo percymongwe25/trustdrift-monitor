@@ -8983,3 +8983,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T17:20:19Z,2026-12-05T16:53:15Z,27.1,@kubb/plugin-client,6.7.8,OK,line,0,0,,GitHub Actions,True,True,17.5
 2026-12-05T17:20:19Z,2026-12-05T16:54:46Z,25.6,@kubb/plugin-client,6.8.0-canary.20261205T165106,OK,line,0,0,,GitHub Actions,True,True,17.5
 2026-12-05T17:20:19Z,2026-12-05T17:14:37Z,5.7,@kubb/plugin-client,6.8.0-canary.20261205T171252,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-05T17:32:36Z,2026-12-05T16:33:03Z,59.6,eslint-plugin-wc,3.1.1,OK,line,0,0,,GitHub Actions,True,True,12.5
