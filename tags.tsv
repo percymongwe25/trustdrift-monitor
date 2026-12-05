@@ -5592,7 +5592,7 @@ pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
 playwright	8e2370779a	2026-12-05T05:18:11Z
-playwright-ctrf-json-reporter	efe83a316a	2026-11-29T01:35:38Z
+playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
 plpgsql-deparser	daa5194cb6	2026-11-29T01:35:38Z
@@ -6479,7 +6479,7 @@ style-to-js	3de527eb58	2026-11-29T01:35:38Z
 style-to-object	3de527eb58	2026-11-28T01:43:37Z
 styled-jsx	39f710aceb	2026-11-28T01:43:37Z
 stylehacks	d3325cf12a	2026-11-28T01:43:37Z
-stylelint-config-css-modules	11013b3dd1	2026-11-29T01:35:38Z
+stylelint-config-css-modules	843c8255db	2026-12-05T10:16:41Z
 stylelint-config-html	0ff4cd303a	2026-11-28T01:43:37Z
 stylelint-config-recommended	07c954c74a	2026-11-28T01:43:37Z
 stylelint-config-recommended-less	db20a940e3	2026-11-28T01:43:37Z
