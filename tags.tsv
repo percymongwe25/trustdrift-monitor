@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	ba37ec1bb2	2026-12-05T17:28:13Z
+@astryxdesign/cli	19c48e75b1	2026-12-05T19:39:58Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1262,8 +1262,8 @@
 @koa/router	e0015c11cf	2026-11-27T05:00:24Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	3175cbfc14	2026-12-05T17:14:37Z
-@kubb/plugin-faker	193fdc347a	2026-12-05T17:17:31Z
+@kubb/plugin-client	1832ea5b48	2026-12-05T19:05:47Z
+@kubb/plugin-faker	d49aa321e0	2026-12-05T19:05:50Z
 @kubernetes/client-node	2c802da93a	2026-11-29T01:35:38Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1305,7 +1305,7 @@
 @liff/util	ec427fcdbe	2026-11-29T01:35:38Z
 @liff/verify-id-token	ec427fcdbe	2026-11-27T05:00:24Z
 @likashefqet/react-native-image-zoom	27787c6c11	2026-11-27T05:00:24Z
-@limrun/api	0bbfdc1fa1	2026-12-04T23:26:36Z
+@limrun/api	c49f275c30	2026-12-05T19:44:51Z
 @lingui/babel-plugin-extract-messages	59e39162f9	2026-11-29T01:35:38Z
 @lingui/babel-plugin-lingui-macro	59e39162f9	2026-11-27T05:00:24Z
 @lingui/cli	59e39162f9	2026-11-27T05:00:24Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	33632531db	2026-11-30T14:11:47Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	db319d5c05	2026-12-01T19:38:32Z
+@renovatebot/base-image	7178623fb9	2026-12-05T19:37:09Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	ee58625eaf	2026-11-27T08:52:51Z
 @reown/appkit-common	ee58625eaf	2026-11-27T08:52:51Z
@@ -5055,7 +5055,7 @@ main-event	0ae94227bd	2026-11-29T01:35:38Z
 make-array	0ae94227bd	2026-11-27T18:37:23Z
 make-cancellable-promise	0ff4cd303a	2026-11-27T18:37:23Z
 make-event-props	0ff4cd303a	2026-11-27T18:37:23Z
-mammoth	cdeaef8fd7	2026-11-27T18:37:23Z
+mammoth	5a8b40c121	2026-12-05T19:48:15Z
 manage-path	0ff4cd303a	2026-11-27T18:37:23Z
 map-cache	7752b9f2a2	2026-11-27T18:37:23Z
 map-visit	b642f7bd9c	2026-11-27T18:37:23Z

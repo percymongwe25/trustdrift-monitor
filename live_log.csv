@@ -9036,3 +9036,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T19:33:07Z,2026-12-05T18:58:41Z,34.4,@tanstack/vue-start,1.170.1,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-05T19:33:08Z,2026-12-05T18:58:41Z,34.4,@tanstack/vue-start-client,1.167.46,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-05T19:33:08Z,2026-12-05T18:59:01Z,34.1,@tanstack/vue-start-server,1.167.51,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-05T19:53:02Z,2026-12-01T19:38:32Z,5774.5,@renovatebot/base-image,14.6.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:02Z,2026-12-05T18:47:08Z,65.9,@renovatebot/base-image,14.6.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:02Z,2026-12-05T19:37:09Z,15.9,@renovatebot/base-image,14.6.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:02Z,2026-12-05T17:28:13Z,144.8,@astryxdesign/cli,0.7.20-canary.g89effe2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:02Z,2026-12-05T18:31:44Z,81.3,@astryxdesign/cli,0.7.20-canary.gba417ab,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:02Z,2026-12-05T19:39:58Z,13.1,@astryxdesign/cli,0.7.20-canary.gc1f79b6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:06Z,2026-12-04T23:26:36Z,1226.5,@limrun/api,0.85.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:06Z,2026-12-05T19:44:51Z,8.3,@limrun/api,0.86.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:09Z,2026-12-05T17:17:31Z,155.6,@kubb/plugin-faker,5.7.0-canary.20261205T171252,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:09Z,2026-12-05T19:05:50Z,47.3,@kubb/plugin-faker,5.6.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:11Z,2026-12-05T17:14:37Z,158.6,@kubb/plugin-client,6.8.0-canary.20261205T171252,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:11Z,2026-12-05T19:05:47Z,47.4,@kubb/plugin-client,6.7.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T19:53:12Z,2026-12-05T19:48:15Z,5.0,mammoth,1.13.1,OK,line,0,0,,mwilliamson,False,False,30.0
