@@ -9084,3 +9084,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T21:32:42Z,2026-12-05T20:56:07Z,36.6,@openai/codex-responses-api-proxy,0.176.0-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T21:32:42Z,2026-12-04T18:51:53Z,1600.8,babel-plugin-relay,0.0.0-main-667001fe,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T21:32:42Z,2026-12-05T21:20:54Z,11.8,babel-plugin-relay,0.0.0-main-c3914c1b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T22:02:39Z,2026-12-05T20:38:49Z,83.8,@renovatebot/base-image,14.6.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T22:02:39Z,2026-12-05T21:44:24Z,18.3,@renovatebot/base-image,14.6.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T22:02:39Z,2026-12-05T20:30:13Z,92.4,@astryxdesign/cli,0.7.20-canary.g63c6872,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T22:02:39Z,2026-12-05T21:33:51Z,28.8,@astryxdesign/cli,0.7.20-canary.g5b71ff7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T22:02:42Z,2026-12-05T19:44:51Z,137.8,@limrun/api,0.86.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T22:02:42Z,2026-12-05T21:13:20Z,49.4,@limrun/api,0.87.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T22:02:43Z,2026-12-05T16:29:49Z,332.9,@sentry/mcp-server,4.3.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-05T22:02:43Z,2026-12-05T21:14:23Z,48.3,@sentry/mcp-server,4.4.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-05T22:02:44Z,2026-12-05T01:06:30Z,1256.2,eas-build-cache-provider,28.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T22:02:44Z,2026-12-05T21:40:59Z,21.8,eas-build-cache-provider,28.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
