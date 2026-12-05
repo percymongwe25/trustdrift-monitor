@@ -690,7 +690,7 @@
 @cypress/request	292975deb0	2026-11-27T05:00:24Z
 @cypress/request-promise	db20a940e3	2026-11-27T05:00:24Z
 @cypress/vite-dev-server	9d856d435e	2026-11-27T05:00:24Z
-@cypress/webpack-dev-server	d47ca319e7	2026-12-04T20:44:47Z
+@cypress/webpack-dev-server	03f22624b0	2026-12-05T06:25:41Z
 @cypress/webpack-preprocessor	9d856d435e	2026-11-27T05:00:24Z
 @d-fischer/logger	e1a34bd377	2026-11-27T05:00:24Z
 @d-fischer/typed-event-emitter	3834688cfc	2026-11-27T05:00:24Z
@@ -1294,7 +1294,7 @@
 @lezer/yaml	7b736f5fec	2026-11-27T05:00:24Z
 @lg-tools/test-harnesses	951649e7ae	2026-11-27T05:00:24Z
 @liaoliaots/nestjs-redis	74808f5191	2026-11-27T05:00:24Z
-@libp2p/crypto	c78952f709	2026-12-04T20:38:02Z
+@libp2p/crypto	fc64fc385b	2026-12-05T06:25:10Z
 @libpg-query/parser	7f80253d7a	2026-11-29T01:35:38Z
 @libsql/hrana-client	3f7b053fba	2026-11-27T05:00:24Z
 @lifeomic/attempt	2cf98bf3cc	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	c47abde6c7	2026-12-05T04:10:22Z
+@materializeinc/sql-pretty	a621826d6a	2026-12-05T06:51:29Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -2108,7 +2108,7 @@
 @sentry/cli-win32-i686	c1ae211de9	2026-11-27T08:52:51Z
 @sentry/cli-win32-x64	c1ae211de9	2026-11-27T08:52:51Z
 @sentry/esbuild-plugin	8be3747a21	2026-12-02T14:00:57Z
-@sentry/mcp-server	90147a7ff5	2026-12-05T04:12:49Z
+@sentry/mcp-server	c366a58e90	2026-12-05T05:53:28Z
 @sentry/react-native	f44b4b2800	2026-12-03T14:07:46Z
 @sentry/react-router	1de46b794b	2026-12-02T14:00:20Z
 @sentry/rollup-plugin	8be3747a21	2026-12-02T13:59:38Z
@@ -2405,7 +2405,7 @@
 @swaggerexpert/cookie	4492737c0e	2026-11-27T08:52:51Z
 @swaggerexpert/json-pointer	69d6b79081	2026-11-29T01:35:38Z
 @swc/cli	f128bbf670	2026-11-27T08:52:51Z
-@swc/core	398d94c671	2026-12-05T04:50:05Z
+@swc/core	550081b602	2026-12-05T05:56:26Z
 @swc/core-darwin-arm64	16a8900c09	2026-12-05T05:56:19Z
 @swc/core-darwin-x64	16a8900c09	2026-12-05T05:56:14Z
 @swc/core-linux-arm-gnueabihf	16a8900c09	2026-12-05T06:00:09Z
