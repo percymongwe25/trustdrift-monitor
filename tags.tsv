@@ -514,7 +514,7 @@
 @changesets/config	0da751e811	2026-11-27T18:25:10Z
 @changesets/format	43b379714c	2026-11-27T05:00:24Z
 @changesets/write	68f3e6136f	2026-11-27T18:24:35Z
-@channel.io/app-sdk-server	de0f47135a	2026-11-27T05:00:24Z
+@channel.io/app-sdk-server	3a47bc2f48	2026-12-05T18:12:43Z
 @chat-adapter/state-redis	ae24df01e0	2026-11-27T05:00:24Z
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
@@ -839,8 +839,8 @@
 @dominicstop/ts-event-emitter	f24908651f	2026-11-27T05:00:24Z
 @dot/log	2945ae7976	2026-11-27T05:00:24Z
 @dprint/json	0cae5c15c5	2026-11-27T05:00:24Z
-@dprint/markdown	ea59c22600	2026-12-04T23:34:02Z
-@dprint/typescript	aff31d9b58	2026-12-04T23:36:27Z
+@dprint/markdown	079a39b77e	2026-12-05T18:20:06Z
+@dprint/typescript	0154af3d99	2026-12-05T18:20:21Z
 @dsnp/parquetjs	aca83c8577	2026-11-29T01:35:38Z
 @duckdb/node-api	e1cb4af65b	2026-11-27T05:00:24Z
 @duffel/api	85bfa2d2ef	2026-11-27T05:00:24Z
@@ -978,7 +978,7 @@
 @fastify/compress	c07c7ad963	2026-11-28T10:39:23Z
 @fastify/cookie	7e0db91080	2026-11-27T05:00:24Z
 @fastify/fast-json-stringify-compiler	04589dd913	2026-11-27T05:00:24Z
-@fastify/forwarded	f49924474c	2026-11-27T05:00:24Z
+@fastify/forwarded	1e2a2dc6ff	2026-12-05T17:59:54Z
 @fastify/http-proxy	af83f56343	2026-12-03T16:59:00Z
 @fastify/merge-json-schemas	7752b9f2a2	2026-11-27T05:00:24Z
 @fastify/redis	af1db15a80	2026-11-27T05:00:24Z
