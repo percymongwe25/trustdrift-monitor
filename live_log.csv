@@ -8955,3 +8955,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T16:02:43Z,2026-12-05T15:20:09Z,42.6,@atcute/client,6.0.0,OK,overall,0,0,,externdefs,False,False,30.0
 2026-12-05T16:32:38Z,2026-12-01T07:30:54Z,6301.7,ts-loader,10.0.0-beta.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T16:32:38Z,2026-12-05T15:16:18Z,76.3,ts-loader,10.0.0-rc.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T17:02:38Z,2026-12-05T07:27:40Z,575.0,@sentry/cli,3.8.3,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-05T17:02:38Z,2026-12-05T16:33:49Z,28.8,@sentry/cli,4.3.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-05T17:02:39Z,2026-12-05T15:01:52Z,120.8,fast-json-stringify,7.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T17:02:39Z,2026-12-05T16:53:32Z,9.1,fast-json-stringify,7.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T17:02:40Z,2026-12-05T15:29:44Z,92.9,ts-json-schema-generator,2.10.1--canary.2573.d308f9a.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T17:02:40Z,2026-12-05T15:38:57Z,83.7,ts-json-schema-generator,2.10.1--canary.2572.748166c.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T17:02:40Z,2026-12-05T15:46:26Z,76.2,ts-json-schema-generator,2.10.1--canary.2573.0d90cfc.0,OK,line,0,0,,GitHub Actions,True,True,30.0

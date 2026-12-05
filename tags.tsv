@@ -2098,7 +2098,7 @@
 @sentry/angular	566fddce20	2026-12-02T14:01:11Z
 @sentry/babel-plugin-component-annotate	06003d4cb9	2026-11-29T01:35:38Z
 @sentry/bundler-plugin-core	06003d4cb9	2026-11-27T08:52:51Z
-@sentry/cli	7f1ce38754	2026-12-05T07:27:40Z
+@sentry/cli	2f2e51e78c	2026-12-05T16:33:49Z
 @sentry/cli-darwin	a330670198	2026-12-05T07:26:46Z
 @sentry/cli-linux-arm	a330670198	2026-12-05T07:26:49Z
 @sentry/cli-linux-arm64	a330670198	2026-12-05T07:38:08Z
@@ -4303,7 +4303,7 @@ fast-formula-parser	637799285c	2026-11-29T01:35:38Z
 fast-json-parse	8a9376301d	2026-11-27T18:37:23Z
 fast-json-patch	f49924474c	2026-11-27T18:37:23Z
 fast-json-stable-stringify	1acd5deb30	2026-11-27T18:37:23Z
-fast-json-stringify	f4ff6a24f7	2026-12-05T15:01:52Z
+fast-json-stringify	6851ef8a41	2026-12-05T16:53:32Z
 fast-jwt	bdeb191b23	2026-11-27T18:37:23Z
 fast-png	9d856d435e	2026-11-27T18:37:23Z
 fast-stream-to-buffer	b642f7bd9c	2026-11-27T18:37:23Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	4732aba4d8	2026-12-05T15:29:44Z
+ts-json-schema-generator	fdd0ef72c9	2026-12-05T15:46:26Z
 ts-loader	5529b263bd	2026-12-05T15:16:18Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
