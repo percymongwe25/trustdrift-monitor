@@ -8953,3 +8953,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T16:02:40Z,2026-12-05T15:58:42Z,4.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205155409-549dbe7e134a22bca5713e78c42b91c2e48e0d92,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T16:02:40Z,2026-12-05T16:00:57Z,1.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205155629-6b7bce6de91910a353640734171f5710e8dfdce1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T16:02:43Z,2026-12-05T15:20:09Z,42.6,@atcute/client,6.0.0,OK,overall,0,0,,externdefs,False,False,30.0
+2026-12-05T16:32:38Z,2026-12-01T07:30:54Z,6301.7,ts-loader,10.0.0-beta.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T16:32:38Z,2026-12-05T15:16:18Z,76.3,ts-loader,10.0.0-rc.1,OK,line,0,0,,GitHub Actions,True,True,30.0
