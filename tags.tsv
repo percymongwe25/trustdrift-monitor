@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	983e31dff9	2026-12-05T10:34:40Z
+@astryxdesign/cli	1221fb595a	2026-12-05T11:28:23Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -454,7 +454,7 @@
 @blazediff/core	5a169d1af2	2026-11-27T05:00:24Z
 @blueprintjs/colors	ae7fd078f0	2026-11-29T01:35:38Z
 @bluwy/giget-core	9dae3aff33	2026-11-27T05:00:24Z
-@boxyhq/saml20	79863083d1	2026-11-27T05:00:24Z
+@boxyhq/saml20	b4767d2c15	2026-12-05T11:30:52Z
 @braintree/event-emitter	ed4de2be20	2026-11-27T05:00:24Z
 @braintree/uuid	0ff4cd303a	2026-11-27T05:00:24Z
 @bramus/specificity	09cc7db8bf	2026-11-27T05:00:24Z
@@ -1262,8 +1262,8 @@
 @koa/router	e0015c11cf	2026-11-27T05:00:24Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	0fd34a1550	2026-12-05T10:11:39Z
-@kubb/plugin-faker	dd8f623459	2026-12-05T10:12:58Z
+@kubb/plugin-client	35d12ade22	2026-12-05T11:43:13Z
+@kubb/plugin-faker	bb818df61a	2026-12-05T11:42:43Z
 @kubernetes/client-node	2c802da93a	2026-11-29T01:35:38Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -2452,11 +2452,11 @@
 @tanstack/nitro-v2-vite-plugin	4a785bd963	2026-11-27T08:52:51Z
 @tanstack/offline-transactions	3da1a629af	2026-11-27T08:52:51Z
 @tanstack/query-db-collection	740cc5e9c5	2026-12-02T06:00:41Z
-@tanstack/query-devtools	90afc44494	2026-11-27T08:52:51Z
+@tanstack/query-devtools	ea4f02f0a3	2026-12-05T12:00:12Z
 @tanstack/react-db	33d4b5b66d	2026-12-02T06:00:12Z
 @tanstack/react-form	53bb0a7634	2026-11-27T08:52:51Z
 @tanstack/react-query	5370c06dfb	2026-11-29T01:35:38Z
-@tanstack/react-query-devtools	b4d4f8a7cb	2026-11-27T08:52:51Z
+@tanstack/react-query-devtools	7568fd55b6	2026-12-05T12:00:45Z
 @tanstack/react-router	0c307045f2	2026-11-27T08:52:51Z
 @tanstack/react-router-devtools	7507aee9b9	2026-11-27T08:52:51Z
 @tanstack/react-router-ssr-query	47cd0215ef	2026-11-27T08:52:51Z
@@ -5373,7 +5373,7 @@ node-gyp-build	c54180f291	2026-11-28T01:43:37Z
 node-gyp-build-optional-packages	42d77b4843	2026-11-28T01:43:37Z
 node-html-better-parser	74033e9aee	2026-11-28T01:43:37Z
 node-html-markdown	0ff4cd303a	2026-11-28T01:43:37Z
-node-html-parser	5d4c34aa5b	2026-12-03T01:59:12Z
+node-html-parser	b09873b3ba	2026-12-05T11:39:15Z
 node-mock-http	0ae94227bd	2026-11-28T01:43:37Z
 node-mocks-http	3819b69441	2026-11-29T01:35:38Z
 node-opcua-alarm-condition	31b722faf5	2026-12-04T17:00:02Z
@@ -6678,7 +6678,7 @@ turbo-ignore	e11d6af0f9	2026-12-04T22:15:12Z
 turbo-linux-64	365fe55447	2026-11-28T01:43:37Z
 turbo-linux-arm64	365fe55447	2026-11-29T01:35:38Z
 turbo-windows-64	365fe55447	2026-11-28T01:43:37Z
-turborepo-remote-cache	91c4974e2d	2026-11-28T01:43:37Z
+turborepo-remote-cache	91bde58963	2026-12-05T11:20:26Z
 turndown	1994d54831	2026-11-29T01:35:38Z
 turndown-plugin-gfm	63498e83a9	2026-11-28T01:43:37Z
 tus-js-client	34b2f4ba3d	2026-11-28T01:43:37Z
