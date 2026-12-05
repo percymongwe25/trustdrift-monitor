@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	6d14059f2b	2026-12-05T00:44:10Z
+@graphql-mesh/string-interpolation	c13631a97f	2026-12-05T02:54:23Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	b4c5161d7c	2026-12-05T00:51:35Z
+@materializeinc/sql-pretty	5d416755e5	2026-12-05T01:36:45Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -2054,7 +2054,7 @@
 @sanity/runtime-cli	b57e039ecb	2026-12-05T00:18:33Z
 @sanity/template-validator	f80ef0ae9b	2026-11-27T08:52:51Z
 @sanity/uuid	d8c756f1c7	2026-11-27T08:52:51Z
-@sap-cloud-sdk/http-client	263838a8ee	2026-11-29T01:35:38Z
+@sap-cloud-sdk/http-client	3258419944	2026-12-05T01:16:16Z
 @sap-ux/fiori-mcp-server	3819b69441	2026-11-27T08:52:51Z
 @sap-ux/yaml	8a9376301d	2026-11-27T08:52:51Z
 @sap/approuter	96c3acf9d4	2026-11-27T08:52:51Z
@@ -2929,11 +2929,11 @@
 @uniswap/smart-order-router	569138db3d	2026-11-27T08:52:51Z
 @uniswap/universal-router	0fe1dbf8ec	2026-11-27T08:52:51Z
 @uniswap/universal-router-sdk	8d6525e9f2	2026-11-27T08:52:51Z
-@univerjs-pro/collaboration-client	797dfd1d4c	2026-12-02T10:33:48Z
-@univerjs-pro/docs-exchange-client	797dfd1d4c	2026-12-02T10:35:28Z
-@univerjs-pro/exchange-client	797dfd1d4c	2026-12-02T10:33:06Z
+@univerjs-pro/collaboration-client	97fb8594c5	2026-12-05T01:25:38Z
+@univerjs-pro/docs-exchange-client	97fb8594c5	2026-12-05T01:23:43Z
+@univerjs-pro/exchange-client	97fb8594c5	2026-12-05T01:26:44Z
 @univerjs-pro/pivot-cache	6f4240397c	2026-11-27T08:52:51Z
-@univerjs-pro/sheets-exchange-client	797dfd1d4c	2026-12-02T10:35:06Z
+@univerjs-pro/sheets-exchange-client	97fb8594c5	2026-12-05T01:23:48Z
 @univerjs/sheets-numfmt	97fb8594c5	2026-12-05T01:15:26Z
 @univerjs/sheets-numfmt-ui	97fb8594c5	2026-12-05T01:16:06Z
 @unkey/api	6b8a93342a	2026-12-01T07:24:32Z
@@ -3999,7 +3999,7 @@ duckdb-async	1664e228ea	2026-11-27T18:37:23Z
 dup	b642f7bd9c	2026-11-27T18:37:23Z
 duplexer	c944e07909	2026-11-27T18:37:23Z
 duplexify	4a094a52de	2026-11-27T18:37:23Z
-eas-build-cache-provider	1bd4bcc39b	2026-12-04T20:32:30Z
+eas-build-cache-provider	70bdd16f5a	2026-12-05T01:06:30Z
 easings-css	2872c2eec4	2026-11-27T18:37:23Z
 eazy-logger	90147a7ff5	2026-11-27T18:37:23Z
 ebay-oauth-nodejs-client	f3e45a7060	2026-11-27T18:37:23Z
