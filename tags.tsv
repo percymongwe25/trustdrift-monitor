@@ -1341,7 +1341,7 @@
 @lovable.dev/vite-plugin-dev-server-bridge	06d71764aa	2026-11-27T05:00:24Z
 @lovable.dev/vite-tanstack-config	6614a27d94	2026-11-27T05:00:24Z
 @lucide/angular	5dc2bdcee0	2026-11-28T06:08:14Z
-@lucide/vue	b2f9058a63	2026-12-03T06:14:00Z
+@lucide/vue	f61f4632f3	2026-12-05T06:10:10Z
 @lukeed/uuid	8ba95b50ef	2026-11-29T01:35:38Z
 @lwc/babel-plugin-component	c4437012a5	2026-11-29T01:35:38Z
 @lwc/engine-server	75948ea237	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	a2e21af45a	2026-12-04T20:33:50Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	c9aae66e85	2026-12-05T04:05:12Z
+@openai/codex-responses-api-proxy	6de0374029	2026-12-05T06:18:36Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2136,7 +2136,7 @@
 @shanghaikid/parquetjs	dac7ca7c61	2026-11-29T01:35:38Z
 @shikijs/markdown-it	11013b3dd1	2026-11-27T08:52:51Z
 @shopify/admin-api-client	8ba95b50ef	2026-11-27T08:52:51Z
-@shopify/cli	514e04b15b	2026-12-04T06:21:50Z
+@shopify/cli	305a4dcbd1	2026-12-05T06:23:30Z
 @shopify/eslint-plugin	2c218eebda	2026-11-29T01:35:38Z
 @shopify/graphql-client	8ba95b50ef	2026-11-27T08:52:51Z
 @shopify/liquid-html-parser	aca0c5fa90	2026-11-30T15:17:53Z
@@ -2411,8 +2411,8 @@
 @swc/core-linux-arm-gnueabihf	16a8900c09	2026-12-05T06:00:09Z
 @swc/core-linux-arm64-gnu	b416c566c7	2026-12-05T04:50:21Z
 @swc/core-linux-arm64-musl	16a8900c09	2026-12-05T05:58:51Z
-@swc/core-linux-ppc64-gnu	b416c566c7	2026-12-05T04:50:49Z
-@swc/core-linux-s390x-gnu	b416c566c7	2026-12-05T04:50:54Z
+@swc/core-linux-ppc64-gnu	16a8900c09	2026-12-05T05:57:39Z
+@swc/core-linux-s390x-gnu	16a8900c09	2026-12-05T05:57:12Z
 @swc/core-linux-x64-gnu	677d999c4b	2026-12-05T04:52:18Z
 @swc/core-linux-x64-musl	16a8900c09	2026-12-05T05:56:44Z
 @swc/core-win32-arm64-msvc	16a8900c09	2026-12-05T05:55:59Z
@@ -5038,7 +5038,7 @@ lru-cache	4f1e391c69	2026-11-29T03:28:34Z
 lru-memoizer	ada7a57f4e	2026-11-29T01:35:38Z
 lru-queue	32e66ce198	2026-11-27T18:37:23Z
 lru.min	5b4584953b	2026-11-27T18:37:23Z
-lucide-react	70d126d609	2026-12-03T06:14:59Z
+lucide-react	4d0774784f	2026-12-05T06:11:10Z
 luxon	83c1cab065	2026-11-27T18:37:23Z
 lws-body-parser	246b46aea8	2026-11-27T18:37:23Z
 lws-compress	97aac7ab45	2026-11-27T18:37:23Z
@@ -5891,7 +5891,7 @@ react-native-builder-bob	837c287bed	2026-11-28T01:43:37Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z
 react-native-config	45e92f02fa	2026-11-28T01:43:37Z
 react-native-crypto	5ad5df61e6	2026-11-28T01:43:37Z
-react-native-css	cc35bd913c	2026-12-04T12:35:51Z
+react-native-css	938516d583	2026-12-05T05:44:32Z
 react-native-css-interop	51636524d5	2026-11-28T01:43:37Z
 react-native-drawer-layout	d9b0cf9019	2026-11-28T01:43:37Z
 react-native-enriched-markdown	59d48a23b7	2026-12-04T23:43:45Z
