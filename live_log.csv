@@ -8984,3 +8984,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T17:20:19Z,2026-12-05T16:54:46Z,25.6,@kubb/plugin-client,6.8.0-canary.20261205T165106,OK,line,0,0,,GitHub Actions,True,True,17.5
 2026-12-05T17:20:19Z,2026-12-05T17:14:37Z,5.7,@kubb/plugin-client,6.8.0-canary.20261205T171252,OK,line,0,0,,GitHub Actions,True,True,17.5
 2026-12-05T17:32:36Z,2026-12-05T16:33:03Z,59.6,eslint-plugin-wc,3.1.1,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-05T18:02:36Z,2026-12-05T04:23:39Z,819.0,cz-conventional-changelog,5.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T18:02:36Z,2026-12-05T17:32:39Z,30.0,cz-conventional-changelog,6.0.0,OK,overall,0,2,young_dep,GitHub Actions,True,True,30.0
+2026-12-05T18:02:37Z,2026-12-05T14:39:07Z,203.5,@openai/codex-responses-api-proxy,0.176.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T18:02:37Z,2026-12-05T17:16:49Z,45.8,@openai/codex-responses-api-proxy,0.176.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T18:02:37Z,2026-12-05T17:43:19Z,19.3,@openai/codex-responses-api-proxy,0.176.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T18:02:38Z,2026-12-05T16:31:14Z,91.4,@astryxdesign/cli,0.7.20-canary.g41394dd,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T18:02:38Z,2026-12-05T17:28:13Z,34.4,@astryxdesign/cli,0.7.20-canary.g89effe2,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	0b893a9fd5	2026-12-05T16:31:14Z
+@astryxdesign/cli	ba37ec1bb2	2026-12-05T17:28:13Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	a2e21af45a	2026-12-04T20:33:50Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	b46ed89dd7	2026-12-05T14:39:07Z
+@openai/codex-responses-api-proxy	0b1bb0a263	2026-12-05T17:43:19Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -3894,7 +3894,7 @@ cypress-plugin-api	aca0c5fa90	2026-11-27T18:37:23Z
 cypress-plugin-tab	0ff4cd303a	2026-11-27T18:37:23Z
 cypress-rspack-dev-server	6ebcda5902	2026-11-27T18:37:23Z
 cypress-terminal-report	f98e014d64	2026-11-27T18:37:23Z
-cz-conventional-changelog	9a34bce565	2026-12-05T04:23:39Z
+cz-conventional-changelog	d36d1dd956	2026-12-05T17:32:39Z
 d3-array	cd4ef021e0	2026-11-27T18:37:23Z
 d3-color	97aac7ab45	2026-11-27T18:37:23Z
 d3-format	9334e41592	2026-11-27T18:37:23Z
