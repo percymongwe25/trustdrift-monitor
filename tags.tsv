@@ -1923,7 +1923,7 @@
 @react-three/drei	61196dfe04	2026-12-03T18:11:36Z
 @react-three/fiber	7a77854a2e	2026-12-04T19:17:22Z
 @react-three/postprocessing	304b066dc7	2026-11-27T08:52:51Z
-@react-three/test-renderer	e33796cb0f	2026-12-04T19:17:23Z
+@react-three/test-renderer	91413eb3f8	2026-12-05T21:33:37Z
 @react-types/button	50c077b98a	2026-11-29T01:35:38Z
 @react-types/checkbox	bf974879ab	2026-11-29T01:35:38Z
 @react-types/overlays	bcedbe959f	2026-11-29T01:35:38Z
@@ -4949,7 +4949,7 @@ kruptein	a2eab543d5	2026-11-27T18:37:23Z
 kubernetes-mcp-server	43b379714c	2026-11-27T18:37:23Z
 kuler	0ff4cd303a	2026-11-29T01:35:38Z
 ky	899e28a615	2026-11-27T18:37:23Z
-kysely	df24c9a9d2	2026-11-29T01:35:38Z
+kysely	91ec449a73	2026-12-05T22:10:35Z
 labeled-stream-splicer	3de527eb58	2026-11-27T18:37:23Z
 lago-javascript-client	dd6440266a	2026-11-27T18:37:23Z
 langium	1841f8b0dc	2026-11-27T18:37:23Z
@@ -5378,12 +5378,12 @@ node-mock-http	0ae94227bd	2026-11-28T01:43:37Z
 node-mocks-http	3819b69441	2026-11-29T01:35:38Z
 node-opcua-alarm-condition	31b722faf5	2026-12-04T17:00:02Z
 node-opcua-binary-stream	31b722faf5	2026-12-04T16:53:30Z
-node-opcua-client	bfe288546c	2026-12-04T17:00:15Z
+node-opcua-client	8c366a1b69	2026-12-05T21:14:16Z
 node-opcua-client-proxy	3bb90b11dd	2026-12-04T16:59:41Z
 node-opcua-crypto	30115b3d3b	2026-12-03T21:08:28Z
 node-opcua-date-time	f97b877285	2026-12-04T16:53:56Z
 node-opcua-pseudo-session	db17106e6c	2026-12-04T16:57:58Z
-node-opcua-server	9c152d0624	2026-12-04T17:01:24Z
+node-opcua-server	49f969d020	2026-12-05T21:15:53Z
 node-opcua-service-session	bb42034fe0	2026-12-04T16:55:50Z
 node-opcua-service-translate-browse-path	31b722faf5	2026-12-04T16:55:26Z
 node-polyfill-webpack-plugin	90147a7ff5	2026-11-28T01:43:37Z
