@@ -8318,3 +8318,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T00:35:25Z,2026-12-05T00:32:02Z,3.4,@openai/codex-responses-api-proxy,0.176.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,12.6
 2026-12-05T00:35:26Z,2026-12-04T23:32:37Z,62.8,@analogjs/vitest-angular,3.1.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,12.6
 2026-12-05T00:35:26Z,2026-12-05T00:26:11Z,9.2,@analogjs/vitest-angular,3.1.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-05T01:02:45Z,2026-12-05T00:22:01Z,40.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205001854-92bd4b1bf2dbebbbc2fb651ff49e0c72ca6eb884,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:45Z,2026-12-05T00:24:22Z,38.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205002059-9265d4629b55a8023211568df60e6d5fbf29b786,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:45Z,2026-12-05T00:29:41Z,33.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205002622-7bec1f69077b3d657cdd4146d7f3236558819481,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:45Z,2026-12-05T00:31:56Z,30.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205002737-9c5562bfd8be5b0ca329a107d2d1172a433fe89f,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:45Z,2026-12-05T00:33:59Z,28.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205002722-b3e72756607d68d512a3a90d030ab3f47f638dfa,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:45Z,2026-12-05T00:37:43Z,25.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205003432-1acad24b0a2526cc9d24c5f61efe57f386d35dad,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:45Z,2026-12-05T00:39:07Z,23.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205003426-60d69fbd54887ec60272908b29ab66208781873d,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:45Z,2026-12-05T00:43:24Z,19.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205003811-982dfca051342d900982a3f6ba7b0f7a8d08212e,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:45Z,2026-12-05T00:43:59Z,18.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205003743-1593b14b9ddc08cdeb96f1f4fc0ad8558a0b593b,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:45Z,2026-12-05T00:44:10Z,18.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205004005-cbd81676d28da6ab7925908079290c510bd696ca,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:46Z,2026-12-04T17:17:23Z,465.4,@strapi/logger,0.0.0-experimental.1caeb12ec0cbae5ba180ac26d468894f9869f405,OK,line,0,0,,bassel17,False,False,27.5
+2026-12-05T01:02:46Z,2026-12-05T00:30:13Z,32.6,@strapi/logger,0.0.0-next.231b98485e890f26c2a83da8ebfb6a63bcb6c6ed,OK,line,0,0,,bassel17,False,False,27.5
+2026-12-05T01:02:47Z,2026-12-04T17:15:53Z,466.9,@strapi/typescript-utils,0.0.0-experimental.1caeb12ec0cbae5ba180ac26d468894f9869f405,OK,line,0,0,,bassel17,False,False,27.5
+2026-12-05T01:02:47Z,2026-12-05T00:34:06Z,28.7,@strapi/typescript-utils,0.0.0-next.231b98485e890f26c2a83da8ebfb6a63bcb6c6ed,OK,line,0,0,,bassel17,False,False,27.5
+2026-12-05T01:02:48Z,2026-12-04T17:19:20Z,463.5,@kubb/plugin-faker,5.7.0-canary.20261204T171534,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:48Z,2026-12-05T00:35:06Z,27.7,@kubb/plugin-faker,5.7.0-canary.20261205T003322,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:48Z,2026-12-04T17:17:49Z,465.0,@kubb/plugin-client,6.8.0-canary.20261204T171534,OK,line,0,0,,GitHub Actions,True,True,27.5
+2026-12-05T01:02:48Z,2026-12-05T00:35:55Z,26.9,@kubb/plugin-client,6.8.0-canary.20261205T003322,OK,line,0,0,,GitHub Actions,True,True,27.5

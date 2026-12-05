@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	58392b09c0	2026-12-05T00:22:01Z
+@graphql-mesh/string-interpolation	6d14059f2b	2026-12-05T00:44:10Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1262,8 +1262,8 @@
 @koa/router	e0015c11cf	2026-11-27T05:00:24Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	1c51dd86f1	2026-12-04T17:17:49Z
-@kubb/plugin-faker	57402986e3	2026-12-04T17:19:20Z
+@kubb/plugin-client	b90b63bfab	2026-12-05T00:35:55Z
+@kubb/plugin-faker	80ed0fe4b7	2026-12-05T00:35:06Z
 @kubernetes/client-node	2c802da93a	2026-11-29T01:35:38Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	73e01e347b	2026-12-03T12:58:04Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	4707728484	2026-12-03T13:00:10Z
-@strapi/logger	d6b28701b3	2026-12-04T17:17:23Z
-@strapi/typescript-utils	d6b28701b3	2026-12-04T17:15:53Z
+@strapi/logger	728df54200	2026-12-05T00:30:13Z
+@strapi/typescript-utils	728df54200	2026-12-05T00:34:06Z
 @streamdown/math	7b736f5fec	2026-11-27T08:52:51Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
