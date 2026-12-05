@@ -8619,3 +8619,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T07:02:43Z,2026-12-05T06:35:38Z,27.1,@materializeinc/sql-pretty,26.54.0-dev.0.25811,OK,line,0,0,,def-,False,False,30.0
 2026-12-05T07:02:43Z,2026-12-05T06:40:29Z,22.2,@materializeinc/sql-pretty,26.54.0-dev.0.25812,OK,line,0,0,,def-,False,False,30.0
 2026-12-05T07:02:43Z,2026-12-05T06:51:29Z,11.2,@materializeinc/sql-pretty,26.54.0-dev.0.25813,OK,line,0,0,,def-,False,False,30.0
+2026-12-05T07:23:05Z,2026-12-05T04:52:18Z,150.8,@swc/core-linux-x64-gnu,1.16.30-nightly-20261205.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:05Z,2026-12-05T05:56:33Z,86.5,@swc/core-linux-x64-gnu,1.16.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:05Z,2026-12-05T04:50:21Z,152.7,@swc/core-linux-arm64-gnu,1.16.30-nightly-20261205.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:05Z,2026-12-05T05:57:09Z,85.9,@swc/core-linux-arm64-gnu,1.16.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:06Z,2026-12-04T17:54:32Z,808.6,groq,7.0.0-next-major.20261204175243,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-05T07:23:06Z,2026-12-04T22:08:53Z,554.2,groq,7.0.0-next-major.20261204171153,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-05T07:23:06Z,2026-12-05T07:13:40Z,9.4,groq,6.28.0-next.81,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-05T07:23:07Z,2026-12-05T06:55:13Z,27.9,@iconify/vue,5.0.6,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-05T07:23:08Z,2026-12-05T05:58:07Z,85.0,ts-json-schema-generator,2.10.1--canary.2572.9d68f30.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:08Z,2026-12-05T06:28:15Z,54.9,ts-json-schema-generator,2.10.1--canary.2573.76cea07.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:12Z,2026-11-28T11:14:34Z,9848.6,@deepseek-ai/cordis-plugin-loader,1.2.0-alpha.2,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T07:23:12Z,2026-12-05T07:05:44Z,17.5,@deepseek-ai/cordis-plugin-loader,1.2.0-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-05T07:23:12Z,2026-12-05T05:31:07Z,112.1,@astryxdesign/cli,0.7.20-canary.gf7d0b56,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:12Z,2026-12-05T06:37:37Z,45.6,@astryxdesign/cli,0.7.20-canary.g8731326,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:16Z,2026-12-04T07:23:45Z,1439.5,@payloadcms/plugin-seo,4.0.0-canary.20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:16Z,2026-12-05T07:20:53Z,2.4,@payloadcms/plugin-seo,4.0.0-canary.20261205,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:17Z,2026-12-04T07:24:38Z,1438.6,@payloadcms/plugin-redirects,4.0.0-canary.20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:17Z,2026-12-05T07:21:06Z,2.2,@payloadcms/plugin-redirects,4.0.0-canary.20261205,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:18Z,2026-12-04T07:21:51Z,1441.4,@payloadcms/plugin-search,4.0.0-canary.20261204,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T07:23:18Z,2026-12-05T07:20:20Z,3.0,@payloadcms/plugin-search,4.0.0-canary.20261205,OK,line,0,0,,GitHub Actions,True,True,30.0
