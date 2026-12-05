@@ -8423,3 +8423,27 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T03:32:42Z,2026-12-05T02:37:43Z,55.0,@openai/codex-responses-api-proxy,0.176.0-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-05T03:32:43Z,2026-12-05T00:26:11Z,186.5,@analogjs/vitest-angular,3.1.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-05T03:32:43Z,2026-12-05T02:35:40Z,57.0,@analogjs/vitest-angular,3.1.0-beta.16,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-05T04:02:37Z,2026-12-05T03:34:18Z,28.3,@swc/core,1.16.29-nightly-20261205.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:40Z,2026-12-05T03:34:18Z,28.4,@swc/core-linux-x64-musl,1.16.29-nightly-20261205.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:40Z,2026-12-05T01:25:41Z,157.0,@salesforce/cli,2.161.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:40Z,2026-12-05T02:42:08Z,80.5,@salesforce/cli,2.162.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:48Z,2026-12-04T10:49:46Z,1033.0,proxy-chain,3.0.4-beta.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:48Z,2026-12-05T03:48:50Z,14.0,proxy-chain,3.0.4-beta.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:48Z,2026-12-04T09:46:49Z,1096.0,@docusaurus/plugin-client-redirects,4.0.0-canary-7182,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:48Z,2026-12-05T03:34:25Z,28.4,@docusaurus/plugin-client-redirects,4.0.0-canary-7203,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:49Z,2026-12-05T02:54:23Z,68.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205024939-18ab092eab6013e3ba8e3c8fba8854fbb61f6981,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:49Z,2026-12-05T03:08:10Z,54.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205030406-acc67dc12175a1961080b6f8341c270049f2b1d9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:49Z,2026-12-05T03:11:13Z,51.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205030725-b6bbda37b7226e9a187ffcb28c19f0711331ef68,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:49Z,2026-12-05T03:23:34Z,39.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205031940-f0e57862ee89101e5fd36b644553b60938a33a97,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:49Z,2026-12-05T03:30:56Z,31.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205032710-cc9e1e2a7afa265a2af7da32d8295c296e6a23aa,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:50Z,2026-12-04T22:24:32Z,338.3,@clerk/react-router,3.7.16-canary.v20261204221831,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:50Z,2026-12-05T03:45:49Z,17.0,@clerk/react-router,3.7.16-canary.v20261205034022,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:51Z,2026-12-05T01:36:45Z,146.1,@materializeinc/sql-pretty,26.54.0-dev.0.25803,OK,line,0,0,,def-,False,False,30.0
+2026-12-05T04:02:51Z,2026-12-05T03:46:09Z,16.7,@materializeinc/sql-pretty,26.54.0-dev.0.25804,OK,line,0,0,,def-,False,False,30.0
+2026-12-05T04:02:51Z,2026-12-05T03:49:16Z,13.6,@materializeinc/sql-pretty,26.54.0-dev.0.25805,OK,line,0,0,,def-,False,False,30.0
+2026-12-05T04:02:52Z,2026-11-30T01:31:18Z,7351.6,@vue/language-core,4.0.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:52Z,2026-12-05T03:57:29Z,5.4,@vue/language-core,3.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:53Z,2026-12-04T20:29:37Z,453.3,vue-component-type-helpers,4.0.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:53Z,2026-12-05T03:55:22Z,7.5,vue-component-type-helpers,3.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:53Z,2026-12-05T03:54:46Z,8.1,vue-tsc,3.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T04:02:54Z,2026-12-05T03:34:44Z,28.2,@swc/core-linux-arm64-gnu,1.16.29-nightly-20261205.1,OK,line,0,0,,GitHub Actions,True,True,30.0

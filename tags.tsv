@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	387cc7e2f7	2026-12-04T22:24:30Z
-@clerk/react-router	b8f71e466e	2026-12-04T22:24:32Z
+@clerk/react-router	f9cac981f0	2026-12-05T03:45:49Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -826,7 +826,7 @@
 @docusaurus/babel	aae4c847a9	2026-12-04T09:45:30Z
 @docusaurus/bundler	aae4c847a9	2026-12-04T09:47:01Z
 @docusaurus/logger	ebb2ea3eaf	2026-12-04T09:44:54Z
-@docusaurus/plugin-client-redirects	ebb2ea3eaf	2026-12-04T09:46:49Z
+@docusaurus/plugin-client-redirects	dc796b8cad	2026-12-05T03:34:25Z
 @docusaurus/plugin-content-blog	ebb2ea3eaf	2026-12-04T09:48:45Z
 @docusaurus/plugin-content-docs	ebb2ea3eaf	2026-12-04T09:47:20Z
 @docusaurus/plugin-content-pages	ebb2ea3eaf	2026-12-04T09:46:52Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	c13631a97f	2026-12-05T02:54:23Z
+@graphql-mesh/string-interpolation	d9f4ce2373	2026-12-05T03:30:56Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	5d416755e5	2026-12-05T01:36:45Z
+@materializeinc/sql-pretty	9b9d5b17c8	2026-12-05T03:49:16Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -2035,7 +2035,7 @@
 @rx-angular/template	2271cb7dea	2026-11-27T08:52:51Z
 @sagold/json-pointer	b1b9f7da5d	2026-11-27T08:52:51Z
 @sagold/json-query	e86d595027	2026-11-27T08:52:51Z
-@salesforce/cli	86bae3bdb2	2026-12-05T01:25:41Z
+@salesforce/cli	8851b93dd7	2026-12-05T02:42:08Z
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
@@ -2405,16 +2405,16 @@
 @swaggerexpert/cookie	4492737c0e	2026-11-27T08:52:51Z
 @swaggerexpert/json-pointer	69d6b79081	2026-11-29T01:35:38Z
 @swc/cli	f128bbf670	2026-11-27T08:52:51Z
-@swc/core	264361c4fc	2026-11-29T01:35:38Z
+@swc/core	41a0905841	2026-12-05T03:34:18Z
 @swc/core-darwin-arm64	e224d7e7a4	2026-11-27T08:52:51Z
 @swc/core-darwin-x64	e224d7e7a4	2026-11-27T08:52:51Z
 @swc/core-linux-arm-gnueabihf	e224d7e7a4	2026-11-27T08:52:51Z
-@swc/core-linux-arm64-gnu	e224d7e7a4	2026-11-27T08:52:51Z
+@swc/core-linux-arm64-gnu	677d999c4b	2026-12-05T03:34:44Z
 @swc/core-linux-arm64-musl	e224d7e7a4	2026-11-27T08:52:51Z
 @swc/core-linux-ppc64-gnu	e224d7e7a4	2026-11-27T08:52:51Z
 @swc/core-linux-s390x-gnu	e224d7e7a4	2026-11-27T08:52:51Z
 @swc/core-linux-x64-gnu	e224d7e7a4	2026-11-27T08:52:51Z
-@swc/core-linux-x64-musl	e224d7e7a4	2026-11-27T08:52:51Z
+@swc/core-linux-x64-musl	677d999c4b	2026-12-05T03:34:18Z
 @swc/core-win32-arm64-msvc	e224d7e7a4	2026-11-27T08:52:51Z
 @swc/core-win32-ia32-msvc	e224d7e7a4	2026-11-27T08:52:51Z
 @swc/core-win32-x64-msvc	e224d7e7a4	2026-11-27T08:52:51Z
@@ -3061,7 +3061,7 @@
 @vue/eslint-config-prettier	821130f151	2026-11-27T08:52:51Z
 @vue/eslint-config-standard	da83a36e96	2026-11-27T08:52:51Z
 @vue/eslint-config-typescript	18c81e3533	2026-11-29T01:35:38Z
-@vue/language-core	11e9fa36c5	2026-11-30T01:31:18Z
+@vue/language-core	5512672466	2026-12-05T03:57:29Z
 @vue/preload-webpack-plugin	0ff4cd303a	2026-11-29T01:35:38Z
 @vue/reactivity	10acbfdd81	2026-12-04T07:56:34Z
 @vue/reactivity-transform	470047c5b4	2026-11-27T08:52:51Z
@@ -5733,7 +5733,7 @@ proxy	90147a7ff5	2026-11-28T01:43:37Z
 proxy-addr	9ea910fb13	2026-11-29T01:35:38Z
 proxy-agent	b3e983dd01	2026-11-28T01:43:37Z
 proxy-agent-negotiate	f24908651f	2026-11-28T01:43:37Z
-proxy-chain	3290f1418c	2026-12-04T10:49:46Z
+proxy-chain	8d0e92fa95	2026-12-05T03:48:50Z
 proxy-compare	246b46aea8	2026-11-28T01:43:37Z
 proxy-from-env	1acd5deb30	2026-11-28T01:43:37Z
 proxy-memoize	246b46aea8	2026-11-28T01:43:37Z
@@ -6904,7 +6904,7 @@ vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	41307ae76a	2026-11-29T01:35:38Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	4c927a70cc	2026-12-04T20:29:14Z
-vue-component-type-helpers	4c927a70cc	2026-12-04T20:29:37Z
+vue-component-type-helpers	9dfaed6585	2026-12-05T03:55:22Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z
@@ -6951,7 +6951,7 @@ vue-template-es2015-compiler	8d6dbc581c	2026-11-28T01:43:37Z
 vue-tippy	2a4f0cd11c	2026-11-28T01:43:37Z
 vue-toastification	a712d5e78d	2026-11-28T01:43:37Z
 vue-ts-types	845be22990	2026-11-28T01:43:37Z
-vue-tsc	c67816e1bd	2026-11-28T01:43:37Z
+vue-tsc	c8783ca021	2026-12-05T03:54:46Z
 vue-types	3a095fff7a	2026-11-28T01:43:37Z
 vuedraggable	7de0c9c8d0	2026-11-29T01:35:38Z
 vueuc	17183d9742	2026-11-28T01:43:37Z
