@@ -9049,3 +9049,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-05T19:53:11Z,2026-12-05T17:14:37Z,158.6,@kubb/plugin-client,6.8.0-canary.20261205T171252,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T19:53:11Z,2026-12-05T19:05:47Z,47.4,@kubb/plugin-client,6.7.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-05T19:53:12Z,2026-12-05T19:48:15Z,5.0,mammoth,1.13.1,OK,line,0,0,,mwilliamson,False,False,30.0
+2026-12-05T20:32:36Z,2026-12-04T22:14:37Z,1338.0,@turbo/linux-64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T20:32:36Z,2026-12-05T20:20:51Z,11.7,@turbo/linux-64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T20:32:36Z,2026-12-04T22:15:12Z,1337.4,turbo-ignore,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T20:32:36Z,2026-12-05T20:20:54Z,11.7,turbo-ignore,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T20:32:37Z,2026-12-04T22:15:03Z,1337.6,eslint-config-turbo,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T20:32:37Z,2026-12-05T20:21:11Z,11.4,eslint-config-turbo,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T20:32:37Z,2026-12-04T22:14:54Z,1337.7,@turbo/windows-64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T20:32:37Z,2026-12-05T20:21:37Z,11.0,@turbo/windows-64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T20:32:37Z,2026-12-04T22:13:49Z,1338.8,@turbo/darwin-64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T20:32:37Z,2026-12-05T20:19:36Z,13.0,@turbo/darwin-64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T20:32:37Z,2026-12-04T22:14:31Z,1338.1,@turbo/windows-arm64,2.11.14-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-05T20:32:37Z,2026-12-05T20:20:42Z,11.9,@turbo/windows-arm64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0

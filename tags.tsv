@@ -2596,12 +2596,12 @@
 @tsparticles/plugin-rgb-color	af9fbb7139	2026-11-29T01:35:38Z
 @tsparticles/shape-image	2d6b40b5d9	2026-11-27T08:52:51Z
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
-@turbo/darwin-64	ce58ecf472	2026-12-04T22:13:49Z
+@turbo/darwin-64	56d31cced6	2026-12-05T20:19:36Z
 @turbo/darwin-arm64	ce58ecf472	2026-12-04T22:13:57Z
-@turbo/linux-64	ce58ecf472	2026-12-04T22:14:37Z
+@turbo/linux-64	56d31cced6	2026-12-05T20:20:51Z
 @turbo/linux-arm64	ce58ecf472	2026-12-04T22:14:16Z
-@turbo/windows-64	ce58ecf472	2026-12-04T22:14:54Z
-@turbo/windows-arm64	ce58ecf472	2026-12-04T22:14:31Z
+@turbo/windows-64	56d31cced6	2026-12-05T20:21:37Z
+@turbo/windows-arm64	56d31cced6	2026-12-05T20:20:42Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
 @turnkey/api-key-stamper	bce9265b4b	2026-12-04T21:11:09Z
 @turnkey/http	1478b84b1d	2026-12-04T21:09:16Z
@@ -4091,7 +4091,7 @@ eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
 eslint-config-standard	ed8744433b	2026-11-27T18:37:23Z
 eslint-config-standard-jsx	2fac17364a	2026-11-27T18:37:23Z
-eslint-config-turbo	e11d6af0f9	2026-12-04T22:15:03Z
+eslint-config-turbo	7f69924d71	2026-12-05T20:21:11Z
 eslint-config-universe	58fc1ac4f4	2026-12-02T22:09:31Z
 eslint-config-xo	9d856d435e	2026-11-29T01:35:38Z
 eslint-config-xo-react	410c6d5e26	2026-11-27T18:37:23Z
@@ -6674,7 +6674,7 @@ tunnel-agent	cca4616641	2026-11-28T01:43:37Z
 turbo	22f3aa4e74	2026-12-04T22:14:23Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
-turbo-ignore	e11d6af0f9	2026-12-04T22:15:12Z
+turbo-ignore	7f69924d71	2026-12-05T20:20:54Z
 turbo-linux-64	365fe55447	2026-11-28T01:43:37Z
 turbo-linux-arm64	365fe55447	2026-11-29T01:35:38Z
 turbo-windows-64	365fe55447	2026-11-28T01:43:37Z
