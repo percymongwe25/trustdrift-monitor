@@ -9455,3 +9455,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T11:02:43Z,2026-12-04T10:42:25Z,2900.3,appium-remote-debugger,19.1.39,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T11:02:43Z,2026-12-06T10:32:19Z,30.4,appium-remote-debugger,19.1.40,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T11:02:44Z,2026-12-06T10:51:27Z,11.3,ng-mocks,14.18.7,OK,line,0,0,,satantime,False,False,30.0
+2026-12-06T11:33:00Z,2026-12-06T10:44:06Z,48.9,reg-cli,0.19.0-rc4,OK,line,0,0,,bokuweb,False,False,30.1
+2026-12-06T11:33:01Z,2026-12-06T08:52:41Z,160.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206084929-9eb0f49e2bc6712ddd24598d308ceadf2a3d99e8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T09:32:30Z,120.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206092809-121ea298fee7769db82a21d46d47c0a94e3df451,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T09:45:12Z,107.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206094137-6cb5e0574a664a960ef047686619ae823adf8669,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T09:47:35Z,105.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206094338-5c01508b8574bdae63482680d4365382729bd361,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T10:19:23Z,73.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206101417-68dbff8894825ab83603e322c3ee005ca7641785,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T10:36:36Z,56.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206103311-70f16f2a420389a6128bd2d02d5925834981fd81,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T10:42:38Z,50.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206103521-0167ae35f0ccc17a6a96eaa32bda89aeea0137d8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T10:48:33Z,44.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206104316-80649c12a084931b5a20ad82675579a501f2a76c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T10:53:56Z,39.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206105004-3ab4adcbb17bbe647a3314a7d093357d209a5b46,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T10:56:00Z,37.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206105219-a9c8e4bb452af2995ce1831f30f49c649642ea1b,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T11:03:45Z,29.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206110037-d192a9c44a54c03702f2c07504c22680d6c4701f,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T11:07:59Z,25.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206110321-02d76012ecb0c2abc89582fda4cb74e0f2865094,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T11:12:36Z,20.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206110855-72adc1c41903458e3c946703b1eee7a563fedaaf,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T11:26:28Z,6.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206112201-421675f281819d041f9b2084614f44b50e0f2b56,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T11:26:45Z,6.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206112315-f24afdfb6704608631f7f07cc16136142f9ea0ad,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T11:33:01Z,2026-12-06T11:32:36Z,0.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206112820-aab1bd08c750397cc485858051e4bef69de9ba06,OK,line,0,0,,GitHub Actions,True,True,30.1
