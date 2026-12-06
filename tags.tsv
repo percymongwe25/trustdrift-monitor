@@ -90,8 +90,8 @@
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	35243c880a	2026-12-04T21:37:39Z
-@analogjs/vite-plugin-angular	1b74eca387	2026-12-05T02:36:59Z
-@analogjs/vitest-angular	1b74eca387	2026-12-05T02:35:40Z
+@analogjs/vite-plugin-angular	9b85c3a089	2026-12-06T04:01:22Z
+@analogjs/vitest-angular	9b85c3a089	2026-12-06T04:01:29Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -1083,7 +1083,7 @@
 @graphiql/toolkit	7a970266a2	2026-11-27T05:00:24Z
 @graphql-codegen/client-preset	cc4847e1f6	2026-11-27T05:00:24Z
 @graphql-codegen/typescript	2d902f0394	2026-11-29T01:35:38Z
-@graphql-codegen/typescript-operations	2409ea2d65	2026-12-06T01:10:59Z
+@graphql-codegen/typescript-operations	b779343f15	2026-12-06T03:38:19Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
@@ -2098,7 +2098,7 @@
 @sentry/angular	566fddce20	2026-12-02T14:01:11Z
 @sentry/babel-plugin-component-annotate	06003d4cb9	2026-11-29T01:35:38Z
 @sentry/bundler-plugin-core	06003d4cb9	2026-11-27T08:52:51Z
-@sentry/cli	8eb4bf65dd	2026-12-06T01:19:14Z
+@sentry/cli	ab9f76c461	2026-12-06T03:31:20Z
 @sentry/cli-darwin	a330670198	2026-12-05T07:26:46Z
 @sentry/cli-linux-arm	a330670198	2026-12-05T07:26:49Z
 @sentry/cli-linux-arm64	a330670198	2026-12-05T07:38:08Z
