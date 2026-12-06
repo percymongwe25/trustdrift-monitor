@@ -9447,3 +9447,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T10:32:49Z,2026-12-06T09:38:45Z,54.1,@mdxeditor/editor,4.6.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T10:32:50Z,2026-12-05T11:59:09Z,1353.7,@tanstack/vue-query,5.108.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T10:32:50Z,2026-12-06T10:28:20Z,4.5,@tanstack/vue-query,5.108.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T11:02:38Z,2026-12-06T10:20:40Z,42.0,@typescript-eslint/scope-manager,8.74.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T11:02:38Z,2026-12-06T10:21:52Z,40.8,@typescript-eslint/type-utils,8.74.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T11:02:39Z,2026-12-06T10:21:04Z,41.6,@typescript-eslint/eslint-plugin,8.74.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T11:02:42Z,2026-12-05T12:00:41Z,1382.0,@tanstack/react-query,5.108.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T11:02:42Z,2026-12-06T10:27:50Z,34.9,@tanstack/react-query,5.108.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T11:02:43Z,2026-12-04T10:42:25Z,2900.3,appium-remote-debugger,19.1.39,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T11:02:43Z,2026-12-06T10:32:19Z,30.4,appium-remote-debugger,19.1.40,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T11:02:44Z,2026-12-06T10:51:27Z,11.3,ng-mocks,14.18.7,OK,line,0,0,,satantime,False,False,30.0

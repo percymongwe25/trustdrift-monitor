@@ -2455,7 +2455,7 @@
 @tanstack/query-devtools	ea4f02f0a3	2026-12-05T12:00:12Z
 @tanstack/react-db	33d4b5b66d	2026-12-02T06:00:12Z
 @tanstack/react-form	53bb0a7634	2026-11-27T08:52:51Z
-@tanstack/react-query	5fd44545b2	2026-12-05T12:00:41Z
+@tanstack/react-query	8960964ddd	2026-12-06T10:27:50Z
 @tanstack/react-query-devtools	7568fd55b6	2026-12-05T12:00:45Z
 @tanstack/react-router	fc718e4ff5	2026-12-05T18:59:55Z
 @tanstack/react-router-devtools	1c22ff1e5a	2026-12-05T18:58:31Z
@@ -2842,13 +2842,13 @@
 @types/yargs	d70f9fe61a	2026-11-27T08:52:51Z
 @types/yargs-parser	b8560131a4	2026-11-27T08:52:51Z
 @types/yauzl-promise	f71baa124a	2026-11-27T08:52:51Z
-@typescript-eslint/eslint-plugin	40f6deaba6	2026-12-06T10:21:04Z
+@typescript-eslint/eslint-plugin	ecbd8a432f	2026-12-06T10:21:04Z
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	ecbd8a432f	2026-12-06T10:18:14Z
 @typescript-eslint/project-service	0d85f8f87a	2026-12-06T10:17:35Z
 @typescript-eslint/rule-tester	bb884442a9	2026-12-06T09:59:03Z
-@typescript-eslint/scope-manager	1ea55408e7	2026-12-06T10:20:40Z
-@typescript-eslint/type-utils	73e48d65b9	2026-12-06T10:21:52Z
+@typescript-eslint/scope-manager	afa825bc24	2026-12-06T10:20:40Z
+@typescript-eslint/type-utils	e33fc54ddb	2026-12-06T10:21:52Z
 @typescript-eslint/types	afa825bc24	2026-12-06T10:18:21Z
 @typescript-eslint/typescript-estree	ecbd8a432f	2026-12-06T10:18:33Z
 @typescript-eslint/utils	e33fc54ddb	2026-12-06T10:17:53Z
@@ -3274,7 +3274,7 @@ apollo3-cache-persist	fe458c28da	2026-11-27T08:52:51Z
 app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
-appium-remote-debugger	dc6decabfd	2026-12-04T10:42:25Z
+appium-remote-debugger	9881849a0b	2026-12-06T10:32:19Z
 appium-uiautomator2-server	2dbd59742f	2026-12-04T07:47:53Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
@@ -5333,7 +5333,7 @@ nexus-rpc	2616b33552	2026-11-28T01:43:37Z
 ng-apexcharts	234ed9807b	2026-11-28T01:43:37Z
 ng-file-upload	c67773be90	2026-11-28T01:43:37Z
 ng-lazyload-image	249fd0d9d4	2026-11-28T01:43:37Z
-ng-mocks	4e20ba1fa5	2026-11-28T01:43:37Z
+ng-mocks	33b48a78a7	2026-12-06T10:51:27Z
 ng-packagr	e6ec34a20f	2026-12-02T08:03:00Z
 ng2-file-upload	522c833b6e	2026-11-28T01:43:37Z
 ng2-pdf-viewer	ddad836716	2026-12-03T21:28:48Z
