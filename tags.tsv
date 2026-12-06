@@ -4828,7 +4828,7 @@ js-priority-queue	0ff471f5e2	2026-11-27T18:37:23Z
 js-queue	97aac7ab45	2026-11-27T18:37:23Z
 js-sql-parser	c5f119dcf9	2026-11-27T18:37:23Z
 js-string-escape	05a4b223f2	2026-11-27T18:37:23Z
-js-yaml	09e8a1d900	2026-12-06T17:38:35Z
+js-yaml	1cbc64a385	2026-12-06T18:03:07Z
 js-yaml-cloudformation-schema	b642f7bd9c	2026-11-27T18:37:23Z
 js-yaml-js-types	05a4b223f2	2026-11-27T18:37:23Z
 jsbn	f24908651f	2026-11-29T01:35:38Z
@@ -6985,7 +6985,7 @@ webpack-config-single-spa-react	280ad10fd5	2026-11-28T01:43:37Z
 webpack-config-single-spa-ts	e3a36c98c9	2026-11-28T01:43:37Z
 webpack-core	bb1b390509	2026-11-29T01:35:38Z
 webpack-deadcode-plugin	4af8b3f75a	2026-11-28T01:43:37Z
-webpack-dev-middleware	236a447d57	2026-12-06T15:51:21Z
+webpack-dev-middleware	f5e04f8594	2026-12-06T18:14:19Z
 webpack-dev-server	a3be2bd11b	2026-11-28T01:43:37Z
 webpack-filter-warnings-plugin	903898807b	2026-11-28T01:43:37Z
 webpack-font-preload-plugin	1a30522974	2026-11-28T01:43:37Z

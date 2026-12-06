@@ -9597,3 +9597,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T18:02:41Z,2026-12-06T09:56:57Z,485.7,@materializeinc/sql-pretty,26.54.0-dev.0.25824,OK,line,0,0,,def-,False,False,30.0
 2026-12-06T18:02:41Z,2026-12-06T16:33:03Z,89.6,@materializeinc/sql-pretty,26.54.0-dev.0.25825,OK,line,0,0,,def-,False,False,30.0
 2026-12-06T18:02:42Z,2026-12-06T16:57:13Z,65.5,@mixmark-io/domino,2.3.0,NO-BASELINE,none,0,0,,martincizek,False,False,30.0
+2026-12-06T18:32:37Z,2026-12-06T17:38:35Z,54.0,js-yaml,4.3.3,OK,line,0,0,,vitaly,False,False,30.0
+2026-12-06T18:32:37Z,2026-12-06T18:03:07Z,29.5,js-yaml,3.15.3,OK,line,0,0,,vitaly,False,False,30.0
+2026-12-06T18:32:37Z,2026-12-06T15:51:21Z,161.3,webpack-dev-middleware,8.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T18:32:37Z,2026-12-06T18:14:19Z,18.3,webpack-dev-middleware,8.7.1,OK,line,0,0,,GitHub Actions,True,True,30.0
