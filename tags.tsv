@@ -531,7 +531,7 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	080e5528f4	2026-12-06T02:18:06Z
+@clerk/react	8b47a94f56	2026-12-06T14:12:04Z
 @clerk/react-router	6055d5eb6a	2026-12-06T02:17:46Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	03fe48bf32	2026-12-06T13:04:32Z
+viem	e51858b2d7	2026-12-06T13:38:28Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

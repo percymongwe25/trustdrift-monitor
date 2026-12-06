@@ -9537,3 +9537,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T13:22:34Z,2026-12-06T13:09:51Z,12.7,api-ref-bundler,1.2.0,OK,overall,0,0,,udamir,False,False,30.0
 2026-12-06T14:02:36Z,2026-12-05T20:21:06Z,1061.5,@oh-my-pi/pi-coding-agent,19.4.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T14:02:36Z,2026-12-06T13:21:17Z,41.3,@oh-my-pi/pi-coding-agent,19.4.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T14:14:54Z,2026-12-06T13:04:32Z,70.4,viem,0.0.0-pr-5738-ccb7dbc,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-06T14:14:54Z,2026-12-06T13:38:28Z,36.4,viem,0.0.0-8a28465a64ae8a93b62e7bb7b9b6242eec844dcd,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-06T14:14:57Z,2026-12-06T02:18:06Z,716.8,@clerk/react,6.20.2-canary.v20261206021236,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-06T14:14:57Z,2026-12-06T14:12:04Z,2.9,@clerk/react,6.20.2-canary.v20261206140732,OK,line,0,0,,GitHub Actions,True,True,12.3
