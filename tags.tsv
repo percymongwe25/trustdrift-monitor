@@ -1548,7 +1548,7 @@
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	7b3c5f891d	2026-12-04T23:43:27Z
-@next/env	7b3c5f891d	2026-12-04T23:43:15Z
+@next/env	b37ea587c9	2026-12-05T23:43:28Z
 @next/eslint-plugin-next	7b3c5f891d	2026-12-04T23:43:03Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	c63502c4bf	2026-12-05T07:13:40Z
+groq	1a40e43afd	2026-12-05T23:45:37Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -5894,7 +5894,7 @@ react-native-crypto	5ad5df61e6	2026-11-28T01:43:37Z
 react-native-css	938516d583	2026-12-05T05:44:32Z
 react-native-css-interop	51636524d5	2026-11-28T01:43:37Z
 react-native-drawer-layout	d9b0cf9019	2026-11-28T01:43:37Z
-react-native-enriched-markdown	59d48a23b7	2026-12-04T23:43:45Z
+react-native-enriched-markdown	962662d44e	2026-12-05T23:40:42Z
 react-native-fast-image	e5af0649c9	2026-11-28T01:43:37Z
 react-native-file-logger	d580e0fd77	2026-11-28T01:43:37Z
 react-native-file-viewer	5bb453f600	2026-11-28T01:43:37Z
