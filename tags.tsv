@@ -4879,7 +4879,7 @@ json-schema-deref-sync	6737dd0b51	2026-11-27T18:37:23Z
 json-schema-faker	180b334e1a	2026-11-27T18:37:23Z
 json-schema-library	9e0203d86c	2026-11-27T18:37:23Z
 json-schema-migrate	db5dc263a3	2026-11-27T18:37:23Z
-json-schema-ref-resolver	246b46aea8	2026-11-27T18:37:23Z
+json-schema-ref-resolver	1e2a2dc6ff	2026-12-06T22:19:27Z
 json-schema-spec-types	c944e07909	2026-11-27T18:37:23Z
 json-schema-to-ts	558d05707a	2026-11-27T18:37:23Z
 json-schema-to-typescript	a93f2d592b	2026-11-27T18:37:23Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	f509612d80	2026-12-06T18:22:36Z
+ts-json-schema-generator	fb3fb53135	2026-12-06T22:21:00Z
 ts-loader	5529b263bd	2026-12-05T15:16:18Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
@@ -6770,7 +6770,7 @@ unrs-resolver	cdeaef8fd7	2026-11-28T01:43:37Z
 until-async	69d6b79081	2026-11-29T01:35:38Z
 untildify	d36d1dd956	2026-11-28T01:43:37Z
 untruncate-json	16d68b32f5	2026-11-28T01:43:37Z
-unzip-stream	951649e7ae	2026-12-06T14:21:45Z
+unzip-stream	c2f7a112b8	2026-12-06T22:10:06Z
 upath	b2df4fffea	2026-11-28T01:43:37Z
 upath2	0d769457c1	2026-12-06T07:54:12Z
 update-browserslist-db	315464c71e	2026-11-28T01:43:37Z

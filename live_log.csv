@@ -9686,3 +9686,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T22:03:08Z,2026-12-06T21:38:16Z,24.9,@openclaw/brave-plugin,2026.12.6-beta.2,OK,line,0,0,,GitHub Actions,True,True,12.4
 2026-12-06T22:03:09Z,2026-12-06T18:38:19Z,204.8,@openai/codex-responses-api-proxy,0.176.0-alpha.26,OK,line,0,0,,GitHub Actions,True,True,12.4
 2026-12-06T22:03:09Z,2026-12-06T21:59:43Z,3.4,@openai/codex-responses-api-proxy,0.176.0-alpha.27,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-06T22:32:43Z,2026-12-06T22:19:27Z,13.3,json-schema-ref-resolver,4.0.0,OK,overall,0,0,,GitHub Actions,True,True,19.9
+2026-12-06T22:32:43Z,2026-12-06T18:22:36Z,250.1,ts-json-schema-generator,2.10.1--canary.2578.666b5a0.0,OK,line,0,0,,GitHub Actions,True,True,19.9
+2026-12-06T22:32:43Z,2026-12-06T22:21:00Z,11.7,ts-json-schema-generator,3.0.0--canary.2573.e969b95.0,OK,line,0,0,,GitHub Actions,True,True,19.9
+2026-12-06T22:32:44Z,2026-12-06T14:21:45Z,491.0,unzip-stream,0.3.5,OK,line,0,0,,mhr3,False,False,19.9
+2026-12-06T22:32:44Z,2026-12-06T22:10:06Z,22.6,unzip-stream,0.4.0,OK,overall,0,0,,mhr3,False,False,19.9
