@@ -967,8 +967,8 @@
 @expressots/cli	7d436fc3d9	2026-12-05T05:30:38Z
 @factorialco/specbandit	c5f119dcf9	2026-11-27T05:00:24Z
 @fal-ai/client	43e96273a9	2026-11-29T01:35:38Z
-@fallow-cli/linux-x64-gnu	381dedc8aa	2026-12-03T07:16:22Z
-@fallow-cli/linux-x64-musl	381dedc8aa	2026-12-03T07:15:09Z
+@fallow-cli/linux-x64-gnu	6f27548d52	2026-12-06T12:15:42Z
+@fallow-cli/linux-x64-musl	6f27548d52	2026-12-06T12:16:00Z
 @farcaster/miniapp-core	d0a953d6c1	2026-11-27T05:00:24Z
 @farcaster/miniapp-sdk	a11014c12e	2026-11-27T05:00:24Z
 @farcaster/quick-auth	32e66ce198	2026-11-27T05:00:24Z
@@ -1608,7 +1608,7 @@
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
 @oclif/plugin-plugins	cba882a2fe	2026-12-06T02:26:48Z
-@oclif/plugin-update	b8fa97019f	2026-12-06T05:47:34Z
+@oclif/plugin-update	18360eb146	2026-12-06T11:47:15Z
 @oclif/test	aa16173b23	2026-11-27T05:00:24Z
 @octokit/auth-action	470ddfb862	2026-11-29T01:35:38Z
 @octokit/auth-token	d116c77fe0	2026-11-27T05:00:24Z
@@ -2443,7 +2443,7 @@
 @tanstack/devtools-event-client	d55890442d	2026-11-29T01:35:38Z
 @tanstack/electric-db-collection	33d4b5b66d	2026-12-02T06:01:22Z
 @tanstack/eslint-config	73e0add001	2026-11-27T08:52:51Z
-@tanstack/eslint-plugin-query	23e6bd12be	2026-12-05T11:59:05Z
+@tanstack/eslint-plugin-query	338b827a81	2026-12-06T10:27:44Z
 @tanstack/eslint-plugin-router	a1009312eb	2026-12-05T19:03:26Z
 @tanstack/eslint-plugin-start	32e66ce198	2026-11-27T08:52:51Z
 @tanstack/expo-db-sqlite-persistence	33d4b5b66d	2026-12-02T06:00:21Z
@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	ecbd8a432f	2026-12-06T10:18:14Z
 @typescript-eslint/project-service	0d85f8f87a	2026-12-06T10:17:35Z
-@typescript-eslint/rule-tester	bb884442a9	2026-12-06T09:59:03Z
+@typescript-eslint/rule-tester	bda36f2f2b	2026-12-06T10:17:58Z
 @typescript-eslint/scope-manager	afa825bc24	2026-12-06T10:20:40Z
 @typescript-eslint/type-utils	e33fc54ddb	2026-12-06T10:21:52Z
 @typescript-eslint/types	afa825bc24	2026-12-06T10:18:21Z
@@ -5944,7 +5944,7 @@ react-resize-detector	102346a050	2026-11-28T01:43:37Z
 react-responsive	db4f061181	2026-11-29T01:35:38Z
 react-responsive-carousel	2999df319e	2026-11-28T01:43:37Z
 react-reverse-portal	25e75b9266	2026-11-28T01:43:37Z
-react-rnd	49890ccec7	2026-11-28T01:43:37Z
+react-rnd	bebe975b27	2026-12-06T11:49:08Z
 react-router	ad715cece9	2026-11-28T01:43:37Z
 react-router-bootstrap	096ee8b0cd	2026-11-28T01:43:37Z
 react-router-config	64796b076e	2026-11-28T01:43:37Z
