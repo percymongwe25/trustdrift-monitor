@@ -811,7 +811,7 @@
 @depay/web3-mock-evm	9a0062167a	2026-11-27T05:00:24Z
 @depot/cli	2ee7fab017	2026-12-03T17:56:07Z
 @derekstride/tree-sitter-sql	0ea0821aac	2026-11-27T05:00:24Z
-@descope/escape-markdown	7725647660	2026-11-27T05:00:24Z
+@descope/escape-markdown	ec28895ca2	2026-12-06T12:57:02Z
 @devcontainers/cli	47f4902fc9	2026-12-04T14:49:38Z
 @devcycle/js-cloud-server-sdk	d4a04a665b	2026-11-27T05:00:24Z
 @devcycle/nodejs-server-sdk	7896809b5e	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	1f20cbf47c	2026-12-06T11:32:36Z
+@graphql-mesh/string-interpolation	967bf28722	2026-12-06T11:32:36Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	33632531db	2026-11-30T14:11:47Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	13d8773c2e	2026-12-06T02:45:10Z
+@renovatebot/base-image	9b2e735631	2026-12-06T12:31:26Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	ee58625eaf	2026-11-27T08:52:51Z
 @reown/appkit-common	ee58625eaf	2026-11-27T08:52:51Z

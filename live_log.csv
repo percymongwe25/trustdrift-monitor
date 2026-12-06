@@ -9498,3 +9498,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T12:32:41Z,2026-12-06T12:16:00Z,16.7,@fallow-cli/linux-x64-musl,3.54.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T12:32:41Z,2026-12-06T05:47:34Z,405.1,@oclif/plugin-update,5.0.16,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T12:32:41Z,2026-12-06T11:47:15Z,45.4,@oclif/plugin-update,5.0.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:02:39Z,2026-12-06T11:34:02Z,88.6,@descope/escape-markdown,0.0.0-next-89efa60b-20261206,OK,line,0,0,,tom-descope,False,False,30.0
+2026-12-06T13:02:39Z,2026-12-06T12:02:12Z,60.4,@descope/escape-markdown,0.0.0-next-e934fe49-20261206,OK,line,0,0,,tom-descope,False,False,30.0
+2026-12-06T13:02:39Z,2026-12-06T12:02:20Z,60.3,@descope/escape-markdown,0.0.0-next-0b9a5cab-20261206,OK,line,0,0,,tom-descope,False,False,30.0
+2026-12-06T13:02:39Z,2026-12-06T12:39:38Z,23.0,@descope/escape-markdown,0.0.0-next-18708214-20261206,OK,line,0,0,,tom-descope,False,False,30.0
+2026-12-06T13:02:39Z,2026-12-06T12:44:10Z,18.5,@descope/escape-markdown,0.0.0-next-e9643f7b-20261206,OK,line,0,0,,tom-descope,False,False,30.0
+2026-12-06T13:02:39Z,2026-12-06T12:57:02Z,5.6,@descope/escape-markdown,0.0.0-next-6874f5e2-20261206,OK,line,0,0,,tom-descope,False,False,30.0
+2026-12-06T13:02:39Z,2026-12-06T02:45:10Z,617.5,@renovatebot/base-image,14.7.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:02:39Z,2026-12-06T12:31:26Z,31.2,@renovatebot/base-image,14.7.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:02:40Z,2026-12-06T11:32:36Z,90.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206112820-aab1bd08c750397cc485858051e4bef69de9ba06,OK,line,0,0,,GitHub Actions,True,True,30.0
