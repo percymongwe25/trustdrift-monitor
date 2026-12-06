@@ -9579,3 +9579,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T16:32:44Z,2026-12-06T16:25:24Z,7.3,dmg-builder,27.0.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-06T16:32:45Z,2026-12-03T16:12:57Z,4339.8,electron-builder-squirrel-windows,27.0.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-06T16:32:45Z,2026-12-06T16:26:21Z,6.4,electron-builder-squirrel-windows,27.0.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T17:02:36Z,2026-12-06T15:28:44Z,93.9,ts-json-schema-generator,2.10.1--canary.2576.c4ba089.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T17:02:36Z,2026-12-06T15:37:23Z,85.2,ts-json-schema-generator,2.10.1--canary.2576.ce9c9df.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T17:02:36Z,2026-12-06T16:03:11Z,59.4,ts-json-schema-generator,2.10.1--canary.2577.6e2cbab.0,OK,line,0,0,,GitHub Actions,True,True,29.9
