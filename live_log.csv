@@ -9212,3 +9212,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T03:02:48Z,2026-12-06T02:36:24Z,26.4,@salesforce/cli,2.162.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T03:02:59Z,2026-12-05T23:32:06Z,210.9,@renovatebot/base-image,14.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T03:02:59Z,2026-12-06T02:45:10Z,17.8,@renovatebot/base-image,14.7.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T03:32:36Z,2026-12-06T01:17:15Z,135.4,@sentry/mcp-server,4.5.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-06T03:32:36Z,2026-12-06T03:29:20Z,3.3,@sentry/mcp-server,4.6.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-06T03:32:37Z,2026-12-06T02:49:47Z,42.8,@salesforce/plugin-auth,6.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T03:32:39Z,2026-12-02T15:39:11Z,5033.5,@salesforce/plugin-data,5.1.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T03:32:39Z,2026-12-06T02:50:38Z,42.0,@salesforce/plugin-data,5.1.33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T03:32:41Z,2026-12-02T05:53:55Z,5618.8,@salesforce/plugin-api,2.0.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T03:32:41Z,2026-12-06T02:53:26Z,39.2,@salesforce/plugin-api,2.0.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T03:32:41Z,2026-12-06T01:58:08Z,94.5,@clerk/react-router,3.7.16-canary.v20261206015419,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T03:32:41Z,2026-12-06T02:17:46Z,74.9,@clerk/react-router,3.7.17-canary.v20261206021236,OK,line,0,0,,GitHub Actions,True,True,30.0

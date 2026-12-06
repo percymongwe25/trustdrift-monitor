@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	080e5528f4	2026-12-06T02:18:06Z
-@clerk/react-router	f4f48a3c27	2026-12-06T01:58:08Z
+@clerk/react-router	6055d5eb6a	2026-12-06T02:17:46Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -2039,9 +2039,9 @@
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
-@salesforce/plugin-api	8e2d7019bd	2026-12-02T05:53:55Z
-@salesforce/plugin-auth	1876aad0ef	2026-11-27T08:52:51Z
-@salesforce/plugin-data	0b54dfa571	2026-12-02T15:39:11Z
+@salesforce/plugin-api	50c491bf8a	2026-12-06T02:53:26Z
+@salesforce/plugin-auth	cd2f6208cc	2026-12-06T02:49:47Z
+@salesforce/plugin-data	48dd160c5d	2026-12-06T02:50:38Z
 @sanity-labs/groq-wasm	551f503d8e	2026-11-27T08:52:51Z
 @sanity/bifur-client	80145a1128	2026-11-29T01:35:38Z
 @sanity/blueprints-parser	d55890442d	2026-12-03T15:00:47Z
@@ -2108,7 +2108,7 @@
 @sentry/cli-win32-i686	a330670198	2026-12-05T07:26:31Z
 @sentry/cli-win32-x64	a330670198	2026-12-05T07:27:05Z
 @sentry/esbuild-plugin	8be3747a21	2026-12-02T14:00:57Z
-@sentry/mcp-server	69f11954b5	2026-12-06T01:17:15Z
+@sentry/mcp-server	11013b3dd1	2026-12-06T03:29:20Z
 @sentry/react-native	f44b4b2800	2026-12-03T14:07:46Z
 @sentry/react-router	1de46b794b	2026-12-02T14:00:20Z
 @sentry/rollup-plugin	8be3747a21	2026-12-02T13:59:38Z
