@@ -531,7 +531,7 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	8b47a94f56	2026-12-06T14:12:04Z
+@clerk/react	83433c2fb9	2026-12-06T14:51:54Z
 @clerk/react-router	3b758fd6af	2026-12-06T14:49:42Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1889,9 +1889,9 @@
 @react-native/normalize-colors	db937a1358	2026-12-06T04:38:07Z
 @react-native/typescript-config	db937a1358	2026-12-06T04:38:40Z
 @react-native/virtualized-lists	db937a1358	2026-12-06T04:39:36Z
-@react-navigation/elements	227d5f215b	2026-11-27T08:52:51Z
-@react-navigation/native	ea98d1a708	2026-11-27T08:52:51Z
-@react-navigation/native-stack	b8bf3a0de7	2026-11-27T08:52:51Z
+@react-navigation/elements	7f39bb722d	2026-12-06T15:01:55Z
+@react-navigation/native	08b34f3154	2026-12-06T15:01:52Z
+@react-navigation/native-stack	94c2740d58	2026-12-06T15:01:59Z
 @react-navigation/routers	29aae46428	2026-11-29T01:35:38Z
 @react-pdf/fns	9334e41592	2026-11-29T01:35:38Z
 @react-pdf/image	f1cad56552	2026-11-29T01:35:38Z
@@ -1921,7 +1921,7 @@
 @react-stately/tree	37e0bfde15	2026-11-29T01:35:38Z
 @react-stately/utils	5ed186f015	2026-11-27T08:52:51Z
 @react-three/drei	61196dfe04	2026-12-03T18:11:36Z
-@react-three/fiber	faa1b039ac	2026-12-05T21:32:27Z
+@react-three/fiber	83edc04a25	2026-12-06T14:44:47Z
 @react-three/postprocessing	304b066dc7	2026-11-27T08:52:51Z
 @react-three/test-renderer	bcf2d09f51	2026-12-06T14:44:07Z
 @react-types/button	50c077b98a	2026-11-29T01:35:38Z
@@ -2576,8 +2576,8 @@
 @trezor/websocket-client	fdca1adae4	2026-11-27T08:52:51Z
 @trigger.dev/build	23d7387469	2026-12-04T16:37:52Z
 @trigger.dev/schema-to-json	02e8bf5af6	2026-12-04T16:37:31Z
-@trpc/client	f758acf975	2026-12-05T15:02:31Z
-@trpc/server	f758acf975	2026-12-05T15:02:26Z
+@trpc/client	618f0353cc	2026-12-06T14:23:38Z
+@trpc/server	618f0353cc	2026-12-06T14:23:53Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
 @tryvital/vital-core-react-native	ed2e02ad12	2026-11-27T08:52:51Z
 @ts-jison/lexer	edecdc7962	2026-11-27T08:52:51Z
@@ -4151,7 +4151,7 @@ eslint-plugin-jest	c9751e4849	2026-11-27T18:37:23Z
 eslint-plugin-jest-dom	320dd57238	2026-11-27T18:37:23Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
-eslint-plugin-jsdoc	678f6b4258	2026-12-05T08:31:23Z
+eslint-plugin-jsdoc	0d7c1817bc	2026-12-06T14:46:02Z
 eslint-plugin-json	d2cf622039	2026-11-29T01:35:38Z
 eslint-plugin-json-format	8ba95b50ef	2026-11-27T18:37:23Z
 eslint-plugin-jsonc	b53eb5fff1	2026-11-27T18:37:23Z
@@ -5893,7 +5893,7 @@ react-native-config	45e92f02fa	2026-11-28T01:43:37Z
 react-native-crypto	5ad5df61e6	2026-11-28T01:43:37Z
 react-native-css	938516d583	2026-12-05T05:44:32Z
 react-native-css-interop	51636524d5	2026-11-28T01:43:37Z
-react-native-drawer-layout	d9b0cf9019	2026-11-28T01:43:37Z
+react-native-drawer-layout	f035db5447	2026-12-06T15:01:49Z
 react-native-enriched-markdown	962662d44e	2026-12-05T23:40:42Z
 react-native-fast-image	e5af0649c9	2026-11-28T01:43:37Z
 react-native-file-logger	d580e0fd77	2026-11-28T01:43:37Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	fdd0ef72c9	2026-12-05T15:46:26Z
+ts-json-schema-generator	116a51daaf	2026-12-06T15:28:44Z
 ts-loader	5529b263bd	2026-12-05T15:16:18Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
