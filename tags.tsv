@@ -90,8 +90,8 @@
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	35243c880a	2026-12-04T21:37:39Z
-@analogjs/vite-plugin-angular	eefaeee051	2026-12-06T20:10:14Z
-@analogjs/vitest-angular	eefaeee051	2026-12-06T20:10:53Z
+@analogjs/vite-plugin-angular	28d20c9209	2026-12-06T21:14:09Z
+@analogjs/vitest-angular	28d20c9209	2026-12-06T21:12:57Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	9881849a0b	2026-12-06T10:32:19Z
-appium-uiautomator2-server	2dbd59742f	2026-12-04T07:47:53Z
+appium-uiautomator2-server	5c263dc52a	2026-12-06T20:56:04Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	5ac377a244	2026-12-05T00:59:24Z
@@ -3894,7 +3894,7 @@ cypress-plugin-api	aca0c5fa90	2026-11-27T18:37:23Z
 cypress-plugin-tab	0ff4cd303a	2026-11-27T18:37:23Z
 cypress-rspack-dev-server	6ebcda5902	2026-11-27T18:37:23Z
 cypress-terminal-report	f98e014d64	2026-11-27T18:37:23Z
-cz-conventional-changelog	8795968f77	2026-12-06T02:03:45Z
+cz-conventional-changelog	5f29517976	2026-12-06T21:03:10Z
 d3-array	cd4ef021e0	2026-11-27T18:37:23Z
 d3-color	97aac7ab45	2026-11-27T18:37:23Z
 d3-format	9334e41592	2026-11-27T18:37:23Z
@@ -6655,7 +6655,7 @@ ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
 ts-morph	c5b2866dc0	2026-11-28T01:43:37Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
-ts-proto	36be0af242	2026-12-06T19:24:03Z
+ts-proto	6e31c3f932	2026-12-06T20:52:30Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
 tsconfig-paths-webpack-plugin	c366a58e90	2026-11-29T01:35:38Z
 tsconfig-to-swcconfig	8fa006f410	2026-11-28T01:43:37Z
