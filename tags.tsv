@@ -3587,7 +3587,7 @@ buffer-builder	86216e164a	2026-11-27T18:37:23Z
 buffer-image-size	180b334e1a	2026-11-27T18:37:23Z
 buildcheck	05cb237f7b	2026-11-27T18:37:23Z
 builder-pattern	4492737c0e	2026-11-27T18:37:23Z
-builder-util	50c2ee21f2	2026-12-03T16:12:28Z
+builder-util	07cfdaff75	2026-12-06T16:25:07Z
 buildkite-test-collector	c0097c2d57	2026-11-27T18:37:23Z
 builtin-status-codes	ada7a57f4e	2026-11-27T18:37:23Z
 bull-arena	b69d78c627	2026-11-27T18:37:23Z
@@ -3965,7 +3965,7 @@ director	a32b878191	2026-11-27T18:37:23Z
 dirty-chai	7bd9245c23	2026-11-27T18:37:23Z
 discord-api-types	3cb58b5bb3	2026-11-30T12:49:02Z
 dmd	c77fe0b58f	2026-11-27T18:37:23Z
-dmg-builder	feaa5a82d1	2026-12-03T16:13:48Z
+dmg-builder	b360588bc3	2026-12-06T16:25:24Z
 dns-over-http-resolver	66e12d5943	2026-11-27T18:37:23Z
 do-not-zip	b642f7bd9c	2026-11-27T18:37:23Z
 doc-path	4a36bff323	2026-11-27T18:37:23Z
@@ -4014,7 +4014,7 @@ effect	792405a7e7	2026-12-02T04:38:43Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
 electron	2f1b356241	2026-12-04T06:41:00Z
-electron-builder-squirrel-windows	feaa5a82d1	2026-12-03T16:12:57Z
+electron-builder-squirrel-windows	b360588bc3	2026-12-06T16:26:21Z
 electron-updater-yaml	0fff78a841	2026-11-27T18:37:23Z
 electron-vite	027282e941	2026-11-27T18:37:23Z
 elegant-spinner	ada7a57f4e	2026-11-27T18:37:23Z
