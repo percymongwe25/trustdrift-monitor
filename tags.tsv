@@ -90,8 +90,8 @@
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	35243c880a	2026-12-04T21:37:39Z
-@analogjs/vite-plugin-angular	e2c7ef4f99	2026-12-06T04:55:47Z
-@analogjs/vitest-angular	e2c7ef4f99	2026-12-06T04:55:33Z
+@analogjs/vite-plugin-angular	eefaeee051	2026-12-06T20:10:14Z
+@analogjs/vitest-angular	eefaeee051	2026-12-06T20:10:53Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -811,7 +811,7 @@
 @depay/web3-mock-evm	9a0062167a	2026-11-27T05:00:24Z
 @depot/cli	2ee7fab017	2026-12-03T17:56:07Z
 @derekstride/tree-sitter-sql	0ea0821aac	2026-11-27T05:00:24Z
-@descope/escape-markdown	ec28895ca2	2026-12-06T12:57:02Z
+@descope/escape-markdown	e38bad3f34	2026-12-06T19:30:48Z
 @devcontainers/cli	47f4902fc9	2026-12-04T14:49:38Z
 @devcycle/js-cloud-server-sdk	d4a04a665b	2026-11-27T05:00:24Z
 @devcycle/nodejs-server-sdk	7896809b5e	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	967bf28722	2026-12-06T11:32:36Z
+@graphql-mesh/string-interpolation	160515672d	2026-12-06T20:25:01Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -4010,7 +4010,7 @@ edgejs-parser	20269c9eaa	2026-11-27T18:37:23Z
 edit-json-file	a2cc83fc84	2026-12-04T11:16:39Z
 editorconfig	565c546bfb	2026-12-02T22:41:06Z
 ee-first	62c215752a	2026-11-29T01:35:38Z
-effect	6e9f80f5f6	2026-12-06T19:50:15Z
+effect	918ee2c1e6	2026-12-06T19:50:15Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
 electron	2f1b356241	2026-12-04T06:41:00Z
@@ -6715,7 +6715,7 @@ typescript-language-server	ce5a89a7d8	2026-11-28T01:43:37Z
 typescript-logic	7e6403f70c	2026-11-28T01:43:37Z
 typescript-lru-cache	0ff4cd303a	2026-11-28T01:43:37Z
 typescript-memoize	62c215752a	2026-11-28T01:43:37Z
-typescript-native-bridge	cb10b0041a	2026-12-04T18:50:58Z
+typescript-native-bridge	6fa817e20a	2026-12-06T19:16:46Z
 typescript-plugin-css-modules	0f61b5e7e7	2026-11-28T01:43:37Z
 typescript-retry-decorator	8779a2c26a	2026-11-29T01:35:38Z
 typescript-strict-plugin	9956b955fb	2026-11-28T01:43:37Z

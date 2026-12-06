@@ -9626,3 +9626,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T20:02:43Z,2026-12-06T18:55:04Z,67.6,ts-proto,2.23.15,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T20:02:43Z,2026-12-06T19:01:58Z,60.8,ts-proto,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T20:02:43Z,2026-12-06T19:24:03Z,38.7,ts-proto,2.24.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T20:32:38Z,2026-12-06T19:50:15Z,42.4,effect,4.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T20:32:40Z,2026-12-06T04:55:47Z,936.9,@analogjs/vite-plugin-angular,3.1.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T20:32:40Z,2026-12-06T20:10:14Z,22.4,@analogjs/vite-plugin-angular,3.1.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T20:32:41Z,2026-12-06T04:55:33Z,937.1,@analogjs/vitest-angular,3.1.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T20:32:41Z,2026-12-06T20:10:53Z,21.8,@analogjs/vitest-angular,3.1.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T20:32:42Z,2026-12-06T12:57:02Z,455.7,@descope/escape-markdown,0.0.0-next-6874f5e2-20261206,OK,line,0,0,,tom-descope,False,False,30.0
+2026-12-06T20:32:42Z,2026-12-06T19:30:48Z,61.9,@descope/escape-markdown,0.0.0-next-9d8c5c17-20261206,OK,line,0,0,,tom-descope,False,False,30.0
+2026-12-06T20:32:42Z,2026-12-04T18:50:58Z,2981.7,typescript-native-bridge,6.0.3-bridge.22.tsgo.7.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T20:32:42Z,2026-12-06T19:16:46Z,75.9,typescript-native-bridge,6.0.3-bridge.23.tsgo.7.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T20:32:42Z,2026-12-06T11:32:36Z,540.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206112820-aab1bd08c750397cc485858051e4bef69de9ba06,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T20:32:42Z,2026-12-06T20:16:27Z,16.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206201011-6988b30370437c5ec388d630f245a947c4c74250,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T20:32:42Z,2026-12-06T20:25:01Z,7.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206202032-4125947889b29df2fd98db2bfeb0258121d44e37,OK,line,0,0,,GitHub Actions,True,True,30.0
