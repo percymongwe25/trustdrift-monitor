@@ -9507,3 +9507,31 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T13:02:39Z,2026-12-06T02:45:10Z,617.5,@renovatebot/base-image,14.7.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T13:02:39Z,2026-12-06T12:31:26Z,31.2,@renovatebot/base-image,14.7.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T13:02:40Z,2026-12-06T11:32:36Z,90.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206112820-aab1bd08c750397cc485858051e4bef69de9ba06,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:26Z,2026-12-04T21:56:31Z,2365.9,windmill-client,1.899.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:26Z,2026-12-06T12:30:52Z,51.6,windmill-client,1.900.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:27Z,2026-12-06T13:19:51Z,2.6,@fontsource/stix-two-math,5.3.1,OK,overall,0,0,,lotusdevshack,False,True,30.0
+2026-12-06T13:22:27Z,2026-12-06T11:50:15Z,92.2,viem,0.0.0-pr-5738-27698a6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:27Z,2026-12-06T12:22:27Z,60.0,viem,0.0.0-pr-5738-899cec5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:27Z,2026-12-06T12:32:24Z,50.0,viem,0.0.0-pr-5738-b3fb868,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:27Z,2026-12-06T12:49:30Z,32.9,viem,0.0.0-pr-5738-2945a8f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:27Z,2026-12-06T13:04:32Z,17.9,viem,0.0.0-pr-5738-ccb7dbc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:29Z,2026-11-28T07:13:24Z,11889.1,@milkdown/plugin-history,7.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:29Z,2026-12-06T13:07:59Z,14.5,@milkdown/plugin-history,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:30Z,2026-11-28T07:12:52Z,11889.6,@milkdown/plugin-listener,7.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:30Z,2026-12-06T13:06:28Z,16.0,@milkdown/plugin-listener,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:30Z,2026-12-06T13:07:47Z,14.7,@milkdown/plugin-clipboard,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:30Z,2026-11-28T07:13:35Z,11888.9,@milkdown/plugin-tooltip,7.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:30Z,2026-12-06T13:07:10Z,15.3,@milkdown/plugin-tooltip,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:32Z,2026-11-28T07:13:08Z,11889.4,@milkdown/plugin-block,7.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:32Z,2026-12-06T13:07:12Z,15.3,@milkdown/plugin-block,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:32Z,2026-12-06T13:07:06Z,15.4,@milkdown/plugin-slash,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:32Z,2026-11-28T07:14:00Z,11888.5,@milkdown/plugin-trailing,7.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:32Z,2026-12-06T13:06:23Z,16.2,@milkdown/plugin-trailing,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:33Z,2026-11-28T07:15:20Z,11887.2,@milkdown/plugin-indent,7.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:33Z,2026-12-06T13:06:11Z,16.4,@milkdown/plugin-indent,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:33Z,2026-11-28T07:13:16Z,11889.3,@milkdown/plugin-cursor,7.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:33Z,2026-12-06T13:06:01Z,16.5,@milkdown/plugin-cursor,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:34Z,2026-11-28T07:13:44Z,11888.8,@milkdown/plugin-upload,7.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:34Z,2026-12-06T13:08:19Z,14.2,@milkdown/plugin-upload,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T13:22:34Z,2026-12-02T22:25:40Z,5216.9,api-ref-bundler,1.1.0,OK,overall,0,0,,udamir,False,False,30.0
+2026-12-06T13:22:34Z,2026-12-06T13:09:51Z,12.7,api-ref-bundler,1.2.0,OK,overall,0,0,,udamir,False,False,30.0
