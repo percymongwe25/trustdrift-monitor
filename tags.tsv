@@ -90,8 +90,8 @@
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	35243c880a	2026-12-04T21:37:39Z
-@analogjs/vite-plugin-angular	9b85c3a089	2026-12-06T04:01:22Z
-@analogjs/vitest-angular	9b85c3a089	2026-12-06T04:01:29Z
+@analogjs/vite-plugin-angular	e2c7ef4f99	2026-12-06T04:55:47Z
+@analogjs/vitest-angular	e2c7ef4f99	2026-12-06T04:55:33Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	28d540eff2	2026-12-06T04:30:04Z
+@astryxdesign/cli	64ab18cedf	2026-12-06T05:30:59Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	a2e21af45a	2026-12-04T20:33:50Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	8a0bcb7a24	2026-12-06T02:41:37Z
+@openai/codex-responses-api-proxy	6cb6fa86e0	2026-12-06T04:54:47Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	3b038f37c8	2026-11-27T05:00:24Z
 @platejs/math	149b9c1e42	2026-11-27T05:00:24Z
 @playwright/cli	3a7ca47169	2026-11-27T05:00:24Z
-@playwright/test	8e2370779a	2026-12-05T05:17:14Z
+@playwright/test	74376c403d	2026-12-06T05:16:30Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -1879,7 +1879,7 @@
 @react-native/debugger-shell	90aa2bda59	2026-12-06T04:38:19Z
 @react-native/dev-middleware	db937a1358	2026-12-06T04:37:31Z
 @react-native/eslint-config	db937a1358	2026-12-06T04:39:28Z
-@react-native/eslint-plugin	ed8cce792c	2026-12-05T04:14:29Z
+@react-native/eslint-plugin	db937a1358	2026-12-06T04:38:00Z
 @react-native/gradle-plugin	db937a1358	2026-12-06T04:37:49Z
 @react-native/jest-preset	805ddfc66d	2026-12-06T04:39:15Z
 @react-native/js-polyfills	db937a1358	2026-12-06T04:39:03Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	8e2370779a	2026-12-05T05:18:11Z
+playwright	74376c403d	2026-12-06T05:17:18Z
 playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z

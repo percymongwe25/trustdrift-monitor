@@ -9267,3 +9267,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T05:02:59Z,2026-12-06T04:37:27Z,25.5,@react-native/asset-utils,0.90.0-nightly-20261206-40cead470,OK,line,0,0,,GitHub Actions,True,True,21.3
 2026-12-06T05:02:59Z,2026-12-05T04:14:44Z,1488.3,@react-native/jest-preset,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,21.3
 2026-12-06T05:02:59Z,2026-12-06T04:39:15Z,23.7,@react-native/jest-preset,0.90.0-nightly-20261206-40cead470,OK,line,0,0,,GitHub Actions,True,True,21.3
+2026-12-06T05:32:38Z,2026-12-05T05:18:11Z,1454.4,playwright,1.66.0-alpha-2026-12-05,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:38Z,2026-12-06T05:17:18Z,15.3,playwright,1.66.0-alpha-2026-12-06,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:40Z,2026-12-05T05:17:14Z,1455.4,@playwright/test,1.66.0-alpha-2026-12-05,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:40Z,2026-12-06T05:16:30Z,16.2,@playwright/test,1.66.0-alpha-2026-12-06,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:44Z,2026-12-05T04:14:29Z,1518.2,@react-native/eslint-plugin,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:44Z,2026-12-06T04:38:00Z,54.7,@react-native/eslint-plugin,0.90.0-nightly-20261206-40cead470,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:44Z,2026-12-06T04:01:22Z,91.4,@analogjs/vite-plugin-angular,3.1.0-beta.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:44Z,2026-12-06T04:55:47Z,37.0,@analogjs/vite-plugin-angular,3.1.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:46Z,2026-12-06T02:41:37Z,171.1,@openai/codex-responses-api-proxy,0.176.0-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:46Z,2026-12-06T04:54:47Z,38.0,@openai/codex-responses-api-proxy,0.176.0-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:46Z,2026-12-06T04:01:29Z,91.3,@analogjs/vitest-angular,3.1.0-beta.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:46Z,2026-12-06T04:55:33Z,37.2,@analogjs/vitest-angular,3.1.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:47Z,2026-12-06T04:30:04Z,62.7,@astryxdesign/cli,0.7.20-canary.g8933f32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T05:32:47Z,2026-12-06T05:30:59Z,1.8,@astryxdesign/cli,0.7.20-canary.g67e796c,OK,line,0,0,,GitHub Actions,True,True,30.0
