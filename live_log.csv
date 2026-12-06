@@ -9541,3 +9541,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T14:14:54Z,2026-12-06T13:38:28Z,36.4,viem,0.0.0-8a28465a64ae8a93b62e7bb7b9b6242eec844dcd,OK,line,0,0,,GitHub Actions,True,True,12.3
 2026-12-06T14:14:57Z,2026-12-06T02:18:06Z,716.8,@clerk/react,6.20.2-canary.v20261206021236,OK,line,0,0,,GitHub Actions,True,True,12.3
 2026-12-06T14:14:57Z,2026-12-06T14:12:04Z,2.9,@clerk/react,6.20.2-canary.v20261206140732,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-06T14:32:38Z,2026-11-28T07:44:05Z,11928.5,lint-staged,17.6.3,OK,line,0,0,,GitHub Actions,True,True,17.7
+2026-12-06T14:32:38Z,2026-12-06T13:25:00Z,67.6,lint-staged,17.7.0,OK,line,0,0,,GitHub Actions,True,True,17.7
+2026-12-06T14:32:41Z,2026-12-06T11:49:08Z,163.5,react-rnd,10.5.5,OK,line,0,0,,bokuweb,False,False,17.7
+2026-12-06T14:32:41Z,2026-12-06T13:22:56Z,69.8,react-rnd,10.5.6,OK,line,0,0,,bokuweb,False,False,17.7
+2026-12-06T14:32:41Z,2026-12-06T14:21:45Z,10.9,unzip-stream,0.3.5,OK,line,0,0,,mhr3,False,False,17.7
