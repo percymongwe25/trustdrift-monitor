@@ -9142,3 +9142,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T00:33:15Z,2026-12-05T09:28:21Z,904.9,@materializeinc/sql-pretty,26.54.0-dev.0.25815,OK,line,0,0,,def-,False,False,30.1
 2026-12-06T00:33:15Z,2026-12-06T00:05:57Z,27.3,@materializeinc/sql-pretty,26.54.0-dev.0.25816,OK,line,0,0,,def-,False,False,30.1
 2026-12-06T00:33:15Z,2026-12-06T00:06:28Z,26.8,@materializeinc/sql-pretty,26.54.0-dev.0.25817,OK,line,0,0,,def-,False,False,30.1
+2026-12-06T01:02:37Z,2026-12-06T00:47:46Z,14.8,jsdoc-type-pratt-parser,9.5.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T01:02:38Z,2026-12-05T13:31:33Z,691.1,@graphql-codegen/typescript-operations,7.0.4-alpha-20261205132938-fe11c6980f0b0ee4685974dcde8b6c5c732e4cba,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T01:02:38Z,2026-12-06T00:59:22Z,3.3,@graphql-codegen/typescript-operations,7.0.4-alpha-20261206005744-52fc17c1772c9879ed406793355edefe21a6bbda,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T01:02:39Z,2026-12-05T00:28:30Z,1474.1,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261205002602,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T01:02:39Z,2026-12-06T00:29:54Z,32.8,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261206002755,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T01:02:40Z,2026-12-04T23:43:27Z,1519.2,@next/bundle-analyzer,16.6.0-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T01:02:40Z,2026-12-05T23:42:28Z,80.2,@next/bundle-analyzer,16.6.0-canary.5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T01:02:40Z,2026-12-05T04:04:37Z,1258.1,@clerk/react,6.20.2-canary.v20261205035923,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T01:02:40Z,2026-12-06T00:58:06Z,4.6,@clerk/react,6.20.2-canary.v20261206004925,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T01:02:41Z,2026-12-05T23:45:37Z,77.1,groq,7.0.0-next-major.20261205234331,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-06T01:02:41Z,2026-12-06T00:11:15Z,51.4,groq,7.0.0-next-major.20261206000931,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-06T01:02:41Z,2026-12-06T01:01:36Z,1.1,groq,7.0.0-next-major.20261206005839,OK,line,0,0,,sanity-svc.npm,False,True,29.9
+2026-12-06T01:02:42Z,2026-12-03T12:04:55Z,3657.8,@discordjs/formatters,1.0.0-dev.1796299384-321636e9d,OK,line,0,0,,crawl,False,True,29.9
+2026-12-06T01:02:42Z,2026-12-06T00:03:14Z,59.5,@discordjs/formatters,1.0.0-dev.1796515307-1b0ed9914,OK,line,0,0,,crawl,False,True,29.9
+2026-12-06T01:02:42Z,2026-12-05T01:13:35Z,1429.1,@ckeditor/ckeditor5-image,0.0.0-nightly-20261205.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-06T01:02:42Z,2026-12-06T00:13:26Z,49.3,@ckeditor/ckeditor5-image,49.2.1-alpha.1,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-06T01:02:44Z,2026-12-05T01:12:47Z,1430.0,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261205.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-06T01:02:44Z,2026-12-06T00:13:02Z,49.7,@ckeditor/ckeditor5-remove-format,49.2.1-alpha.1,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-06T01:02:45Z,2026-12-05T01:13:01Z,1429.7,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261205.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-06T01:02:45Z,2026-12-06T00:14:37Z,48.1,@ckeditor/ckeditor5-markdown-gfm,49.2.1-alpha.1,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-06T01:02:47Z,2026-12-05T01:14:43Z,1428.1,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261205.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-06T01:02:47Z,2026-12-06T00:14:53Z,47.9,@ckeditor/ckeditor5-easy-image,49.2.1-alpha.1,OK,line,0,0,,CircleCI,True,False,29.9

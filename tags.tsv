@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	9eed3ac21b	2026-12-05T01:14:43Z
+@ckeditor/ckeditor5-easy-image	630aeb3967	2026-12-06T00:14:53Z
 @ckeditor/ckeditor5-format-painter	630aeb3967	2026-12-06T00:16:17Z
-@ckeditor/ckeditor5-image	9eed3ac21b	2026-12-05T01:13:35Z
-@ckeditor/ckeditor5-markdown-gfm	9eed3ac21b	2026-12-05T01:13:01Z
-@ckeditor/ckeditor5-remove-format	9eed3ac21b	2026-12-05T01:12:47Z
+@ckeditor/ckeditor5-image	630aeb3967	2026-12-06T00:13:26Z
+@ckeditor/ckeditor5-markdown-gfm	630aeb3967	2026-12-06T00:14:37Z
+@ckeditor/ckeditor5-remove-format	630aeb3967	2026-12-06T00:13:02Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -531,7 +531,7 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	473d7895a2	2026-12-05T04:04:37Z
+@clerk/react	5b672d7f08	2026-12-06T00:58:06Z
 @clerk/react-router	12f2194318	2026-12-05T04:04:18Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -820,7 +820,7 @@
 @digitalbazaar/http-client	65df83df6a	2026-11-27T05:00:24Z
 @directus/schema	b7239f2d62	2026-11-27T05:00:24Z
 @discord/markdown-wasm	01e4a70ebf	2026-11-27T05:00:24Z
-@discordjs/formatters	32d4fe4945	2026-12-03T12:04:55Z
+@discordjs/formatters	f155b1ed81	2026-12-06T00:03:14Z
 @discourse/lint-configs	914ca935b2	2026-11-27T05:00:24Z
 @discoveryjs/json-ext	f24908651f	2026-11-27T05:00:24Z
 @docusaurus/babel	6df755462b	2026-12-05T03:35:30Z
@@ -1083,7 +1083,7 @@
 @graphiql/toolkit	7a970266a2	2026-11-27T05:00:24Z
 @graphql-codegen/client-preset	cc4847e1f6	2026-11-27T05:00:24Z
 @graphql-codegen/typescript	2d902f0394	2026-11-29T01:35:38Z
-@graphql-codegen/typescript-operations	910bf55c5f	2026-12-05T13:31:33Z
+@graphql-codegen/typescript-operations	ffa8af3c18	2026-12-06T00:59:22Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	6bf8e0b1d5	2026-12-02T10:34:35Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	7b3c5f891d	2026-12-04T23:43:27Z
+@next/bundle-analyzer	b37ea587c9	2026-12-05T23:42:28Z
 @next/env	b37ea587c9	2026-12-05T23:43:28Z
 @next/eslint-plugin-next	b37ea587c9	2026-12-05T23:42:25Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -2957,7 +2957,7 @@
 @uppy/image-editor	6fce56b358	2026-11-27T08:52:51Z
 @upstash/core-analytics	20d422dda4	2026-11-27T08:52:51Z
 @upstash/realtime	02c7e7c019	2026-11-27T08:52:51Z
-@upstash/redis	d0ef68ada7	2026-12-05T00:28:30Z
+@upstash/redis	20960028f6	2026-12-06T00:29:54Z
 @upstash/vector	3ab3750600	2026-11-27T08:52:51Z
 @urql/exchange-auth	7ac2d25a2d	2026-11-27T08:52:51Z
 @urql/exchange-graphcache	898614463c	2026-12-05T04:49:00Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	1a40e43afd	2026-12-05T23:45:37Z
+groq	5313d2b399	2026-12-06T01:01:36Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -4836,7 +4836,7 @@ jsc-android	a091ddadfa	2026-11-27T18:37:23Z
 jscrypto	4d7fc3b99a	2026-11-27T18:37:23Z
 jsdoc-babel	a0afeacd18	2026-11-27T18:37:23Z
 jsdoc-to-markdown	c2a8037eef	2026-11-27T18:37:23Z
-jsdoc-type-pratt-parser	5877419e2d	2026-11-27T18:37:23Z
+jsdoc-type-pratt-parser	c3b35c766b	2026-12-06T00:47:46Z
 jsep	7929ed16dc	2026-11-27T18:37:23Z
 json	dcf940c42e	2026-11-27T18:37:23Z
 json-2-csv	ab2ca09801	2026-11-27T18:37:23Z
