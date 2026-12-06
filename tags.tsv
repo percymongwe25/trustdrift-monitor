@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	a2e21af45a	2026-12-04T20:33:50Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	36b4bedf35	2026-12-05T20:56:07Z
+@openai/codex-responses-api-proxy	1031f8a03a	2026-12-06T01:08:19Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2098,7 +2098,7 @@
 @sentry/angular	566fddce20	2026-12-02T14:01:11Z
 @sentry/babel-plugin-component-annotate	06003d4cb9	2026-11-29T01:35:38Z
 @sentry/bundler-plugin-core	06003d4cb9	2026-11-27T08:52:51Z
-@sentry/cli	2ccc00623d	2026-12-05T21:17:53Z
+@sentry/cli	8eb4bf65dd	2026-12-06T01:19:14Z
 @sentry/cli-darwin	a330670198	2026-12-05T07:26:46Z
 @sentry/cli-linux-arm	a330670198	2026-12-05T07:26:49Z
 @sentry/cli-linux-arm64	a330670198	2026-12-05T07:38:08Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	b96afeadf8	2026-12-02T22:17:11Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	7b3c5f891d	2026-12-04T23:46:43Z
+eslint-config-next	b37ea587c9	2026-12-05T23:44:32Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z

@@ -9164,3 +9164,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T01:02:45Z,2026-12-06T00:14:37Z,48.1,@ckeditor/ckeditor5-markdown-gfm,49.2.1-alpha.1,OK,line,0,0,,CircleCI,True,False,29.9
 2026-12-06T01:02:47Z,2026-12-05T01:14:43Z,1428.1,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261205.0,OK,line,0,0,,CircleCI,True,False,29.9
 2026-12-06T01:02:47Z,2026-12-06T00:14:53Z,47.9,@ckeditor/ckeditor5-easy-image,49.2.1-alpha.1,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-06T01:33:00Z,2026-12-04T23:46:43Z,1546.3,eslint-config-next,16.6.0-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T01:33:00Z,2026-12-05T23:44:32Z,108.5,eslint-config-next,16.6.0-canary.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T01:33:02Z,2026-12-05T21:17:53Z,255.2,@sentry/cli,4.4.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-06T01:33:02Z,2026-12-06T01:19:14Z,13.8,@sentry/cli,4.5.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-06T01:33:04Z,2026-12-05T20:56:07Z,276.9,@openai/codex-responses-api-proxy,0.176.0-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T01:33:04Z,2026-12-06T01:08:19Z,24.7,@openai/codex-responses-api-proxy,0.176.0-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.1
