@@ -9609,3 +9609,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T19:02:40Z,2026-12-06T18:38:19Z,24.3,@openai/codex-responses-api-proxy,0.176.0-alpha.26,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T19:02:40Z,2026-12-06T18:25:24Z,37.3,@css-inline/css-inline,0.26.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T19:02:40Z,2026-12-06T18:25:15Z,37.4,@css-inline/css-inline-linux-x64-gnu,0.26.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T19:32:36Z,2026-12-06T18:25:51Z,66.8,@css-inline/css-inline-linux-x64-musl,0.26.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T19:32:37Z,2026-12-05T16:03:06Z,1649.5,nitro-nightly,3.0.1-20261205-155947-1d521dba,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T19:32:37Z,2026-12-06T18:59:14Z,33.4,nitro-nightly,3.0.1-20261206-185626-61d2bc12,OK,line,0,0,,GitHub Actions,True,True,30.0
