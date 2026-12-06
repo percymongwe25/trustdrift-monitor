@@ -9682,3 +9682,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T22:00:31Z,2026-12-06T21:17:45Z,42.8,@materializeinc/sql-pretty,26.54.0-dev.0.25828,OK,line,0,0,,def-,False,False,27.6
 2026-12-06T22:00:32Z,2026-12-06T13:38:28Z,502.1,viem,0.0.0-8a28465a64ae8a93b62e7bb7b9b6242eec844dcd,OK,line,0,0,,GitHub Actions,True,True,27.6
 2026-12-06T22:00:32Z,2026-12-06T21:31:56Z,28.6,viem,0.0.0-pr-5742-a21ec63,OK,line,0,0,,GitHub Actions,True,True,27.6
+2026-12-06T22:03:08Z,2026-12-05T04:01:58Z,2521.2,@openclaw/brave-plugin,2026.10.35,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-06T22:03:08Z,2026-12-06T21:38:16Z,24.9,@openclaw/brave-plugin,2026.12.6-beta.2,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-06T22:03:09Z,2026-12-06T18:38:19Z,204.8,@openai/codex-responses-api-proxy,0.176.0-alpha.26,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-06T22:03:09Z,2026-12-06T21:59:43Z,3.4,@openai/codex-responses-api-proxy,0.176.0-alpha.27,OK,line,0,0,,GitHub Actions,True,True,12.4

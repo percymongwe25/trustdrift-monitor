@@ -1635,13 +1635,13 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	092e60a2da	2026-12-06T19:16:09Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	642abb80b1	2026-12-06T18:38:19Z
+@openai/codex-responses-api-proxy	999f836bff	2026-12-06T21:59:43Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	92a157e280	2026-12-05T04:01:58Z
+@openclaw/brave-plugin	9cc4b4cf7b	2026-12-06T21:38:16Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	c2f7a112b8	2026-11-27T05:00:24Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
