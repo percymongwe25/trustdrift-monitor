@@ -9229,3 +9229,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T04:02:40Z,2026-12-06T04:01:22Z,1.3,@analogjs/vite-plugin-angular,3.1.0-beta.17,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T04:02:41Z,2026-12-05T02:35:40Z,1527.0,@analogjs/vitest-angular,3.1.0-beta.16,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T04:02:41Z,2026-12-06T04:01:29Z,1.2,@analogjs/vitest-angular,3.1.0-beta.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T04:41:18Z,2026-12-05T04:15:51Z,1465.5,@react-native/normalize-colors,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-06T04:41:18Z,2026-12-06T04:38:07Z,3.2,@react-native/normalize-colors,0.90.0-nightly-20261206-40cead470,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-06T04:41:19Z,2026-12-05T04:16:21Z,1465.0,@react-native/codegen,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-06T04:41:19Z,2026-12-06T04:39:48Z,1.5,@react-native/codegen,0.90.0-nightly-20261206-40cead470,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-06T04:41:20Z,2026-12-05T04:15:05Z,1466.3,@react-native/js-polyfills,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-06T04:41:20Z,2026-12-06T04:39:03Z,2.3,@react-native/js-polyfills,0.90.0-nightly-20261206-40cead470,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-06T04:41:20Z,2026-12-05T04:14:48Z,1466.5,@react-native/babel-plugin-codegen,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-06T04:41:20Z,2026-12-06T04:37:12Z,4.1,@react-native/babel-plugin-codegen,0.90.0-nightly-20261206-40cead470,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-06T04:41:21Z,2026-12-05T04:15:49Z,1465.5,@react-native/typescript-config,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-06T04:41:21Z,2026-12-06T04:38:40Z,2.7,@react-native/typescript-config,0.90.0-nightly-20261206-40cead470,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-06T04:41:21Z,2026-12-05T04:14:24Z,1467.0,@react-native/eslint-config,0.90.0-nightly-20261205-06a4eb320,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-06T04:41:21Z,2026-12-06T04:39:28Z,1.9,@react-native/eslint-config,0.90.0-nightly-20261206-40cead470,OK,line,0,0,,GitHub Actions,True,True,12.2
