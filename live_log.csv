@@ -9370,3 +9370,29 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T09:32:42Z,2026-12-06T08:36:37Z,56.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206083334-52fd6acd274fd165efba8697e508357bb3dc3138,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T09:32:42Z,2026-12-06T08:49:46Z,42.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206084617-fe28ea6ac193666108154f88ffa85f1e384fb93c,OK,line,0,2,young_dep,GitHub Actions,True,True,30.0
 2026-12-06T09:32:42Z,2026-12-06T08:52:41Z,40.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206084929-9eb0f49e2bc6712ddd24598d308ceadf2a3d99e8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:37Z,2026-12-04T06:55:48Z,3066.8,@typescript-eslint/types,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:37Z,2026-12-06T09:49:56Z,12.7,@typescript-eslint/types,8.74.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:37Z,2026-12-06T09:58:32Z,4.1,@typescript-eslint/types,8.74.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:38Z,2026-12-04T06:56:01Z,3066.6,@typescript-eslint/typescript-estree,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:38Z,2026-12-06T09:49:23Z,13.3,@typescript-eslint/typescript-estree,8.74.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:38Z,2026-12-06T09:58:44Z,3.9,@typescript-eslint/typescript-estree,8.74.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:40Z,2026-12-04T06:57:10Z,3065.5,@typescript-eslint/scope-manager,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:40Z,2026-12-06T09:49:31Z,13.1,@typescript-eslint/scope-manager,8.74.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:40Z,2026-12-06T10:01:23Z,1.3,@typescript-eslint/scope-manager,8.74.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:40Z,2026-12-04T06:57:19Z,3065.4,@typescript-eslint/type-utils,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:40Z,2026-12-06T09:49:51Z,12.8,@typescript-eslint/type-utils,8.74.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:40Z,2026-12-06T09:59:03Z,3.6,@typescript-eslint/type-utils,8.74.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:41Z,2026-12-04T06:56:24Z,3066.3,@typescript-eslint/project-service,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:41Z,2026-12-06T09:50:04Z,12.6,@typescript-eslint/project-service,8.74.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:41Z,2026-12-06T10:00:07Z,2.6,@typescript-eslint/project-service,8.74.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:41Z,2026-12-04T06:56:29Z,3066.2,@typescript-eslint/eslint-plugin,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:41Z,2026-12-06T09:50:24Z,12.3,@typescript-eslint/eslint-plugin,8.74.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:41Z,2026-12-06T09:59:51Z,2.8,@typescript-eslint/eslint-plugin,8.74.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:43Z,2026-12-03T06:01:01Z,4561.7,@genspark/cli,1.16.4,OK,line,0,0,,kira.mainfunc.ai,False,False,30.0
+2026-12-06T10:02:43Z,2026-12-06T09:07:08Z,55.6,@genspark/cli,1.16.5,OK,line,0,0,,kira.mainfunc.ai,False,False,30.0
+2026-12-06T10:02:43Z,2026-12-06T06:47:11Z,195.5,@materializeinc/sql-pretty,26.54.0-dev.0.25822,OK,line,0,0,,def-,False,False,30.0
+2026-12-06T10:02:43Z,2026-12-06T09:13:30Z,49.2,@materializeinc/sql-pretty,26.54.0-dev.0.25823,OK,line,0,0,,def-,False,False,30.0
+2026-12-06T10:02:43Z,2026-12-06T09:56:57Z,5.8,@materializeinc/sql-pretty,26.54.0-dev.0.25824,OK,line,0,0,,def-,False,False,30.0
+2026-12-06T10:02:44Z,2026-12-04T06:56:17Z,3066.4,@typescript-eslint/rule-tester,8.74.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:44Z,2026-12-06T09:50:11Z,12.6,@typescript-eslint/rule-tester,8.74.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T10:02:44Z,2026-12-06T09:59:03Z,3.7,@typescript-eslint/rule-tester,8.74.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
