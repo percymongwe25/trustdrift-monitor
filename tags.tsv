@@ -1741,7 +1741,7 @@
 @platejs/markdown	3b038f37c8	2026-11-27T05:00:24Z
 @platejs/math	149b9c1e42	2026-11-27T05:00:24Z
 @playwright/cli	3a7ca47169	2026-11-27T05:00:24Z
-@playwright/test	74376c403d	2026-12-06T05:16:30Z
+@playwright/test	39a90a3127	2026-12-06T05:16:30Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -2039,9 +2039,9 @@
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
-@salesforce/plugin-api	50c491bf8a	2026-12-06T02:53:26Z
-@salesforce/plugin-auth	cd2f6208cc	2026-12-06T02:49:47Z
-@salesforce/plugin-data	48dd160c5d	2026-12-06T02:50:38Z
+@salesforce/plugin-api	c9a37f1a2e	2026-12-06T05:51:03Z
+@salesforce/plugin-auth	448edbda06	2026-12-06T05:47:32Z
+@salesforce/plugin-data	16fcd46a4f	2026-12-06T05:51:38Z
 @sanity-labs/groq-wasm	551f503d8e	2026-11-27T08:52:51Z
 @sanity/bifur-client	80145a1128	2026-11-29T01:35:38Z
 @sanity/blueprints-parser	d55890442d	2026-12-03T15:00:47Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	74376c403d	2026-12-06T05:17:18Z
+playwright	39a90a3127	2026-12-06T05:17:18Z
 playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
