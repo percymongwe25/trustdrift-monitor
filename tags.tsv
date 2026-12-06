@@ -2200,7 +2200,7 @@
 @solid-primitives/event-listener	d02dd6bf63	2026-12-01T03:23:38Z
 @solid-primitives/static-store	6c51528265	2026-12-01T03:23:56Z
 @solidity-parser/parser	23ffbeeb57	2026-11-27T08:52:51Z
-@solidjs/babel-plugin	0a655f8110	2026-11-29T01:35:38Z
+@solidjs/babel-plugin	92c71e14d1	2026-12-06T10:15:49Z
 @solidjs/router	41f96556a3	2026-11-27T08:52:51Z
 @solidjs/vite-plugin	d2e67a6c35	2026-11-29T01:35:38Z
 @solomon-tech/webanalytics-sdk	c15d0194dc	2026-11-27T08:52:51Z
@@ -2452,11 +2452,11 @@
 @tanstack/nitro-v2-vite-plugin	4a785bd963	2026-11-27T08:52:51Z
 @tanstack/offline-transactions	3da1a629af	2026-11-27T08:52:51Z
 @tanstack/query-db-collection	740cc5e9c5	2026-12-02T06:00:41Z
-@tanstack/query-devtools	ea4f02f0a3	2026-12-05T12:00:12Z
+@tanstack/query-devtools	49a813bb93	2026-12-06T10:32:23Z
 @tanstack/react-db	33d4b5b66d	2026-12-02T06:00:12Z
 @tanstack/react-form	53bb0a7634	2026-11-27T08:52:51Z
 @tanstack/react-query	8960964ddd	2026-12-06T10:27:50Z
-@tanstack/react-query-devtools	7568fd55b6	2026-12-05T12:00:45Z
+@tanstack/react-query-devtools	57af526680	2026-12-06T10:27:54Z
 @tanstack/react-router	fc718e4ff5	2026-12-05T18:59:55Z
 @tanstack/react-router-devtools	1c22ff1e5a	2026-12-05T18:58:31Z
 @tanstack/react-router-ssr-query	47cd0215ef	2026-11-27T08:52:51Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	a2b3b9abcd	2026-12-05T12:40:38Z
+viem	4c17729573	2026-12-06T11:50:15Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
