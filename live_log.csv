@@ -9293,3 +9293,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T07:02:37Z,2026-12-06T05:47:34Z,75.1,@oclif/plugin-update,5.0.16,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-06T07:02:38Z,2026-12-06T05:30:59Z,91.7,@astryxdesign/cli,0.7.20-canary.g67e796c,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-06T07:02:38Z,2026-12-06T06:37:26Z,25.2,@astryxdesign/cli,0.7.20-canary.g5c8984b,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T07:33:02Z,2026-12-05T06:25:10Z,1507.9,@libp2p/crypto,5.2.1-f73e89f41,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T07:33:02Z,2026-12-06T06:11:18Z,81.7,@libp2p/crypto,5.2.1-1114b0ee1,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T07:33:03Z,2026-12-05T07:21:06Z,1452.0,@payloadcms/plugin-redirects,4.0.0-canary.20261205,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T07:33:03Z,2026-12-06T07:19:22Z,13.7,@payloadcms/plugin-redirects,4.0.0-canary.20261206,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T07:33:03Z,2026-12-05T18:12:43Z,800.3,@channel.io/app-sdk-server,0.47.1,OK,overall,0,0,,zoyi,False,False,30.2
+2026-12-06T07:33:03Z,2026-12-06T06:51:20Z,41.7,@channel.io/app-sdk-server,0.48.0,OK,overall,0,0,,zoyi,False,False,30.2
+2026-12-06T07:33:04Z,2026-12-05T07:20:20Z,1452.7,@payloadcms/plugin-search,4.0.0-canary.20261205,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T07:33:04Z,2026-12-06T07:19:08Z,13.9,@payloadcms/plugin-search,4.0.0-canary.20261206,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T07:33:05Z,2026-12-06T00:06:28Z,446.6,@materializeinc/sql-pretty,26.54.0-dev.0.25817,OK,line,0,0,,def-,False,False,30.2
+2026-12-06T07:33:05Z,2026-12-06T06:33:50Z,59.2,@materializeinc/sql-pretty,26.54.0-dev.0.25818,OK,line,0,0,,def-,False,False,30.2
+2026-12-06T07:33:05Z,2026-12-06T06:45:02Z,48.0,@materializeinc/sql-pretty,26.54.0-dev.0.25819,OK,line,0,0,,def-,False,False,30.2
+2026-12-06T07:33:05Z,2026-12-06T06:46:09Z,46.9,@materializeinc/sql-pretty,26.54.0-dev.0.25820,OK,line,0,0,,def-,False,False,30.2
+2026-12-06T07:33:05Z,2026-12-06T06:46:45Z,46.3,@materializeinc/sql-pretty,26.54.0-dev.0.25821,OK,line,0,0,,def-,False,False,30.2
+2026-12-06T07:33:05Z,2026-12-06T06:47:11Z,45.9,@materializeinc/sql-pretty,26.54.0-dev.0.25822,OK,line,0,0,,def-,False,False,30.2
+2026-12-06T07:33:06Z,2026-12-05T12:14:51Z,1158.2,node-html-parser,9.0.12,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T07:33:06Z,2026-12-06T06:17:11Z,75.9,node-html-parser,9.0.13,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T07:33:06Z,2026-12-06T06:17:36Z,75.5,node-html-parser,9.0.14,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T07:33:06Z,2026-12-06T06:56:00Z,37.1,@graphql-codegen/typescript,7.0.2-alpha-20261206065424-430ffe3cbac65e6b89534066d927423d9b8b19e1,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T07:33:07Z,2026-12-06T03:38:19Z,234.8,@graphql-codegen/typescript-operations,7.0.4,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T07:33:07Z,2026-12-06T06:56:20Z,36.8,@graphql-codegen/typescript-operations,7.0.5-alpha-20261206065424-430ffe3cbac65e6b89534066d927423d9b8b19e1,OK,line,0,0,,GitHub Actions,True,True,30.2
