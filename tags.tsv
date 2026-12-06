@@ -531,7 +531,7 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	5b672d7f08	2026-12-06T00:58:06Z
+@clerk/react	080e5528f4	2026-12-06T02:18:06Z
 @clerk/react-router	f4f48a3c27	2026-12-06T01:58:08Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -3894,7 +3894,7 @@ cypress-plugin-api	aca0c5fa90	2026-11-27T18:37:23Z
 cypress-plugin-tab	0ff4cd303a	2026-11-27T18:37:23Z
 cypress-rspack-dev-server	6ebcda5902	2026-11-27T18:37:23Z
 cypress-terminal-report	f98e014d64	2026-11-27T18:37:23Z
-cz-conventional-changelog	d36d1dd956	2026-12-05T17:32:39Z
+cz-conventional-changelog	8795968f77	2026-12-06T02:03:45Z
 d3-array	cd4ef021e0	2026-11-27T18:37:23Z
 d3-color	97aac7ab45	2026-11-27T18:37:23Z
 d3-format	9334e41592	2026-11-27T18:37:23Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	5313d2b399	2026-12-06T01:01:36Z
+groq	836107a187	2026-12-06T01:24:46Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z

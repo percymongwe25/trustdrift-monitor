@@ -9186,3 +9186,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T02:02:48Z,2026-12-06T01:04:12Z,58.6,@graphql-codegen/typescript-operations,7.0.4-alpha-20261206010235-16259bddd59f55626995f46415190f071a9df05a,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-06T02:02:48Z,2026-12-06T01:09:27Z,53.3,@graphql-codegen/typescript-operations,7.0.4-alpha-20261206010747-fa913f0d751ffcdb94cd6eb544ab3c93d4582ef2,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-06T02:02:48Z,2026-12-06T01:10:59Z,51.8,@graphql-codegen/typescript-operations,7.0.4-alpha-20261206010918-3bbae6f37a20d629bd826ac146c2ef02493771b7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T02:32:41Z,2026-12-06T00:58:06Z,94.6,@clerk/react,6.20.2-canary.v20261206004925,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T02:32:41Z,2026-12-06T01:45:28Z,47.2,@clerk/react,6.20.2-canary.v20261206014109,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T02:32:41Z,2026-12-06T01:58:58Z,33.7,@clerk/react,6.20.2-canary.v20261206015419,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T02:32:41Z,2026-12-06T02:18:06Z,14.6,@clerk/react,6.20.2-canary.v20261206021236,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T02:32:42Z,2026-12-06T01:01:36Z,91.1,groq,7.0.0-next-major.20261206005839,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-06T02:32:42Z,2026-12-06T01:24:46Z,67.9,groq,7.0.0-next-major.20261206012307,OK,line,0,0,,sanity-svc.npm,False,True,30.1
+2026-12-06T02:32:43Z,2026-12-05T17:32:39Z,540.1,cz-conventional-changelog,6.0.0,OK,overall,0,2,young_dep,GitHub Actions,True,True,30.1
+2026-12-06T02:32:43Z,2026-12-06T02:03:45Z,29.0,cz-conventional-changelog,6.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
