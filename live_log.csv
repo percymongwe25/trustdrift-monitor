@@ -9348,3 +9348,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T09:02:44Z,2026-12-06T08:07:36Z,55.1,@typescript/typescript-darwin-arm64,7.2.0-dev.20261206.1,OK,line,0,0,,microsoft1es,False,False,30.1
 2026-12-06T09:02:44Z,2026-12-05T08:07:01Z,1495.7,@typescript/typescript-win32-x64,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,30.1
 2026-12-06T09:02:44Z,2026-12-06T08:08:05Z,54.6,@typescript/typescript-win32-x64,7.2.0-dev.20261206.1,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-06T09:32:37Z,2026-12-01T08:29:45Z,7262.9,fork-ts-checker-webpack-plugin,9.2.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:37Z,2026-12-06T09:25:44Z,6.9,fork-ts-checker-webpack-plugin,9.2.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:39Z,2026-12-05T08:06:36Z,1526.0,@typescript/typescript-darwin-x64,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-06T09:32:39Z,2026-12-06T08:07:41Z,85.0,@typescript/typescript-darwin-x64,7.2.0-dev.20261206.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-06T09:32:39Z,2026-12-05T20:20:13Z,792.4,@turbo/darwin-arm64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:39Z,2026-12-06T08:14:18Z,78.3,@turbo/darwin-arm64,2.11.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:39Z,2026-12-05T20:20:54Z,791.8,turbo-ignore,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:39Z,2026-12-06T08:14:31Z,78.1,turbo-ignore,2.11.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:40Z,2026-12-05T20:21:11Z,791.5,eslint-config-turbo,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:40Z,2026-12-06T08:14:30Z,78.2,eslint-config-turbo,2.11.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:40Z,2026-12-05T08:06:57Z,1525.7,@typescript/typescript-win32-arm64,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-06T09:32:40Z,2026-12-06T08:08:01Z,84.7,@typescript/typescript-win32-arm64,7.2.0-dev.20261206.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-06T09:32:41Z,2026-12-05T20:21:37Z,791.1,@turbo/windows-64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:41Z,2026-12-06T08:14:43Z,78.0,@turbo/windows-64,2.11.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:41Z,2026-12-05T20:19:36Z,793.1,@turbo/darwin-64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:41Z,2026-12-06T08:14:42Z,78.0,@turbo/darwin-64,2.11.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:41Z,2026-12-05T08:08:41Z,1524.0,@typescript/typescript-linux-arm,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-06T09:32:41Z,2026-12-06T08:07:43Z,85.0,@typescript/typescript-linux-arm,7.2.0-dev.20261206.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-06T09:32:42Z,2026-12-06T08:26:24Z,66.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206082254-a583d82b5b9a532b3155c766865fea07484dcded,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:42Z,2026-12-06T08:36:37Z,56.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206083334-52fd6acd274fd165efba8697e508357bb3dc3138,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T09:32:42Z,2026-12-06T08:49:46Z,42.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206084617-fe28ea6ac193666108154f88ffa85f1e384fb93c,OK,line,0,2,young_dep,GitHub Actions,True,True,30.0
+2026-12-06T09:32:42Z,2026-12-06T08:52:41Z,40.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206084929-9eb0f49e2bc6712ddd24598d308ceadf2a3d99e8,OK,line,0,0,,GitHub Actions,True,True,30.0
