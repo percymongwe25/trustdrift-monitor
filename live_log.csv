@@ -9590,3 +9590,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T17:32:39Z,2026-12-06T15:28:58Z,123.7,@astryxdesign/cli,0.7.20-canary.g3a76d72,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T17:32:39Z,2026-12-06T16:28:51Z,63.8,@astryxdesign/cli,0.7.20-canary.gecea66d,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T17:32:39Z,2026-12-06T17:29:54Z,2.7,@astryxdesign/cli,0.7.20-canary.gd08346f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T18:02:40Z,2026-12-06T16:53:54Z,68.8,js-yaml,5.5.1,OK,line,0,0,,vitaly,False,False,30.0
+2026-12-06T18:02:40Z,2026-12-06T17:38:35Z,24.1,js-yaml,4.3.3,OK,line,0,0,,vitaly,False,False,30.0
+2026-12-06T18:02:41Z,2026-12-02T21:04:50Z,5577.8,@argos-ci/cli,7.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T18:02:41Z,2026-12-06T17:25:04Z,37.6,@argos-ci/cli,7.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T18:02:41Z,2026-12-06T09:56:57Z,485.7,@materializeinc/sql-pretty,26.54.0-dev.0.25824,OK,line,0,0,,def-,False,False,30.0
+2026-12-06T18:02:41Z,2026-12-06T16:33:03Z,89.6,@materializeinc/sql-pretty,26.54.0-dev.0.25825,OK,line,0,0,,def-,False,False,30.0
+2026-12-06T18:02:42Z,2026-12-06T16:57:13Z,65.5,@mixmark-io/domino,2.3.0,NO-BASELINE,none,0,0,,martincizek,False,False,30.0
