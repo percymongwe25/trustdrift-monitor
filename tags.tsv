@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	64ab18cedf	2026-12-06T05:30:59Z
+@astryxdesign/cli	000b3ed593	2026-12-06T06:37:26Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1608,7 +1608,7 @@
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
 @oclif/plugin-plugins	cba882a2fe	2026-12-06T02:26:48Z
-@oclif/plugin-update	bc1ea796d3	2026-12-02T11:51:14Z
+@oclif/plugin-update	b8fa97019f	2026-12-06T05:47:34Z
 @oclif/test	aa16173b23	2026-11-27T05:00:24Z
 @octokit/auth-action	470ddfb862	2026-11-29T01:35:38Z
 @octokit/auth-token	d116c77fe0	2026-11-27T05:00:24Z
