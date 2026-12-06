@@ -9535,3 +9535,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T13:22:34Z,2026-12-06T13:08:19Z,14.2,@milkdown/plugin-upload,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T13:22:34Z,2026-12-02T22:25:40Z,5216.9,api-ref-bundler,1.1.0,OK,overall,0,0,,udamir,False,False,30.0
 2026-12-06T13:22:34Z,2026-12-06T13:09:51Z,12.7,api-ref-bundler,1.2.0,OK,overall,0,0,,udamir,False,False,30.0
+2026-12-06T14:02:36Z,2026-12-05T20:21:06Z,1061.5,@oh-my-pi/pi-coding-agent,19.4.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T14:02:36Z,2026-12-06T13:21:17Z,41.3,@oh-my-pi/pi-coding-agent,19.4.6,OK,line,0,0,,GitHub Actions,True,True,30.0
