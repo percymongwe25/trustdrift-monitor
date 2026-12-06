@@ -9638,3 +9638,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T20:32:42Z,2026-12-06T11:32:36Z,540.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206112820-aab1bd08c750397cc485858051e4bef69de9ba06,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T20:32:42Z,2026-12-06T20:16:27Z,16.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206201011-6988b30370437c5ec388d630f245a947c4c74250,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-06T20:32:42Z,2026-12-06T20:25:01Z,7.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206202032-4125947889b29df2fd98db2bfeb0258121d44e37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T21:02:38Z,2026-12-04T20:18:36Z,2924.0,@excalidraw/math,0.18.0-4372494,OK,line,0,0,,dwelle,False,False,30.0
+2026-12-06T21:02:38Z,2026-12-06T21:01:11Z,1.5,@excalidraw/math,0.18.0-4ad1c82,OK,line,0,0,,dwelle,False,False,30.0
+2026-12-06T21:02:38Z,2026-12-06T16:33:03Z,269.6,@materializeinc/sql-pretty,26.54.0-dev.0.25825,OK,line,0,0,,def-,False,False,30.0
+2026-12-06T21:02:38Z,2026-12-06T20:30:41Z,32.0,@materializeinc/sql-pretty,26.54.0-dev.0.25827,OK,line,0,0,,def-,False,False,30.0
+2026-12-06T21:02:38Z,2026-12-06T20:32:23Z,30.3,@materializeinc/sql-pretty,26.54.0-dev.0.25826,OK,line,0,0,,def-,False,False,30.0
+2026-12-06T21:02:40Z,2026-12-03T11:24:32Z,4898.1,bullmq,6.7.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-06T21:02:40Z,2026-12-06T20:14:28Z,48.2,bullmq,6.7.13,OK,line,0,0,,GitHub Actions,True,True,30.0
