@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	f4f830b846	2026-12-06T14:32:42Z
+@astryxdesign/cli	ab52e2d3ca	2026-12-06T15:28:58Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -6985,7 +6985,7 @@ webpack-config-single-spa-react	280ad10fd5	2026-11-28T01:43:37Z
 webpack-config-single-spa-ts	e3a36c98c9	2026-11-28T01:43:37Z
 webpack-core	bb1b390509	2026-11-29T01:35:38Z
 webpack-deadcode-plugin	4af8b3f75a	2026-11-28T01:43:37Z
-webpack-dev-middleware	4a840398b6	2026-11-28T01:43:37Z
+webpack-dev-middleware	236a447d57	2026-12-06T15:51:21Z
 webpack-dev-server	a3be2bd11b	2026-11-28T01:43:37Z
 webpack-filter-warnings-plugin	903898807b	2026-11-28T01:43:37Z
 webpack-font-preload-plugin	1a30522974	2026-11-28T01:43:37Z

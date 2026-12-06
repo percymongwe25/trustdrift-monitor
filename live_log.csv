@@ -9570,3 +9570,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T15:32:50Z,2026-12-06T14:51:54Z,40.9,@clerk/react,6.20.2-canary.v20261206144513,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-06T15:32:50Z,2026-12-05T15:46:26Z,1426.4,ts-json-schema-generator,2.10.1--canary.2573.0d90cfc.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-06T15:32:50Z,2026-12-06T15:28:44Z,4.1,ts-json-schema-generator,2.10.1--canary.2576.c4ba089.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-06T16:02:37Z,2026-12-06T15:51:21Z,11.3,webpack-dev-middleware,8.7.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T16:02:39Z,2026-12-06T14:32:42Z,89.9,@astryxdesign/cli,0.7.20-canary.gc591b6b,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T16:02:39Z,2026-12-06T15:28:58Z,33.7,@astryxdesign/cli,0.7.20-canary.g3a76d72,OK,line,0,0,,GitHub Actions,True,True,29.9
