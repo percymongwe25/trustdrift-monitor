@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	de09e5df87	2026-12-06T07:29:45Z
+@astryxdesign/cli	f4f830b846	2026-12-06T14:32:42Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	8b47a94f56	2026-12-06T14:12:04Z
-@clerk/react-router	6055d5eb6a	2026-12-06T02:17:46Z
+@clerk/react-router	3b758fd6af	2026-12-06T14:49:42Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -1923,7 +1923,7 @@
 @react-three/drei	61196dfe04	2026-12-03T18:11:36Z
 @react-three/fiber	faa1b039ac	2026-12-05T21:32:27Z
 @react-three/postprocessing	304b066dc7	2026-11-27T08:52:51Z
-@react-three/test-renderer	91413eb3f8	2026-12-05T21:33:37Z
+@react-three/test-renderer	bcf2d09f51	2026-12-06T14:44:07Z
 @react-types/button	50c077b98a	2026-11-29T01:35:38Z
 @react-types/checkbox	bf974879ab	2026-11-29T01:35:38Z
 @react-types/overlays	bcedbe959f	2026-11-29T01:35:38Z
