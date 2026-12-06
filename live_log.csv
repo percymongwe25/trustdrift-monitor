@@ -9313,3 +9313,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-06T07:33:06Z,2026-12-06T06:56:00Z,37.1,@graphql-codegen/typescript,7.0.2-alpha-20261206065424-430ffe3cbac65e6b89534066d927423d9b8b19e1,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-06T07:33:07Z,2026-12-06T03:38:19Z,234.8,@graphql-codegen/typescript-operations,7.0.4,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-06T07:33:07Z,2026-12-06T06:56:20Z,36.8,@graphql-codegen/typescript-operations,7.0.5-alpha-20261206065424-430ffe3cbac65e6b89534066d927423d9b8b19e1,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-06T08:32:38Z,2026-12-05T08:13:34Z,1459.1,typescript,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-06T08:32:38Z,2026-12-06T08:19:03Z,13.6,typescript,7.2.0-dev.20261206.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-06T08:32:39Z,2026-12-05T08:06:50Z,1465.8,@typescript/typescript-linux-x64,7.2.0-dev.20261205.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-06T08:32:39Z,2026-12-06T08:07:52Z,24.8,@typescript/typescript-linux-x64,7.2.0-dev.20261206.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-06T08:32:39Z,2026-12-05T20:23:22Z,729.3,turbo,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:39Z,2026-12-06T08:17:32Z,15.1,turbo,2.11.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:41Z,2026-12-05T20:20:51Z,731.8,@turbo/linux-64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:41Z,2026-12-06T08:14:57Z,17.7,@turbo/linux-64,2.11.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:41Z,2026-12-05T20:20:42Z,732.0,@turbo/windows-arm64,2.11.14-canary.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:41Z,2026-12-06T08:15:23Z,17.3,@turbo/windows-arm64,2.11.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:42Z,2026-12-06T04:54:47Z,217.9,@openai/codex-responses-api-proxy,0.176.0-alpha.24,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:42Z,2026-12-06T07:41:15Z,51.4,@openai/codex-responses-api-proxy,0.176.0-alpha.25,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:42Z,2026-12-06T06:37:26Z,115.3,@astryxdesign/cli,0.7.20-canary.g5c8984b,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:42Z,2026-12-06T07:29:45Z,62.9,@astryxdesign/cli,0.7.20-canary.g74e274b,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:43Z,2026-11-28T19:48:45Z,10844.0,upath2,3.1.28,OK,line,0,0,,bluelovers,False,False,29.9
+2026-12-06T08:32:43Z,2026-12-06T07:54:12Z,38.5,upath2,3.1.29,OK,line,0,0,,bluelovers,False,False,29.9
+2026-12-06T08:32:44Z,2026-12-05T07:20:53Z,1511.9,@payloadcms/plugin-seo,4.0.0-canary.20261205,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:44Z,2026-12-06T07:25:11Z,67.5,@payloadcms/plugin-seo,4.0.0-canary.20261206,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:45Z,2026-12-05T22:51:43Z,581.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261205224226-c1cbdb7c6099bcac8585cd50ce5ef14917da9b69,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:45Z,2026-12-06T07:39:59Z,52.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206073605-6cdf8eef5cf5045adc3a727f834b28e81be7e7ee,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-06T08:32:45Z,2026-12-06T08:26:24Z,6.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206082254-a583d82b5b9a532b3155c766865fea07484dcded,OK,line,0,0,,GitHub Actions,True,True,29.9
