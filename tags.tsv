@@ -1015,7 +1015,7 @@
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
 @fluentui/react-image	9718ca6dc3	2026-12-04T04:31:47Z
 @fontsource/stix-two-math	5b1b77c2d6	2026-12-06T13:19:51Z
-@forge/api	66ca2d6403	2026-12-03T05:31:31Z
+@forge/api	d6af3f9fe8	2026-12-07T02:29:19Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
 @formatjs/cli	371983e1fb	2026-12-01T16:45:11Z
 @formatjs/cli-lib	a4f40e62f8	2026-12-01T16:46:32Z
@@ -1074,7 +1074,7 @@
 @google/gemini-cli	1949c53de4	2026-12-07T01:23:32Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
-@grafana/e2e-selectors	eeda13a6b2	2026-12-04T02:23:07Z
+@grafana/e2e-selectors	d71ad99066	2026-12-07T02:00:36Z
 @grafana/eslint-config	aabe361044	2026-11-27T05:00:24Z
 @grafana/faro-instrumentation-replay	eac40fa5f8	2026-11-27T05:00:24Z
 @grafana/tsconfig	d28319aac1	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	79b65a47e3	2026-12-07T00:57:45Z
+@graphql-mesh/string-interpolation	7d5b1c5e82	2026-12-07T02:28:16Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -5354,7 +5354,7 @@ ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
 nitro	e89412a0b4	2026-11-28T01:43:37Z
-nitro-nightly	c55853b82f	2026-12-07T00:40:00Z
+nitro-nightly	44f4e76e12	2026-12-07T01:24:00Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
 nock	f321708ea8	2026-11-28T14:16:18Z
