@@ -155,7 +155,7 @@
 @ant-design/react-slick	0ff4cd303a	2026-11-27T05:00:24Z
 @ant-design/x-markdown	ed2aca857c	2026-11-27T05:00:24Z
 @antfu/eslint-config	10ec22d2f7	2026-11-27T05:00:24Z
-@anthropic-ai/sdk	54e0874eee	2026-12-03T18:40:02Z
+@anthropic-ai/sdk	820f486a97	2026-12-07T18:44:52Z
 @antora/expand-path-helper	ada7a57f4e	2026-11-27T05:00:24Z
 @antv/color-util	836a706cf4	2026-11-29T01:35:38Z
 @antv/dom-util	ed4de2be20	2026-11-27T05:00:24Z
@@ -531,8 +531,8 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	0370a45fbd	2026-12-07T17:47:56Z
-@clerk/react-router	34f71c8876	2026-12-07T15:19:20Z
+@clerk/react	26383278e3	2026-12-07T18:08:59Z
+@clerk/react-router	a7b5c44040	2026-12-07T18:09:32Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -549,7 +549,7 @@
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
 @cloudflare/vite-plugin	8d7ffde05f	2026-12-07T10:27:13Z
-@cloudflare/workers-types	ee178feb66	2026-12-04T20:55:46Z
+@cloudflare/workers-types	25afa7eb2b	2026-12-07T17:35:09Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
 @codecov/vite-plugin	caea906e85	2026-11-27T05:00:24Z
@@ -862,7 +862,7 @@
 @effect/sql-drizzle	24ee9cb6f5	2026-11-28T09:41:03Z
 @effect/sql-mssql	f38ecc34d8	2026-11-28T09:41:03Z
 @elastic/ecs-pino-format	bdb8d6c656	2026-11-28T09:41:03Z
-@elastic/elasticsearch	bef8db5382	2026-12-07T16:56:47Z
+@elastic/elasticsearch	b2c88801ca	2026-12-07T18:36:48Z
 @elastic/elasticsearch-mock	1acd5deb30	2026-11-28T09:41:03Z
 @elastic/esql-parser	0959ef68a8	2026-11-28T09:41:03Z
 @elastic/eui-test-helpers	ad3601a266	2026-11-28T09:41:03Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	5b9f6942b5	2026-12-07T17:24:46Z
+@graphql-mesh/string-interpolation	e1359b6c5e	2026-12-07T18:19:38Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1255,7 +1255,7 @@
 @jumpn/utils-array	fc7a33aa7b	2026-11-27T05:00:24Z
 @jupyterlab/nbformat	b17b019108	2026-12-03T19:09:34Z
 @keycloak/keycloak-admin-client	31528c0c38	2026-11-27T05:00:24Z
-@keyv/redis	9fe214335b	2026-11-29T01:35:38Z
+@keyv/redis	1729e44e70	2026-12-07T18:51:31Z
 @khanacademy/simple-markdown	c4584c3e2c	2026-11-27T05:00:24Z
 @kintone/rest-api-client	8643b548f9	2026-11-27T05:00:24Z
 @knocklabs/cli	6c1513a85d	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	4f8ea7b3c0	2026-12-07T16:49:37Z
+@materializeinc/sql-pretty	351d4610fe	2026-12-07T18:51:56Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1602,7 +1602,7 @@
 @nuxtjs/eslint-config	aa2e535413	2026-11-29T01:35:38Z
 @nuxtjs/eslint-module	f97c2cc858	2026-11-27T05:00:24Z
 @nx/angular	766a2f899c	2026-12-07T17:45:29Z
-@nx/eslint-plugin	7a9f3565d7	2026-12-04T19:55:37Z
+@nx/eslint-plugin	766a2f899c	2026-12-07T17:43:38Z
 @nx/webpack	766a2f899c	2026-12-07T17:45:00Z
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
@@ -1862,7 +1862,7 @@
 @react-grab/cli	7d4bf92412	2026-11-27T08:52:51Z
 @react-hook/event	6abaa09dce	2026-11-27T08:52:51Z
 @react-leaflet/core	a92deb8e8f	2026-11-29T16:30:15Z
-@react-native-community/cli	1a2cdfa49d	2026-12-02T15:09:54Z
+@react-native-community/cli	6992a4c0a7	2026-12-07T18:15:42Z
 @react-native-community/datetimepicker	bed77069b3	2026-11-27T08:52:51Z
 @react-native-community/eslint-config	234ed9807b	2026-11-29T01:35:38Z
 @react-native-community/eslint-plugin	35fef34cb8	2026-11-27T08:52:51Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	f557edf983	2026-12-07T12:06:05Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	0c118fd005	2026-12-07T12:07:40Z
-@strapi/logger	20f3fb5467	2026-12-07T09:00:50Z
-@strapi/typescript-utils	20f3fb5467	2026-12-07T08:59:49Z
+@strapi/logger	d2c1dde206	2026-12-07T17:39:18Z
+@strapi/typescript-utils	d2c1dde206	2026-12-07T17:40:19Z
 @streamdown/math	7b736f5fec	2026-11-27T08:52:51Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	3968c3c12e	2026-12-07T15:57:15Z
-@supabase/cli-linux-x64-musl	3968c3c12e	2026-12-07T15:58:19Z
+@supabase/cli-linux-x64	ca17e5327e	2026-12-07T18:22:36Z
+@supabase/cli-linux-x64-musl	ca17e5327e	2026-12-07T18:22:06Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
 @supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
@@ -2529,7 +2529,7 @@
 @textlint/source-code-fixer	bb340fa657	2026-11-30T02:27:42Z
 @textlint/textlint-plugin-markdown	34afd945f8	2026-11-30T02:24:57Z
 @thallesp/nestjs-better-auth	40fe69f087	2026-11-27T08:52:51Z
-@thednp/event-listener	1acd5deb30	2026-12-04T18:33:39Z
+@thednp/event-listener	2872c2eec4	2026-12-07T18:42:22Z
 @theme-ui/color-modes	5ab52af91a	2026-11-27T08:52:51Z
 @theme-ui/css	5ab52af91a	2026-11-27T08:52:51Z
 @thi.ng/arrays	5deda87256	2026-11-27T08:52:51Z
@@ -3278,7 +3278,7 @@ appium-remote-debugger	9881849a0b	2026-12-06T10:32:19Z
 appium-uiautomator2-server	5c263dc52a	2026-12-06T20:56:04Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
-apps	5ac377a244	2026-12-05T00:59:24Z
+apps	8bc8fc1e58	2026-12-07T18:43:12Z
 archiver-zip-encrypted	0ff4cd303a	2026-11-29T01:35:38Z
 archy	b642f7bd9c	2026-11-27T08:52:51Z
 arg	d1e793fb35	2026-11-29T01:35:38Z
@@ -4929,7 +4929,7 @@ karma-webpack	b8c64d92e0	2026-11-27T18:37:23Z
 katex	0bad800b11	2026-11-27T18:37:23Z
 kew	3e0ecdd3a7	2026-11-27T18:37:23Z
 keycloak-angular	ed6c9381ae	2026-11-27T18:37:23Z
-keyv	5b9e9fb0ee	2026-11-27T18:37:23Z
+keyv	ae1ed5cedf	2026-12-07T18:45:07Z
 keyv-file	0ab3d9bf65	2026-11-27T18:37:23Z
 khroma	1acd5deb30	2026-11-27T18:37:23Z
 kinesis-local	264dba5eb1	2026-11-27T18:37:23Z
@@ -5311,7 +5311,7 @@ near-api-js	5255ff778c	2026-11-28T01:43:37Z
 nearest-color	00aa63ad51	2026-11-28T01:43:37Z
 nearley	5126bd1735	2026-11-28T01:43:37Z
 needle	e5c8f2d5da	2026-11-28T01:43:37Z
-negotiator	99d7ec0072	2026-11-28T01:43:37Z
+negotiator	5e57109680	2026-12-07T18:34:24Z
 neo-async	ebbf427d1f	2026-11-28T01:43:37Z
 nestjs-pino	f53c1e624c	2026-11-28T01:43:37Z
 netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	dc28349fac	2026-12-07T16:01:55Z
+supabase	750a6ba128	2026-12-07T18:33:19Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z

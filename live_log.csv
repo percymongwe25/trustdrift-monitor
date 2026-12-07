@@ -10892,3 +10892,51 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T18:32:43Z,2026-12-07T18:04:38Z,28.1,@dynamic-labs/sdk-api-core,0.214.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
 2026-12-07T18:32:44Z,2026-12-02T12:24:59Z,7567.8,@matrix-org/matrix-sdk-crypto-wasm,19.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T18:32:44Z,2026-12-07T17:50:27Z,42.3,@matrix-org/matrix-sdk-crypto-wasm,19.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:52:58Z,2026-12-07T18:45:07Z,7.9,keyv,6.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:52:59Z,2026-12-07T18:34:24Z,18.6,negotiator,0.6.5,OK,line,0,1,maint_added,blakeembrey,False,False,30.0
+2026-12-07T18:52:59Z,2026-12-03T18:40:02Z,5772.9,@anthropic-ai/sdk,1.17.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:52:59Z,2026-12-07T18:44:52Z,8.1,@anthropic-ai/sdk,1.18.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:01Z,2026-12-07T17:24:46Z,88.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207171954-004a34b71d474e9e022f299ef521be827cc08fcf,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:01Z,2026-12-07T17:51:09Z,61.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207174601-6bfb2aaab96e1b8b584744f2b34225a89da3606e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:01Z,2026-12-07T17:57:11Z,55.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207175340-db6fc5d2b8dae179f9dc47ecb571dfed9932f2b7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:01Z,2026-12-07T17:59:28Z,53.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207175054-d94dddd4eeb9eadc7b08e83cd40d63d27b69cc3e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:01Z,2026-12-07T18:05:29Z,47.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207180012-c8ae916e6f55885a1cbd4c0e55cf749d04b82725,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:01Z,2026-12-07T18:19:38Z,33.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207181526-e53afe893d5077b55c6ecc3525832b62a674e051,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:03Z,2026-12-07T09:00:50Z,592.2,@strapi/logger,0.0.0-experimental.9354f9aa084096a48d395a75766a847cc6396fdb,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-07T18:53:03Z,2026-12-07T17:39:18Z,73.7,@strapi/logger,0.0.0-experimental.3b27e73ed583f79d8a0da858c9fdf20c933ff5dc,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-07T18:53:03Z,2026-12-07T08:59:49Z,593.2,@strapi/typescript-utils,0.0.0-experimental.9354f9aa084096a48d395a75766a847cc6396fdb,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-07T18:53:03Z,2026-12-07T17:40:19Z,72.7,@strapi/typescript-utils,0.0.0-experimental.3b27e73ed583f79d8a0da858c9fdf20c933ff5dc,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-07T18:53:04Z,2026-12-07T15:19:20Z,213.7,@clerk/react-router,3.7.18-canary.v20261207151253,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:04Z,2026-12-07T17:48:24Z,64.7,@clerk/react-router,3.7.18-canary.v20261207174332,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:04Z,2026-12-07T18:09:32Z,43.5,@clerk/react-router,3.7.18-canary.v20261207180437,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:06Z,2026-12-07T16:49:37Z,123.5,@materializeinc/sql-pretty,26.54.0-dev.0.25840,OK,line,0,0,,def-,False,False,30.0
+2026-12-07T18:53:06Z,2026-12-07T17:57:59Z,55.1,@materializeinc/sql-pretty,26.54.0-dev.0.25841,OK,line,0,0,,def-,False,False,30.0
+2026-12-07T18:53:06Z,2026-12-07T18:51:56Z,1.2,@materializeinc/sql-pretty,26.54.0-dev.0.25842,OK,line,0,0,,def-,False,False,30.0
+2026-12-07T18:53:08Z,2026-12-04T20:55:46Z,4197.4,@cloudflare/workers-types,5.20261203.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:08Z,2026-12-07T17:35:09Z,78.0,@cloudflare/workers-types,5.20261205.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:08Z,2026-12-07T16:01:55Z,171.2,supabase,4.0.0-next.99,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:08Z,2026-12-07T18:09:16Z,43.9,supabase,3.6.0-beta.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:08Z,2026-12-07T18:24:03Z,29.1,supabase,4.0.0-next.100,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:08Z,2026-12-07T18:33:19Z,19.8,supabase,3.6.0-beta.29,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:13Z,2026-12-07T15:57:15Z,176.0,@supabase/cli-linux-x64,4.0.0-next.99,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:13Z,2026-12-07T18:05:20Z,47.9,@supabase/cli-linux-x64,3.6.0-beta.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:13Z,2026-12-07T18:16:49Z,36.4,@supabase/cli-linux-x64,4.0.0-next.100,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:13Z,2026-12-07T18:22:36Z,30.6,@supabase/cli-linux-x64,3.6.0-beta.29,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:13Z,2026-12-04T19:55:37Z,4257.6,@nx/eslint-plugin,24.2.0-canary.20261204-2074541,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:13Z,2026-12-07T17:43:38Z,69.6,@nx/eslint-plugin,24.2.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:15Z,2026-12-07T17:47:56Z,65.3,@clerk/react,6.20.2-canary.v20261207174332,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:15Z,2026-12-07T18:08:59Z,44.3,@clerk/react,6.20.2-canary.v20261207180437,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:16Z,2026-12-02T15:09:54Z,7423.4,@react-native-community/cli,22.0.0-alpha.2,OK,overall,0,0,,thymikee,False,False,30.0
+2026-12-07T18:53:16Z,2026-12-07T18:03:49Z,49.4,@react-native-community/cli,21.1.2,OK,line,0,0,,thymikee,False,False,30.0
+2026-12-07T18:53:16Z,2026-12-07T18:15:42Z,37.6,@react-native-community/cli,22.0.0-alpha.3,OK,line,0,0,,thymikee,False,False,30.0
+2026-12-07T18:53:20Z,2026-12-07T16:56:47Z,116.5,@elastic/elasticsearch,9.6.0,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-07T18:53:20Z,2026-12-07T18:36:48Z,16.5,@elastic/elasticsearch,9.7.0-unstable.20261207183205,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:21Z,2026-12-07T15:58:19Z,175.0,@supabase/cli-linux-x64-musl,4.0.0-next.99,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:21Z,2026-12-07T18:04:48Z,48.5,@supabase/cli-linux-x64-musl,3.6.0-beta.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:21Z,2026-12-07T18:11:15Z,42.1,@supabase/cli-linux-x64-musl,4.0.0-next.100,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:21Z,2026-12-07T18:22:06Z,31.2,@supabase/cli-linux-x64-musl,3.6.0-beta.29,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:22Z,2026-12-07T18:51:31Z,1.8,@keyv/redis,6.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:22Z,2026-12-04T18:33:39Z,4339.7,@thednp/event-listener,2.1.0,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-07T18:53:22Z,2026-12-07T18:42:22Z,11.0,@thednp/event-listener,2.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:53:23Z,2026-12-05T00:59:24Z,3954.0,apps,0.0.1-beta.150,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-07T18:53:23Z,2026-12-07T18:43:12Z,10.2,apps,0.0.1-beta.151,OK,line,0,0,,rhyssullivan,False,False,30.0
