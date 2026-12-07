@@ -9756,3 +9756,48 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T00:32:55Z,2026-12-06T01:24:46Z,1388.2,groq,7.0.0-next-major.20261206012307,OK,line,0,0,,sanity-svc.npm,False,True,30.0
 2026-12-07T00:32:55Z,2026-12-06T23:32:42Z,60.2,groq,7.0.0-next-major.20261206232908,OK,line,0,0,,sanity-svc.npm,False,True,30.0
 2026-12-07T00:32:55Z,2026-12-06T23:57:00Z,35.9,groq,7.0.0-next-major.20261206235515,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-07T01:02:37Z,2026-12-05T03:54:38Z,2708.0,vue-component-meta,3.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:37Z,2026-12-07T00:49:20Z,13.3,vue-component-meta,3.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:38Z,2026-12-06T22:51:25Z,131.2,@sanity/runtime-cli,17.27.0-next.g2fc1f04,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-07T01:02:38Z,2026-12-07T00:52:19Z,10.3,@sanity/runtime-cli,17.27.0-next.gf39b801,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-07T01:02:42Z,2026-12-06T23:31:28Z,91.2,@analogjs/vite-plugin-angular,3.1.0-beta.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:42Z,2026-12-07T00:13:52Z,48.8,@analogjs/vite-plugin-angular,3.1.0-beta.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:42Z,2026-12-07T00:34:09Z,28.6,@analogjs/vite-plugin-angular,3.1.0-beta.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:44Z,2026-12-06T01:13:39Z,1429.1,@ckeditor/ckeditor5-image,0.0.0-nightly-20261206.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-07T01:02:44Z,2026-12-07T00:16:25Z,46.3,@ckeditor/ckeditor5-image,49.2.1-alpha.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-07T01:02:45Z,2026-12-06T01:13:07Z,1429.6,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261206.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-07T01:02:45Z,2026-12-07T00:14:28Z,48.3,@ckeditor/ckeditor5-remove-format,49.2.1-alpha.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-07T01:02:46Z,2026-12-06T01:18:57Z,1423.8,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261206.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-07T01:02:46Z,2026-12-07T00:14:21Z,48.4,@ckeditor/ckeditor5-markdown-gfm,49.2.1-alpha.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-07T01:02:48Z,2026-12-06T01:15:23Z,1427.4,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261206.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-07T01:02:48Z,2026-12-07T00:15:12Z,47.6,@ckeditor/ckeditor5-easy-image,49.2.1-alpha.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-07T01:02:49Z,2026-12-06T21:59:43Z,183.1,@openai/codex-responses-api-proxy,0.176.0-alpha.27,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:49Z,2026-12-07T00:09:50Z,53.0,@openai/codex-responses-api-proxy,0.176.0-alpha.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:50Z,2026-12-06T23:30:47Z,92.1,@analogjs/vitest-angular,3.1.0-beta.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:50Z,2026-12-07T00:16:32Z,46.3,@analogjs/vitest-angular,3.1.0-beta.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:50Z,2026-12-07T00:35:19Z,27.5,@analogjs/vitest-angular,3.1.0-beta.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:50Z,2026-12-06T23:45:20Z,77.5,@renovatebot/base-image,14.8.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:50Z,2026-12-07T00:41:05Z,21.8,@renovatebot/base-image,14.8.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-06T00:18:52Z,1484.0,react-native-audio-api,1.1.0-nightly-01e9d9b-20261206,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:19:23Z,43.5,react-native-audio-api,1.1.0-nightly-01e9d9b-20261207,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-06T23:59:52Z,63.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206235457-4f2a241ba0471ae501e2ffae098f21858300d1c9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:25:40Z,37.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207002150-1921760061d5505d5b2bec31124b0c838f6c643a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:27:02Z,35.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207002044-0d486353119b010f28aadd5fc59741f0e51a6725,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:29:45Z,33.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207002614-2bb06e3371a12bfb771bc9b71e1a1f73c349273d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:30:20Z,32.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207002606-9da5c7d65bdfcd553e3f8b0b315381fde0d166b5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:36:32Z,26.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207003201-47b8645bafa36e2394b6f6e8ce2e55eed6a622f3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:36:42Z,26.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207003314-3c0972bbbbfe5954e9d3fecd718fcb4d018f40df,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:36:54Z,26.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207003247-82ea85cd12ba7bd11e4717187f62635870907ca3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:41:26Z,21.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207003532-3aece6c110714c4439080bfc2899e2cad26bfeab,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:43:48Z,19.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207004038-2955ddacf74b0f02adad7e52da7811c79d4d4e82,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:47:44Z,15.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207004356-dbb4b6e06530bb4a7b1855d2d1918a9baf512ee0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:48:33Z,14.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207004353-63985c82664f4e7be35bf251032368292f55a29a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:49:59Z,12.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207004611-595976abc6b46f40114a6eb5d325917b2504d937,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:51:52Z,11.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207004726-cf699b1b10f13e6271dca1007d97d938f00ec3f0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:52:14Z,10.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207004630-3c0c0374b1e99d171bab29e6a4e2a5c02ee0d434,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:54:21Z,8.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207004946-f76b456ef8471e15cb628bb80024c7ce458ec7ba,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:57:29Z,5.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207005348-29d7a6cbe5dabc84371282f32e38d48f2c1a8410,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:51Z,2026-12-07T00:57:45Z,5.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207005410-fe79b8e129d44e035fdf1cef4e570d9bccb07bb4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:55Z,2026-12-06T18:59:14Z,363.7,nitro-nightly,3.0.1-20261206-185626-61d2bc12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:55Z,2026-12-07T00:29:07Z,33.8,nitro-nightly,3.0.1-20261207-002617-c65408d3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:02:55Z,2026-12-07T00:40:00Z,22.9,nitro-nightly,3.0.1-20261207-003538-200e3428,OK,line,0,0,,GitHub Actions,True,True,30.0
