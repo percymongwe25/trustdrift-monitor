@@ -908,7 +908,7 @@
 @emotion/styled	1eba4504cf	2026-11-27T05:00:24Z
 @emotion/stylis	9d612b4f2c	2026-11-29T01:35:38Z
 @endemolshinegroup/cosmiconfig-typescript-loader	d6a3a85be4	2026-11-29T01:35:38Z
-@envelop/response-cache	dafd948a99	2026-12-07T06:57:36Z
+@envelop/response-cache	f94903e9e1	2026-12-07T14:30:35Z
 @epic-web/client-hints	25639a8cb1	2026-11-27T05:00:24Z
 @eppo/node-server-sdk	dcf9cebd85	2026-11-27T05:00:24Z
 @eslint-community/eslint-plugin-eslint-comments	57ffabb6ca	2026-11-27T05:00:24Z
@@ -1339,7 +1339,7 @@
 @loki/runner	0166646916	2026-11-27T05:00:24Z
 @lottiefiles/dotlottie-vue	3f648f85f7	2026-11-27T05:00:24Z
 @lovable.dev/vite-plugin-dev-server-bridge	06d71764aa	2026-11-27T05:00:24Z
-@lovable.dev/vite-tanstack-config	6614a27d94	2026-11-27T05:00:24Z
+@lovable.dev/vite-tanstack-config	3f5d0c5eaf	2026-12-07T14:35:05Z
 @lucide/angular	5dc2bdcee0	2026-11-28T06:08:14Z
 @lucide/vue	f61f4632f3	2026-12-05T06:10:10Z
 @lukeed/uuid	8ba95b50ef	2026-11-29T01:35:38Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	2a839a702f	2026-12-07T13:44:47Z
+@materializeinc/sql-pretty	c50efbaab3	2026-12-07T14:55:55Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -2360,7 +2360,7 @@
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
 @supabase/cli-linux-x64	73c743be16	2026-12-07T11:25:09Z
-@supabase/cli-linux-x64-musl	73c743be16	2026-12-07T11:36:20Z
+@supabase/cli-linux-x64-musl	8b0c824965	2026-12-07T14:59:56Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
 @supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	96746b28b2	2026-12-03T00:55:39Z
 @vercel/cli-support	4f50112c72	2026-12-03T23:09:57Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	25924f542b	2026-12-03T23:01:48Z
+@vercel/gatsby-plugin-vercel-builder	21937594a7	2026-12-07T14:45:20Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	e7481d3284	2026-11-30T19:30:53Z
 @vercel/react-router	8bf573df28	2026-11-27T08:52:51Z
@@ -4373,7 +4373,7 @@ flat-util	f1517d24ee	2026-11-29T01:35:38Z
 flatqueue	2cf98bf3cc	2026-11-29T01:35:38Z
 flatted	8e7b3939b0	2026-12-04T19:07:31Z
 flatten-vertex-data	63498e83a9	2026-11-29T01:35:38Z
-flmngr	b0e3ca4bf8	2026-11-29T01:35:38Z
+flmngr	72ebc1d04d	2026-12-07T14:18:39Z
 floating-vue	d15d30c42d	2026-11-29T01:35:38Z
 flow-parser	bac94d069e	2026-12-04T19:39:00Z
 flru	63498e83a9	2026-11-29T01:35:38Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	9c00bc7889	2026-12-07T09:32:53Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	294175b790	2026-12-07T14:12:06Z
+groq	b4c0d4fd9f	2026-12-07T14:39:34Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -5881,7 +5881,7 @@ react-merge-refs	d6a3a85be4	2026-11-28T01:43:37Z
 react-modal-promise	63498e83a9	2026-11-28T01:43:37Z
 react-moment	9085b90c7f	2026-11-29T01:35:38Z
 react-multi-date-picker	e8213fde6d	2026-11-28T01:43:37Z
-react-native	6776515391	2026-12-07T04:39:51Z
+react-native	b538478558	2026-12-07T14:55:31Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	11421577af	2026-12-07T10:13:41Z
+viem	7b816fb021	2026-12-07T14:59:04Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -6979,7 +6979,7 @@ webpack-assets-manifest	6b223e7dcb	2026-11-28T01:43:37Z
 webpack-bugsnag-plugins	6eaa7609eb	2026-11-28T01:43:37Z
 webpack-bundle-analyzer	f64875d8a4	2026-11-28T01:43:37Z
 webpack-bundle-tracker	e7b701e2c3	2026-11-28T01:43:37Z
-webpack-cli	2d07e594c0	2026-11-28T01:43:37Z
+webpack-cli	378adf2a13	2026-12-07T14:53:56Z
 webpack-config-single-spa	280ad10fd5	2026-11-28T01:43:37Z
 webpack-config-single-spa-react	280ad10fd5	2026-11-28T01:43:37Z
 webpack-config-single-spa-ts	e3a36c98c9	2026-11-28T01:43:37Z
