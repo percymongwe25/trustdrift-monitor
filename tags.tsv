@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	84f2c758a0	2026-12-07T00:10:41Z
+@materializeinc/sql-pretty	ff55f23d58	2026-12-07T11:19:36Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -1826,7 +1826,7 @@
 @progress/kendo-draggable-common	2ef0e490ae	2026-11-27T08:52:51Z
 @progress/kendo-file-saver	7cedfc212e	2026-11-27T08:52:51Z
 @progress/kendo-intl	1650cba04d	2026-11-27T08:52:51Z
-@progress/kendo-react-dateinputs	cd2ca3c2ce	2026-12-07T08:28:57Z
+@progress/kendo-react-dateinputs	ba16d290be	2026-12-07T11:12:42Z
 @progress/kendo-theme-default	e68e7b7932	2026-12-04T14:10:04Z
 @progress/kendo-vue-common	172aa702be	2026-11-27T15:10:27Z
 @prometheus-io/client	441394ff20	2026-11-27T08:52:51Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	c560d53e03	2026-12-07T10:27:57Z
+supabase	b793e89132	2026-12-07T11:38:06Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
