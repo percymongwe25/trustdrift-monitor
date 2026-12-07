@@ -9820,3 +9820,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T01:33:02Z,2026-12-07T01:24:31Z,8.5,viem,0.0.0-pr-5748-f8a9330,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-07T01:33:04Z,2026-12-05T03:54:46Z,2738.3,vue-tsc,3.4.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-07T01:33:04Z,2026-12-07T00:49:08Z,43.9,vue-tsc,3.4.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T02:02:38Z,2026-12-06T00:29:54Z,1532.7,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261206002755,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T02:02:38Z,2026-12-07T00:34:09Z,88.5,@upstash/redis,0.0.0-ci.791f2a14884a31dc00dfecb136bf7ec51545baf6-20261207002840,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T02:02:39Z,2026-12-07T00:16:25Z,106.2,@ckeditor/ckeditor5-image,49.2.1-alpha.2,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-07T02:02:39Z,2026-12-07T01:13:07Z,49.5,@ckeditor/ckeditor5-image,0.0.0-nightly-20261207.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-07T02:02:41Z,2026-12-07T00:14:28Z,108.2,@ckeditor/ckeditor5-remove-format,49.2.1-alpha.2,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-07T02:02:41Z,2026-12-07T01:12:40Z,50.0,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261207.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-07T02:02:42Z,2026-12-07T00:14:21Z,108.4,@ckeditor/ckeditor5-markdown-gfm,49.2.1-alpha.2,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-07T02:02:42Z,2026-12-07T01:12:55Z,49.8,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261207.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-07T02:02:45Z,2026-12-07T00:15:12Z,107.6,@ckeditor/ckeditor5-easy-image,49.2.1-alpha.2,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-07T02:02:45Z,2026-12-07T01:13:45Z,49.0,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261207.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-07T02:02:46Z,2026-12-06T01:23:22Z,1479.4,@google/gemini-cli,0.73.0-nightly.20261206.g8ba1fdb29,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-07T02:02:46Z,2026-12-07T01:23:32Z,39.2,@google/gemini-cli,0.73.0-nightly.20261207.g8ba1fdb29,OK,line,0,0,,google-wombot,False,False,29.9

@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	61e736197e	2026-12-07T00:15:12Z
+@ckeditor/ckeditor5-easy-image	0956292109	2026-12-07T01:13:45Z
 @ckeditor/ckeditor5-format-painter	0956292109	2026-12-07T01:15:40Z
-@ckeditor/ckeditor5-image	61e736197e	2026-12-07T00:16:25Z
-@ckeditor/ckeditor5-markdown-gfm	61e736197e	2026-12-07T00:14:21Z
-@ckeditor/ckeditor5-remove-format	61e736197e	2026-12-07T00:14:28Z
+@ckeditor/ckeditor5-image	0956292109	2026-12-07T01:13:07Z
+@ckeditor/ckeditor5-markdown-gfm	0956292109	2026-12-07T01:12:55Z
+@ckeditor/ckeditor5-remove-format	0956292109	2026-12-07T01:12:40Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -1071,7 +1071,7 @@
 @google-cloud/sql	b5499096af	2026-12-03T18:31:49Z
 @google-cloud/storage	073714c559	2026-11-29T01:35:38Z
 @google-cloud/tasks	23d78ae339	2026-11-29T01:35:38Z
-@google/gemini-cli	2877350ca8	2026-12-06T01:23:22Z
+@google/gemini-cli	1949c53de4	2026-12-07T01:23:32Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
 @grafana/e2e-selectors	eeda13a6b2	2026-12-04T02:23:07Z
@@ -2957,7 +2957,7 @@
 @uppy/image-editor	6fce56b358	2026-11-27T08:52:51Z
 @upstash/core-analytics	20d422dda4	2026-11-27T08:52:51Z
 @upstash/realtime	02c7e7c019	2026-11-27T08:52:51Z
-@upstash/redis	20960028f6	2026-12-06T00:29:54Z
+@upstash/redis	d956c81153	2026-12-07T00:34:09Z
 @upstash/vector	3ab3750600	2026-11-27T08:52:51Z
 @urql/exchange-auth	7ac2d25a2d	2026-11-27T08:52:51Z
 @urql/exchange-graphcache	898614463c	2026-12-05T04:49:00Z
