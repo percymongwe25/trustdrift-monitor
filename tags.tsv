@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	6bf8e0b1d5	2026-12-02T10:34:35Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	b37ea587c9	2026-12-05T23:42:28Z
+@next/bundle-analyzer	2579fdf77f	2026-12-06T23:43:59Z
 @next/env	2579fdf77f	2026-12-06T23:43:17Z
 @next/eslint-plugin-next	2579fdf77f	2026-12-06T23:43:55Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	6e9f9d5689	2026-11-27T18:37:23Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	836107a187	2026-12-06T01:24:46Z
+groq	fbe726ecbb	2026-12-06T23:57:00Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	b37ea587c9	2026-12-05T23:54:31Z
+next	2579fdf77f	2026-12-06T23:58:11Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	17b998ab03	2026-12-06T23:10:37Z
+viem	529b1f414e	2026-12-07T00:29:17Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

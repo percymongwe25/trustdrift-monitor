@@ -9745,3 +9745,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T00:03:02Z,2026-12-06T23:52:34Z,10.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206234808-f25e02dfbd1f529230fd8fdae43ab084398e8cf0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T00:03:02Z,2026-12-06T23:57:06Z,5.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206235324-67765e66cb990a2fb51fba7fe9e00014685bee9d,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T00:03:02Z,2026-12-06T23:59:52Z,3.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261206235457-4f2a241ba0471ae501e2ffae098f21858300d1c9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T00:32:38Z,2026-12-05T23:54:31Z,1478.1,next,16.6.0-canary.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T00:32:38Z,2026-12-06T23:58:11Z,34.4,next,16.6.0-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T00:32:53Z,2026-12-06T23:10:37Z,82.3,viem,0.0.0-pr-5746-f23167a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T00:32:53Z,2026-12-07T00:19:58Z,12.9,viem,0.0.0-e38c397ea2b90a9adced27b6aa42444abcd24833,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T00:32:53Z,2026-12-07T00:24:08Z,8.7,viem,0.0.0-pr-5742-53dc008,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T00:32:53Z,2026-12-07T00:29:17Z,3.6,viem,0.0.0-pr-5747-1750337,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T00:32:55Z,2026-12-05T23:42:28Z,1490.5,@next/bundle-analyzer,16.6.0-canary.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T00:32:55Z,2026-12-06T23:43:59Z,48.9,@next/bundle-analyzer,16.6.0-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T00:32:55Z,2026-12-06T01:24:46Z,1388.2,groq,7.0.0-next-major.20261206012307,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-07T00:32:55Z,2026-12-06T23:32:42Z,60.2,groq,7.0.0-next-major.20261206232908,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-07T00:32:55Z,2026-12-06T23:57:00Z,35.9,groq,7.0.0-next-major.20261206235515,OK,line,0,0,,sanity-svc.npm,False,True,30.0
