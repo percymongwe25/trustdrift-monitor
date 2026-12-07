@@ -9922,3 +9922,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T04:32:44Z,2026-12-07T04:01:30Z,31.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207035737-8939fc9eb8a17c69195fb1b9b6653215b2b5ff09,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T04:32:44Z,2026-12-07T04:17:02Z,15.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207041217-74fc23e72893099ec864b300accec57916e1f90b,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T04:32:44Z,2026-12-07T04:19:41Z,13.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207041619-aa995d12a21fce8df952413307d2b4d85a777b81,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T05:02:37Z,2026-12-07T04:34:52Z,27.7,@agora-js/report,4.24.10-100,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
+2026-12-07T05:02:37Z,2026-12-04T19:01:56Z,3480.7,circuit-json,0.0.566,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T05:02:37Z,2026-12-07T04:21:44Z,40.9,circuit-json,0.0.567,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T05:02:37Z,2026-12-07T04:32:34Z,30.1,@accio-ai/cli,0.1.69,OK,line,0,0,,dilei.lsy,False,False,30.0

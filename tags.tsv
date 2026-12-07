@@ -7,7 +7,7 @@
 @11ty/gray-matter	ada7a57f4e	2026-11-27T05:00:24Z
 @a2a-js/sdk	310b662883	2026-11-29T01:35:38Z
 @a2ui/markdown-it	9ffbc82a6d	2026-12-01T22:19:22Z
-@accio-ai/cli	83d2c17981	2026-11-27T05:00:24Z
+@accio-ai/cli	1c12d689fd	2026-12-07T04:32:34Z
 @accounter/server	45c708bfcc	2026-11-28T07:07:57Z
 @acemir/cssom	d2d5f293eb	2026-11-27T05:00:24Z
 @action-validator/cli	cca4616641	2026-11-27T05:00:24Z
@@ -30,7 +30,7 @@
 @ag-ui/client	a3498bf4b9	2026-11-29T01:35:38Z
 @ag-ui/encoder	a3498bf4b9	2026-11-27T05:00:24Z
 @agent-browser-io/browser	b3a51962bf	2026-11-27T05:00:24Z
-@agora-js/report	398eb8a85a	2026-11-27T05:00:24Z
+@agora-js/report	499a2bfe07	2026-12-07T04:34:52Z
 @ai-zen/node-fetch-event-source	481a7c5369	2026-11-27T05:00:24Z
 @aikidosec/mcp	be2d0e558f	2026-11-27T15:11:46Z
 @aklinker1/rollup-plugin-visualizer	320dd57238	2026-11-27T05:00:24Z
@@ -3661,7 +3661,7 @@ chrome-trace-event	7b736f5fec	2026-11-27T18:37:23Z
 chrono-node	4d779ab8d6	2026-11-27T18:37:23Z
 cipher-base	3fc7e1f357	2026-11-27T18:37:23Z
 circ-json	7b736f5fec	2026-11-27T18:37:23Z
-circuit-json	1e2b9222b6	2026-12-04T19:01:56Z
+circuit-json	cfecb3c628	2026-12-07T04:21:44Z
 citty	7752b9f2a2	2026-11-29T01:35:38Z
 clang-format	b9b0a8a169	2026-11-27T18:37:23Z
 classcat	dfefe9e1db	2026-11-27T18:37:23Z
