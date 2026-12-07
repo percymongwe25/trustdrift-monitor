@@ -11267,3 +11267,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T23:02:54Z,2026-12-07T21:39:57Z,82.9,@better-auth/api-key,1.8.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-07T23:02:54Z,2026-12-07T09:43:48Z,799.1,@better-auth/sso,1.7.30,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-07T23:02:54Z,2026-12-07T21:37:29Z,85.4,@better-auth/sso,1.8.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T23:32:38Z,2026-12-07T09:46:14Z,826.4,@better-auth/expo,1.7.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T23:32:38Z,2026-12-07T21:37:55Z,114.7,@better-auth/expo,1.8.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T23:32:39Z,2026-12-05T07:27:05Z,3845.6,@sentry/cli-win32-x64,3.8.3,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T23:32:39Z,2026-12-07T21:56:26Z,96.2,@sentry/cli-win32-x64,3.8.4,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T23:32:39Z,2026-12-07T09:43:21Z,829.3,@better-auth/cimd,1.7.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T23:32:39Z,2026-12-07T21:40:57Z,111.7,@better-auth/cimd,1.8.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T23:32:39Z,2026-12-07T16:46:28Z,406.2,@sanity/runtime-cli,17.28.1-next.g42d7618,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-07T23:32:39Z,2026-12-07T23:00:38Z,32.0,@sanity/runtime-cli,17.28.1-next.g263fb04,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-07T23:32:43Z,2026-12-07T20:15:40Z,197.1,mastra,0.0.0-native-evented-beta-20261207200306,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T23:32:43Z,2026-12-07T22:11:06Z,81.6,mastra,1.42.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T23:32:54Z,2026-12-07T15:39:57Z,472.9,@analogjs/vite-plugin-angular,3.1.0-beta.27,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T23:32:54Z,2026-12-07T22:08:44Z,84.2,@analogjs/vite-plugin-angular,3.1.0-beta.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T23:32:56Z,2026-12-07T20:52:33Z,160.4,cmake-js,8.0.1,OK,overall,0,0,,julusian,False,False,30.0
+2026-12-07T23:32:56Z,2026-12-07T22:58:58Z,34.0,cmake-js,9.0.0,OK,overall,0,0,,julusian,False,False,30.0
+2026-12-07T23:32:57Z,2026-12-07T20:36:32Z,176.4,@openai/codex-responses-api-proxy,0.176.0-alpha.36,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T23:32:57Z,2026-12-07T22:46:54Z,46.0,@openai/codex-responses-api-proxy,0.176.0-alpha.37,OK,line,0,0,,GitHub Actions,True,True,30.0
