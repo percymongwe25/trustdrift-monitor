@@ -531,7 +531,7 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	26383278e3	2026-12-07T18:08:59Z
+@clerk/react	23c16ec62d	2026-12-07T21:21:02Z
 @clerk/react-router	bc565de42c	2026-12-07T20:15:41Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -2371,7 +2371,7 @@
 @svar-ui/lib-state	3708ae22d3	2026-11-27T08:52:51Z
 @sveltejs/acorn-typescript	02554255f3	2026-11-27T08:52:51Z
 @sveltejs/adapter-server	86216e164a	2026-11-29T01:35:38Z
-@sveltejs/kit	a5c41506fb	2026-12-04T13:10:05Z
+@sveltejs/kit	f3eb4a55df	2026-12-07T20:41:24Z
 @sveltejs/load-config	195efb7492	2026-11-27T08:52:51Z
 @sveltejs/package	f251069073	2026-11-29T01:35:38Z
 @sveltejs/vite-plugin-svelte	c26bdee5f8	2026-12-03T08:24:46Z

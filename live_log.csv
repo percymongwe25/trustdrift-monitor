@@ -11125,3 +11125,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T20:33:01Z,2026-12-07T20:15:41Z,17.3,@clerk/react-router,3.7.18-canary.v20261207201143,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T20:33:02Z,2026-12-07T18:55:48Z,97.2,@materializeinc/sql-pretty,26.54.0-dev.0.25843,OK,line,0,0,,def-,False,False,30.0
 2026-12-07T20:33:02Z,2026-12-07T20:14:08Z,18.9,@materializeinc/sql-pretty,26.54.0-dev.0.25844,OK,line,0,0,,def-,False,False,30.0
+2026-12-07T21:32:39Z,2026-12-07T18:08:59Z,203.7,@clerk/react,6.20.2-canary.v20261207180437,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T21:32:39Z,2026-12-07T20:16:32Z,76.1,@clerk/react,6.20.2-canary.v20261207201143,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T21:32:39Z,2026-12-07T21:21:02Z,11.6,@clerk/react,6.20.2-canary.v20261207211550,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T21:32:40Z,2026-12-04T13:10:05Z,4822.6,@sveltejs/kit,3.5.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T21:32:40Z,2026-12-07T20:41:24Z,51.3,@sveltejs/kit,3.5.1,OK,line,0,0,,GitHub Actions,True,True,30.0
