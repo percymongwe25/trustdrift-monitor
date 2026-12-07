@@ -531,7 +531,7 @@
 @clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	cae4bd4c95	2026-12-07T15:20:47Z
+@clerk/react	0370a45fbd	2026-12-07T17:47:56Z
 @clerk/react-router	34f71c8876	2026-12-07T15:19:20Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -809,7 +809,7 @@
 @deepseek-ai/libreoffice-kit	ac617cb6c6	2026-12-01T08:33:15Z
 @definitelytyped/typescript-versions	849e4d1b40	2026-11-27T05:00:24Z
 @depay/web3-mock-evm	9a0062167a	2026-11-27T05:00:24Z
-@depot/cli	2ee7fab017	2026-12-03T17:56:07Z
+@depot/cli	8076f03448	2026-12-07T17:12:37Z
 @derekstride/tree-sitter-sql	0ea0821aac	2026-11-27T05:00:24Z
 @descope/escape-markdown	1ed38b6308	2026-12-07T14:30:41Z
 @devcontainers/cli	47f4902fc9	2026-12-04T14:49:38Z
@@ -862,7 +862,7 @@
 @effect/sql-drizzle	24ee9cb6f5	2026-11-28T09:41:03Z
 @effect/sql-mssql	f38ecc34d8	2026-11-28T09:41:03Z
 @elastic/ecs-pino-format	bdb8d6c656	2026-11-28T09:41:03Z
-@elastic/elasticsearch	cf92afb0f7	2026-11-28T09:41:03Z
+@elastic/elasticsearch	bef8db5382	2026-12-07T16:56:47Z
 @elastic/elasticsearch-mock	1acd5deb30	2026-11-28T09:41:03Z
 @elastic/esql-parser	0959ef68a8	2026-11-28T09:41:03Z
 @elastic/eui-test-helpers	ad3601a266	2026-11-28T09:41:03Z
@@ -880,8 +880,8 @@
 @electron/fuses	6c6df34b69	2026-11-28T09:41:03Z
 @electron/node-gyp	f75a9d1a65	2026-11-27T05:00:24Z
 @element-plus/icons-vue	722536920d	2026-11-27T05:00:24Z
-@elevenlabs/client	468fe406e4	2026-12-04T15:12:03Z
-@elevenlabs/react	65a2658ccb	2026-12-04T15:12:31Z
+@elevenlabs/client	aec692e4f7	2026-12-07T17:18:05Z
+@elevenlabs/react	235a4b5aac	2026-12-07T17:16:13Z
 @eloqnt/format-json	c944e07909	2026-12-03T10:34:33Z
 @elysiajs/bearer	cb90e7b245	2026-11-27T05:00:24Z
 @elysiajs/cookie	6b68fb7261	2026-11-27T05:00:24Z
@@ -1548,7 +1548,7 @@
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	d958fdb817	2026-12-07T17:27:05Z
-@next/env	e0681ec50a	2026-12-07T16:03:53Z
+@next/env	d958fdb817	2026-12-07T17:25:42Z
 @next/eslint-plugin-next	e0681ec50a	2026-12-07T16:04:02Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
@@ -1601,9 +1601,9 @@
 @nuxt/vite-server	82a54d155f	2026-11-30T16:09:04Z
 @nuxtjs/eslint-config	aa2e535413	2026-11-29T01:35:38Z
 @nuxtjs/eslint-module	f97c2cc858	2026-11-27T05:00:24Z
-@nx/angular	7a9f3565d7	2026-12-04T19:55:08Z
+@nx/angular	766a2f899c	2026-12-07T17:45:29Z
 @nx/eslint-plugin	7a9f3565d7	2026-12-04T19:55:37Z
-@nx/webpack	7a9f3565d7	2026-12-04T19:55:37Z
+@nx/webpack	766a2f899c	2026-12-07T17:45:00Z
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
@@ -2051,7 +2051,7 @@
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
 @sanity/color-input	83234243ca	2026-12-03T03:21:22Z
 @sanity/image-url	5cb3711759	2026-11-27T08:52:51Z
-@sanity/runtime-cli	22a2a9edf2	2026-12-07T15:17:09Z
+@sanity/runtime-cli	dea0a85da7	2026-12-07T16:46:28Z
 @sanity/template-validator	f80ef0ae9b	2026-11-27T08:52:51Z
 @sanity/uuid	d8c756f1c7	2026-11-27T08:52:51Z
 @sap-cloud-sdk/http-client	3258419944	2026-12-05T01:16:16Z
@@ -2425,10 +2425,10 @@
 @szmarczak/http-timer	9a34bce565	2026-11-27T08:52:51Z
 @tableau/embedding-api	7ffa872fcb	2026-11-27T08:52:51Z
 @tailwindcss/language-server	29c6778280	2026-11-27T08:52:51Z
-@tailwindcss/node	a642b5161e	2026-12-07T16:39:54Z
-@tailwindcss/postcss	c7ee277afe	2026-12-07T16:40:03Z
-@tailwindcss/vite	c7ee277afe	2026-12-07T16:42:09Z
-@tailwindcss/webpack	c6ec5aeb5c	2026-12-07T16:43:14Z
+@tailwindcss/node	2ec5272934	2026-12-07T17:33:22Z
+@tailwindcss/postcss	a2bd3c9067	2026-12-07T17:32:39Z
+@tailwindcss/vite	a2bd3c9067	2026-12-07T17:33:41Z
+@tailwindcss/webpack	fa5d4c6b06	2026-12-07T17:32:54Z
 @takumi-rs/core	6ad2fdc0d4	2026-11-27T08:52:51Z
 @takumi-rs/wasm	6ad2fdc0d4	2026-11-27T08:52:51Z
 @tamagui/build	2ea5666c82	2026-11-27T08:52:51Z
@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	88c5d3d5a4	2026-12-07T17:16:07Z
 @typescript-eslint/project-service	0512d77437	2026-12-07T17:12:45Z
-@typescript-eslint/rule-tester	340c664efb	2026-12-07T09:18:04Z
+@typescript-eslint/rule-tester	d472028631	2026-12-07T17:12:43Z
 @typescript-eslint/scope-manager	271bd63f84	2026-12-07T17:12:59Z
 @typescript-eslint/type-utils	0431899dd0	2026-12-07T17:13:13Z
 @typescript-eslint/types	271bd63f84	2026-12-07T17:11:45Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	9c00bc7889	2026-12-07T09:32:53Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	b4c0d4fd9f	2026-12-07T14:39:34Z
+groq	507ee62039	2026-12-07T16:58:38Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	e0681ec50a	2026-12-07T16:15:48Z
+next	d958fdb817	2026-12-07T17:36:14Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -6393,7 +6393,7 @@ stream	5bab216e70	2026-11-28T01:43:37Z
 stream-array	0fff78a841	2026-11-28T01:43:37Z
 stream-browserify	ada7a57f4e	2026-11-28T01:43:37Z
 stream-cache	5c98550de0	2026-11-28T01:43:37Z
-stream-chat	635a60786b	2026-12-02T10:05:37Z
+stream-chat	cf54a4d96d	2026-12-07T17:02:22Z
 stream-chat-expo	8420939f87	2026-11-28T01:43:37Z
 stream-chopper	246b46aea8	2026-11-28T01:43:37Z
 stream-collector	05a4b223f2	2026-11-28T01:43:37Z
@@ -6532,7 +6532,7 @@ tagged-comment-parser	25639a8cb1	2026-11-29T01:35:38Z
 tailwind-api-utils	8a9376301d	2026-11-28T01:43:37Z
 tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
-tailwindcss	c0864363a7	2026-12-07T16:40:07Z
+tailwindcss	2983f80bbb	2026-12-07T17:33:15Z
 takumi-js	6ad2fdc0d4	2026-11-28T01:43:37Z
 takumi-pdf	45a50a8c12	2026-11-28T01:43:37Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
