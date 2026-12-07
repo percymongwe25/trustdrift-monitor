@@ -9801,3 +9801,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T01:02:55Z,2026-12-06T18:59:14Z,363.7,nitro-nightly,3.0.1-20261206-185626-61d2bc12,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T01:02:55Z,2026-12-07T00:29:07Z,33.8,nitro-nightly,3.0.1-20261207-002617-c65408d3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T01:02:55Z,2026-12-07T00:40:00Z,22.9,nitro-nightly,3.0.1-20261207-003538-200e3428,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T01:32:59Z,2026-12-06T01:15:41Z,1457.3,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261206.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-07T01:32:59Z,2026-12-07T00:17:03Z,75.9,@ckeditor/ckeditor5-format-painter,49.2.1-alpha.2,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-07T01:32:59Z,2026-12-07T01:15:40Z,17.3,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261207.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-07T01:33:00Z,2026-12-06T21:17:45Z,255.3,@materializeinc/sql-pretty,26.54.0-dev.0.25828,OK,line,0,0,,def-,False,False,30.1
+2026-12-07T01:33:00Z,2026-12-07T00:05:53Z,87.1,@materializeinc/sql-pretty,26.54.0-dev.0.25829,OK,line,0,0,,def-,False,False,30.1
+2026-12-07T01:33:00Z,2026-12-07T00:10:41Z,82.3,@materializeinc/sql-pretty,26.54.0-dev.0.25830,OK,line,0,0,,def-,False,False,30.1
+2026-12-07T01:33:01Z,2026-12-05T03:57:29Z,2735.5,@vue/language-core,3.4.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:01Z,2026-12-07T00:49:47Z,43.2,@vue/language-core,3.4.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:01Z,2026-12-05T03:55:22Z,2737.6,vue-component-type-helpers,3.4.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:01Z,2026-12-07T00:48:51Z,44.2,vue-component-type-helpers,3.4.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:02Z,2026-12-07T00:29:17Z,63.7,viem,0.0.0-pr-5747-1750337,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:02Z,2026-12-07T00:38:40Z,54.4,viem,0.0.0-pr-5733-2a728ff,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:02Z,2026-12-07T00:39:31Z,53.5,viem,0.0.0-pr-5745-2bedab9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:02Z,2026-12-07T00:41:16Z,51.8,viem,0.0.0-5c7f4ab633217f57dceda0b9e18503fc521d88b9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:02Z,2026-12-07T00:48:34Z,44.5,viem,0.0.0-pr-5746-3dea222,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:02Z,2026-12-07T01:00:28Z,32.6,viem,0.0.0-c5c3d0735399c3fdbb874517d0f06ad5cede5059,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:02Z,2026-12-07T01:24:31Z,8.5,viem,0.0.0-pr-5748-f8a9330,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:04Z,2026-12-05T03:54:46Z,2738.3,vue-tsc,3.4.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T01:33:04Z,2026-12-07T00:49:08Z,43.9,vue-tsc,3.4.1,OK,line,0,0,,GitHub Actions,True,True,30.1

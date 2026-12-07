@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	61e736197e	2026-12-07T00:15:12Z
-@ckeditor/ckeditor5-format-painter	abcde3ba3c	2026-12-06T01:15:41Z
+@ckeditor/ckeditor5-format-painter	0956292109	2026-12-07T01:15:40Z
 @ckeditor/ckeditor5-image	61e736197e	2026-12-07T00:16:25Z
 @ckeditor/ckeditor5-markdown-gfm	61e736197e	2026-12-07T00:14:21Z
 @ckeditor/ckeditor5-remove-format	61e736197e	2026-12-07T00:14:28Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	dfce039410	2026-12-06T21:17:45Z
+@materializeinc/sql-pretty	84f2c758a0	2026-12-07T00:10:41Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
@@ -3061,7 +3061,7 @@
 @vue/eslint-config-prettier	821130f151	2026-11-27T08:52:51Z
 @vue/eslint-config-standard	da83a36e96	2026-11-27T08:52:51Z
 @vue/eslint-config-typescript	18c81e3533	2026-11-29T01:35:38Z
-@vue/language-core	5512672466	2026-12-05T03:57:29Z
+@vue/language-core	c358992cd8	2026-12-07T00:49:47Z
 @vue/preload-webpack-plugin	0ff4cd303a	2026-11-29T01:35:38Z
 @vue/reactivity	10acbfdd81	2026-12-04T07:56:34Z
 @vue/reactivity-transform	470047c5b4	2026-11-27T08:52:51Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	529b1f414e	2026-12-07T00:29:17Z
+viem	ae63c49f3b	2026-12-07T01:24:31Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -6904,7 +6904,7 @@ vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	41307ae76a	2026-11-29T01:35:38Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	4b117273af	2026-12-07T00:49:20Z
-vue-component-type-helpers	9dfaed6585	2026-12-05T03:55:22Z
+vue-component-type-helpers	4b117273af	2026-12-07T00:48:51Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z
@@ -6951,7 +6951,7 @@ vue-template-es2015-compiler	8d6dbc581c	2026-11-28T01:43:37Z
 vue-tippy	2a4f0cd11c	2026-11-28T01:43:37Z
 vue-toastification	a712d5e78d	2026-11-28T01:43:37Z
 vue-ts-types	845be22990	2026-11-28T01:43:37Z
-vue-tsc	c8783ca021	2026-12-05T03:54:46Z
+vue-tsc	d13367b3ce	2026-12-07T00:49:08Z
 vue-types	3a095fff7a	2026-11-28T01:43:37Z
 vuedraggable	7de0c9c8d0	2026-11-29T01:35:38Z
 vueuc	17183d9742	2026-11-28T01:43:37Z
