@@ -9991,3 +9991,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T06:02:45Z,2026-12-07T04:47:24Z,75.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207044355-822a98c37eebdda6985d6d5b2dde2719de6dfd50,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T06:33:02Z,2026-12-07T00:48:51Z,344.2,vue-component-type-helpers,3.4.1,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-07T06:33:02Z,2026-12-07T05:32:38Z,60.4,vue-component-type-helpers,4.0.0-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T07:02:39Z,2026-12-07T05:29:29Z,93.2,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.26,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:39Z,2026-12-07T06:33:17Z,29.4,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.27,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:39Z,2026-12-07T05:30:08Z,92.5,@angular-eslint/eslint-plugin,22.8.1-alpha.26,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:39Z,2026-12-07T06:31:32Z,31.1,@angular-eslint/eslint-plugin,22.8.1-alpha.27,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:40Z,2026-12-07T05:30:09Z,92.5,@angular-eslint/eslint-plugin-template,22.8.1-alpha.26,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:40Z,2026-12-07T06:31:31Z,31.1,@angular-eslint/eslint-plugin-template,22.8.1-alpha.27,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:40Z,2026-12-07T05:29:36Z,93.1,@angular-eslint/utils,22.8.1-alpha.26,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:40Z,2026-12-07T06:31:21Z,31.3,@angular-eslint/utils,22.8.1-alpha.27,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:41Z,2026-12-07T05:30:01Z,92.7,@angular-eslint/template-parser,22.8.1-alpha.26,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:41Z,2026-12-07T06:31:21Z,31.3,@angular-eslint/template-parser,22.8.1-alpha.27,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:41Z,2026-12-07T05:29:30Z,93.2,@angular-eslint/builder,22.8.1-alpha.26,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:41Z,2026-12-07T06:30:15Z,32.4,@angular-eslint/builder,22.8.1-alpha.27,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:42Z,2026-12-07T05:29:53Z,92.8,@angular-eslint/schematics,22.8.1-alpha.26,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:42Z,2026-12-07T06:29:36Z,33.1,@angular-eslint/schematics,22.8.1-alpha.27,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:43Z,2026-12-07T05:30:20Z,92.4,angular-eslint,22.8.1-alpha.26,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:43Z,2026-12-07T06:30:41Z,32.0,angular-eslint,22.8.1-alpha.27,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:43Z,2026-12-07T00:49:20Z,373.4,vue-component-meta,3.4.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:43Z,2026-12-07T05:32:54Z,89.8,vue-component-meta,4.0.0-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:44Z,2026-12-04T06:27:59Z,4354.7,@iconify-json/lucide,1.2.164,OK,line,0,0,,cyberalien,False,False,29.9
+2026-12-07T07:02:44Z,2026-12-07T06:55:05Z,7.6,@iconify-json/lucide,1.2.165,OK,line,0,0,,cyberalien,False,False,29.9
+2026-12-07T07:02:44Z,2026-12-06T22:54:24Z,488.3,hyperframes,0.10.17,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:44Z,2026-12-07T06:04:45Z,58.0,hyperframes,0.10.18,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:46Z,2026-12-07T06:42:33Z,20.2,eslint-plugin-antfu,3.3.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:46Z,2026-12-03T16:48:29Z,5174.3,@graphql-yoga/plugin-defer-stream,4.1.2-rc-20261203164151-3c130b4bc78658c0316fc5d1124330602ec99e4f,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:02:46Z,2026-12-07T06:58:33Z,4.2,@graphql-yoga/plugin-defer-stream,4.1.2-alpha-20261207065520-b1f63c729ef3d118b1d618fe3c2fcbfc7c092748,OK,line,0,0,,GitHub Actions,True,True,29.9
