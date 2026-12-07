@@ -9889,3 +9889,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T03:32:55Z,2026-12-07T02:49:36Z,43.3,@salesforce/plugin-data,5.1.36,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-07T03:32:57Z,2026-12-06T05:51:03Z,1301.9,@salesforce/plugin-api,2.0.36,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-07T03:32:57Z,2026-12-07T02:50:26Z,42.5,@salesforce/plugin-api,2.0.37,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T03:45:10Z,2026-12-04T09:35:18Z,3969.9,@unocss/eslint-plugin,66.13.1,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-07T03:45:10Z,2026-12-07T03:08:20Z,36.8,@unocss/eslint-plugin,66.14.0,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-07T03:45:11Z,2026-12-04T09:31:58Z,3973.2,@unocss/webpack,66.13.1,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-07T03:45:11Z,2026-12-07T03:06:57Z,38.2,@unocss/webpack,66.14.0,OK,line,0,0,,GitHub Actions,True,True,12.6
