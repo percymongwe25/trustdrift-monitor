@@ -10529,3 +10529,62 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T14:02:57Z,2026-12-07T12:56:28Z,66.5,@upstash/redis,0.0.0-ci.10c739acf3e5de27489f5e0b4523179cc80b229b-20261207125052,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T14:02:57Z,2026-12-07T12:59:30Z,63.4,@upstash/redis,0.0.0-ci.1ab0bb678cfc91608bbc288df857792d2466ad3b-20261207125659,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T14:02:57Z,2026-12-07T13:02:41Z,60.3,@upstash/redis,0.0.0-ci.960e3cb54d71605087d93a9b5e2f1c76a00efc79-20261207130007,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T14:16:06Z,2026-11-30T13:29:44Z,10126.4,@oxc-parser/binding-linux-arm64-musl,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:06Z,2026-12-07T13:05:52Z,70.2,@oxc-parser/binding-linux-arm64-musl,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:06Z,2026-12-06T23:43:59Z,872.1,@next/bundle-analyzer,16.6.0-canary.6,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:06Z,2026-12-07T12:52:27Z,83.7,@next/bundle-analyzer,16.5.1,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:07Z,2026-12-07T04:31:34Z,584.6,@react-native/jest-preset,0.90.0-nightly-20261207-a04d9cc4c,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:07Z,2026-12-07T12:51:02Z,85.1,@react-native/jest-preset,0.88.2,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:07Z,2026-11-30T13:29:23Z,10126.7,@oxc-parser/binding-darwin-arm64,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:07Z,2026-12-07T13:05:53Z,70.2,@oxc-parser/binding-darwin-arm64,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:08Z,2026-11-30T13:30:43Z,10125.4,@oxc-parser/binding-darwin-x64,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:08Z,2026-12-07T13:09:44Z,66.4,@oxc-parser/binding-darwin-x64,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:08Z,2026-11-30T13:32:06Z,10124.0,@oxc-parser/binding-win32-x64-msvc,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:08Z,2026-12-07T13:08:19Z,67.8,@oxc-parser/binding-win32-x64-msvc,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:09Z,2026-11-30T13:30:35Z,10125.6,@oxc-parser/binding-wasm32-wasi,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:09Z,2026-12-07T13:07:38Z,68.5,@oxc-parser/binding-wasm32-wasi,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:09Z,2026-12-07T12:43:22Z,92.8,@reown/appkit,2.0.1-fd627db99d0e050f34a96f73edbfce848ec0f330.0,OK,line,0,0,,reown-npm-org,False,True,21.4
+2026-12-07T14:16:11Z,2026-12-07T11:54:39Z,141.5,groq,6.28.0-next.95,OK,line,0,0,,sanity-svc.npm,False,True,21.4
+2026-12-07T14:16:11Z,2026-12-07T14:12:06Z,4.1,groq,6.28.0-next.99,OK,line,0,0,,sanity-svc.npm,False,True,21.4
+2026-12-07T14:16:11Z,2026-12-07T12:42:59Z,93.2,@reown/appkit-scaffold-ui,2.0.1-fd627db99d0e050f34a96f73edbfce848ec0f330.0,OK,line,0,0,,reown-npm-org,False,True,21.4
+2026-12-07T14:16:12Z,2026-12-07T12:43:28Z,92.7,@reown/appkit-polyfills,2.0.1-fd627db99d0e050f34a96f73edbfce848ec0f330.0,OK,line,0,0,,reown-npm-org,False,True,21.4
+2026-12-07T14:16:12Z,2026-11-30T13:29:53Z,10126.3,@oxc-parser/binding-win32-arm64-msvc,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:12Z,2026-12-07T13:06:04Z,70.1,@oxc-parser/binding-win32-arm64-msvc,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:12Z,2026-12-07T12:42:20Z,93.9,@reown/appkit-utils,2.0.1-fd627db99d0e050f34a96f73edbfce848ec0f330.0,OK,line,0,0,,reown-npm-org,False,True,21.4
+2026-12-07T14:16:13Z,2026-12-07T12:42:04Z,94.2,@reown/appkit-ui,2.0.1-fd627db99d0e050f34a96f73edbfce848ec0f330.0,OK,line,0,0,,reown-npm-org,False,True,21.4
+2026-12-07T14:16:14Z,2026-12-07T12:42:29Z,93.8,@reown/appkit-controllers,2.0.1-fd627db99d0e050f34a96f73edbfce848ec0f330.0,OK,line,0,0,,reown-npm-org,False,True,21.4
+2026-12-07T14:16:20Z,2026-12-07T12:42:26Z,93.9,@reown/appkit-common,2.0.1-fd627db99d0e050f34a96f73edbfce848ec0f330.0,OK,line,0,0,,reown-npm-org,False,True,21.4
+2026-12-07T14:16:20Z,2026-12-07T12:42:01Z,94.3,@reown/appkit-wallet,2.0.1-fd627db99d0e050f34a96f73edbfce848ec0f330.0,OK,line,0,0,,reown-npm-org,False,True,21.4
+2026-12-07T14:16:21Z,2026-12-07T13:32:21Z,44.0,tokenx,2.3.0,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:21Z,2026-11-30T13:30:52Z,10125.5,@oxc-parser/binding-freebsd-x64,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:21Z,2026-12-07T13:08:56Z,67.4,@oxc-parser/binding-freebsd-x64,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:21Z,2026-11-30T13:30:23Z,10126.0,@oxc-parser/binding-linux-arm-musleabihf,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:21Z,2026-12-07T13:06:11Z,70.2,@oxc-parser/binding-linux-arm-musleabihf,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:22Z,2026-11-30T13:29:52Z,10126.5,@oxc-parser/binding-android-arm-eabi,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:22Z,2026-12-07T13:06:22Z,70.0,@oxc-parser/binding-android-arm-eabi,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:22Z,2026-11-30T13:30:19Z,10126.1,@oxc-parser/binding-linux-arm-gnueabihf,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:22Z,2026-12-07T13:07:28Z,68.9,@oxc-parser/binding-linux-arm-gnueabihf,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:23Z,2026-11-30T13:29:49Z,10126.6,@oxc-parser/binding-openharmony-arm64,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:23Z,2026-12-07T13:06:18Z,70.1,@oxc-parser/binding-openharmony-arm64,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:23Z,2026-11-30T13:31:16Z,10125.1,@oxc-parser/binding-linux-s390x-gnu,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:23Z,2026-12-07T13:06:37Z,69.8,@oxc-parser/binding-linux-s390x-gnu,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:24Z,2026-11-30T13:29:29Z,10126.9,@oxc-parser/binding-android-arm64,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:24Z,2026-12-07T13:08:29Z,67.9,@oxc-parser/binding-android-arm64,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:24Z,2026-11-30T13:30:15Z,10126.2,@oxc-parser/binding-linux-riscv64-gnu,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:24Z,2026-12-07T13:07:19Z,69.1,@oxc-parser/binding-linux-riscv64-gnu,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:25Z,2026-11-30T13:30:27Z,10126.0,@oxc-parser/binding-win32-ia32-msvc,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:25Z,2026-12-07T13:06:19Z,70.1,@oxc-parser/binding-win32-ia32-msvc,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:25Z,2026-11-30T13:30:11Z,10126.2,@oxc-parser/binding-linux-ppc64-gnu,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:25Z,2026-12-07T13:06:43Z,69.7,@oxc-parser/binding-linux-ppc64-gnu,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:26Z,2026-11-30T13:30:20Z,10126.1,@oxc-parser/binding-linux-riscv64-musl,0.161.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:26Z,2026-12-07T13:07:24Z,69.0,@oxc-parser/binding-linux-riscv64-musl,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:27Z,2026-12-07T12:25:53Z,110.6,hyperframes,0.10.19,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:27Z,2026-12-07T13:25:26Z,51.0,hyperframes,0.10.20,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:28Z,2026-11-30T17:02:53Z,9913.6,cf,1.0.0-rc.7,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:28Z,2026-12-07T13:39:05Z,37.4,cf,1.0.0-rc.8,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:29Z,2026-12-07T13:22:13Z,54.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207131858-eeaf006f74989dcace495d96661592902ab7fed7,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:29Z,2026-12-07T13:38:50Z,37.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207133428-64825f7ce9c05d9629cfda865c4f0c90113985c8,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:29Z,2026-12-07T13:42:39Z,33.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207133601-70c86e7f895db6dec0f2efbb0067604990a296ea,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:29Z,2026-12-07T13:44:46Z,31.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207134058-2fdbc777b74a01e5a51c76b191f953c6cba34cb9,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:29Z,2026-12-07T14:02:16Z,14.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207135414-431b7678e053d50b1201eec2d0d06b0035f84776,OK,line,0,0,,GitHub Actions,True,True,21.4
+2026-12-07T14:16:29Z,2026-12-07T14:05:56Z,10.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207140109-0ef25937cc830915c78bab85b0383e28183df43f,OK,line,0,0,,GitHub Actions,True,True,21.4
