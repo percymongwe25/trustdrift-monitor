@@ -10776,3 +10776,72 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T17:03:07Z,2026-12-07T16:34:30Z,28.6,@uiw/react-color-editable-input,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T17:03:08Z,2026-12-07T16:35:41Z,27.4,@uiw/react-color-editable-input-rgba,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T17:03:08Z,2026-12-07T16:35:17Z,27.9,@uiw/react-color-sketch,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T17:32:44Z,2026-12-07T09:14:00Z,498.7,@typescript-eslint/types,8.74.1-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:44Z,2026-12-07T17:08:19Z,24.4,@typescript-eslint/types,8.75.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:44Z,2026-12-07T17:11:45Z,21.0,@typescript-eslint/types,8.75.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:44Z,2026-12-07T09:13:54Z,498.8,@typescript-eslint/typescript-estree,8.74.1-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:44Z,2026-12-07T17:09:34Z,23.2,@typescript-eslint/typescript-estree,8.75.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:44Z,2026-12-07T17:13:23Z,19.4,@typescript-eslint/typescript-estree,8.75.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:47Z,2026-12-07T09:13:48Z,499.0,@typescript-eslint/visitor-keys,8.74.1-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:47Z,2026-12-07T17:09:28Z,23.3,@typescript-eslint/visitor-keys,8.75.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:47Z,2026-12-07T17:11:56Z,20.9,@typescript-eslint/visitor-keys,8.75.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:48Z,2026-12-07T09:14:22Z,498.4,@typescript-eslint/scope-manager,8.74.1-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:48Z,2026-12-07T17:06:08Z,26.7,@typescript-eslint/scope-manager,8.75.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:48Z,2026-12-07T17:12:59Z,19.8,@typescript-eslint/scope-manager,8.75.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:49Z,2026-12-07T09:14:56Z,497.9,@typescript-eslint/utils,8.74.1-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:49Z,2026-12-07T17:05:54Z,26.9,@typescript-eslint/utils,8.75.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:49Z,2026-12-07T17:13:07Z,19.7,@typescript-eslint/utils,8.75.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:50Z,2026-12-07T09:14:05Z,498.7,@typescript-eslint/parser,8.74.1-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:50Z,2026-12-07T17:06:15Z,26.6,@typescript-eslint/parser,8.75.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:50Z,2026-12-07T17:16:07Z,16.7,@typescript-eslint/parser,8.75.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:52Z,2026-12-07T09:15:05Z,497.8,@typescript-eslint/type-utils,8.74.1-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:52Z,2026-12-07T17:06:54Z,26.0,@typescript-eslint/type-utils,8.75.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:52Z,2026-12-07T17:13:13Z,19.6,@typescript-eslint/type-utils,8.75.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:53Z,2026-12-07T09:13:46Z,499.1,@typescript-eslint/project-service,8.74.1-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:53Z,2026-12-07T17:05:34Z,27.3,@typescript-eslint/project-service,8.75.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:53Z,2026-12-07T17:12:45Z,20.1,@typescript-eslint/project-service,8.75.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:54Z,2026-12-07T09:14:46Z,498.1,@typescript-eslint/eslint-plugin,8.74.1-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:54Z,2026-12-07T17:06:37Z,26.3,@typescript-eslint/eslint-plugin,8.75.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:54Z,2026-12-07T17:13:30Z,19.4,@typescript-eslint/eslint-plugin,8.75.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:56Z,2026-12-07T09:14:29Z,498.4,typescript-eslint,8.74.1-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:56Z,2026-12-07T17:06:21Z,26.6,typescript-eslint,8.75.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:56Z,2026-12-07T17:14:38Z,18.3,typescript-eslint,8.75.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:56Z,2026-12-07T16:43:05Z,49.9,@vinext/cloudflare,1.5.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:57Z,2026-12-07T16:17:19Z,75.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207161329-9add39d5cb14bb0cac15bbe1ebb03f85b972f8ed,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:57Z,2026-12-07T16:33:07Z,59.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207162825-4a5b6158362a2635058838967ced9d5e3ae943c4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:57Z,2026-12-07T16:36:13Z,56.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207163053-86201ccbe997b7c47540f8a1c46f1c295ee64e6c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:57Z,2026-12-07T16:44:28Z,48.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207164032-1f94a96db9452fad838fd4f290850a9e2eb6beba,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:57Z,2026-12-07T16:57:07Z,35.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207165050-3bc18739f542bffa401e2616bdda5ad5969dcca3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:57Z,2026-12-07T17:12:37Z,20.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207170634-e40299bcd551259ae4cf66e21cb1c4f5b6f7e63c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:57Z,2026-12-07T17:23:49Z,9.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207170912-6ea06f1c75e1079585a4a364265f88a3a21cc3a4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:32:57Z,2026-12-07T17:24:46Z,8.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207171954-004a34b71d474e9e022f299ef521be827cc08fcf,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:00Z,2026-12-07T11:41:38Z,351.4,nitro-nightly,3.0.1-20261207-113718-b533a166,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:00Z,2026-12-07T17:12:14Z,20.8,nitro-nightly,3.0.1-20261207-170754-41547290,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:08Z,2026-12-04T17:40:44Z,4312.4,@prismicio/client,7.23.1-canary.060ed6c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:08Z,2026-12-07T17:16:17Z,16.9,@prismicio/client,7.23.1-pr.506.245ddb3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:11Z,2026-12-07T16:34:58Z,58.2,@uiw/react-color-wheel,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:11Z,2026-12-07T16:37:22Z,55.8,@uiw/react-color-github,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:12Z,2026-12-07T16:36:37Z,56.6,@uiw/react-color-editable-input-hsla,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:12Z,2026-12-07T16:34:26Z,58.8,@uiw/react-color-chrome,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:12Z,2026-12-07T16:37:12Z,56.0,@uiw/react-color-colorful,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:12Z,2026-12-07T16:34:21Z,58.8,@uiw/react-color-shade-slider,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:13Z,2026-12-07T16:38:05Z,55.1,@uiw/react-color-material,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:13Z,2026-12-07T16:33:26Z,59.8,@uiw/react-color-circle,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:13Z,2026-12-07T16:33:37Z,59.6,@uiw/react-color-block,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:13Z,2026-12-07T16:33:58Z,59.3,@uiw/react-color-compact,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:14Z,2026-12-07T16:33:28Z,59.8,@uiw/react-color,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:16Z,2026-12-07T16:35:51Z,57.4,@uiw/react-color-slider,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:16Z,2026-12-07T16:34:02Z,59.2,@uiw/react-color-name,2.10.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:16Z,2026-12-07T16:45:08Z,48.1,mediasoup-client,3.27.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:19Z,2026-12-07T15:46:04Z,107.2,windmill-client,1.903.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:19Z,2026-12-07T16:57:32Z,35.8,windmill-client,1.903.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:19Z,2026-12-07T16:21:01Z,72.3,@materializeinc/sql-pretty,26.54.0-dev.0.25837,OK,line,0,0,,def-,False,False,30.1
+2026-12-07T17:33:19Z,2026-12-07T16:42:21Z,51.0,@materializeinc/sql-pretty,26.54.0-dev.0.25838,OK,line,0,0,,def-,False,False,30.1
+2026-12-07T17:33:19Z,2026-12-07T16:48:10Z,45.1,@materializeinc/sql-pretty,26.54.0-dev.0.25839,OK,line,0,0,,def-,False,False,30.1
+2026-12-07T17:33:19Z,2026-12-07T16:49:37Z,43.7,@materializeinc/sql-pretty,26.54.0-dev.0.25840,OK,line,0,0,,def-,False,False,30.1
+2026-12-07T17:33:20Z,2026-12-07T16:22:33Z,70.8,react-reconciler,0.34.0-canary-ce9bb343-20261207,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:21Z,2026-12-07T16:22:41Z,70.7,react-test-renderer,19.3.0-canary-ce9bb343-20261207,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:22Z,2026-12-04T06:41:00Z,4972.4,electron,43.9.1,OK,line,0,0,,electron-nightly,False,False,30.1
+2026-12-07T17:33:22Z,2026-12-07T17:15:14Z,18.1,electron,46.0.0-beta.1,OK,line,0,0,,electron-nightly,False,False,30.1
+2026-12-07T17:33:23Z,2026-12-07T16:03:45Z,89.6,@next/bundle-analyzer,16.6.0-canary.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T17:33:23Z,2026-12-07T17:27:05Z,6.3,@next/bundle-analyzer,16.6.0-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.1
