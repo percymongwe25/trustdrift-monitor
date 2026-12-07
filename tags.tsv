@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	42b2aad9a0	2026-12-07T03:01:41Z
-@supabase/cli-linux-x64-musl	42b2aad9a0	2026-12-07T03:01:45Z
+@supabase/cli-linux-x64	966211289f	2026-12-07T03:04:52Z
+@supabase/cli-linux-x64-musl	966211289f	2026-12-07T03:10:27Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
 @supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	6ad8652b23	2026-12-04T13:50:05Z
+supabase	df63d886f8	2026-12-07T03:12:27Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z

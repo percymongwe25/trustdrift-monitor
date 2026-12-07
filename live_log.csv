@@ -9893,3 +9893,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T03:45:10Z,2026-12-07T03:08:20Z,36.8,@unocss/eslint-plugin,66.14.0,OK,line,0,0,,GitHub Actions,True,True,12.6
 2026-12-07T03:45:11Z,2026-12-04T09:31:58Z,3973.2,@unocss/webpack,66.13.1,OK,line,0,0,,GitHub Actions,True,True,12.6
 2026-12-07T03:45:11Z,2026-12-07T03:06:57Z,38.2,@unocss/webpack,66.14.0,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-07T04:02:37Z,2026-12-04T13:50:05Z,3732.5,supabase,4.0.0-next.92,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-07T04:02:37Z,2026-12-07T03:09:49Z,52.8,supabase,3.6.0-beta.20,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-07T04:02:37Z,2026-12-07T03:12:27Z,50.2,supabase,4.0.0-next.93,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-07T04:02:40Z,2026-12-07T03:01:41Z,61.0,@supabase/cli-linux-x64,3.6.0-beta.20,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-07T04:02:40Z,2026-12-07T03:04:52Z,57.8,@supabase/cli-linux-x64,4.0.0-next.93,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-07T04:02:41Z,2026-12-07T03:01:45Z,60.9,@supabase/cli-linux-x64-musl,3.6.0-beta.20,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-07T04:02:41Z,2026-12-07T03:10:27Z,52.2,@supabase/cli-linux-x64-musl,4.0.0-next.93,OK,line,0,0,,GitHub Actions,True,True,17.5
