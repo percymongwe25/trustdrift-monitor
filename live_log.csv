@@ -9989,3 +9989,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T06:02:45Z,2026-12-07T04:19:41Z,103.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207041619-aa995d12a21fce8df952413307d2b4d85a777b81,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T06:02:45Z,2026-12-07T04:46:03Z,76.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207044215-b0f746210830266bdaee726e5305d3656b21f2d1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T06:02:45Z,2026-12-07T04:47:24Z,75.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207044355-822a98c37eebdda6985d6d5b2dde2719de6dfd50,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T06:33:02Z,2026-12-07T00:48:51Z,344.2,vue-component-type-helpers,3.4.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-07T06:33:02Z,2026-12-07T05:32:38Z,60.4,vue-component-type-helpers,4.0.0-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.1
