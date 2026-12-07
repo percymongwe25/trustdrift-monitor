@@ -10016,3 +10016,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T07:02:46Z,2026-12-07T06:42:33Z,20.2,eslint-plugin-antfu,3.3.2,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-07T07:02:46Z,2026-12-03T16:48:29Z,5174.3,@graphql-yoga/plugin-defer-stream,4.1.2-rc-20261203164151-3c130b4bc78658c0316fc5d1124330602ec99e4f,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-07T07:02:46Z,2026-12-07T06:58:33Z,4.2,@graphql-yoga/plugin-defer-stream,4.1.2-alpha-20261207065520-b1f63c729ef3d118b1d618fe3c2fcbfc7c092748,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T07:32:38Z,2026-12-07T04:35:44Z,176.9,@openai/codex-responses-api-proxy,0.176.0-alpha.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T07:32:38Z,2026-12-07T07:17:06Z,15.5,@openai/codex-responses-api-proxy,0.176.0-alpha.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T07:32:39Z,2026-12-07T03:45:46Z,226.9,@renovatebot/base-image,14.8.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T07:32:39Z,2026-12-07T06:38:13Z,54.4,@renovatebot/base-image,14.8.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T07:32:39Z,2026-12-07T07:27:22Z,5.3,@shikijs/markdown-it,4.6.1,OK,line,0,0,,GitHub Actions,True,True,30.0
