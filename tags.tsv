@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	29f35cc052	2026-12-07T05:33:02Z
+@astryxdesign/cli	3726b05656	2026-12-07T07:35:12Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -908,7 +908,7 @@
 @emotion/styled	1eba4504cf	2026-11-27T05:00:24Z
 @emotion/stylis	9d612b4f2c	2026-11-29T01:35:38Z
 @endemolshinegroup/cosmiconfig-typescript-loader	d6a3a85be4	2026-11-29T01:35:38Z
-@envelop/response-cache	526a93316e	2026-12-03T16:44:28Z
+@envelop/response-cache	dafd948a99	2026-12-07T06:57:36Z
 @epic-web/client-hints	25639a8cb1	2026-11-27T05:00:24Z
 @eppo/node-server-sdk	dcf9cebd85	2026-11-27T05:00:24Z
 @eslint-community/eslint-plugin-eslint-comments	57ffabb6ca	2026-11-27T05:00:24Z
@@ -980,7 +980,7 @@
 @fastify/fast-json-stringify-compiler	04589dd913	2026-11-27T05:00:24Z
 @fastify/forwarded	1e2a2dc6ff	2026-12-05T17:59:54Z
 @fastify/http-proxy	af83f56343	2026-12-03T16:59:00Z
-@fastify/merge-json-schemas	7752b9f2a2	2026-11-27T05:00:24Z
+@fastify/merge-json-schemas	b642f7bd9c	2026-12-07T08:00:18Z
 @fastify/redis	af1db15a80	2026-11-27T05:00:24Z
 @fastify/secure-session	28f2e7269a	2026-11-27T05:00:24Z
 @fastify/session	b57f319bd5	2026-11-29T01:35:38Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	1bf3a3c6d0	2026-12-04T21:45:27Z
+@ionic/angular	1d648a564d	2026-12-07T06:22:09Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1262,8 +1262,8 @@
 @koa/router	e0015c11cf	2026-11-27T05:00:24Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	1832ea5b48	2026-12-05T19:05:47Z
-@kubb/plugin-faker	d49aa321e0	2026-12-05T19:05:50Z
+@kubb/plugin-client	abad3f151a	2026-12-07T06:48:30Z
+@kubb/plugin-faker	2291edff82	2026-12-07T06:48:32Z
 @kubernetes/client-node	2c802da93a	2026-11-29T01:35:38Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	f5ced7a1f0	2026-12-05T23:04:45Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	8e0b66d3ad	2026-12-06T20:42:06Z
+@oh-my-pi/pi-coding-agent	28a4a1eb73	2026-12-07T06:09:49Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
@@ -2543,11 +2543,11 @@
 @tippyjs/react	328e6a18a6	2026-11-27T08:52:51Z
 @tiptap/extension-color	d24899e9e0	2026-11-29T01:35:38Z
 @tiptap/extension-file-handler	5edd12f003	2026-11-27T13:00:58Z
-@tiptap/extension-image	d24899e9e0	2026-11-27T13:00:04Z
+@tiptap/extension-image	92416a4640	2026-12-07T07:58:35Z
 @tiptap/extension-mathematics	5edd12f003	2026-11-27T13:00:35Z
 @tiptap/html	d24899e9e0	2026-11-27T12:58:54Z
 @tiptap/markdown	d2dfbff986	2026-11-27T12:58:54Z
-@tiptap/react	d24899e9e0	2026-11-27T13:00:31Z
+@tiptap/react	92416a4640	2026-12-07T07:58:09Z
 @tiptap/static-renderer	199402f61d	2026-11-27T12:58:54Z
 @tiptap/vue-2	a85ee7de0e	2026-11-27T08:52:51Z
 @tiptap/vue-3	d24899e9e0	2026-11-27T12:59:11Z
@@ -4585,7 +4585,7 @@ hono-pino	25d8b3d7b5	2026-11-27T18:37:23Z
 hookdeck-cli	bddd818cea	2026-11-27T18:37:23Z
 hookified	234ed9807b	2026-11-27T18:37:23Z
 hoopy	82a107aca2	2026-11-27T18:37:23Z
-hostinger-api-mcp	5964678b56	2026-12-04T14:14:19Z
+hostinger-api-mcp	36f6a2730b	2026-12-07T07:51:12Z
 hot-formula-parser	1e2a2dc6ff	2026-11-27T18:37:23Z
 hsl-to-hex	b642f7bd9c	2026-11-27T18:37:23Z
 hsts	ada7a57f4e	2026-11-27T18:37:23Z
@@ -5373,7 +5373,7 @@ node-gyp-build	c54180f291	2026-11-28T01:43:37Z
 node-gyp-build-optional-packages	42d77b4843	2026-11-28T01:43:37Z
 node-html-better-parser	74033e9aee	2026-11-28T01:43:37Z
 node-html-markdown	0ff4cd303a	2026-11-28T01:43:37Z
-node-html-parser	9e2a68bd12	2026-12-06T06:17:36Z
+node-html-parser	a33e54fe1d	2026-12-07T06:45:30Z
 node-mock-http	0ae94227bd	2026-11-28T01:43:37Z
 node-mocks-http	3819b69441	2026-11-29T01:35:38Z
 node-opcua-alarm-condition	31b722faf5	2026-12-04T17:00:02Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	ae63c49f3b	2026-12-07T01:24:31Z
+viem	f0ad12ba06	2026-12-07T07:14:35Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
