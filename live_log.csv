@@ -10372,3 +10372,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T12:02:40Z,2026-12-07T11:09:53Z,52.8,supabase,3.6.0-beta.23,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T12:02:40Z,2026-12-07T11:30:46Z,31.9,supabase,4.0.0-next.96,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T12:02:40Z,2026-12-07T11:38:06Z,24.6,supabase,3.6.0-beta.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:32:40Z,2026-12-03T13:03:31Z,5729.1,storybook,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:32:40Z,2026-12-07T12:12:10Z,20.5,storybook,11.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:32:46Z,2026-12-03T12:57:43Z,5735.0,@storybook/react,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:32:46Z,2026-12-07T12:05:50Z,26.9,@storybook/react,11.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:32:54Z,2026-12-03T12:57:35Z,5735.3,@storybook/builder-vite,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:32:54Z,2026-12-07T12:04:43Z,28.2,@storybook/builder-vite,11.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:32:59Z,2026-12-03T12:57:47Z,5735.2,@storybook/react-vite,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:32:59Z,2026-12-07T12:05:29Z,27.5,@storybook/react-vite,11.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:32:59Z,2026-12-07T10:21:38Z,131.4,@supabase/cli-linux-x64,3.6.0-beta.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:32:59Z,2026-12-07T11:23:07Z,69.9,@supabase/cli-linux-x64,4.0.0-next.96,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:32:59Z,2026-12-07T11:25:09Z,67.8,@supabase/cli-linux-x64,3.6.0-beta.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:33:00Z,2026-12-03T12:56:40Z,5736.3,@storybook/builder-webpack5,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:33:00Z,2026-12-07T12:05:37Z,27.4,@storybook/builder-webpack5,11.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:33:02Z,2026-12-03T13:01:33Z,5731.5,vite-plugin-storybook-nextjs,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:33:02Z,2026-12-07T12:06:39Z,26.4,vite-plugin-storybook-nextjs,11.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:33:03Z,2026-12-03T12:57:08Z,5735.9,@storybook/preset-react-webpack,11.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:33:03Z,2026-12-07T12:05:22Z,27.7,@storybook/preset-react-webpack,11.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:33:04Z,2026-12-07T11:26:39Z,66.4,groq,7.0.0-next-major.20261207112403,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-07T12:33:04Z,2026-12-07T11:45:19Z,47.7,groq,7.0.0-next-major.20261207114340,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-07T12:33:04Z,2026-12-07T11:54:39Z,38.4,groq,6.28.0-next.95,OK,line,0,0,,sanity-svc.npm,False,True,30.0
+2026-12-07T12:33:05Z,2026-12-07T11:23:04Z,70.0,@supabase/cli-linux-x64-musl,4.0.0-next.96,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T12:33:05Z,2026-12-07T11:36:20Z,56.7,@supabase/cli-linux-x64-musl,3.6.0-beta.24,OK,line,0,0,,GitHub Actions,True,True,30.0
