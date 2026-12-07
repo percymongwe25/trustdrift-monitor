@@ -10669,3 +10669,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T15:23:38Z,2026-12-07T15:20:47Z,2.8,@clerk/react,6.20.2-canary.v20261207151253,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T15:23:39Z,2026-12-07T14:59:56Z,23.7,@supabase/cli-linux-x64-musl,4.0.0-next.97,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T15:23:39Z,2026-12-07T15:07:03Z,16.6,@supabase/cli-linux-x64-musl,3.6.0-beta.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T16:02:39Z,2026-12-07T14:32:17Z,90.4,@analogjs/vite-plugin-angular,3.1.0-beta.26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T16:02:39Z,2026-12-07T15:39:57Z,22.7,@analogjs/vite-plugin-angular,3.1.0-beta.27,OK,line,0,0,,GitHub Actions,True,True,30.0
