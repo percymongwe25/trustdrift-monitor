@@ -10882,3 +10882,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T18:03:24Z,2026-12-07T17:02:22Z,61.0,stream-chat,10.6.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-07T18:03:28Z,2026-12-07T16:43:14Z,80.2,@tailwindcss/webpack,0.0.0-insiders.Xc39dc2f,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-07T18:03:28Z,2026-12-07T17:32:54Z,30.6,@tailwindcss/webpack,0.0.0-insiders.X439635b,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-07T18:32:39Z,2026-12-07T16:04:02Z,148.6,@next/eslint-plugin-next,16.6.0-canary.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:32:39Z,2026-12-07T17:24:57Z,67.7,@next/eslint-plugin-next,16.6.0-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:32:40Z,2026-12-07T16:05:20Z,147.3,eslint-config-next,16.6.0-canary.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:32:40Z,2026-12-07T17:26:19Z,66.4,eslint-config-next,16.6.0-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:32:43Z,2026-12-07T16:25:30Z,127.2,@dynamic-labs/sdk-api-core,0.211.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-07T18:32:43Z,2026-12-07T17:10:34Z,82.2,@dynamic-labs/sdk-api-core,0.212.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-07T18:32:43Z,2026-12-07T17:51:22Z,41.4,@dynamic-labs/sdk-api-core,0.213.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-07T18:32:43Z,2026-12-07T18:04:38Z,28.1,@dynamic-labs/sdk-api-core,0.214.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-07T18:32:44Z,2026-12-02T12:24:59Z,7567.8,@matrix-org/matrix-sdk-crypto-wasm,19.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T18:32:44Z,2026-12-07T17:50:27Z,42.3,@matrix-org/matrix-sdk-crypto-wasm,19.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0

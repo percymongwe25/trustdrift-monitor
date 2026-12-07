@@ -847,7 +847,7 @@
 @durable-streams/client	58fc342d15	2026-11-27T05:00:24Z
 @durable-streams/server	c0c10bca57	2026-11-27T05:00:24Z
 @dynamic-labs-wallet/forward-mpc-client	3de527eb58	2026-11-27T05:00:24Z
-@dynamic-labs/sdk-api-core	6eca6ff803	2026-12-07T16:25:30Z
+@dynamic-labs/sdk-api-core	73ea7abc79	2026-12-07T18:04:38Z
 @e18e/eslint-plugin	a0606cdb43	2026-11-29T01:35:38Z
 @e2b/cli	4d06537dbb	2026-11-28T09:41:03Z
 @earendil-works/pi-client	f24908651f	2026-11-29T01:35:38Z
@@ -1372,7 +1372,7 @@
 @materializeinc/sql-pretty	4f8ea7b3c0	2026-12-07T16:49:37Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
-@matrix-org/matrix-sdk-crypto-wasm	5b9242cca5	2026-12-02T12:24:59Z
+@matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
 @mcp-ui/client	667badbad9	2026-11-27T05:00:24Z
 @mcp-ui/server	0e785ff7cb	2026-11-27T05:00:24Z
 @mdit-vue/plugin-component	1e2a2dc6ff	2026-11-27T05:00:24Z
@@ -1549,7 +1549,7 @@
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	d958fdb817	2026-12-07T17:27:05Z
 @next/env	d958fdb817	2026-12-07T17:25:42Z
-@next/eslint-plugin-next	e0681ec50a	2026-12-07T16:04:02Z
+@next/eslint-plugin-next	d958fdb817	2026-12-07T17:24:57Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	b96afeadf8	2026-12-02T22:17:11Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	e0681ec50a	2026-12-07T16:05:20Z
+eslint-config-next	d958fdb817	2026-12-07T17:26:19Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
