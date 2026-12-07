@@ -1282,8 +1282,8 @@
 @launchdarkly/session-replay	f47ddea537	2026-11-27T05:00:24Z
 @ledgerhq/cryptoassets-evm-signatures	5be3363583	2026-11-27T05:00:24Z
 @lexical/file	69445a3aec	2026-11-27T05:00:24Z
-@lexical/markdown	be496f6a5a	2026-12-04T02:39:38Z
-@lexical/react	be496f6a5a	2026-12-04T02:42:22Z
+@lexical/markdown	f4f5a1d27e	2026-12-07T02:39:10Z
+@lexical/react	f4f5a1d27e	2026-12-07T02:41:09Z
 @lezer/common	a07c57332c	2026-11-27T05:00:24Z
 @lezer/css	25639a8cb1	2026-11-27T05:00:24Z
 @lezer/generator	2a6bcb38bf	2026-11-27T05:00:24Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	82d76abf41	2026-12-04T13:45:32Z
-@supabase/cli-linux-x64-musl	82d76abf41	2026-12-04T13:45:33Z
+@supabase/cli-linux-x64	42b2aad9a0	2026-12-07T03:01:41Z
+@supabase/cli-linux-x64-musl	42b2aad9a0	2026-12-07T03:01:45Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
 @supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
@@ -4639,7 +4639,7 @@ httpxy	66a60f5c9d	2026-11-27T18:37:23Z
 httpyac	faad89fdbb	2026-11-27T18:37:23Z
 humanize-string	1e2a2dc6ff	2026-11-27T18:37:23Z
 humanparser	cdfa6954e3	2026-11-27T18:37:23Z
-hyparquet	e73c34e83d	2026-12-06T20:00:55Z
+hyparquet	94588b534f	2026-12-07T02:28:32Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
 hyperframes	4bc4a2bf13	2026-12-06T22:54:24Z
