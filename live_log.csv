@@ -11130,3 +11130,41 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T21:32:39Z,2026-12-07T21:21:02Z,11.6,@clerk/react,6.20.2-canary.v20261207211550,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T21:32:40Z,2026-12-04T13:10:05Z,4822.6,@sveltejs/kit,3.5.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T21:32:40Z,2026-12-07T20:41:24Z,51.3,@sveltejs/kit,3.5.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:39Z,2026-12-06T03:31:20Z,2551.3,@sentry/cli,4.6.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:39Z,2026-12-07T21:57:31Z,5.1,@sentry/cli,3.8.4,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:41Z,2026-12-05T07:27:30Z,3755.2,@sentry/cli-linux-x64,3.8.3,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:41Z,2026-12-07T21:56:50Z,5.8,@sentry/cli-linux-x64,3.8.4,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:41Z,2026-12-05T07:27:28Z,3755.2,@sentry/cli-linux-i686,3.8.3,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:41Z,2026-12-07T21:56:46Z,5.9,@sentry/cli-linux-i686,3.8.4,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:41Z,2026-12-05T07:26:49Z,3755.9,@sentry/cli-linux-arm,3.8.3,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:41Z,2026-12-07T21:56:38Z,6.1,@sentry/cli-linux-arm,3.8.4,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:42Z,2026-12-05T07:26:31Z,3756.2,@sentry/cli-win32-i686,3.8.3,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:42Z,2026-12-07T21:57:23Z,5.3,@sentry/cli-win32-i686,3.8.4,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:42Z,2026-12-07T09:43:27Z,739.3,@better-auth/mcp,1.7.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:42Z,2026-12-07T21:38:29Z,24.2,@better-auth/mcp,1.8.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:43Z,2026-12-07T14:26:14Z,456.5,@mastra/pg,1.40.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:43Z,2026-12-07T20:08:46Z,113.9,@mastra/pg,0.0.0-native-evented-beta-20261207200306,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:44Z,2026-12-05T07:27:08Z,3755.6,@sentry/cli-win32-arm64,3.8.3,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:44Z,2026-12-07T21:56:59Z,5.7,@sentry/cli-win32-arm64,3.8.4,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-07T22:02:44Z,2026-12-04T14:01:26Z,4801.3,@daytona/toolbox-api-client,0.238.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:44Z,2026-12-07T20:08:00Z,114.7,@daytona/toolbox-api-client,0.240.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:45Z,2026-12-04T13:59:43Z,4803.0,@daytona/api-client,0.238.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:45Z,2026-12-07T20:08:32Z,114.2,@daytona/api-client,0.240.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:45Z,2026-12-07T16:20:04Z,342.7,mastra,1.42.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:45Z,2026-12-07T20:15:40Z,107.1,mastra,0.0.0-native-evented-beta-20261207200306,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:59Z,2026-12-04T14:00:12Z,4802.8,@daytona/analytics-api-client,0.238.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:02:59Z,2026-12-07T20:09:29Z,113.5,@daytona/analytics-api-client,0.240.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:03:00Z,2026-12-07T09:46:20Z,736.7,@better-auth/scim,1.7.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:03:00Z,2026-12-07T21:37:59Z,25.0,@better-auth/scim,1.8.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:03:00Z,2026-12-07T13:39:05Z,503.9,cf,1.0.0-rc.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:03:00Z,2026-12-07T20:44:34Z,78.4,cf,1.0.0-rc.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:03:02Z,2026-12-07T20:52:33Z,70.5,cmake-js,8.0.1,OK,overall,0,0,,julusian,False,False,30.0
+2026-12-07T22:03:03Z,2026-12-07T09:44:43Z,738.3,auth,1.7.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:03:03Z,2026-12-07T21:38:56Z,24.1,auth,1.8.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:03:07Z,2026-12-07T09:11:45Z,771.4,@microlink/react-json-view,1.31.54,OK,line,0,0,,kikobeats,False,False,30.0
+2026-12-07T22:03:07Z,2026-12-07T21:09:03Z,54.1,@microlink/react-json-view,1.31.55,OK,line,0,0,,kikobeats,False,False,30.0
+2026-12-07T22:03:07Z,2026-12-07T21:13:43Z,49.4,@microlink/react-json-view,1.31.56,OK,line,0,0,,kikobeats,False,False,30.0
+2026-12-07T22:03:08Z,2026-12-07T14:19:54Z,463.2,@openai/codex-responses-api-proxy,0.176.0-alpha.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:03:08Z,2026-12-07T20:36:32Z,86.6,@openai/codex-responses-api-proxy,0.176.0-alpha.36,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-07T22:03:09Z,2026-12-03T11:13:26Z,6409.7,@prisma/management-api-sdk,1.110.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-07T22:03:09Z,2026-12-07T20:15:04Z,108.1,@prisma/management-api-sdk,1.111.0,OK,line,0,0,,GitHub Actions,True,False,30.0
