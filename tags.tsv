@@ -531,8 +531,8 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	48c30dbcab	2026-12-08T14:22:47.008Z
-@clerk/react-router	1466acb3b6	2026-12-08T14:21:55.720Z
+@clerk/react	450fd47dde	2026-12-08T16:24:27.259Z
+@clerk/react-router	3bfb022289	2026-12-08T16:21:27.063Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -624,7 +624,7 @@
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	c1b4d58a9d	2026-11-29T01:35:38Z
-@cornerstonejs/dicom-image-loader	f16fa04a54	2026-12-04T18:13:02Z
+@cornerstonejs/dicom-image-loader	9209f75598	2026-12-08T16:06:44.377Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -1262,8 +1262,8 @@
 @koa/router	e0015c11cf	2026-11-27T05:00:24Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	dcc430026f	2026-12-07T08:21:35Z
-@kubb/plugin-faker	1beb6a030b	2026-12-07T08:21:36Z
+@kubb/plugin-client	63a4ada957	2026-12-08T15:47:57.501Z
+@kubb/plugin-faker	05e6c95328	2026-12-08T15:49:59.953Z
 @kubernetes/client-node	2c802da93a	2026-11-29T01:35:38Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	9a062cdae6	2026-12-08T15:24:37.866Z
+@materializeinc/sql-pretty	8762690fb4	2026-12-08T15:42:19.963Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1473,7 +1473,7 @@
 @mjackson/node-fetch-server	3e0ecdd3a7	2026-11-27T05:00:24Z
 @mobilewright/test	7641653723	2026-11-27T05:00:24Z
 @mockoon/cli	3e97ae964a	2026-11-27T05:00:24Z
-@modelcontextprotocol/client	8faa8c5798	2026-11-27T05:00:24Z
+@modelcontextprotocol/client	bdd38d5aac	2026-12-08T15:40:50.339Z
 @modelcontextprotocol/sdk	504b710f4d	2026-11-29T01:35:38Z
 @modelcontextprotocol/server	bdd38d5aac	2026-12-08T15:41:51.580Z
 @modelcontextprotocol/server-everything	d6a47964b3	2026-12-05T09:12:28Z
@@ -1942,7 +1942,7 @@
 @redocly/api-docs	7094ab10e8	2026-11-27T14:30:35Z
 @redocly/cli	a8ef4a4ee1	2026-12-08T09:24:29.979Z
 @redocly/cli-otel	5e492b137d	2026-12-02T10:31:38Z
-@redocly/mock-server	9d45f57ce2	2026-12-08T11:12:08.877Z
+@redocly/mock-server	187518efd6	2026-12-08T15:43:30.021Z
 @redocly/openapi-core	a8ef4a4ee1	2026-12-08T09:20:26.488Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
 @redocly/respect-core	a8ef4a4ee1	2026-12-08T09:20:25Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	ef2c6bbd5a	2026-12-08T14:34:39.019Z
-@supabase/cli-linux-x64-musl	ef2c6bbd5a	2026-12-08T14:37:03.558Z
+@supabase/cli-linux-x64	3302ac20c6	2026-12-08T16:23:29.734Z
+@supabase/cli-linux-x64-musl	3302ac20c6	2026-12-08T16:21:35.896Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
 @supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
@@ -3777,7 +3777,7 @@ contains-path	b642f7bd9c	2026-11-27T18:37:23Z
 content-security-policy-builder	25e75b9266	2026-11-27T18:37:23Z
 content-type	97aac7ab45	2026-11-29T01:35:38Z
 continuable-cache	acb6110978	2026-11-27T18:37:23Z
-conventional-changelog-angular	009608878d	2026-11-27T18:37:23Z
+conventional-changelog-angular	7fd023b9dc	2026-12-08T16:16:12.060Z
 conventional-changelog-config-spec	1acd5deb30	2026-11-27T18:37:23Z
 convert-csv-to-json	eb335da6e4	2026-11-27T18:37:23Z
 convert-to-spaces	8ba95b50ef	2026-11-27T18:37:23Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	9c00bc7889	2026-12-07T09:32:53Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	3ad86dc2e7	2026-12-08T15:07:44.396Z
+groq	a1983b8f56	2026-12-08T16:08:28.813Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -4986,7 +4986,7 @@ listhen	3708ae22d3	2026-11-27T18:37:23Z
 lite-emit	1e2a2dc6ff	2026-11-27T18:37:23Z
 litmus-cli	30fb0ea689	2026-11-27T18:37:23Z
 live-server	513805eb04	2026-11-27T18:37:23Z
-livekit-client	ecb8313dc7	2026-12-02T08:29:22Z
+livekit-client	592b9bb1a8	2026-12-08T16:28:40.268Z
 livekit-server-sdk	5126bd1735	2026-11-29T01:35:38Z
 livereload	25d8b3d7b5	2026-11-29T01:35:38Z
 lmnr-cli	cb27e893c0	2026-11-27T18:37:23Z
@@ -5934,7 +5934,7 @@ react-promise-suspense	fc7a33aa7b	2026-11-28T01:43:37Z
 react-property	3de527eb58	2026-11-29T01:35:38Z
 react-qr-code	4492737c0e	2026-11-28T01:43:37Z
 react-quill	541df6cc89	2026-11-28T01:43:37Z
-react-reconciler	02e869b0d3	2026-12-07T16:22:33Z
+react-reconciler	e15192e01c	2026-12-08T16:22:56.556Z
 react-redux	11b7ab5c6e	2026-11-28T01:43:37Z
 react-refresh	aea6403b6f	2026-12-07T16:21:15Z
 react-refresh-typescript	45af723e65	2026-11-29T01:35:38Z
@@ -5957,7 +5957,7 @@ react-router-redux	8fbd228c3f	2026-11-28T01:43:37Z
 react-rx	195f7b8397	2026-11-28T01:43:37Z
 react-scan	146463a7d2	2026-11-28T01:43:37Z
 react-select-event	3b1d11a3fe	2026-11-28T01:43:37Z
-react-server-dom-webpack	b510bffbfe	2026-12-07T16:21:38Z
+react-server-dom-webpack	4cc3886dc9	2026-12-08T16:22:32.701Z
 react-shallow-renderer	e7d1b2a09c	2026-11-28T01:43:37Z
 react-simple-animate	80e820d88c	2026-11-28T01:43:37Z
 react-slick	31f25f53b4	2026-11-28T01:43:37Z
@@ -5967,7 +5967,7 @@ react-spinners	144d86101b	2026-11-28T01:43:37Z
 react-stately	d8dd545b92	2026-12-02T17:20:31Z
 react-string-replace	5a18edcc81	2026-11-28T01:43:37Z
 react-swipeable	663717e2af	2026-11-28T01:43:37Z
-react-test-renderer	b510bffbfe	2026-12-07T16:22:41Z
+react-test-renderer	4cc3886dc9	2026-12-08T16:25:38.656Z
 react-textarea-autosize	73654f1849	2026-11-29T01:35:38Z
 react-time-ago	162ef188fb	2026-11-29T01:35:38Z
 react-to-print	4b3291d985	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	ce43cb222f	2026-12-08T14:38:45.452Z
+supabase	6a49ace851	2026-12-08T16:28:45.159Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
