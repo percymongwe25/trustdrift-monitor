@@ -12178,3 +12178,27 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T17:03:11Z,2026-12-08T16:26:34Z,36.6,@analogjs/vite-plugin-angular,3.1.0-beta.30,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T17:03:13Z,2026-12-08T16:35:04Z,28.1,@depot/cli,0.0.1-cli.2.103.41,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T17:03:13Z,2026-12-08T16:58:23Z,4.8,@openai/codex-responses-api-proxy,0.176.0-alpha.43,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:39Z,2026-12-08T16:59:28Z,33.2,@langchain/google-gauth,2.3.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:40Z,2026-12-08T16:27:44Z,64.9,@analogjs/vitest-angular,3.1.0-beta.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:40Z,2026-12-08T16:35:02Z,57.6,@mastra/libsql,0.0.0-evented-engine-beta-20261208162952,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:40Z,2026-12-08T16:15:59Z,76.7,@dynamic-labs/sdk-api-core,0.217.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T17:32:40Z,2026-12-08T16:12:24Z,80.3,@microsoft/kiota-serialization-json,1.0.0-preview.116,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-08T17:32:41Z,2026-12-08T16:36:24Z,56.3,@muse-code/sdk,1.4.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:41Z,2026-12-08T16:33:44Z,59.0,@mastra/client-js,0.0.0-evented-engine-beta-20261208162952,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:43Z,2026-12-08T16:44:47Z,47.9,@payloadcms/plugin-seo,4.0.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:43Z,2026-12-08T16:53:16Z,39.4,@payloadcms/plugin-seo,3.95.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:43Z,2026-12-08T17:14:58Z,17.7,@progress/kendo-angular-schematics,27.0.1-develop.3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T17:32:44Z,2026-12-08T16:32:23Z,60.4,@strapi/logger,0.0.0-experimental.5e48029d0b5d5f2ae4196600a7afe0337d6599f7,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-08T17:32:44Z,2026-12-08T17:17:32Z,15.2,@strapi/logger,0.0.0-experimental.c699f3081a6f9dc78bc0c0892a5c3fa21c9cace2,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-08T17:32:44Z,2026-12-08T16:31:52Z,60.9,@strapi/typescript-utils,0.0.0-experimental.5e48029d0b5d5f2ae4196600a7afe0337d6599f7,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-08T17:32:44Z,2026-12-08T17:17:36Z,15.1,@strapi/typescript-utils,0.0.0-experimental.c699f3081a6f9dc78bc0c0892a5c3fa21c9cace2,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-08T17:32:45Z,2026-12-08T16:16:58Z,75.8,odiff-bin,4.5.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:46Z,2026-12-08T16:45:02Z,47.7,@payloadcms/plugin-redirects,4.0.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:46Z,2026-12-08T16:52:38Z,40.1,@payloadcms/plugin-redirects,3.95.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:47Z,2026-12-08T17:29:25Z,3.4,ember-concurrency,5.3.1,OK,line,0,0,,machty,False,False,30.0
+2026-12-08T17:32:48Z,2026-12-08T17:07:56Z,24.9,@excalidraw/math,0.18.0-f50332d,OK,line,0,0,,dwelle,False,False,30.0
+2026-12-08T17:32:48Z,2026-12-08T16:40:17Z,52.5,@clerk/react-router,3.7.18-snapshot.v20261208163536,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:48Z,2026-12-08T16:43:37Z,49.2,@clerk/react-router,3.7.18-canary.v20261208163832,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:48Z,2026-12-08T16:55:59Z,36.8,@clerk/react-router,3.7.18-canary.v20261208165138,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:50Z,2026-12-08T16:43:37Z,49.2,@payloadcms/plugin-search,4.0.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T17:32:50Z,2026-12-08T16:54:06Z,38.7,@payloadcms/plugin-search,3.95.0,OK,line,0,0,,GitHub Actions,True,True,30.0
