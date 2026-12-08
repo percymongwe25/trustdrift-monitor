@@ -355,11 +355,11 @@
 @babel/helper-validator-option	8ff274bf7e	2026-12-02T17:26:49Z
 @babel/helpers	643f6d18bc	2026-12-02T17:15:30Z
 @babel/node	8ff274bf7e	2026-12-02T17:26:40Z
-@babel/parser	d035d5beef	2026-12-08T18:45:38.161Z
+@babel/parser	71c65644d5	2026-12-08T19:17:14.192Z
 @babel/plugin-bugfix-safari-rest-destructuring-rhs-array	564d054af4	2026-12-02T17:14:54Z
 @babel/plugin-syntax-async-generators	f67fc55c31	2026-11-27T05:00:24Z
 @babel/plugin-syntax-typescript	8ff274bf7e	2026-12-02T17:20:49Z
-@babel/plugin-transform-async-generator-functions	1195e18e7e	2026-12-02T17:14:31Z
+@babel/plugin-transform-async-generator-functions	db95e5bd08	2026-12-08T19:17:11.926Z
 @babel/plugin-transform-async-to-generator	8ff274bf7e	2026-12-02T17:14:31Z
 @babel/plugin-transform-block-scoped-functions	8ff274bf7e	2026-12-02T17:20:49Z
 @babel/plugin-transform-class-properties	1195e18e7e	2026-12-02T17:27:19Z
@@ -372,9 +372,9 @@
 @babel/plugin-transform-private-property-in-object	f434ec7768	2026-12-02T17:27:12Z
 @babel/plugin-transform-react-jsx	8ff274bf7e	2026-12-02T17:27:36Z
 @babel/plugin-transform-react-jsx-development	8ff274bf7e	2026-12-02T17:27:25Z
-@babel/plugin-transform-regenerator	643f6d18bc	2026-12-02T17:18:28Z
+@babel/plugin-transform-regenerator	5dd3e39b57	2026-12-08T19:17:10.170Z
 @babel/plugin-transform-template-literals	8ff274bf7e	2026-12-02T17:27:51Z
-@babel/plugin-transform-typescript	8ed0d47a85	2026-12-08T18:45:36.031Z
+@babel/plugin-transform-typescript	5dd3e39b57	2026-12-08T19:17:10.022Z
 @babel/preset-env	ba99f6e612	2026-12-02T17:27:08Z
 @babel/preset-flow	8ff274bf7e	2026-12-02T17:27:39Z
 @babel/preset-modules	53f92c171c	2026-11-27T05:00:24Z
@@ -383,8 +383,8 @@
 @babel/register	266b29000b	2026-12-02T17:26:47Z
 @babel/standalone	643f6d18bc	2026-12-02T17:26:42Z
 @babel/template	8ff274bf7e	2026-12-02T17:15:39Z
-@babel/traverse	8ed0d47a85	2026-12-08T18:45:38.135Z
-@babel/types	d035d5beef	2026-12-08T18:45:41.568Z
+@babel/traverse	5dd3e39b57	2026-12-08T19:17:13.662Z
+@babel/types	71c65644d5	2026-12-08T19:17:17.083Z
 @backstage/backend-app-api	77f4cf521e	2026-11-27T05:00:24Z
 @backstage/backend-plugin-api	68123a391a	2026-12-08T17:48:57.185Z
 @backstage/backend-test-utils	5c00d20a3c	2026-12-08T17:49:02.852Z
@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	bd7d0cdac0	2026-12-08T16:59:32.307Z
+@clerk/react	d59ba1f9f6	2026-12-08T18:52:42.249Z
 @clerk/react-router	8fc5af9f43	2026-12-08T18:50:49.813Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -548,7 +548,7 @@
 @cloudflare/util-logger	ed9994d4ac	2026-11-27T05:00:24Z
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
-@cloudflare/vite-plugin	8d7ffde05f	2026-12-07T10:27:13Z
+@cloudflare/vite-plugin	185a9561c7	2026-12-08T18:24:05.214Z
 @cloudflare/workers-types	99a63d4287	2026-12-07T22:18:16Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
@@ -999,7 +999,7 @@
 @firebase/remote-config	8291e03077	2026-11-27T05:00:24Z
 @firebase/remote-config-compat	4c0e6628a0	2026-11-27T05:00:24Z
 @firebase/remote-config-types	b443662f12	2026-11-29T01:35:38Z
-@firebase/util	ca2a59ebff	2026-11-27T05:00:24Z
+@firebase/util	531e4ef04b	2026-12-08T19:12:03.850Z
 @flakiness/playwright	507384e7a5	2026-11-27T13:59:15Z
 @flexbase/logger	6da5a149ac	2026-11-27T05:00:24Z
 @flmngr/flmngr-angular	3de527eb58	2026-11-27T05:00:24Z
@@ -1273,8 +1273,8 @@
 @langfuse/client	8da3f76c3a	2026-12-02T09:32:35Z
 @larksuite/cli	02c46feade	2026-11-27T05:00:24Z
 @launchdarkly/js-client-sdk-common	eaf7ae0b5a	2026-12-08T18:02:58.867Z
-@launchdarkly/js-server-sdk-common	51375e75dc	2026-12-01T20:06:18Z
-@launchdarkly/node-server-sdk	20fbd24def	2026-12-01T20:07:59Z
+@launchdarkly/js-server-sdk-common	4f9a90e558	2026-12-08T18:02:10.310Z
+@launchdarkly/node-server-sdk	22f27086c9	2026-12-08T18:04:51.662Z
 @launchdarkly/node-server-sdk-redis	66243fbd87	2026-12-08T18:05:32.004Z
 @launchdarkly/o11y	7498adc58a	2026-11-27T05:00:24Z
 @launchdarkly/openfeature-js-server-common	e35ab399fc	2026-12-08T18:01:32.962Z
@@ -1602,7 +1602,7 @@
 @nuxtjs/eslint-config	aa2e535413	2026-11-29T01:35:38Z
 @nuxtjs/eslint-module	f97c2cc858	2026-11-27T05:00:24Z
 @nx/angular	097abc3015	2026-12-07T19:47:06Z
-@nx/eslint-plugin	097abc3015	2026-12-07T19:45:44Z
+@nx/eslint-plugin	aca2f076e1	2026-12-08T18:24:39.392Z
 @nx/webpack	097abc3015	2026-12-07T19:46:33Z
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
@@ -4593,7 +4593,7 @@ htm	97aac7ab45	2026-11-27T18:37:23Z
 html-dom-parser	a2c2bf4fb5	2026-11-27T18:37:23Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
-html-react-parser	7ad60cad54	2026-11-29T01:35:38Z
+html-react-parser	1981fe3092	2026-12-08T18:15:51.356Z
 html-to-image	4910c7d177	2026-11-27T18:37:23Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z

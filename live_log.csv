@@ -12280,3 +12280,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T19:03:08Z,2026-12-08T18:43:23Z,19.7,@materializeinc/sql-pretty,26.54.0-dev.0.25869,OK,line,0,0,,def-,False,False,30.0
 2026-12-08T19:03:08Z,2026-12-08T18:48:28Z,14.7,@materializeinc/sql-pretty,26.54.0-dev.0.25870,OK,line,0,0,,def-,False,False,30.0
 2026-12-08T19:03:09Z,2026-12-08T18:41:41Z,21.5,eslint-plugin-jest,29.17.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:38Z,2026-12-08T19:17:17Z,15.4,@babel/types,7.29.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:38Z,2026-12-08T19:17:14Z,15.4,@babel/parser,7.29.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:39Z,2026-12-08T19:17:13Z,15.4,@babel/traverse,7.29.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:40Z,2026-12-08T19:17:10Z,15.5,@babel/plugin-transform-typescript,7.29.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:40Z,2026-12-08T18:45:49Z,46.8,@babel/plugin-transform-regenerator,8.1.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:40Z,2026-12-08T19:17:10Z,15.5,@babel/plugin-transform-regenerator,7.29.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:40Z,2026-12-08T19:17:11Z,15.5,@babel/plugin-transform-async-generator-functions,7.29.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:40Z,2026-12-08T19:12:03Z,20.6,@firebase/util,1.15.4-20261208190412,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-08T19:32:41Z,2026-12-08T18:24:05Z,68.6,@cloudflare/vite-plugin,2.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:42Z,2026-12-08T18:15:51Z,76.9,html-react-parser,6.1.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:42Z,2026-12-08T18:24:39Z,68.1,@nx/eslint-plugin,24.2.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:43Z,2026-12-08T18:39:52Z,52.8,@clerk/react,6.20.2-canary.v20261208183611,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:43Z,2026-12-08T18:52:42Z,40.0,@clerk/react,6.20.2-canary.v20261208184658,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:44Z,2026-12-08T18:02:10Z,90.6,@launchdarkly/js-server-sdk-common,2.27.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:32:44Z,2026-12-08T18:04:51Z,87.9,@launchdarkly/node-server-sdk,9.17.3,OK,line,0,0,,GitHub Actions,True,True,30.0
