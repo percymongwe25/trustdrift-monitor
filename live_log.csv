@@ -11837,3 +11837,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T07:32:46Z,2026-12-08T06:50:12Z,42.6,supabase,3.6.0-beta.30,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T07:32:47Z,2026-12-07T18:22:36Z,790.2,@supabase/cli-linux-x64,3.6.0-beta.29,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T07:32:47Z,2026-12-08T06:44:38Z,48.2,@supabase/cli-linux-x64,3.6.0-beta.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T08:02:38Z,2026-12-06T23:32:06Z,1950.5,@openclaw/brave-plugin,2026.12.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T08:02:38Z,2026-12-08T06:32:30Z,90.1,@openclaw/brave-plugin,2026.12.6-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T08:02:39Z,2026-12-07T18:22:06Z,820.5,@supabase/cli-linux-x64-musl,3.6.0-beta.29,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T08:02:39Z,2026-12-08T06:44:37Z,78.0,@supabase/cli-linux-x64-musl,3.6.0-beta.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T08:02:39Z,2026-12-03T07:28:40Z,7234.0,@rspack/cli,2.3.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T08:02:39Z,2026-12-08T07:15:29Z,47.2,@rspack/cli,2.3.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T08:02:40Z,2026-12-07T05:32:54Z,1589.8,vue-component-meta,4.0.0-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T08:02:40Z,2026-12-08T06:38:41Z,84.0,vue-component-meta,4.0.0-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.0
