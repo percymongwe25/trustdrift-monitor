@@ -11789,3 +11789,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T06:02:39Z,2026-12-08T05:00:13Z,62.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208045603-3bc42f31cd2788b5ac1d8d735ffd898e4cd6be38,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T06:02:39Z,2026-12-08T05:05:03Z,57.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208050143-2514a4f3f80c217ebb5125785066dcf3376ee2fc,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T06:02:39Z,2026-12-08T05:14:15Z,48.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208051050-07a84e5df51f1f0c2832e53ffe63433ae9520e65,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T06:32:37Z,2026-12-05T06:11:10Z,4341.5,lucide-react,1.88.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T06:32:37Z,2026-12-08T06:14:50Z,17.8,lucide-react,1.89.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T06:32:37Z,2026-12-08T00:07:21Z,385.3,@materializeinc/sql-pretty,26.54.0-dev.0.25848,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T06:32:37Z,2026-12-08T06:06:07Z,26.5,@materializeinc/sql-pretty,26.54.0-dev.0.25849,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T06:32:37Z,2026-12-08T06:29:42Z,2.9,@materializeinc/sql-pretty,26.54.0-dev.0.25850,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T06:32:37Z,2026-12-08T06:31:32Z,1.1,@materializeinc/sql-pretty,26.54.0-dev.0.25851,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T06:32:39Z,2026-12-08T04:30:57Z,121.7,viem,0.0.0-0ac6a3e265b2280c9526015aeb0e2f84287de317,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T06:32:39Z,2026-12-08T05:18:24Z,74.3,viem,0.0.0-pr-5733-d3ef496,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T06:32:41Z,2026-12-05T06:10:10Z,4342.5,@lucide/vue,1.88.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T06:32:41Z,2026-12-08T06:10:14Z,22.5,@lucide/vue,1.89.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T06:32:42Z,2026-12-07T18:58:01Z,694.7,@shopify/cli,5.2.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T06:32:42Z,2026-12-08T06:19:38Z,13.1,@shopify/cli,0.0.0-nightly-20261208061209,OK,line,0,0,,GitHub Actions,True,True,30.0
