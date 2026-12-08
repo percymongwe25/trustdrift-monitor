@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	464e0d3075	2026-12-08T19:38:36.733Z
+@clerk/react	68651a09ef	2026-12-08T21:44:52.591Z
 @clerk/react-router	bb60f9fe57	2026-12-08T19:38:38.689Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1358,7 +1358,7 @@
 @markuplint/config-presets	baa4e2354f	2026-11-27T05:00:24Z
 @markuplint/file-resolver	00a1354d6d	2026-11-27T05:00:24Z
 @markuplint/html-parser	1476bd7b9b	2026-11-27T05:00:24Z
-@marsidev/react-turnstile	7dc45a6c7f	2026-12-01T01:29:57Z
+@marsidev/react-turnstile	7498adc58a	2026-12-08T21:35:58.380Z
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	bdfee63fd5	2026-11-27T05:00:24Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
@@ -6221,7 +6221,7 @@ sass-embedded-android-x64	0f03721785	2026-11-29T01:35:38Z
 sass-embedded-darwin-arm64	0f03721785	2026-11-28T01:43:37Z
 sass-embedded-darwin-x64	0f03721785	2026-11-28T01:43:37Z
 sass-embedded-linux-arm	0f03721785	2026-11-28T01:43:37Z
-sass-embedded-linux-arm64	0f03721785	2026-11-28T01:43:37Z
+sass-embedded-linux-arm64	71036e6e2b	2026-12-08T21:46:28.983Z
 sass-embedded-linux-ia32	1366fca622	2026-11-28T01:43:37Z
 sass-embedded-linux-musl-arm	0f03721785	2026-11-28T01:43:37Z
 sass-embedded-linux-musl-arm64	0f03721785	2026-11-28T01:43:37Z
