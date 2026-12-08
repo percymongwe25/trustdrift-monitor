@@ -11370,3 +11370,30 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T00:33:15Z,2026-12-07T23:58:50Z,34.4,groq,7.0.0-next-major.20261207235713,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T00:33:15Z,2026-12-08T00:11:35Z,21.7,groq,6.28.0-next.113,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T00:33:17Z,2026-12-08T00:21:13Z,12.1,@google-cloud/tasks,7.4.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-08T01:02:47Z,2026-12-08T00:21:14Z,41.6,google-auth-library,11.4.0,OK,line,0,0,,google-wombot,False,False,30.2
+2026-12-08T01:02:48Z,2026-12-03T18:28:58Z,6153.8,google-logging-utils,2.3.0,OK,line,0,0,,google-wombot,False,False,30.2
+2026-12-08T01:02:48Z,2026-12-08T00:20:46Z,42.0,google-logging-utils,2.4.0,OK,line,0,0,,google-wombot,False,False,30.2
+2026-12-08T01:02:49Z,2026-12-08T00:20:57Z,41.9,proto3-json-serializer,4.2.0,OK,line,0,0,,google-wombot,False,False,30.2
+2026-12-08T01:02:49Z,2026-12-08T00:21:40Z,41.2,google-gax,6.18.0,OK,line,0,0,,google-wombot,False,False,30.2
+2026-12-08T01:02:50Z,2026-12-07T20:08:46Z,294.1,@mastra/pg,0.0.0-native-evented-beta-20261207200306,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T01:02:50Z,2026-12-07T23:40:15Z,82.6,@mastra/pg,0.0.0-native-evented-beta-20261207233548,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T01:02:51Z,2026-12-03T18:30:39Z,6152.2,@google-cloud/pubsub-api,0.9.0,OK,overall,0,0,,google-wombot,False,False,30.2
+2026-12-08T01:02:51Z,2026-12-08T00:21:16Z,41.6,@google-cloud/pubsub-api,0.10.0,OK,overall,0,0,,google-wombot,False,False,30.2
+2026-12-08T01:02:52Z,2026-12-08T00:16:34Z,46.3,@google-cloud/logging-api,0.6.0,OK,overall,0,0,,google-wombot,False,False,30.2
+2026-12-08T01:02:52Z,2026-12-01T16:45:11Z,9137.7,@formatjs/cli,6.23.2,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T01:02:52Z,2026-12-08T00:07:49Z,55.0,@formatjs/cli,6.23.3,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T01:02:55Z,2026-12-07T22:11:06Z,171.8,mastra,1.42.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T01:02:55Z,2026-12-07T23:52:32Z,70.4,mastra,0.0.0-native-evented-beta-20261207233548,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T01:03:03Z,2026-12-05T23:40:42Z,2962.4,react-native-enriched-markdown,1.3.0-nightly-20261205-5ae58ad4c,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T01:03:03Z,2026-12-07T23:42:09Z,80.9,react-native-enriched-markdown,1.3.0-nightly-20261207-ec66c2016,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T01:03:04Z,2026-12-07T01:13:07Z,1429.9,@ckeditor/ckeditor5-image,0.0.0-nightly-20261207.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T01:03:04Z,2026-12-08T00:14:53Z,48.2,@ckeditor/ckeditor5-image,49.2.1-alpha.3,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T01:03:06Z,2026-12-07T01:12:40Z,1430.4,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261207.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T01:03:06Z,2026-12-08T00:13:04Z,50.0,@ckeditor/ckeditor5-remove-format,49.2.1-alpha.3,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T01:03:06Z,2026-12-07T01:12:55Z,1430.2,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261207.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T01:03:06Z,2026-12-08T00:15:09Z,48.0,@ckeditor/ckeditor5-markdown-gfm,49.2.1-alpha.3,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T01:03:08Z,2026-12-07T01:13:45Z,1429.4,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261207.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T01:03:08Z,2026-12-08T00:14:08Z,49.0,@ckeditor/ckeditor5-easy-image,49.2.1-alpha.3,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T01:03:09Z,2026-12-01T16:46:32Z,9136.6,@formatjs/cli-lib,10.6.2,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T01:03:09Z,2026-12-08T00:07:45Z,55.4,@formatjs/cli-lib,10.6.3,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T01:03:09Z,2026-12-08T00:21:47Z,41.4,@google-analytics/data,7.4.0,OK,line,0,0,,google-wombot,False,False,30.2
