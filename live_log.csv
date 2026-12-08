@@ -11446,3 +11446,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T01:33:04Z,2026-12-08T01:24:00Z,9.1,@databricks/databricks-sql-kernel-linux-arm64-gnu,1.6.0,OK,line,0,0,,GitHub Actions,True,False,29.9
 2026-12-08T01:33:05Z,2026-12-08T00:13:40Z,79.4,viem,0.0.0-71b04c19db1d6ab2fcf9fca8b7a23623e817122f,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-08T01:33:05Z,2026-12-08T00:54:27Z,38.6,viem,0.0.0-a48f91e129f3d438343eb5b22ddc2ecc1d8a48f3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T02:03:00Z,2026-12-08T01:05:41Z,57.3,@aws-crypto/crc32c,6.0.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.0

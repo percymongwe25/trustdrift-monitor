@@ -253,7 +253,7 @@
 @aws-amplify/schema-generator	4c8c7fa873	2026-11-27T05:00:24Z
 @aws-cdk/cloud-assembly-api	2cf98bf3cc	2026-11-27T05:00:24Z
 @aws-crypto/crc32	d36d1dd956	2026-12-08T01:05:40Z
-@aws-crypto/crc32c	be2b7606b6	2026-11-27T05:00:24Z
+@aws-crypto/crc32c	d36d1dd956	2026-12-08T01:05:41Z
 @aws-crypto/hkdf-node	d1e793fb35	2026-11-27T05:00:24Z
 @aws-crypto/kdf-ctr-mode-node	d1e793fb35	2026-11-27T05:00:24Z
 @aws-crypto/sha256-browser	d36d1dd956	2026-12-08T01:06:08Z
