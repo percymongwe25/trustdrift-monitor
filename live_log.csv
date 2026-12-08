@@ -12233,3 +12233,50 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T18:32:59Z,2026-12-08T18:29:13Z,3.8,@graphql-yoga/plugin-defer-stream,4.2.0-rc-20261208182527-cffc38ae2065c21a8e2707b9d1b4664cac1840c7,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-08T18:33:00Z,2026-12-08T17:48:57Z,44.1,@backstage/backend-plugin-api,1.12.1-next.2,OK,line,0,0,,patriko,False,False,30.1
 2026-12-08T18:33:02Z,2026-12-08T18:25:01Z,8.0,@mintlify/cli,4.1.147,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-08T19:02:40Z,2026-12-08T18:45:41Z,17.0,@babel/types,8.1.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:41Z,2026-12-08T18:45:38Z,17.0,@babel/parser,8.1.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:41Z,2026-12-08T18:45:38Z,17.1,@babel/traverse,8.1.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:41Z,2026-12-08T18:45:36Z,17.1,@babel/plugin-transform-typescript,8.1.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:42Z,2026-12-08T18:45:50Z,16.9,@babel/plugin-transform-modules-systemjs,8.1.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:42Z,2026-12-08T18:27:42Z,35.0,stripe,23.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:43Z,2026-12-08T18:12:39Z,50.1,@dynamic-labs/sdk-api-core,0.218.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T19:02:43Z,2026-12-08T18:23:02Z,39.7,mint,4.3.147,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T19:02:43Z,2026-12-08T18:23:33Z,39.2,r-json,1.3.3,OK,line,0,0,,ionicabizau,False,False,30.0
+2026-12-08T19:02:44Z,2026-12-08T18:08:57Z,53.8,@launchdarkly/openfeature-node-server,2.1.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:44Z,2026-12-08T17:44:11Z,78.5,@renovatebot/base-image,14.8.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:44Z,2026-12-08T18:46:21Z,16.4,@renovatebot/base-image,14.8.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:44Z,2026-12-08T17:59:29Z,63.2,@backstage/plugin-catalog-node,4.0.0-next.1,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-08T19:02:45Z,2026-12-08T17:49:40Z,73.1,@backstage/cli,0.37.0-next.1,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-08T19:02:53Z,2026-12-08T17:51:53Z,71.0,@backstage/eslint-plugin,0.4.0-next.0,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-08T19:02:53Z,2026-12-08T18:45:01Z,17.9,@privy-io/expo,0.81.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T19:02:54Z,2026-12-08T18:05:32Z,57.4,@launchdarkly/node-server-sdk-redis,4.5.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:54Z,2026-12-08T18:01:32Z,61.4,@launchdarkly/openfeature-js-server-common,2.2.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:54Z,2026-12-08T17:54:27Z,68.4,@backstage/core-app-api,1.20.9-next.2,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:02:55Z,2026-12-08T18:44:31Z,18.4,@salesforce/plugin-data,5.1.37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:02:56Z,2026-12-08T18:09:32Z,53.4,@backstage/test-utils,1.8.1-next.2,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:02:58Z,2026-12-08T17:51:51Z,71.1,@backstage/cli-module-new,0.1.10-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:02:58Z,2026-12-08T17:48:20Z,74.6,@backstage/cli-defaults,0.1.9-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:02:58Z,2026-12-08T17:49:52Z,73.1,@backstage/cli-module-build,0.2.0-next.1,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-08T19:02:59Z,2026-12-08T17:49:59Z,73.0,@backstage/cli-module-config,0.1.10-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:02:59Z,2026-12-08T17:50:08Z,72.9,@backstage/cli-module-test-jest,0.1.9-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:00Z,2026-12-08T17:50:09Z,72.8,@backstage/cli-module-lint,0.1.8-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:00Z,2026-12-08T17:49:12Z,73.8,@backstage/cli-module-maintenance,0.1.8-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:01Z,2026-12-08T17:48:54Z,74.1,@backstage/cli-module-migrate,0.2.4-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:01Z,2026-12-08T17:50:03Z,73.0,@backstage/cli-module-github,0.1.7-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:01Z,2026-12-08T17:53:20Z,69.7,@backstage/cli-module-auth,0.1.7-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:01Z,2026-12-08T17:49:34Z,73.4,@backstage/cli-module-info,0.1.7-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:02Z,2026-12-08T17:49:41Z,73.3,@backstage/cli-module-translations,0.1.7-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:02Z,2026-12-08T18:05:26Z,57.6,@backstage/plugin-proxy-backend,0.6.21-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:03Z,2026-12-08T17:52:49Z,70.2,@backstage/plugin-auth-backend-module-guest-provider,0.2.26-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:03Z,2026-12-08T18:06:06Z,57.0,@envelop/response-cache,10.0.2-alpha-20261208180335-8fa1ef64768e47527ae4bc49404cb6be5e2712d5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:03:03Z,2026-12-08T18:24:59Z,38.1,@envelop/response-cache,10.0.2-alpha-20261208181942-7ad27ea5724ddbfcc43737d9ec77406bf41077f1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:03:03Z,2026-12-08T18:28:03Z,35.0,@envelop/response-cache,10.0.2-rc-20261208182527-cffc38ae2065c21a8e2707b9d1b4664cac1840c7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:03:03Z,2026-12-08T19:01:16Z,1.8,@envelop/response-cache,10.0.2-alpha-20261208185751-bb675a500502658b7145b797cc8476d802903c57,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:03:05Z,2026-12-08T17:55:21Z,67.7,@backstage/plugin-auth-backend-module-github-provider,0.5.10-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:05Z,2026-12-08T17:49:02Z,74.0,@backstage/backend-test-utils,1.13.0-next.2,OK,line,0,0,,patriko,False,False,30.0
+2026-12-08T19:03:07Z,2026-12-08T18:42:45Z,20.4,@clerk/react-router,3.7.18-canary.v20261208183611,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:03:07Z,2026-12-08T18:50:49Z,12.3,@clerk/react-router,3.7.18-canary.v20261208184658,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T19:03:08Z,2026-12-08T18:31:37Z,31.5,@materializeinc/sql-pretty,26.54.0-dev.0.25868,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T19:03:08Z,2026-12-08T18:43:23Z,19.7,@materializeinc/sql-pretty,26.54.0-dev.0.25869,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T19:03:08Z,2026-12-08T18:48:28Z,14.7,@materializeinc/sql-pretty,26.54.0-dev.0.25870,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T19:03:09Z,2026-12-08T18:41:41Z,21.5,eslint-plugin-jest,29.17.3,OK,line,0,0,,GitHub Actions,True,True,30.0
