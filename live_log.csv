@@ -11642,3 +11642,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T03:59:25Z,2026-12-08T03:44:04Z,15.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208034042-535e6ebc1f458556fdc9be1bc230be3d9e257fe1,OK,line,0,0,,GitHub Actions,True,True,26.6
 2026-12-08T03:59:26Z,2026-12-07T06:09:49Z,1309.6,@oh-my-pi/pi-coding-agent,19.4.8,OK,line,0,0,,GitHub Actions,True,True,26.6
 2026-12-08T03:59:26Z,2026-12-08T03:42:43Z,16.7,@oh-my-pi/pi-coding-agent,19.4.9,OK,line,0,0,,GitHub Actions,True,True,26.6
+2026-12-08T04:12:01Z,2026-12-08T03:53:55Z,18.1,@typescript-eslint/types,8.75.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-08T04:12:01Z,2026-12-08T03:53:37Z,18.4,@typescript-eslint/typescript-estree,8.75.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-08T04:12:02Z,2026-12-08T03:54:00Z,18.0,@typescript-eslint/visitor-keys,8.75.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-08T04:12:03Z,2026-12-08T03:53:43Z,18.3,@typescript-eslint/scope-manager,8.75.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-08T04:12:03Z,2026-12-08T03:53:29Z,18.6,@typescript-eslint/utils,8.75.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-08T04:12:04Z,2026-12-08T03:53:30Z,18.6,@typescript-eslint/parser,8.75.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-08T04:12:05Z,2026-12-08T03:54:59Z,17.1,@typescript-eslint/type-utils,8.75.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-08T04:12:05Z,2026-12-08T03:53:10Z,18.9,@typescript-eslint/project-service,8.75.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-08T04:12:05Z,2026-12-08T03:55:12Z,16.9,@typescript-eslint/eslint-plugin,8.75.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-08T04:12:06Z,2026-12-08T03:54:19Z,17.8,typescript-eslint,8.75.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,12.6
