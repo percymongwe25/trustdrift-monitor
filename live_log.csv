@@ -11322,3 +11322,51 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T00:02:50Z,2026-12-07T22:35:32Z,87.3,@sentry/mcp-server,4.7.0,OK,line,0,0,,sentry-bot,False,False,30.0
 2026-12-08T00:02:50Z,2026-12-07T02:29:19Z,1293.5,@forge/api,8.6.0,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-08T00:02:50Z,2026-12-07T23:07:41Z,55.2,@forge/api,8.6.1-next.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T00:32:37Z,2026-12-08T00:20:40Z,12.0,gaxios,8.4.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-08T00:32:38Z,2026-12-07T17:36:14Z,416.4,next,16.6.0-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:32:38Z,2026-12-08T00:00:18Z,32.3,next,16.6.0-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:32:57Z,2026-12-08T00:13:07Z,19.8,@google-cloud/projectify,6.3.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-08T00:32:57Z,2026-12-06T00:03:18Z,2909.6,@hono/vite-build,1.12.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:32:57Z,2026-12-08T00:22:10Z,10.8,@hono/vite-build,1.13.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:32:57Z,2026-12-08T00:19:28Z,13.5,@google-cloud/spanner-api,0.7.0,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-08T00:32:57Z,2026-12-07T01:15:40Z,1397.3,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261207.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-08T00:32:57Z,2026-12-08T00:16:25Z,16.5,@ckeditor/ckeditor5-format-painter,49.2.1-alpha.3,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-08T00:32:59Z,2026-12-07T22:27:25Z,125.6,@clerk/react-router,3.7.18-canary.v20261207221938,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:32:59Z,2026-12-07T23:29:22Z,63.6,@clerk/react-router,3.7.18-canary.v20261207232349,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:32:59Z,2026-12-08T00:20:35Z,12.4,@google-cloud/cloudbuild,6.6.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-08T00:33:00Z,2026-12-07T22:37:31Z,115.5,@materializeinc/sql-pretty,26.54.0-dev.0.25846,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T00:33:00Z,2026-12-08T00:04:48Z,28.2,@materializeinc/sql-pretty,26.54.0-dev.0.25847,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T00:33:00Z,2026-12-08T00:07:21Z,25.6,@materializeinc/sql-pretty,26.54.0-dev.0.25848,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T00:33:01Z,2026-12-07T23:10:32Z,82.5,react-error-boundary,6.1.7,OK,line,0,0,,brianvaughn,False,False,30.0
+2026-12-08T00:33:01Z,2026-12-04T23:33:23Z,4379.6,react-native-screens,4.32.0-nightly-20261204-ad6f2c68b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:01Z,2026-12-07T23:32:02Z,61.0,react-native-screens,4.32.0-nightly-20261207-a3d0629b2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:02Z,2026-12-04T23:37:21Z,4375.7,react-native-reanimated,4.9.0-nightly-20261204-1cd0ba2bc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:02Z,2026-12-07T23:38:22Z,54.7,react-native-reanimated,4.9.0-nightly-20261207-8bb2121d9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:03Z,2026-12-04T23:41:26Z,4371.6,react-native-worklets,0.15.0-nightly-20261204-1cd0ba2bc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:03Z,2026-12-07T23:41:56Z,51.1,react-native-worklets,0.15.0-nightly-20261207-8bb2121d9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:04Z,2026-12-08T00:14:59Z,18.1,@google-cloud/pubsub,6.5.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-08T00:33:06Z,2026-12-07T22:32:55Z,120.2,viem,0.0.0-e4f618669ccdd28e6d09b585947c01009e36cdf2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:06Z,2026-12-08T00:08:59Z,24.1,viem,0.0.0-pr-5762-3554562,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:06Z,2026-12-08T00:13:40Z,19.4,viem,0.0.0-71b04c19db1d6ab2fcf9fca8b7a23623e817122f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:08Z,2026-12-03T01:54:11Z,7119.0,@apollo/client,4.3.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:08Z,2026-12-08T00:00:35Z,32.6,@apollo/client,4.4.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:10Z,2026-12-07T13:02:41Z,690.5,@upstash/redis,0.0.0-ci.960e3cb54d71605087d93a9b5e2f1c76a00efc79-20261207130007,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:10Z,2026-12-08T00:31:14Z,1.9,@upstash/redis,0.0.0-ci.960e3cb54d71605087d93a9b5e2f1c76a00efc79-20261208002814,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:10Z,2026-12-08T00:11:50Z,21.3,@google-cloud/bigquery,9.7.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-08T00:33:11Z,2026-12-07T17:27:05Z,426.1,@next/bundle-analyzer,16.6.0-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:11Z,2026-12-07T23:55:06Z,38.1,@next/bundle-analyzer,16.6.0-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:12Z,2026-12-08T00:19:08Z,14.1,@google-cloud/secret-manager,8.1.0,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-08T00:33:12Z,2026-12-07T22:24:54Z,128.3,@clerk/react,6.20.2-canary.v20261207221938,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:12Z,2026-12-07T23:29:22Z,63.8,@clerk/react,6.20.2-canary.v20261207232349,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:13Z,2026-12-03T18:31:49Z,6121.4,@google-cloud/sql,0.33.0,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-08T00:33:13Z,2026-12-08T00:22:03Z,11.2,@google-cloud/sql,0.34.0,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-08T00:33:13Z,2026-12-07T22:02:09Z,151.1,slate-react,0.147.9-20261207215752,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:13Z,2026-12-07T23:31:01Z,62.2,slate-react,0.147.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:14Z,2026-12-08T00:13:23Z,19.9,@google-cloud/logging,12.4.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-08T00:33:15Z,2026-12-08T00:16:21Z,16.9,@google-cloud/firestore-api,0.8.0,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-08T00:33:15Z,2026-12-07T16:58:38Z,454.6,groq,7.0.0-next-major.20261207165557,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-08T00:33:15Z,2026-12-07T23:14:55Z,78.3,groq,6.28.0-next.112,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:15Z,2026-12-07T23:29:25Z,63.8,groq,7.0.0-next-major.20261207232504,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:15Z,2026-12-07T23:58:50Z,34.4,groq,7.0.0-next-major.20261207235713,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:15Z,2026-12-08T00:11:35Z,21.7,groq,6.28.0-next.113,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:33:17Z,2026-12-08T00:21:13Z,12.1,@google-cloud/tasks,7.4.0,OK,line,0,0,,google-wombot,False,False,30.0
