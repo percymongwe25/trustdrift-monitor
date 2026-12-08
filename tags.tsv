@@ -90,7 +90,7 @@
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	35243c880a	2026-12-04T21:37:39Z
-@analogjs/vite-plugin-angular	7ba24ff082	2026-12-08T01:30:42Z
+@analogjs/vite-plugin-angular	2acb17d802	2026-12-08T16:26:34.225Z
 @analogjs/vitest-angular	7ba24ff082	2026-12-08T01:30:20Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
@@ -809,7 +809,7 @@
 @deepseek-ai/libreoffice-kit	ac617cb6c6	2026-12-01T08:33:15Z
 @definitelytyped/typescript-versions	849e4d1b40	2026-11-27T05:00:24Z
 @depay/web3-mock-evm	9a0062167a	2026-11-27T05:00:24Z
-@depot/cli	779e29e4e6	2026-12-08T01:05:32Z
+@depot/cli	b74759676a	2026-12-08T16:35:04.870Z
 @derekstride/tree-sitter-sql	0ea0821aac	2026-11-27T05:00:24Z
 @descope/escape-markdown	1ed38b6308	2026-12-07T14:30:41Z
 @devcontainers/cli	47f4902fc9	2026-12-04T14:49:38Z
@@ -1365,7 +1365,7 @@
 @mastra/client-js	43312d395a	2026-12-08T13:41:24.568Z
 @mastra/libsql	13587bae09	2026-12-08T13:40:53.816Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	7da744d708	2026-12-08T13:41:34.503Z
+@mastra/pg	8b4e11cdd4	2026-12-08T16:35:14.499Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	092e60a2da	2026-12-06T19:16:09Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	20eb459bb4	2026-12-08T14:09:21.174Z
+@openai/codex-responses-api-proxy	d968aa89cf	2026-12-08T16:58:23.158Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1945,7 +1945,7 @@
 @redocly/mock-server	187518efd6	2026-12-08T15:43:30.021Z
 @redocly/openapi-core	a8ef4a4ee1	2026-12-08T09:20:26.488Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
-@redocly/respect-core	a8ef4a4ee1	2026-12-08T09:20:25Z
+@redocly/respect-core	5fc8ef40e3	2026-12-08T16:35:16.051Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
 @reductoai/portable-fonts	2d5d5e8113	2026-11-27T08:52:51Z
 @refinedev/nextjs-router	88a3ef782f	2026-11-27T08:52:51Z
@@ -2045,7 +2045,7 @@
 @sanity-labs/groq-wasm	551f503d8e	2026-11-27T08:52:51Z
 @sanity/bifur-client	80145a1128	2026-11-29T01:35:38Z
 @sanity/blueprints-parser	d55890442d	2026-12-03T15:00:47Z
-@sanity/cli	9d0bd4e826	2026-12-04T19:05:00Z
+@sanity/cli	877e717bc7	2026-12-08T16:18:08.114Z
 @sanity/cli-core	d456b8c32e	2026-12-04T15:59:05Z
 @sanity/client	643a013508	2026-12-04T12:39:48Z
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
@@ -4177,7 +4177,7 @@ eslint-plugin-react	c4b93c62de	2026-11-27T18:37:23Z
 eslint-plugin-react-compiler	b23bb11707	2026-11-27T18:37:23Z
 eslint-plugin-react-debug	813ea7a034	2026-12-02T15:13:32Z
 eslint-plugin-react-dom	813ea7a034	2026-12-02T15:11:54Z
-eslint-plugin-react-hooks	d0d561003d	2026-12-07T16:21:38Z
+eslint-plugin-react-hooks	1b3e8caa8f	2026-12-08T16:25:36.141Z
 eslint-plugin-react-hooks-extra	738da6c19b	2026-11-27T18:37:23Z
 eslint-plugin-react-jsx	e8437ae39a	2026-12-02T15:12:42Z
 eslint-plugin-react-naming-convention	813ea7a034	2026-12-02T15:11:11Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	a9c77beed2	2026-11-27T18:37:23Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	64cc62192a	2026-12-08T13:51:00.679Z
+mastra	e20da964a3	2026-12-08T16:42:07.149Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -5795,7 +5795,7 @@ rc9	2d66efedb7	2026-11-28T01:43:37Z
 rdfxml-streaming-parser	4b3291d985	2026-11-28T01:43:37Z
 re-reselect	d0318a8cab	2026-11-28T01:43:37Z
 reachdown	f24908651f	2026-11-28T01:43:37Z
-react	b510bffbfe	2026-12-07T16:20:33Z
+react	4cc3886dc9	2026-12-08T16:22:46.955Z
 react-ace	fecabafb61	2026-11-28T01:43:37Z
 react-aria	88326c6b15	2026-12-02T17:18:33Z
 react-async-hook	1e2a2dc6ff	2026-11-28T01:43:37Z
@@ -5834,7 +5834,7 @@ react-docgen-typescript	fc71b2cf96	2026-11-28T01:43:37Z
 react-docgen-typescript-loader	b7452cf414	2026-11-28T01:43:37Z
 react-docgen-typescript-plugin	7c3af9a2f4	2026-11-28T01:43:37Z
 react-doctor	3a370e8ed4	2026-12-01T11:14:06Z
-react-dom	b510bffbfe	2026-12-07T16:22:37Z
+react-dom	4cc3886dc9	2026-12-08T16:23:00.933Z
 react-draggable	8ef9104c19	2026-11-29T01:35:38Z
 react-easy-router	4492737c0e	2026-11-28T01:43:37Z
 react-element-to-jsx-string	75c4988749	2026-11-28T01:43:37Z
@@ -5862,7 +5862,7 @@ react-inlinesvg	9f09264ff1	2026-11-29T01:35:38Z
 react-innertext	5b4584953b	2026-11-28T01:43:37Z
 react-input-autosize	ada7a57f4e	2026-11-28T01:43:37Z
 react-intl	9de531847e	2026-12-01T16:44:45Z
-react-is	b510bffbfe	2026-12-07T16:21:54Z
+react-is	4cc3886dc9	2026-12-08T16:23:51.347Z
 react-json-pretty	4492737c0e	2026-11-29T01:35:38Z
 react-json-tree	2ee1a8fe6f	2026-11-29T01:35:38Z
 react-json-view	286a86a2e7	2026-11-28T01:43:37Z
@@ -5936,7 +5936,7 @@ react-qr-code	4492737c0e	2026-11-28T01:43:37Z
 react-quill	541df6cc89	2026-11-28T01:43:37Z
 react-reconciler	e15192e01c	2026-12-08T16:22:56.556Z
 react-redux	11b7ab5c6e	2026-11-28T01:43:37Z
-react-refresh	aea6403b6f	2026-12-07T16:21:15Z
+react-refresh	358c768c2a	2026-12-08T16:28:01.866Z
 react-refresh-typescript	45af723e65	2026-11-29T01:35:38Z
 react-render-to-markdown	d129ba4521	2026-11-28T01:43:37Z
 react-resizable-panels	b3c147a754	2026-12-07T23:26:33Z
