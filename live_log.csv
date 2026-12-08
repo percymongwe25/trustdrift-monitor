@@ -11960,3 +11960,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T10:02:49Z,2026-12-08T09:31:11Z,31.6,rolldown-plugin-dts,0.30.5,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-08T10:02:50Z,2026-12-08T09:14:31Z,48.3,@trpc/server,11.36.8,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-08T10:02:51Z,2026-12-08T09:09:03Z,53.8,@trpc/client,11.36.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T10:32:38Z,2026-12-08T10:10:17Z,22.4,@tybys/wasm-util,0.11.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,29.9
+2026-12-08T10:32:38Z,2026-12-08T10:19:01Z,13.6,@algolia/autocomplete-plugin-algolia-insights,1.19.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T10:32:39Z,2026-12-08T09:41:40Z,51.0,langium,4.5.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T10:32:39Z,2026-12-08T09:13:50Z,78.8,@redocly/cli,1.34.25,OK,line,0,1,maint_added,GitHub Actions,True,True,29.9
+2026-12-08T10:32:39Z,2026-12-08T09:24:29Z,68.2,@redocly/cli,2.88.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T10:32:42Z,2026-12-08T09:15:40Z,77.0,@clerk/react,6.20.2-canary.v20261208091032,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T10:32:43Z,2026-12-08T09:35:06Z,57.6,@openclaw/brave-plugin,2026.12.5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T10:32:43Z,2026-12-08T10:12:47Z,19.9,groq,6.28.0-next.127,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T10:32:43Z,2026-12-08T10:24:20Z,8.4,groq,7.0.0-next-major.20261208102141,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T10:32:44Z,2026-12-08T09:37:07Z,55.6,@rsbuild/core,2.3.9,OK,line,0,0,,GitHub Actions,True,True,29.9
