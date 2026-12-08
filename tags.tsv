@@ -127,7 +127,7 @@
 @angular/compiler-cli	8df41a3b88	2026-12-02T16:07:23Z
 @angular/core	8df41a3b88	2026-12-02T16:08:29Z
 @angular/elements	5e0aa6e4f0	2026-12-02T16:07:30Z
-@angular/fire	54e325c848	2026-12-04T00:27:45Z
+@angular/fire	f85e44ba92	2026-12-08T00:24:48Z
 @angular/forms	8df41a3b88	2026-12-02T16:10:06Z
 @angular/google-maps	a214828bc2	2026-12-02T09:58:18Z
 @angular/language-service	8df41a3b88	2026-12-02T16:07:40Z
@@ -197,7 +197,7 @@
 @applitools/logger	4797723dd8	2026-12-01T11:36:44Z
 @aptos-labs/aptos-cli	246b46aea8	2026-11-29T01:35:38Z
 @aptos-labs/aptos-client	90147a7ff5	2026-11-29T01:35:38Z
-@archildata/api-types	b461b24fec	2026-12-07T22:51:45Z
+@archildata/api-types	1ef7e3661e	2026-12-08T01:18:48Z
 @architect/asap	16a8296241	2026-11-27T05:00:24Z
 @architect/parser	e07d1cde91	2026-11-27T05:00:24Z
 @arcjet/cache	1fc030947c	2026-11-27T05:00:24Z
@@ -252,14 +252,14 @@
 @aws-amplify/client-config	eeac9e2d08	2026-11-27T05:00:24Z
 @aws-amplify/schema-generator	4c8c7fa873	2026-11-27T05:00:24Z
 @aws-cdk/cloud-assembly-api	2cf98bf3cc	2026-11-27T05:00:24Z
-@aws-crypto/crc32	be2b7606b6	2026-11-27T05:00:24Z
+@aws-crypto/crc32	d36d1dd956	2026-12-08T01:05:40Z
 @aws-crypto/crc32c	be2b7606b6	2026-11-27T05:00:24Z
 @aws-crypto/hkdf-node	d1e793fb35	2026-11-27T05:00:24Z
 @aws-crypto/kdf-ctr-mode-node	d1e793fb35	2026-11-27T05:00:24Z
-@aws-crypto/sha256-browser	be2b7606b6	2026-11-27T05:00:24Z
-@aws-crypto/sha256-js	be2b7606b6	2026-11-27T05:00:24Z
-@aws-crypto/supports-web-crypto	be2b7606b6	2026-11-27T05:00:24Z
-@aws-crypto/util	be2b7606b6	2026-11-27T05:00:24Z
+@aws-crypto/sha256-browser	d36d1dd956	2026-12-08T01:06:08Z
+@aws-crypto/sha256-js	d36d1dd956	2026-12-08T01:06:04Z
+@aws-crypto/supports-web-crypto	d36d1dd956	2026-12-08T01:05:56Z
+@aws-crypto/util	d36d1dd956	2026-12-08T01:05:36Z
 @aws-lite/client	fcb55b4403	2026-11-29T01:35:38Z
 @aws-sdk/client-acm	22077a1e9a	2026-12-07T19:40:48Z
 @aws-sdk/client-api-gateway	655d1e71ea	2026-12-07T19:40:24Z
@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	941663db40	2026-12-08T00:14:08Z
-@ckeditor/ckeditor5-format-painter	941663db40	2026-12-08T00:16:25Z
+@ckeditor/ckeditor5-format-painter	9798cc17b6	2026-12-08T01:16:15Z
 @ckeditor/ckeditor5-image	941663db40	2026-12-08T00:14:53Z
 @ckeditor/ckeditor5-markdown-gfm	941663db40	2026-12-08T00:15:09Z
 @ckeditor/ckeditor5-remove-format	941663db40	2026-12-08T00:13:04Z
@@ -701,8 +701,8 @@
 @darabonba/typescript	3fc7e1f357	2026-11-27T05:00:24Z
 @darraghor/eslint-plugin-nestjs-typed	8ea139f422	2026-11-27T05:00:24Z
 @databases/sql	6885696bb1	2026-11-29T01:35:38Z
-@databricks/databricks-sql-kernel-linux-arm64-gnu	e88be107ec	2026-11-27T05:00:24Z
-@databricks/databricks-sql-kernel-linux-x64-gnu	e88be107ec	2026-11-27T05:00:24Z
+@databricks/databricks-sql-kernel-linux-arm64-gnu	5afa8cf745	2026-12-08T01:24:00Z
+@databricks/databricks-sql-kernel-linux-x64-gnu	5afa8cf745	2026-12-08T01:24:12Z
 @databricks/databricks-sql-kernel-linux-x64-musl	e88be107ec	2026-11-27T05:00:24Z
 @databricks/sql	7b868907e2	2026-11-27T05:00:24Z
 @datadog/datadog-api-client	9604b120e7	2026-11-29T01:35:38Z
@@ -1056,7 +1056,7 @@
 @google-analytics/data	cdc35831fc	2026-12-08T00:21:47Z
 @google-automations/git-file-utils	a092ffd5eb	2026-12-07T22:02:18Z
 @google-cloud/bigquery	c895ebd73e	2026-12-08T00:11:50Z
-@google-cloud/bigquery-storage-api	9a7effe53e	2026-11-27T05:00:24Z
+@google-cloud/bigquery-storage-api	ed8316d9c5	2026-12-08T00:15:29Z
 @google-cloud/cloud-sql-connector	5a8b40c121	2026-11-29T01:35:38Z
 @google-cloud/cloudbuild	d5f4e94293	2026-12-08T00:20:35Z
 @google-cloud/firestore	3c403d618e	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	a76f82a813	2026-12-08T00:01:30Z
+@graphql-mesh/string-interpolation	f1a735fe5e	2026-12-08T01:24:40Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	f557edf983	2026-12-07T12:06:05Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	0c118fd005	2026-12-07T12:07:40Z
-@strapi/logger	d2c1dde206	2026-12-07T17:39:18Z
-@strapi/typescript-utils	d2c1dde206	2026-12-07T17:40:19Z
+@strapi/logger	d0f61b9c99	2026-12-08T00:30:21Z
+@strapi/typescript-utils	d0f61b9c99	2026-12-08T00:32:55Z
 @streamdown/math	7b736f5fec	2026-11-27T08:52:51Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
@@ -2419,7 +2419,7 @@
 @swc/core-win32-ia32-msvc	16a8900c09	2026-12-05T05:56:24Z
 @swc/core-win32-x64-msvc	16a8900c09	2026-12-05T05:56:24Z
 @symfony/webpack-encore	b1b9f7da5d	2026-11-27T08:52:51Z
-@syncfusion/ej2-calendars	e53f09a89d	2026-12-01T01:04:26Z
+@syncfusion/ej2-calendars	1d160325ef	2026-12-08T01:27:09Z
 @syncfusion/ej2-file-utils	9e88a4997f	2026-11-27T08:52:51Z
 @syncfusion/ej2-markdown-converter	9e88a4997f	2026-11-27T08:52:51Z
 @szmarczak/http-timer	9a34bce565	2026-11-27T08:52:51Z
@@ -5283,7 +5283,7 @@ mri	845d7d0f5a	2026-11-29T01:35:38Z
 msgpackr-extract	cd95d50997	2026-11-27T18:37:23Z
 msnodesqlv8	06acfcdb03	2026-11-27T18:37:23Z
 mssql	2d06eeaa48	2026-12-02T10:55:34Z
-msw	d2aeecc539	2026-12-05T01:22:43Z
+msw	6665c0ab5b	2026-12-08T01:17:23Z
 msw-storybook-addon	1710f3b81a	2026-11-27T18:37:23Z
 mu2	74a09a758d	2026-11-27T18:37:23Z
 muggle-string	f9005effb7	2026-11-28T18:10:42Z
@@ -5354,7 +5354,7 @@ ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
 nitro	e89412a0b4	2026-11-28T01:43:37Z
-nitro-nightly	a2311a608e	2026-12-07T20:42:07Z
+nitro-nightly	79ff3ef2ad	2026-12-08T01:27:24Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
 nock	f321708ea8	2026-11-28T14:16:18Z
@@ -5885,7 +5885,7 @@ react-native	b538478558	2026-12-07T14:55:31Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
-react-native-audio-api	4eedbee3b4	2026-12-07T00:19:23Z
+react-native-audio-api	63451e036a	2026-12-08T00:17:13Z
 react-native-base64	7752b9f2a2	2026-11-28T01:43:37Z
 react-native-builder-bob	837c287bed	2026-11-28T01:43:37Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z
@@ -6118,7 +6118,7 @@ remark-rehype	b53b2bf53d	2026-11-29T01:35:38Z
 remark-stringify	3c1fcf1ac9	2026-11-28T01:43:37Z
 remeda	512524fc51	2026-11-28T01:43:37Z
 remend	c84a2eb035	2026-11-28T01:43:37Z
-remix-auth	9a34bce565	2026-12-03T21:13:25Z
+remix-auth	3939af18b8	2026-12-08T01:04:48Z
 remix-i18next	c0a8924508	2026-12-02T15:18:03Z
 remix-utils	1ed1e6e15b	2026-11-28T01:43:37Z
 remove	0ff471f5e2	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	7f47f5fc7a	2026-12-08T00:13:40Z
+viem	1829fc7616	2026-12-08T00:54:27Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
