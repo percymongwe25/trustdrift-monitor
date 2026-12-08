@@ -11949,3 +11949,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T09:32:55Z,2026-12-07T19:03:21Z,869.6,@medusajs/caching-redis,2.24.0-preview-20261207185359,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T09:32:55Z,2026-12-08T08:49:49Z,43.1,@medusajs/caching-redis,2.24.0-snapshot-20261208083946,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T09:32:55Z,2026-12-08T09:13:36Z,19.3,@medusajs/caching-redis,2.24.0-snapshot-20261208090707,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T10:02:44Z,2026-12-08T08:49:34Z,73.2,@medusajs/test-utils,2.24.0-snapshot-20261208083946,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T10:02:44Z,2026-12-08T09:13:41Z,49.0,@medusajs/test-utils,2.24.0-snapshot-20261208090707,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T10:02:45Z,2026-12-08T09:55:39Z,7.1,@grafana/e2e-selectors,13.1.12,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T10:02:46Z,2026-12-08T09:22:45Z,40.0,windmill-client,1.904.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T10:02:46Z,2026-12-08T09:55:37Z,7.2,@progress/kendo-react-dateinputs,19.0.0-develop.3,OK,overall,0,0,,GitHub Actions,True,False,30.1
+2026-12-08T10:02:48Z,2026-12-08T09:15:42Z,47.1,@clerk/react-router,3.7.18-canary.v20261208091032,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T10:02:48Z,2026-12-08T09:14:50Z,48.0,@redocly/openapi-core,1.34.25,OK,line,0,1,maint_added,GitHub Actions,True,True,30.1
+2026-12-08T10:02:48Z,2026-12-08T09:20:26Z,42.4,@redocly/openapi-core,2.88.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T10:02:49Z,2026-12-08T09:31:11Z,31.6,rolldown-plugin-dts,0.30.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T10:02:50Z,2026-12-08T09:14:31Z,48.3,@trpc/server,11.36.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T10:02:51Z,2026-12-08T09:09:03Z,53.8,@trpc/client,11.36.8,OK,line,0,0,,GitHub Actions,True,True,30.1
