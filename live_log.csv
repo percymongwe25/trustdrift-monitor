@@ -12402,3 +12402,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T22:02:46Z,2026-12-08T21:44:52Z,17.9,@clerk/react,6.20.2-canary.v20261208214023,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T22:02:47Z,2026-12-08T21:35:58Z,26.8,@marsidev/react-turnstile,1.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T22:02:47Z,2026-12-08T21:46:28Z,16.3,sass-embedded-linux-arm64,1.109.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T22:32:39Z,2026-12-08T21:29:16Z,63.4,sass,1.109.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T22:32:39Z,2026-12-08T21:45:34Z,47.1,sass-embedded-unknown-all,1.109.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T22:32:39Z,2026-12-08T21:45:28Z,47.2,sass-embedded-all-unknown,1.109.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T22:32:39Z,2026-12-08T22:02:03Z,30.6,@analogjs/vite-plugin-angular,3.1.0-beta.31,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T22:32:41Z,2026-12-08T21:47:33Z,45.1,sass-embedded-linux-musl-arm64,1.109.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T22:32:41Z,2026-12-08T21:45:34Z,47.1,sass-embedded-win32-x64,1.109.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T22:32:41Z,2026-12-08T21:47:40Z,45.0,sass-embedded-darwin-arm64,1.109.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T22:32:41Z,2026-12-08T21:47:26Z,45.3,sass-embedded-darwin-x64,1.109.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T22:32:41Z,2026-12-08T22:01:52Z,30.8,@analogjs/vitest-angular,3.1.0-beta.31,OK,line,0,0,,GitHub Actions,True,True,29.9
