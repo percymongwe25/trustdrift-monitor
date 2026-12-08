@@ -11283,3 +11283,42 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-07T23:32:56Z,2026-12-07T22:58:58Z,34.0,cmake-js,9.0.0,OK,overall,0,0,,julusian,False,False,30.0
 2026-12-07T23:32:57Z,2026-12-07T20:36:32Z,176.4,@openai/codex-responses-api-proxy,0.176.0-alpha.36,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-07T23:32:57Z,2026-12-07T22:46:54Z,46.0,@openai/codex-responses-api-proxy,0.176.0-alpha.37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:38Z,2026-12-07T17:25:42Z,396.9,@next/env,16.6.0-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:38Z,2026-12-07T23:48:22Z,14.3,@next/env,16.6.0-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:38Z,2026-12-07T17:24:57Z,397.7,@next/eslint-plugin-next,16.6.0-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:38Z,2026-12-07T23:48:09Z,14.5,@next/eslint-plugin-next,16.6.0-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:39Z,2026-12-07T17:26:19Z,396.3,eslint-config-next,16.6.0-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:39Z,2026-12-07T23:49:19Z,13.3,eslint-config-next,16.6.0-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:40Z,2026-12-04T22:32:22Z,4410.3,react-resizable-panels,4.27.1,OK,line,0,0,,brianvaughn,False,False,30.0
+2026-12-08T00:02:40Z,2026-12-07T23:26:33Z,36.1,react-resizable-panels,4.27.2,OK,line,0,0,,brianvaughn,False,False,30.0
+2026-12-08T00:02:41Z,2026-12-07T21:38:29Z,144.2,@mintlify/cli,4.1.140,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T00:02:41Z,2026-12-07T22:36:24Z,86.3,@mintlify/cli,4.1.141,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T00:02:41Z,2026-12-07T23:06:57Z,55.7,@mintlify/cli,4.1.142,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T00:02:41Z,2026-12-07T23:10:07Z,52.6,@mintlify/cli,4.1.143,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T00:02:45Z,2026-12-07T20:09:04Z,233.7,@mastra/libsql,0.0.0-native-evented-beta-20261207200306,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:45Z,2026-12-07T23:40:04Z,22.7,@mastra/libsql,0.0.0-native-evented-beta-20261207233548,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:46Z,2026-12-07T22:32:33Z,90.2,mint,4.3.141,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T00:02:46Z,2026-12-07T23:06:27Z,56.3,mint,4.3.142,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T00:02:46Z,2026-12-07T23:08:48Z,54.0,mint,4.3.143,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T00:02:46Z,2026-12-07T12:31:11Z,691.6,@renovatebot/base-image,14.8.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:46Z,2026-12-07T22:45:21Z,77.4,@renovatebot/base-image,14.8.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:46Z,2026-12-07T23:46:20Z,16.4,@renovatebot/base-image,14.8.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:46Z,2026-12-07T22:02:20Z,120.4,@mastra/client-js,1.64.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:46Z,2026-12-07T23:40:53Z,21.9,@mastra/client-js,0.0.0-native-evented-beta-20261207233548,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-06T22:55:17Z,1507.5,@dprint/markdown,0.30.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-07T23:07:47Z,55.0,@dprint/markdown,0.31.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-07T22:30:22Z,92.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207222404-1ea49c4e297dc67652a4804e2995328069dd8f6d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-07T22:36:00Z,86.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207223208-ab6b595f8875325c0bc8df23485b4fb5777f9d18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-07T22:36:18Z,86.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207223151-de38fcd3b529e88f8a0802b7953bfd86098a9376,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-07T22:42:52Z,79.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207223857-7981f94c4bbd04c9b7d594e975ed259146c84911,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-07T22:54:22Z,68.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207224842-5102d92c705caa3b9bf4f25cb6ccb07c15116fbc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-07T23:01:23Z,61.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207225813-11fb70ba88da0ec33023b0059005d0719f2e68f7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-07T23:23:20Z,39.5,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207231638-9df2309c53305bae09434a58d5256527b9483f7b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-07T23:24:12Z,38.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207231907-26e725c0d01618e60f566d4907834a0d8ae66046,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-07T23:40:25Z,22.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207233648-acfd249901e08f1291ae1b96e42a152bab013a6f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-07T23:53:14Z,9.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207234706-f66a5732f3ff281342953588d80fd34332b7d85b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:48Z,2026-12-08T00:01:30Z,1.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261207235720-8f4597abb53b6968db41414e0640016c554e80cb,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T00:02:50Z,2026-12-06T03:29:20Z,2673.5,@sentry/mcp-server,4.6.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-08T00:02:50Z,2026-12-07T22:35:32Z,87.3,@sentry/mcp-server,4.7.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-08T00:02:50Z,2026-12-07T02:29:19Z,1293.5,@forge/api,8.6.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T00:02:50Z,2026-12-07T23:07:41Z,55.2,@forge/api,8.6.1-next.0,OK,line,0,0,,GitHub Actions,True,False,30.0
