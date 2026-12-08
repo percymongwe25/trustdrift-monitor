@@ -15,6 +15,7 @@ SIGS = ["tp_dropped", "att_dropped", "publisher_new", "email_changed_acct", "new
 KEEP = ["name", "version", "gitHead", "_npmUser", "maintainers", "dist", "scripts", "dependencies", "optionalDependencies", "peerDependencies", "repository", "deprecated", "_npmVersion", "_nodeVersion"]
 def now(): return datetime.now(timezone.utc)
 def iso(d): return d.strftime("%Y-%m-%dT%H:%M:%SZ")
+def iso_ms(d): return d.strftime("%Y-%m-%dT%H:%M:%S.") + f"{d.microsecond // 1000:03d}Z"
 def parse(t): return datetime.fromisoformat(t.replace("Z", "+00:00"))
 def get(url, timeout=40): return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout)
 def enc(n): return urllib.parse.quote(n, safe="@")
@@ -95,6 +96,8 @@ def run_round(a):
     cursor = json.load(open(hb)).get("cursor", 0) if os.path.exists(hb) else 0
     cursor %= max(1, len(rest)); order = head + rest[cursor:] + rest[:cursor]; ts = time.time()
     tags, errs, done_n = check_chunked(order, a.workers, a.max_minutes * 60, ts)
+    failed_names = [p for p in order[:done_n] if p not in tags]
+    open(os.path.join(D, "unreachable.txt"), "w", encoding="utf-8").write("\n".join(failed_names) + ("\n" if failed_names else ""))
     first = scored = 0; alerts = []
     for p in order:
         if p not in tags: continue
@@ -108,7 +111,7 @@ def run_round(a):
         for v, r in sorted(rows.items(), key=lambda kv: kv[1]["time"]):
             try: pub = parse(r["time"])
             except Exception: continue
-            if pub <= last: continue
+            if pub <= last + timedelta(seconds=1): continue  # tolerance: older state files stored whole seconds
             lag = (det - pub).total_seconds() / 60; sig = [k for k in SIGS if str(r.get(k)) in ("1", "True")]
             append_csv(os.path.join(D, "live_log.csv"), FIELDS, [iso(det), iso(pub), round(lag, 1), p, v, r["tier"], r.get("baseline", ""), r["path_score"], r["content_score"], ";".join(sig), r.get("publisher"), r.get("trusted_publisher"), r.get("attestation"), "" if gap is None else round(gap, 1)])
             if a.snapshots:
@@ -117,7 +120,7 @@ def run_round(a):
             print(f"  {iso(det)}  {p}@{v}  {r['tier']}  (lag {lag:.0f} min)", flush=True)
             if r["tier"] in ("CRITICAL", "HIGH", "REVIEW"):
                 alerts.append(f"### {r['tier']}: [{p}@{v}](https://www.npmjs.com/package/{p}/v/{v})\n- published {iso(pub)}, detected {iso(det)} (lag {lag:.0f} min)\n- path score {r['path_score']}, content score {r['content_score']}; signals: {', '.join(sig) or 'none'}; publisher: {r.get('publisher')}\n- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.\n")
-        st[p] = (h, iso(newest))
+        st[p] = (h, iso_ms(newest))
     write_tags(os.path.join(D, "tags.tsv"), st)
     json.dump({"last_round_utc": iso(t0), "cursor": (cursor + max(0, done_n - K)) % max(1, len(rest))}, open(hb, "w"))
     append_csv(os.path.join(D, "live_rounds.csv"), ["round_start_utc", "gap_since_previous_round_min", "packages", "unreachable", "new_scored", "first_seen"], [iso(t0), "" if gap is None else round(gap, 1), done_n, sum(errs.values()), scored, first])
