@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	518732d40d	2026-12-08T12:05:06.936Z
+@materializeinc/sql-pretty	c4d9ecf5ee	2026-12-08T15:04:15.217Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1826,7 +1826,7 @@
 @progress/kendo-draggable-common	2ef0e490ae	2026-11-27T08:52:51Z
 @progress/kendo-file-saver	7cedfc212e	2026-11-27T08:52:51Z
 @progress/kendo-intl	1650cba04d	2026-11-27T08:52:51Z
-@progress/kendo-react-dateinputs	b1b0c6709e	2026-12-08T09:55:37.354Z
+@progress/kendo-react-dateinputs	db3006e2a4	2026-12-08T14:44:40.095Z
 @progress/kendo-theme-default	c945bfbd83	2026-12-08T08:04:48Z
 @progress/kendo-vue-common	172aa702be	2026-11-27T15:10:27Z
 @prometheus-io/client	441394ff20	2026-11-27T08:52:51Z
@@ -2049,7 +2049,7 @@
 @sanity/cli-core	d456b8c32e	2026-12-04T15:59:05Z
 @sanity/client	643a013508	2026-12-04T12:39:48Z
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
-@sanity/color-input	83234243ca	2026-12-03T03:21:22Z
+@sanity/color-input	3c3d517aaa	2026-12-08T14:38:48.158Z
 @sanity/image-url	5cb3711759	2026-11-27T08:52:51Z
 @sanity/runtime-cli	f3337ffd40	2026-12-07T23:00:38Z
 @sanity/template-validator	f80ef0ae9b	2026-11-27T08:52:51Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	548e67dd8c	2026-12-08T06:44:38Z
+@supabase/cli-linux-x64	ef2c6bbd5a	2026-12-08T14:34:39.019Z
 @supabase/cli-linux-x64-musl	ef2c6bbd5a	2026-12-08T14:37:03.558Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
@@ -2371,7 +2371,7 @@
 @svar-ui/lib-state	3708ae22d3	2026-11-27T08:52:51Z
 @sveltejs/acorn-typescript	02554255f3	2026-11-27T08:52:51Z
 @sveltejs/adapter-server	86216e164a	2026-11-29T01:35:38Z
-@sveltejs/kit	f3eb4a55df	2026-12-07T20:41:24Z
+@sveltejs/kit	b875cdec35	2026-12-08T15:13:29.859Z
 @sveltejs/load-config	195efb7492	2026-11-27T08:52:51Z
 @sveltejs/package	f251069073	2026-11-29T01:35:38Z
 @sveltejs/vite-plugin-svelte	c26bdee5f8	2026-12-03T08:24:46Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	9c00bc7889	2026-12-07T09:32:53Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	369ae49068	2026-12-08T14:37:21.560Z
+groq	084fad767d	2026-12-08T15:07:44.396Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	cd761401ac	2026-12-08T14:31:49.919Z
+supabase	ce43cb222f	2026-12-08T14:38:45.452Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z

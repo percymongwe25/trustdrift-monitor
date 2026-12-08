@@ -12114,3 +12114,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T15:02:54Z,2026-12-08T14:40:39Z,22.2,@percy/cli-app,1.33.2-beta.3,OK,line,0,0,,percy-admin,False,False,30.0
 2026-12-08T15:02:54Z,2026-12-08T14:48:15Z,14.7,@clickhouse/client-web,1.26.0-head.d0a8062.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T15:02:54Z,2026-12-08T14:37:38Z,25.3,sanity-plugin-internationalized-array,6.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:23:39Z,2026-12-08T14:44:40Z,39.0,@progress/kendo-react-dateinputs,19.0.0-develop.4,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T15:23:40Z,2026-12-08T14:38:48Z,44.9,@sanity/color-input,7.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:23:42Z,2026-12-08T14:54:36Z,29.1,@materializeinc/sql-pretty,26.54.0-dev.0.25858,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T15:23:42Z,2026-12-08T14:56:33Z,27.1,@materializeinc/sql-pretty,26.54.0-dev.0.25859,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T15:23:42Z,2026-12-08T14:57:30Z,26.2,@materializeinc/sql-pretty,26.54.0-dev.0.25860,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T15:23:42Z,2026-12-08T15:04:15Z,19.4,@materializeinc/sql-pretty,26.54.0-dev.0.25861,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T15:23:43Z,2026-12-08T14:38:45Z,45.0,supabase,4.0.0-next.102,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:23:47Z,2026-12-08T14:03:14Z,80.5,@supabase/cli-linux-x64,3.6.0-beta.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:23:47Z,2026-12-08T14:12:09Z,71.6,@supabase/cli-linux-x64,4.0.0-next.101,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:23:47Z,2026-12-08T14:28:40Z,55.1,@supabase/cli-linux-x64,3.6.0-beta.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:23:47Z,2026-12-08T14:34:39Z,49.1,@supabase/cli-linux-x64,4.0.0-next.102,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:23:48Z,2026-12-08T15:13:29Z,10.3,@sveltejs/kit,3.5.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:23:51Z,2026-12-08T15:07:44Z,16.1,groq,7.0.0-next.9,OK,line,0,0,,GitHub Actions,True,True,30.0
