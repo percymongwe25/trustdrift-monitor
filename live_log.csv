@@ -12295,3 +12295,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T19:32:43Z,2026-12-08T18:52:42Z,40.0,@clerk/react,6.20.2-canary.v20261208184658,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T19:32:44Z,2026-12-08T18:02:10Z,90.6,@launchdarkly/js-server-sdk-common,2.27.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T19:32:44Z,2026-12-08T18:04:51Z,87.9,@launchdarkly/node-server-sdk,9.17.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:02:43Z,2026-12-08T19:56:41Z,6.0,groq,7.0.1-next.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:02:44Z,2026-12-08T18:24:38Z,98.1,@nx/webpack,24.2.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:02:44Z,2026-12-08T19:44:39Z,18.1,@nx/webpack,24.2.0-canary.20261208-a946edc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:02:44Z,2026-12-08T20:01:37Z,1.1,@nx/webpack,24.2.0-pr.38159.cd64799,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:02:48Z,2026-12-08T18:06:53Z,115.9,@composio/client,2.6.1,OK,line,0,0,,GitHub Actions,True,False,30.0
