@@ -1,3 +1,5 @@
+Confirmatory period start: 8 December 2026
+Confirmatory period end: 2 February 2027 (8 weeks / 56 days)
 # TrustDrift monitor
 
 An automated research monitor that watches about 6,000 popular npm packages (ranked by weekly downloads) and scores every new release with the frozen TrustDrift v0.4 rules (`collector_v4.py`). It is part of an interim, non-peer-reviewed student research project (Perseverance Sandile Mongwe, Eduvos, South Africa) on detecting update-based compromise of npm packages from registry metadata.
