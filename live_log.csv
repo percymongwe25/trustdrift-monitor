@@ -12300,3 +12300,33 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T20:02:44Z,2026-12-08T19:44:39Z,18.1,@nx/webpack,24.2.0-canary.20261208-a946edc,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T20:02:44Z,2026-12-08T20:01:37Z,1.1,@nx/webpack,24.2.0-pr.38159.cd64799,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T20:02:48Z,2026-12-08T18:06:53Z,115.9,@composio/client,2.6.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T20:32:40Z,2026-12-08T20:15:10Z,17.5,@aws-sdk/token-providers,3.1187.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-08T20:32:42Z,2026-12-08T20:17:04Z,15.6,@aws-sdk/client-s3,3.1187.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-08T20:32:46Z,2026-12-08T19:17:11Z,75.6,@babel/plugin-transform-modules-systemjs,7.29.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:32:46Z,2026-12-08T20:24:09Z,8.6,@aws-sdk/client-sts,3.1187.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-08T20:32:47Z,2026-12-08T20:22:36Z,10.2,@aws-sdk/client-sso,3.1187.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-08T20:32:47Z,2026-12-08T20:16:09Z,16.6,@aws-sdk/client-bedrock-runtime,3.1187.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-08T20:32:48Z,2026-12-08T20:16:47Z,16.0,@sanity/cli,8.40.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:32:57Z,2026-12-08T20:19:54Z,13.1,@aws-sdk/client-kendra,3.1187.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-08T20:32:57Z,2026-12-08T20:19:35Z,13.4,@aws-sdk/client-codebuild,3.1187.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-08T20:32:58Z,2026-12-08T19:06:13Z,86.7,hyperframes,0.10.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:32:58Z,2026-12-08T18:45:39Z,107.3,@babel/standalone,8.1.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:32:58Z,2026-12-08T19:17:15Z,75.7,@babel/standalone,7.29.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:32:59Z,2026-12-08T18:29:00Z,124.0,@nx/angular,24.2.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:32:59Z,2026-12-08T19:45:11Z,47.8,@nx/angular,24.2.0-canary.20261208-a946edc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:32:59Z,2026-12-08T20:02:39Z,30.3,@nx/angular,24.2.0-pr.38159.cd64799,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:33:00Z,2026-12-08T18:13:09Z,139.9,@cloudflare/build-output-utils,1.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:33:01Z,2026-12-08T20:16:55Z,16.1,@aws-sdk/client-cloudtrail,3.1187.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-08T20:33:01Z,2026-12-08T19:07:20Z,85.7,cf,1.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:33:02Z,2026-12-08T18:45:28Z,107.6,@privy-io/js-sdk-core,0.82.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T20:33:03Z,2026-12-08T19:01:54Z,91.1,@graphql-yoga/plugin-defer-stream,4.2.0-alpha-20261208185751-bb675a500502658b7145b797cc8476d802903c57,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:33:03Z,2026-12-08T19:08:46Z,84.3,@graphql-yoga/plugin-defer-stream,4.2.0-rc-20261208190622-d82405f3ef8da5cd61c8df61e4a1f6ca7b3aad98,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:33:03Z,2026-12-08T19:10:17Z,82.8,@graphql-yoga/plugin-defer-stream,4.2.0-alpha-20261208190619-609d0e929ce4a3a6bc5596675933257e5a46d44e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:33:03Z,2026-12-08T19:14:44Z,78.3,@graphql-yoga/plugin-defer-stream,4.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:33:04Z,2026-12-08T19:44:26Z,48.6,@openai/codex-responses-api-proxy,0.176.0-alpha.44,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T20:33:04Z,2026-12-08T18:48:39Z,104.4,@privy-io/react-auth,3.53.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T20:33:07Z,2026-12-08T20:12:15Z,20.9,@mintlify/cli,4.1.148,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T20:33:10Z,2026-12-08T20:18:28Z,14.7,@aws-sdk/client-config-service,3.1187.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-08T20:33:10Z,2026-12-08T20:20:36Z,12.6,@dynamic-labs/sdk-api-core,0.219.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T20:33:10Z,2026-12-08T20:08:43Z,24.4,mint,4.3.148,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T20:33:11Z,2026-12-08T20:16:55Z,16.3,@aws-sdk/dsql-signer,3.1187.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
