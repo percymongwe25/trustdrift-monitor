@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	0fdd5cee60	2026-12-08T03:18:34Z
-@clerk/react-router	dcadfabaa5	2026-12-07T23:29:22Z
+@clerk/react-router	47d163e7d5	2026-12-08T04:13:04Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -1048,7 +1048,7 @@
 @gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
-@github/copilot-language-server-darwin-arm64	e6117d9e3f	2026-12-04T07:46:54Z
+@github/copilot-language-server-darwin-arm64	bca5448a2a	2026-12-08T03:59:45Z
 @github/copilot-language-server-win32-x64	6a95053fa0	2026-11-27T05:00:24Z
 @github/markdown-toolbar-element	e1763e8a44	2026-11-27T05:00:24Z
 @glimmer/runtime	c7ca526cb9	2026-11-27T05:00:24Z
@@ -1872,15 +1872,15 @@
 @react-native/asset-utils	2e90328b59	2026-12-07T12:48:05Z
 @react-native/assets-registry	6cc27ea75a	2026-12-07T12:48:48Z
 @react-native/babel-plugin-codegen	34ad447b81	2026-12-08T03:45:02Z
-@react-native/babel-preset	905a63f68a	2026-12-07T12:50:40Z
+@react-native/babel-preset	34ad447b81	2026-12-08T03:45:08Z
 @react-native/codegen	34ad447b81	2026-12-08T03:46:18Z
-@react-native/community-cli-plugin	905a63f68a	2026-12-07T12:49:19Z
-@react-native/debugger-frontend	905a63f68a	2026-12-07T12:49:41Z
-@react-native/debugger-shell	b7179c0d27	2026-12-07T12:48:24Z
-@react-native/dev-middleware	905a63f68a	2026-12-07T12:49:14Z
+@react-native/community-cli-plugin	34ad447b81	2026-12-08T03:43:34Z
+@react-native/debugger-frontend	34ad447b81	2026-12-08T03:45:16Z
+@react-native/debugger-shell	ab5a525457	2026-12-08T03:44:49Z
+@react-native/dev-middleware	34ad447b81	2026-12-08T03:43:52Z
 @react-native/eslint-config	905a63f68a	2026-12-07T12:48:38Z
 @react-native/eslint-plugin	905a63f68a	2026-12-07T12:50:17Z
-@react-native/gradle-plugin	905a63f68a	2026-12-07T12:49:46Z
+@react-native/gradle-plugin	34ad447b81	2026-12-08T03:45:12Z
 @react-native/jest-preset	d6c9916287	2026-12-07T12:51:02Z
 @react-native/js-polyfills	34ad447b81	2026-12-08T03:45:03Z
 @react-native/metro-babel-transformer	905a63f68a	2026-12-07T12:49:03Z
@@ -1888,7 +1888,7 @@
 @react-native/normalize-color	1acd5deb30	2026-11-27T08:52:51Z
 @react-native/normalize-colors	34ad447b81	2026-12-08T03:44:59Z
 @react-native/typescript-config	905a63f68a	2026-12-07T12:48:32Z
-@react-native/virtualized-lists	905a63f68a	2026-12-07T12:49:59Z
+@react-native/virtualized-lists	34ad447b81	2026-12-08T03:44:47Z
 @react-navigation/elements	7f39bb722d	2026-12-06T15:01:55Z
 @react-navigation/native	08b34f3154	2026-12-06T15:01:52Z
 @react-navigation/native-stack	94c2740d58	2026-12-06T15:01:59Z
@@ -5881,7 +5881,7 @@ react-merge-refs	d6a3a85be4	2026-11-28T01:43:37Z
 react-modal-promise	63498e83a9	2026-11-28T01:43:37Z
 react-moment	9085b90c7f	2026-11-29T01:35:38Z
 react-multi-date-picker	e8213fde6d	2026-11-28T01:43:37Z
-react-native	b538478558	2026-12-07T14:55:31Z
+react-native	d71aabf069	2026-12-08T03:56:33Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
@@ -6901,7 +6901,7 @@ vue-cli-plugin-vuetify	c465dc9c89	2026-11-28T01:43:37Z
 vue-client-only	1acd5deb30	2026-11-28T01:43:37Z
 vue-clipboard3	0ff4cd303a	2026-11-28T01:43:37Z
 vue-codemirror	5f29517976	2026-11-28T01:43:37Z
-vue-codemirror6	41307ae76a	2026-11-29T01:35:38Z
+vue-codemirror6	66756259ad	2026-12-08T04:26:49Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	23c178e879	2026-12-07T05:32:54Z
 vue-component-type-helpers	23c178e879	2026-12-07T05:32:38Z
