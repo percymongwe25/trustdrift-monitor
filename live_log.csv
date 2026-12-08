@@ -11807,3 +11807,33 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T07:02:40Z,2026-12-08T06:07:15Z,55.4,@napi-rs/image-linux-x64-gnu,1.16.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T07:02:40Z,2026-12-08T04:00:05Z,182.6,@renovatebot/base-image,14.8.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T07:02:40Z,2026-12-08T06:45:13Z,17.5,@renovatebot/base-image,14.8.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:37Z,2026-12-04T11:16:39Z,5536.0,edit-json-file,1.8.2,OK,line,0,0,,ionicabizau,False,False,30.0
+2026-12-08T07:32:37Z,2026-12-08T06:58:27Z,34.2,edit-json-file,1.8.3,OK,line,0,0,,ionicabizau,False,False,30.0
+2026-12-08T07:32:37Z,2026-12-06T07:25:11Z,2887.4,@payloadcms/plugin-seo,4.0.0-canary.20261206,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:37Z,2026-12-08T07:21:59Z,10.6,@payloadcms/plugin-seo,4.0.0-canary.20261208,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:38Z,2026-12-08T06:08:09Z,84.5,@napi-rs/image-linux-x64-musl,1.16.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:38Z,2026-12-07T11:10:37Z,1222.0,@ionic/angular,9.0.16-dev.11796641438.179a5a5c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:38Z,2026-12-08T06:15:42Z,76.9,@ionic/angular,9.0.16-nightly.20261208,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:40Z,2026-12-04T14:10:04Z,5362.6,@progress/kendo-theme-default,14.11.2-dev.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:40Z,2026-12-08T07:20:30Z,12.2,@progress/kendo-theme-default,14.11.2-dev.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:40Z,2026-12-08T02:52:03Z,280.6,@libp2p/crypto,5.2.1-063ed55b9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:40Z,2026-12-08T06:22:58Z,69.7,@libp2p/crypto,5.2.1-091f8e946,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:40Z,2026-12-08T06:48:22Z,44.3,@libp2p/crypto,5.2.1-219589075,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:42Z,2026-12-06T07:19:22Z,2893.3,@payloadcms/plugin-redirects,4.0.0-canary.20261206,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:42Z,2026-12-08T07:22:01Z,10.7,@payloadcms/plugin-redirects,4.0.0-canary.20261208,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:42Z,2026-12-08T01:16:15Z,376.4,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261208.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-08T07:32:42Z,2026-12-08T07:08:02Z,24.7,@ckeditor/ckeditor5-format-painter,49.2.1,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-08T07:32:43Z,2026-12-06T07:19:08Z,2893.6,@payloadcms/plugin-search,4.0.0-canary.20261206,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:43Z,2026-12-08T07:22:07Z,10.6,@payloadcms/plugin-search,4.0.0-canary.20261208,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:44Z,2026-12-08T06:31:32Z,61.2,@materializeinc/sql-pretty,26.54.0-dev.0.25851,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T07:32:44Z,2026-12-08T06:34:25Z,58.3,@materializeinc/sql-pretty,26.54.0-dev.0.25853,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T07:32:44Z,2026-12-08T06:35:05Z,57.6,@materializeinc/sql-pretty,26.54.0-dev.0.25852,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T07:32:44Z,2026-12-08T07:03:24Z,29.3,@materializeinc/sql-pretty,26.54.0-dev.0.25854,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T07:32:44Z,2026-12-08T07:19:17Z,13.4,@materializeinc/sql-pretty,26.54.0-dev.0.25855,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T07:32:44Z,2026-12-08T07:28:38Z,4.1,@materializeinc/sql-pretty,26.54.0-dev.0.25856,OK,line,0,0,,def-,False,False,30.0
+2026-12-08T07:32:45Z,2026-12-07T05:32:38Z,1560.1,vue-component-type-helpers,4.0.0-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:45Z,2026-12-08T06:39:17Z,53.5,vue-component-type-helpers,4.0.0-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:46Z,2026-12-07T18:33:19Z,779.4,supabase,3.6.0-beta.29,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:46Z,2026-12-08T06:50:12Z,42.6,supabase,3.6.0-beta.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:47Z,2026-12-07T18:22:36Z,790.2,@supabase/cli-linux-x64,3.6.0-beta.29,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:32:47Z,2026-12-08T06:44:38Z,48.2,@supabase/cli-linux-x64,3.6.0-beta.30,OK,line,0,0,,GitHub Actions,True,True,30.0

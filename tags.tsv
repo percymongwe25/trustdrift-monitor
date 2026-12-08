@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	9798cc17b6	2026-12-08T01:14:29Z
-@ckeditor/ckeditor5-format-painter	9798cc17b6	2026-12-08T01:16:15Z
+@ckeditor/ckeditor5-format-painter	08b77b8f72	2026-12-08T07:08:02Z
 @ckeditor/ckeditor5-image	9798cc17b6	2026-12-08T01:17:39Z
 @ckeditor/ckeditor5-markdown-gfm	9798cc17b6	2026-12-08T01:14:25Z
 @ckeditor/ckeditor5-remove-format	9798cc17b6	2026-12-08T01:13:22Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	2d848409f8	2026-12-07T11:10:37Z
+@ionic/angular	080a6a27c3	2026-12-08T06:15:42Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1294,7 +1294,7 @@
 @lezer/yaml	7b736f5fec	2026-11-27T05:00:24Z
 @lg-tools/test-harnesses	951649e7ae	2026-11-27T05:00:24Z
 @liaoliaots/nestjs-redis	74808f5191	2026-11-27T05:00:24Z
-@libp2p/crypto	2ecac53816	2026-12-08T02:52:03Z
+@libp2p/crypto	9eeb808c62	2026-12-08T06:48:22Z
 @libpg-query/parser	7f80253d7a	2026-11-29T01:35:38Z
 @libsql/hrana-client	3f7b053fba	2026-11-27T05:00:24Z
 @lifeomic/attempt	2cf98bf3cc	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	03db24c83a	2026-12-08T06:31:32Z
+@materializeinc/sql-pretty	bb3de7f3ed	2026-12-08T07:28:38Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1512,7 +1512,7 @@
 @napi-rs/cli	1b309d917c	2026-12-07T14:50:07Z
 @napi-rs/image	ba080c75e6	2026-12-08T06:10:41Z
 @napi-rs/image-linux-x64-gnu	ba080c75e6	2026-12-08T06:07:15Z
-@napi-rs/image-linux-x64-musl	3635e696aa	2026-11-29T01:35:38Z
+@napi-rs/image-linux-x64-musl	ba080c75e6	2026-12-08T06:08:09Z
 @napi-rs/magic-string	fc7a33aa7b	2026-11-27T05:00:24Z
 @napi-rs/magic-string-linux-x64-gnu	fc7a33aa7b	2026-11-27T05:00:24Z
 @native-html/css-processor	8e0e3667aa	2026-11-27T05:00:24Z
@@ -1713,9 +1713,9 @@
 @panva/hkdf	3da1a629af	2026-11-27T05:00:24Z
 @parcel/transformer-babel	2723663dba	2026-11-29T18:41:26Z
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
-@payloadcms/plugin-redirects	0598453e8a	2026-12-06T07:19:22Z
-@payloadcms/plugin-search	0598453e8a	2026-12-06T07:19:08Z
-@payloadcms/plugin-seo	0598453e8a	2026-12-06T07:25:11Z
+@payloadcms/plugin-redirects	6199c5ca45	2026-12-08T07:22:01Z
+@payloadcms/plugin-search	6199c5ca45	2026-12-08T07:22:07Z
+@payloadcms/plugin-seo	6199c5ca45	2026-12-08T07:21:59Z
 @peculiar/json-schema	ada7a57f4e	2026-11-27T05:00:24Z
 @percy/cli	bd61d75cbc	2026-12-03T11:10:53Z
 @percy/cli-app	bd61d75cbc	2026-12-03T11:10:02Z
@@ -1827,7 +1827,7 @@
 @progress/kendo-file-saver	7cedfc212e	2026-11-27T08:52:51Z
 @progress/kendo-intl	1650cba04d	2026-11-27T08:52:51Z
 @progress/kendo-react-dateinputs	ba16d290be	2026-12-07T11:12:42Z
-@progress/kendo-theme-default	e68e7b7932	2026-12-04T14:10:04Z
+@progress/kendo-theme-default	b1e8ab7a74	2026-12-08T07:20:30Z
 @progress/kendo-vue-common	172aa702be	2026-11-27T15:10:27Z
 @prometheus-io/client	441394ff20	2026-11-27T08:52:51Z
 @protobufjs/aspromise	0fff78a841	2026-11-27T08:52:51Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	ca17e5327e	2026-12-07T18:22:36Z
+@supabase/cli-linux-x64	548e67dd8c	2026-12-08T06:44:38Z
 @supabase/cli-linux-x64-musl	ca17e5327e	2026-12-07T18:22:06Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
@@ -4007,7 +4007,7 @@ echarts-for-react	0bf11783e5	2026-11-29T01:35:38Z
 edge-parser	2a109bb745	2026-11-27T18:37:23Z
 edge.js	af1a174978	2026-12-04T10:56:21Z
 edgejs-parser	20269c9eaa	2026-11-27T18:37:23Z
-edit-json-file	a2cc83fc84	2026-12-04T11:16:39Z
+edit-json-file	9298a3fac3	2026-12-08T06:58:27Z
 editorconfig	565c546bfb	2026-12-02T22:41:06Z
 ee-first	62c215752a	2026-11-29T01:35:38Z
 effect	918ee2c1e6	2026-12-06T19:50:15Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	750a6ba128	2026-12-07T18:33:19Z
+supabase	4207f2b236	2026-12-08T06:50:12Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6904,7 +6904,7 @@ vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	66756259ad	2026-12-08T04:26:49Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	23c178e879	2026-12-07T05:32:54Z
-vue-component-type-helpers	23c178e879	2026-12-07T05:32:38Z
+vue-component-type-helpers	3aa0dbb4e1	2026-12-08T06:39:17Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z
