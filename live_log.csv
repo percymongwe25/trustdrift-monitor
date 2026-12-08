@@ -11801,3 +11801,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T06:32:41Z,2026-12-08T06:10:14Z,22.5,@lucide/vue,1.89.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T06:32:42Z,2026-12-07T18:58:01Z,694.7,@shopify/cli,5.2.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T06:32:42Z,2026-12-08T06:19:38Z,13.1,@shopify/cli,0.0.0-nightly-20261208061209,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:02:38Z,2026-12-07T16:42:29Z,860.2,webpack-dev-middleware,8.7.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:02:38Z,2026-12-08T06:37:52Z,24.8,webpack-dev-middleware,8.7.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:02:40Z,2026-12-08T06:10:41Z,52.0,@napi-rs/image,1.16.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:02:40Z,2026-12-08T06:07:15Z,55.4,@napi-rs/image-linux-x64-gnu,1.16.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:02:40Z,2026-12-08T04:00:05Z,182.6,@renovatebot/base-image,14.8.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T07:02:40Z,2026-12-08T06:45:13Z,17.5,@renovatebot/base-image,14.8.10,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -1510,8 +1510,8 @@
 @nabla/vite-plugin-eslint	246b46aea8	2026-11-27T05:00:24Z
 @nanogiants/nestjs-swagger-api-exception-decorator	689945a652	2026-11-27T05:00:24Z
 @napi-rs/cli	1b309d917c	2026-12-07T14:50:07Z
-@napi-rs/image	3635e696aa	2026-11-29T01:35:38Z
-@napi-rs/image-linux-x64-gnu	3635e696aa	2026-11-29T01:35:38Z
+@napi-rs/image	ba080c75e6	2026-12-08T06:10:41Z
+@napi-rs/image-linux-x64-gnu	ba080c75e6	2026-12-08T06:07:15Z
 @napi-rs/image-linux-x64-musl	3635e696aa	2026-11-29T01:35:38Z
 @napi-rs/magic-string	fc7a33aa7b	2026-11-27T05:00:24Z
 @napi-rs/magic-string-linux-x64-gnu	fc7a33aa7b	2026-11-27T05:00:24Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	b9941e5e4b	2026-12-07T10:33:05Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	8a9c533ca5	2026-12-08T04:00:05Z
+@renovatebot/base-image	f92f0fe880	2026-12-08T06:45:13Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	ea3965ce29	2026-12-07T12:43:22Z
 @reown/appkit-common	ea3965ce29	2026-12-07T12:42:26Z
@@ -6985,7 +6985,7 @@ webpack-config-single-spa-react	280ad10fd5	2026-11-28T01:43:37Z
 webpack-config-single-spa-ts	e3a36c98c9	2026-11-28T01:43:37Z
 webpack-core	bb1b390509	2026-11-29T01:35:38Z
 webpack-deadcode-plugin	4af8b3f75a	2026-11-28T01:43:37Z
-webpack-dev-middleware	7f192d89ab	2026-12-07T16:42:29Z
+webpack-dev-middleware	c065dfc599	2026-12-08T06:37:52Z
 webpack-dev-server	4d47cb136b	2026-12-08T01:41:48Z
 webpack-filter-warnings-plugin	903898807b	2026-11-28T01:43:37Z
 webpack-font-preload-plugin	1a30522974	2026-11-28T01:43:37Z
