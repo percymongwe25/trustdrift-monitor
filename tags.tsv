@@ -79,8 +79,8 @@
 @allurereport/plugin-testplan	f7379e3259	2026-11-27T05:00:24Z
 @allurereport/reader-api	f7379e3259	2026-11-27T05:00:24Z
 @allurereport/static-server	f7379e3259	2026-11-29T01:35:38Z
-@alwaysmeticulous/api	d1933e9b3e	2026-12-07T15:46:09Z
-@alwaysmeticulous/cli	d1933e9b3e	2026-12-07T15:47:30Z
+@alwaysmeticulous/api	ec189a8da8	2026-12-08T13:37:11.166Z
+@alwaysmeticulous/cli	ec189a8da8	2026-12-08T13:41:24.812Z
 @alwaysmeticulous/session-filters	d4da2c0410	2026-12-08T13:42:30.985Z
 @alwaysmeticulous/tunnels-client	990351a65f	2026-11-27T05:00:24Z
 @amplitude/ampli	8b22beb83c	2026-12-03T16:56:45Z
@@ -421,7 +421,7 @@
 @bacons/xcode	687e75a99c	2026-11-29T01:35:38Z
 @balena/abstract-sql-compiler	c53a40870c	2026-11-28T07:56:02Z
 @balena/abstract-sql-to-typescript	2042165420	2026-11-28T01:01:20Z
-@base44/sdk	cf9f405a55	2026-11-29T09:50:47Z
+@base44/sdk	909346820e	2026-12-08T13:36:27.850Z
 @base44/vite-plugin	4f44de09f6	2026-11-30T10:21:05Z
 @bcherny/json-schema-ref-parser	92b3104e6f	2026-11-27T05:00:24Z
 @better-auth-ui/core	31ca1888f9	2026-11-27T05:00:24Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	e5b0979284	2026-12-08T09:15:40.292Z
-@clerk/react-router	4e93de291a	2026-12-08T09:15:42.035Z
+@clerk/react-router	1466acb3b6	2026-12-08T14:21:55.720Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -592,7 +592,7 @@
 @commitlint/to-lines	a5b8b1fcc2	2026-11-27T05:00:24Z
 @commitlint/top-level	4ac16c5c4f	2026-11-27T05:00:24Z
 @compodoc/live-server	d6dc4b8c41	2026-11-29T01:35:38Z
-@composio/client	80b446b073	2026-12-06T23:00:10Z
+@composio/client	43f4dd8ebd	2026-12-08T13:25:38.773Z
 @comunica/actor-function-factory-term-str-uuid	c1e52fa9d2	2026-11-27T13:19:54Z
 @comunica/actor-function-factory-term-uuid	c1e52fa9d2	2026-11-27T13:07:23Z
 @comunica/actor-http-fetch	c1e52fa9d2	2026-11-27T13:09:06Z
@@ -847,7 +847,7 @@
 @durable-streams/client	58fc342d15	2026-11-27T05:00:24Z
 @durable-streams/server	c0c10bca57	2026-11-27T05:00:24Z
 @dynamic-labs-wallet/forward-mpc-client	3de527eb58	2026-11-27T05:00:24Z
-@dynamic-labs/sdk-api-core	95aed43ea6	2026-12-07T21:37:48Z
+@dynamic-labs/sdk-api-core	728534fe4b	2026-12-08T14:17:55.569Z
 @e18e/eslint-plugin	a0606cdb43	2026-11-29T01:35:38Z
 @e2b/cli	4d06537dbb	2026-11-28T09:41:03Z
 @earendil-works/pi-client	f24908651f	2026-11-29T01:35:38Z
@@ -880,8 +880,8 @@
 @electron/fuses	6c6df34b69	2026-11-28T09:41:03Z
 @electron/node-gyp	f75a9d1a65	2026-11-27T05:00:24Z
 @element-plus/icons-vue	722536920d	2026-11-27T05:00:24Z
-@elevenlabs/client	aec692e4f7	2026-12-07T17:18:05Z
-@elevenlabs/react	235a4b5aac	2026-12-07T17:16:13Z
+@elevenlabs/client	2aa42e37ef	2026-12-08T13:46:37.005Z
+@elevenlabs/react	5a74e87e2a	2026-12-08T13:41:03.034Z
 @eloqnt/format-json	c944e07909	2026-12-03T10:34:33Z
 @elysiajs/bearer	cb90e7b245	2026-11-27T05:00:24Z
 @elysiajs/cookie	6b68fb7261	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	0325a061eb	2026-12-08T13:15:36.054Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	2cd23db254	2026-12-08T13:28:05.541Z
+@graphql-mesh/string-interpolation	b64864ffa9	2026-12-08T13:51:56.043Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1362,10 +1362,10 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	bdfee63fd5	2026-11-27T05:00:24Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	3c98f4caae	2026-12-07T23:40:53Z
-@mastra/libsql	73b4132ffd	2026-12-07T23:40:04Z
+@mastra/client-js	43312d395a	2026-12-08T13:41:24.568Z
+@mastra/libsql	13587bae09	2026-12-08T13:40:53.816Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	c5076f4ac8	2026-12-07T23:40:15Z
+@mastra/pg	7da744d708	2026-12-08T13:41:34.503Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	092e60a2da	2026-12-06T19:16:09Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	a76f60cb54	2026-12-08T12:29:31.948Z
+@openai/codex-responses-api-proxy	20eb459bb4	2026-12-08T14:09:21.174Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2062,12 +2062,12 @@
 @scalar/analytics-client	62c215752a	2026-11-27T08:52:51Z
 @scalar/api-client	3146073b97	2026-12-08T14:00:26.994Z
 @scalar/api-reference	777ff33770	2026-12-04T13:13:56Z
-@scalar/api-reference-react	cc4cdc5da0	2026-12-04T13:09:02Z
-@scalar/asyncapi-to-markdown	d0eda649e5	2026-12-04T13:06:59Z
-@scalar/blocks	7a43d01d66	2026-12-04T13:06:29Z
+@scalar/api-reference-react	5b596cb35c	2026-12-08T14:00:56.418Z
+@scalar/asyncapi-to-markdown	08b5e4ab7a	2026-12-08T13:57:42.746Z
+@scalar/blocks	f303d6216c	2026-12-08T13:59:20.218Z
 @scalar/cli	e5db91e298	2026-11-27T08:52:51Z
 @scalar/client-side-rendering	0963c9cc99	2026-12-04T13:04:29Z
-@scalar/fastify-api-reference	f47649e445	2026-12-04T13:08:00Z
+@scalar/fastify-api-reference	e4ced0a7ea	2026-12-08T13:59:15.902Z
 @scalar/hono-api-reference	616bf6bcc8	2026-12-04T13:08:26Z
 @scalar/json-magic	8a948b28a7	2026-12-08T13:56:47.373Z
 @scalar/json-schema-validator	29d7639c6d	2026-12-04T13:03:32Z
@@ -2076,7 +2076,7 @@
 @scalar/nextjs-api-reference	1a5775ed63	2026-12-04T13:04:41Z
 @scalar/oas-utils	abe850b903	2026-12-08T13:58:57.521Z
 @scalar/openapi-parser	a6e58b7241	2026-12-08T13:57:16.990Z
-@scalar/openapi-to-markdown	fda61772b6	2026-12-04T13:05:11Z
+@scalar/openapi-to-markdown	28c1183f54	2026-12-08T13:57:12.751Z
 @scalar/use-codemirror	dab7e970a1	2026-12-08T14:00:12.274Z
 @scalar/use-toasts	e6172dd812	2026-12-04T13:03:16Z
 @scaleleap/pg-format	b642f7bd9c	2026-11-27T08:52:51Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	96746b28b2	2026-12-03T00:55:39Z
-@vercel/cli-support	45bf1040b0	2026-12-08T11:44:26.758Z
+@vercel/cli-support	5c3142b098	2026-12-08T14:08:53.169Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	6cf2c7af96	2026-12-08T13:59:52.695Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	374ec756f2	2026-12-03T10:52:50Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	2ffbf26672	2026-12-08T05:03:02Z
+babel-plugin-relay	94b073a889	2026-12-08T13:34:43.094Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	a9c77beed2	2026-11-27T18:37:23Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	8ff397b6f5	2026-12-07T23:52:32Z
+mastra	64cc62192a	2026-12-08T13:51:00.679Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	4207f2b236	2026-12-08T06:50:12Z
+supabase	cd761401ac	2026-12-08T14:31:49.919Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
