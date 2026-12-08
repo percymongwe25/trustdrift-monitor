@@ -11980,3 +11980,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T11:02:38Z,2026-12-08T10:35:10Z,27.5,@grafana/e2e-selectors,13.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T11:02:38Z,2026-12-08T10:47:01Z,15.6,@grafana/e2e-selectors,13.2.8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T11:02:40Z,2026-12-08T10:42:02Z,20.6,@prisma/orm-family-sql,8.0.1-dev.60,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T11:32:37Z,2026-12-08T10:39:15Z,53.4,@progress/kendo-angular-intl,27.0.1-develop.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T11:32:39Z,2026-12-08T10:24:48Z,67.9,@progress/kendo-angular-common,27.0.1-develop.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T11:32:40Z,2026-12-08T10:25:12Z,67.5,@progress/kendo-angular-buttons,27.0.1-develop.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T11:32:41Z,2026-12-08T10:25:07Z,67.6,@progress/kendo-angular-l10n,27.0.1-develop.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T11:32:42Z,2026-12-08T10:25:12Z,67.5,@progress/kendo-angular-popup,27.0.1-develop.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T11:32:42Z,2026-12-08T11:12:08Z,20.6,@redocly/mock-server,0.15.0-next.12,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T11:32:43Z,2026-12-08T10:26:03Z,66.7,@progress/kendo-angular-grid,27.0.1-develop.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T11:32:44Z,2026-12-08T10:25:25Z,67.3,@progress/kendo-angular-dialog,27.0.1-develop.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T11:32:45Z,2026-12-08T10:25:07Z,67.6,@progress/kendo-angular-icons,27.0.1-develop.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T11:32:46Z,2026-12-08T11:01:50Z,30.9,@oozcitak/util,12.0.0,OK,overall,0,0,,oozcitak,False,False,30.0
