@@ -12089,3 +12089,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T14:33:18Z,2026-12-08T14:09:55Z,23.4,supabase,3.6.0-beta.31,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-08T14:33:18Z,2026-12-08T14:20:42Z,12.6,supabase,4.0.0-next.101,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-08T14:33:18Z,2026-12-08T14:31:49Z,1.5,supabase,3.6.0-beta.32,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T15:02:41Z,2026-12-08T14:22:47Z,39.9,@clerk/react,6.20.2-canary.v20261208141640,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:02:41Z,2026-12-08T14:41:08Z,21.6,@reown/appkit,2.0.1-084a08802da223a0f4e21a09cdd3f8813a3ca2e1.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-08T15:02:42Z,2026-12-08T14:02:59Z,59.7,groq,7.0.0-next.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:02:42Z,2026-12-08T14:15:23Z,47.3,groq,7.0.0-next.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:02:42Z,2026-12-08T14:37:21Z,25.4,groq,7.0.0-next.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:02:43Z,2026-12-08T14:41:21Z,21.4,@reown/appkit-scaffold-ui,2.0.1-084a08802da223a0f4e21a09cdd3f8813a3ca2e1.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-08T15:02:43Z,2026-12-08T14:39:53Z,22.8,@reown/appkit-polyfills,2.0.1-084a08802da223a0f4e21a09cdd3f8813a3ca2e1.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-08T15:02:44Z,2026-12-08T14:40:10Z,22.6,@reown/appkit-utils,2.0.1-084a08802da223a0f4e21a09cdd3f8813a3ca2e1.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-08T15:02:45Z,2026-12-08T14:41:26Z,21.3,@reown/appkit-ui,2.0.1-084a08802da223a0f4e21a09cdd3f8813a3ca2e1.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-08T15:02:45Z,2026-12-08T14:40:17Z,22.5,@reown/appkit-controllers,2.0.1-084a08802da223a0f4e21a09cdd3f8813a3ca2e1.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-08T15:02:46Z,2026-12-08T14:40:17Z,22.5,@reown/appkit-common,2.0.1-084a08802da223a0f4e21a09cdd3f8813a3ca2e1.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-08T15:02:46Z,2026-12-08T14:40:50Z,21.9,@reown/appkit-wallet,2.0.1-084a08802da223a0f4e21a09cdd3f8813a3ca2e1.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-08T15:02:46Z,2026-12-08T14:07:45Z,55.0,@scalar/api-reference,1.87.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:02:52Z,2026-12-08T14:03:47Z,59.1,@supabase/cli-linux-x64-musl,3.6.0-beta.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:02:52Z,2026-12-08T14:15:09Z,47.7,@supabase/cli-linux-x64-musl,4.0.0-next.101,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:02:52Z,2026-12-08T14:29:13Z,33.6,@supabase/cli-linux-x64-musl,3.6.0-beta.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:02:52Z,2026-12-08T14:37:03Z,25.8,@supabase/cli-linux-x64-musl,4.0.0-next.102,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:02:52Z,2026-12-08T14:33:17Z,29.6,@graphql-inspector/logger,7.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:02:53Z,2026-12-08T14:40:05Z,22.8,@percy/cli-command,1.33.2-beta.3,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-08T15:02:53Z,2026-12-08T14:39:11Z,23.7,@percy/cli,1.33.2-beta.3,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-08T15:02:54Z,2026-12-08T14:38:42Z,24.2,@percy/logger,1.33.2-beta.3,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-08T15:02:54Z,2026-12-08T14:39:37Z,23.3,@percy/cli-config,1.33.2-beta.3,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-08T15:02:54Z,2026-12-08T14:40:39Z,22.2,@percy/cli-app,1.33.2-beta.3,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-08T15:02:54Z,2026-12-08T14:48:15Z,14.7,@clickhouse/client-web,1.26.0-head.d0a8062.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T15:02:54Z,2026-12-08T14:37:38Z,25.3,sanity-plugin-internationalized-array,6.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
