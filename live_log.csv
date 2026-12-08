@@ -11746,3 +11746,33 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T05:02:56Z,2026-12-08T04:24:54Z,38.0,@typescript-eslint/rule-tester,8.75.1-alpha.7,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-08T05:02:56Z,2026-12-08T04:40:39Z,22.3,@typescript-eslint/rule-tester,8.75.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-08T05:02:56Z,2026-12-08T04:54:10Z,8.8,@typescript-eslint/rule-tester,8.75.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T05:32:38Z,2026-12-08T04:54:12Z,38.4,@typescript-eslint/types,8.75.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:39Z,2026-12-08T04:55:55Z,36.7,@typescript-eslint/typescript-estree,8.75.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:40Z,2026-12-08T04:54:18Z,38.4,@typescript-eslint/visitor-keys,8.75.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:41Z,2026-12-08T04:53:09Z,39.5,@typescript-eslint/scope-manager,8.75.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:41Z,2026-12-08T04:53:13Z,39.5,@typescript-eslint/utils,8.75.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:41Z,2026-12-08T04:54:35Z,38.1,@typescript-eslint/parser,8.75.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:43Z,2026-12-07T05:22:08Z,1450.6,playwright,1.66.0-alpha-2026-12-07,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:43Z,2026-12-08T05:19:16Z,13.5,playwright,1.66.0-alpha-2026-12-08,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:44Z,2026-12-08T04:54:10Z,38.6,@typescript-eslint/type-utils,8.75.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:45Z,2026-12-08T04:54:47Z,38.0,@typescript-eslint/project-service,8.75.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:45Z,2026-12-08T04:55:24Z,37.4,@typescript-eslint/eslint-plugin,8.75.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:46Z,2026-12-07T05:20:19Z,1452.5,@playwright/test,1.66.0-alpha-2026-12-07,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:46Z,2026-12-08T05:17:59Z,14.8,@playwright/test,1.66.0-alpha-2026-12-08,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:48Z,2026-12-08T04:54:26Z,38.4,typescript-eslint,8.75.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:49Z,2026-12-07T12:50:17Z,1002.5,@react-native/eslint-plugin,0.88.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:49Z,2026-12-08T03:44:32Z,108.3,@react-native/eslint-plugin,0.90.0-nightly-20261208-b2d55a604,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:49Z,2026-12-07T12:48:32Z,1004.3,@react-native/typescript-config,0.88.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:49Z,2026-12-08T03:45:02Z,107.8,@react-native/typescript-config,0.90.0-nightly-20261208-b2d55a604,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:49Z,2026-12-07T12:48:38Z,1004.2,@react-native/eslint-config,0.88.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:49Z,2026-12-08T03:47:29Z,105.3,@react-native/eslint-config,0.90.0-nightly-20261208-b2d55a604,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:50Z,2026-12-08T01:21:34Z,251.3,@openai/codex-responses-api-proxy,0.176.0-alpha.38,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:50Z,2026-12-08T04:19:44Z,73.1,@openai/codex-responses-api-proxy,0.176.0-alpha.39,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:50Z,2026-12-08T01:46:06Z,226.7,@mintlify/cli,4.1.145,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T05:32:50Z,2026-12-08T04:22:58Z,69.9,@mintlify/cli,4.1.146,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T05:32:55Z,2026-12-07T04:31:45Z,1501.2,@fluentui/react-image,0.0.0-nightly-20261207-0408.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-08T05:32:55Z,2026-12-08T04:28:58Z,63.9,@fluentui/react-image,0.0.0-nightly-20261208-0406.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-08T05:32:56Z,2026-12-08T01:26:17Z,246.6,babel-plugin-relay,0.0.0-main-42b89166,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:56Z,2026-12-08T05:03:02Z,29.9,babel-plugin-relay,0.0.0-main-a280985f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T05:32:57Z,2026-12-08T01:42:35Z,230.4,mint,4.3.145,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-08T05:32:57Z,2026-12-08T04:19:57Z,73.0,mint,4.3.146,OK,line,0,0,,GitHub Actions,True,False,30.0
