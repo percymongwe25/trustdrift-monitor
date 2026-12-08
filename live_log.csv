@@ -11845,3 +11845,35 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T08:02:39Z,2026-12-08T07:15:29Z,47.2,@rspack/cli,2.3.7,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T08:02:40Z,2026-12-07T05:32:54Z,1589.8,vue-component-meta,4.0.0-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T08:02:40Z,2026-12-08T06:38:41Z,84.0,vue-component-meta,4.0.0-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T08:32:47Z,2026-12-02T03:26:07Z,8946.7,vite,8.4.1,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:32:47Z,2026-12-08T08:02:45Z,30.0,vite,8.4.2,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:32:50Z,2026-12-07T09:00:04Z,1412.8,@typescript/typescript-darwin-x64,7.2.0-dev.20261207.1,OK,line,0,0,,microsoft1es,False,False,30.2
+2026-12-08T08:32:50Z,2026-12-08T08:24:52Z,8.0,@typescript/typescript-darwin-x64,7.2.0-dev.20261208.1,OK,line,0,0,,microsoft1es,False,False,30.2
+2026-12-08T08:32:50Z,2026-12-08T03:29:26Z,303.4,hyperframes,0.10.22,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:32:50Z,2026-12-08T06:46:21Z,106.5,hyperframes,0.10.23,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:32:51Z,2026-12-07T09:00:57Z,1411.9,@typescript/typescript-win32-arm64,7.2.0-dev.20261207.1,OK,line,0,0,,microsoft1es,False,False,30.2
+2026-12-08T08:32:51Z,2026-12-08T08:28:20Z,4.5,@typescript/typescript-win32-arm64,7.2.0-dev.20261208.1,OK,line,0,0,,microsoft1es,False,False,30.2
+2026-12-08T08:32:52Z,2026-12-07T09:08:42Z,1404.2,@typescript/typescript-linux-arm,7.2.0-dev.20261207.1,OK,line,0,0,,microsoft1es,False,False,30.2
+2026-12-08T08:32:52Z,2026-12-08T08:25:00Z,7.9,@typescript/typescript-linux-arm,7.2.0-dev.20261208.1,OK,line,0,0,,microsoft1es,False,False,30.2
+2026-12-08T08:32:53Z,2026-12-08T01:17:39Z,435.2,@ckeditor/ckeditor5-image,0.0.0-nightly-20261208.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T08:32:53Z,2026-12-08T07:05:49Z,87.1,@ckeditor/ckeditor5-image,49.2.1,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T08:32:54Z,2026-12-08T01:13:22Z,439.5,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261208.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T08:32:54Z,2026-12-08T07:06:24Z,86.5,@ckeditor/ckeditor5-remove-format,49.2.1,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T08:32:55Z,2026-12-08T01:14:25Z,438.5,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261208.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T08:32:55Z,2026-12-08T07:05:16Z,87.6,@ckeditor/ckeditor5-markdown-gfm,49.2.1,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T08:32:56Z,2026-12-08T01:14:29Z,438.4,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261208.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T08:32:56Z,2026-12-08T07:06:07Z,86.8,@ckeditor/ckeditor5-easy-image,49.2.1,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-08T08:32:57Z,2026-12-08T04:19:44Z,253.2,@openai/codex-responses-api-proxy,0.176.0-alpha.39,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:32:57Z,2026-12-08T08:18:27Z,14.5,@openai/codex-responses-api-proxy,0.176.0-alpha.40,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:32:57Z,2026-12-02T11:34:13Z,8458.7,@graphql-hive/cli,0.69.1-alpha-20261202113159-7233f85ea5ebc8605e048dfd24318c3dcf887c19,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:32:57Z,2026-12-08T07:37:07Z,55.8,@graphql-hive/cli,0.69.1-alpha-20261208073312-5b4923ddd0fd5dc6c8ae7a4fb8e761cb5be14ab7,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:32:57Z,2026-12-08T08:20:14Z,12.7,@graphql-hive/cli,0.69.1-alpha-20261208081620-9dea1e45981f28b7503691ef8bd710d988d7f009,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:32:57Z,2026-12-08T08:21:06Z,11.9,@graphql-hive/cli,0.69.1-rc-20261208081908-c784b92a0c3bb4133a139d529516bd6f5b894e42,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:32:57Z,2026-12-08T08:21:31Z,11.4,@graphql-hive/cli,0.69.1-alpha-20261208081852-1cc1bc3a694327dbaad99e5f8edcce72609cf99d,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:33:00Z,2026-12-08T07:20:30Z,72.5,@progress/kendo-theme-default,14.11.2-dev.2,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:33:00Z,2026-12-08T08:04:48Z,28.2,@progress/kendo-theme-default,14.11.2-dev.3,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:33:01Z,2026-12-08T06:48:22Z,104.6,@libp2p/crypto,5.2.1-219589075,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:33:01Z,2026-12-08T08:01:27Z,31.6,@libp2p/crypto,5.2.1-39d978ffd,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:33:01Z,2026-12-08T08:31:42Z,1.3,@libp2p/crypto,5.2.1-7419b0119,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:33:02Z,2026-11-28T10:48:36Z,14264.4,@clerc/plugin-completions,2.0.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-08T08:33:02Z,2026-12-08T07:48:04Z,45.0,@clerc/plugin-completions,2.0.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.2

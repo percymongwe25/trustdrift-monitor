@@ -519,16 +519,16 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	9798cc17b6	2026-12-08T01:14:29Z
+@ckeditor/ckeditor5-easy-image	08b77b8f72	2026-12-08T07:06:07Z
 @ckeditor/ckeditor5-format-painter	08b77b8f72	2026-12-08T07:08:02Z
-@ckeditor/ckeditor5-image	9798cc17b6	2026-12-08T01:17:39Z
-@ckeditor/ckeditor5-markdown-gfm	9798cc17b6	2026-12-08T01:14:25Z
-@ckeditor/ckeditor5-remove-format	9798cc17b6	2026-12-08T01:13:22Z
+@ckeditor/ckeditor5-image	08b77b8f72	2026-12-08T07:05:49Z
+@ckeditor/ckeditor5-markdown-gfm	08b77b8f72	2026-12-08T07:05:16Z
+@ckeditor/ckeditor5-remove-format	08b77b8f72	2026-12-08T07:06:24Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
 @clerc/parser	551f503d8e	2026-11-27T05:00:24Z
-@clerc/plugin-completions	568e906b1d	2026-11-28T10:48:36Z
+@clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	61da83c41a	2026-12-08T04:14:56Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8b0d72d770	2026-12-06T06:56:20Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
+@graphql-hive/cli	3bb812df62	2026-12-08T08:21:31Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
 @graphql-mesh/string-interpolation	2b1dd39ec7	2026-12-08T05:14:15Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
@@ -1294,7 +1294,7 @@
 @lezer/yaml	7b736f5fec	2026-11-27T05:00:24Z
 @lg-tools/test-harnesses	951649e7ae	2026-11-27T05:00:24Z
 @liaoliaots/nestjs-redis	74808f5191	2026-11-27T05:00:24Z
-@libp2p/crypto	9eeb808c62	2026-12-08T06:48:22Z
+@libp2p/crypto	06f20a23c7	2026-12-08T08:31:42Z
 @libpg-query/parser	7f80253d7a	2026-11-29T01:35:38Z
 @libsql/hrana-client	3f7b053fba	2026-11-27T05:00:24Z
 @lifeomic/attempt	2cf98bf3cc	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	092e60a2da	2026-12-06T19:16:09Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	368234b946	2026-12-08T04:19:44Z
+@openai/codex-responses-api-proxy	cfa3370a39	2026-12-08T08:18:27Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1827,7 +1827,7 @@
 @progress/kendo-file-saver	7cedfc212e	2026-11-27T08:52:51Z
 @progress/kendo-intl	1650cba04d	2026-11-27T08:52:51Z
 @progress/kendo-react-dateinputs	ba16d290be	2026-12-07T11:12:42Z
-@progress/kendo-theme-default	b1e8ab7a74	2026-12-08T07:20:30Z
+@progress/kendo-theme-default	c945bfbd83	2026-12-08T08:04:48Z
 @progress/kendo-vue-common	172aa702be	2026-11-27T15:10:27Z
 @prometheus-io/client	441394ff20	2026-11-27T08:52:51Z
 @protobufjs/aspromise	0fff78a841	2026-11-27T08:52:51Z
@@ -2863,10 +2863,10 @@
 @typescript/native-preview-win32-x64	2d1e5441e0	2026-11-29T01:35:38Z
 @typescript/typescript-aix-ppc64	5a720c6e95	2026-12-04T18:23:15Z
 @typescript/typescript-darwin-arm64	01fe8870e3	2026-12-07T09:00:58Z
-@typescript/typescript-darwin-x64	01fe8870e3	2026-12-07T09:00:04Z
+@typescript/typescript-darwin-x64	702c8a9b51	2026-12-08T08:24:52Z
 @typescript/typescript-freebsd-arm64	5a720c6e95	2026-12-04T18:17:00Z
 @typescript/typescript-freebsd-x64	5a720c6e95	2026-12-04T18:17:36Z
-@typescript/typescript-linux-arm	01fe8870e3	2026-12-07T09:08:42Z
+@typescript/typescript-linux-arm	702c8a9b51	2026-12-08T08:25:00Z
 @typescript/typescript-linux-arm64	01fe8870e3	2026-12-07T09:00:43Z
 @typescript/typescript-linux-loong64	5a720c6e95	2026-12-04T18:18:52Z
 @typescript/typescript-linux-mips64el	5a720c6e95	2026-12-04T18:18:26Z
@@ -2879,7 +2879,7 @@
 @typescript/typescript-openbsd-arm64	5a720c6e95	2026-12-04T18:19:02Z
 @typescript/typescript-openbsd-x64	5a720c6e95	2026-12-04T18:19:06Z
 @typescript/typescript-sunos-x64	5a720c6e95	2026-12-04T18:28:45Z
-@typescript/typescript-win32-arm64	01fe8870e3	2026-12-07T09:00:57Z
+@typescript/typescript-win32-arm64	702c8a9b51	2026-12-08T08:28:20Z
 @typescript/typescript-win32-x64	01fe8870e3	2026-12-07T09:01:01Z
 @typescript/typescript6	ef45ba3635	2026-11-27T08:52:51Z
 @typescript/vfs	aea83dea0b	2026-11-27T08:52:51Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	94588b534f	2026-12-07T02:28:32Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	bcf83ecc59	2026-12-08T03:29:26Z
+hyperframes	21e0fa6e5e	2026-12-08T06:46:21Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	f889017750	2026-12-04T12:51:49Z
@@ -6837,7 +6837,7 @@ viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
 vinyl-fs	329d809338	2026-11-28T01:43:37Z
-vite	71b79d2bc8	2026-12-02T03:26:07Z
+vite	14989fe0d7	2026-12-08T08:02:45Z
 vite-compatible-readable-stream	8e7b3939b0	2026-11-28T01:43:37Z
 vite-css-modules	ba080c75e6	2026-11-28T01:43:37Z
 vite-plugin-babel	8f3fa6c687	2026-11-28T01:43:37Z
