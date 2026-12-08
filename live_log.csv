@@ -12128,3 +12128,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T15:23:48Z,2026-12-08T15:13:29Z,10.3,@sveltejs/kit,3.5.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T15:23:51Z,2026-12-08T15:07:44Z,16.1,groq,7.0.0-next.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T15:38:40Z,2026-12-08T15:24:37Z,14.1,@materializeinc/sql-pretty,26.54.0-dev.0.25862,OK,line,0,0,,def-,False,False,6.0
+2026-12-08T16:02:39Z,2026-12-08T15:41:51Z,20.8,@modelcontextprotocol/server,2.5.0,OK,line,0,0,,GitHub Actions,True,True,24.0
+2026-12-08T16:02:39Z,2026-12-08T15:32:28Z,30.2,minimizer-webpack-plugin,5.16.0,OK,line,0,0,,GitHub Actions,True,True,24.0
+2026-12-08T16:02:40Z,2026-12-08T15:41:50Z,20.8,ts-proto,2.24.3,OK,line,0,0,,GitHub Actions,True,True,24.0
+2026-12-08T16:02:40Z,2026-12-08T16:01:03Z,1.6,@netlify/open-api,2.66.0,OK,line,3,0,publisher_new,GitHub Actions,True,True,24.0
+2026-12-08T16:02:41Z,2026-12-08T15:49:49Z,12.9,@prisma/management-api-sdk,1.113.0,OK,line,0,0,,GitHub Actions,True,False,24.0
+2026-12-08T16:02:41Z,2026-12-08T15:23:49Z,38.9,apify-client,3.0.1-beta.4,OK,line,0,0,,GitHub Actions,True,True,24.0
+2026-12-08T16:02:41Z,2026-12-08T15:45:00Z,17.7,apify-client,3.0.1-beta.5,OK,line,0,0,,GitHub Actions,True,True,24.0
+2026-12-08T16:02:42Z,2026-12-08T15:30:14Z,32.5,@angular/fire,22.0.0,OK,line,0,0,,google-wombot,False,False,24.0

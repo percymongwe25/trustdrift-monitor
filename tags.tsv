@@ -127,7 +127,7 @@
 @angular/compiler-cli	8df41a3b88	2026-12-02T16:07:23Z
 @angular/core	8df41a3b88	2026-12-02T16:08:29Z
 @angular/elements	5e0aa6e4f0	2026-12-02T16:07:30Z
-@angular/fire	f85e44ba92	2026-12-08T00:24:48Z
+@angular/fire	bd3cb2a095	2026-12-08T15:30:14.550Z
 @angular/forms	8df41a3b88	2026-12-02T16:10:06Z
 @angular/google-maps	a214828bc2	2026-12-02T09:58:18Z
 @angular/language-service	8df41a3b88	2026-12-02T16:07:40Z
@@ -1475,7 +1475,7 @@
 @mockoon/cli	3e97ae964a	2026-11-27T05:00:24Z
 @modelcontextprotocol/client	8faa8c5798	2026-11-27T05:00:24Z
 @modelcontextprotocol/sdk	504b710f4d	2026-11-29T01:35:38Z
-@modelcontextprotocol/server	8faa8c5798	2026-11-27T05:00:24Z
+@modelcontextprotocol/server	bdd38d5aac	2026-12-08T15:41:51.580Z
 @modelcontextprotocol/server-everything	d6a47964b3	2026-12-05T09:12:28Z
 @modelcontextprotocol/server-filesystem	d491b0666e	2026-12-05T09:12:24Z
 @modelcontextprotocol/server-memory	e1763e8a44	2026-12-05T09:12:22Z
@@ -1540,7 +1540,7 @@
 @netlify/local-functions-proxy-linux-arm64	62c215752a	2026-11-27T05:00:24Z
 @netlify/local-functions-proxy-linux-x64	62c215752a	2026-11-27T05:00:24Z
 @netlify/local-functions-proxy-win32-x64	62c215752a	2026-11-27T05:00:24Z
-@netlify/open-api	810615a904	2026-12-02T14:04:36Z
+@netlify/open-api	abd2d114a9	2026-12-08T16:01:03.331Z
 @netlify/run-utils	419b6df279	2026-11-27T05:00:24Z
 @netlify/server-dev	f1e310f16a	2026-12-04T09:28:10Z
 @netlify/serverless-functions-api	b75fe4cc59	2026-12-04T13:44:42Z
@@ -1788,7 +1788,7 @@
 @prisma/client	4699f1be50	2026-12-01T08:35:12Z
 @prisma/client-runtime-utils	a67ef0c46c	2026-12-01T08:21:44Z
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
-@prisma/management-api-sdk	09ecf93d36	2026-12-08T10:45:41.060Z
+@prisma/management-api-sdk	92f11440f2	2026-12-08T15:49:49.614Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
 @prisma/orm-family-sql	f3209ae0a0	2026-12-08T10:42:02.560Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
@@ -3262,7 +3262,7 @@ apache-arrow	4ac16c5c4f	2026-11-27T08:52:51Z
 apg-lite	c15d0194dc	2026-11-29T01:35:38Z
 api	fb51d1092a	2026-11-27T08:52:51Z
 api-ref-bundler	845d7d0f5a	2026-12-06T13:09:51Z
-apify-client	2ff71b36dc	2026-12-04T09:32:11Z
+apify-client	c197bf7b78	2026-12-08T15:45:00.838Z
 apollo-angular	7b7c3f3e92	2026-11-27T08:52:51Z
 apollo-client	aedb8e74c5	2026-11-29T01:35:38Z
 apollo-codegen-typescript	384e5f194a	2026-11-27T08:52:51Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	9c00bc7889	2026-12-07T09:32:53Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	084fad767d	2026-12-08T15:07:44.396Z
+groq	3ad86dc2e7	2026-12-08T15:07:44.396Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -5216,7 +5216,7 @@ minecraft-folder-path	845d7d0f5a	2026-11-27T18:37:23Z
 mini-css-extract-plugin	588a874a18	2026-11-27T18:37:23Z
 mini-html-webpack-plugin	9334e41592	2026-11-27T18:37:23Z
 minimalistic-crypto-utils	05a4b223f2	2026-11-27T18:37:23Z
-minimizer-webpack-plugin	93add53ef0	2026-12-05T10:54:37Z
+minimizer-webpack-plugin	004ae03132	2026-12-08T15:32:28.203Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
@@ -6655,7 +6655,7 @@ ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
 ts-morph	c5b2866dc0	2026-11-28T01:43:37Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
-ts-proto	6e31c3f932	2026-12-06T20:52:30Z
+ts-proto	b416ef66a3	2026-12-08T15:41:50.607Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
 tsconfig-paths-webpack-plugin	c366a58e90	2026-11-29T01:35:38Z
 tsconfig-to-swcconfig	8fa006f410	2026-11-28T01:43:37Z
