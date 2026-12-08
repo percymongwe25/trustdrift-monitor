@@ -11447,3 +11447,29 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T01:33:05Z,2026-12-08T00:13:40Z,79.4,viem,0.0.0-71b04c19db1d6ab2fcf9fca8b7a23623e817122f,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-08T01:33:05Z,2026-12-08T00:54:27Z,38.6,viem,0.0.0-a48f91e129f3d438343eb5b22ddc2ecc1d8a48f3,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-08T02:03:00Z,2026-12-08T01:05:41Z,57.3,@aws-crypto/crc32c,6.0.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-08T02:32:47Z,2026-12-08T00:40:41Z,112.1,superstatic,12.0.0,OK,overall,0,0,,google-wombot,False,False,30.1
+2026-12-08T02:32:52Z,2026-12-08T00:11:35Z,141.3,groq,6.28.0-next.113,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:52Z,2026-12-08T01:05:21Z,87.5,groq,6.28.0-next.120,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:52Z,2026-12-08T01:15:41Z,77.2,groq,7.0.0-next-major.20261208011358,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:52Z,2026-12-08T01:48:34Z,44.3,groq,6.28.0-next.124,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:52Z,2026-12-08T01:59:15Z,33.6,groq,7.0.0-next-major.20261208015716,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:53Z,2026-12-08T01:23:03Z,69.8,utilium,3.13.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:53Z,2026-12-07T22:08:44Z,264.1,@analogjs/vite-plugin-angular,3.1.0-beta.28,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:53Z,2026-12-08T01:30:42Z,62.2,@analogjs/vite-plugin-angular,3.1.0-beta.29,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:55Z,2026-12-03T19:41:52Z,6171.0,mcp-proxy,6.11.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:55Z,2026-12-08T02:24:16Z,8.6,mcp-proxy,6.11.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:55Z,2026-12-08T00:14:53Z,138.0,@ckeditor/ckeditor5-image,49.2.1-alpha.3,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-08T02:32:55Z,2026-12-08T01:17:39Z,75.3,@ckeditor/ckeditor5-image,0.0.0-nightly-20261208.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-08T02:32:57Z,2026-12-08T00:13:04Z,139.9,@ckeditor/ckeditor5-remove-format,49.2.1-alpha.3,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-08T02:32:57Z,2026-12-08T01:13:22Z,79.6,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261208.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-08T02:32:57Z,2026-12-07T18:56:49Z,456.1,@depot/cli,0.0.1-cli.2.103.39,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:57Z,2026-12-08T01:05:32Z,87.4,@depot/cli,0.0.1-cli.2.103.40,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:58Z,2026-12-07T14:31:06Z,721.9,@graphql-yoga/plugin-defer-stream,4.2.0-rc-20261207142819-7f23024b466fde5cd2f8076173c632855b65afe5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:58Z,2026-12-08T02:18:32Z,14.4,@graphql-yoga/plugin-defer-stream,4.2.0-alpha-20261208021303-08d80352be392282bb80666a248c80a6580a9bcd,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:58Z,2026-12-08T02:25:19Z,7.6,@graphql-yoga/plugin-defer-stream,4.2.0-alpha-20261208021648-eb01f14058985c7c35817858efdf235ca7952d7e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:32:58Z,2026-12-08T00:15:09Z,137.8,@ckeditor/ckeditor5-markdown-gfm,49.2.1-alpha.3,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-08T02:32:58Z,2026-12-08T01:14:25Z,78.6,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261208.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-08T02:33:00Z,2026-12-08T00:14:08Z,138.9,@ckeditor/ckeditor5-easy-image,49.2.1-alpha.3,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-08T02:33:00Z,2026-12-08T01:14:29Z,78.5,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261208.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-08T02:33:01Z,2026-12-07T22:46:54Z,226.1,@openai/codex-responses-api-proxy,0.176.0-alpha.37,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T02:33:01Z,2026-12-08T01:21:34Z,71.5,@openai/codex-responses-api-proxy,0.176.0-alpha.38,OK,line,0,0,,GitHub Actions,True,True,30.1
