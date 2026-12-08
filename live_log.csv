@@ -12225,3 +12225,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T18:02:51Z,2026-12-08T16:59:32Z,63.3,@clerk/react,6.20.2-canary.v20261208165138,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T18:02:52Z,2026-12-08T17:03:38Z,59.2,groq,7.0.1-next.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T18:02:53Z,2026-12-08T17:38:57Z,23.9,hyperframes,0.10.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T18:32:42Z,2026-12-08T18:14:02Z,18.7,@electric-sql/pglite,0.6.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T18:32:42Z,2026-12-08T18:02:58Z,29.7,@launchdarkly/js-client-sdk-common,1.35.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T18:32:42Z,2026-12-08T17:44:07Z,48.6,@shopify/cli,5.2.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T18:32:59Z,2026-12-08T18:06:36Z,26.4,@graphql-yoga/plugin-defer-stream,4.2.0-alpha-20261208180335-8fa1ef64768e47527ae4bc49404cb6be5e2712d5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T18:32:59Z,2026-12-08T18:23:38Z,9.3,@graphql-yoga/plugin-defer-stream,4.2.0-alpha-20261208181942-7ad27ea5724ddbfcc43737d9ec77406bf41077f1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T18:32:59Z,2026-12-08T18:29:13Z,3.8,@graphql-yoga/plugin-defer-stream,4.2.0-rc-20261208182527-cffc38ae2065c21a8e2707b9d1b4664cac1840c7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T18:33:00Z,2026-12-08T17:48:57Z,44.1,@backstage/backend-plugin-api,1.12.1-next.2,OK,line,0,0,,patriko,False,False,30.1
+2026-12-08T18:33:02Z,2026-12-08T18:25:01Z,8.0,@mintlify/cli,4.1.147,OK,line,0,0,,GitHub Actions,True,False,30.1

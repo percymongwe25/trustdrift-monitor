@@ -386,7 +386,7 @@
 @babel/traverse	643f6d18bc	2026-12-02T17:15:17Z
 @babel/types	2a6e089dca	2026-12-02T17:15:52Z
 @backstage/backend-app-api	77f4cf521e	2026-11-27T05:00:24Z
-@backstage/backend-plugin-api	1b8574b4a1	2026-12-01T17:22:45Z
+@backstage/backend-plugin-api	68123a391a	2026-12-08T17:48:57.185Z
 @backstage/backend-test-utils	1b8574b4a1	2026-12-01T17:23:53Z
 @backstage/catalog-client	ad19f62fc8	2026-11-27T05:00:24Z
 @backstage/cli	92b6fe69ae	2026-11-27T05:00:24Z
@@ -866,7 +866,7 @@
 @elastic/elasticsearch-mock	1acd5deb30	2026-11-28T09:41:03Z
 @elastic/esql-parser	0959ef68a8	2026-11-28T09:41:03Z
 @elastic/eui-test-helpers	ad3601a266	2026-11-28T09:41:03Z
-@electric-sql/pglite	e731f97418	2026-12-07T09:37:47Z
+@electric-sql/pglite	94d7161eed	2026-12-08T18:14:02.125Z
 @electron-forge/maker-zip	6d44068b32	2026-11-29T01:35:38Z
 @electron-forge/plugin-webpack	6d44068b32	2026-11-28T09:41:03Z
 @electron-forge/template-base	6d44068b32	2026-11-28T09:41:03Z
@@ -1092,7 +1092,7 @@
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
-@graphql-yoga/plugin-defer-stream	1f55e64373	2026-12-08T02:48:16Z
+@graphql-yoga/plugin-defer-stream	ca34164f1d	2026-12-08T18:29:13.141Z
 @groundcover/browser	5ba8ec6d8a	2026-11-27T05:00:24Z
 @gtm-support/vue-gtm	221679f80f	2026-11-27T05:00:24Z
 @guanmingchiu/sqlparser-ts	0d4f5124ed	2026-11-29T01:35:38Z
@@ -1272,7 +1272,7 @@
 @langchain/langgraph-api	a65b7762a8	2026-12-03T03:51:17Z
 @langfuse/client	8da3f76c3a	2026-12-02T09:32:35Z
 @larksuite/cli	02c46feade	2026-11-27T05:00:24Z
-@launchdarkly/js-client-sdk-common	9478cd6f5b	2026-12-01T20:06:16Z
+@launchdarkly/js-client-sdk-common	eaf7ae0b5a	2026-12-08T18:02:58.867Z
 @launchdarkly/js-server-sdk-common	51375e75dc	2026-12-01T20:06:18Z
 @launchdarkly/node-server-sdk	20fbd24def	2026-12-01T20:07:59Z
 @launchdarkly/node-server-sdk-redis	0660f5d29e	2026-12-01T20:09:24Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	b028f27494	2026-12-06T13:07:10Z
 @milkdown/plugin-trailing	b028f27494	2026-12-06T13:06:23Z
 @milkdown/plugin-upload	b028f27494	2026-12-06T13:08:19Z
-@mintlify/cli	f47b8c98e4	2026-12-08T04:22:58Z
+@mintlify/cli	47b45d2443	2026-12-08T18:25:01.639Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -2136,7 +2136,7 @@
 @shanghaikid/parquetjs	dac7ca7c61	2026-11-29T01:35:38Z
 @shikijs/markdown-it	598afe9232	2026-12-07T07:27:22Z
 @shopify/admin-api-client	8ba95b50ef	2026-11-27T08:52:51Z
-@shopify/cli	0d5dac8470	2026-12-08T06:19:38Z
+@shopify/cli	36dcafa677	2026-12-08T17:44:07.762Z
 @shopify/eslint-plugin	2c218eebda	2026-11-29T01:35:38Z
 @shopify/graphql-client	8ba95b50ef	2026-11-27T08:52:51Z
 @shopify/liquid-html-parser	aca0c5fa90	2026-11-30T15:17:53Z
