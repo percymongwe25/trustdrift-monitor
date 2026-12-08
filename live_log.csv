@@ -12009,3 +12009,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T12:02:46Z,2026-12-08T11:52:20Z,10.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208114906-9c469e0c19c0aebf9424683b46b194ef6a7347aa,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T12:02:46Z,2026-12-08T12:00:32Z,2.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208115552-4d25b9dad25db33af8b12193b5c4b496ff8921cc,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-08T12:02:48Z,2026-12-08T11:15:33Z,47.3,@limrun/api,0.90.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-08T12:32:38Z,2026-12-08T12:05:06Z,27.5,@materializeinc/sql-pretty,26.54.0-dev.0.25857,OK,line,0,0,,def-,False,False,30.0
