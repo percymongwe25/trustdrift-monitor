@@ -11473,3 +11473,57 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T02:33:00Z,2026-12-08T01:14:29Z,78.5,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261208.0,OK,line,0,0,,CircleCI,True,False,30.1
 2026-12-08T02:33:01Z,2026-12-07T22:46:54Z,226.1,@openai/codex-responses-api-proxy,0.176.0-alpha.37,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-08T02:33:01Z,2026-12-08T01:21:34Z,71.5,@openai/codex-responses-api-proxy,0.176.0-alpha.38,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-08T03:02:39Z,2026-12-07T23:10:07Z,232.5,@mintlify/cli,4.1.143,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-08T03:02:39Z,2026-12-08T01:20:52Z,101.8,@mintlify/cli,4.1.144,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-08T03:02:39Z,2026-12-08T01:46:06Z,76.6,@mintlify/cli,4.1.145,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-08T03:02:44Z,2026-12-07T22:08:52Z,293.9,@analogjs/vitest-angular,3.1.0-beta.28,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:44Z,2026-12-08T01:30:20Z,92.4,@analogjs/vitest-angular,3.1.0-beta.29,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:44Z,2026-12-07T09:25:25Z,1057.3,@google/gemini-cli,0.72.1,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-08T03:02:44Z,2026-12-08T01:30:49Z,91.9,@google/gemini-cli,0.73.0-nightly.20261208.g1de1add13,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-08T03:02:47Z,2026-12-07T02:43:03Z,1459.7,@salesforce/cli,2.162.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:47Z,2026-12-08T02:38:24Z,24.4,@salesforce/cli,2.162.5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:56Z,2026-12-07T21:56:10Z,306.8,babel-plugin-relay,0.0.0-main-7db004af,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:56Z,2026-12-08T01:26:17Z,96.6,babel-plugin-relay,0.0.0-main-42b89166,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:56Z,2026-12-07T23:08:48Z,234.1,mint,4.3.143,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-08T03:02:56Z,2026-12-08T01:17:53Z,105.1,mint,4.3.144,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-08T03:02:56Z,2026-12-08T01:42:35Z,80.3,mint,4.3.145,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-08T03:02:57Z,2026-12-08T02:49:05Z,13.9,@liff/util,2.32.1,OK,line,0,0,,lycorp-liff-team,False,False,29.9
+2026-12-08T03:02:57Z,2026-12-08T02:49:37Z,13.3,@liff/is-api-available,2.32.1,OK,line,0,0,,lycorp-liff-team,False,False,29.9
+2026-12-08T03:02:57Z,2026-12-08T02:49:31Z,13.4,@liff/logger,2.32.1,OK,line,0,0,,lycorp-liff-team,False,False,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:49:36Z,13.4,@liff/is-in-client,2.32.1,OK,line,0,0,,lycorp-liff-team,False,False,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:49:07Z,13.8,@liff/server-api,2.32.1,OK,line,0,0,,lycorp-liff-team,False,False,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:49:04Z,13.9,@liff/verify-id-token,2.32.1,OK,line,0,0,,lycorp-liff-team,False,False,29.9
+2026-12-08T03:02:58Z,2026-12-08T01:24:40Z,98.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208011756-f630f5b56946f86aef5db101ac5751d583f9a4fe,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T01:33:32Z,89.4,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208012916-78c07ffd1b2187af47df8f6d333e5a4c95ec871d,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T01:37:54Z,85.1,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208013335-e274a280f0b3c9bce36c057ae0df8c93ac55486b,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T01:49:59Z,73.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208014352-2493ebfff037f1f5e04478eb73a809d0fc3b867f,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T01:52:02Z,70.9,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208014810-fce6bee0264a2cea3aeda3e46f8ec21b9ee19a15,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:21:13Z,41.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208021728-cc0e6753f70272a27adb21be979985cbe516cec3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:23:16Z,39.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208021926-db9ef669c31ab4547f3c404c26cc3e53cfb0b5ea,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:30:55Z,32.0,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208022146-7790ca1fde3e51ee66510ae328a664b8adf71a1c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:36:14Z,26.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208023211-eddf1a239bf7119aa9a2bbde0a5f23c56b6ed6dd,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:37:10Z,25.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208023200-7e1466d326183d4d7716ac035895521fa2cb7215,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:45:18Z,17.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208024055-e04f834289e78933430d65a10a668b9c5a753e76,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:46:12Z,16.8,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208024138-ac46ed30e422b01113e27827a7eeb28478ffff57,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:49:43Z,13.3,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208024544-42b828c1eeac3186dd37c4972a7998de2139ceb8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:54:22Z,8.6,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208025012-4a4f278d4422b62169d91f6afe4aaa8375574642,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:54:45Z,8.2,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208024903-5a9e8a3f97dfcc4b00bf210b0425e526b7c60efe,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:55:14Z,7.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208025105-fdc72d6ccbeea2f718487e06566118eeeca5d0b3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:02:58Z,2026-12-08T02:57:18Z,5.7,@graphql-mesh/string-interpolation,0.6.0-alpha-20261208025213-5f58f3825883ed107da7c41f625c8c59598d652d,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:01Z,2026-12-08T01:27:24Z,95.6,nitro-nightly,3.0.1-20261208-012205-3a40701d,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:01Z,2026-12-08T01:33:36Z,89.4,nitro-nightly,3.0.1-20261208-013017-a8929855,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:05Z,2026-12-06T06:11:18Z,2691.8,@libp2p/crypto,5.2.1-1114b0ee1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:05Z,2026-12-08T02:52:03Z,11.0,@libp2p/crypto,5.2.1-063ed55b9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:06Z,2026-12-08T02:55:38Z,7.5,@hyperdx/otel-web-session-recorder,0.0.0-next-20261208025409,OK,line,0,1,maint_added,GitHub Actions,True,True,29.9
+2026-12-08T03:03:07Z,2026-12-07T23:07:41Z,235.4,@forge/api,8.6.1-next.0,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-08T03:03:07Z,2026-12-08T01:52:22Z,70.7,@forge/api,8.6.1-next.1,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-08T03:03:07Z,2026-12-07T14:30:35Z,752.5,@envelop/response-cache,10.0.2-rc-20261207142819-7f23024b466fde5cd2f8076173c632855b65afe5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:07Z,2026-12-08T02:15:34Z,47.5,@envelop/response-cache,10.0.2-alpha-20261208021303-08d80352be392282bb80666a248c80a6580a9bcd,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:07Z,2026-12-08T02:19:31Z,43.6,@envelop/response-cache,10.0.2-alpha-20261208021648-eb01f14058985c7c35817858efdf235ca7952d7e,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:07Z,2026-12-08T02:46:01Z,17.1,@envelop/response-cache,10.0.2-alpha-20261208024250-d36d80bdb448fb5270ec628ec5238cf50efecac5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:09Z,2026-12-07T03:55:22Z,1387.8,webpack-dev-server,6.2.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:09Z,2026-12-08T01:41:48Z,81.3,webpack-dev-server,6.2.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:11Z,2026-12-07T06:45:30Z,1217.7,node-html-parser,9.0.15,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:11Z,2026-12-08T01:58:02Z,65.1,node-html-parser,9.0.16,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:11Z,2026-12-07T02:39:10Z,1464.0,@lexical/markdown,0.54.1-nightly.20261207.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-08T03:03:11Z,2026-12-08T02:39:04Z,24.1,@lexical/markdown,0.54.1-nightly.20261208.0,OK,line,0,0,,GitHub Actions,True,True,29.9

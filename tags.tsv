@@ -91,7 +91,7 @@
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	35243c880a	2026-12-04T21:37:39Z
 @analogjs/vite-plugin-angular	7ba24ff082	2026-12-08T01:30:42Z
-@analogjs/vitest-angular	abb89837fc	2026-12-07T22:08:52Z
+@analogjs/vitest-angular	7ba24ff082	2026-12-08T01:30:20Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -908,7 +908,7 @@
 @emotion/styled	1eba4504cf	2026-11-27T05:00:24Z
 @emotion/stylis	9d612b4f2c	2026-11-29T01:35:38Z
 @endemolshinegroup/cosmiconfig-typescript-loader	d6a3a85be4	2026-11-29T01:35:38Z
-@envelop/response-cache	f94903e9e1	2026-12-07T14:30:35Z
+@envelop/response-cache	239db935a3	2026-12-08T02:46:01Z
 @epic-web/client-hints	25639a8cb1	2026-11-27T05:00:24Z
 @eppo/node-server-sdk	dcf9cebd85	2026-11-27T05:00:24Z
 @eslint-community/eslint-plugin-eslint-comments	57ffabb6ca	2026-11-27T05:00:24Z
@@ -1015,7 +1015,7 @@
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
 @fluentui/react-image	0f953cfae9	2026-12-07T04:31:45Z
 @fontsource/stix-two-math	5b1b77c2d6	2026-12-06T13:19:51Z
-@forge/api	316db6c4de	2026-12-07T23:07:41Z
+@forge/api	17ca75c126	2026-12-08T01:52:22Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
 @formatjs/cli	d6abca72c1	2026-12-08T00:07:49Z
 @formatjs/cli-lib	3a4dcd12e7	2026-12-08T00:07:45Z
@@ -1071,7 +1071,7 @@
 @google-cloud/sql	e832e1d60d	2026-12-08T00:22:03Z
 @google-cloud/storage	073714c559	2026-11-29T01:35:38Z
 @google-cloud/tasks	1f40ce4da9	2026-12-08T00:21:13Z
-@google/gemini-cli	52deed803f	2026-12-07T09:25:25Z
+@google/gemini-cli	b567448890	2026-12-08T01:30:49Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
 @grafana/e2e-selectors	d71ad99066	2026-12-07T02:00:36Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a1c04ff341	2026-12-02T11:34:13Z
 @graphql-inspector/logger	d838c5838d	2026-11-27T05:00:24Z
-@graphql-mesh/string-interpolation	f1a735fe5e	2026-12-08T01:24:40Z
+@graphql-mesh/string-interpolation	3a10e8f89a	2026-12-08T02:57:18Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1150,7 +1150,7 @@
 @hughescr/stryker-bun-runner	9298a3fac3	2026-12-01T18:18:40Z
 @humanwhocodes/momoa	37f9716d98	2026-11-27T05:00:24Z
 @humanwhocodes/retry	7a24385a7a	2026-11-27T05:00:24Z
-@hyperdx/otel-web-session-recorder	1fe6fe9f22	2026-11-27T05:00:24Z
+@hyperdx/otel-web-session-recorder	5cab633688	2026-12-08T02:55:38Z
 @hyperjump/json	2945ae7976	2026-11-27T05:00:24Z
 @hyperjump/json-pointer	385a8b8071	2026-11-27T05:00:24Z
 @hyperjump/json-schema	3819b69441	2026-11-27T05:00:24Z
@@ -1282,7 +1282,7 @@
 @launchdarkly/session-replay	f47ddea537	2026-11-27T05:00:24Z
 @ledgerhq/cryptoassets-evm-signatures	5be3363583	2026-11-27T05:00:24Z
 @lexical/file	69445a3aec	2026-11-27T05:00:24Z
-@lexical/markdown	f4f5a1d27e	2026-12-07T02:39:10Z
+@lexical/markdown	e25f9301cb	2026-12-08T02:39:04Z
 @lexical/react	f4f5a1d27e	2026-12-07T02:41:09Z
 @lezer/common	a07c57332c	2026-11-27T05:00:24Z
 @lezer/css	25639a8cb1	2026-11-27T05:00:24Z
@@ -1294,16 +1294,16 @@
 @lezer/yaml	7b736f5fec	2026-11-27T05:00:24Z
 @lg-tools/test-harnesses	951649e7ae	2026-11-27T05:00:24Z
 @liaoliaots/nestjs-redis	74808f5191	2026-11-27T05:00:24Z
-@libp2p/crypto	b4498d83bd	2026-12-06T06:11:18Z
+@libp2p/crypto	2ecac53816	2026-12-08T02:52:03Z
 @libpg-query/parser	7f80253d7a	2026-11-29T01:35:38Z
 @libsql/hrana-client	3f7b053fba	2026-11-27T05:00:24Z
 @lifeomic/attempt	2cf98bf3cc	2026-11-27T05:00:24Z
-@liff/is-api-available	ec427fcdbe	2026-11-27T05:00:24Z
-@liff/is-in-client	ec427fcdbe	2026-11-29T01:35:38Z
-@liff/logger	ec427fcdbe	2026-11-27T05:00:24Z
-@liff/server-api	ec427fcdbe	2026-11-27T05:00:24Z
-@liff/util	ec427fcdbe	2026-11-29T01:35:38Z
-@liff/verify-id-token	ec427fcdbe	2026-11-27T05:00:24Z
+@liff/is-api-available	bfd5339e42	2026-12-08T02:49:37Z
+@liff/is-in-client	bfd5339e42	2026-12-08T02:49:36Z
+@liff/logger	bfd5339e42	2026-12-08T02:49:31Z
+@liff/server-api	bfd5339e42	2026-12-08T02:49:07Z
+@liff/util	bfd5339e42	2026-12-08T02:49:05Z
+@liff/verify-id-token	bfd5339e42	2026-12-08T02:49:04Z
 @likashefqet/react-native-image-zoom	27787c6c11	2026-11-27T05:00:24Z
 @limrun/api	69309a3c27	2026-12-07T22:15:09Z
 @lingui/babel-plugin-extract-messages	59e39162f9	2026-11-29T01:35:38Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	b028f27494	2026-12-06T13:07:10Z
 @milkdown/plugin-trailing	b028f27494	2026-12-06T13:06:23Z
 @milkdown/plugin-upload	b028f27494	2026-12-06T13:08:19Z
-@mintlify/cli	d34e9426d3	2026-12-07T23:10:07Z
+@mintlify/cli	45bc51b2db	2026-12-08T01:46:06Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -2035,7 +2035,7 @@
 @rx-angular/template	2271cb7dea	2026-11-27T08:52:51Z
 @sagold/json-pointer	b1b9f7da5d	2026-11-27T08:52:51Z
 @sagold/json-query	e86d595027	2026-11-27T08:52:51Z
-@salesforce/cli	cd655973bb	2026-12-07T02:43:03Z
+@salesforce/cli	ad31fc8775	2026-12-08T02:38:24Z
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	374ec756f2	2026-12-03T10:52:50Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	899036d3e0	2026-12-07T21:56:10Z
+babel-plugin-relay	de2c1ba169	2026-12-08T01:26:17Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -5220,7 +5220,7 @@ minimizer-webpack-plugin	93add53ef0	2026-12-05T10:54:37Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
-mint	c6454d0edd	2026-12-07T23:08:48Z
+mint	66c1a4875b	2026-12-08T01:42:35Z
 mitt	22db5c53a8	2026-11-29T01:35:38Z
 mjml-image	def6b8fd12	2026-11-29T01:35:38Z
 mjml-migrate	bc6f1edb98	2026-11-27T18:37:23Z
@@ -5354,7 +5354,7 @@ ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
 nitro	e89412a0b4	2026-11-28T01:43:37Z
-nitro-nightly	79ff3ef2ad	2026-12-08T01:27:24Z
+nitro-nightly	e88ce4e4b2	2026-12-08T01:33:36Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
 nock	f321708ea8	2026-11-28T14:16:18Z
@@ -5373,7 +5373,7 @@ node-gyp-build	c54180f291	2026-11-28T01:43:37Z
 node-gyp-build-optional-packages	42d77b4843	2026-11-28T01:43:37Z
 node-html-better-parser	74033e9aee	2026-11-28T01:43:37Z
 node-html-markdown	0ff4cd303a	2026-11-28T01:43:37Z
-node-html-parser	a33e54fe1d	2026-12-07T06:45:30Z
+node-html-parser	879f5e6d31	2026-12-08T01:58:02Z
 node-mock-http	0ae94227bd	2026-11-28T01:43:37Z
 node-mocks-http	3819b69441	2026-11-29T01:35:38Z
 node-opcua-alarm-condition	31b722faf5	2026-12-04T17:00:02Z
@@ -6986,7 +6986,7 @@ webpack-config-single-spa-ts	e3a36c98c9	2026-11-28T01:43:37Z
 webpack-core	bb1b390509	2026-11-29T01:35:38Z
 webpack-deadcode-plugin	4af8b3f75a	2026-11-28T01:43:37Z
 webpack-dev-middleware	7f192d89ab	2026-12-07T16:42:29Z
-webpack-dev-server	d124439527	2026-12-07T03:55:22Z
+webpack-dev-server	4d47cb136b	2026-12-08T01:41:48Z
 webpack-filter-warnings-plugin	903898807b	2026-11-28T01:43:37Z
 webpack-font-preload-plugin	1a30522974	2026-11-28T01:43:37Z
 webpack-format-messages	246b46aea8	2026-11-28T01:43:37Z
