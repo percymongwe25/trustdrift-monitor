@@ -12450,3 +12450,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T00:32:39Z,2026-12-08T23:59:33Z,33.1,next,16.6.0-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T00:32:59Z,2026-12-08T22:27:33Z,125.4,@mastra/pg,1.40.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T00:32:59Z,2026-12-08T22:35:02Z,118.0,mastra,1.42.0-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T01:02:38Z,2026-12-08T23:40:42Z,81.9,react-native-enriched-markdown,1.3.0-nightly-20261208-a491a2102,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T01:02:38Z,2026-12-08T23:53:47Z,68.9,expo-app-metrics,58.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T01:02:38Z,2026-12-09T00:13:31Z,49.1,@ckeditor/ckeditor5-image,49.2.2-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-09T01:02:41Z,2026-12-09T00:13:33Z,49.1,@ckeditor/ckeditor5-remove-format,49.2.2-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-09T01:02:41Z,2026-12-09T00:12:59Z,49.7,@ckeditor/ckeditor5-markdown-gfm,49.2.2-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-09T01:02:44Z,2026-12-09T00:14:40Z,48.1,@ckeditor/ckeditor5-easy-image,49.2.2-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-09T01:02:46Z,2026-12-08T22:35:09Z,147.6,appium-remote-debugger,19.1.41,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T01:02:48Z,2026-12-08T23:57:21Z,65.4,@openai/codex-responses-api-proxy,0.175.0-alpha.28.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T01:02:48Z,2026-12-08T22:45:46Z,137.0,@mintlify/cli,4.1.151,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-09T01:02:55Z,2026-12-09T00:47:06Z,15.8,@dynamic-labs/sdk-api-core,0.220.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-09T01:02:55Z,2026-12-09T00:22:46Z,40.1,@xrplf/isomorphic,2.0.0-beta.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T01:02:55Z,2026-12-09T00:17:40Z,45.3,react-native-audio-api,1.1.0-nightly-d68632c-20261209,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T01:02:56Z,2026-12-08T23:30:05Z,92.9,@astryxdesign/cli,0.7.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T01:02:58Z,2026-12-09T00:31:45Z,31.2,@strapi/logger,0.0.0-next.896ca219d3cb8db255dc2c282ab9bacb77447031,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T01:02:59Z,2026-12-09T00:30:44Z,32.2,@strapi/typescript-utils,0.0.0-next.896ca219d3cb8db255dc2c282ab9bacb77447031,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T01:02:59Z,2026-12-08T23:44:24Z,78.6,ember-router-generator,2.0.1,OK,overall,3,1,publisher_new;maint_added,GitHub Actions,True,True,30.0
+2026-12-09T01:03:00Z,2026-12-09T00:29:26Z,33.6,@limrun/api,0.90.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
