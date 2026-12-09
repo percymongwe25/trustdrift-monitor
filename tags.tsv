@@ -1547,9 +1547,9 @@
 @netlify/zip-it-and-ship-it	6bf8e0b1d5	2026-12-02T10:34:35Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	34e1afdc51	2026-12-07T23:55:06Z
-@next/env	34e1afdc51	2026-12-07T23:48:22Z
-@next/eslint-plugin-next	34e1afdc51	2026-12-07T23:48:09Z
+@next/bundle-analyzer	82526d9142	2026-12-08T23:47:57.328Z
+@next/env	82526d9142	2026-12-08T23:48:34.424Z
+@next/eslint-plugin-next	82526d9142	2026-12-08T23:47:31.071Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	b96afeadf8	2026-12-02T22:17:11Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	34e1afdc51	2026-12-07T23:49:19Z
+eslint-config-next	82526d9142	2026-12-08T23:48:40.671Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -6226,7 +6226,7 @@ sass-embedded-linux-ia32	1366fca622	2026-11-28T01:43:37Z
 sass-embedded-linux-musl-arm	71036e6e2b	2026-12-08T21:46:18.669Z
 sass-embedded-linux-musl-arm64	71036e6e2b	2026-12-08T21:47:33.446Z
 sass-embedded-linux-musl-riscv64	71036e6e2b	2026-12-08T21:46:40.529Z
-sass-embedded-linux-musl-x64	0f03721785	2026-11-28T01:43:37Z
+sass-embedded-linux-musl-x64	71036e6e2b	2026-12-08T21:46:31.879Z
 sass-embedded-linux-riscv64	71036e6e2b	2026-12-08T21:47:48.262Z
 sass-embedded-linux-x64	71036e6e2b	2026-12-08T21:46:46.589Z
 sass-embedded-unknown-all	71036e6e2b	2026-12-08T21:45:34.557Z

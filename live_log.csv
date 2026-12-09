@@ -12442,3 +12442,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-08T23:32:43Z,2026-12-08T23:27:05Z,5.6,@firebase/data-connect,0.7.5-20261208231529,OK,line,0,0,,google-wombot,False,False,29.9
 2026-12-08T23:32:44Z,2026-12-08T21:49:11Z,103.5,sass-embedded,1.109.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-08T23:32:46Z,2026-12-08T21:46:46Z,106.0,sass-embedded-linux-x64,1.109.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-09T00:02:39Z,2026-12-08T23:48:34Z,14.1,@next/env,16.6.0-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T00:02:39Z,2026-12-08T23:47:31Z,15.1,@next/eslint-plugin-next,16.6.0-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T00:02:40Z,2026-12-08T23:48:40Z,14.0,eslint-config-next,16.6.0-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T00:02:42Z,2026-12-08T23:47:57Z,14.7,@next/bundle-analyzer,16.6.0-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T00:02:42Z,2026-12-08T21:46:31Z,136.2,sass-embedded-linux-musl-x64,1.109.0,OK,line,0,0,,GitHub Actions,True,True,30.0
