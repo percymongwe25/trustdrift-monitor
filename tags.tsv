@@ -1048,7 +1048,7 @@
 @gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
-@github/copilot-language-server-darwin-arm64	bca5448a2a	2026-12-08T03:59:45Z
+@github/copilot-language-server-darwin-arm64	b8a68a86ce	2026-12-09T03:17:47.083Z
 @github/copilot-language-server-win32-x64	6a95053fa0	2026-11-27T05:00:24Z
 @github/markdown-toolbar-element	e1763e8a44	2026-11-27T05:00:24Z
 @glimmer/runtime	c7ca526cb9	2026-11-27T05:00:24Z
@@ -1481,9 +1481,9 @@
 @modelcontextprotocol/server-memory	e1763e8a44	2026-12-05T09:12:22Z
 @modelcontextprotocol/server-pdf	ed4de2be20	2026-11-27T05:00:24Z
 @modelcontextprotocol/server-sequential-thinking	5ad5df61e6	2026-12-05T09:12:03Z
-@module-federation/cli	18dac35b2b	2026-12-04T23:33:54Z
-@module-federation/manifest	18dac35b2b	2026-12-04T23:34:28Z
-@module-federation/webpack-bundler-runtime	de2e46a774	2026-12-04T23:33:45Z
+@module-federation/cli	e12b398a8b	2026-12-09T03:41:30.111Z
+@module-federation/manifest	e12b398a8b	2026-12-09T03:42:49.438Z
+@module-federation/webpack-bundler-runtime	066d592497	2026-12-09T03:40:30.639Z
 @modyfi/vite-plugin-yaml	62c215752a	2026-11-27T05:00:24Z
 @mollie/api-client	c80b675fad	2026-11-27T09:49:41Z
 @monaco-editor/react	8a95eb5b13	2026-11-29T01:35:38Z
@@ -2156,7 +2156,7 @@
 @sindresorhus/slugify	292975deb0	2026-11-29T01:35:38Z
 @size-limit/file	c8ab3b7f8d	2026-11-27T08:52:51Z
 @size-limit/webpack	c8ab3b7f8d	2026-11-27T08:52:51Z
-@slack/web-api	aa55fdeae0	2026-12-04T01:09:09Z
+@slack/web-api	248d074a36	2026-12-09T03:54:35.994Z
 @slidev/parser	20ca91e929	2026-11-29T09:45:16Z
 @slorber/static-site-generator-webpack-plugin	d10240b030	2026-11-27T08:52:51Z
 @smithy/config-resolver	8ef9104c19	2026-11-27T08:52:51Z
@@ -5373,7 +5373,7 @@ node-gyp-build	c54180f291	2026-11-28T01:43:37Z
 node-gyp-build-optional-packages	42d77b4843	2026-11-28T01:43:37Z
 node-html-better-parser	74033e9aee	2026-11-28T01:43:37Z
 node-html-markdown	0ff4cd303a	2026-11-28T01:43:37Z
-node-html-parser	879f5e6d31	2026-12-08T01:58:02Z
+node-html-parser	48a7b80dd0	2026-12-09T03:20:22.056Z
 node-mock-http	0ae94227bd	2026-11-28T01:43:37Z
 node-mocks-http	3819b69441	2026-11-29T01:35:38Z
 node-opcua-alarm-condition	f8415340b9	2026-12-08T13:29:52.965Z
