@@ -1343,11 +1343,11 @@
 @lucide/angular	5dc2bdcee0	2026-11-28T06:08:14Z
 @lucide/vue	8571332a5a	2026-12-08T06:10:14Z
 @lukeed/uuid	8ba95b50ef	2026-11-29T01:35:38Z
-@lwc/babel-plugin-component	4a1080ffa7	2026-12-08T21:16:18.931Z
+@lwc/babel-plugin-component	86535080ef	2026-12-09T16:50:56.018Z
 @lwc/engine-server	fba941f724	2026-12-08T21:16:54.379Z
 @lwc/eslint-plugin-lwc	11cf137e2d	2026-11-29T01:35:38Z
 @lwc/jest-jsdom-test-env	c45bba2f9c	2026-11-27T05:00:24Z
-@lwc/template-compiler	4a1080ffa7	2026-12-08T21:18:48.417Z
+@lwc/template-compiler	86535080ef	2026-12-09T16:52:40.109Z
 @m2d/image	6f4240397c	2026-11-27T05:00:24Z
 @mantine/dates	c94dd608ea	2026-12-04T13:26:06Z
 @mapbox/jsonlint-lines-primitives	5a169d1af2	2026-11-29T01:35:38Z
@@ -4828,7 +4828,7 @@ js-priority-queue	0ff471f5e2	2026-11-27T18:37:23Z
 js-queue	97aac7ab45	2026-11-27T18:37:23Z
 js-sql-parser	c5f119dcf9	2026-11-27T18:37:23Z
 js-string-escape	05a4b223f2	2026-11-27T18:37:23Z
-js-yaml	1cbc64a385	2026-12-06T18:03:07Z
+js-yaml	83ea92cd4d	2026-12-09T16:32:04.475Z
 js-yaml-cloudformation-schema	b642f7bd9c	2026-11-27T18:37:23Z
 js-yaml-js-types	05a4b223f2	2026-11-27T18:37:23Z
 jsbn	f24908651f	2026-11-29T01:35:38Z
@@ -5173,7 +5173,7 @@ methods	0ff4cd303a	2026-11-27T18:37:23Z
 metro-babel-register	96f6969835	2026-11-27T18:37:23Z
 metro-babel-transformer	96f6969835	2026-11-27T18:37:23Z
 metro-cache	96f6969835	2026-11-27T18:37:23Z
-metro-cache-key	96f6969835	2026-11-29T01:35:38Z
+metro-cache-key	ed875034af	2026-12-09T17:00:26.937Z
 metro-config	96f6969835	2026-11-29T01:35:38Z
 metro-file-map	96f6969835	2026-11-29T01:35:38Z
 metro-inspector-proxy	e8f9e95d82	2026-11-27T18:37:23Z
@@ -6244,7 +6244,7 @@ satteri	940c4b5a76	2026-11-28T01:43:37Z
 sax	aa880e78bc	2026-11-28T01:43:37Z
 saxes	d9295e36e8	2026-11-28T01:43:37Z
 sb-promise-queue	2872c2eec4	2026-11-28T01:43:37Z
-schema-utils	73630253db	2026-12-04T08:56:37Z
+schema-utils	968f17ae71	2026-12-09T16:47:03.891Z
 scss-tokenizer	7a24385a7a	2026-11-28T01:43:37Z
 scule	35fef34cb8	2026-11-28T01:43:37Z
 sdp-transform	ada7a57f4e	2026-11-28T01:43:37Z
