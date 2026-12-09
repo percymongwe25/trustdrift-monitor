@@ -1,3 +1,9 @@
+devtools-protocol
+p-queue
+handlebars
+commondir
+bare-path
+@types/jest
 @aws-sdk/middleware-logger
 @babel/preset-env
 @babel/plugin-transform-block-scoped-functions
@@ -102,8 +108,5 @@ error-stack-parser-es
 rou3
 sass
 jest-pnp-resolver
-@jsonjoy.com/util
-tabbable
 mdurl
 @ioredis/commands
-lint-staged
