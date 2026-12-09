@@ -101,12 +101,12 @@
 @angular-builders/custom-esbuild	c453d65111	2026-11-27T05:00:24Z
 @angular-builders/custom-webpack	dde0719b5f	2026-11-27T05:00:24Z
 @angular-builders/jest	107bb9ed0b	2026-11-27T05:00:24Z
-@angular-devkit/architect	351d580e6c	2026-12-04T14:49:07Z
+@angular-devkit/architect	06badcf4a4	2026-12-09T20:38:37.649Z
 @angular-devkit/build-angular	0266d5f3d4	2026-12-04T14:50:15Z
 @angular-devkit/build-webpack	351d580e6c	2026-12-04T14:49:46Z
 @angular-devkit/core	5353ed668c	2026-12-09T20:34:24.587Z
 @angular-devkit/schematics	5353ed668c	2026-12-09T20:34:29.273Z
-@angular-devkit/schematics-cli	0266d5f3d4	2026-12-04T14:48:35Z
+@angular-devkit/schematics-cli	af06be837c	2026-12-09T20:35:05.096Z
 @angular-eslint/builder	491a5362f8	2026-12-09T10:52:24.161Z
 @angular-eslint/bundled-angular-compiler	0f75360ca2	2026-12-09T10:52:23.579Z
 @angular-eslint/eslint-plugin	491a5362f8	2026-12-09T10:53:41.060Z
@@ -121,7 +121,7 @@
 @angular/build	5009ba0d48	2026-12-04T14:52:53Z
 @angular/cdk	a214828bc2	2026-12-02T09:58:11Z
 @angular/cdk-experimental	a214828bc2	2026-12-02T09:57:23Z
-@angular/cli	54e1c07694	2026-12-04T14:50:56Z
+@angular/cli	bff15f3935	2026-12-09T20:36:05.293Z
 @angular/common	8df41a3b88	2026-12-02T16:08:12Z
 @angular/compiler	8df41a3b88	2026-12-02T16:07:15Z
 @angular/compiler-cli	8df41a3b88	2026-12-02T16:07:23Z
@@ -139,7 +139,7 @@
 @angular/platform-browser	8df41a3b88	2026-12-02T16:07:48Z
 @angular/platform-browser-dynamic	8df41a3b88	2026-12-02T16:09:24Z
 @angular/platform-server	8df41a3b88	2026-12-02T16:09:29Z
-@angular/pwa	0266d5f3d4	2026-12-04T14:49:03Z
+@angular/pwa	af06be837c	2026-12-09T20:37:17.044Z
 @angular/router	94dc6091b9	2026-12-02T16:09:02Z
 @angular/service-worker	c0ec1965b3	2026-12-02T16:11:38Z
 @angular/ssr	a9da0ecd2c	2026-12-09T20:33:49.014Z
@@ -851,7 +851,7 @@
 @e18e/eslint-plugin	a0606cdb43	2026-11-29T01:35:38Z
 @e2b/cli	4d06537dbb	2026-11-28T09:41:03Z
 @earendil-works/pi-client	f24908651f	2026-11-29T01:35:38Z
-@earendil-works/pi-coding-agent	26b4d7fd8b	2026-12-03T12:40:45Z
+@earendil-works/pi-coding-agent	a56019e298	2026-12-09T21:09:27.838Z
 @edge-runtime/cookies	3096ceadec	2026-11-28T09:41:03Z
 @edge-runtime/primitives	1546128c00	2026-11-28T09:41:03Z
 @editframe/api	4abdcfd053	2026-11-28T09:41:03Z
@@ -994,10 +994,10 @@
 @file-type/xml	845d7d0f5a	2026-11-27T05:00:24Z
 @firebase/auth-interop-types	385d5f448c	2026-11-27T05:00:24Z
 @firebase/auth-types	509881dc16	2026-11-27T05:00:24Z
-@firebase/data-connect	27eb18587c	2026-12-08T23:27:05.346Z
+@firebase/data-connect	a383d70e37	2026-12-09T20:31:14.117Z
 @firebase/logger	0c01c2b8be	2026-11-27T05:00:24Z
-@firebase/remote-config	4f7c6d2a2e	2026-12-08T23:27:15.741Z
-@firebase/remote-config-compat	7f2bdaee2c	2026-12-08T23:26:28.612Z
+@firebase/remote-config	448fbf05ab	2026-12-09T20:34:42.818Z
+@firebase/remote-config-compat	ac1a7383c4	2026-12-09T20:34:50.359Z
 @firebase/remote-config-types	b443662f12	2026-11-29T01:35:38Z
 @firebase/util	3e913ac255	2026-12-09T20:29:58.595Z
 @flakiness/playwright	507384e7a5	2026-11-27T13:59:15Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	7aa1e94d6e	2026-12-09T19:43:14.873Z
+@materializeinc/sql-pretty	644f373faa	2026-12-09T20:50:08.051Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -2081,7 +2081,7 @@
 @scalar/use-toasts	e6172dd812	2026-12-04T13:03:16Z
 @scaleleap/pg-format	b642f7bd9c	2026-11-27T08:52:51Z
 @schedule-x/event-modal	42925b22a4	2026-11-27T08:52:51Z
-@schematics/angular	82e6bdaa92	2026-12-04T14:49:34Z
+@schematics/angular	5353ed668c	2026-12-09T20:34:49.045Z
 @schummar/icu-type-parser	2efbdc07b4	2026-11-29T01:35:38Z
 @secretlint/config-creator	f71a79016f	2026-11-27T08:52:51Z
 @secretlint/config-loader	f71a79016f	2026-11-27T08:52:51Z
@@ -2577,7 +2577,7 @@
 @trigger.dev/build	c858d8e952	2026-12-09T11:41:03.075Z
 @trigger.dev/schema-to-json	3899ce3e25	2026-12-09T11:42:01.571Z
 @trpc/client	730b91281c	2026-12-08T09:09:03.724Z
-@trpc/server	730b91281c	2026-12-08T09:14:31.628Z
+@trpc/server	1aca2796ce	2026-12-09T21:10:44.559Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
 @tryvital/vital-core-react-native	ed2e02ad12	2026-11-27T08:52:51Z
 @ts-jison/lexer	edecdc7962	2026-11-27T08:52:51Z
@@ -3449,7 +3449,7 @@ babel-plugin-preval	3939af18b8	2026-11-27T08:52:51Z
 babel-plugin-prismjs	1acd5deb30	2026-11-27T08:52:51Z
 babel-plugin-react-compiler	598bf82845	2026-11-29T01:35:38Z
 babel-plugin-react-docgen	421131c8ca	2026-11-27T08:52:51Z
-babel-plugin-react-native-web	374ec756f2	2026-12-03T10:52:50Z
+babel-plugin-react-native-web	087caf701e	2026-12-09T20:24:58.667Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
@@ -5919,7 +5919,7 @@ react-native-ui-datepicker	e5d30422d1	2026-11-28T01:43:37Z
 react-native-url-polyfill	67f8d112d8	2026-11-29T01:35:38Z
 react-native-uuid	ada7a57f4e	2026-11-28T01:43:37Z
 react-native-view-shot	031ef7cbec	2026-11-28T13:33:51Z
-react-native-web	3f45388bb8	2026-12-03T10:53:19Z
+react-native-web	3783b22a86	2026-12-09T20:25:01.617Z
 react-native-worklets	868a6c32dc	2026-12-08T23:43:29.699Z
 react-native-zip-archive	e4775af20b	2026-11-28T01:43:37Z
 react-number-format	e26a27cf6d	2026-11-28T01:43:37Z
@@ -6141,7 +6141,7 @@ request-promise-core	d2359bb670	2026-11-28T01:43:37Z
 require-from-string	3de527eb58	2026-11-29T01:35:38Z
 require-resolve	5c98550de0	2026-11-28T01:43:37Z
 requirejs-config-file	1e2a2dc6ff	2026-11-28T01:43:37Z
-resend	b7f4e8e96e	2026-12-09T17:43:47.988Z
+resend	843eca24ff	2026-12-09T20:58:47.841Z
 reset-css	d1e793fb35	2026-11-28T01:43:37Z
 resize-image-data	acb6110978	2026-11-28T01:43:37Z
 resolve-cwd	ada7a57f4e	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	70a5043daa	2026-12-09T15:08:28.354Z
+viem	1b94c062ba	2026-12-09T15:08:28.354Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

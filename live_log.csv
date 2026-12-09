@@ -13164,3 +13164,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T21:03:05Z,2026-12-09T20:32:15Z,30.8,@libp2p/crypto,5.2.1-464a3d1f3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T21:03:07Z,2026-12-09T20:40:07Z,23.0,@kubb/plugin-faker,5.7.0-canary.20261209T203729,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T21:03:08Z,2026-12-09T20:44:11Z,18.9,@kubb/plugin-client,6.8.0-canary.20261209T203729,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T21:32:39Z,2026-12-09T20:37:17Z,55.4,@angular/pwa,22.3.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:32:40Z,2026-12-09T20:50:08Z,42.5,@materializeinc/sql-pretty,26.54.0-dev.0.25896,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T21:32:41Z,2026-12-09T20:58:47Z,33.9,resend,6.43.2-preview-oidc-tokens.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T21:32:42Z,2026-12-09T20:24:58Z,67.7,babel-plugin-react-native-web,0.22.0-rc.1,OK,line,0,0,,zoontek,False,False,30.0
+2026-12-09T21:32:42Z,2026-12-09T20:34:50Z,57.9,@firebase/remote-config-compat,0.2.32,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:32:43Z,2026-12-09T20:34:42Z,58.0,@firebase/remote-config,0.10.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:32:43Z,2026-12-09T20:31:14Z,61.5,@firebase/data-connect,0.7.5,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:32:43Z,2026-12-09T20:35:05Z,57.6,@angular-devkit/schematics-cli,22.3.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:32:44Z,2026-12-09T20:38:37Z,54.1,@angular-devkit/architect,0.2203.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:32:44Z,2026-12-09T20:25:01Z,67.7,react-native-web,0.22.0-rc.1,OK,line,0,0,,zoontek,False,False,30.0
+2026-12-09T21:32:49Z,2026-12-09T20:34:49Z,58.0,@schematics/angular,22.3.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:32:50Z,2026-12-09T21:10:44Z,22.1,@trpc/server,11.36.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T21:32:51Z,2026-12-09T20:36:05Z,56.8,@angular/cli,22.3.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:32:56Z,2026-12-09T21:09:27Z,23.5,@earendil-works/pi-coding-agent,1.9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
