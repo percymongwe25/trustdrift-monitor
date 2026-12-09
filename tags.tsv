@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	68651a09ef	2026-12-08T21:44:52.591Z
+@clerk/react	d9b98a756b	2026-12-09T00:46:40.831Z
 @clerk/react-router	488989962e	2026-12-09T00:45:40.186Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -548,7 +548,7 @@
 @cloudflare/util-logger	ed9994d4ac	2026-11-27T05:00:24Z
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
-@cloudflare/vite-plugin	185a9561c7	2026-12-08T18:24:05.214Z
+@cloudflare/vite-plugin	06604414f5	2026-12-08T23:39:49.311Z
 @cloudflare/workers-types	99a63d4287	2026-12-07T22:18:16Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
@@ -956,9 +956,9 @@
 @expo/local-build-cache-provider	226e12c636	2026-12-02T22:20:02Z
 @expo/logger	b00dc9a676	2026-12-05T21:40:58Z
 @expo/metro-config	390dbb1162	2026-12-08T23:54:13.057Z
-@expo/metro-file-map	d7f2e42f46	2026-12-02T22:09:27Z
+@expo/metro-file-map	f3442c73cb	2026-12-08T23:53:09.512Z
 @expo/prebuild-config	488f0c4cd2	2026-12-02T22:19:36Z
-@expo/router-server	1dd9aa58be	2026-12-02T22:20:16Z
+@expo/router-server	755cc178b3	2026-12-08T23:56:36.757Z
 @expo/server	46383db09a	2026-11-27T05:00:24Z
 @expo/spawn-async	6e170039e3	2026-11-27T05:00:24Z
 @expo/template-file	80beaadb9f	2026-11-27T05:00:24Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	3302ac20c6	2026-12-08T16:23:29.734Z
+@supabase/cli-linux-x64	5ec2550321	2026-12-09T01:01:25.446Z
 @supabase/cli-linux-x64-musl	3302ac20c6	2026-12-08T16:21:35.896Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
@@ -4013,7 +4013,7 @@ ee-first	62c215752a	2026-11-29T01:35:38Z
 effect	918ee2c1e6	2026-12-06T19:50:15Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
-electron	438a28785f	2026-12-08T19:44:44.588Z
+electron	0489890b4d	2026-12-08T23:50:46.441Z
 electron-builder-squirrel-windows	b360588bc3	2026-12-06T16:26:21Z
 electron-updater-yaml	0fff78a841	2026-11-27T18:37:23Z
 electron-vite	027282e941	2026-11-27T18:37:23Z
@@ -4268,7 +4268,7 @@ expo-file-system	914353eb75	2026-12-08T23:55:03.909Z
 expo-image	0e7872d50c	2026-12-02T22:12:07Z
 expo-image-and-video-compressor	63498e83a9	2026-11-29T01:35:38Z
 expo-image-loader	dc99a78443	2026-12-02T22:11:28Z
-expo-router	d0fd02039b	2026-12-02T22:20:53Z
+expo-router	698268e1ba	2026-12-08T23:57:45.632Z
 expo-server	fd29be5011	2026-12-02T22:14:37Z
 expo-server-sdk	cceaaa7f3e	2026-11-27T18:37:23Z
 expo-standard-web-crypto	17856370de	2026-11-27T21:58:46Z
@@ -5920,7 +5920,7 @@ react-native-url-polyfill	67f8d112d8	2026-11-29T01:35:38Z
 react-native-uuid	ada7a57f4e	2026-11-28T01:43:37Z
 react-native-view-shot	031ef7cbec	2026-11-28T13:33:51Z
 react-native-web	3f45388bb8	2026-12-03T10:53:19Z
-react-native-worklets	ac1f4a34f1	2026-12-07T23:41:56Z
+react-native-worklets	868a6c32dc	2026-12-08T23:43:29.699Z
 react-native-zip-archive	e4775af20b	2026-11-28T01:43:37Z
 react-number-format	e26a27cf6d	2026-11-28T01:43:37Z
 react-onclickoutside	73f10e7456	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	6a49ace851	2026-12-08T16:28:45.159Z
+supabase	86c78fbaff	2026-12-09T01:07:26.042Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	bc6972dc4e	2026-12-08T12:31:41.312Z
+viem	5bb4d7989c	2026-12-09T01:35:44.144Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
