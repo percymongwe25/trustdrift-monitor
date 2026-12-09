@@ -13245,3 +13245,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T23:03:01Z,2026-12-09T22:16:08Z,46.9,expo-eas-client,59.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T23:03:01Z,2026-12-09T22:22:05Z,40.9,expo-build-properties,59.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T23:03:01Z,2026-12-09T22:18:51Z,44.2,expo-image,59.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:38Z,2026-12-09T22:22:38Z,70.0,jest-expo,59.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:39Z,2026-12-09T22:04:50Z,87.8,@clerk/react,6.21.0-canary.v20261209215930,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:39Z,2026-12-09T22:21:51Z,70.8,@clerk/react,6.21.0-canary.v20261209221331,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:39Z,2026-12-09T22:35:47Z,56.9,@clerk/react,6.21.0-canary.v20261209223039,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:39Z,2026-12-09T22:47:00Z,45.7,@clerk/react,6.21.0-canary.v20261209224243,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:39Z,2026-12-09T23:00:50Z,31.8,@clerk/react,6.21.0-canary.v20261209225336,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:39Z,2026-12-09T23:10:05Z,22.6,@clerk/react,6.21.0-canary.v20261209230446,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:41Z,2026-12-09T22:12:28Z,80.2,eslint-plugin-expo,1.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:41Z,2026-12-09T22:21:52Z,70.8,eslint-config-expo,59.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:42Z,2026-12-09T22:04:25Z,88.3,@openclaw/brave-plugin,2026.12.9-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:42Z,2026-12-09T23:12:18Z,20.4,@openclaw/brave-plugin,2026.12.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:32:42Z,2026-12-09T22:53:29Z,39.2,eslint-plugin-jest-dom,5.12.1,OK,line,0,0,,GitHub Actions,True,True,30.0

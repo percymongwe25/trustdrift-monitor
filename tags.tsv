@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	0aff8b355e	2026-12-09T21:53:51.265Z
+@clerk/react	32ce299d22	2026-12-09T23:10:05.400Z
 @clerk/react-router	9b3842816e	2026-12-09T22:18:58.728Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	58a59c65e5	2026-12-09T05:02:12.443Z
+@openclaw/brave-plugin	89006c1edb	2026-12-09T23:12:18.765Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -4081,7 +4081,7 @@ eslint-config-airbnb	0668682ef7	2026-11-29T01:35:38Z
 eslint-config-airbnb-base	fecabafb61	2026-11-27T18:37:23Z
 eslint-config-airbnb-extended	b58fb77e52	2026-11-27T18:37:23Z
 eslint-config-airbnb-typescript	75c4988749	2026-11-29T01:35:38Z
-eslint-config-expo	b96afeadf8	2026-12-02T22:17:11Z
+eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
@@ -4133,7 +4133,7 @@ eslint-plugin-es	90147a7ff5	2026-11-27T18:37:23Z
 eslint-plugin-es-x	3ed7627c3f	2026-11-27T18:37:23Z
 eslint-plugin-eslint-comments	6b4da2a274	2026-11-29T01:35:38Z
 eslint-plugin-eslint-plugin	22622f139b	2026-11-27T18:37:23Z
-eslint-plugin-expo	b5cb73dc55	2026-12-02T22:08:41Z
+eslint-plugin-expo	4e74c31f4e	2026-12-09T22:12:28.094Z
 eslint-plugin-file-progress	d5bbcd3229	2026-11-27T18:37:23Z
 eslint-plugin-filenames	e4fafcf5f3	2026-11-27T18:37:23Z
 eslint-plugin-flowtype	b3e983dd01	2026-11-27T18:37:23Z
@@ -4148,7 +4148,7 @@ eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
 eslint-plugin-jest	f79ab9c9ae	2026-12-08T19:50:55.642Z
-eslint-plugin-jest-dom	320dd57238	2026-11-27T18:37:23Z
+eslint-plugin-jest-dom	b64bbaed65	2026-12-09T22:53:29.363Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
 eslint-plugin-jsdoc	058417e3de	2026-12-08T10:36:49.577Z
@@ -4790,7 +4790,7 @@ jest-ctrf-json-reporter	2afe429f17	2026-11-29T01:35:38Z
 jest-date-mock	8c9ed1dfeb	2026-11-27T18:37:23Z
 jest-dev-server	dcf940c42e	2026-11-27T18:37:23Z
 jest-environment-emit	2555c49019	2026-11-27T18:37:23Z
-jest-expo	447e68cb35	2026-12-02T22:13:51Z
+jest-expo	96ffa1178d	2026-12-09T22:22:38.138Z
 jest-fetch-mock	93c1ea058e	2026-11-27T18:37:23Z
 jest-file-loader	8a9376301d	2026-11-27T18:37:23Z
 jest-file-snapshot	3e0ecdd3a7	2026-11-27T18:37:23Z
