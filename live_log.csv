@@ -13222,3 +13222,26 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T22:32:53Z,2026-12-09T21:50:42Z,42.2,@materializeinc/sql-pretty,26.54.0-dev.0.25897,OK,line,0,0,,def-,False,False,30.0
 2026-12-09T22:32:53Z,2026-12-09T21:54:44Z,38.2,@materializeinc/sql-pretty,26.54.0-dev.0.25898,OK,line,0,0,,def-,False,False,30.0
 2026-12-09T22:32:53Z,2026-12-09T22:19:38Z,13.2,@materializeinc/sql-pretty,26.54.0-dev.0.25899,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T23:02:39Z,2026-12-09T22:22:15Z,40.4,@expo/image-utils,0.13.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:40Z,2026-12-09T22:29:22Z,33.3,@expo/prebuild-config,59.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:41Z,2026-12-09T22:25:35Z,37.1,babel-preset-expo,59.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:45Z,2026-12-09T22:26:39Z,36.1,@expo/metro-config,59.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:48Z,2026-12-09T22:16:58Z,45.8,expo-file-system,59.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:48Z,2026-12-09T22:28:58Z,33.8,@expo/cli,59.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:52Z,2026-12-09T22:17:49Z,45.0,expo-server,59.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:52Z,2026-12-09T22:25:47Z,37.1,@expo/router-server,59.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:52Z,2026-12-09T22:26:13Z,36.6,@expo/local-build-cache-provider,59.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:53Z,2026-12-09T22:12:27Z,50.4,@expo/metro-file-map,59.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:53Z,2026-12-09T22:28:53Z,34.0,expo-router,59.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:57Z,2026-12-09T21:35:45Z,87.2,viem,0.0.0-c20a95a7b55e198452f60bf55254553dbc99fb59,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:57Z,2026-12-09T22:05:32Z,57.4,viem,0.0.0-pr-5780-8145b54,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:57Z,2026-12-09T22:11:04Z,51.9,viem,0.0.0-pr-5781-3832771,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:57Z,2026-12-09T22:15:59Z,47.0,viem,0.0.0-pr-5782-f9eeefa,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:57Z,2026-12-09T22:25:36Z,37.3,viem,0.0.0-48fded8be7b52a00aab863fee5d889d94238ba58,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:02:57Z,2026-12-09T22:38:39Z,24.3,viem,0.0.0-1b525925761dae3e3f5c8c75a22ea92c95fda43b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:03:00Z,2026-12-09T22:15:49Z,47.2,expo-crypto,59.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:03:00Z,2026-12-09T22:15:43Z,47.3,expo-image-loader,59.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:03:00Z,2026-12-09T22:26:54Z,36.1,expo-dev-client,59.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:03:01Z,2026-12-09T22:16:08Z,46.9,expo-eas-client,59.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:03:01Z,2026-12-09T22:22:05Z,40.9,expo-build-properties,59.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T23:03:01Z,2026-12-09T22:18:51Z,44.2,expo-image,59.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
