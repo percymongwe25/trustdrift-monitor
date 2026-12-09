@@ -12944,3 +12944,33 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T16:03:03Z,2026-12-09T15:40:53Z,22.2,@aws-amplify/api,6.4.4-unstable-620ca2b-20261209153828,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T16:03:04Z,2026-12-09T15:44:29Z,18.6,ts-json-schema-generator,2.10.1--canary.2592.44ecc78.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T16:03:05Z,2026-12-09T15:35:57Z,27.1,babel-plugin-relay,0.0.0-main-e6525580,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:25:55Z,2026-12-09T16:11:28Z,14.4,@clickhouse/client-web,1.26.0-head.27ed965.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:25:55Z,2026-12-09T15:43:43Z,42.2,@medusajs/cache-redis,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:25:56Z,2026-12-09T15:45:18Z,40.6,@medusajs/event-bus-redis,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:52Z,2026-12-09T15:45:14Z,42.6,@medusajs/cache-inmemory,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:52Z,2026-12-09T15:43:16Z,44.6,@medusajs/event-bus-local,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:53Z,2026-12-09T16:00:42Z,27.2,sanity-plugin-internationalized-array,6.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:55Z,2026-12-09T15:45:27Z,42.5,@medusajs/file-s3,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:55Z,2026-12-09T15:42:21Z,45.6,@medusajs/api-key,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:56Z,2026-12-09T15:42:42Z,45.2,@medusajs/auth,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:57Z,2026-12-09T15:44:07Z,43.8,@medusajs/workflow-engine-redis,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:57Z,2026-12-09T15:43:27Z,44.5,@medusajs/locking-redis,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:58Z,2026-12-09T15:43:25Z,44.5,@medusajs/file-local,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:58Z,2026-12-09T15:45:17Z,42.7,@medusajs/file,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:59Z,2026-12-09T15:45:28Z,42.5,@medusajs/caching-redis,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:59Z,2026-12-09T15:44:12Z,43.8,@medusajs/test-utils,2.24.0-snapshot-20261209153537,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:27:59Z,2026-12-09T16:00:31Z,27.5,eslint-plugin-ember,13.11.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:28:03Z,2026-12-09T16:00:39Z,27.4,@tolgee/cli,2.21.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:28:05Z,2026-12-09T16:02:46Z,25.3,@materializeinc/sql-pretty,26.54.0-dev.0.25886,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T16:28:05Z,2026-12-09T16:21:12Z,6.9,@materializeinc/sql-pretty,26.54.0-dev.0.25887,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T16:28:05Z,2026-12-09T16:27:15Z,0.8,@materializeinc/sql-pretty,26.54.0-dev.0.25888,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T16:28:06Z,2026-12-09T16:14:25Z,13.7,@cloudflare/workers-types,5.20261208.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:28:07Z,2026-12-09T16:04:20Z,23.8,electron,46.0.0-beta.2,OK,line,0,0,,electron-nightly,False,False,30.0
+2026-12-09T16:28:08Z,2026-12-09T16:11:24Z,16.7,@clickhouse/client,1.26.0-head.27ed965.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:28:08Z,2026-12-09T16:05:04Z,23.1,@aws-amplify/auth,6.22.0-unstable-fd36236-20261209160136,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:28:10Z,2026-12-09T16:05:02Z,23.1,@aws-amplify/api-graphql,4.10.3-unstable-fd36236-20261209160136,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:28:11Z,2026-12-09T16:04:30Z,23.7,@aws-amplify/api-rest,4.7.2-unstable-fd36236-20261209160136,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:28:12Z,2026-12-09T16:20:24Z,7.8,groq,6.28.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:28:12Z,2026-12-09T16:04:12Z,24.0,@aws-amplify/api,6.4.4-unstable-fd36236-20261209160136,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:28:14Z,2026-12-09T16:04:21Z,23.9,@analogjs/vite-plugin-angular,3.1.0-beta.36,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T16:28:16Z,2026-12-09T16:04:09Z,24.1,@analogjs/vitest-angular,3.1.0-beta.36,OK,line,0,0,,GitHub Actions,True,True,30.0
