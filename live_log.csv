@@ -12621,3 +12621,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T07:02:37Z,2026-12-09T06:50:05Z,12.5,@temporalio/client,1.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T07:02:39Z,2026-12-09T06:49:39Z,13.0,@temporalio/plugin,1.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T07:02:39Z,2026-12-09T06:20:25Z,42.2,@shopify/cli,0.0.0-nightly-20261209061425,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T07:32:39Z,2026-12-09T06:35:57Z,56.7,@renovatebot/base-image,14.9.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T07:32:39Z,2026-12-09T06:49:53Z,42.8,@astryxdesign/cli,0.7.22-canary.ge407c33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T07:32:41Z,2026-12-09T07:24:45Z,7.9,@payloadcms/plugin-seo,4.0.0-canary.20261209,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T07:32:41Z,2026-12-09T06:18:50Z,73.9,@ionic/angular,9.0.16-nightly.20261209,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T07:32:42Z,2026-12-09T07:25:27Z,7.3,@payloadcms/plugin-redirects,4.0.0-canary.20261209,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T07:32:43Z,2026-12-09T07:26:07Z,6.6,@maskito/angular,5.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T07:32:43Z,2026-12-09T07:25:04Z,7.7,@payloadcms/plugin-search,4.0.0-canary.20261209,OK,line,0,0,,GitHub Actions,True,True,30.0
