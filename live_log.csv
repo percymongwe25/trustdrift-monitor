@@ -12727,3 +12727,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T12:02:43Z,2026-12-09T10:51:54Z,70.8,@angular-eslint/schematics,22.8.1-alpha.30,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T12:02:44Z,2026-12-09T11:14:13Z,48.5,hyparquet,1.35.0,OK,line,0,0,,platypii,False,False,30.0
 2026-12-09T12:02:45Z,2026-12-09T10:51:59Z,70.8,angular-eslint,22.8.1-alpha.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T12:32:53Z,2026-12-09T12:01:53Z,31.0,@hapi/pez,6.1.4,OK,line,0,0,,marsup,False,False,30.0
+2026-12-09T12:32:53Z,2026-12-09T11:41:03Z,51.8,@trigger.dev/build,4.9.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T12:32:53Z,2026-12-09T12:22:13Z,10.7,hyperframes,0.10.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T12:32:54Z,2026-12-09T12:16:24Z,16.5,@portabletext/plugin-markdown-shortcuts,9.0.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T12:32:54Z,2026-12-09T11:42:01Z,50.9,@trigger.dev/schema-to-json,4.9.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T12:32:55Z,2026-12-09T12:11:48Z,21.1,@openai/codex-responses-api-proxy,0.177.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T12:32:55Z,2026-12-09T11:16:40Z,76.3,@microsoft/teamsfx-api,0.24.5-alpha.21204eec06.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-09T12:32:56Z,2026-12-09T11:17:27Z,75.5,@microsoft/m365-spec-parser,0.3.5-alpha.21204eec06.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-09T12:32:56Z,2026-12-09T11:04:28Z,88.5,aedes,2.0.0,OK,overall,0,0,,roberts_lando,False,False,30.0
+2026-12-09T12:32:57Z,2026-12-09T12:09:33Z,23.4,@medusajs/cache-redis,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:32:57Z,2026-12-09T12:09:13Z,23.7,@medusajs/event-bus-redis,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:32:58Z,2026-12-09T12:09:35Z,23.4,@medusajs/cache-inmemory,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:32:58Z,2026-12-09T12:11:07Z,21.8,@medusajs/event-bus-local,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:32:58Z,2026-12-09T12:09:42Z,23.3,@medusajs/file-s3,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:32:58Z,2026-12-09T12:10:02Z,22.9,@medusajs/api-key,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:32:58Z,2026-12-09T12:10:02Z,22.9,@medusajs/auth,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:32:59Z,2026-12-09T12:09:23Z,23.6,@medusajs/locking-redis,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:32:59Z,2026-12-09T12:10:41Z,22.3,@medusajs/file-local,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:32:59Z,2026-12-09T12:09:14Z,23.8,@medusajs/file,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:33:00Z,2026-12-09T12:09:20Z,23.7,@medusajs/caching-redis,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:33:00Z,2026-12-09T11:19:11Z,73.8,@microsoft/m365agentstoolkit-cli,1.1.20-alpha.21204eec06.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-09T12:33:00Z,2026-12-09T12:17:32Z,15.5,@strapi/logger,0.0.0-experimental.a1d2140b815f64f42fab6e53754f877613a09852,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T12:33:00Z,2026-12-09T12:22:34Z,10.4,@strapi/typescript-utils,0.0.0-experimental.a1d2140b815f64f42fab6e53754f877613a09852,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T12:33:01Z,2026-12-09T12:09:09Z,23.9,@medusajs/test-utils,2.23.0-snapshot-20261209120300,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,30.0
+2026-12-09T12:33:01Z,2026-12-09T12:10:48Z,22.2,ccusage,20.1.3,OK,line,0,0,,GitHub Actions,True,True,30.0

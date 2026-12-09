@@ -166,3 +166,64 @@
 - published 2026-12-02T17:51:33Z, detected 2026-12-02T19:33:21Z (lag 102 min)
 - path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
 - A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+# TrustDrift alert(s)
+
+### REVIEW: [@medusajs/cache-redis@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/cache-redis/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:09:33Z, detected 2026-12-09T12:32:57Z (lag 23 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/event-bus-redis@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/event-bus-redis/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:09:13Z, detected 2026-12-09T12:32:57Z (lag 24 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/cache-inmemory@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/cache-inmemory/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:09:35Z, detected 2026-12-09T12:32:58Z (lag 23 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/event-bus-local@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/event-bus-local/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:11:07Z, detected 2026-12-09T12:32:58Z (lag 22 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/file-s3@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/file-s3/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:09:42Z, detected 2026-12-09T12:32:58Z (lag 23 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/api-key@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/api-key/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:10:02Z, detected 2026-12-09T12:32:58Z (lag 23 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/auth@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/auth/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:10:02Z, detected 2026-12-09T12:32:58Z (lag 23 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/locking-redis@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/locking-redis/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:09:23Z, detected 2026-12-09T12:32:59Z (lag 24 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/file-local@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/file-local/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:10:41Z, detected 2026-12-09T12:32:59Z (lag 22 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/file@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/file/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:09:14Z, detected 2026-12-09T12:32:59Z (lag 24 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/caching-redis@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/caching-redis/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:09:20Z, detected 2026-12-09T12:33:00Z (lag 24 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/test-utils@2.23.0-snapshot-20261209120300](https://www.npmjs.com/package/@medusajs/test-utils/v/2.23.0-snapshot-20261209120300)
+- published 2026-12-09T12:09:09Z, detected 2026-12-09T12:33:01Z (lag 24 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
