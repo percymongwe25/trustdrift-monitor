@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	78c5e6baa7	2026-12-09T02:36:02.957Z
+@astryxdesign/cli	24c95aa6e2	2026-12-09T04:37:02.217Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -701,8 +701,8 @@
 @darabonba/typescript	3fc7e1f357	2026-11-27T05:00:24Z
 @darraghor/eslint-plugin-nestjs-typed	8ea139f422	2026-11-27T05:00:24Z
 @databases/sql	6885696bb1	2026-11-29T01:35:38Z
-@databricks/databricks-sql-kernel-linux-arm64-gnu	5afa8cf745	2026-12-08T01:24:00Z
-@databricks/databricks-sql-kernel-linux-x64-gnu	5afa8cf745	2026-12-08T01:24:12Z
+@databricks/databricks-sql-kernel-linux-arm64-gnu	eff56ec294	2026-12-09T04:38:19.393Z
+@databricks/databricks-sql-kernel-linux-x64-gnu	eff56ec294	2026-12-09T04:38:30.310Z
 @databricks/databricks-sql-kernel-linux-x64-musl	e88be107ec	2026-11-27T05:00:24Z
 @databricks/sql	7b868907e2	2026-11-27T05:00:24Z
 @datadog/datadog-api-client	702c549b59	2026-12-08T20:08:18.000Z
@@ -839,7 +839,7 @@
 @dominicstop/ts-event-emitter	f24908651f	2026-11-27T05:00:24Z
 @dot/log	2945ae7976	2026-11-27T05:00:24Z
 @dprint/json	0cae5c15c5	2026-11-27T05:00:24Z
-@dprint/markdown	acd88b42c1	2026-12-07T23:07:47Z
+@dprint/markdown	1bdb8ba460	2026-12-09T04:44:07.684Z
 @dprint/typescript	728ee406d1	2026-12-06T22:53:43Z
 @dsnp/parquetjs	aca83c8577	2026-11-29T01:35:38Z
 @duckdb/node-api	e1cb4af65b	2026-11-27T05:00:24Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	b9941e5e4b	2026-12-07T10:33:05Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	3c851ba1cb	2026-12-09T02:46:32.455Z
+@renovatebot/base-image	839545606d	2026-12-09T04:42:30.383Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	de325386d9	2026-12-08T14:41:08.179Z
 @reown/appkit-common	de325386d9	2026-12-08T14:40:17.249Z
@@ -2000,7 +2000,7 @@
 @rnx-kit/metro-config	febd5ca29a	2026-11-27T08:52:51Z
 @rnx-kit/types-plugin-typescript	b642f7bd9c	2026-11-27T08:52:51Z
 @rolldown/plugin-babel	35a3e69dd0	2026-11-27T12:03:50Z
-@rolldown/pluginutils	e032f60f34	2026-11-27T08:52:51Z
+@rolldown/pluginutils	5c50d66d90	2026-12-09T05:04:10.703Z
 @rollup/plugin-babel	36f6a2730b	2026-11-28T05:56:17Z
 @rollup/plugin-json	e86d595027	2026-12-04T12:14:54Z
 @rollup/plugin-typescript	0ea8f03f58	2026-11-27T08:52:51Z
@@ -3953,7 +3953,7 @@ detective-sass	8643b548f9	2026-11-29T01:35:38Z
 detective-scss	d0318a8cab	2026-11-27T18:37:23Z
 detective-typescript	195206cb04	2026-11-27T18:37:23Z
 devextreme-angular	9fcea4bc9e	2026-12-03T12:03:41Z
-devtools-protocol	9ff1e208b4	2026-12-08T04:31:56Z
+devtools-protocol	1fe19bce39	2026-12-09T04:39:04.884Z
 dezalgo	7b736f5fec	2026-11-27T18:37:23Z
 diagnostic-channel	62c215752a	2026-11-27T18:37:23Z
 diagnostics	76ebd7e8e1	2026-11-27T18:37:23Z
@@ -5220,7 +5220,7 @@ minimizer-webpack-plugin	004ae03132	2026-12-08T15:32:28.203Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
-mint	b2525e6079	2026-12-09T01:02:02.603Z
+mint	3975cfd5e1	2026-12-09T05:04:45.484Z
 mitt	22db5c53a8	2026-11-29T01:35:38Z
 mjml-image	def6b8fd12	2026-11-29T01:35:38Z
 mjml-migrate	bc6f1edb98	2026-11-27T18:37:23Z
