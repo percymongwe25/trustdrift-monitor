@@ -1013,7 +1013,7 @@
 @fluent-org/logger	8c9ed1dfeb	2026-11-27T05:00:24Z
 @fluentui/date-time-utilities	b3a2b6dcce	2026-11-27T05:00:24Z
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
-@fluentui/react-image	b59e212d80	2026-12-08T04:28:58Z
+@fluentui/react-image	55cf54d43d	2026-12-09T04:29:51.704Z
 @fontsource/stix-two-math	5b1b77c2d6	2026-12-06T13:19:51Z
 @forge/api	17ca75c126	2026-12-08T01:52:22Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	374ec756f2	2026-12-03T10:52:50Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	94b073a889	2026-12-08T13:34:43.094Z
+babel-plugin-relay	de26d2633d	2026-12-09T04:09:36.315Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z

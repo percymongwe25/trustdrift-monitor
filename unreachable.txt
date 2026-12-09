@@ -106,3 +106,6 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
+@octokit/endpoint
+strtok3
+util
