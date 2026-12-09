@@ -13011,3 +13011,31 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T18:02:54Z,2026-12-09T17:25:21Z,37.6,@google-cloud/sql,0.35.0,OK,overall,0,0,,google-wombot,False,False,29.9
 2026-12-09T18:02:54Z,2026-12-09T18:00:51Z,2.1,@notionhq/client,5.35.0,OK,line,0,1,maint_added,GitHub Actions,True,True,29.9
 2026-12-09T18:02:55Z,2026-12-09T17:58:51Z,4.1,@loaders.gl/images,5.0.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-09T18:32:39Z,2026-12-09T18:15:31Z,17.1,playwright,1.66.0-beta-1796839929000,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:41Z,2026-12-09T18:14:13Z,18.5,@playwright/test,1.66.0-beta-1796839929000,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:43Z,2026-12-09T18:19:47Z,12.9,@elevenlabs/client,1.40.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:44Z,2026-12-09T16:32:51Z,119.9,ts-json-schema-generator,2.10.1--canary.2592.aaaead2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:44Z,2026-12-09T16:35:42Z,117.0,ts-json-schema-generator,2.10.1--canary.2592.1dc117b.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:44Z,2026-12-09T16:44:43Z,108.0,ts-json-schema-generator,2.10.1--canary.2592.2b81f62.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:45Z,2026-12-09T18:18:57Z,13.8,@elevenlabs/react,1.26.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:45Z,2026-12-09T17:06:33Z,86.2,@redocly/respect-core,0.0.0-snapshot.1796835867,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:46Z,2026-12-09T16:55:25Z,97.4,@netlify/open-api,3.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:46Z,2026-12-09T17:40:06Z,52.7,@tailwindcss/webpack,0.0.0-insiders.Xe4b450a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:47Z,2026-12-09T17:16:09Z,76.6,@salesforce/cli,2.162.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:55Z,2026-12-09T17:53:40Z,39.2,@cubejs-client/core,1.8.38,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:56Z,2026-12-09T18:27:05Z,5.8,@astryxdesign/cli,0.7.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:32:57Z,2026-12-09T17:34:43Z,58.2,aedes,2.1.0,OK,line,0,0,,roberts_lando,False,False,30.0
+2026-12-09T18:32:58Z,2026-12-09T17:30:44Z,62.2,@progress/kendo-angular-schematics,27.0.1-develop.5,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-09T18:32:58Z,2026-12-09T17:51:06Z,41.9,@strapi/logger,0.0.0-experimental.ccb934170f05edb9483da2e5449dffb6a2890264,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T18:32:58Z,2026-12-09T18:17:06Z,15.9,@ionic/angular,9.0.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:33:00Z,2026-12-09T17:51:27Z,41.6,@strapi/typescript-utils,0.0.0-experimental.ccb934170f05edb9483da2e5449dffb6a2890264,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T18:33:01Z,2026-12-09T17:13:24Z,79.6,@prismicio/client,7.23.1-pr.507.204f3ba,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:33:01Z,2026-12-09T17:17:28Z,75.5,@prismicio/client,7.23.1-canary.1618f60,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:33:02Z,2026-12-09T18:20:08Z,12.9,remix-auth,5.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:33:03Z,2026-12-09T18:11:51Z,21.2,@clerk/react-router,3.7.19-canary.v20261209180547,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:33:04Z,2026-12-09T17:55:51Z,37.2,@unkey/api,3.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T18:33:04Z,2026-12-09T17:43:51Z,49.2,@progress/kendo-angular-intl,27.0.1-develop.5,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-09T18:33:06Z,2026-12-09T17:34:19Z,58.8,@materializeinc/sql-pretty,26.54.0-dev.0.25891,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T18:33:06Z,2026-12-09T17:37:42Z,55.4,@materializeinc/sql-pretty,26.54.0-dev.0.25892,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T18:33:06Z,2026-12-09T17:45:14Z,47.9,@materializeinc/sql-pretty,26.54.0-dev.0.25893,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T18:33:07Z,2026-12-09T17:43:47Z,49.3,resend,6.43.1,OK,line,0,0,,GitHub Actions,True,True,30.0

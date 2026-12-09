@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	c514bee67e	2026-12-09T06:49:53.214Z
+@astryxdesign/cli	7f11f9ace9	2026-12-09T18:27:05.019Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	4711c7eb9c	2026-12-09T16:00:11.918Z
-@clerk/react-router	9e16807e96	2026-12-09T15:59:09.494Z
+@clerk/react-router	4d681af202	2026-12-09T18:11:51.004Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	b036e501c8	2026-12-09T16:11:24.602Z
@@ -680,7 +680,7 @@
 @ctrl/tinycolor	9ebec2dc19	2026-11-29T01:35:38Z
 @cubejs-backend/api-gateway	ba1994e54c	2026-11-27T17:12:53Z
 @cubejs-backend/server	ba1994e54c	2026-11-27T17:13:12Z
-@cubejs-client/core	5f46b14a8a	2026-12-02T15:14:34Z
+@cubejs-client/core	92b6cee7df	2026-12-09T17:53:40.677Z
 @cucumber/gherkin	f01bcc0348	2026-12-01T21:04:20Z
 @currents/mcp	c3651a1299	2026-11-27T05:00:24Z
 @cush/relative	b642f7bd9c	2026-11-27T05:00:24Z
@@ -880,8 +880,8 @@
 @electron/fuses	6c6df34b69	2026-11-28T09:41:03Z
 @electron/node-gyp	f75a9d1a65	2026-11-27T05:00:24Z
 @element-plus/icons-vue	722536920d	2026-11-27T05:00:24Z
-@elevenlabs/client	2aa42e37ef	2026-12-08T13:46:37.005Z
-@elevenlabs/react	5a74e87e2a	2026-12-08T13:41:03.034Z
+@elevenlabs/client	af1e84f7c0	2026-12-09T18:19:47.435Z
+@elevenlabs/react	6f847bca1e	2026-12-09T18:18:57.254Z
 @eloqnt/format-json	c944e07909	2026-12-03T10:34:33Z
 @elysiajs/bearer	cb90e7b245	2026-11-27T05:00:24Z
 @elysiajs/cookie	6b68fb7261	2026-11-27T05:00:24Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	a9c7101158	2026-12-09T06:18:50.489Z
+@ionic/angular	01988fa018	2026-12-09T18:17:06.698Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	5c1313c730	2026-12-09T17:03:50.910Z
+@materializeinc/sql-pretty	b0ee855bc1	2026-12-09T17:45:14.045Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1540,7 +1540,7 @@
 @netlify/local-functions-proxy-linux-arm64	62c215752a	2026-11-27T05:00:24Z
 @netlify/local-functions-proxy-linux-x64	62c215752a	2026-11-27T05:00:24Z
 @netlify/local-functions-proxy-win32-x64	62c215752a	2026-11-27T05:00:24Z
-@netlify/open-api	abd2d114a9	2026-12-08T16:01:03.331Z
+@netlify/open-api	8c4b494819	2026-12-09T16:55:25.130Z
 @netlify/run-utils	419b6df279	2026-11-27T05:00:24Z
 @netlify/server-dev	f1e310f16a	2026-12-04T09:28:10Z
 @netlify/serverless-functions-api	b75fe4cc59	2026-12-04T13:44:42Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	3b038f37c8	2026-11-27T05:00:24Z
 @platejs/math	149b9c1e42	2026-11-27T05:00:24Z
 @playwright/cli	3a7ca47169	2026-11-27T05:00:24Z
-@playwright/test	f0532f400e	2026-12-09T05:23:02.236Z
+@playwright/test	a7e232e43d	2026-12-09T18:14:13.069Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -1794,7 +1794,7 @@
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	46d9a06771	2026-12-07T20:38:19Z
+@prismicio/client	971be71570	2026-12-09T17:17:28.212Z
 @privy-io/api-types	bcb99574a2	2026-12-04T19:52:16Z
 @privy-io/expo	3968d897d5	2026-12-08T18:45:01.219Z
 @privy-io/js-sdk-core	cba9514cac	2026-12-08T18:45:28.752Z
@@ -1807,7 +1807,7 @@
 @progress/kendo-angular-excel-export	a8f06e8543	2026-11-27T17:19:08Z
 @progress/kendo-angular-grid	4fd02a1a01	2026-12-09T17:30:07.283Z
 @progress/kendo-angular-icons	df24586ad3	2026-12-09T17:30:16.190Z
-@progress/kendo-angular-intl	c439df02fa	2026-12-09T08:47:16.302Z
+@progress/kendo-angular-intl	18753d0f18	2026-12-09T17:43:51.232Z
 @progress/kendo-angular-l10n	38c924d211	2026-12-09T17:28:45.100Z
 @progress/kendo-angular-label	fdd7cbdd11	2026-11-27T17:19:22Z
 @progress/kendo-angular-layout	06c8c6737e	2026-11-27T17:19:34Z
@@ -1817,7 +1817,7 @@
 @progress/kendo-angular-pdf-export	545c920e5c	2026-11-27T17:19:10Z
 @progress/kendo-angular-popup	275e1366b9	2026-12-09T17:29:51.018Z
 @progress/kendo-angular-progressbar	6585b7730c	2026-11-27T17:18:18Z
-@progress/kendo-angular-schematics	8e4c70ce8f	2026-12-09T08:34:13.158Z
+@progress/kendo-angular-schematics	14fdd583ab	2026-12-09T17:30:44.138Z
 @progress/kendo-angular-treeview	1ac4a53758	2026-11-27T17:19:55Z
 @progress/kendo-angular-upload	621ebbbf30	2026-11-27T17:18:24Z
 @progress/kendo-angular-utils	5529f99c0c	2026-11-27T17:21:19Z
@@ -1945,7 +1945,7 @@
 @redocly/mock-server	7d65c379de	2026-12-09T14:46:44.455Z
 @redocly/openapi-core	7b65f8f94f	2026-12-09T17:07:47.560Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
-@redocly/respect-core	591adc9c44	2026-12-09T14:34:17.639Z
+@redocly/respect-core	7b65f8f94f	2026-12-09T17:06:33.880Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
 @reductoai/portable-fonts	2d5d5e8113	2026-11-27T08:52:51Z
 @refinedev/nextjs-router	88a3ef782f	2026-11-27T08:52:51Z
@@ -2035,7 +2035,7 @@
 @rx-angular/template	2271cb7dea	2026-11-27T08:52:51Z
 @sagold/json-pointer	b1b9f7da5d	2026-11-27T08:52:51Z
 @sagold/json-query	e86d595027	2026-11-27T08:52:51Z
-@salesforce/cli	ad31fc8775	2026-12-08T02:38:24Z
+@salesforce/cli	cf79142b75	2026-12-09T17:16:09.947Z
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	f557edf983	2026-12-07T12:06:05Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	0c118fd005	2026-12-07T12:07:40Z
-@strapi/logger	f9ef8788e4	2026-12-09T13:28:56.367Z
-@strapi/typescript-utils	f9ef8788e4	2026-12-09T13:30:21.486Z
+@strapi/logger	5a79fccb3c	2026-12-09T17:51:06.140Z
+@strapi/typescript-utils	5a79fccb3c	2026-12-09T17:51:27.421Z
 @streamdown/math	f24908651f	2026-12-09T10:17:08.730Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
@@ -2428,7 +2428,7 @@
 @tailwindcss/node	f3d4c19492	2026-12-09T17:40:37.268Z
 @tailwindcss/postcss	93d88e08c5	2026-12-08T12:27:56.570Z
 @tailwindcss/vite	2282090132	2026-12-09T17:42:03.915Z
-@tailwindcss/webpack	e3ff76a622	2026-12-08T12:29:12.215Z
+@tailwindcss/webpack	1f40ef4cf2	2026-12-09T17:40:06.826Z
 @takumi-rs/core	6ad2fdc0d4	2026-11-27T08:52:51Z
 @takumi-rs/wasm	6ad2fdc0d4	2026-11-27T08:52:51Z
 @tamagui/build	2ea5666c82	2026-11-27T08:52:51Z
@@ -2936,7 +2936,7 @@
 @univerjs-pro/sheets-exchange-client	97fb8594c5	2026-12-05T01:23:48Z
 @univerjs/sheets-numfmt	97fb8594c5	2026-12-05T01:15:26Z
 @univerjs/sheets-numfmt-ui	97fb8594c5	2026-12-05T01:16:06Z
-@unkey/api	6b8a93342a	2026-12-01T07:24:32Z
+@unkey/api	0a7ca8d589	2026-12-09T17:55:51.455Z
 @unlighthouse/cli	71fcc1c8c8	2026-11-27T08:52:51Z
 @unlighthouse/client	71fcc1c8c8	2026-11-27T08:52:51Z
 @unlighthouse/server	71fcc1c8c8	2026-11-27T08:52:51Z
@@ -3194,7 +3194,7 @@ add-stream	b642f7bd9c	2026-11-29T01:35:38Z
 addons-scanner-utils	ccb3b63bfc	2026-12-01T13:20:55Z
 adjust-sourcemap-loader	1f1564d4b2	2026-11-29T01:35:38Z
 adm-zip	a2bef8a4c4	2026-11-27T08:52:51Z
-aedes	f680c05838	2026-12-09T11:04:28.683Z
+aedes	1acd5deb30	2026-12-09T17:34:43.971Z
 ag-auth	2872c2eec4	2026-11-27T08:52:51Z
 ag-grid-angular	966ff4f084	2026-12-09T14:48:47.042Z
 ag-grid-react	966ff4f084	2026-12-09T14:53:07.825Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	f0532f400e	2026-12-09T05:22:59.236Z
+playwright	a7e232e43d	2026-12-09T18:15:31.180Z
 playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
@@ -6118,7 +6118,7 @@ remark-rehype	b53b2bf53d	2026-11-29T01:35:38Z
 remark-stringify	3c1fcf1ac9	2026-11-28T01:43:37Z
 remeda	512524fc51	2026-11-28T01:43:37Z
 remend	17b9b67cc0	2026-12-09T10:17:07.495Z
-remix-auth	3939af18b8	2026-12-08T01:04:48Z
+remix-auth	be2b7606b6	2026-12-09T18:20:08.682Z
 remix-i18next	c0a8924508	2026-12-02T15:18:03Z
 remix-utils	1ed1e6e15b	2026-11-28T01:43:37Z
 remove	0ff471f5e2	2026-11-28T01:43:37Z
@@ -6141,7 +6141,7 @@ request-promise-core	d2359bb670	2026-11-28T01:43:37Z
 require-from-string	3de527eb58	2026-11-29T01:35:38Z
 require-resolve	5c98550de0	2026-11-28T01:43:37Z
 requirejs-config-file	1e2a2dc6ff	2026-11-28T01:43:37Z
-resend	b4420b0c77	2026-12-08T17:23:07.014Z
+resend	b7f4e8e96e	2026-12-09T17:43:47.988Z
 reset-css	d1e793fb35	2026-11-28T01:43:37Z
 resize-image-data	acb6110978	2026-11-28T01:43:37Z
 resolve-cwd	ada7a57f4e	2026-11-28T01:43:37Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	080283b5ff	2026-12-09T15:44:29.972Z
+ts-json-schema-generator	ca2f13623f	2026-12-09T16:44:43.555Z
 ts-loader	5529b263bd	2026-12-05T15:16:18Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z

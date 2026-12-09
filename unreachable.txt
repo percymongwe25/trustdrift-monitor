@@ -1,3 +1,11 @@
+@asamuzakjp/dom-selector
+pretty-ms
+recharts
+postcss-load-config
+isobject
+socks-proxy-agent
+cookie-es
+hast-util-to-jsx-runtime
 mdast-util-mdx-expression
 mdast-util-mdxjs-esm
 @webassemblyjs/wasm-gen
@@ -90,9 +98,3 @@ strtok3
 node-gyp
 @bramus/specificity
 w3c-keyname
-got
-util
-hast-util-parse-selector
-stream-shift
-token-types
-is-unsafe
