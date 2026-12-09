@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	b028f27494	2026-12-06T13:07:10Z
 @milkdown/plugin-trailing	b028f27494	2026-12-06T13:06:23Z
 @milkdown/plugin-upload	b028f27494	2026-12-06T13:08:19Z
-@mintlify/cli	e3003d7968	2026-12-09T01:03:02.532Z
+@mintlify/cli	519210d1f8	2026-12-09T05:05:43.702Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	cc3fb50ed7	2026-12-09T05:02:12.443Z
+@openclaw/brave-plugin	58a59c65e5	2026-12-09T05:02:12.443Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	3b038f37c8	2026-11-27T05:00:24Z
 @platejs/math	149b9c1e42	2026-11-27T05:00:24Z
 @playwright/cli	3a7ca47169	2026-11-27T05:00:24Z
-@playwright/test	3ebb6a8895	2026-12-08T05:17:59Z
+@playwright/test	102c3ba369	2026-12-09T05:23:02.236Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	b9941e5e4b	2026-12-07T10:33:05Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	839545606d	2026-12-09T04:42:30.383Z
+@renovatebot/base-image	043f7d7690	2026-12-09T05:44:36.858Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	de325386d9	2026-12-08T14:41:08.179Z
 @reown/appkit-common	de325386d9	2026-12-08T14:40:17.249Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	3ebb6a8895	2026-12-08T05:19:16Z
+playwright	102c3ba369	2026-12-09T05:22:59.236Z
 playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
