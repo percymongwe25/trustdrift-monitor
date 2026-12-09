@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	d9b98a756b	2026-12-09T00:46:40.831Z
+@clerk/react	aa5cae76ea	2026-12-09T14:56:58.274Z
 @clerk/react-router	488989962e	2026-12-09T00:45:40.186Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1940,7 +1940,7 @@
 @redis/time-series	a684504361	2026-12-03T11:11:48Z
 @redocly/ajv	a6e650ecee	2026-11-27T08:52:51Z
 @redocly/api-docs	7094ab10e8	2026-11-27T14:30:35Z
-@redocly/cli	5fc8ef40e3	2026-12-08T16:40:52.286Z
+@redocly/cli	591adc9c44	2026-12-09T14:36:23.418Z
 @redocly/cli-otel	5e492b137d	2026-12-02T10:31:38Z
 @redocly/mock-server	b663f44208	2026-12-09T12:45:16.023Z
 @redocly/openapi-core	5fc8ef40e3	2026-12-08T16:37:01.662Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	86c78fbaff	2026-12-09T01:07:26.042Z
+supabase	60e7dffbbf	2026-12-09T14:28:23.064Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z

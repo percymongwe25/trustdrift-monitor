@@ -12875,3 +12875,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T14:23:25Z,2026-12-09T14:03:45Z,19.7,@medusajs/api-key,2.24.0-snapshot-20261209134955,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T14:23:25Z,2026-12-09T14:13:03Z,10.4,@typespec/json-schema,1.19.0,OK,line,0,0,,microsoft1es,False,False,30.0
 2026-12-09T14:23:25Z,2026-12-09T14:06:41Z,16.7,@materializeinc/sql-pretty,26.54.0-dev.0.25883,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T15:02:39Z,2026-12-09T14:25:42Z,36.9,supabase,3.6.0-beta.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:02:39Z,2026-12-09T14:28:23Z,34.3,supabase,4.0.0-next.105,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:02:42Z,2026-12-09T14:36:23Z,26.3,@redocly/cli,2.89.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:02:44Z,2026-12-09T14:43:30Z,19.2,@clerk/react,6.21.0-canary.v20261209143737,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:02:44Z,2026-12-09T14:56:58Z,5.8,@clerk/react,6.21.0-canary.v20261209145045,OK,line,0,0,,GitHub Actions,True,True,30.0
