@@ -12618,3 +12618,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T06:32:39Z,2026-12-09T05:52:43Z,39.9,@materializeinc/sql-pretty,26.54.0-dev.0.25878,OK,line,0,0,,def-,False,False,30.0
 2026-12-09T06:32:39Z,2026-12-09T05:52:56Z,39.7,@materializeinc/sql-pretty,26.54.0-dev.0.25879,OK,line,0,0,,def-,False,False,30.0
 2026-12-09T06:32:39Z,2026-12-09T06:09:34Z,23.1,@materializeinc/sql-pretty,26.54.0-dev.0.25880,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T07:02:37Z,2026-12-09T06:50:05Z,12.5,@temporalio/client,1.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T07:02:39Z,2026-12-09T06:49:39Z,13.0,@temporalio/plugin,1.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T07:02:39Z,2026-12-09T06:20:25Z,42.2,@shopify/cli,0.0.0-nightly-20261209061425,OK,line,0,0,,GitHub Actions,True,True,30.0
