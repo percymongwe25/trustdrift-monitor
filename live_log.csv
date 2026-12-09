@@ -12674,3 +12674,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T09:32:49Z,2026-12-09T09:27:47Z,5.0,@module-federation/manifest,0.0.0-feat-enhanced-runtime-unification-20261209092243,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T09:32:51Z,2026-12-09T09:30:19Z,2.5,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261209092243,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T09:32:52Z,2026-12-09T09:31:12Z,1.7,@mastra/pg,1.40.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:02:39Z,2026-12-09T09:58:40Z,4.0,hyperframes,0.10.27,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:02:40Z,2026-12-09T09:03:04Z,59.6,@portabletext/plugin-markdown-shortcuts,9.0.33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:02:40Z,2026-12-09T09:37:53Z,24.8,mastra,1.42.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:02:46Z,2026-12-09T09:34:36Z,28.2,@mastra/libsql,1.34.0,OK,line,0,0,,GitHub Actions,True,True,30.0

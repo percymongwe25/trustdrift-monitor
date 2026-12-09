@@ -1363,7 +1363,7 @@
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
 @mastra/client-js	c7a46a79fc	2026-12-08T22:27:33.132Z
-@mastra/libsql	bdb513083b	2026-12-08T22:27:32.442Z
+@mastra/libsql	22be62d9cc	2026-12-09T09:34:36.112Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	54b66c6114	2026-12-09T09:31:12.086Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
@@ -1769,7 +1769,7 @@
 @pondwader/socks5-server	8c9ed1dfeb	2026-11-27T05:00:24Z
 @poppinss/string	689945a652	2026-11-27T09:40:20Z
 @portabletext/markdown	e85d97a334	2026-11-27T05:00:24Z
-@portabletext/plugin-markdown-shortcuts	2d2de2217c	2026-12-07T10:45:39Z
+@portabletext/plugin-markdown-shortcuts	862cac54c2	2026-12-09T09:03:04.704Z
 @portabletext/react	c588dfdc9a	2026-11-29T01:35:38Z
 @portabletext/to-html	d36d1dd956	2026-11-29T01:35:38Z
 @posthog/plugin-utils	4492737c0e	2026-12-04T10:40:39Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	94588b534f	2026-12-07T02:28:32Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	0c6bc78d5e	2026-12-09T07:36:36.424Z
+hyperframes	dab768ad16	2026-12-09T09:58:40.769Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	f889017750	2026-12-04T12:51:49Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	a9c77beed2	2026-11-27T18:37:23Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	56e369cf42	2026-12-08T22:35:02.120Z
+mastra	682408e135	2026-12-09T09:37:53.426Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
