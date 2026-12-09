@@ -1871,9 +1871,9 @@
 @react-native-masked-view/masked-view	35a3e69dd0	2026-11-27T08:52:51Z
 @react-native/asset-utils	50cca0170e	2026-12-08T03:44:57Z
 @react-native/assets-registry	6cc27ea75a	2026-12-07T12:48:48Z
-@react-native/babel-plugin-codegen	34ad447b81	2026-12-08T03:45:02Z
+@react-native/babel-plugin-codegen	5f2e12179b	2026-12-09T13:08:48.458Z
 @react-native/babel-preset	34ad447b81	2026-12-08T03:45:08Z
-@react-native/codegen	34ad447b81	2026-12-08T03:46:18Z
+@react-native/codegen	5f2e12179b	2026-12-09T13:09:26.416Z
 @react-native/community-cli-plugin	34ad447b81	2026-12-08T03:43:34Z
 @react-native/debugger-frontend	34ad447b81	2026-12-08T03:45:16Z
 @react-native/debugger-shell	ab5a525457	2026-12-08T03:44:49Z
@@ -1882,11 +1882,11 @@
 @react-native/eslint-plugin	34ad447b81	2026-12-08T03:44:32Z
 @react-native/gradle-plugin	34ad447b81	2026-12-08T03:45:12Z
 @react-native/jest-preset	7ebc5e796a	2026-12-08T03:44:47Z
-@react-native/js-polyfills	34ad447b81	2026-12-08T03:45:03Z
+@react-native/js-polyfills	5f2e12179b	2026-12-09T13:09:02.858Z
 @react-native/metro-babel-transformer	34ad447b81	2026-12-08T03:44:21Z
 @react-native/metro-config	34ad447b81	2026-12-08T03:44:20Z
 @react-native/normalize-color	1acd5deb30	2026-11-27T08:52:51Z
-@react-native/normalize-colors	34ad447b81	2026-12-08T03:44:59Z
+@react-native/normalize-colors	5f2e12179b	2026-12-09T13:08:04.545Z
 @react-native/typescript-config	34ad447b81	2026-12-08T03:45:02Z
 @react-native/virtualized-lists	34ad447b81	2026-12-08T03:44:47Z
 @react-navigation/elements	7f39bb722d	2026-12-06T15:01:55Z

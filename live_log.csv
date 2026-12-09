@@ -12755,3 +12755,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T13:02:38Z,2026-12-09T12:45:28Z,17.2,groq,7.0.1-canary.20261209124320,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T13:02:38Z,2026-12-09T12:48:50Z,13.8,groq,7.0.1-canary.20261209124111,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T13:02:39Z,2026-12-09T12:53:42Z,9.0,ts-json-schema-generator,3.0.0-next.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T13:32:41Z,2026-12-09T13:08:04Z,24.6,@react-native/normalize-colors,0.89.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T13:32:41Z,2026-12-09T13:09:26Z,23.2,@react-native/codegen,0.89.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T13:32:41Z,2026-12-09T13:09:02Z,23.7,@react-native/js-polyfills,0.89.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T13:32:42Z,2026-12-09T13:08:48Z,23.9,@react-native/babel-plugin-codegen,0.89.0,OK,line,0,0,,GitHub Actions,True,True,30.0
