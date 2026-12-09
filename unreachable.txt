@@ -106,6 +106,3 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-node-gyp
-hast-util-parse-selector
-@babel/plugin-transform-modules-amd

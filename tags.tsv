@@ -241,10 +241,10 @@
 @auth0/angular-jwt	2a1b7082a9	2026-11-27T05:00:24Z
 @auth0/auth0-angular	05d26f2ab9	2026-12-02T13:21:03Z
 @aws-amplify/amplify-cli-logger	71c10aaef5	2026-11-27T05:00:24Z
-@aws-amplify/api	d0cabc2384	2026-12-01T12:59:46Z
-@aws-amplify/api-graphql	e978111149	2026-12-01T12:59:45Z
-@aws-amplify/api-rest	28b1cb0b64	2026-12-01T12:59:46Z
-@aws-amplify/auth	31694287ea	2026-12-01T12:59:48Z
+@aws-amplify/api	7d63ad8076	2026-12-09T15:40:53.712Z
+@aws-amplify/api-graphql	4e7909df8b	2026-12-09T15:41:14.813Z
+@aws-amplify/api-rest	d0d4fb816d	2026-12-09T15:40:53.225Z
+@aws-amplify/auth	b2d6a8979d	2026-12-09T15:43:50.005Z
 @aws-amplify/backend-auth	3f26ffdf08	2026-11-27T05:00:24Z
 @aws-amplify/cache	ff6e58e891	2026-11-27T05:00:24Z
 @aws-amplify/cli	8f060e741b	2026-12-04T11:51:06Z
@@ -531,8 +531,8 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	aa5cae76ea	2026-12-09T14:56:58.274Z
-@clerk/react-router	488989962e	2026-12-09T00:45:40.186Z
+@clerk/react	4711c7eb9c	2026-12-09T16:00:11.918Z
+@clerk/react-router	9e16807e96	2026-12-09T15:59:09.494Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -972,7 +972,7 @@
 @farcaster/miniapp-core	d0a953d6c1	2026-11-27T05:00:24Z
 @farcaster/miniapp-sdk	a11014c12e	2026-11-27T05:00:24Z
 @farcaster/quick-auth	32e66ce198	2026-11-27T05:00:24Z
-@fastify/ajv-compiler	b01ae039ca	2026-12-05T09:18:59Z
+@fastify/ajv-compiler	26f5de8623	2026-12-09T15:12:41.170Z
 @fastify/auth	a90d893c05	2026-11-27T05:00:24Z
 @fastify/basic-auth	dec3428e05	2026-11-27T05:00:24Z
 @fastify/compress	c07c7ad963	2026-11-28T10:39:23Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	bfc203e173	2026-12-09T14:06:41.447Z
+@materializeinc/sql-pretty	14bef6cd66	2026-12-09T14:45:07.509Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1942,8 +1942,8 @@
 @redocly/api-docs	7094ab10e8	2026-11-27T14:30:35Z
 @redocly/cli	591adc9c44	2026-12-09T14:36:23.418Z
 @redocly/cli-otel	5e492b137d	2026-12-02T10:31:38Z
-@redocly/mock-server	b663f44208	2026-12-09T12:45:16.023Z
-@redocly/openapi-core	5fc8ef40e3	2026-12-08T16:37:01.662Z
+@redocly/mock-server	7d65c379de	2026-12-09T14:46:44.455Z
+@redocly/openapi-core	591adc9c44	2026-12-09T14:32:18.019Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
 @redocly/respect-core	591adc9c44	2026-12-09T14:34:17.639Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
@@ -2189,7 +2189,7 @@
 @softr/lint	d21afef3cb	2026-11-27T08:52:51Z
 @solana-program/token	fb183c22da	2026-11-27T08:52:51Z
 @solana-program/token-2022	d353ef1295	2026-11-30T15:48:55Z
-@solana/rpc-transport-http	f382c390c3	2026-12-09T15:31:43.230Z
+@solana/rpc-transport-http	1ba8f56b3e	2026-12-09T15:31:43.230Z
 @solana/spl-token	b7c47c61ae	2026-11-27T08:52:51Z
 @solana/spl-token-group	05cb237f7b	2026-11-27T08:52:51Z
 @solana/spl-token-metadata	54cb2f2d8b	2026-11-29T01:35:38Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	2b0cce68fe	2026-12-09T14:20:30.763Z
+@supabase/cli-linux-x64	dfbfe021cd	2026-12-09T15:19:05.670Z
 @supabase/cli-linux-x64-musl	dfbfe021cd	2026-12-09T15:20:07.080Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
@@ -2884,7 +2884,7 @@
 @typescript/typescript6	ef45ba3635	2026-11-27T08:52:51Z
 @typescript/vfs	aea83dea0b	2026-11-27T08:52:51Z
 @typespec/http	22f1feb82d	2026-12-09T14:26:20.529Z
-@typespec/json-schema	b9e804872d	2026-12-09T14:13:03.283Z
+@typespec/json-schema	22f1feb82d	2026-12-09T14:26:42.821Z
 @typespec/ts-http-runtime	2610011a63	2026-11-27T08:52:51Z
 @ucast/mongo	ada7a57f4e	2026-11-27T08:52:51Z
 @udecode/react-utils	f1093e31b8	2026-11-27T08:52:51Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	374ec756f2	2026-12-03T10:52:50Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	de26d2633d	2026-12-09T04:09:36.315Z
+babel-plugin-relay	a256e3616d	2026-12-09T15:35:57.571Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -5881,7 +5881,7 @@ react-merge-refs	d6a3a85be4	2026-11-28T01:43:37Z
 react-modal-promise	63498e83a9	2026-11-28T01:43:37Z
 react-moment	9085b90c7f	2026-11-29T01:35:38Z
 react-multi-date-picker	e8213fde6d	2026-11-28T01:43:37Z
-react-native	d71aabf069	2026-12-08T03:56:33Z
+react-native	a78678cf0e	2026-12-09T15:09:40.769Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	60e7dffbbf	2026-12-09T14:28:23.064Z
+supabase	574a3225d3	2026-12-09T15:27:09.506Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	326444bc50	2026-12-09T13:46:41.477Z
+ts-json-schema-generator	080283b5ff	2026-12-09T15:44:29.972Z
 ts-loader	5529b263bd	2026-12-05T15:16:18Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	1b94c062ba	2026-12-09T01:54:12.553Z
+viem	70a5043daa	2026-12-09T15:08:28.354Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
