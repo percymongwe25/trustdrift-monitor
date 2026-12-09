@@ -102,8 +102,8 @@
 @angular-builders/custom-webpack	dde0719b5f	2026-11-27T05:00:24Z
 @angular-builders/jest	107bb9ed0b	2026-11-27T05:00:24Z
 @angular-devkit/architect	06badcf4a4	2026-12-09T20:38:37.649Z
-@angular-devkit/build-angular	0266d5f3d4	2026-12-04T14:50:15Z
-@angular-devkit/build-webpack	351d580e6c	2026-12-04T14:49:46Z
+@angular-devkit/build-angular	af06be837c	2026-12-09T20:34:42.246Z
+@angular-devkit/build-webpack	06badcf4a4	2026-12-09T20:36:49.985Z
 @angular-devkit/core	5353ed668c	2026-12-09T20:34:24.587Z
 @angular-devkit/schematics	5353ed668c	2026-12-09T20:34:29.273Z
 @angular-devkit/schematics-cli	af06be837c	2026-12-09T20:35:05.096Z
@@ -118,7 +118,7 @@
 @angular-slider/ngx-slider	cde0dff7d6	2026-11-29T01:35:38Z
 @angular/animations	8df41a3b88	2026-12-02T16:08:04Z
 @angular/aria	86c68acc2a	2026-12-02T09:58:36Z
-@angular/build	5009ba0d48	2026-12-04T14:52:53Z
+@angular/build	95f92d9281	2026-12-09T20:34:29.663Z
 @angular/cdk	a214828bc2	2026-12-02T09:58:11Z
 @angular/cdk-experimental	a214828bc2	2026-12-02T09:57:23Z
 @angular/cli	bff15f3935	2026-12-09T20:36:05.293Z
@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	1f957a7baa	2026-12-09T20:17:42.329Z
+@clerk/react	0aff8b355e	2026-12-09T21:53:51.265Z
 @clerk/react-router	1ea15ccee1	2026-12-09T20:19:45.068Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1365,7 +1365,7 @@
 @mastra/client-js	427f1118e7	2026-12-09T20:16:03.025Z
 @mastra/libsql	22be62d9cc	2026-12-09T09:34:36.112Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	94e7e72d41	2026-12-09T20:17:09.885Z
+@mastra/pg	1cad9f4aad	2026-12-09T21:40:07.945Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -1556,7 +1556,7 @@
 @ng-bootstrap/ng-bootstrap	ac0e49785b	2026-11-27T05:00:24Z
 @ngneat/overview	e20a6a5ecf	2026-11-27T05:00:24Z
 @ngrx/router-store	91d622c14f	2026-11-29T01:35:38Z
-@ngtools/webpack	54e1c07694	2026-12-04T14:49:28Z
+@ngtools/webpack	bff15f3935	2026-12-09T20:36:10.420Z
 @ngx-translate/core	ca80edf5a9	2026-11-27T05:00:24Z
 @ngx-translate/http-loader	ca80edf5a9	2026-11-27T05:00:24Z
 @ngxs/logger-plugin	e6cdf9b851	2026-11-27T05:00:24Z
@@ -2576,7 +2576,7 @@
 @trezor/websocket-client	fdca1adae4	2026-11-27T08:52:51Z
 @trigger.dev/build	c858d8e952	2026-12-09T11:41:03.075Z
 @trigger.dev/schema-to-json	3899ce3e25	2026-12-09T11:42:01.571Z
-@trpc/client	730b91281c	2026-12-08T09:09:03.724Z
+@trpc/client	1aca2796ce	2026-12-09T21:09:50.501Z
 @trpc/server	1aca2796ce	2026-12-09T21:10:44.559Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
 @tryvital/vital-core-react-native	ed2e02ad12	2026-11-27T08:52:51Z
@@ -3274,7 +3274,7 @@ apollo3-cache-persist	fe458c28da	2026-11-27T08:52:51Z
 app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
-appium-remote-debugger	1ceb7cfd61	2026-12-08T22:35:09.122Z
+appium-remote-debugger	e437cb2a07	2026-12-09T21:14:43.232Z
 appium-uiautomator2-server	f88039a43f	2026-12-09T13:08:10.486Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
@@ -4590,10 +4590,10 @@ hot-formula-parser	1e2a2dc6ff	2026-11-27T18:37:23Z
 hsl-to-hex	b642f7bd9c	2026-11-27T18:37:23Z
 hsts	1e2a2dc6ff	2026-12-09T02:11:44.895Z
 htm	97aac7ab45	2026-11-27T18:37:23Z
-html-dom-parser	a2c2bf4fb5	2026-11-27T18:37:23Z
+html-dom-parser	e20a6a5ecf	2026-12-09T21:15:57.570Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
-html-react-parser	1981fe3092	2026-12-08T18:15:51.356Z
+html-react-parser	98a5dfff18	2026-12-09T21:43:53.761Z
 html-to-image	4910c7d177	2026-11-27T18:37:23Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	a9c77beed2	2026-11-27T18:37:23Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	b92d227b6c	2026-12-09T20:22:57.262Z
+mastra	a7dd7ef35c	2026-12-09T21:46:26.451Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -7042,7 +7042,7 @@ writable-consumable-stream	9a34bce565	2026-11-28T01:43:37Z
 write-file-webpack-plugin	a067236ee0	2026-11-28T01:43:37Z
 write-json-file	5fe2261681	2026-11-28T09:41:03Z
 write-yaml-file	a1ba2af3df	2026-11-28T09:41:03Z
-ws	9730fbdcb4	2026-12-09T20:47:07.490Z
+ws	bfc3f0858b	2026-12-09T20:47:07.490Z
 x-is-array	32e66ce198	2026-11-28T09:41:03Z
 x-is-string	32e66ce198	2026-11-28T09:41:03Z
 x-path	5c98550de0	2026-11-28T09:41:03Z
@@ -7063,7 +7063,7 @@ yaml-diff-patch	0ff4cd303a	2026-11-29T01:35:38Z
 yaml-eslint-parser	9e2d3ebfcc	2026-11-28T09:41:03Z
 yaml-front-matter	69424e01c9	2026-11-28T09:41:03Z
 yaml-js	acb6110978	2026-11-28T09:41:03Z
-yaml-language-server	2742988b08	2026-12-08T16:49:04.647Z
+yaml-language-server	9ec0e5a95c	2026-12-09T20:42:14.105Z
 yaml-lint	7498adc58a	2026-11-28T09:41:03Z
 yaml-loader	18ce6c8279	2026-11-28T09:41:03Z
 yaml-to-momoa	32e66ce198	2026-11-28T09:41:03Z

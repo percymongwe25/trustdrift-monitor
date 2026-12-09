@@ -13178,3 +13178,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T21:32:50Z,2026-12-09T21:10:44Z,22.1,@trpc/server,11.36.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T21:32:51Z,2026-12-09T20:36:05Z,56.8,@angular/cli,22.3.1,OK,line,0,0,,google-wombot,False,False,30.0
 2026-12-09T21:32:56Z,2026-12-09T21:09:27Z,23.5,@earendil-works/pi-coding-agent,1.9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T22:02:40Z,2026-12-09T20:34:29Z,88.2,@angular/build,22.3.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T22:02:43Z,2026-12-09T21:09:50Z,52.9,@trpc/client,11.36.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T22:02:45Z,2026-12-09T20:42:14Z,80.5,yaml-language-server,2.1.1-a7e8abb.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T22:02:46Z,2026-12-09T21:43:53Z,18.9,html-react-parser,6.1.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T22:02:47Z,2026-12-09T21:15:57Z,46.8,html-dom-parser,8.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T22:02:48Z,2026-12-09T21:53:51Z,8.9,@clerk/react,6.21.0-canary.v20261209214646,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T22:02:48Z,2026-12-09T20:36:10Z,86.6,@ngtools/webpack,22.3.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T22:02:50Z,2026-12-09T20:36:49Z,86.0,@angular-devkit/build-webpack,0.2203.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T22:02:50Z,2026-12-09T20:34:42Z,88.1,@angular-devkit/build-angular,22.3.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T22:02:58Z,2026-12-09T21:40:07Z,22.8,@mastra/pg,0.0.0-evented-engine-beta-20261209213429,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T22:02:59Z,2026-12-09T21:46:26Z,16.6,mastra,0.0.0-evented-engine-beta-20261209213429,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T22:03:17Z,2026-12-09T21:14:43Z,48.6,appium-remote-debugger,19.1.42,OK,line,0,0,,GitHub Actions,True,True,30.0
