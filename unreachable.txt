@@ -93,7 +93,8 @@ cluster-key-slot
 memfs
 @octokit/endpoint
 hoist-non-react-statics
+@babel/plugin-transform-modules-umd
+strtok3
+node-gyp
 @bramus/specificity
-got
-util
-@babel/plugin-transform-modules-amd
+w3c-keyname

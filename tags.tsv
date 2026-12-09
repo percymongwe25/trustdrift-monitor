@@ -197,7 +197,7 @@
 @applitools/logger	4797723dd8	2026-12-01T11:36:44Z
 @aptos-labs/aptos-cli	246b46aea8	2026-11-29T01:35:38Z
 @aptos-labs/aptos-client	90147a7ff5	2026-11-29T01:35:38Z
-@archildata/api-types	1ef7e3661e	2026-12-08T01:18:48Z
+@archildata/api-types	b05d3330b0	2026-12-09T22:08:37.513Z
 @architect/asap	16a8296241	2026-11-27T05:00:24Z
 @architect/parser	e07d1cde91	2026-11-27T05:00:24Z
 @arcjet/cache	1fc030947c	2026-11-27T05:00:24Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	7f11f9ace9	2026-12-09T18:27:05.019Z
+@astryxdesign/cli	8f70665a30	2026-12-09T21:37:26.292Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	0aff8b355e	2026-12-09T21:53:51.265Z
-@clerk/react-router	1ea15ccee1	2026-12-09T20:19:45.068Z
+@clerk/react-router	9b3842816e	2026-12-09T22:18:58.728Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	b036e501c8	2026-12-09T16:11:24.602Z
@@ -847,7 +847,7 @@
 @durable-streams/client	58fc342d15	2026-11-27T05:00:24Z
 @durable-streams/server	c0c10bca57	2026-11-27T05:00:24Z
 @dynamic-labs-wallet/forward-mpc-client	3de527eb58	2026-11-27T05:00:24Z
-@dynamic-labs/sdk-api-core	6d61b0581c	2026-12-09T00:47:06.620Z
+@dynamic-labs/sdk-api-core	b93a963edb	2026-12-09T22:28:48.488Z
 @e18e/eslint-plugin	a0606cdb43	2026-11-29T01:35:38Z
 @e2b/cli	4d06537dbb	2026-11-28T09:41:03Z
 @earendil-works/pi-client	f24908651f	2026-11-29T01:35:38Z
@@ -947,12 +947,12 @@
 @expo/agent-cli	ebc4e9373a	2026-11-27T14:43:48Z
 @expo/build-tools	b9de08b1c9	2026-11-27T05:00:24Z
 @expo/cli	605c9b716c	2026-12-08T23:57:54.026Z
-@expo/config-plugins	4391c0cf12	2026-12-02T22:16:19Z
-@expo/config-types	b2f4217505	2026-12-02T22:09:26Z
+@expo/config-plugins	33247a78a7	2026-12-09T22:24:37.540Z
+@expo/config-types	1313c40523	2026-12-09T22:14:22.758Z
 @expo/eas-build-job	402b05331f	2026-12-05T21:41:26Z
 @expo/expo-modules-macros-plugin	57494bb9e5	2026-11-27T05:00:24Z
 @expo/image-utils	46263b3084	2026-12-02T22:15:41Z
-@expo/json-file	b5428775b6	2026-12-02T22:10:25Z
+@expo/json-file	ec8324af5a	2026-12-09T22:14:24.201Z
 @expo/local-build-cache-provider	226e12c636	2026-12-02T22:20:02Z
 @expo/logger	b00dc9a676	2026-12-05T21:40:58Z
 @expo/metro-config	390dbb1162	2026-12-08T23:54:13.057Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	0325a061eb	2026-12-08T13:15:36.054Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
-@graphql-mesh/string-interpolation	b64864ffa9	2026-12-08T13:51:56.043Z
+@graphql-mesh/string-interpolation	7c2b539489	2026-12-09T22:05:09.166Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	a736f49250	2026-12-09T19:26:19.200Z
+@ionic/angular	6350b99fc8	2026-12-09T22:09:16.478Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1262,8 +1262,8 @@
 @koa/router	e0015c11cf	2026-11-27T05:00:24Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	6d915f9b75	2026-12-09T20:44:11.687Z
-@kubb/plugin-faker	220322a074	2026-12-09T20:40:07.908Z
+@kubb/plugin-client	181e5cac81	2026-12-09T21:56:57.772Z
+@kubb/plugin-faker	dc7b3c9bfa	2026-12-09T21:56:38.658Z
 @kubernetes/client-node	2c802da93a	2026-11-29T01:35:38Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1362,14 +1362,14 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	427f1118e7	2026-12-09T20:16:03.025Z
-@mastra/libsql	22be62d9cc	2026-12-09T09:34:36.112Z
+@mastra/client-js	48a02a826b	2026-12-09T21:39:42.996Z
+@mastra/libsql	302d3aa6e0	2026-12-09T21:39:26.859Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	1cad9f4aad	2026-12-09T21:40:07.945Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	644f373faa	2026-12-09T20:50:08.051Z
+@materializeinc/sql-pretty	c6c0cccfb2	2026-12-09T22:19:38.562Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -3588,7 +3588,7 @@ buffer-image-size	180b334e1a	2026-11-27T18:37:23Z
 buildcheck	05cb237f7b	2026-11-27T18:37:23Z
 builder-pattern	4492737c0e	2026-11-27T18:37:23Z
 builder-util	07cfdaff75	2026-12-06T16:25:07Z
-buildkite-test-collector	c0097c2d57	2026-11-27T18:37:23Z
+buildkite-test-collector	1372a5d915	2026-12-09T21:40:26.210Z
 builtin-status-codes	ada7a57f4e	2026-11-27T18:37:23Z
 bull-arena	b69d78c627	2026-11-27T18:37:23Z
 bullmq	0b5ccc13bd	2026-12-06T20:14:28Z
@@ -4092,7 +4092,7 @@ eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
 eslint-config-standard	ed8744433b	2026-11-27T18:37:23Z
 eslint-config-standard-jsx	2fac17364a	2026-11-27T18:37:23Z
 eslint-config-turbo	f105a57f33	2026-12-06T08:14:30Z
-eslint-config-universe	58fc1ac4f4	2026-12-02T22:09:31Z
+eslint-config-universe	fb253037da	2026-12-09T22:11:37.221Z
 eslint-config-xo	9d856d435e	2026-11-29T01:35:38Z
 eslint-config-xo-react	410c6d5e26	2026-11-27T18:37:23Z
 eslint-etc	cde391d734	2026-11-27T18:37:23Z
@@ -5336,7 +5336,7 @@ ng-lazyload-image	249fd0d9d4	2026-11-28T01:43:37Z
 ng-mocks	33b48a78a7	2026-12-06T10:51:27Z
 ng-packagr	e6ec34a20f	2026-12-02T08:03:00Z
 ng2-file-upload	522c833b6e	2026-11-28T01:43:37Z
-ng2-pdf-viewer	ddad836716	2026-12-03T21:28:48Z
+ng2-pdf-viewer	f7fe3cf1bd	2026-12-09T21:34:32.317Z
 ngx-bootstrap	cc771658c8	2026-12-09T10:29:48.248Z
 ngx-build-plus	3807589874	2026-11-28T01:43:37Z
 ngx-clipboard	320c9fe5e3	2026-11-28T01:43:37Z
