@@ -13149,3 +13149,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T20:23:03Z,2026-12-09T20:17:42Z,5.4,@clerk/react,6.21.0-canary.v20261209201227,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T20:23:05Z,2026-12-09T20:05:14Z,17.8,@supabase/cli-linux-x64-musl,4.0.0-next.108,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T20:23:05Z,2026-12-09T20:17:09Z,5.9,@mastra/pg,1.40.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T21:02:41Z,2026-12-09T20:45:25Z,17.3,ws,5.2.9,OK,line,0,0,,lpinca,False,False,30.0
+2026-12-09T21:02:41Z,2026-12-09T20:45:29Z,17.2,ws,8.23.2,OK,line,0,0,,lpinca,False,False,30.0
+2026-12-09T21:02:41Z,2026-12-09T20:46:48Z,15.9,ws,7.5.15,OK,line,0,0,,lpinca,False,False,30.0
+2026-12-09T21:02:41Z,2026-12-09T20:47:07Z,15.6,ws,6.2.8,OK,line,0,0,,lpinca,False,False,30.0
+2026-12-09T21:02:42Z,2026-12-09T20:34:24Z,28.3,@angular-devkit/core,22.3.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:02:43Z,2026-12-09T20:34:29Z,28.2,@angular-devkit/schematics,22.3.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:02:44Z,2026-12-09T20:29:58Z,32.8,@firebase/util,1.15.4,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:02:45Z,2026-12-09T20:22:57Z,39.8,mastra,1.43.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T21:02:57Z,2026-12-09T20:33:49Z,29.1,@angular/ssr,22.3.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-09T21:02:58Z,2026-12-09T20:22:17Z,40.7,@openai/codex-responses-api-proxy,0.177.0-alpha.3,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T21:02:58Z,2026-12-09T20:39:41Z,23.3,@openai/codex-responses-api-proxy,0.176.0-alpha.10.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T21:02:58Z,2026-12-09T20:55:44Z,7.2,@oh-my-pi/pi-coding-agent,19.4.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T21:03:05Z,2026-12-09T20:32:15Z,30.8,@libp2p/crypto,5.2.1-464a3d1f3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T21:03:07Z,2026-12-09T20:40:07Z,23.0,@kubb/plugin-faker,5.7.0-canary.20261209T203729,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T21:03:08Z,2026-12-09T20:44:11Z,18.9,@kubb/plugin-client,6.8.0-canary.20261209T203729,OK,line,0,0,,GitHub Actions,True,True,30.0

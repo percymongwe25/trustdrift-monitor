@@ -104,8 +104,8 @@
 @angular-devkit/architect	351d580e6c	2026-12-04T14:49:07Z
 @angular-devkit/build-angular	0266d5f3d4	2026-12-04T14:50:15Z
 @angular-devkit/build-webpack	351d580e6c	2026-12-04T14:49:46Z
-@angular-devkit/core	82e6bdaa92	2026-12-04T14:49:20Z
-@angular-devkit/schematics	82e6bdaa92	2026-12-04T14:49:53Z
+@angular-devkit/core	5353ed668c	2026-12-09T20:34:24.587Z
+@angular-devkit/schematics	5353ed668c	2026-12-09T20:34:29.273Z
 @angular-devkit/schematics-cli	0266d5f3d4	2026-12-04T14:48:35Z
 @angular-eslint/builder	491a5362f8	2026-12-09T10:52:24.161Z
 @angular-eslint/bundled-angular-compiler	0f75360ca2	2026-12-09T10:52:23.579Z
@@ -142,7 +142,7 @@
 @angular/pwa	0266d5f3d4	2026-12-04T14:49:03Z
 @angular/router	94dc6091b9	2026-12-02T16:09:02Z
 @angular/service-worker	c0ec1965b3	2026-12-02T16:11:38Z
-@angular/ssr	5d235bf7b6	2026-12-04T14:49:04Z
+@angular/ssr	a9da0ecd2c	2026-12-09T20:33:49.014Z
 @angular/upgrade	440d8dfccc	2026-11-27T05:00:24Z
 @angular/youtube-player	4930c911d3	2026-11-27T05:00:24Z
 @ankhorage/color-theory	fc7a33aa7b	2026-11-27T05:00:24Z
@@ -999,7 +999,7 @@
 @firebase/remote-config	4f7c6d2a2e	2026-12-08T23:27:15.741Z
 @firebase/remote-config-compat	7f2bdaee2c	2026-12-08T23:26:28.612Z
 @firebase/remote-config-types	b443662f12	2026-11-29T01:35:38Z
-@firebase/util	ad1ecf492e	2026-12-08T23:24:27.344Z
+@firebase/util	3e913ac255	2026-12-09T20:29:58.595Z
 @flakiness/playwright	507384e7a5	2026-11-27T13:59:15Z
 @flexbase/logger	6da5a149ac	2026-11-27T05:00:24Z
 @flmngr/flmngr-angular	3de527eb58	2026-11-27T05:00:24Z
@@ -1262,8 +1262,8 @@
 @koa/router	e0015c11cf	2026-11-27T05:00:24Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	6f75b91716	2026-12-09T19:58:15.956Z
-@kubb/plugin-faker	2427f99efb	2026-12-09T19:58:14.887Z
+@kubb/plugin-client	6d915f9b75	2026-12-09T20:44:11.687Z
+@kubb/plugin-faker	220322a074	2026-12-09T20:40:07.908Z
 @kubernetes/client-node	2c802da93a	2026-11-29T01:35:38Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1294,7 +1294,7 @@
 @lezer/yaml	7b736f5fec	2026-11-27T05:00:24Z
 @lg-tools/test-harnesses	951649e7ae	2026-11-27T05:00:24Z
 @liaoliaots/nestjs-redis	74808f5191	2026-11-27T05:00:24Z
-@libp2p/crypto	06f20a23c7	2026-12-08T08:31:42Z
+@libp2p/crypto	ae27ca6240	2026-12-09T20:32:15.034Z
 @libpg-query/parser	7f80253d7a	2026-11-29T01:35:38Z
 @libsql/hrana-client	3f7b053fba	2026-11-27T05:00:24Z
 @lifeomic/attempt	2cf98bf3cc	2026-11-27T05:00:24Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	f5ced7a1f0	2026-12-05T23:04:45Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	4702962b75	2026-12-08T03:42:43Z
+@oh-my-pi/pi-coding-agent	9fabcf3afc	2026-12-09T20:55:44.331Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	092e60a2da	2026-12-06T19:16:09Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	0d5ddb26bc	2026-12-09T12:11:48.635Z
+@openai/codex-responses-api-proxy	a344cef275	2026-12-09T20:39:41.677Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	a9c77beed2	2026-11-27T18:37:23Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	682408e135	2026-12-09T09:37:53.426Z
+mastra	b92d227b6c	2026-12-09T20:22:57.262Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -7042,7 +7042,7 @@ writable-consumable-stream	9a34bce565	2026-11-28T01:43:37Z
 write-file-webpack-plugin	a067236ee0	2026-11-28T01:43:37Z
 write-json-file	5fe2261681	2026-11-28T09:41:03Z
 write-yaml-file	a1ba2af3df	2026-11-28T09:41:03Z
-ws	d2b208db75	2026-11-28T09:41:03Z
+ws	9730fbdcb4	2026-12-09T20:47:07.490Z
 x-is-array	32e66ce198	2026-11-28T09:41:03Z
 x-is-string	32e66ce198	2026-11-28T09:41:03Z
 x-path	5c98550de0	2026-11-28T09:41:03Z
