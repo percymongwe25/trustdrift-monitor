@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	4711c7eb9c	2026-12-09T16:00:11.918Z
+@clerk/react	5ccfc60aba	2026-12-09T18:48:13.703Z
 @clerk/react-router	4d681af202	2026-12-09T18:11:51.004Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	dfbfe021cd	2026-12-09T15:19:05.670Z
-@supabase/cli-linux-x64-musl	dfbfe021cd	2026-12-09T15:20:07.080Z
+@supabase/cli-linux-x64	1748dc0051	2026-12-09T18:57:00.882Z
+@supabase/cli-linux-x64-musl	1748dc0051	2026-12-09T18:54:54.888Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
 @supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
