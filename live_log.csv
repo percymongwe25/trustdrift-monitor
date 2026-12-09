@@ -12678,3 +12678,34 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T10:02:40Z,2026-12-09T09:03:04Z,59.6,@portabletext/plugin-markdown-shortcuts,9.0.33,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T10:02:40Z,2026-12-09T09:37:53Z,24.8,mastra,1.42.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T10:02:46Z,2026-12-09T09:34:36Z,28.2,@mastra/libsql,1.34.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:40Z,2026-12-09T10:29:48Z,2.9,ngx-bootstrap,22.0.1,OK,overall,0,0,,sergey.melnik,False,False,30.0
+2026-12-09T10:32:41Z,2026-12-09T09:40:39Z,52.0,@datadog/vite-plugin,3.5.6,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-09T10:32:43Z,2026-12-09T09:29:57Z,62.8,@mastra/client-js,1.64.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:46Z,2026-12-09T09:44:59Z,47.8,eslint-fix-utils,0.5.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:46Z,2026-12-09T09:08:41Z,84.1,react-native-css,0.0.0-nightly.23b8a88,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-09T10:32:47Z,2026-12-09T09:17:40Z,75.1,@medusajs/cache-redis,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:48Z,2026-12-09T09:18:13Z,74.6,@medusajs/event-bus-redis,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:48Z,2026-12-09T09:18:40Z,74.1,@medusajs/cache-inmemory,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:49Z,2026-12-09T09:18:42Z,74.1,@medusajs/event-bus-local,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:49Z,2026-12-09T09:17:55Z,74.9,@medusajs/file-s3,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:50Z,2026-12-09T09:20:08Z,72.7,@medusajs/api-key,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:50Z,2026-12-09T09:22:12Z,70.6,@medusajs/auth,2.24.0-preview-20261209090811,OK,line,0,2,young_dep,GitHub Actions,True,True,30.0
+2026-12-09T10:32:51Z,2026-12-09T09:18:35Z,74.3,@medusajs/workflow-engine-redis,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:51Z,2026-12-09T09:19:25Z,73.4,@medusajs/locking-redis,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:52Z,2026-12-09T09:17:35Z,75.3,@medusajs/file-local,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:52Z,2026-12-09T09:18:45Z,74.1,@medusajs/file,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:52Z,2026-12-09T09:18:55Z,74.0,@medusajs/caching-redis,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:53Z,2026-12-09T09:09:12Z,83.7,@strapi/logger,0.0.0-experimental.0426e0d9d9899fe74c54a5ca4168c120d2009f38,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T10:32:53Z,2026-12-09T10:11:30Z,21.4,@strapi/logger,5.66.0,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T10:32:53Z,2026-12-09T10:12:29Z,20.4,@strapi/logger,0.0.0-experimental.9c7aa958e0f5d4c2df84e530f9285c34a85284db,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T10:32:53Z,2026-12-09T10:16:25Z,16.5,@strapi/logger,0.0.0-experimental.9a910bb6f2b85a969a23929185ad780411562b58,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T10:32:53Z,2026-12-09T10:22:35Z,10.3,@strapi/logger,0.0.0-experimental.b1e8b9f3a192a793ecb138c51e7ad6a76b11b879,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T10:32:54Z,2026-12-09T09:08:22Z,84.5,@strapi/typescript-utils,0.0.0-experimental.0426e0d9d9899fe74c54a5ca4168c120d2009f38,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T10:32:54Z,2026-12-09T10:11:01Z,21.9,@strapi/typescript-utils,5.66.0,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T10:32:54Z,2026-12-09T10:11:29Z,21.4,@strapi/typescript-utils,0.0.0-experimental.9c7aa958e0f5d4c2df84e530f9285c34a85284db,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T10:32:54Z,2026-12-09T10:17:17Z,15.6,@strapi/typescript-utils,0.0.0-experimental.9a910bb6f2b85a969a23929185ad780411562b58,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T10:32:54Z,2026-12-09T10:21:05Z,11.8,@strapi/typescript-utils,0.0.0-experimental.b1e8b9f3a192a793ecb138c51e7ad6a76b11b879,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-09T10:32:56Z,2026-12-09T09:17:35Z,75.4,@medusajs/test-utils,2.24.0-preview-20261209090811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:56Z,2026-12-09T10:23:49Z,9.1,@agora-js/report,4.24.10-200,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-09T10:32:57Z,2026-12-09T10:13:55Z,19.0,windmill-client,1.905.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T10:32:57Z,2026-12-09T10:14:04Z,18.9,@progress/kendo-react-dateinputs,18.1.0-develop.1,OK,line,0,0,,GitHub Actions,True,False,30.0
