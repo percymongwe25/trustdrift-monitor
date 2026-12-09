@@ -12880,3 +12880,43 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T15:02:42Z,2026-12-09T14:36:23Z,26.3,@redocly/cli,2.89.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T15:02:44Z,2026-12-09T14:43:30Z,19.2,@clerk/react,6.21.0-canary.v20261209143737,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T15:02:44Z,2026-12-09T14:56:58Z,5.8,@clerk/react,6.21.0-canary.v20261209145045,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:40Z,2026-12-09T14:28:28Z,64.2,@solana/subscribable,8.7.0-canary-20261209142306,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:40Z,2026-12-09T15:29:18Z,3.4,@solana/subscribable,8.7.0-canary-20261209152326,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:40Z,2026-12-09T14:31:18Z,61.4,@solana/rpc-transport-http,8.7.0-canary-20261209142306,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:40Z,2026-12-09T15:31:43Z,1.0,@solana/rpc-transport-http,8.7.0-canary-20261209152326,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:41Z,2026-12-09T14:53:07Z,39.6,ag-grid-react,37.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:42Z,2026-12-09T14:36:12Z,56.5,string-ts,3.0.0,OK,overall,0,0,,guga.guichard,False,False,30.0
+2026-12-09T15:32:42Z,2026-12-09T14:55:26Z,37.3,chrome-devtools-mcp,1.16.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:42Z,2026-12-09T14:21:56Z,70.8,@supabase/cli-linux-x64-musl,4.0.0-next.105,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:42Z,2026-12-09T14:22:15Z,70.5,@supabase/cli-linux-x64-musl,3.6.0-beta.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:42Z,2026-12-09T15:15:59Z,16.7,@supabase/cli-linux-x64-musl,3.6.0-beta.36,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:42Z,2026-12-09T15:20:07Z,12.6,@supabase/cli-linux-x64-musl,4.0.0-next.106,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:44Z,2026-12-09T15:03:44Z,29.0,@fallow-cli/linux-x64-gnu,3.56.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:44Z,2026-12-09T15:01:56Z,30.8,@fallow-cli/linux-x64-musl,3.56.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:44Z,2026-12-09T14:34:17Z,58.5,@redocly/respect-core,2.89.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:45Z,2026-12-09T14:32:36Z,60.1,@analogjs/vite-plugin-angular,3.1.0-beta.33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:45Z,2026-12-09T14:35:21Z,57.4,@analogjs/vite-plugin-angular,3.1.0-beta.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:45Z,2026-12-09T15:10:40Z,22.1,@analogjs/vite-plugin-angular,3.1.0-beta.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:47Z,2026-12-09T14:48:47Z,44.0,ag-grid-angular,37.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:47Z,2026-12-09T14:46:30Z,46.3,@allurereport/core-api,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:47Z,2026-12-09T14:46:20Z,46.5,@allurereport/plugin-api,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:47Z,2026-12-09T14:50:41Z,42.1,@allurereport/reader-api,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:48Z,2026-12-09T14:48:24Z,44.4,@allurereport/plugin-log,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:48Z,2026-12-09T14:46:42Z,46.1,@allurereport/plugin-slack,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:48Z,2026-12-09T14:47:30Z,45.3,@allurereport/plugin-server-reload,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:48Z,2026-12-09T14:48:56Z,43.9,@allurereport/charts-api,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:49Z,2026-12-09T14:46:31Z,46.3,@allurereport/plugin-jira,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:49Z,2026-12-09T14:46:58Z,45.8,@allurereport/plugin-progress,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:49Z,2026-12-09T14:48:36Z,44.2,@allurereport/plugin-testplan,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:49Z,2026-12-09T14:49:43Z,43.1,@allurereport/static-server,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:49Z,2026-12-09T14:46:43Z,46.1,@allurereport/plugin-testops,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:50Z,2026-12-09T14:47:50Z,45.0,@allurereport/plugin-dashboard,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:50Z,2026-12-09T14:33:46Z,59.1,@analogjs/vitest-angular,3.1.0-beta.33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:50Z,2026-12-09T14:34:56Z,57.9,@analogjs/vitest-angular,3.1.0-beta.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:50Z,2026-12-09T15:09:49Z,23.0,@analogjs/vitest-angular,3.1.0-beta.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:51Z,2026-12-09T14:47:58Z,44.9,@allurereport/cli-commons,3.34.1,OK,line,0,0,,qameta-bot,False,False,30.0
+2026-12-09T15:32:51Z,2026-12-09T15:17:22Z,15.5,@lingui/swc-plugin,6.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:51Z,2026-12-09T14:26:20Z,66.5,@typespec/http,1.20.0-dev.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-09T15:32:51Z,2026-12-09T14:39:19Z,53.5,@databases/sql,4.0.0-canary-24,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:51Z,2026-12-09T14:55:20Z,37.5,@databases/sql,4.0.0-canary-25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T15:32:52Z,2026-12-09T14:47:55Z,45.0,http-message-sig,0.4.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
