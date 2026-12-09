@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	2089c3d0a6	2026-12-09T00:14:40.578Z
-@ckeditor/ckeditor5-format-painter	08b77b8f72	2026-12-08T07:08:02Z
+@ckeditor/ckeditor5-format-painter	afd040ba47	2026-12-09T01:16:02.738Z
 @ckeditor/ckeditor5-image	2089c3d0a6	2026-12-09T00:13:31.849Z
 @ckeditor/ckeditor5-markdown-gfm	2089c3d0a6	2026-12-09T00:12:59.651Z
 @ckeditor/ckeditor5-remove-format	2089c3d0a6	2026-12-09T00:13:33.577Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	68651a09ef	2026-12-08T21:44:52.591Z
-@clerk/react-router	879525312d	2026-12-08T21:44:53.571Z
+@clerk/react-router	488989962e	2026-12-09T00:45:40.186Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	17dc80516e	2026-11-27T05:00:24Z
@@ -946,7 +946,7 @@
 @exodus/schemasafe	35fef34cb8	2026-11-27T05:00:24Z
 @expo/agent-cli	ebc4e9373a	2026-11-27T14:43:48Z
 @expo/build-tools	b9de08b1c9	2026-11-27T05:00:24Z
-@expo/cli	bf08be2902	2026-12-02T22:21:29Z
+@expo/cli	605c9b716c	2026-12-08T23:57:54.026Z
 @expo/config-plugins	4391c0cf12	2026-12-02T22:16:19Z
 @expo/config-types	b2f4217505	2026-12-02T22:09:26Z
 @expo/eas-build-job	402b05331f	2026-12-05T21:41:26Z
@@ -955,7 +955,7 @@
 @expo/json-file	b5428775b6	2026-12-02T22:10:25Z
 @expo/local-build-cache-provider	226e12c636	2026-12-02T22:20:02Z
 @expo/logger	b00dc9a676	2026-12-05T21:40:58Z
-@expo/metro-config	5bf42c5a8a	2026-12-02T22:22:19Z
+@expo/metro-config	390dbb1162	2026-12-08T23:54:13.057Z
 @expo/metro-file-map	d7f2e42f46	2026-12-02T22:09:27Z
 @expo/prebuild-config	488f0c4cd2	2026-12-02T22:19:36Z
 @expo/router-server	1dd9aa58be	2026-12-02T22:20:16Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	1026021c98	2026-12-08T22:41:15.613Z
+@materializeinc/sql-pretty	8f7fe0ed9e	2026-12-09T00:15:48.583Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -3005,10 +3005,10 @@
 @vitest/pretty-format	919623f7da	2026-11-30T18:11:22Z
 @vitest/runner	cba40fe2e5	2026-11-27T08:52:51Z
 @vladfrangu/async_event_emitter	ebc9c64884	2026-11-27T08:52:51Z
-@vltpkg/cache	f61e6327be	2026-11-27T17:10:43Z
-@vltpkg/cache-unzip	f61e6327be	2026-11-27T17:09:57Z
-@vltpkg/git	f61e6327be	2026-11-27T17:11:12Z
-@vltpkg/promise-spawn	f61e6327be	2026-11-27T17:11:48Z
+@vltpkg/cache	845be22990	2026-12-08T23:39:45.882Z
+@vltpkg/cache-unzip	845be22990	2026-12-08T23:39:51.270Z
+@vltpkg/git	845be22990	2026-12-08T23:43:38.505Z
+@vltpkg/promise-spawn	845be22990	2026-12-08T23:42:01.706Z
 @void/isr	a4293421f1	2026-11-27T08:52:51Z
 @volar/kit	0044f25adc	2026-12-06T18:57:32Z
 @vonage/auth	7472c95926	2026-12-03T14:22:23Z
@@ -3483,7 +3483,7 @@ babel-plugin-ttag	dcaa0452fb	2026-11-28T17:52:36Z
 babel-plugin-twin	f24908651f	2026-11-28T17:52:36Z
 babel-preset-current-node-syntax	7ecd679d9c	2026-11-28T17:52:36Z
 babel-preset-env	fbd91fc3ca	2026-11-29T01:35:38Z
-babel-preset-expo	10424310ea	2026-12-02T22:20:56Z
+babel-preset-expo	6f001cb0fb	2026-12-08T23:56:32.248Z
 babel-preset-fbjs	fe4c9b9176	2026-11-28T17:52:36Z
 babel-preset-flow	9eeb617be4	2026-11-28T17:52:36Z
 babel-preset-gatsby	fd019171e3	2026-11-29T01:35:38Z
@@ -4264,7 +4264,7 @@ expo-color-space-plugin	32e66ce198	2026-11-27T18:37:23Z
 expo-crypto	a0d8b8a85a	2026-12-02T22:11:40Z
 expo-dev-client	8a7d65205a	2026-12-02T22:20:38Z
 expo-eas-client	2a3e583df1	2026-12-02T22:10:55Z
-expo-file-system	b91257dbdb	2026-12-02T22:12:24Z
+expo-file-system	914353eb75	2026-12-08T23:55:03.909Z
 expo-image	0e7872d50c	2026-12-02T22:12:07Z
 expo-image-and-video-compressor	63498e83a9	2026-11-29T01:35:38Z
 expo-image-loader	dc99a78443	2026-12-02T22:11:28Z
@@ -4473,9 +4473,9 @@ good-listener	f3e45a7060	2026-11-27T18:37:23Z
 google-ads-api	f527057831	2026-11-27T18:37:23Z
 google-artifactregistry-auth	e5c8f2d5da	2026-11-27T18:37:23Z
 google-auth-library	4f2c4b01b2	2026-12-08T00:21:14Z
-google-closure-compiler	62502f10ea	2026-12-04T20:52:16Z
-google-closure-compiler-java	62502f10ea	2026-12-04T20:53:28Z
-google-closure-compiler-linux	62502f10ea	2026-12-04T20:50:07Z
+google-closure-compiler	c96c9e2dc2	2026-12-08T23:43:27.589Z
+google-closure-compiler-java	c96c9e2dc2	2026-12-08T23:47:06.556Z
+google-closure-compiler-linux	c96c9e2dc2	2026-12-08T23:42:16.652Z
 google-gax	90b35d4c83	2026-12-08T00:21:40Z
 google-libphonenumber	e8143fecbc	2026-12-06T19:01:56Z
 google-logging-utils	d7752b72dc	2026-12-08T00:20:46Z
@@ -5910,7 +5910,7 @@ react-native-paper-dates	7fba58d133	2026-11-28T01:43:37Z
 react-native-portalize	3fc7e1f357	2026-11-28T01:43:37Z
 react-native-promise-rejection-utils	16d68b32f5	2026-11-28T01:43:37Z
 react-native-quick-crypto	2ee1351555	2026-12-05T01:22:44Z
-react-native-reanimated	49b6192104	2026-12-07T23:38:22Z
+react-native-reanimated	a252401511	2026-12-08T23:36:32.711Z
 react-native-screens	a48779f4e5	2026-12-08T23:32:06.883Z
 react-native-shake	0469fc1c9d	2026-11-29T01:35:38Z
 react-native-streamdown	b3a51962bf	2026-11-28T01:43:37Z
