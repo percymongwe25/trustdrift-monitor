@@ -12535,3 +12535,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T02:03:00Z,2026-12-09T01:32:50Z,30.2,@google/gemini-cli,0.73.0-nightly.20261209.g47337ee16,OK,line,0,0,,google-wombot,False,False,17.5
 2026-12-09T02:03:02Z,2026-12-09T01:02:02Z,61.0,mint,4.3.152,OK,line,0,0,,GitHub Actions,True,False,17.5
 2026-12-09T02:03:03Z,2026-12-09T01:34:17Z,28.8,@renovatebot/base-image,14.9.0,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-09T02:32:39Z,2026-12-09T02:05:14Z,27.4,@typescript-eslint/types,8.75.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:39Z,2026-12-09T02:05:50Z,26.8,@typescript-eslint/typescript-estree,8.75.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:42Z,2026-12-09T02:05:40Z,27.0,@typescript-eslint/visitor-keys,8.75.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:42Z,2026-12-09T02:05:56Z,26.8,@typescript-eslint/scope-manager,8.75.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:42Z,2026-12-09T02:02:37Z,30.1,@typescript-eslint/utils,8.75.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:42Z,2026-12-09T02:06:31Z,26.2,@typescript-eslint/utils,8.75.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:43Z,2026-12-09T02:05:41Z,27.0,@typescript-eslint/parser,8.75.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:45Z,2026-12-09T02:05:48Z,26.9,@typescript-eslint/type-utils,8.75.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:46Z,2026-12-09T02:05:19Z,27.4,@typescript-eslint/project-service,8.75.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:46Z,2026-12-09T02:06:19Z,26.4,@typescript-eslint/eslint-plugin,8.75.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:48Z,2026-12-09T02:06:56Z,25.9,typescript-eslint,8.75.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:48Z,2026-12-09T01:30:27Z,62.3,@astryxdesign/cli,0.7.22-canary.g0a54978,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:50Z,2026-12-09T02:11:29Z,21.3,@json-render/shadcn,0.24.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T02:32:50Z,2026-12-09T01:55:51Z,37.0,@grafana/e2e-selectors,13.4.0-48194686541,OK,line,0,0,,GitHub Actions,True,True,30.0
