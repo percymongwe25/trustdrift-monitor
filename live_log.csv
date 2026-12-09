@@ -12615,3 +12615,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T06:02:41Z,2026-12-09T05:23:02Z,39.7,@playwright/test,1.66.0-alpha-2026-12-09,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T06:02:44Z,2026-12-09T05:05:43Z,57.0,@mintlify/cli,4.1.153,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-09T06:02:48Z,2026-12-09T05:44:36Z,18.2,@renovatebot/base-image,14.9.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T06:32:39Z,2026-12-09T05:52:43Z,39.9,@materializeinc/sql-pretty,26.54.0-dev.0.25878,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T06:32:39Z,2026-12-09T05:52:56Z,39.7,@materializeinc/sql-pretty,26.54.0-dev.0.25879,OK,line,0,0,,def-,False,False,30.0
+2026-12-09T06:32:39Z,2026-12-09T06:09:34Z,23.1,@materializeinc/sql-pretty,26.54.0-dev.0.25880,OK,line,0,0,,def-,False,False,30.0
