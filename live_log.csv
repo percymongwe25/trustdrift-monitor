@@ -12628,3 +12628,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T07:32:42Z,2026-12-09T07:25:27Z,7.3,@payloadcms/plugin-redirects,4.0.0-canary.20261209,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T07:32:43Z,2026-12-09T07:26:07Z,6.6,@maskito/angular,5.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T07:32:43Z,2026-12-09T07:25:04Z,7.7,@payloadcms/plugin-search,4.0.0-canary.20261209,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:38Z,2026-12-09T08:16:52Z,15.8,typescript,7.2.0-dev.20261209.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-09T08:32:40Z,2026-12-09T08:10:36Z,22.1,@typescript/typescript-linux-x64,7.2.0-dev.20261209.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-09T08:32:40Z,2026-12-09T08:10:17Z,22.4,@typescript/typescript-darwin-arm64,7.2.0-dev.20261209.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-09T08:32:40Z,2026-12-09T07:13:41Z,79.0,groq,7.0.1-next.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:41Z,2026-12-09T08:10:47Z,21.9,@typescript/typescript-win32-x64,7.2.0-dev.20261209.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-09T08:32:41Z,2026-12-09T08:10:23Z,22.3,@typescript/typescript-darwin-x64,7.2.0-dev.20261209.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-09T08:32:41Z,2026-12-09T07:36:36Z,56.1,hyperframes,0.10.26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:42Z,2026-12-09T07:20:13Z,72.5,@milkdown/plugin-history,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:43Z,2026-12-09T07:18:40Z,74.0,@milkdown/plugin-listener,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:43Z,2026-12-09T07:20:02Z,72.7,@milkdown/plugin-clipboard,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:43Z,2026-12-09T07:19:03Z,73.7,@milkdown/plugin-tooltip,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:44Z,2026-12-09T07:19:27Z,73.3,@milkdown/plugin-block,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:44Z,2026-12-09T07:18:59Z,73.7,@milkdown/plugin-slash,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:44Z,2026-12-09T07:19:07Z,73.6,@milkdown/plugin-trailing,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:44Z,2026-12-09T07:21:48Z,70.9,@milkdown/plugin-indent,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:45Z,2026-12-09T07:20:04Z,72.7,@milkdown/plugin-cursor,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T08:32:45Z,2026-12-09T07:19:10Z,73.6,@milkdown/plugin-upload,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
