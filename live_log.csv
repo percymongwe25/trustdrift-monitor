@@ -12645,3 +12645,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-09T08:32:44Z,2026-12-09T07:21:48Z,70.9,@milkdown/plugin-indent,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T08:32:45Z,2026-12-09T07:20:04Z,72.7,@milkdown/plugin-cursor,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-09T08:32:45Z,2026-12-09T07:19:10Z,73.6,@milkdown/plugin-upload,7.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T09:02:40Z,2026-12-09T06:56:18Z,126.4,node-gyp,13.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T09:02:41Z,2026-12-09T08:11:44Z,51.0,@typescript/typescript-win32-arm64,7.2.0-dev.20261209.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-09T09:02:41Z,2026-12-09T08:10:26Z,52.3,@typescript/typescript-linux-arm,7.2.0-dev.20261209.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-09T09:02:42Z,2026-12-09T07:07:20Z,115.4,appium-uiautomator2-server,11.7.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T09:02:42Z,2026-12-09T07:19:45Z,102.9,appium-uiautomator2-server,11.7.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T09:02:42Z,2026-12-09T07:26:15Z,96.4,appium-uiautomator2-server,11.7.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T09:02:42Z,2026-12-09T08:46:37Z,16.1,@percy/cli-command,1.33.2,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-09T09:02:43Z,2026-12-09T08:45:18Z,17.4,@percy/cli,1.33.2,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-09T09:02:43Z,2026-12-09T08:45:30Z,17.2,@percy/logger,1.33.2,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-09T09:02:44Z,2026-12-09T08:46:37Z,16.1,@percy/cli-config,1.33.2,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-09T09:02:44Z,2026-12-09T08:45:38Z,17.1,@percy/cli-app,1.33.2,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-09T09:02:44Z,2026-12-09T07:34:17Z,88.5,@renovatebot/base-image,14.9.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T09:02:44Z,2026-12-09T08:34:13Z,28.5,@progress/kendo-angular-schematics,27.0.1-develop.4,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-09T09:02:45Z,2026-12-09T08:55:57Z,6.8,@datadog/mobile-react-native-session-replay,3.12.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-09T09:02:45Z,2026-12-09T08:47:16Z,15.5,@progress/kendo-angular-intl,27.0.1-develop.4,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-09T09:02:47Z,2026-12-09T08:32:58Z,29.8,@progress/kendo-angular-common,27.0.1-develop.4,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-09T09:02:48Z,2026-12-09T08:33:24Z,29.4,@progress/kendo-angular-buttons,27.0.1-develop.4,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-09T09:02:49Z,2026-12-09T08:33:19Z,29.5,@progress/kendo-angular-l10n,27.0.1-develop.4,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-09T09:02:50Z,2026-12-09T08:33:02Z,29.8,@progress/kendo-angular-popup,27.0.1-develop.4,OK,line,0,0,,GitHub Actions,True,False,30.0
