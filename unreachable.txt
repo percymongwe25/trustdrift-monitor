@@ -1,3 +1,4 @@
+@babel/helper-remap-async-to-generator
 oxc-resolver
 ansis
 atomic-sleep
@@ -90,4 +91,5 @@ string-argv
 @aws-sdk/util-user-agent-browser
 tunnel-agent
 @babel/plugin-transform-modules-systemjs
-react-day-picker
+react-transition-group
+@babel/plugin-transform-modules-amd
