@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	2b1197355a	2026-12-10T18:30:55.246Z
-@clerk/react-router	c089f5c7b5	2026-12-10T17:46:30.991Z
+@clerk/react-router	5d8fe47fc7	2026-12-10T18:47:55.147Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -1796,7 +1796,7 @@
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
 @prismicio/client	c8106be34e	2026-12-10T17:24:51.501Z
 @privy-io/api-types	bcb99574a2	2026-12-04T19:52:16Z
-@privy-io/expo	3968d897d5	2026-12-08T18:45:01.219Z
+@privy-io/expo	cec4ac8cec	2026-12-10T17:58:21.394Z
 @privy-io/js-sdk-core	34a249544d	2026-12-10T17:58:47.768Z
 @privy-io/react-auth	c961c25332	2026-12-10T18:01:29.917Z
 @probot/octokit-plugin-config	90147a7ff5	2026-11-27T08:52:51Z
@@ -3260,7 +3260,7 @@ any-date-parser	3a798c0221	2026-11-27T08:52:51Z
 any-promise	35fef34cb8	2026-11-29T01:35:38Z
 apache-arrow	4ac16c5c4f	2026-11-27T08:52:51Z
 apg-lite	c15d0194dc	2026-11-29T01:35:38Z
-api	fb51d1092a	2026-11-27T08:52:51Z
+api	060e783142	2026-12-10T18:24:35.318Z
 api-ref-bundler	845d7d0f5a	2026-12-06T13:09:51Z
 apify-client	c197bf7b78	2026-12-08T15:45:00.838Z
 apollo-angular	7b7c3f3e92	2026-11-27T08:52:51Z
@@ -4971,7 +4971,7 @@ level-iterator-stream	db20a940e3	2026-11-27T18:37:23Z
 lex-parser	82a107aca2	2026-11-27T18:37:23Z
 libpg-query	91dbccf656	2026-11-27T18:37:23Z
 lie	4b3291d985	2026-11-27T18:37:23Z
-light-my-request	6b95e3b98b	2026-12-10T15:22:05.273Z
+light-my-request	d0fbda676f	2026-12-10T18:56:06.908Z
 lightningcss	2899375cc8	2026-11-29T01:35:38Z
 lil-http-terminator	d6dc4b8c41	2026-11-27T18:37:23Z
 lil-uuid	045f1e29ca	2026-11-27T18:37:23Z

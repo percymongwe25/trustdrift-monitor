@@ -13924,3 +13924,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T18:32:51Z,2026-12-10T18:01:29Z,31.4,@privy-io/react-auth,3.53.1,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-10T18:32:55Z,2026-12-10T18:17:17Z,15.6,@strapi/logger,0.0.0-experimental.f2cc986f0fc6dea478d1321bfaa3411d48802edc,OK,line,0,0,,bassel17,False,False,30.0
 2026-12-10T18:32:55Z,2026-12-10T18:16:50Z,16.1,@strapi/typescript-utils,0.0.0-experimental.f2cc986f0fc6dea478d1321bfaa3411d48802edc,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-10T19:02:39Z,2026-12-10T18:55:56Z,6.7,light-my-request,7.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T19:02:39Z,2026-12-10T18:56:06Z,6.5,light-my-request,6.8.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T19:02:40Z,2026-12-10T17:58:21Z,64.3,@privy-io/expo,0.81.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T19:02:42Z,2026-12-10T18:24:35Z,38.1,api,8.1.0,OK,overall,0,0,,jonursenbach,False,False,30.0
+2026-12-10T19:02:50Z,2026-12-10T18:03:00Z,59.8,@clerk/react-router,3.7.20-canary.v20261210175845,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T19:02:50Z,2026-12-10T18:30:26Z,32.4,@clerk/react-router,3.7.20-canary.v20261210182602,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T19:02:50Z,2026-12-10T18:47:55Z,14.9,@clerk/react-router,3.7.20-canary.v20261210184324,OK,line,0,0,,GitHub Actions,True,True,30.0
