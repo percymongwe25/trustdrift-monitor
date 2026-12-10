@@ -14090,3 +14090,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T21:03:01Z,2026-12-10T20:11:37Z,51.4,@wordpress/e2e-test-utils-playwright,1.51.1,OK,line,0,0,,gutenbergplugin,False,False,26.4
 2026-12-10T21:03:02Z,2026-12-10T20:31:08Z,31.9,@payloadcms/plugin-search,3.96.0,OK,line,0,0,,GitHub Actions,True,True,26.4
 2026-12-10T21:03:02Z,2026-12-10T20:32:34Z,30.5,@vercel/cli-exec,2.0.0-snapshot-33b32811ec8c,OK,overall,0,0,,GitHub Actions,True,False,26.4
+2026-12-10T21:33:00Z,2026-12-10T21:26:34Z,6.4,webpack-dev-middleware,8.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T21:33:01Z,2026-12-10T20:44:49Z,48.2,viem,0.0.0-374ed5fbd1ef9411b663eb24386f7312773d4296,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T21:33:01Z,2026-12-10T21:20:22Z,12.6,viem,0.0.0-pr-5808-5c7d951,OK,line,0,0,,GitHub Actions,True,True,30.0
