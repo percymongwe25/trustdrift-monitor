@@ -13764,3 +13764,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T16:02:45Z,2026-12-10T15:46:28Z,16.3,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210154305-ef43125d0e8714f6858f8e6038e9e3ecd4320f55,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T16:02:45Z,2026-12-10T15:55:22Z,7.4,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210155220-50a9f0ead9ef253a7314d35b53873802ade6da1f,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T16:02:46Z,2026-12-10T15:58:09Z,4.6,@prisma/orm-family-sql,8.0.1-dev.61,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:32:43Z,2026-12-10T16:17:38Z,15.1,got,16.3.1,OK,line,0,0,,sindresorhus,False,False,30.0
+2026-12-10T16:32:48Z,2026-12-10T15:30:45Z,62.0,@cornerstonejs/dicom-image-loader,5.29.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:32:49Z,2026-12-10T15:56:43Z,36.1,prettier-plugin-ember-template-tag,2.1.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:32:50Z,2026-12-10T15:42:38Z,50.2,@progress/kendo-angular-intl,27.0.1-develop.6,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T16:32:53Z,2026-12-10T15:32:08Z,60.7,@progress/kendo-angular-common,27.0.1-develop.6,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T16:32:54Z,2026-12-10T15:29:43Z,63.2,@progress/kendo-angular-buttons,27.0.1-develop.6,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T16:32:56Z,2026-12-10T15:28:36Z,64.3,@progress/kendo-angular-l10n,27.0.1-develop.6,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T16:32:57Z,2026-12-10T15:28:23Z,64.6,@progress/kendo-angular-popup,27.0.1-develop.6,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T16:32:57Z,2026-12-10T15:36:55Z,56.0,@materializeinc/sql-pretty,26.55.0-dev.0.25913,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T16:32:57Z,2026-12-10T15:46:31Z,46.4,@materializeinc/sql-pretty,26.55.0-dev.0.25914,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T16:32:57Z,2026-12-10T15:49:17Z,43.7,@materializeinc/sql-pretty,26.55.0-dev.0.25916,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T16:32:57Z,2026-12-10T15:50:55Z,42.0,@materializeinc/sql-pretty,26.55.0-dev.0.25915,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T16:32:59Z,2026-12-10T15:31:00Z,62.0,@progress/kendo-angular-grid,27.0.1-develop.6,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T16:33:01Z,2026-12-10T15:29:26Z,63.6,@progress/kendo-angular-dialog,27.0.1-develop.6,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T16:33:02Z,2026-12-10T15:29:06Z,63.9,@progress/kendo-angular-icons,27.0.1-develop.6,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T16:33:03Z,2026-12-10T16:21:20Z,11.7,react-reconciler,0.34.0-canary-b5cdbc46-20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:33:03Z,2026-12-10T16:24:34Z,8.5,react-reconciler,0.0.0-experimental-b5cdbc46-20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:33:04Z,2026-12-10T15:27:03Z,66.0,@cloudflare/workers-types,5.20261209.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:33:04Z,2026-12-10T15:37:46Z,55.3,vue-router,5.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:33:06Z,2026-12-10T16:22:00Z,11.1,react-test-renderer,19.3.0-canary-b5cdbc46-20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:33:06Z,2026-12-10T16:24:39Z,8.5,react-test-renderer,0.0.0-experimental-b5cdbc46-20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
