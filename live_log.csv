@@ -13694,3 +13694,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T14:03:07Z,2026-12-10T13:25:13Z,37.9,@cloudflare/vite-plugin,2.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T14:03:08Z,2026-12-10T13:26:34Z,36.6,rolldown-plugin-dts,0.31.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T14:03:09Z,2026-12-10T13:53:44Z,9.4,@clerk/react,6.21.0-canary.v20261210134807,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:32:39Z,2026-12-10T14:19:41Z,13.0,storybook,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:32:44Z,2026-12-10T14:14:45Z,18.0,@storybook/react,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:32:49Z,2026-12-10T14:11:26Z,21.4,@storybook/builder-vite,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:32:53Z,2026-12-10T14:11:48Z,21.1,@storybook/react-vite,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:32:54Z,2026-12-10T14:11:22Z,21.5,@storybook/vue3,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:32:55Z,2026-12-10T14:14:01Z,18.9,@analogjs/vite-plugin-angular,3.1.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:32:55Z,2026-12-10T14:24:20Z,8.6,@analogjs/vite-plugin-angular,3.1.1-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:32:56Z,2026-12-10T14:10:25Z,22.5,@storybook/angular,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:32:59Z,2026-12-10T14:13:53Z,19.1,@analogjs/vitest-angular,3.1.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:32:59Z,2026-12-10T14:24:09Z,8.8,@analogjs/vitest-angular,3.1.1-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
