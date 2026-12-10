@@ -13462,3 +13462,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T07:02:43Z,2026-12-10T06:44:26Z,18.3,@supabase/cli-linux-x64,4.0.0-next.110,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T07:02:43Z,2026-12-10T06:41:46Z,20.9,@supabase/cli-linux-x64-musl,3.6.0-beta.40,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T07:02:43Z,2026-12-10T06:44:24Z,18.3,@supabase/cli-linux-x64-musl,4.0.0-next.110,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:32:38Z,2026-12-10T04:40:18Z,172.3,devtools-protocol,0.0.1768055,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:32:38Z,2026-12-10T05:37:49Z,114.8,@atlaskit/feature-gate-js-client,8.1.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T07:32:38Z,2026-12-10T07:08:06Z,24.5,hyperframes,0.10.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:32:39Z,2026-12-10T06:02:41Z,90.0,properties-file,5.0.8,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-10T07:32:39Z,2026-12-10T06:25:12Z,67.5,@shopify/cli,0.0.0-nightly-20261210061444,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:32:50Z,2026-12-10T07:20:10Z,12.7,@iconify/json,2.2.568,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-10T07:32:50Z,2026-12-10T06:47:33Z,45.3,@astryxdesign/cli,0.7.23-canary.g086e6fc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:32:51Z,2026-12-10T07:28:28Z,4.4,@payloadcms/plugin-seo,4.0.0-canary.20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:32:51Z,2026-12-10T07:05:44Z,27.1,@iconify-json/tabler,1.2.50,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-10T07:32:52Z,2026-12-10T06:38:13Z,54.6,@oh-my-pi/pi-coding-agent,19.4.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:32:55Z,2026-12-10T07:25:19Z,7.6,@payloadcms/plugin-redirects,4.0.0-canary.20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:32:55Z,2026-12-10T07:25:24Z,7.5,@payloadcms/plugin-search,4.0.0-canary.20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
