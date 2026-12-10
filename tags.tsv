@@ -126,7 +126,7 @@
 @angular/compiler	8df41a3b88	2026-12-02T16:07:15Z
 @angular/compiler-cli	8df41a3b88	2026-12-02T16:07:23Z
 @angular/core	8df41a3b88	2026-12-02T16:08:29Z
-@angular/elements	5e0aa6e4f0	2026-12-02T16:07:30Z
+@angular/elements	245d85a7be	2026-12-09T23:48:27.628Z
 @angular/fire	bd3cb2a095	2026-12-08T15:30:14.550Z
 @angular/forms	8df41a3b88	2026-12-02T16:10:06Z
 @angular/google-maps	a214828bc2	2026-12-02T09:58:18Z
@@ -138,10 +138,10 @@
 @angular/material-moment-adapter	a214828bc2	2026-12-02T10:00:41Z
 @angular/platform-browser	8df41a3b88	2026-12-02T16:07:48Z
 @angular/platform-browser-dynamic	8df41a3b88	2026-12-02T16:09:24Z
-@angular/platform-server	8df41a3b88	2026-12-02T16:09:29Z
+@angular/platform-server	346c61f378	2026-12-09T23:49:16.050Z
 @angular/pwa	af06be837c	2026-12-09T20:37:17.044Z
 @angular/router	94dc6091b9	2026-12-02T16:09:02Z
-@angular/service-worker	c0ec1965b3	2026-12-02T16:11:38Z
+@angular/service-worker	f0f27a2643	2026-12-09T23:49:04.271Z
 @angular/ssr	a9da0ecd2c	2026-12-09T20:33:49.014Z
 @angular/upgrade	440d8dfccc	2026-11-27T05:00:24Z
 @angular/youtube-player	4930c911d3	2026-11-27T05:00:24Z
@@ -809,7 +809,7 @@
 @deepseek-ai/libreoffice-kit	ac617cb6c6	2026-12-01T08:33:15Z
 @definitelytyped/typescript-versions	849e4d1b40	2026-11-27T05:00:24Z
 @depay/web3-mock-evm	9a0062167a	2026-11-27T05:00:24Z
-@depot/cli	1d350f9c00	2026-12-09T19:35:31.494Z
+@depot/cli	73165cba4f	2026-12-09T23:49:06.241Z
 @derekstride/tree-sitter-sql	0ea0821aac	2026-11-27T05:00:24Z
 @descope/escape-markdown	1ed38b6308	2026-12-07T14:30:41Z
 @devcontainers/cli	47f4902fc9	2026-12-04T14:49:38Z
@@ -1365,7 +1365,7 @@
 @mastra/client-js	48a02a826b	2026-12-09T21:39:42.996Z
 @mastra/libsql	302d3aa6e0	2026-12-09T21:39:26.859Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	1cad9f4aad	2026-12-09T21:40:07.945Z
+@mastra/pg	cc9c594d54	2026-12-09T23:03:03.922Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -1548,7 +1548,7 @@
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	82526d9142	2026-12-08T23:47:57.328Z
-@next/env	82526d9142	2026-12-08T23:48:34.424Z
+@next/env	7326239ef4	2026-12-09T23:44:19.961Z
 @next/eslint-plugin-next	82526d9142	2026-12-08T23:47:31.071Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
@@ -3274,7 +3274,7 @@ apollo3-cache-persist	fe458c28da	2026-11-27T08:52:51Z
 app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
-appium-remote-debugger	e437cb2a07	2026-12-09T21:14:43.232Z
+appium-remote-debugger	61e0985bcd	2026-12-09T22:04:18.210Z
 appium-uiautomator2-server	f88039a43f	2026-12-09T13:08:10.486Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	82526d9142	2026-12-08T23:48:40.671Z
+eslint-config-next	7326239ef4	2026-12-09T23:44:55.368Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -4257,7 +4257,7 @@ executable	37749f3688	2026-11-29T01:35:38Z
 exif-js	484ac81531	2026-11-29T01:35:38Z
 exif-reader	5a169d1af2	2026-11-29T01:35:38Z
 expand-template	5a169d1af2	2026-11-29T01:35:38Z
-expo-app-metrics	50a2e4991d	2026-12-08T23:53:47.294Z
+expo-app-metrics	b00ca42dd9	2026-12-09T22:15:47.588Z
 expo-build-disk-cache	a0606cdb43	2026-12-07T19:10:41Z
 expo-build-properties	7987ffbb0b	2026-12-09T22:22:05.369Z
 expo-color-space-plugin	32e66ce198	2026-11-27T18:37:23Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	a9c77beed2	2026-11-27T18:37:23Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	a7dd7ef35c	2026-12-09T21:46:26.451Z
+mastra	b79857a00d	2026-12-09T23:07:50.758Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -5894,7 +5894,7 @@ react-native-crypto	5ad5df61e6	2026-11-28T01:43:37Z
 react-native-css	216957e84e	2026-12-09T09:08:41.360Z
 react-native-css-interop	51636524d5	2026-11-28T01:43:37Z
 react-native-drawer-layout	f035db5447	2026-12-06T15:01:49Z
-react-native-enriched-markdown	9a66f4a05b	2026-12-08T23:40:42.721Z
+react-native-enriched-markdown	9b7219e1fb	2026-12-09T23:39:42.901Z
 react-native-fast-image	e5af0649c9	2026-11-28T01:43:37Z
 react-native-file-logger	d580e0fd77	2026-11-28T01:43:37Z
 react-native-file-viewer	5bb453f600	2026-11-28T01:43:37Z
