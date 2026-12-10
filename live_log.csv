@@ -13899,3 +13899,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T17:53:51Z,2026-12-10T17:44:52Z,9.0,@clerk/react-router,2.4.22,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T17:53:51Z,2026-12-10T17:45:47Z,8.1,@clerk/react-router,3.7.20-canary.v20261210174042,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T17:53:51Z,2026-12-10T17:46:30Z,7.3,@clerk/react-router,3.7.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:40Z,2026-12-10T18:18:07Z,14.5,@anthropic-ai/sdk,1.20.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:41Z,2026-12-10T18:04:25Z,28.3,turbo,2.11.15-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:42Z,2026-12-10T18:04:15Z,28.5,@turbo/linux-64,2.11.15-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:42Z,2026-12-10T18:17:30Z,15.2,@materializeinc/sql-pretty,26.55.0-dev.0.25921,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T18:32:42Z,2026-12-10T18:17:53Z,14.8,@materializeinc/sql-pretty,26.55.0-dev.0.25922,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T18:32:43Z,2026-12-10T18:02:58Z,29.8,viem,0.0.0-9533714f9517be9d7360aa9a16ab5e96cda50c5b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:43Z,2026-12-10T18:13:36Z,19.1,viem,2.58.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:43Z,2026-12-10T18:14:02Z,18.7,viem,0.0.0-pr-5733-b510810,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:45Z,2026-12-10T18:13:55Z,18.8,@apollo/client,4.3.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:46Z,2026-12-10T18:04:25Z,28.4,@turbo/linux-arm64,2.11.15-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:47Z,2026-12-10T18:02:55Z,29.9,@clerk/react,6.21.1-canary.v20261210175845,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:47Z,2026-12-10T18:30:55Z,1.9,@clerk/react,6.21.1-canary.v20261210182602,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:48Z,2026-12-10T18:03:40Z,29.1,eslint-plugin-turbo,2.11.15-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:48Z,2026-12-10T18:18:05Z,14.7,@hugeicons/react,1.1.11,OK,line,0,0,,hugeicons,False,False,30.0
+2026-12-10T18:32:48Z,2026-12-10T18:03:00Z,29.8,@turbo/darwin-arm64,2.11.15-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:48Z,2026-12-10T18:27:52Z,4.9,hyperframes,0.10.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:49Z,2026-12-10T18:05:54Z,26.9,turbo-ignore,2.11.15-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:49Z,2026-12-10T18:04:14Z,28.6,eslint-config-turbo,2.11.15-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:49Z,2026-12-10T18:03:29Z,29.3,@turbo/windows-64,2.11.15-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:50Z,2026-12-10T18:02:51Z,30.0,@turbo/darwin-64,2.11.15-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:50Z,2026-12-10T17:58:47Z,34.0,@privy-io/js-sdk-core,0.82.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T18:32:51Z,2026-12-10T18:03:39Z,29.2,@turbo/windows-arm64,2.11.15-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T18:32:51Z,2026-12-10T18:01:29Z,31.4,@privy-io/react-auth,3.53.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T18:32:55Z,2026-12-10T18:17:17Z,15.6,@strapi/logger,0.0.0-experimental.f2cc986f0fc6dea478d1321bfaa3411d48802edc,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-10T18:32:55Z,2026-12-10T18:16:50Z,16.1,@strapi/typescript-utils,0.0.0-experimental.f2cc986f0fc6dea478d1321bfaa3411d48802edc,OK,line,0,0,,bassel17,False,False,30.0

@@ -155,7 +155,7 @@
 @ant-design/react-slick	0ff4cd303a	2026-11-27T05:00:24Z
 @ant-design/x-markdown	ed2aca857c	2026-11-27T05:00:24Z
 @antfu/eslint-config	10ec22d2f7	2026-11-27T05:00:24Z
-@anthropic-ai/sdk	65a7af2123	2026-12-09T18:57:25.503Z
+@anthropic-ai/sdk	5ff7a49bd1	2026-12-10T18:18:07.822Z
 @antora/expand-path-helper	ada7a57f4e	2026-11-27T05:00:24Z
 @antv/color-util	836a706cf4	2026-11-29T01:35:38Z
 @antv/dom-util	ed4de2be20	2026-11-27T05:00:24Z
@@ -177,7 +177,7 @@
 @apimatic/proxy	82a107aca2	2026-11-27T05:00:24Z
 @apm-js-collab/code-transformer	6eb4b00c64	2026-11-27T05:00:24Z
 @apollo/cache-control-types	f24908651f	2026-11-27T05:00:24Z
-@apollo/client	f7e2ffaa0b	2026-12-08T00:00:35Z
+@apollo/client	b2dba5a036	2026-12-10T18:13:55.047Z
 @apollo/client-integration-nextjs	6a0a90c51d	2026-11-27T05:00:24Z
 @apollo/client-react-streaming	e3e6e7d156	2026-11-27T05:00:24Z
 @apollo/protobufjs	a32b878191	2026-11-27T05:00:24Z
@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	ea17f4df95	2026-12-10T17:46:29.788Z
+@clerk/react	2b1197355a	2026-12-10T18:30:55.246Z
 @clerk/react-router	c089f5c7b5	2026-12-10T17:46:30.991Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1146,7 +1146,7 @@
 @html-validate/stylish	8795968f77	2026-11-27T05:00:24Z
 @hubspot/api-client	41a4a529c7	2026-11-27T05:00:24Z
 @hubspot/mcp-server	c2f7a112b8	2026-11-27T05:00:24Z
-@hugeicons/react	f2f5cfc642	2026-11-27T05:00:24Z
+@hugeicons/react	16bb5dd2c6	2026-12-10T18:18:05.401Z
 @hughescr/stryker-bun-runner	9298a3fac3	2026-12-01T18:18:40Z
 @humanwhocodes/momoa	37f9716d98	2026-11-27T05:00:24Z
 @humanwhocodes/retry	7a24385a7a	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	a61f73acdc	2026-12-10T17:09:19.204Z
+@materializeinc/sql-pretty	2027afbd49	2026-12-10T18:17:53.926Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1797,8 +1797,8 @@
 @prismicio/client	c8106be34e	2026-12-10T17:24:51.501Z
 @privy-io/api-types	bcb99574a2	2026-12-04T19:52:16Z
 @privy-io/expo	3968d897d5	2026-12-08T18:45:01.219Z
-@privy-io/js-sdk-core	cba9514cac	2026-12-08T18:45:28.752Z
-@privy-io/react-auth	99ca055e6e	2026-12-08T18:48:39.988Z
+@privy-io/js-sdk-core	34a249544d	2026-12-10T17:58:47.768Z
+@privy-io/react-auth	c961c25332	2026-12-10T18:01:29.917Z
 @probot/octokit-plugin-config	90147a7ff5	2026-11-27T08:52:51Z
 @progress/kendo-angular-buttons	a073e4c8b2	2026-12-10T16:49:57.048Z
 @progress/kendo-angular-common	a98411651b	2026-12-10T16:52:54.430Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	6a822034cb	2026-12-10T14:14:09.785Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	6197f11a0d	2026-12-10T14:11:22.869Z
-@strapi/logger	a536ac8f36	2026-12-10T17:30:07.567Z
-@strapi/typescript-utils	a536ac8f36	2026-12-10T17:31:09.995Z
+@strapi/logger	178034aae3	2026-12-10T18:17:17.906Z
+@strapi/typescript-utils	178034aae3	2026-12-10T18:16:50.264Z
 @streamdown/math	f24908651f	2026-12-09T10:17:08.730Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
@@ -2596,12 +2596,12 @@
 @tsparticles/plugin-rgb-color	af9fbb7139	2026-11-29T01:35:38Z
 @tsparticles/shape-image	2d6b40b5d9	2026-11-27T08:52:51Z
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
-@turbo/darwin-64	427838abc9	2026-12-06T08:14:42Z
-@turbo/darwin-arm64	427838abc9	2026-12-06T08:14:18Z
-@turbo/linux-64	427838abc9	2026-12-06T08:14:57Z
-@turbo/linux-arm64	427838abc9	2026-12-06T08:14:36Z
-@turbo/windows-64	427838abc9	2026-12-06T08:14:43Z
-@turbo/windows-arm64	427838abc9	2026-12-06T08:15:23Z
+@turbo/darwin-64	0baad6698c	2026-12-10T18:02:51.585Z
+@turbo/darwin-arm64	0baad6698c	2026-12-10T18:03:00.555Z
+@turbo/linux-64	0baad6698c	2026-12-10T18:04:15.553Z
+@turbo/linux-arm64	0baad6698c	2026-12-10T18:04:25.155Z
+@turbo/windows-64	0baad6698c	2026-12-10T18:03:29.892Z
+@turbo/windows-arm64	0baad6698c	2026-12-10T18:03:39.714Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
 @turnkey/api-key-stamper	bce9265b4b	2026-12-04T21:11:09Z
 @turnkey/http	1478b84b1d	2026-12-04T21:09:16Z
@@ -4091,7 +4091,7 @@ eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
 eslint-config-standard	ed8744433b	2026-11-27T18:37:23Z
 eslint-config-standard-jsx	2fac17364a	2026-11-27T18:37:23Z
-eslint-config-turbo	f105a57f33	2026-12-06T08:14:30Z
+eslint-config-turbo	5dd44ced05	2026-12-10T18:04:14.497Z
 eslint-config-universe	fb253037da	2026-12-09T22:11:37.221Z
 eslint-config-xo	9d856d435e	2026-11-29T01:35:38Z
 eslint-config-xo-react	410c6d5e26	2026-11-27T18:37:23Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	f105a57f33	2026-12-06T08:14:45Z
+eslint-plugin-turbo	5dd44ced05	2026-12-10T18:03:40.199Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	d4f16ff3b0	2026-11-29T01:35:38Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	758935dabb	2026-12-09T11:14:13.537Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	447e09bb4a	2026-12-10T16:47:04.761Z
+hyperframes	b06a03351c	2026-12-10T18:27:52.348Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	f889017750	2026-12-04T12:51:49Z
@@ -6671,10 +6671,10 @@ ttest	1e2a2dc6ff	2026-11-28T01:43:37Z
 ttl	551f503d8e	2026-11-28T01:43:37Z
 tunnel	84ecd06228	2026-11-28T01:43:37Z
 tunnel-agent	cca4616641	2026-11-28T01:43:37Z
-turbo	85a149e244	2026-12-06T08:17:32Z
+turbo	5e7ceefed0	2026-12-10T18:04:25.625Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
-turbo-ignore	f105a57f33	2026-12-06T08:14:31Z
+turbo-ignore	5dd44ced05	2026-12-10T18:05:54.790Z
 turbo-linux-64	365fe55447	2026-11-28T01:43:37Z
 turbo-linux-arm64	365fe55447	2026-11-29T01:35:38Z
 turbo-windows-64	365fe55447	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	952efd9ef6	2026-12-10T07:42:50.154Z
+viem	0dc64829a3	2026-12-10T18:14:02.723Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
