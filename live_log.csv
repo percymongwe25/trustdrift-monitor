@@ -14115,3 +14115,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T22:03:20Z,2026-12-10T21:23:53Z,39.4,mcp-proxy,6.11.6,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T22:03:21Z,2026-12-10T21:44:33Z,18.8,@angular/ssr,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
 2026-12-10T22:03:21Z,2026-12-10T20:49:03Z,74.3,@analogjs/vitest-angular,3.1.1-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:41Z,2026-12-10T22:15:15Z,17.4,@react-email/render,2.3.2,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-10T22:32:42Z,2026-12-10T22:11:07Z,21.6,@netlify/local-functions-proxy-linux-x64,1.1.2,OK,line,3,1,publisher_new;maint_added,GitHub Actions,True,False,30.0
+2026-12-10T22:32:43Z,2026-12-10T21:49:18Z,43.4,@medusajs/cache-redis,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:43Z,2026-12-10T21:49:42Z,43.0,@medusajs/event-bus-redis,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:44Z,2026-12-10T21:49:38Z,43.1,@medusajs/cache-inmemory,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:44Z,2026-12-10T21:49:21Z,43.4,@medusajs/event-bus-local,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:45Z,2026-12-10T21:50:52Z,41.9,@medusajs/file-s3,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:45Z,2026-12-10T21:49:16Z,43.5,@medusajs/api-key,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:46Z,2026-12-10T21:49:18Z,43.5,@medusajs/auth,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:47Z,2026-12-10T21:49:40Z,43.1,@medusajs/workflow-engine-redis,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:47Z,2026-12-10T21:49:32Z,43.3,@medusajs/locking-redis,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:48Z,2026-12-10T21:49:29Z,43.3,@medusajs/file-local,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:48Z,2026-12-10T21:50:11Z,42.6,@medusajs/file,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:49Z,2026-12-10T21:49:51Z,43.0,@medusajs/caching-redis,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:49Z,2026-12-10T21:30:38Z,62.2,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210212655-30a779c636081198dd4e9bbec7d36171269dea6d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:50Z,2026-12-10T22:12:15Z,20.6,@ionic/angular,9.1.1-dev.11796940346.17684799,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:52Z,2026-12-10T22:25:38Z,7.2,yeoman-test,11.8.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:53Z,2026-12-10T21:49:35Z,43.3,@medusajs/test-utils,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:53Z,2026-12-10T22:11:09Z,21.7,@libp2p/crypto,5.2.1-10bcfec23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:32:55Z,2026-12-10T21:23:07Z,69.8,@callstack/repack-dev-server,5.5.1-canary-20261210211747,OK,line,0,0,,GitHub Actions,True,True,30.0
