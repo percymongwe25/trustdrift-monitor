@@ -13704,3 +13704,41 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T14:32:56Z,2026-12-10T14:10:25Z,22.5,@storybook/angular,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T14:32:59Z,2026-12-10T14:13:53Z,19.1,@analogjs/vitest-angular,3.1.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T14:32:59Z,2026-12-10T14:24:09Z,8.8,@analogjs/vitest-angular,3.1.1-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:03Z,2026-12-10T14:31:50Z,21.2,@vitest/pretty-format,5.2.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:11Z,2026-12-10T14:40:36Z,12.6,@sentry/server-utils,11.26.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-10T14:53:12Z,2026-12-10T14:40:37Z,12.6,@astryxdesign/cli,0.7.23-canary.gaab2230,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:15Z,2026-12-10T14:30:49Z,22.4,@databases/sql,4.0.0-canary-27,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:15Z,2026-12-10T14:42:32Z,10.7,@payloadcms/plugin-seo,4.0.0-internal.46f854d,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-10T14:53:16Z,2026-12-10T14:35:38Z,17.6,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210143134-97136b53b7d0e3c3bb324e1d95d1e08815ea5959,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:16Z,2026-12-10T14:50:38Z,2.6,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210144654-9431144ec63961240507d3040c44d3b9c5a4240c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:18Z,2026-12-10T14:13:09Z,40.2,nitro-nightly,3.0.1-20261210-140847-b4568e9d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:28Z,2026-12-10T14:14:09Z,39.3,@storybook/tanstack-react,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:29Z,2026-12-10T14:10:52Z,42.6,@storybook/angular-vite,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:29Z,2026-12-10T14:21:09Z,32.3,@progress/kendo-theme-default,14.11.2-dev.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:31Z,2026-12-10T14:41:48Z,11.7,@payloadcms/plugin-redirects,4.0.0-internal.46f854d,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-10T14:53:31Z,2026-12-10T14:22:00Z,31.5,@kubb/plugin-faker,5.7.0-canary.20261210T141420,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:33Z,2026-12-10T14:16:56Z,36.6,@kubb/plugin-client,6.8.0-canary.20261210T141420,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:34Z,2026-12-10T14:27:18Z,26.3,@callstack/reassure-logger,1.7.0-rc.0,OK,line,0,1,maint_added,mdjastrzebski,False,False,30.0
+2026-12-10T14:53:34Z,2026-12-10T14:13:08Z,40.4,@clerk/react-router,3.7.19-canary.v20261210140736,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:35Z,2026-12-10T14:43:53Z,9.7,@payloadcms/plugin-search,4.0.0-internal.46f854d,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-10T14:53:36Z,2026-12-10T14:27:04Z,26.5,@xyflow/react,13.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:37Z,2026-12-10T14:10:38Z,43.0,@storybook/addon-a11y,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:45Z,2026-12-10T14:38:43Z,15.0,@sentry/webpack-plugin,11.26.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-10T14:53:46Z,2026-12-10T14:36:34Z,17.2,@sentry/server-runtime-injection,11.26.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-10T14:53:47Z,2026-12-10T14:11:40Z,42.1,eslint-plugin-storybook,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:48Z,2026-12-10T14:37:39Z,16.2,@sentry/vite-plugin,11.26.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-10T14:53:49Z,2026-12-10T14:14:34Z,39.3,@module-federation/webpack-bundler-runtime,0.0.0-feat-enhanced-runtime-unification-20261210140821,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:50Z,2026-12-10T14:10:08Z,43.7,@storybook/builder-webpack5,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:56Z,2026-12-10T14:14:43Z,39.2,vite-plugin-storybook-nextjs,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:57Z,2026-12-10T14:12:36Z,41.3,@clerk/react,6.21.0-canary.v20261210140736,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:53:58Z,2026-12-10T14:12:37Z,41.3,@storybook/preset-react-webpack,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:54:01Z,2026-12-10T14:16:09Z,37.9,@module-federation/manifest,0.0.0-feat-enhanced-runtime-unification-20261210140821,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:54:02Z,2026-12-10T14:13:47Z,40.2,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261210140821,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:54:03Z,2026-12-10T14:08:27Z,45.6,groq,6.28.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:54:03Z,2026-12-10T14:18:19Z,35.7,groq,7.1.0-next.43,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:54:04Z,2026-12-10T14:37:07Z,16.9,@sentry/rollup-plugin,11.26.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-10T14:54:05Z,2026-12-10T14:30:20Z,23.8,@mantine/dates,9.9.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:54:06Z,2026-12-10T14:11:01Z,43.1,@storybook/cli,11.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:54:13Z,2026-12-10T14:37:03Z,17.2,@sentry/esbuild-plugin,11.26.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-10T14:54:14Z,2026-12-10T14:35:15Z,19.0,@sentry/angular,11.26.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-10T14:54:15Z,2026-12-10T14:37:55Z,16.3,@sentry/react-router,11.26.0,OK,line,0,0,,sentry-bot,False,False,30.0
