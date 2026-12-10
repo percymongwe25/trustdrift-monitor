@@ -13447,3 +13447,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T06:02:42Z,2026-12-10T04:52:55Z,69.8,@mintlify/cli,4.1.156,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-10T06:02:47Z,2026-12-10T05:49:41Z,13.1,@dynamic-labs/sdk-api-core,0.228.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
 2026-12-10T06:02:47Z,2026-12-10T04:49:03Z,73.7,mint,4.3.156,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T06:32:38Z,2026-12-10T05:37:23Z,55.2,@astryxdesign/cli,0.7.23-canary.g16dcc9f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T06:32:39Z,2026-12-10T06:22:43Z,9.9,@ionic/angular,9.1.1-nightly.20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T06:32:41Z,2026-12-10T06:17:02Z,15.7,@oh-my-pi/pi-coding-agent,19.4.11-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T06:32:45Z,2026-12-10T05:11:39Z,81.1,@aptos-labs/aptos-cli,3.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0

@@ -195,7 +195,7 @@
 @apple/app-store-server-library	2cf98bf3cc	2026-11-27T05:00:24Z
 @applitools/image	52feb3c58c	2026-12-01T11:36:02Z
 @applitools/logger	4797723dd8	2026-12-01T11:36:44Z
-@aptos-labs/aptos-cli	246b46aea8	2026-11-29T01:35:38Z
+@aptos-labs/aptos-cli	d6a3a85be4	2026-12-10T05:11:39.525Z
 @aptos-labs/aptos-client	37749f3688	2026-12-09T22:44:08.734Z
 @archildata/api-types	c1116bbbb9	2026-12-10T00:27:33.516Z
 @architect/asap	16a8296241	2026-11-27T05:00:24Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	240e6ca0d9	2026-12-10T04:41:49.725Z
+@astryxdesign/cli	ac58856110	2026-12-10T05:37:23.503Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	402c77aee8	2026-12-09T23:54:13.624Z
+@ionic/angular	e168258751	2026-12-10T06:22:43.145Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	f5ced7a1f0	2026-12-05T23:04:45Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	9fabcf3afc	2026-12-09T20:55:44.331Z
+@oh-my-pi/pi-coding-agent	a9de7d8042	2026-12-10T06:17:02.005Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
