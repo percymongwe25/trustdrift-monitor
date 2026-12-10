@@ -2633,7 +2633,7 @@
 @types/babel-types	e37b53d73f	2026-11-27T08:52:51Z
 @types/babel__code-frame	7da640cb3d	2026-11-27T08:52:51Z
 @types/babel__core	993862e640	2026-11-27T08:52:51Z
-@types/babel__generator	ce592f6ee8	2026-11-27T08:52:51Z
+@types/babel__generator	86ddd2d5ee	2026-12-10T09:38:19.166Z
 @types/babel__helper-plugin-utils	cef1b327d2	2026-11-29T01:35:38Z
 @types/babel__preset-env	11e25b9b6e	2026-11-27T08:52:51Z
 @types/babel__standalone	1ec773676b	2026-11-29T01:35:38Z
@@ -2873,7 +2873,7 @@
 @typescript/typescript-linux-ppc64	5a720c6e95	2026-12-04T18:18:33Z
 @typescript/typescript-linux-riscv64	5a720c6e95	2026-12-04T18:20:06Z
 @typescript/typescript-linux-s390x	5a720c6e95	2026-12-04T18:18:11Z
-@typescript/typescript-linux-x64	be978568d2	2026-12-09T08:10:36.146Z
+@typescript/typescript-linux-x64	2f2211b789	2026-12-10T08:25:39.314Z
 @typescript/typescript-netbsd-arm64	5a720c6e95	2026-12-04T18:18:23Z
 @typescript/typescript-netbsd-x64	5a720c6e95	2026-12-04T18:18:26Z
 @typescript/typescript-openbsd-arm64	5a720c6e95	2026-12-04T18:19:02Z
@@ -3557,7 +3557,7 @@ body-parser-xml	b0b165340c	2026-11-27T18:37:23Z
 bole	bea6dc54b9	2026-12-02T05:37:32Z
 bootstrap-daterangepicker	2cf98bf3cc	2026-11-27T18:37:23Z
 bootstrap-sass	45a15d85fb	2026-11-27T18:37:23Z
-bootstrap.native	de2e1dafa3	2026-11-29T01:35:38Z
+bootstrap.native	fd633c58c2	2026-12-10T09:41:54.585Z
 bourbon	0cbae67b6b	2026-11-27T18:37:23Z
 bower-config	3c30ec98af	2026-11-27T18:37:23Z
 bplist-parser	3e0ecdd3a7	2026-11-27T18:37:23Z
