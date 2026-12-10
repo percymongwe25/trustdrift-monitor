@@ -13474,3 +13474,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T07:32:52Z,2026-12-10T06:38:13Z,54.6,@oh-my-pi/pi-coding-agent,19.4.11,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T07:32:55Z,2026-12-10T07:25:19Z,7.6,@payloadcms/plugin-redirects,4.0.0-canary.20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T07:32:55Z,2026-12-10T07:25:24Z,7.5,@payloadcms/plugin-search,4.0.0-canary.20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T08:32:39Z,2026-12-10T07:42:50Z,49.8,viem,0.0.0-pr-5733-57b7b56,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T08:32:41Z,2026-12-10T08:24:04Z,8.6,@typescript/typescript-linux-arm64,7.2.0-dev.20261210.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-10T08:32:41Z,2026-12-10T08:23:20Z,9.4,@typescript/typescript-darwin-arm64,7.2.0-dev.20261210.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-10T08:32:42Z,2026-12-10T07:14:06Z,78.6,groq,7.1.0-next.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T08:32:42Z,2026-12-10T08:25:55Z,6.8,@typescript/typescript-win32-x64,7.2.0-dev.20261210.1,OK,line,0,0,,microsoft1es,False,False,30.0
