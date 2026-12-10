@@ -13842,3 +13842,60 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T17:32:53Z,2026-12-10T17:28:57Z,3.9,@archildata/api-types,0.0.121,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-10T17:32:53Z,2026-12-10T16:37:17Z,55.6,@clerk/react-router,3.7.19-canary.v20261210163116,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T17:32:53Z,2026-12-10T17:05:46Z,27.1,@clerk/react-router,3.7.19-canary.v20261210170123,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:01Z,2026-12-10T17:31:11Z,21.8,@firebase/util,1.15.4-eap-sql.75952e77f,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T17:53:02Z,2026-12-10T17:31:07Z,21.9,@firebase/logger,0.5.2-eap-sql.75952e77f,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T17:53:02Z,2026-12-10T17:31:54Z,21.1,@firebase/auth-interop-types,0.2.6-eap-sql.75952e77f,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T17:53:03Z,2026-12-10T17:46:57Z,6.1,@prisma/client,7.11.0-dev.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:05Z,2026-12-10T17:07:23Z,45.7,@progress/kendo-angular-intl,27.0.1-develop.7,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:08Z,2026-12-10T16:52:54Z,60.2,@progress/kendo-angular-common,27.0.1-develop.7,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:09Z,2026-12-10T16:49:57Z,63.2,@progress/kendo-angular-buttons,27.0.1-develop.7,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:11Z,2026-12-10T16:54:55Z,58.3,@progress/kendo-angular-l10n,27.0.1-develop.7,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:12Z,2026-12-10T16:50:27Z,62.7,@progress/kendo-angular-popup,27.0.1-develop.7,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:12Z,2026-12-10T16:38:15Z,74.9,@materializeinc/sql-pretty,26.55.0-dev.0.25918,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T17:53:12Z,2026-12-10T16:39:02Z,74.2,@materializeinc/sql-pretty,26.55.0-dev.0.25917,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T17:53:12Z,2026-12-10T16:43:40Z,69.5,@materializeinc/sql-pretty,26.55.0-dev.0.25919,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T17:53:12Z,2026-12-10T17:09:19Z,43.9,@materializeinc/sql-pretty,26.55.0-dev.0.25920,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T17:53:13Z,2026-12-10T16:32:00Z,81.2,@redocly/mock-server,0.15.0-next.16,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:15Z,2026-12-10T16:50:36Z,62.6,@progress/kendo-angular-grid,27.0.1-develop.7,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:17Z,2026-12-10T16:53:08Z,60.1,@progress/kendo-angular-dialog,27.0.1-develop.7,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:18Z,2026-12-10T16:49:52Z,63.4,@progress/kendo-angular-icons,27.0.1-develop.7,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:18Z,2026-12-10T17:16:44Z,36.6,@redocly/openapi-core,0.0.0-snapshot.1796922868,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:19Z,2026-12-10T17:35:27Z,17.9,@firebase/remote-config-compat,0.2.32-eap-sql.75952e77f,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T17:53:20Z,2026-12-10T17:34:53Z,18.5,@firebase/remote-config,0.10.1-eap-sql.75952e77f,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T17:53:20Z,2026-12-10T17:35:02Z,18.3,@firebase/remote-config-types,0.5.2-eap-sql.75952e77f,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T17:53:21Z,2026-12-10T17:33:58Z,19.4,@firebase/auth-types,0.13.2-eap-sql.75952e77f,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T17:53:22Z,2026-12-10T17:33:31Z,19.8,@firebase/data-connect,0.7.5-eap-sql.75952e77f,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T17:53:22Z,2026-12-10T17:29:04Z,24.3,@prisma/client-runtime-utils,7.11.0-dev.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:23Z,2026-12-10T17:01:20Z,52.0,@algolia/client-personalization,5.66.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:24Z,2026-12-10T17:02:12Z,51.2,@algolia/requester-fetch,5.66.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:24Z,2026-12-10T17:05:28Z,47.9,@algolia/monitoring,1.66.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:24Z,2026-12-10T17:02:16Z,51.1,@algolia/abtesting,1.32.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:24Z,2026-12-10T17:21:35Z,31.8,@redocly/cli,0.0.0-snapshot.1796922868,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:28Z,2026-12-10T17:05:17Z,48.2,@clerk/react,6.21.0-canary.v20261210170123,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:28Z,2026-12-10T17:36:33Z,16.9,@clerk/react,6.21.0-canary.v20261210173208,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:28Z,2026-12-10T17:45:48Z,7.7,@clerk/react,6.21.1-canary.v20261210174042,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:28Z,2026-12-10T17:46:29Z,7.0,@clerk/react,6.21.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:30Z,2026-12-10T17:29:32Z,24.0,@zag-js/file-upload,1.49.2,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-10T17:53:31Z,2026-12-10T17:30:45Z,22.8,@zag-js/date-utils,1.49.2,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-10T17:53:31Z,2026-12-10T17:29:32Z,24.0,@zag-js/date-picker,1.49.2,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-10T17:53:33Z,2026-12-10T17:32:03Z,21.5,@zag-js/file-utils,1.49.2,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-10T17:53:34Z,2026-12-10T17:29:31Z,24.0,@zag-js/color-picker,1.49.2,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-10T17:53:35Z,2026-12-10T17:30:50Z,22.8,@zag-js/color-utils,1.49.2,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-10T17:53:36Z,2026-12-10T17:41:01Z,12.6,@sanity/runtime-cli,17.28.1-next.g677b57a,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:36Z,2026-12-10T17:47:37Z,6.0,@sanity/runtime-cli,17.28.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:36Z,2026-12-10T17:48:51Z,4.8,@sanity/runtime-cli,17.28.2-next.gc5736db,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:42Z,2026-12-10T17:30:44Z,23.0,@zag-js/json-tree-utils,1.49.2,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-10T17:53:42Z,2026-12-10T17:30:54Z,22.8,@zag-js/async-list,1.49.2,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-10T17:53:43Z,2026-12-10T17:29:06Z,24.6,@zag-js/image-cropper,1.49.2,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-10T17:53:43Z,2026-12-10T17:30:27Z,23.3,@zag-js/date-input,1.49.2,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-10T17:53:44Z,2026-12-10T17:17:29Z,36.3,@redocly/respect-core,0.0.0-snapshot.1796922868,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:45Z,2026-12-10T17:30:37Z,23.1,@depot/cli,0.0.1-cli.2.103.45,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:45Z,2026-12-10T17:43:13Z,10.5,appium-remote-debugger,19.1.44,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:47Z,2026-12-10T17:42:11Z,11.6,@openai/codex-responses-api-proxy,0.178.0-alpha.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:48Z,2026-12-10T17:49:58Z,3.8,babel-plugin-relay,0.0.0-main-f40538c8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:48Z,2026-12-10T17:50:35Z,3.2,@ionic/angular,9.0.16-dev.11796924584.15b310a6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:50Z,2026-12-10T17:39:36Z,14.2,@archildata/api-types,0.0.122,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T17:53:51Z,2026-12-10T17:37:04Z,16.8,@clerk/react-router,3.7.19-canary.v20261210173208,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:51Z,2026-12-10T17:44:52Z,9.0,@clerk/react-router,2.4.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:51Z,2026-12-10T17:45:47Z,8.1,@clerk/react-router,3.7.20-canary.v20261210174042,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T17:53:51Z,2026-12-10T17:46:30Z,7.3,@clerk/react-router,3.7.19,OK,line,0,0,,GitHub Actions,True,True,30.0
