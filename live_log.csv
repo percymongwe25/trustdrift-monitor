@@ -13603,3 +13603,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T12:32:53Z,2026-12-10T12:16:45Z,16.1,@limrun/api,0.92.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T12:32:54Z,2026-12-10T12:01:33Z,31.4,@redocly/cli-otel,0.5.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
 2026-12-10T12:32:54Z,2026-12-10T12:29:53Z,3.0,@angular/cdk-experimental,22.3.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T13:02:44Z,2026-12-10T12:20:49Z,41.9,windmill-client,1.906.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-10T13:02:44Z,2026-12-10T12:52:21Z,10.4,@kubb/plugin-faker,5.7.0-canary.20261210T124842,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-10T13:02:45Z,2026-12-10T12:50:29Z,12.3,@kubb/plugin-client,6.8.0-canary.20261210T124843,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-10T13:02:46Z,2026-12-10T12:30:43Z,32.0,@angular/material-luxon-adapter,22.3.3,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-10T13:02:46Z,2026-12-10T12:34:05Z,28.7,@angular/material-luxon-adapter,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-10T13:02:46Z,2026-12-10T12:33:39Z,29.1,@angular/material-date-fns-adapter,22.3.3,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-10T13:02:46Z,2026-12-10T12:36:48Z,26.0,@angular/material-date-fns-adapter,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-10T13:02:46Z,2026-12-10T12:37:38Z,25.1,@redocly/openapi-core,2.90.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-10T13:02:47Z,2026-12-10T12:28:09Z,34.6,@rollup/plugin-babel,7.2.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-10T13:02:47Z,2026-12-10T12:39:11Z,23.6,@module-federation/webpack-bundler-runtime,0.0.0-feat-enhanced-runtime-unification-20261210123114,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-10T13:02:48Z,2026-12-10T12:48:49Z,14.0,@scalar/json-magic,0.24.4,OK,line,0,0,,GitHub Actions,True,True,30.1

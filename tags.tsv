@@ -133,8 +133,8 @@
 @angular/language-service	918b98a242	2026-12-10T00:27:10.117Z
 @angular/localize	dcd634a23e	2026-12-10T00:28:13.584Z
 @angular/material	a214828bc2	2026-12-02T10:01:28Z
-@angular/material-date-fns-adapter	b5d8d6f0f7	2026-12-02T09:57:59Z
-@angular/material-luxon-adapter	9b9d793f0c	2026-12-02T09:59:05Z
+@angular/material-date-fns-adapter	340de91e08	2026-12-10T12:36:48.657Z
+@angular/material-luxon-adapter	043f198539	2026-12-10T12:34:05.401Z
 @angular/material-moment-adapter	6bf3fc2cad	2026-12-10T12:30:16.747Z
 @angular/platform-browser	918b98a242	2026-12-10T00:26:48.433Z
 @angular/platform-browser-dynamic	918b98a242	2026-12-10T00:28:24.327Z
@@ -1262,8 +1262,8 @@
 @koa/router	e0015c11cf	2026-11-27T05:00:24Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	181e5cac81	2026-12-09T21:56:57.772Z
-@kubb/plugin-faker	dc7b3c9bfa	2026-12-09T21:56:38.658Z
+@kubb/plugin-client	61d1ea9159	2026-12-10T12:50:29.849Z
+@kubb/plugin-faker	41eeafe801	2026-12-10T12:52:21.186Z
 @kubernetes/client-node	2c802da93a	2026-11-29T01:35:38Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1483,7 +1483,7 @@
 @modelcontextprotocol/server-sequential-thinking	5ad5df61e6	2026-12-05T09:12:03Z
 @module-federation/cli	a81fee5f63	2026-12-09T09:30:19.311Z
 @module-federation/manifest	a81fee5f63	2026-12-09T09:27:47.951Z
-@module-federation/webpack-bundler-runtime	a1548b83f0	2026-12-09T09:28:39.252Z
+@module-federation/webpack-bundler-runtime	2aa4b328bb	2026-12-10T12:39:11.675Z
 @modyfi/vite-plugin-yaml	62c215752a	2026-11-27T05:00:24Z
 @mollie/api-client	c80b675fad	2026-11-27T09:49:41Z
 @monaco-editor/react	8a95eb5b13	2026-11-29T01:35:38Z
@@ -1943,7 +1943,7 @@
 @redocly/cli	7b65f8f94f	2026-12-09T17:10:37.802Z
 @redocly/cli-otel	73e0add001	2026-12-10T12:01:33.272Z
 @redocly/mock-server	7d65c379de	2026-12-09T14:46:44.455Z
-@redocly/openapi-core	7b65f8f94f	2026-12-09T17:07:47.560Z
+@redocly/openapi-core	320219451a	2026-12-10T12:37:38.459Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
 @redocly/respect-core	7b65f8f94f	2026-12-09T17:06:33.880Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
@@ -2001,7 +2001,7 @@
 @rnx-kit/types-plugin-typescript	b642f7bd9c	2026-11-27T08:52:51Z
 @rolldown/plugin-babel	35a3e69dd0	2026-11-27T12:03:50Z
 @rolldown/pluginutils	5c50d66d90	2026-12-09T05:04:10.703Z
-@rollup/plugin-babel	36f6a2730b	2026-11-28T05:56:17Z
+@rollup/plugin-babel	b1b9f7da5d	2026-12-10T12:28:09.535Z
 @rollup/plugin-json	e86d595027	2026-12-04T12:14:54Z
 @rollup/plugin-typescript	bd1ad5a7f9	2026-12-10T12:20:53.718Z
 @rollup/plugin-yaml	3939af18b8	2026-12-04T12:38:10Z
@@ -2069,7 +2069,7 @@
 @scalar/client-side-rendering	0963c9cc99	2026-12-04T13:04:29Z
 @scalar/fastify-api-reference	e4ced0a7ea	2026-12-08T13:59:15.902Z
 @scalar/hono-api-reference	616bf6bcc8	2026-12-04T13:08:26Z
-@scalar/json-magic	8a948b28a7	2026-12-08T13:56:47.373Z
+@scalar/json-magic	fd1777ea1d	2026-12-10T12:48:49.774Z
 @scalar/json-schema-validator	29d7639c6d	2026-12-04T13:03:32Z
 @scalar/mock-server	5cd7e4983c	2026-11-27T08:52:51Z
 @scalar/nestjs-api-reference	dab14f1bdf	2026-12-04T13:04:37Z
@@ -7018,7 +7018,7 @@ which	5fe2261681	2026-11-28T01:43:37Z
 which-command	32e66ce198	2026-11-28T01:43:37Z
 which-typed-array	b51410bae2	2026-11-28T01:43:37Z
 wif	db20a940e3	2026-11-28T01:43:37Z
-windmill-client	8126d62844	2026-12-09T10:13:55.263Z
+windmill-client	b35da8c83f	2026-12-10T12:20:49.498Z
 wink-tokenizer	f862809e8c	2026-11-29T01:35:38Z
 winston	a0163a256d	2026-11-28T01:43:37Z
 winston-daily-rotate-file	ad8eb9bfa2	2026-11-28T01:43:37Z
