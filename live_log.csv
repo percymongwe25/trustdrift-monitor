@@ -14093,3 +14093,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T21:33:00Z,2026-12-10T21:26:34Z,6.4,webpack-dev-middleware,8.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T21:33:01Z,2026-12-10T20:44:49Z,48.2,viem,0.0.0-374ed5fbd1ef9411b663eb24386f7312773d4296,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T21:33:01Z,2026-12-10T21:20:22Z,12.6,viem,0.0.0-pr-5808-5c7d951,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:02:40Z,2026-12-10T21:44:04Z,18.6,@angular-devkit/core,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T22:02:41Z,2026-12-10T21:45:31Z,17.2,@angular-devkit/schematics,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T22:02:42Z,2026-12-10T21:44:49Z,17.9,@angular/cli,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T22:02:48Z,2026-12-10T21:52:16Z,10.5,@earendil-works/pi-coding-agent,1.9.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:02:50Z,2026-12-10T21:46:12Z,16.6,@angular/build,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T22:02:52Z,2026-12-10T20:29:19Z,93.6,yaml-language-server,2.1.1-47ee062.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:02:52Z,2026-12-10T20:57:29Z,65.4,yaml-language-server,2.1.1-2c00ba1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:02:53Z,2026-12-10T21:58:48Z,4.1,@clerk/react,6.22.0-canary.v20261210215404,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:02:54Z,2026-12-10T20:33:57Z,88.9,@vercel/gatsby-plugin-vercel-builder,2.2.97-snapshot-33b32811ec8c,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T22:02:54Z,2026-12-10T21:45:10Z,17.7,@ngtools/webpack,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T22:02:55Z,2026-12-10T21:43:59Z,18.9,@angular-devkit/build-webpack,0.2204.0-next.0,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-10T22:02:55Z,2026-12-10T21:44:15Z,18.7,@angular-devkit/build-angular,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T22:03:01Z,2026-12-10T20:53:25Z,69.6,@apollo/server,6.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:03:04Z,2026-12-10T21:03:10Z,59.9,@mastra/pg,1.40.2-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:03:04Z,2026-12-10T21:29:58Z,33.1,@sanity/runtime-cli,17.28.2-next.g582f0f4,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T22:03:04Z,2026-12-10T21:45:45Z,17.3,@sanity/runtime-cli,17.28.3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T22:03:04Z,2026-12-10T21:46:18Z,16.8,@sanity/runtime-cli,17.28.3-next.gd1582a0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T22:03:07Z,2026-12-10T21:07:39Z,55.5,mastra,1.43.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:03:19Z,2026-12-10T20:48:24Z,74.9,@analogjs/vite-plugin-angular,3.1.1-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:03:20Z,2026-12-10T21:23:53Z,39.4,mcp-proxy,6.11.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T22:03:21Z,2026-12-10T21:44:33Z,18.8,@angular/ssr,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T22:03:21Z,2026-12-10T20:49:03Z,74.3,@analogjs/vitest-angular,3.1.1-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0

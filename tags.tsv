@@ -90,8 +90,8 @@
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	4341c6887c	2026-12-10T19:48:25.931Z
-@analogjs/vite-plugin-angular	d6647c264c	2026-12-10T20:28:42.434Z
-@analogjs/vitest-angular	d6647c264c	2026-12-10T20:28:00.628Z
+@analogjs/vite-plugin-angular	b6f48b303e	2026-12-10T20:48:24.930Z
+@analogjs/vitest-angular	b6f48b303e	2026-12-10T20:49:03.395Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -102,10 +102,10 @@
 @angular-builders/custom-webpack	dde0719b5f	2026-11-27T05:00:24Z
 @angular-builders/jest	107bb9ed0b	2026-11-27T05:00:24Z
 @angular-devkit/architect	254fb1fb93	2026-12-10T20:01:43.996Z
-@angular-devkit/build-angular	93b1e5467b	2026-12-10T20:02:44.308Z
-@angular-devkit/build-webpack	254fb1fb93	2026-12-10T20:01:55.820Z
-@angular-devkit/core	2ee50cb666	2026-12-10T20:05:53.924Z
-@angular-devkit/schematics	2ee50cb666	2026-12-10T20:03:56.710Z
+@angular-devkit/build-angular	31c4ddd7ce	2026-12-10T21:44:15.554Z
+@angular-devkit/build-webpack	43d48e425a	2026-12-10T21:43:59.294Z
+@angular-devkit/core	f5b17d78f8	2026-12-10T21:44:04.352Z
+@angular-devkit/schematics	f5b17d78f8	2026-12-10T21:45:31.845Z
 @angular-devkit/schematics-cli	93b1e5467b	2026-12-10T20:03:00.404Z
 @angular-eslint/builder	6372f6cb6d	2026-12-10T01:31:35.564Z
 @angular-eslint/bundled-angular-compiler	d666583732	2026-12-10T01:31:05.214Z
@@ -118,10 +118,10 @@
 @angular-slider/ngx-slider	cde0dff7d6	2026-11-29T01:35:38Z
 @angular/animations	918b98a242	2026-12-10T00:24:52.756Z
 @angular/aria	c67fba0c02	2026-12-10T12:33:57.981Z
-@angular/build	b0bc9ffa3f	2026-12-10T20:08:22.084Z
+@angular/build	b50b3f6ca9	2026-12-10T21:46:12.111Z
 @angular/cdk	6fde7b807a	2026-12-10T12:34:31.218Z
 @angular/cdk-experimental	6fde7b807a	2026-12-10T12:34:03.954Z
-@angular/cli	a72335fea6	2026-12-10T20:02:22.138Z
+@angular/cli	6531e39a75	2026-12-10T21:44:49.001Z
 @angular/common	918b98a242	2026-12-10T00:29:35.801Z
 @angular/compiler	918b98a242	2026-12-10T00:26:10.312Z
 @angular/compiler-cli	918b98a242	2026-12-10T00:25:45.840Z
@@ -142,7 +142,7 @@
 @angular/pwa	93b1e5467b	2026-12-10T20:02:28.242Z
 @angular/router	8d70e5ad92	2026-12-10T00:25:43.451Z
 @angular/service-worker	900f63b763	2026-12-10T00:25:45.742Z
-@angular/ssr	f2a8334ca2	2026-12-10T20:04:33.052Z
+@angular/ssr	d51ebbadab	2026-12-10T21:44:33.027Z
 @angular/upgrade	440d8dfccc	2026-11-27T05:00:24Z
 @angular/youtube-player	4930c911d3	2026-11-27T05:00:24Z
 @ankhorage/color-theory	fc7a33aa7b	2026-11-27T05:00:24Z
@@ -181,7 +181,7 @@
 @apollo/client-integration-nextjs	6a0a90c51d	2026-11-27T05:00:24Z
 @apollo/client-react-streaming	e3e6e7d156	2026-11-27T05:00:24Z
 @apollo/protobufjs	a32b878191	2026-11-27T05:00:24Z
-@apollo/server	75a74b5eed	2026-12-04T04:00:34Z
+@apollo/server	bedb2c384a	2026-12-10T20:53:25.319Z
 @apollo/server-gateway-interface	6bf118c45a	2026-11-27T05:00:24Z
 @apollo/server-plugin-response-cache	9b97e74c13	2026-12-10T20:53:25.127Z
 @apollo/usage-reporting-protobuf	a2f819750e	2026-11-27T05:00:24Z
@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	fdfae5ebd2	2026-12-10T19:42:17.304Z
+@clerk/react	809550b0bb	2026-12-10T21:58:48.988Z
 @clerk/react-router	27e0337bdb	2026-12-10T19:41:44.839Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -851,7 +851,7 @@
 @e18e/eslint-plugin	a0606cdb43	2026-11-29T01:35:38Z
 @e2b/cli	4d06537dbb	2026-11-28T09:41:03Z
 @earendil-works/pi-client	f24908651f	2026-11-29T01:35:38Z
-@earendil-works/pi-coding-agent	a56019e298	2026-12-09T21:09:27.838Z
+@earendil-works/pi-coding-agent	b958c12e1a	2026-12-10T21:52:16.716Z
 @edge-runtime/cookies	3096ceadec	2026-11-28T09:41:03Z
 @edge-runtime/primitives	1546128c00	2026-11-28T09:41:03Z
 @editframe/api	4abdcfd053	2026-11-28T09:41:03Z
@@ -1365,7 +1365,7 @@
 @mastra/client-js	3fa4800f9c	2026-12-10T21:01:09.701Z
 @mastra/libsql	994a582d94	2026-12-10T19:14:31.397Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	bedc72cad2	2026-12-10T19:12:29.876Z
+@mastra/pg	00e0694196	2026-12-10T21:03:10.838Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -1556,7 +1556,7 @@
 @ng-bootstrap/ng-bootstrap	ac0e49785b	2026-11-27T05:00:24Z
 @ngneat/overview	e20a6a5ecf	2026-11-27T05:00:24Z
 @ngrx/router-store	91d622c14f	2026-11-29T01:35:38Z
-@ngtools/webpack	a72335fea6	2026-12-10T20:03:03.539Z
+@ngtools/webpack	6531e39a75	2026-12-10T21:45:10.134Z
 @ngx-translate/core	ca80edf5a9	2026-11-27T05:00:24Z
 @ngx-translate/http-loader	ca80edf5a9	2026-11-27T05:00:24Z
 @ngxs/logger-plugin	e6cdf9b851	2026-11-27T05:00:24Z
@@ -2051,7 +2051,7 @@
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
 @sanity/color-input	3c3d517aaa	2026-12-08T14:38:48.158Z
 @sanity/image-url	5cb3711759	2026-11-27T08:52:51Z
-@sanity/runtime-cli	dcf32a58b8	2026-12-10T17:48:51.391Z
+@sanity/runtime-cli	b7266c4660	2026-12-10T21:46:18.428Z
 @sanity/template-validator	f80ef0ae9b	2026-11-27T08:52:51Z
 @sanity/uuid	d8c756f1c7	2026-11-27T08:52:51Z
 @sap-cloud-sdk/http-client	3258419944	2026-12-05T01:16:16Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	ffd87b2d1c	2026-12-10T20:32:34.022Z
 @vercel/cli-support	8240f6d838	2026-12-10T20:42:11.532Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	10c2205d15	2026-12-10T15:50:05.297Z
+@vercel/gatsby-plugin-vercel-builder	80b25138df	2026-12-10T20:33:57.653Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	02ef8b17ed	2026-12-10T01:51:50.594Z
 @vercel/react-router	bd38c91707	2026-12-10T20:33:13.248Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	5da5f9b078	2026-12-10T19:21:19.338Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	e97c6f6a34	2026-12-10T19:19:23.836Z
+mastra	7df6a42997	2026-12-10T21:07:39.749Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -5124,7 +5124,7 @@ matrix-widget-api	e479e97469	2026-11-29T01:35:38Z
 maxstache	3fc7e1f357	2026-11-29T01:35:38Z
 maxstache-stream	7b736f5fec	2026-11-29T01:35:38Z
 maybe-random-string	b642f7bd9c	2026-11-27T18:37:23Z
-mcp-proxy	6a1a88a014	2026-12-08T02:24:16Z
+mcp-proxy	377f125e4e	2026-12-10T21:23:53.852Z
 md5-file	db20a940e3	2026-11-27T18:37:23Z
 md5-typescript	0ae94227bd	2026-11-27T18:37:23Z
 md5hex	b642f7bd9c	2026-11-27T18:37:23Z
@@ -7063,7 +7063,7 @@ yaml-diff-patch	0ff4cd303a	2026-11-29T01:35:38Z
 yaml-eslint-parser	9e2d3ebfcc	2026-11-28T09:41:03Z
 yaml-front-matter	69424e01c9	2026-11-28T09:41:03Z
 yaml-js	acb6110978	2026-11-28T09:41:03Z
-yaml-language-server	9ec0e5a95c	2026-12-09T20:42:14.105Z
+yaml-language-server	78cab5cb84	2026-12-10T20:57:29.847Z
 yaml-lint	7498adc58a	2026-11-28T09:41:03Z
 yaml-loader	18ce6c8279	2026-11-28T09:41:03Z
 yaml-to-momoa	32e66ce198	2026-11-28T09:41:03Z
