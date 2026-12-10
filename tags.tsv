@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	5a48a38c9b	2026-12-10T01:42:47.584Z
+@materializeinc/sql-pretty	445f159d28	2026-12-10T06:39:30.623Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	32f6e66852	2026-12-10T02:15:23.085Z
-@supabase/cli-linux-x64-musl	32f6e66852	2026-12-10T02:16:55.096Z
+@supabase/cli-linux-x64	8670281fb2	2026-12-10T06:44:26.042Z
+@supabase/cli-linux-x64-musl	8670281fb2	2026-12-10T06:44:24.635Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
 @supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
@@ -5669,7 +5669,7 @@ powerbi-client-react	3f75a3d9e8	2026-11-28T01:43:37Z
 powerbi-router	0ff471f5e2	2026-11-28T01:43:37Z
 pptx-automizer	b613adeb04	2026-11-28T01:43:37Z
 preact-markup	f4e55c2eda	2026-11-28T01:43:37Z
-preact-render-to-string	cdbb5c0e87	2026-11-28T01:43:37Z
+preact-render-to-string	5ad5ccc711	2026-12-10T06:42:21.411Z
 prettier-eslint	7841f662da	2026-11-28T01:43:37Z
 prettier-eslint-cli	0aa923bd00	2026-11-28T01:43:37Z
 prettier-plugin-astro	da059bf297	2026-11-29T01:35:38Z
@@ -5769,7 +5769,7 @@ quill-delta	3939af18b8	2026-11-28T01:43:37Z
 quote-js-string	32e66ce198	2026-11-28T01:43:37Z
 quote-stream	63498e83a9	2026-11-29T01:35:38Z
 r-json	a573a96489	2026-12-08T18:23:33.382Z
-r1csfile	5cf0be63e3	2026-11-28T01:43:37Z
+r1csfile	0ca2bf0c12	2026-12-10T05:34:14.928Z
 rabbitmq-client	be2b7606b6	2026-11-28T01:43:37Z
 race-event	0ec5d7b3df	2026-11-28T01:43:37Z
 race-signal	3de527eb58	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	eeb0e41351	2026-12-10T02:18:50.809Z
+supabase	da3806e520	2026-12-10T06:53:20.853Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z

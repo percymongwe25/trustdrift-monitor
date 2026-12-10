@@ -13451,3 +13451,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T06:32:39Z,2026-12-10T06:22:43Z,9.9,@ionic/angular,9.1.1-nightly.20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T06:32:41Z,2026-12-10T06:17:02Z,15.7,@oh-my-pi/pi-coding-agent,19.4.11-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T06:32:45Z,2026-12-10T05:11:39Z,81.1,@aptos-labs/aptos-cli,3.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:02:39Z,2026-12-10T05:58:08Z,64.5,@materializeinc/sql-pretty,26.54.0-dev.0.25905,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T07:02:39Z,2026-12-10T06:37:48Z,24.8,@materializeinc/sql-pretty,26.54.0-dev.0.25906,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T07:02:39Z,2026-12-10T06:39:30Z,23.1,@materializeinc/sql-pretty,26.54.0-dev.0.25907,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T07:02:40Z,2026-12-10T05:34:14Z,88.4,r1csfile,0.0.49,OK,line,0,0,,jbaylina,False,False,30.0
+2026-12-10T07:02:40Z,2026-12-10T06:42:21Z,20.3,preact-render-to-string,6.8.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:02:40Z,2026-12-10T06:47:07Z,15.5,supabase,3.6.0-beta.40,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:02:40Z,2026-12-10T06:53:20Z,9.3,supabase,4.0.0-next.110,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:02:43Z,2026-12-10T06:41:47Z,20.9,@supabase/cli-linux-x64,3.6.0-beta.40,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:02:43Z,2026-12-10T06:44:26Z,18.3,@supabase/cli-linux-x64,4.0.0-next.110,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:02:43Z,2026-12-10T06:41:46Z,20.9,@supabase/cli-linux-x64-musl,3.6.0-beta.40,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T07:02:43Z,2026-12-10T06:44:24Z,18.3,@supabase/cli-linux-x64-musl,4.0.0-next.110,OK,line,0,0,,GitHub Actions,True,True,30.0
