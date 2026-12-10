@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	82a107aca2	2026-12-01T18:52:00Z
 @astrojs/vue	b8cd944b6b	2026-11-27T05:00:24Z
-@astryxdesign/cli	a2c41706c3	2026-12-10T01:39:27.412Z
+@astryxdesign/cli	7d503a7b50	2026-12-10T02:43:35.722Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	0325a061eb	2026-12-08T13:15:36.054Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
-@graphql-mesh/string-interpolation	7a25136c8b	2026-12-10T01:51:56.279Z
+@graphql-mesh/string-interpolation	c40969f922	2026-12-10T02:34:28.243Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	092e60a2da	2026-12-06T19:16:09Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	a344cef275	2026-12-09T20:39:41.677Z
+@openai/codex-responses-api-proxy	aebc772e7b	2026-12-10T02:51:35.935Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2035,7 +2035,7 @@
 @rx-angular/template	2271cb7dea	2026-11-27T08:52:51Z
 @sagold/json-pointer	b1b9f7da5d	2026-11-27T08:52:51Z
 @sagold/json-query	e86d595027	2026-11-27T08:52:51Z
-@salesforce/cli	cf79142b75	2026-12-09T17:16:09.947Z
+@salesforce/cli	8fd26c2b5f	2026-12-10T02:50:12.309Z
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
@@ -2341,7 +2341,7 @@
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
 @stricli/core	35fef34cb8	2026-11-27T08:52:51Z
-@stripe/cli	7896809b5e	2026-12-07T20:29:58Z
+@stripe/cli	503723cb46	2026-12-10T02:10:50.958Z
 @stripe/crypto	788e9cc368	2026-11-29T01:35:38Z
 @stripe/formspec-build	dcd48346f4	2026-11-27T08:52:51Z
 @stripe/react-stripe-js	3815358d4d	2026-12-03T18:47:47Z
@@ -2360,7 +2360,7 @@
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
 @supabase/cli-linux-x64	32f6e66852	2026-12-10T02:15:23.085Z
-@supabase/cli-linux-x64-musl	c270eebebd	2026-12-09T20:05:14.892Z
+@supabase/cli-linux-x64-musl	32f6e66852	2026-12-10T02:16:55.096Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
 @supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
@@ -4473,9 +4473,9 @@ good-listener	f3e45a7060	2026-11-27T18:37:23Z
 google-ads-api	f527057831	2026-11-27T18:37:23Z
 google-artifactregistry-auth	e5c8f2d5da	2026-11-27T18:37:23Z
 google-auth-library	4f2c4b01b2	2026-12-08T00:21:14Z
-google-closure-compiler	c96c9e2dc2	2026-12-08T23:43:27.589Z
-google-closure-compiler-java	c96c9e2dc2	2026-12-08T23:47:06.556Z
-google-closure-compiler-linux	c96c9e2dc2	2026-12-08T23:42:16.652Z
+google-closure-compiler	9d80a965ad	2026-12-10T02:51:53.814Z
+google-closure-compiler-java	9d80a965ad	2026-12-10T02:51:00.621Z
+google-closure-compiler-linux	9d80a965ad	2026-12-10T02:50:12.159Z
 google-gax	90b35d4c83	2026-12-08T00:21:40Z
 google-libphonenumber	e8143fecbc	2026-12-06T19:01:56Z
 google-logging-utils	d7752b72dc	2026-12-08T00:20:46Z

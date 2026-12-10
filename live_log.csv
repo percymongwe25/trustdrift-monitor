@@ -13396,3 +13396,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T02:32:43Z,2026-12-10T02:15:23Z,17.3,@supabase/cli-linux-x64,4.0.0-next.109,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T02:32:43Z,2026-12-10T01:34:52Z,57.9,@angular-eslint/eslint-plugin,22.8.1-alpha.31,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T02:32:44Z,2026-12-10T01:51:50Z,40.9,@vercel/queue,0.12.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T03:02:40Z,2026-12-10T02:12:59Z,49.7,@supabase/cli-linux-x64-musl,3.6.0-beta.39,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:02:40Z,2026-12-10T02:16:55Z,45.8,@supabase/cli-linux-x64-musl,4.0.0-next.109,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:02:40Z,2026-12-10T02:51:35Z,11.1,@openai/codex-responses-api-proxy,0.177.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:02:40Z,2026-12-10T02:50:12Z,12.5,@salesforce/cli,2.163.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:02:49Z,2026-12-10T02:43:35Z,19.2,@astryxdesign/cli,0.7.23-canary.g869aa01,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:02:50Z,2026-12-10T02:16:32Z,46.3,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210021250-adbf4701d11328721768e8b0ff02869a15f84af4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:02:50Z,2026-12-10T02:34:28Z,28.4,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210023200-8495e3583769578ce56c07e423b3f1be8ca89c5b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:02:51Z,2026-12-10T02:50:12Z,12.6,google-closure-compiler-linux,20261208.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:02:51Z,2026-12-10T02:10:50Z,52.0,@stripe/cli,1.56.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:02:51Z,2026-12-10T02:51:53Z,11.0,google-closure-compiler,20261208.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:02:52Z,2026-12-10T02:51:00Z,11.9,google-closure-compiler-java,20261208.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
