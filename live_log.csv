@@ -13281,3 +13281,40 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T00:33:06Z,2026-12-09T23:02:28Z,90.6,@mastra/client-js,0.0.0-evented-engine-beta-20261209225854,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T00:33:07Z,2026-12-10T00:19:07Z,14.0,react-native-audio-api,1.1.0-nightly-d68632c-20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T00:33:08Z,2026-12-09T23:42:06Z,51.0,@astryxdesign/cli,0.7.23-canary.g3823084,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-10T00:46:14Z,16.4,srvx,1.0.9,OK,line,0,0,,pi0,False,False,30.0
+2026-12-10T01:02:39Z,2026-12-10T00:50:36Z,12.0,@tanstack/db-sqlite-persistence-core,1.0.0-rc.1.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-09T22:52:00Z,130.6,@graphql-mesh/string-interpolation,0.6.2-alpha-20261209224917-6ac4e54ee64f5b9580e3ee32db347027fa5d1a2c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-09T23:26:01Z,96.6,@graphql-mesh/string-interpolation,0.6.2-alpha-20261209232328-d617ba0fc4916d6fac0afac2081df5d754f9c1c5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-09T23:31:11Z,91.5,@graphql-mesh/string-interpolation,0.6.2-alpha-20261209232827-30487c884c1387a7e5511ddd1783313dc20c1769,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-09T23:39:09Z,83.5,@graphql-mesh/string-interpolation,0.6.2-alpha-20261209233551-8f71ec0fb4c1cdcdbd32b1ed6adeb4c817007129,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-09T23:54:30Z,68.1,@graphql-mesh/string-interpolation,0.6.2-alpha-20261209235204-d0733d268e9c8ae968c54f70938834d5ae20e6aa,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-10T00:02:04Z,60.6,@graphql-mesh/string-interpolation,0.6.2-alpha-20261209235925-bd2c605b64d62bd1095568aeaaf2c9757d6b8321,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-10T00:09:08Z,53.5,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210000456-5ffe739e5ca501a37a6948479d0cb1bcd9421a8a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-10T00:14:18Z,48.4,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210001100-c4cf2a2d7aca28ad5b952dfd273d89e3f7a2963f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-10T00:24:55Z,37.7,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210002120-750ae379a328b393df2a36b1ab3422745346fd6f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-10T00:28:22Z,34.3,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210002515-71103ccf71da0ae0626eb71d8a45884209d49ed2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:39Z,2026-12-10T00:31:17Z,31.4,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210002827-f1fdf6d1c6b5755799830da85c005d6c33648dac,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:40Z,2026-12-10T00:34:00Z,28.7,@strapi/logger,0.0.0-next.981d85b4c22d30f7c331ce11c2ccd05c618b4f43,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-10T01:02:41Z,2026-12-09T23:54:13Z,68.5,@ionic/angular,9.0.16-dev.11796859976.189c7173,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:42Z,2026-12-10T00:34:01Z,28.7,@strapi/typescript-utils,0.0.0-next.981d85b4c22d30f7c331ce11c2ccd05c618b4f43,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-10T01:02:43Z,2026-12-10T00:18:37Z,44.1,@libp2p/crypto,5.2.1-d5032a827,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:44Z,2026-12-09T23:24:55Z,97.8,@cdxgen/safer-exec,1.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:45Z,2026-12-09T22:44:08Z,138.6,@aptos-labs/aptos-client,4.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:45Z,2026-12-09T23:00:55Z,121.8,@preeternal/react-native-cookie-manager,7.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:45Z,2026-12-10T00:27:33Z,35.2,@archildata/api-types,0.0.120,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T01:02:45Z,2026-12-10T00:53:29Z,9.3,@tanstack/browser-db-sqlite-persistence,1.0.0-rc.1.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:46Z,2026-12-10T00:50:35Z,12.2,@tanstack/expo-db-sqlite-persistence,1.0.0-rc.1.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:46Z,2026-12-09T22:37:17Z,145.5,@clerk/react-router,3.7.19-canary.v20261209223039,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:46Z,2026-12-09T22:47:19Z,135.4,@clerk/react-router,3.7.19-canary.v20261209224243,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:46Z,2026-12-09T22:59:19Z,123.4,@clerk/react-router,3.7.19-canary.v20261209225336,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:46Z,2026-12-09T23:10:05Z,112.7,@clerk/react-router,3.7.19-canary.v20261209230446,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:46Z,2026-12-09T23:45:43Z,77.1,@clerk/react-router,3.7.19-canary.v20261209234101,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:46Z,2026-12-10T00:48:50Z,13.9,@clerk/react-router,3.7.19-canary.v20261210004455,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:47Z,2026-12-10T00:05:12Z,57.6,@materializeinc/sql-pretty,26.54.0-dev.0.25901,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T01:02:47Z,2026-12-10T00:06:40Z,56.1,@materializeinc/sql-pretty,26.54.0-dev.0.25900,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T01:02:47Z,2026-12-10T00:27:46Z,35.0,@materializeinc/sql-pretty,26.54.0-dev.0.25902,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T01:02:48Z,2026-12-09T23:33:28Z,89.3,react-native-screens,4.32.0-nightly-20261209-b0e0aa960,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:49Z,2026-12-09T23:35:58Z,86.8,react-native-reanimated,4.9.0-nightly-20261209-b667e7bc9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:50Z,2026-12-09T23:40:31Z,82.3,react-native-worklets,0.15.0-nightly-20261209-b667e7bc9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:51Z,2026-12-09T23:40:45Z,82.1,viem,0.0.0-pr-5733-872bd8a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T01:02:51Z,2026-12-10T00:05:11Z,57.7,viem,0.0.0-3ab26354d75b0cb4074b038e81fc6e63af498e13,OK,line,0,0,,GitHub Actions,True,True,30.0

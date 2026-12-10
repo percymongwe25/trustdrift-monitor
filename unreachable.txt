@@ -1,12 +1,3 @@
-mdast-util-mdx-expression
-mdast-util-mdxjs-esm
-@webassemblyjs/wasm-gen
-asap
-loader-utils
-eslint-import-resolver-typescript
-@flmngr/flmngr-react
-@babel/helper-remap-async-to-generator
-oxc-resolver
 ansis
 atomic-sleep
 babel-plugin-polyfill-corejs2
@@ -95,8 +86,7 @@ util
 hast-util-parse-selector
 stream-shift
 string-argv
+@aws-sdk/util-user-agent-browser
 tunnel-agent
-react-transition-group
-@babel/plugin-transform-modules-amd
-token-types
-react-day-picker
+@babel/plugin-transform-modules-systemjs
+cssom

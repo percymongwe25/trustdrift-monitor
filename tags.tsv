@@ -196,8 +196,8 @@
 @applitools/image	52feb3c58c	2026-12-01T11:36:02Z
 @applitools/logger	4797723dd8	2026-12-01T11:36:44Z
 @aptos-labs/aptos-cli	246b46aea8	2026-11-29T01:35:38Z
-@aptos-labs/aptos-client	90147a7ff5	2026-11-29T01:35:38Z
-@archildata/api-types	b05d3330b0	2026-12-09T22:08:37.513Z
+@aptos-labs/aptos-client	37749f3688	2026-12-09T22:44:08.734Z
+@archildata/api-types	c1116bbbb9	2026-12-10T00:27:33.516Z
 @architect/asap	16a8296241	2026-11-27T05:00:24Z
 @architect/parser	e07d1cde91	2026-11-27T05:00:24Z
 @arcjet/cache	1fc030947c	2026-11-27T05:00:24Z
@@ -494,7 +494,7 @@
 @carbon/feature-flags	e77f89e84d	2026-11-27T05:00:24Z
 @casl/vue	82452de57d	2026-11-27T05:00:24Z
 @catladder/cli	6c3158cf00	2026-12-07T10:17:11Z
-@cdxgen/safer-exec	315464c71e	2026-12-05T10:17:44Z
+@cdxgen/safer-exec	d080c003fd	2026-12-09T23:24:55.447Z
 @cedarjs/api-server	bb9d4b1aca	2026-11-27T05:00:24Z
 @cedarjs/auth	37a480e97a	2026-11-27T05:00:24Z
 @cedarjs/auth-clerk-api	45603ea57c	2026-11-27T05:00:24Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	32ce299d22	2026-12-09T23:10:05.400Z
-@clerk/react-router	9b3842816e	2026-12-09T22:18:58.728Z
+@clerk/react-router	9b0f44d883	2026-12-10T00:48:50.589Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	b036e501c8	2026-12-09T16:11:24.602Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	0325a061eb	2026-12-08T13:15:36.054Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
-@graphql-mesh/string-interpolation	7c2b539489	2026-12-09T22:05:09.166Z
+@graphql-mesh/string-interpolation	faf7a29bea	2026-12-10T00:31:17.413Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	6350b99fc8	2026-12-09T22:09:16.478Z
+@ionic/angular	402c77aee8	2026-12-09T23:54:13.624Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1294,7 +1294,7 @@
 @lezer/yaml	7b736f5fec	2026-11-27T05:00:24Z
 @lg-tools/test-harnesses	951649e7ae	2026-11-27T05:00:24Z
 @liaoliaots/nestjs-redis	74808f5191	2026-11-27T05:00:24Z
-@libp2p/crypto	ae27ca6240	2026-12-09T20:32:15.034Z
+@libp2p/crypto	07b79837a8	2026-12-10T00:18:37.638Z
 @libpg-query/parser	7f80253d7a	2026-11-29T01:35:38Z
 @libsql/hrana-client	3f7b053fba	2026-11-27T05:00:24Z
 @lifeomic/attempt	2cf98bf3cc	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	c6c0cccfb2	2026-12-09T22:19:38.562Z
+@materializeinc/sql-pretty	4f3e8b0682	2026-12-10T00:27:46.455Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1777,7 +1777,7 @@
 @posthog/webpack-plugin	0dd886a8ac	2026-12-04T10:40:09Z
 @postman/tough-cookie	9e203814d7	2026-11-27T05:00:24Z
 @postman/tunnel-agent	39520f77aa	2026-11-27T05:00:24Z
-@preeternal/react-native-cookie-manager	856ec0bef2	2026-12-09T19:27:38.116Z
+@preeternal/react-native-cookie-manager	b53a999fad	2026-12-09T23:00:55.530Z
 @prefresh/babel-plugin	60a80b924d	2026-11-27T05:00:24Z
 @prettier/plugin-oxc	cb34599f50	2026-11-27T05:00:24Z
 @prettier/plugin-php	0cae5c15c5	2026-11-27T05:00:24Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	f557edf983	2026-12-07T12:06:05Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	0c118fd005	2026-12-07T12:07:40Z
-@strapi/logger	5a79fccb3c	2026-12-09T17:51:06.140Z
-@strapi/typescript-utils	5a79fccb3c	2026-12-09T17:51:27.421Z
+@strapi/logger	10e12bd95f	2026-12-10T00:34:00.216Z
+@strapi/typescript-utils	10e12bd95f	2026-12-10T00:34:01.945Z
 @streamdown/math	f24908651f	2026-12-09T10:17:08.730Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
@@ -2435,10 +2435,10 @@
 @tannin/sprintf	6524ffde2d	2026-11-27T08:52:51Z
 @tanstack/ai-event-client	845d7d0f5a	2026-11-30T12:07:57Z
 @tanstack/arktype-adapter	637f9b7710	2026-11-27T08:52:51Z
-@tanstack/browser-db-sqlite-persistence	33d4b5b66d	2026-12-02T06:01:24Z
+@tanstack/browser-db-sqlite-persistence	303391b3b7	2026-12-10T00:53:29.487Z
 @tanstack/db	33d4b5b66d	2026-12-02T06:02:55Z
 @tanstack/db-ivm	e89c7acd49	2026-12-02T06:00:19Z
-@tanstack/db-sqlite-persistence-core	33d4b5b66d	2026-12-02T06:00:53Z
+@tanstack/db-sqlite-persistence-core	303391b3b7	2026-12-10T00:50:36.520Z
 @tanstack/devtools-event-bus	7a24385a7a	2026-11-27T08:52:51Z
 @tanstack/devtools-event-client	d55890442d	2026-11-29T01:35:38Z
 @tanstack/electric-db-collection	33d4b5b66d	2026-12-02T06:01:22Z
@@ -2446,7 +2446,7 @@
 @tanstack/eslint-plugin-query	74b2aa6e98	2026-12-08T08:36:39Z
 @tanstack/eslint-plugin-router	a1009312eb	2026-12-05T19:03:26Z
 @tanstack/eslint-plugin-start	32e66ce198	2026-11-27T08:52:51Z
-@tanstack/expo-db-sqlite-persistence	33d4b5b66d	2026-12-02T06:00:21Z
+@tanstack/expo-db-sqlite-persistence	303391b3b7	2026-12-10T00:50:35.750Z
 @tanstack/history	288b2816e5	2026-11-27T08:52:51Z
 @tanstack/markdown	3da1a629af	2026-11-29T01:35:38Z
 @tanstack/nitro-v2-vite-plugin	4a785bd963	2026-11-27T08:52:51Z
@@ -5910,8 +5910,8 @@ react-native-paper-dates	7fba58d133	2026-11-28T01:43:37Z
 react-native-portalize	3fc7e1f357	2026-11-28T01:43:37Z
 react-native-promise-rejection-utils	16d68b32f5	2026-11-28T01:43:37Z
 react-native-quick-crypto	2ee1351555	2026-12-05T01:22:44Z
-react-native-reanimated	a252401511	2026-12-08T23:36:32.711Z
-react-native-screens	a48779f4e5	2026-12-08T23:32:06.883Z
+react-native-reanimated	9fafc2e1fa	2026-12-09T23:35:58.404Z
+react-native-screens	9312b5b263	2026-12-09T23:33:28.902Z
 react-native-shake	0469fc1c9d	2026-11-29T01:35:38Z
 react-native-streamdown	b3a51962bf	2026-11-28T01:43:37Z
 react-native-svg	cb597632f2	2026-11-30T17:17:57Z
@@ -5920,7 +5920,7 @@ react-native-url-polyfill	67f8d112d8	2026-11-29T01:35:38Z
 react-native-uuid	ada7a57f4e	2026-11-28T01:43:37Z
 react-native-view-shot	031ef7cbec	2026-11-28T13:33:51Z
 react-native-web	3783b22a86	2026-12-09T20:25:01.617Z
-react-native-worklets	868a6c32dc	2026-12-08T23:43:29.699Z
+react-native-worklets	73146a64e1	2026-12-09T23:40:31.744Z
 react-native-zip-archive	e4775af20b	2026-11-28T01:43:37Z
 react-number-format	e26a27cf6d	2026-11-28T01:43:37Z
 react-onclickoutside	73f10e7456	2026-11-28T01:43:37Z
@@ -6363,7 +6363,7 @@ sqs-producer	ff594ce773	2026-11-28T01:43:37Z
 squeak	35fef34cb8	2026-11-28T01:43:37Z
 squirrelly	62ccbc88dc	2026-11-28T01:43:37Z
 srt-parser-2	d6dc4b8c41	2026-11-28T01:43:37Z
-srvx	c15d0194dc	2026-11-29T01:35:38Z
+srvx	886b91b3b2	2026-12-10T00:46:14.878Z
 ssf	1cf47c83c7	2026-11-28T01:43:37Z
 ssh-config	e0e5249613	2026-12-04T13:20:48Z
 ssh2	0dab1ec6f2	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	8839730939	2026-12-09T22:38:39.728Z
+viem	689fd5b292	2026-12-10T00:05:11.231Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
