@@ -13270,3 +13270,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T00:02:56Z,2026-12-09T23:49:06Z,13.8,@depot/cli,0.0.1-cli.2.103.43,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T00:02:56Z,2026-12-09T23:48:27Z,14.5,@angular/elements,22.3.3,OK,line,0,0,,google-wombot,False,False,30.0
 2026-12-10T00:02:57Z,2026-12-09T22:04:18Z,118.7,appium-remote-debugger,19.1.43,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T00:32:39Z,2026-12-09T23:58:10Z,34.5,next,16.6.0-canary.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T00:33:03Z,2026-12-09T23:44:58Z,48.1,@next/eslint-plugin-next,16.6.0-canary.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T00:33:04Z,2026-12-09T23:02:52Z,90.2,@mastra/libsql,0.0.0-evented-engine-beta-20261209225854,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T00:33:04Z,2026-12-09T22:55:08Z,97.9,@dynamic-labs/sdk-api-core,0.226.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T00:33:04Z,2026-12-09T23:25:23Z,67.7,@dynamic-labs/sdk-api-core,0.227.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T00:33:05Z,2026-12-09T23:12:49Z,80.3,babel-plugin-relay,0.0.0-main-e9bd48fe,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T00:33:05Z,2026-12-09T23:26:21Z,66.7,proxy-chain,3.0.4-beta.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T00:33:06Z,2026-12-09T22:53:55Z,99.2,@mastra/client-js,1.65.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T00:33:06Z,2026-12-09T23:02:28Z,90.6,@mastra/client-js,0.0.0-evented-engine-beta-20261209225854,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T00:33:07Z,2026-12-10T00:19:07Z,14.0,react-native-audio-api,1.1.0-nightly-d68632c-20261210,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T00:33:08Z,2026-12-09T23:42:06Z,51.0,@astryxdesign/cli,0.7.23-canary.g3823084,OK,line,0,0,,GitHub Actions,True,True,30.0
