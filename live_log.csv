@@ -13347,3 +13347,40 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T01:32:47Z,2026-12-10T01:31:35Z,1.2,@angular-eslint/builder,22.8.1-alpha.31,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T01:32:48Z,2026-12-10T01:31:05Z,1.7,@angular-eslint/schematics,22.8.1-alpha.31,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T01:32:49Z,2026-12-10T01:32:01Z,0.8,angular-eslint,22.8.1-alpha.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:40Z,2026-12-10T01:59:27Z,3.2,@sentry/cli,4.8.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-10T02:02:41Z,2026-12-10T01:01:34Z,61.1,@types/ioredis-mock,8.2.9,OK,line,0,0,,types,False,False,30.0
+2026-12-10T02:02:42Z,2026-12-09T23:49:30Z,133.2,@angular/language-service,22.3.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T02:02:42Z,2026-12-10T00:27:10Z,95.5,@angular/language-service,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T02:02:42Z,2026-12-10T00:31:24Z,91.3,@readme/openapi-parser,12.0.0,OK,overall,0,0,,jonursenbach,False,False,30.0
+2026-12-10T02:02:42Z,2026-12-10T00:52:28Z,70.2,@tanstack/db,1.0.0-rc.1.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:43Z,2026-12-10T00:50:42Z,72.0,@tanstack/react-db,1.0.0-rc.1.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:43Z,2026-12-10T00:51:11Z,71.5,@tanstack/db-ivm,1.0.0-rc.1.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:43Z,2026-12-09T23:49:32Z,133.2,@angular/localize,22.3.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T02:02:43Z,2026-12-10T00:28:13Z,94.5,@angular/localize,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T02:02:44Z,2026-12-10T00:25:45Z,97.0,@angular/service-worker,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T02:02:45Z,2026-12-10T00:25:36Z,97.1,@angular/platform-server,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T02:02:45Z,2026-12-10T00:13:45Z,109.0,@ckeditor/ckeditor5-image,49.3.0-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-10T02:02:45Z,2026-12-10T01:14:00Z,48.7,@ckeditor/ckeditor5-image,0.0.0-nightly-20261210.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-10T02:02:47Z,2026-12-10T00:12:59Z,109.8,@ckeditor/ckeditor5-remove-format,49.3.0-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-10T02:02:47Z,2026-12-10T01:14:24Z,48.4,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261210.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-10T02:02:47Z,2026-12-10T01:29:49Z,33.0,@depot/cli,0.0.1-cli.2.103.44,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:47Z,2026-12-10T00:25:04Z,97.7,@angular/elements,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T02:02:47Z,2026-12-10T00:16:06Z,106.7,@ckeditor/ckeditor5-markdown-gfm,49.3.0-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-10T02:02:47Z,2026-12-10T01:14:36Z,48.2,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261210.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-10T02:02:49Z,2026-12-10T00:14:03Z,108.8,@ckeditor/ckeditor5-easy-image,49.3.0-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-10T02:02:49Z,2026-12-10T01:14:37Z,48.2,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261210.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-10T02:02:50Z,2026-12-10T00:57:09Z,65.7,@mintlify/cli,4.1.154,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T02:02:50Z,2026-12-10T01:14:03Z,48.8,@mintlify/cli,4.1.155,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T02:02:53Z,2026-12-10T01:31:19Z,31.6,@google/gemini-cli,0.75.0-nightly.20261210.g35ffa2f5c,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-10T02:02:55Z,2026-12-10T00:50:35Z,72.3,@tanstack/electric-db-collection,1.0.0-rc.1.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:55Z,2026-12-10T00:41:04Z,81.9,mint,4.3.154,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T02:02:55Z,2026-12-10T01:11:32Z,51.4,mint,4.3.155,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T02:02:56Z,2026-12-10T00:56:27Z,66.5,@astryxdesign/cli,0.7.23-canary.gc9956d8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:56Z,2026-12-10T01:39:27Z,23.5,@astryxdesign/cli,0.7.23-canary.ga0b9cba,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:57Z,2026-12-10T01:20:24Z,42.6,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210011735-f048e7029be8c005b4eee28b07781a32137fa2de,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:57Z,2026-12-10T01:45:51Z,17.1,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210014304-191874bff2abd95b169104fcea3384d8f3911fc9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:57Z,2026-12-10T01:51:56Z,11.0,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210014912-e8666e25b53c9c9a2ef09e87863ab4ba963c44e5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:58Z,2026-12-10T01:57:29Z,5.5,@sentry/mcp-server,4.8.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-10T02:02:58Z,2026-12-10T01:08:55Z,54.0,@langchain/langgraph-api,1.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:02:59Z,2026-12-10T01:19:18Z,43.7,@materializeinc/sql-pretty,26.54.0-dev.0.25903,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T02:02:59Z,2026-12-10T01:42:47Z,20.2,@materializeinc/sql-pretty,26.54.0-dev.0.25904,OK,line,0,0,,def-,False,False,30.0
