@@ -13384,3 +13384,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T02:02:58Z,2026-12-10T01:08:55Z,54.0,@langchain/langgraph-api,1.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T02:02:59Z,2026-12-10T01:19:18Z,43.7,@materializeinc/sql-pretty,26.54.0-dev.0.25903,OK,line,0,0,,def-,False,False,30.0
 2026-12-10T02:02:59Z,2026-12-10T01:42:47Z,20.2,@materializeinc/sql-pretty,26.54.0-dev.0.25904,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T02:32:38Z,2026-12-10T01:48:02Z,44.6,viem,0.0.0-pr-5803-3017e3b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:32:38Z,2026-12-10T01:48:45Z,43.9,viem,0.0.0-pr-5802-b19b7dc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:32:38Z,2026-12-10T02:01:44Z,30.9,viem,0.0.0-pr-5802-7ba942d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:32:38Z,2026-12-10T02:07:56Z,24.7,viem,0.0.0-f3aeaaf8e87f759519ae5f1e752874ef47960c11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:32:38Z,2026-12-10T02:08:57Z,23.7,viem,0.0.0-pr-5803-7f03cca,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:32:38Z,2026-12-10T02:24:46Z,7.9,viem,0.0.0-20dffca46d8183699a1bc672a858641901e69cde,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:32:41Z,2026-12-10T02:18:21Z,14.3,supabase,3.6.0-beta.39,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:32:41Z,2026-12-10T02:18:50Z,13.8,supabase,4.0.0-next.109,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:32:43Z,2026-12-10T02:14:04Z,18.6,@supabase/cli-linux-x64,3.6.0-beta.39,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:32:43Z,2026-12-10T02:15:23Z,17.3,@supabase/cli-linux-x64,4.0.0-next.109,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:32:43Z,2026-12-10T01:34:52Z,57.9,@angular-eslint/eslint-plugin,22.8.1-alpha.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T02:32:44Z,2026-12-10T01:51:50Z,40.9,@vercel/queue,0.12.0,OK,overall,0,0,,GitHub Actions,True,False,30.0

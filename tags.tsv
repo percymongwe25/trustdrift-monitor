@@ -109,7 +109,7 @@
 @angular-devkit/schematics-cli	af06be837c	2026-12-09T20:35:05.096Z
 @angular-eslint/builder	6372f6cb6d	2026-12-10T01:31:35.564Z
 @angular-eslint/bundled-angular-compiler	d666583732	2026-12-10T01:31:05.214Z
-@angular-eslint/eslint-plugin	491a5362f8	2026-12-09T10:53:41.060Z
+@angular-eslint/eslint-plugin	6372f6cb6d	2026-12-10T01:34:52.714Z
 @angular-eslint/eslint-plugin-template	6372f6cb6d	2026-12-10T01:31:51.839Z
 @angular-eslint/schematics	6372f6cb6d	2026-12-10T01:31:05.962Z
 @angular-eslint/template-parser	6372f6cb6d	2026-12-10T01:31:40.992Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	c270eebebd	2026-12-09T20:04:15.421Z
+@supabase/cli-linux-x64	32f6e66852	2026-12-10T02:15:23.085Z
 @supabase/cli-linux-x64-musl	c270eebebd	2026-12-09T20:05:14.892Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
@@ -2977,7 +2977,7 @@
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	6cf2c7af96	2026-12-08T13:59:52.695Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
-@vercel/queue	e7481d3284	2026-11-30T19:30:53Z
+@vercel/queue	02ef8b17ed	2026-12-10T01:51:50.594Z
 @vercel/react-router	8bf573df28	2026-11-27T08:52:51Z
 @vercel/remote-rush	2d8bfcca00	2026-11-27T08:52:51Z
 @verdaccio/file-locking	e4172ca463	2026-11-29T18:41:06Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	fb763d03e8	2026-12-09T20:08:48.930Z
+supabase	eeb0e41351	2026-12-10T02:18:50.809Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	04eff50215	2026-11-29T19:15:27Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	2d5ef2f6c1	2026-11-28T01:43:37Z
-viem	689fd5b292	2026-12-10T00:05:11.231Z
+viem	70d5083fd6	2026-12-10T02:24:46.534Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
