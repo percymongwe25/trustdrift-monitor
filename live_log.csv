@@ -13410,3 +13410,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T03:32:37Z,2026-12-09T22:31:48Z,300.8,openai,7.72.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T03:32:38Z,2026-12-10T02:43:20Z,49.3,@lexical/markdown,0.54.1-nightly.20261210.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T03:32:39Z,2026-12-10T02:44:18Z,48.3,@lexical/react,0.54.1-nightly.20261210.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T04:32:38Z,2026-12-10T03:51:47Z,40.8,lru-cache,11.6.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T04:32:38Z,2026-12-10T03:38:51Z,53.8,@astryxdesign/cli,0.7.23-canary.gf1b70c5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T04:32:39Z,2026-12-10T03:51:54Z,40.8,@replit/connectors-sdk,0.8.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T04:32:39Z,2026-12-10T04:13:51Z,18.8,@accio-ai/cli,0.1.70,OK,line,0,0,,dilei.lsy,False,False,30.0
+2026-12-10T04:32:39Z,2026-12-10T03:58:20Z,34.3,viem,0.0.0-pr-5733-b4f3bf6,OK,line,0,0,,GitHub Actions,True,True,30.0
