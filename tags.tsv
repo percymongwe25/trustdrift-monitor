@@ -1294,7 +1294,7 @@
 @lezer/yaml	7b736f5fec	2026-11-27T05:00:24Z
 @lg-tools/test-harnesses	951649e7ae	2026-11-27T05:00:24Z
 @liaoliaots/nestjs-redis	74808f5191	2026-11-27T05:00:24Z
-@libp2p/crypto	07b79837a8	2026-12-10T00:18:37.638Z
+@libp2p/crypto	81a645db8a	2026-12-10T05:00:58.386Z
 @libpg-query/parser	7f80253d7a	2026-11-29T01:35:38Z
 @libsql/hrana-client	3f7b053fba	2026-11-27T05:00:24Z
 @lifeomic/attempt	2cf98bf3cc	2026-11-27T05:00:24Z
@@ -1873,7 +1873,7 @@
 @react-native/assets-registry	6cc27ea75a	2026-12-07T12:48:48Z
 @react-native/babel-plugin-codegen	3766593bec	2026-12-10T04:43:42.341Z
 @react-native/babel-preset	5f2e12179b	2026-12-09T13:10:53.231Z
-@react-native/codegen	5f2e12179b	2026-12-09T13:09:26.416Z
+@react-native/codegen	3766593bec	2026-12-10T04:45:47.130Z
 @react-native/community-cli-plugin	5f2e12179b	2026-12-09T13:08:57.352Z
 @react-native/debugger-frontend	5f2e12179b	2026-12-09T13:10:53.018Z
 @react-native/debugger-shell	c429e88769	2026-12-09T13:08:43.204Z
@@ -1882,7 +1882,7 @@
 @react-native/eslint-plugin	3766593bec	2026-12-10T04:44:10.946Z
 @react-native/gradle-plugin	5f2e12179b	2026-12-09T13:09:54.352Z
 @react-native/jest-preset	5743444cc5	2026-12-09T13:10:38.769Z
-@react-native/js-polyfills	5f2e12179b	2026-12-09T13:09:02.858Z
+@react-native/js-polyfills	3766593bec	2026-12-10T04:45:33.822Z
 @react-native/metro-babel-transformer	5f2e12179b	2026-12-09T13:09:02.669Z
 @react-native/metro-config	5f2e12179b	2026-12-09T13:09:07.887Z
 @react-native/normalize-color	1acd5deb30	2026-11-27T08:52:51Z

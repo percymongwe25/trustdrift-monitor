@@ -13424,3 +13424,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T04:47:14Z,2026-12-10T04:44:28Z,2.8,@react-native/eslint-config,0.90.0-nightly-20261210-94234a4e9,OK,line,0,0,,GitHub Actions,True,True,14.6
 2026-12-10T04:47:15Z,2026-12-10T04:32:57Z,14.3,@fluentui/react-image,0.0.0-nightly-20261210-0409.1,OK,line,0,0,,uifabricteam,False,False,14.6
 2026-12-10T04:47:17Z,2026-12-10T04:41:49Z,5.5,@astryxdesign/cli,0.7.23-canary.g7b271cf,OK,line,0,0,,GitHub Actions,True,True,14.6
+2026-12-10T05:02:39Z,2026-12-10T04:45:47Z,16.9,@react-native/codegen,0.90.0-nightly-20261210-94234a4e9,OK,line,0,0,,GitHub Actions,True,True,15.5
+2026-12-10T05:02:40Z,2026-12-10T04:45:33Z,17.1,@react-native/js-polyfills,0.90.0-nightly-20261210-94234a4e9,OK,line,0,0,,GitHub Actions,True,True,15.5
+2026-12-10T05:02:40Z,2026-12-10T05:00:58Z,1.7,@libp2p/crypto,5.2.1-34ef0c0c4,OK,line,0,0,,GitHub Actions,True,True,15.5
