@@ -13647,3 +13647,50 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T13:33:34Z,2026-12-10T12:49:02Z,44.5,@scalar/nestjs-api-reference,1.2.48,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-10T13:33:34Z,2026-12-10T12:57:57Z,35.6,@posthog/rollup-plugin,1.8.1,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-10T13:33:34Z,2026-12-10T12:51:33Z,42.0,@scalar/fastify-api-reference,1.88.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-10T14:02:40Z,2026-12-10T13:45:59Z,16.7,playwright,1.66.0-beta-1796910216000,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:42Z,2026-12-10T13:47:22Z,15.3,@playwright/test,1.66.0-beta-1796910216000,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:44Z,2026-12-10T13:53:18Z,9.4,@tsdown/css,0.23.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:44Z,2026-12-10T12:51:54Z,70.8,@ai-zen/node-fetch-event-source,2.2.1,OK,line,0,0,,lzqcn,False,False,30.0
+2026-12-10T14:02:44Z,2026-12-10T13:34:23Z,28.4,@ai-zen/node-fetch-event-source,2.3.0,OK,line,0,0,,lzqcn,False,False,30.0
+2026-12-10T14:02:45Z,2026-12-10T12:33:28Z,89.3,@angular/google-maps,22.3.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T14:02:45Z,2026-12-10T12:34:09Z,88.6,@angular/google-maps,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T14:02:45Z,2026-12-10T12:51:08Z,71.6,@scalar/nextjs-api-reference,0.12.29,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:46Z,2026-12-10T12:46:17Z,76.5,@astryxdesign/cli,0.7.23-canary.g96387c9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:46Z,2026-12-10T13:37:59Z,24.8,@astryxdesign/cli,0.7.23-canary.g0e9cca0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:47Z,2026-12-10T12:36:30Z,86.3,react-native-css,0.0.0-nightly.5b3ebe1,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-10T14:02:48Z,2026-12-10T12:49:57Z,72.9,@medusajs/cache-redis,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:49Z,2026-12-10T13:43:45Z,19.1,@databases/sql,4.0.0-canary-26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:49Z,2026-12-10T12:51:30Z,71.3,@medusajs/event-bus-redis,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:49Z,2026-12-10T12:50:25Z,72.4,@medusajs/cache-inmemory,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:50Z,2026-12-10T12:50:29Z,72.3,@medusajs/event-bus-local,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:50Z,2026-12-10T12:50:46Z,72.1,@medusajs/file-s3,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:50Z,2026-12-10T12:49:56Z,72.9,@medusajs/api-key,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:50Z,2026-12-10T12:49:57Z,72.9,@medusajs/auth,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:51Z,2026-12-10T12:50:03Z,72.8,@medusajs/workflow-engine-redis,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:52Z,2026-12-10T12:49:51Z,73.0,@medusajs/locking-redis,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:52Z,2026-12-10T12:50:47Z,72.1,@medusajs/file-local,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:52Z,2026-12-10T12:49:58Z,72.9,@medusajs/file,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:52Z,2026-12-10T12:49:53Z,73.0,@medusajs/caching-redis,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:52Z,2026-12-10T12:42:10Z,80.7,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210123738-99d8fd9b9ac0b53d242280b67b4ec589b1382836,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:52Z,2026-12-10T13:17:31Z,45.4,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210131418-e9c338d401ff601a87aeac09a56267a263b8ad89,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:52Z,2026-12-10T13:24:15Z,38.6,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210132045-380f1fd4f7018f0fdcb904aa8bdd5a14112056e5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:54Z,2026-12-10T12:47:41Z,75.2,nitro-nightly,3.0.1-20261210-124420-f1478b87,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:54Z,2026-12-10T13:29:14Z,33.7,nitro-nightly,3.0.1-20261210-132452-fb5dafe2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:54Z,2026-12-10T13:35:42Z,27.2,nitro-nightly,3.0.1-20261210-133221-7b1b7d6e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:58Z,2026-12-10T12:33:17Z,89.7,@angular/aria,22.3.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T14:02:58Z,2026-12-10T12:33:57Z,89.0,@angular/aria,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T14:02:59Z,2026-12-10T12:49:31Z,73.5,@medusajs/test-utils,2.24.0-snapshot-20261210123751,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:02:59Z,2026-12-10T12:43:18Z,79.7,nuxt-og-image,7.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:03:03Z,2026-12-10T12:46:32Z,76.5,@jupyterlab/nbformat,4.7.0-rc.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:03:03Z,2026-12-10T12:34:03Z,89.0,@angular/cdk-experimental,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T14:03:03Z,2026-12-10T13:46:59Z,16.1,@kubb/plugin-faker,5.7.0-canary.20261210T134342,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:03:03Z,2026-12-10T13:56:17Z,6.8,@kubb/plugin-faker,5.7.0-canary.20261210T135135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:03:04Z,2026-12-10T13:49:28Z,13.6,@kubb/plugin-client,6.8.0-canary.20261210T134342,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:03:04Z,2026-12-10T13:56:24Z,6.7,@kubb/plugin-client,6.8.0-canary.20261210T135136,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:03:05Z,2026-12-10T13:18:51Z,44.2,@clerk/react-router,3.7.19-canary.v20261210131327,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:03:05Z,2026-12-10T13:55:46Z,7.3,@clerk/react-router,3.7.19-canary.v20261210134807,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:03:05Z,2026-12-10T13:24:42Z,38.4,@materializeinc/sql-pretty,26.55.0-dev.0.25912,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T14:03:07Z,2026-12-10T13:40:32Z,22.6,@tolgee/format-icu,7.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:03:07Z,2026-12-10T13:25:13Z,37.9,@cloudflare/vite-plugin,2.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:03:08Z,2026-12-10T13:26:34Z,36.6,rolldown-plugin-dts,0.31.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T14:03:09Z,2026-12-10T13:53:44Z,9.4,@clerk/react,6.21.0-canary.v20261210134807,OK,line,0,0,,GitHub Actions,True,True,30.0
