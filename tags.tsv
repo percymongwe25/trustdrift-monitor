@@ -197,7 +197,7 @@
 @applitools/logger	4797723dd8	2026-12-01T11:36:44Z
 @aptos-labs/aptos-cli	d6a3a85be4	2026-12-10T05:11:39.525Z
 @aptos-labs/aptos-client	37749f3688	2026-12-09T22:44:08.734Z
-@archildata/api-types	c1116bbbb9	2026-12-10T00:27:33.516Z
+@archildata/api-types	d49993f215	2026-12-10T17:28:57.254Z
 @architect/asap	16a8296241	2026-11-27T05:00:24Z
 @architect/parser	e07d1cde91	2026-11-27T05:00:24Z
 @arcjet/cache	1fc030947c	2026-11-27T05:00:24Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	0ff471f5e2	2026-12-10T11:50:21.317Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	55e90a7245	2026-12-10T15:40:11.871Z
+@astryxdesign/cli	ab00c41574	2026-12-10T16:33:21.089Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	78dc96bd80	2026-12-10T16:35:42.406Z
-@clerk/react-router	8386cab6f5	2026-12-10T14:13:08.414Z
+@clerk/react-router	c942dd6343	2026-12-10T17:05:46.026Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -847,7 +847,7 @@
 @durable-streams/client	58fc342d15	2026-11-27T05:00:24Z
 @durable-streams/server	c0c10bca57	2026-11-27T05:00:24Z
 @dynamic-labs-wallet/forward-mpc-client	3de527eb58	2026-11-27T05:00:24Z
-@dynamic-labs/sdk-api-core	5e84ced9ab	2026-12-10T05:49:41.950Z
+@dynamic-labs/sdk-api-core	c4fb624d71	2026-12-10T15:54:34.443Z
 @e18e/eslint-plugin	a0606cdb43	2026-11-29T01:35:38Z
 @e2b/cli	4d06537dbb	2026-11-28T09:41:03Z
 @earendil-works/pi-client	f24908651f	2026-11-29T01:35:38Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	0325a061eb	2026-12-08T13:15:36.054Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
-@graphql-mesh/string-interpolation	6a5137b17d	2026-12-10T15:55:22.258Z
+@graphql-mesh/string-interpolation	4f833b2832	2026-12-10T16:58:53.361Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1262,8 +1262,8 @@
 @koa/router	e0015c11cf	2026-11-27T05:00:24Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	5724aa3582	2026-12-10T14:16:56.560Z
-@kubb/plugin-faker	5d0b49e842	2026-12-10T14:22:00.945Z
+@kubb/plugin-client	f12e2c4b45	2026-12-10T17:28:07.378Z
+@kubb/plugin-faker	be40628dd8	2026-12-10T17:28:10.027Z
 @kubernetes/client-node	2c802da93a	2026-11-29T01:35:38Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1794,7 +1794,7 @@
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	971be71570	2026-12-09T17:17:28.212Z
+@prismicio/client	c8106be34e	2026-12-10T17:24:51.501Z
 @privy-io/api-types	bcb99574a2	2026-12-04T19:52:16Z
 @privy-io/expo	3968d897d5	2026-12-08T18:45:01.219Z
 @privy-io/js-sdk-core	cba9514cac	2026-12-08T18:45:28.752Z
@@ -1817,7 +1817,7 @@
 @progress/kendo-angular-pdf-export	545c920e5c	2026-11-27T17:19:10Z
 @progress/kendo-angular-popup	759da9056a	2026-12-10T15:28:23.169Z
 @progress/kendo-angular-progressbar	6585b7730c	2026-11-27T17:18:18Z
-@progress/kendo-angular-schematics	566ae1786c	2026-12-10T15:30:04.917Z
+@progress/kendo-angular-schematics	80e19b6e1e	2026-12-10T16:52:08.918Z
 @progress/kendo-angular-treeview	1ac4a53758	2026-11-27T17:19:55Z
 @progress/kendo-angular-upload	621ebbbf30	2026-11-27T17:18:24Z
 @progress/kendo-angular-utils	5529f99c0c	2026-11-27T17:21:19Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	6a822034cb	2026-12-10T14:14:09.785Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	6197f11a0d	2026-12-10T14:11:22.869Z
-@strapi/logger	1808a6c8c9	2026-12-10T15:20:25.030Z
-@strapi/typescript-utils	1808a6c8c9	2026-12-10T15:19:47.769Z
+@strapi/logger	a536ac8f36	2026-12-10T17:30:07.567Z
+@strapi/typescript-utils	a536ac8f36	2026-12-10T17:31:09.995Z
 @streamdown/math	f24908651f	2026-12-09T10:17:08.730Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
