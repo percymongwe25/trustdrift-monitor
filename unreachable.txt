@@ -1,11 +1,3 @@
-fb-watchman
-@supabase/auth-js
-color
-json-schema-to-ts
-fast-string-truncated-width
-fast-string-width
-reflect-metadata
-rrweb-cssom
 effect
 mdast-util-mdx-jsx
 @sindresorhus/merge-streams
@@ -106,4 +98,12 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
+memfs
 @octokit/endpoint
+hoist-non-react-statics
+@babel/plugin-transform-modules-umd
+got
+util
+stream-shift
+string-argv
+v8-compile-cache-lib

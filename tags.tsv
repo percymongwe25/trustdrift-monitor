@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	56748ed4b2	2026-12-10T08:15:13.606Z
-@ckeditor/ckeditor5-format-painter	afd040ba47	2026-12-09T01:16:02.738Z
+@ckeditor/ckeditor5-format-painter	56748ed4b2	2026-12-10T08:15:07.313Z
 @ckeditor/ckeditor5-image	56748ed4b2	2026-12-10T08:18:27.485Z
 @ckeditor/ckeditor5-markdown-gfm	56748ed4b2	2026-12-10T08:12:21.319Z
 @ckeditor/ckeditor5-remove-format	56748ed4b2	2026-12-10T08:12:01.726Z
@@ -2968,7 +2968,7 @@
 @usewaypoint/document-core	84ecd06228	2026-11-27T08:52:51Z
 @usewaypoint/email-builder	c64aead384	2026-11-27T08:52:51Z
 @uwdata/mosaic-sql	5a52f2ae57	2026-11-27T08:52:51Z
-@vaadin/date-picker	5bb2184ec7	2026-12-03T09:04:24Z
+@vaadin/date-picker	bf5bba0920	2026-12-10T08:01:05.536Z
 @vaadin/date-time-picker	9d739e968f	2026-11-27T14:48:25Z
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
@@ -4311,7 +4311,7 @@ fast-string-truncated-width	69d6b79081	2026-11-27T18:37:23Z
 fast-string-width	d6a3a85be4	2026-11-27T18:37:23Z
 fast-xml-builder	e4fafcf5f3	2026-11-27T18:37:23Z
 fast-xml-parser	e6d458dc58	2026-11-27T18:37:23Z
-fastify-plugin	9638705a96	2026-11-27T18:37:23Z
+fastify-plugin	e8e653201d	2026-12-10T09:01:29.726Z
 fastpriorityqueue	69ec026f6f	2026-11-27T18:37:23Z
 fastq	3dadd63159	2026-11-27T18:37:23Z
 fathom-typescript	94f777333a	2026-11-27T18:37:23Z

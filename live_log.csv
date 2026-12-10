@@ -13507,3 +13507,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T09:02:53Z,2026-12-10T07:55:37Z,67.3,@medusajs/file,2.24.0-preview-20261210074528,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T09:02:54Z,2026-12-10T07:55:25Z,67.5,@medusajs/caching-redis,2.24.0-preview-20261210074528,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T09:02:54Z,2026-12-10T07:55:27Z,67.5,@medusajs/test-utils,2.24.0-preview-20261210074528,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T09:32:40Z,2026-12-10T09:01:29Z,31.2,fastify-plugin,7.0.0-rc.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T09:32:40Z,2026-12-10T08:01:18Z,91.4,@ckeditor/ckeditor5-format-painter,49.3.0-alpha.1,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-10T09:32:40Z,2026-12-10T08:15:07Z,77.6,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261210.1,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-10T09:32:42Z,2026-12-10T08:01:05Z,91.6,@vaadin/date-picker,25.3.9,OK,line,0,0,,vaadin-owner,False,False,30.0
