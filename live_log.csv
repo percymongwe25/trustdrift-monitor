@@ -13440,3 +13440,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T05:32:51Z,2026-12-10T04:44:28Z,48.4,@react-native/asset-utils,0.90.0-nightly-20261210-94234a4e9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T05:32:51Z,2026-12-10T04:45:46Z,47.1,@react-native/jest-preset,0.90.0-nightly-20261210-94234a4e9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T05:32:51Z,2026-12-10T04:57:50Z,35.0,@rsbuild/core,2.3.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T06:02:38Z,2026-12-10T05:22:02Z,40.6,playwright,1.66.0-alpha-2026-12-10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T06:02:39Z,2026-12-10T05:22:05Z,40.6,@playwright/test,1.66.0-alpha-2026-12-10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T06:02:42Z,2026-12-10T05:32:41Z,30.0,@openai/codex-responses-api-proxy,0.177.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T06:02:42Z,2026-12-10T05:38:32Z,24.2,@openai/codex-responses-api-proxy,0.177.0-alpha.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T06:02:42Z,2026-12-10T04:52:55Z,69.8,@mintlify/cli,4.1.156,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T06:02:47Z,2026-12-10T05:49:41Z,13.1,@dynamic-labs/sdk-api-core,0.228.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T06:02:47Z,2026-12-10T04:49:03Z,73.7,mint,4.3.156,OK,line,0,0,,GitHub Actions,True,False,30.0
