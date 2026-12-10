@@ -13407,3 +13407,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T03:02:51Z,2026-12-10T02:10:50Z,52.0,@stripe/cli,1.56.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T03:02:51Z,2026-12-10T02:51:53Z,11.0,google-closure-compiler,20261208.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T03:02:52Z,2026-12-10T02:51:00Z,11.9,google-closure-compiler-java,20261208.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:32:37Z,2026-12-09T22:31:48Z,300.8,openai,7.72.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:32:38Z,2026-12-10T02:43:20Z,49.3,@lexical/markdown,0.54.1-nightly.20261210.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T03:32:39Z,2026-12-10T02:44:18Z,48.3,@lexical/react,0.54.1-nightly.20261210.0,OK,line,0,0,,GitHub Actions,True,True,30.0

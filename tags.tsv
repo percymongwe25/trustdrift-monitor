@@ -1282,8 +1282,8 @@
 @launchdarkly/session-replay	f47ddea537	2026-11-27T05:00:24Z
 @ledgerhq/cryptoassets-evm-signatures	5be3363583	2026-11-27T05:00:24Z
 @lexical/file	69445a3aec	2026-11-27T05:00:24Z
-@lexical/markdown	92eee7d63b	2026-12-09T02:38:45.842Z
-@lexical/react	92eee7d63b	2026-12-09T02:41:53.308Z
+@lexical/markdown	def64ad327	2026-12-10T02:43:20.749Z
+@lexical/react	def64ad327	2026-12-10T02:44:18.289Z
 @lezer/common	a07c57332c	2026-11-27T05:00:24Z
 @lezer/css	25639a8cb1	2026-11-27T05:00:24Z
 @lezer/generator	2a6bcb38bf	2026-11-27T05:00:24Z
@@ -5450,7 +5450,7 @@ onecolor	90147a7ff5	2026-11-28T01:43:37Z
 oneline	8020a1a0ec	2026-11-28T01:43:37Z
 onnxruntime-common	77076a3afa	2026-11-28T01:43:37Z
 open-color	8d6dbc581c	2026-11-28T01:43:37Z
-openai	db6dab6620	2026-12-05T04:31:40Z
+openai	e2e10ead0d	2026-12-09T22:31:48.603Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
