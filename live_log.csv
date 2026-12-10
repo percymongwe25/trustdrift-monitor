@@ -13575,3 +13575,31 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T12:03:02Z,2026-12-10T11:57:27Z,5.6,nitro-nightly,3.0.1-20261210-115407-4d335c23,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-10T12:03:06Z,2026-12-10T11:49:14Z,13.9,@astrojs/vue,7.1.7,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-10T12:03:07Z,2026-12-10T12:01:07Z,2.0,resend,6.43.2-preview-oidc-tokens.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-10T12:32:41Z,2026-12-10T11:32:01Z,60.7,@tanstack/vue-virtual,3.13.60,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:41Z,2026-12-10T11:48:48Z,43.9,@astrojs/language-server,2.17.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:43Z,2026-12-10T12:20:53Z,11.8,@rollup/plugin-typescript,12.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:43Z,2026-12-10T11:49:05Z,43.6,@astrojs/react,7.1.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:45Z,2026-12-10T11:50:41Z,42.1,@astrojs/runtime,0.1.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:45Z,2026-12-10T11:50:21Z,42.4,@astrojs/vite-plugin-astro,0.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:45Z,2026-12-10T11:24:53Z,67.9,fast-jwt,6.3.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:45Z,2026-12-10T11:41:07Z,51.6,@trigger.dev/build,4.9.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:46Z,2026-12-10T11:38:39Z,54.1,@trigger.dev/schema-to-json,4.9.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:46Z,2026-12-10T11:58:01Z,34.7,@univerjs/sheets-numfmt,1.7.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:48Z,2026-12-10T12:02:33Z,30.2,@univerjs/sheets-numfmt-ui,1.7.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:48Z,2026-12-10T12:30:16Z,2.5,@angular/material-moment-adapter,22.3.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T12:32:48Z,2026-12-10T11:29:28Z,63.3,@prisma/management-api-sdk,1.114.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T12:32:48Z,2026-12-10T11:58:00Z,34.8,@netlify/cache,4.2.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:48Z,2026-12-10T11:32:53Z,59.9,proxy-chain,3.0.4-beta.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:49Z,2026-12-10T11:59:04Z,33.7,@netlify/images,2.0.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:49Z,2026-12-10T12:05:31Z,27.3,@ai-zen/node-fetch-event-source,2.2.0,OK,line,0,0,,lzqcn,False,False,30.0
+2026-12-10T12:32:49Z,2026-12-10T12:22:30Z,10.3,@vercel/cli-support,68.8.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T12:32:49Z,2026-12-10T12:15:55Z,16.9,@univerjs-pro/collaboration-client,1.7.0-alpha.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T12:32:51Z,2026-12-10T12:23:33Z,9.3,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210122014-c0bd994df841e590620d6edb46fbfc04b36abfdb,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:51Z,2026-12-10T12:28:11Z,4.7,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210122439-3864beec3dfb8cf024b6b216319eaa4abec25637,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:51Z,2026-12-10T12:32:13Z,0.6,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210122832-0d2ed54ba4c2f4545c898b89f5a884e74f227cb0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:52Z,2026-12-10T12:14:37Z,18.3,@univerjs-pro/exchange-client,1.7.0-alpha.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T12:32:52Z,2026-12-10T12:15:33Z,17.3,@univerjs-pro/sheets-exchange-client,1.7.0-alpha.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T12:32:53Z,2026-12-10T12:15:28Z,17.4,@univerjs-pro/docs-exchange-client,1.7.0-alpha.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T12:32:53Z,2026-12-10T12:16:45Z,16.1,@limrun/api,0.92.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T12:32:54Z,2026-12-10T12:01:33Z,31.4,@redocly/cli-otel,0.5.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T12:32:54Z,2026-12-10T12:29:53Z,3.0,@angular/cdk-experimental,22.3.3,OK,line,0,0,,google-wombot,False,False,30.0
