@@ -14135,3 +14135,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T22:32:53Z,2026-12-10T21:49:35Z,43.3,@medusajs/test-utils,2.24.0-preview-20261210214139,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T22:32:53Z,2026-12-10T22:11:09Z,21.7,@libp2p/crypto,5.2.1-10bcfec23,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T22:32:55Z,2026-12-10T21:23:07Z,69.8,@callstack/repack-dev-server,5.5.1-canary-20261210211747,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T23:02:39Z,2026-12-10T22:27:27Z,35.2,playwright,1.66.0-beta-1796938977000,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T23:02:41Z,2026-12-10T22:24:40Z,38.0,@playwright/test,1.66.0-beta-1796938977000,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T23:02:45Z,2026-12-10T22:55:37Z,7.1,@wordpress/npm-package-json-lint-config,5.40.2,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-10T23:02:45Z,2026-12-10T22:58:35Z,4.2,@wordpress/e2e-test-utils-playwright,1.40.2,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-10T23:02:46Z,2026-12-10T22:57:01Z,5.8,@wordpress/server-side-render,6.16.2,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-10T23:02:47Z,2026-12-10T21:40:35Z,82.2,@cornerstonejs/dicom-image-loader,5.29.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T23:02:47Z,2026-12-10T22:01:46Z,61.0,@cornerstonejs/dicom-image-loader,5.29.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T23:02:48Z,2026-12-10T22:55:08Z,7.7,@wordpress/image-cropper,1.4.2,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-10T23:02:49Z,2026-12-10T21:44:29Z,78.3,@angular/pwa,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-10T23:02:49Z,2026-12-10T22:57:51Z,5.0,@wordpress/interactivity-router,2.40.2,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-10T23:02:50Z,2026-12-10T21:59:41Z,63.2,@clerk/react-router,3.7.20-canary.v20261210215404,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T23:02:51Z,2026-12-10T21:17:01Z,105.8,@materializeinc/sql-pretty,26.55.0-dev.0.25923,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T23:02:51Z,2026-12-10T21:24:13Z,98.6,@materializeinc/sql-pretty,26.55.0-dev.0.25924,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T23:02:51Z,2026-12-10T22:40:31Z,22.3,@materializeinc/sql-pretty,26.55.0-dev.0.25925,OK,line,0,0,,def-,False,False,30.0
+2026-12-10T23:02:53Z,2026-12-10T21:25:37Z,97.3,resend,6.43.2,OK,line,0,0,,GitHub Actions,True,True,30.0
