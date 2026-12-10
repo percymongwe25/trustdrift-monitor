@@ -90,8 +90,8 @@
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	4341c6887c	2026-12-10T19:48:25.931Z
-@analogjs/vite-plugin-angular	ab4c71c7e4	2026-12-10T14:24:20.886Z
-@analogjs/vitest-angular	ab4c71c7e4	2026-12-10T14:24:09.906Z
+@analogjs/vite-plugin-angular	d6647c264c	2026-12-10T20:28:42.434Z
+@analogjs/vitest-angular	d6647c264c	2026-12-10T20:28:00.628Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -142,7 +142,7 @@
 @angular/pwa	93b1e5467b	2026-12-10T20:02:28.242Z
 @angular/router	8d70e5ad92	2026-12-10T00:25:43.451Z
 @angular/service-worker	900f63b763	2026-12-10T00:25:45.742Z
-@angular/ssr	a9da0ecd2c	2026-12-09T20:33:49.014Z
+@angular/ssr	f2a8334ca2	2026-12-10T20:04:33.052Z
 @angular/upgrade	440d8dfccc	2026-11-27T05:00:24Z
 @angular/youtube-player	4930c911d3	2026-11-27T05:00:24Z
 @ankhorage/color-theory	fc7a33aa7b	2026-11-27T05:00:24Z
@@ -268,7 +268,7 @@
 @aws-sdk/client-bedrock-runtime	85ec39a7bc	2026-12-10T19:47:35.969Z
 @aws-sdk/client-cloudformation	6d21385285	2026-12-10T19:46:06.053Z
 @aws-sdk/client-cloudfront	de557fdf8c	2026-12-10T19:48:07.043Z
-@aws-sdk/client-cloudtrail	eb87367189	2026-12-09T19:43:09.532Z
+@aws-sdk/client-cloudtrail	c129b84b4f	2026-12-10T19:46:35.783Z
 @aws-sdk/client-cloudwatch	59a3712664	2026-12-10T19:47:14.162Z
 @aws-sdk/client-cloudwatch-logs	777fa48a25	2026-12-10T19:46:14.231Z
 @aws-sdk/client-codebuild	c129b84b4f	2026-12-10T19:48:14.550Z
@@ -3138,7 +3138,7 @@
 @wordpress/interactivity-router	ae9fd8797e	2026-12-10T20:12:27.940Z
 @wordpress/latex-to-mathml	5ab22d0f49	2026-11-27T08:52:51Z
 @wordpress/npm-package-json-lint-config	5df92bf078	2026-12-02T16:32:11Z
-@wordpress/priority-queue	cb34ba644e	2026-12-02T16:32:43Z
+@wordpress/priority-queue	65236db56e	2026-12-10T20:12:43.909Z
 @wordpress/router	0bf14c3acc	2026-11-27T08:52:51Z
 @wordpress/server-side-render	46b9b9d516	2026-12-10T20:11:48.886Z
 @wordpress/stylelint-config	61f3392060	2026-12-02T16:33:04Z
@@ -3560,7 +3560,7 @@ bootstrap-sass	45a15d85fb	2026-11-27T18:37:23Z
 bootstrap.native	fd633c58c2	2026-12-10T09:41:54.585Z
 bourbon	0cbae67b6b	2026-11-27T18:37:23Z
 bower-config	3c30ec98af	2026-11-27T18:37:23Z
-bplist-parser	3e0ecdd3a7	2026-11-27T18:37:23Z
+bplist-parser	69ec026f6f	2026-12-10T20:14:08.110Z
 broccoli-babel-transpiler	b5ebdc69ab	2026-11-27T18:37:23Z
 broccoli-clean-css	9d5ec7bdad	2026-11-27T18:37:23Z
 broccoli-file-creator	2872c2eec4	2026-11-27T18:37:23Z

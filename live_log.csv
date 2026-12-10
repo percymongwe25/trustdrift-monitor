@@ -14063,3 +14063,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T20:23:58Z,2026-12-10T19:48:22Z,35.6,@aws-sdk/client-eks,3.1189.0,OK,line,0,0,,aws-sdk-bot,False,False,20.8
 2026-12-10T20:23:58Z,2026-12-10T19:49:24Z,34.6,@aws-sdk/client-kendra,3.1189.0,OK,line,0,0,,aws-sdk-bot,False,False,20.8
 2026-12-10T20:23:58Z,2026-12-10T19:48:14Z,35.7,@aws-sdk/client-codebuild,3.1189.0,OK,line,0,0,,aws-sdk-bot,False,False,20.8
+2026-12-10T20:36:15Z,2026-12-10T20:14:08Z,22.1,bplist-parser,0.8.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,12.8
+2026-12-10T20:36:15Z,2026-12-10T19:46:35Z,49.7,@aws-sdk/client-cloudtrail,3.1189.0,OK,line,0,0,,aws-sdk-bot,False,False,12.8
+2026-12-10T20:36:22Z,2026-12-10T20:28:42Z,7.7,@analogjs/vite-plugin-angular,3.1.1-beta.3,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-10T20:36:24Z,2026-12-10T20:04:33Z,31.9,@angular/ssr,21.2.33,OK,line,0,0,,google-wombot,False,False,12.8
+2026-12-10T20:36:25Z,2026-12-10T20:28:00Z,8.4,@analogjs/vitest-angular,3.1.1-beta.3,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-10T20:36:25Z,2026-12-10T20:12:43Z,23.7,@wordpress/priority-queue,3.51.1,OK,line,0,0,,gutenbergplugin,False,False,12.8
