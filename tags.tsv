@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	0ff471f5e2	2026-12-10T11:50:21.317Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	c28a3a02e4	2026-12-10T14:40:37.099Z
+@astryxdesign/cli	55e90a7245	2026-12-10T15:40:11.871Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -700,7 +700,7 @@
 @danielmoncada/angular-datetime-picker	01ba62e76f	2026-11-27T05:00:24Z
 @darabonba/typescript	3fc7e1f357	2026-11-27T05:00:24Z
 @darraghor/eslint-plugin-nestjs-typed	8ea139f422	2026-11-27T05:00:24Z
-@databases/sql	3bf4d17c6b	2026-12-10T14:30:49.945Z
+@databases/sql	4541e60128	2026-12-10T15:23:49.875Z
 @databricks/databricks-sql-kernel-linux-arm64-gnu	eff56ec294	2026-12-09T04:38:19.393Z
 @databricks/databricks-sql-kernel-linux-x64-gnu	eff56ec294	2026-12-09T04:38:30.310Z
 @databricks/databricks-sql-kernel-linux-x64-musl	e88be107ec	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	0325a061eb	2026-12-08T13:15:36.054Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
-@graphql-mesh/string-interpolation	2f20ed5cd8	2026-12-10T15:02:43.824Z
+@graphql-mesh/string-interpolation	6a5137b17d	2026-12-10T15:55:22.258Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1576,7 +1576,7 @@
 @nodelib/fs.stat	1e2a2dc6ff	2026-11-27T05:00:24Z
 @nomicfoundation/hardhat-mocha	a2eab543d5	2026-11-27T05:00:24Z
 @notionhq/client	75649386d7	2026-12-09T18:00:51.078Z
-@notionhq/notion-mcp-server	8779a2c26a	2026-11-29T01:35:38Z
+@notionhq/notion-mcp-server	ebbf427d1f	2026-12-10T15:30:04.834Z
 @npmcli/agent	d1e793fb35	2026-11-27T05:00:24Z
 @npmcli/config	3c805e9d6a	2026-11-29T01:35:38Z
 @npmcli/git	9d856d435e	2026-11-29T01:35:38Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	9ee45132c3	2026-12-10T11:29:28.810Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	f3209ae0a0	2026-12-08T10:42:02.560Z
+@prisma/orm-family-sql	4bf3d3852f	2026-12-10T15:58:09.286Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -1817,7 +1817,7 @@
 @progress/kendo-angular-pdf-export	545c920e5c	2026-11-27T17:19:10Z
 @progress/kendo-angular-popup	275e1366b9	2026-12-09T17:29:51.018Z
 @progress/kendo-angular-progressbar	6585b7730c	2026-11-27T17:18:18Z
-@progress/kendo-angular-schematics	14fdd583ab	2026-12-09T17:30:44.138Z
+@progress/kendo-angular-schematics	566ae1786c	2026-12-10T15:30:04.917Z
 @progress/kendo-angular-treeview	1ac4a53758	2026-11-27T17:19:55Z
 @progress/kendo-angular-upload	621ebbbf30	2026-11-27T17:18:24Z
 @progress/kendo-angular-utils	5529f99c0c	2026-11-27T17:21:19Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	96746b28b2	2026-12-03T00:55:39Z
-@vercel/cli-support	9b1da0af77	2026-12-10T12:22:30.190Z
+@vercel/cli-support	f26831a206	2026-12-10T15:58:31.020Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	6cf2c7af96	2026-12-08T13:59:52.695Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -4971,7 +4971,7 @@ level-iterator-stream	db20a940e3	2026-11-27T18:37:23Z
 lex-parser	82a107aca2	2026-11-27T18:37:23Z
 libpg-query	91dbccf656	2026-11-27T18:37:23Z
 lie	4b3291d985	2026-11-27T18:37:23Z
-light-my-request	c6d66fbb70	2026-12-10T15:22:05.273Z
+light-my-request	6b95e3b98b	2026-12-10T15:22:05.273Z
 lightningcss	2899375cc8	2026-11-29T01:35:38Z
 lil-http-terminator	d6dc4b8c41	2026-11-27T18:37:23Z
 lil-uuid	045f1e29ca	2026-11-27T18:37:23Z

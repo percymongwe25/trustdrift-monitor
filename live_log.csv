@@ -13756,3 +13756,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T15:23:25Z,2026-12-10T15:03:12Z,20.2,graphql-tag,2.13.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T15:23:26Z,2026-12-10T15:13:54Z,9.5,groq,7.1.0-next.44,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T15:23:27Z,2026-12-10T15:10:57Z,12.5,@pandacss/config,2.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:02:42Z,2026-12-10T15:58:31Z,4.2,@vercel/cli-support,68.10.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T16:02:43Z,2026-12-10T15:40:11Z,22.5,@astryxdesign/cli,0.7.23-canary.gad2dd14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:02:44Z,2026-12-10T15:23:49Z,38.9,@databases/sql,4.0.0-canary-28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:02:44Z,2026-12-10T15:30:04Z,32.7,@notionhq/notion-mcp-server,2.6.2,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-10T16:02:45Z,2026-12-10T15:30:04Z,32.7,@progress/kendo-angular-schematics,27.0.1-develop.6,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-10T16:02:45Z,2026-12-10T15:46:28Z,16.3,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210154305-ef43125d0e8714f6858f8e6038e9e3ecd4320f55,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:02:45Z,2026-12-10T15:55:22Z,7.4,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210155220-50a9f0ead9ef253a7314d35b53873802ade6da1f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-10T16:02:46Z,2026-12-10T15:58:09Z,4.6,@prisma/orm-family-sql,8.0.1-dev.61,OK,line,0,0,,GitHub Actions,True,True,30.0
