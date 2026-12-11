@@ -14724,3 +14724,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T18:02:46Z,2026-12-11T17:07:38Z,55.1,@supabase/cli-linux-x64,4.0.0-next.115,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T18:02:46Z,2026-12-11T17:15:02Z,47.7,@supabase/cli-linux-x64,3.7.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T18:02:46Z,2026-12-11T17:51:05Z,11.7,@clerk/react,6.22.0-canary.v20261211174655,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T18:32:40Z,2026-12-11T18:20:17Z,12.4,tough-cookie,6.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T18:32:41Z,2026-12-11T18:31:36Z,1.1,@loaders.gl/images,5.0.7,OK,line,0,0,,GitHub Actions,True,True,30.0
