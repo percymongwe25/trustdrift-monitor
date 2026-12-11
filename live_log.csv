@@ -14726,3 +14726,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T18:02:46Z,2026-12-11T17:51:05Z,11.7,@clerk/react,6.22.0-canary.v20261211174655,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T18:32:40Z,2026-12-11T18:20:17Z,12.4,tough-cookie,6.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T18:32:41Z,2026-12-11T18:31:36Z,1.1,@loaders.gl/images,5.0.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T19:02:39Z,2026-12-11T18:34:02Z,28.6,@trigger.dev/schema-to-json,0.0.0-prerelease-buildvars-20261211183033,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T19:02:41Z,2026-12-11T17:46:51Z,75.8,apps,0.0.1-beta.152,OK,line,0,0,,rhyssullivan,False,False,30.0

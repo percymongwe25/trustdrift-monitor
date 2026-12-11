@@ -2575,7 +2575,7 @@
 @trezor/crypto-utils	fdca1adae4	2026-11-27T08:52:51Z
 @trezor/websocket-client	fdca1adae4	2026-11-27T08:52:51Z
 @trigger.dev/build	e58b1ec533	2026-12-11T16:49:59.693Z
-@trigger.dev/schema-to-json	c3a21d0b59	2026-12-11T16:48:27.964Z
+@trigger.dev/schema-to-json	d3cba231cf	2026-12-11T18:34:02.020Z
 @trpc/client	1d5e1a47f3	2026-12-11T16:05:49.763Z
 @trpc/server	1d5e1a47f3	2026-12-11T16:06:45.505Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
@@ -3278,7 +3278,7 @@ appium-remote-debugger	552bd7c53b	2026-12-10T17:43:13.980Z
 appium-uiautomator2-server	d16121d8f5	2026-12-11T13:45:31.197Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
-apps	8bc8fc1e58	2026-12-07T18:43:12Z
+apps	341f08a6ef	2026-12-11T17:46:51.084Z
 archiver-zip-encrypted	0ff4cd303a	2026-11-29T01:35:38Z
 archy	b642f7bd9c	2026-11-27T08:52:51Z
 arg	d1e793fb35	2026-11-29T01:35:38Z
@@ -6539,7 +6539,7 @@ talt	f94495ddd3	2026-11-28T01:43:37Z
 tap	e5508287e0	2026-11-28T01:43:37Z
 tap-parser	3dff27a4ed	2026-11-28T01:43:37Z
 tap-yaml	4ab3715386	2026-11-28T01:43:37Z
-tape	0032c70a29	2026-11-29T01:35:38Z
+tape	71e99b0b4d	2026-11-29T01:35:38.000Z
 tar-fs	1647577e30	2026-11-29T01:35:38Z
 tar-mini	86216e164a	2026-11-28T01:43:37Z
 tar-stream	4b3291d985	2026-11-28T01:43:37Z
