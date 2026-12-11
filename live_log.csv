@@ -14736,3 +14736,29 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T19:32:40Z,2026-12-11T18:21:56Z,70.7,nitro-nightly,3.0.1-20261211-181938-6d8bef6b,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T19:32:40Z,2026-12-11T18:56:15Z,36.4,nitro-nightly,3.0.1-20261211-185427-d6198558,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T19:32:45Z,2026-12-11T18:17:04Z,75.7,@oh-my-pi/pi-coding-agent,19.5.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:40Z,2026-12-11T19:31:55Z,30.7,tensorlake,0.6.1,OK,overall,3,0,att_dropped,GitHub Actions,True,False,30.0
+2026-12-11T20:02:42Z,2026-12-11T19:40:36Z,22.1,eslint,10.17.0,OK,line,0,0,,eslintbot,False,False,30.0
+2026-12-11T20:02:46Z,2026-12-11T19:52:08Z,10.6,minimizer-webpack-plugin,5.16.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:47Z,2026-12-11T17:36:55Z,145.9,@salesforce/plugin-auth,6.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:48Z,2026-12-11T18:37:25Z,85.4,circuit-json,0.0.568,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:48Z,2026-12-11T18:41:45Z,81.0,circuit-json,0.0.569,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:48Z,2026-12-11T18:35:01Z,87.8,@atproto/oauth-client-node,0.6.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:48Z,2026-12-11T19:53:29Z,9.3,windmill-client,1.908.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:49Z,2026-12-11T17:39:58Z,142.8,@clerk/react-router,3.7.20-canary.v20261211172552,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:49Z,2026-12-11T17:50:45Z,132.1,@clerk/react-router,3.7.20-canary.v20261211174655,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:49Z,2026-12-11T18:07:50Z,115.0,@clerk/react-router,3.7.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:49Z,2026-12-11T18:08:08Z,114.7,@clerk/react-router,3.7.21-canary.v20261211180327,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:49Z,2026-12-11T18:52:09Z,70.7,@clerk/react-router,3.7.21-canary.v20261211184709,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:50Z,2026-12-11T18:46:33Z,76.3,@materializeinc/sql-pretty,26.56.0-dev.0.25948,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T20:02:51Z,2026-12-11T19:33:00Z,29.8,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:51Z,2026-12-11T19:32:47Z,30.1,@angular-eslint/eslint-plugin,22.8.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:52Z,2026-12-11T19:32:48Z,30.1,@angular-eslint/eslint-plugin-template,22.8.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:52Z,2026-12-11T19:32:16Z,30.6,@angular-eslint/utils,22.8.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:53Z,2026-12-11T19:33:07Z,29.8,@angular-eslint/template-parser,22.8.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:53Z,2026-12-11T18:08:10Z,114.7,@clerk/react,6.22.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:53Z,2026-12-11T18:08:56Z,113.9,@clerk/react,6.22.1-canary.v20261211180327,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:53Z,2026-12-11T18:53:30Z,69.4,@clerk/react,6.22.1-canary.v20261211184709,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:54Z,2026-12-11T19:22:43Z,40.2,@vercel/gatsby-plugin-vercel-builder,2.2.98-snapshot-42c6effb3b02,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T20:02:54Z,2026-12-11T19:34:01Z,28.9,@angular-eslint/builder,22.8.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:55Z,2026-12-11T19:32:35Z,30.3,@angular-eslint/schematics,22.8.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T20:02:56Z,2026-12-11T19:34:01Z,28.9,angular-eslint,22.8.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.0
