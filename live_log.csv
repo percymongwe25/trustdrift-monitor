@@ -14195,3 +14195,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T00:33:18Z,2026-12-10T23:23:08Z,70.2,@11ty/eleventy-dev-server,3.0.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T00:33:19Z,2026-12-10T22:54:58Z,98.4,@wordpress/stylelint-config,23.32.2,OK,line,0,1,maint_added,gutenbergplugin,False,False,30.0
 2026-12-11T00:33:19Z,2026-12-11T00:05:56Z,27.4,@vercel/react-router,1.3.8-snapshot-4e8f63fb001c,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T01:02:39Z,2026-12-11T00:25:22Z,37.3,@next/env,16.6.0-canary.12,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T01:02:39Z,2026-12-11T00:34:22Z,28.3,next,16.6.0-canary.12,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T01:02:54Z,2026-12-11T00:23:39Z,39.3,@next/eslint-plugin-next,16.6.0-canary.12,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T01:02:55Z,2026-12-11T00:23:28Z,39.5,eslint-config-next,16.6.0-canary.12,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T01:02:56Z,2026-12-11T00:41:42Z,21.2,@angular/fire,22.0.1-canary.20261209001847.sha-8ee2bb8,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-11T01:02:57Z,2026-12-11T00:50:56Z,12.0,@kubb/plugin-faker,5.7.0-canary.20261211T004813,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T01:02:58Z,2026-12-11T00:50:06Z,12.9,@kubb/plugin-client,6.9.0-canary.20261211T004814,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T01:02:59Z,2026-12-10T23:08:31Z,114.5,@nkzw/oxlint-config,4.1.2,OK,line,0,0,,cpojer,False,False,29.9
+2026-12-11T01:02:59Z,2026-12-10T23:57:28Z,65.5,@cornerstonejs/dicom-image-loader,5.29.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T01:03:00Z,2026-12-10T23:06:41Z,116.3,@archildata/api-types,0.0.123,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-11T01:03:00Z,2026-12-11T00:15:50Z,47.2,@ckeditor/ckeditor5-format-painter,49.3.0-alpha.2,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-11T01:03:01Z,2026-12-10T23:50:51Z,72.2,@materializeinc/sql-pretty,26.55.0-dev.0.25926,OK,line,0,0,,def-,False,False,29.9
+2026-12-11T01:03:01Z,2026-12-10T23:51:10Z,71.9,@materializeinc/sql-pretty,26.55.0-dev.0.25927,OK,line,0,0,,def-,False,False,29.9
+2026-12-11T01:03:01Z,2026-12-11T00:04:55Z,58.1,@materializeinc/sql-pretty,26.55.0-dev.0.25928,OK,line,0,0,,def-,False,False,29.9
+2026-12-11T01:03:01Z,2026-12-11T00:06:05Z,56.9,@materializeinc/sql-pretty,26.55.0-dev.0.25929,OK,line,0,0,,def-,False,False,29.9
+2026-12-11T01:03:02Z,2026-12-11T00:28:49Z,34.2,@github/copilot-language-server-darwin-arm64,1.580.0,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-11T01:03:03Z,2026-12-11T00:06:56Z,56.1,@vercel/cli-exec,2.0.0-snapshot-4e8f63fb001c,OK,overall,0,0,,GitHub Actions,True,False,29.9
+2026-12-11T01:03:03Z,2026-12-10T23:33:36Z,89.4,react-native-screens,4.32.0-nightly-20261210-56c383218,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T01:03:03Z,2026-12-10T23:39:15Z,83.8,react-native-reanimated,4.9.0-nightly-20261210-3d7507fd0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T01:03:04Z,2026-12-10T23:48:54Z,74.2,react-native-worklets,0.15.0-nightly-20261210-3d7507fd0,OK,line,0,0,,GitHub Actions,True,True,29.9
