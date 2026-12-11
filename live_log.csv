@@ -14158,3 +14158,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-10T23:32:41Z,2026-12-10T22:07:08Z,85.6,viem,0.0.0-pr-5809-08b8192,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T23:32:41Z,2026-12-10T22:52:17Z,40.4,viem,0.0.0-pr-5809-7230e8e,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-10T23:32:41Z,2026-12-10T23:01:51Z,30.8,viem,0.0.0-4e7f6eaafa87daeea95f33268e03214a4461db30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:02:47Z,2026-12-10T21:44:46Z,138.0,@schematics/angular,22.4.0-next.0,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-11T00:02:47Z,2026-12-10T23:09:11Z,53.6,workflow,5.10.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T00:02:49Z,2026-12-10T22:32:31Z,90.3,@playwright/cli,0.1.26,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T00:02:49Z,2026-12-10T22:07:22Z,115.4,hyperframes,0.10.33,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T00:02:50Z,2026-12-10T22:55:26Z,67.4,@opentelemetry/browser-api,0.4.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T00:02:50Z,2026-12-10T23:42:30Z,20.3,react-native-enriched-markdown,1.3.0-nightly-20261210-31a9b832e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T00:02:51Z,2026-12-10T23:42:08Z,20.7,@netlify/zip-it-and-ship-it,16.8.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T00:02:53Z,2026-12-10T23:58:39Z,4.2,@depot/cli,0.0.1-cli.2.103.46,OK,line,0,0,,GitHub Actions,True,True,30.1
