@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	e046028d3b	2026-12-11T02:02:29.969Z
+@materializeinc/sql-pretty	4469ab8c6d	2026-12-11T04:05:27.985Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -2156,7 +2156,7 @@
 @sindresorhus/slugify	292975deb0	2026-11-29T01:35:38Z
 @size-limit/file	c8ab3b7f8d	2026-11-27T08:52:51Z
 @size-limit/webpack	c8ab3b7f8d	2026-11-27T08:52:51Z
-@slack/web-api	248d074a36	2026-12-09T03:54:35.994Z
+@slack/web-api	3568a5b99d	2026-12-11T04:58:28.715Z
 @slidev/parser	20ca91e929	2026-11-29T09:45:16Z
 @slorber/static-site-generator-webpack-plugin	d10240b030	2026-11-27T08:52:51Z
 @smithy/config-resolver	8ef9104c19	2026-11-27T08:52:51Z
@@ -3054,7 +3054,7 @@
 @vue/component-compiler	e1a34bd377	2026-11-29T01:35:38Z
 @vue/component-compiler-utils	4b3291d985	2026-11-27T08:52:51Z
 @vue/composition-api	b51fed414b	2026-11-27T08:52:51Z
-@vue/devtools-api	ea0aef960d	2026-12-04T07:58:33Z
+@vue/devtools-api	fc9c360c92	2026-12-11T04:29:10.404Z
 @vue/devtools-core	04fbd1c0ea	2026-11-27T08:52:51Z
 @vue/devtools-shared	04fbd1c0ea	2026-11-27T08:52:51Z
 @vue/eslint-config-airbnb	9d856d435e	2026-11-27T08:52:51Z
@@ -7018,7 +7018,7 @@ which	5fe2261681	2026-11-28T01:43:37Z
 which-command	32e66ce198	2026-11-28T01:43:37Z
 which-typed-array	b51410bae2	2026-11-28T01:43:37Z
 wif	db20a940e3	2026-11-28T01:43:37Z
-windmill-client	b35da8c83f	2026-12-10T12:20:49.498Z
+windmill-client	b27b5f9b99	2026-12-11T04:31:17.504Z
 wink-tokenizer	f862809e8c	2026-11-29T01:35:38Z
 winston	a0163a256d	2026-11-28T01:43:37Z
 winston-daily-rotate-file	ad8eb9bfa2	2026-11-28T01:43:37Z
