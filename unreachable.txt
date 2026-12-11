@@ -1,5 +1,3 @@
-cookie-es
-hast-util-to-jsx-runtime
 mdast-util-mdx-expression
 mdast-util-mdxjs-esm
 @webassemblyjs/wasm-gen
@@ -96,4 +94,4 @@ got
 util
 hast-util-parse-selector
 stream-shift
-validate-npm-package-license
+string-argv

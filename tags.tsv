@@ -537,7 +537,7 @@
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
 @clickhouse/client-web	530cebf0ad	2026-12-10T10:32:26.799Z
-@cloudflare/build-output-utils	95f06592e8	2026-12-10T18:38:56.509Z
+@cloudflare/build-output-utils	63498e83a9	2026-12-10T18:38:56.509Z
 @cloudflare/stream-react	e54435440b	2026-11-27T05:00:24Z
 @cloudflare/test-store	3b97eeefb7	2026-11-27T05:00:24Z
 @cloudflare/test-www-api	444896a08a	2026-11-27T05:00:24Z
@@ -1365,7 +1365,7 @@
 @mastra/client-js	79734ab348	2026-12-11T02:15:00.098Z
 @mastra/libsql	24a71844c4	2026-12-11T02:17:31.378Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	16429261a6	2026-12-11T02:16:31.514Z
+@mastra/pg	221cbbd2fb	2026-12-11T12:29:19.185Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -2319,7 +2319,7 @@
 @storybook/api	c2bc5b20bd	2026-11-27T08:52:51Z
 @storybook/builder-vite	c0d2470ca2	2026-12-11T10:58:24.878Z
 @storybook/builder-webpack5	9696d8a0ec	2026-12-11T10:39:08.101Z
-@storybook/cli	bd8a352372	2026-12-10T14:11:01.107Z
+@storybook/cli	99d848cb2e	2026-12-11T10:56:27.422Z
 @storybook/client-api	c2bc5b20bd	2026-11-29T01:35:38Z
 @storybook/core	199afc79b1	2026-11-29T01:35:38Z
 @storybook/core-events	b991c76948	2026-11-29T01:35:38Z
@@ -2429,7 +2429,7 @@
 @tailwindcss/postcss	2282090132	2026-12-09T17:40:48.483Z
 @tailwindcss/vite	2282090132	2026-12-09T17:42:03.915Z
 @tailwindcss/webpack	1f40ef4cf2	2026-12-09T17:40:06.826Z
-@takumi-rs/core	6ad2fdc0d4	2026-11-27T08:52:51Z
+@takumi-rs/core	31e80fd02a	2026-12-11T12:54:21.624Z
 @takumi-rs/wasm	31e80fd02a	2026-12-11T10:41:27.588Z
 @tamagui/build	2ea5666c82	2026-11-27T08:52:51Z
 @tannin/sprintf	6524ffde2d	2026-11-27T08:52:51Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	5da5f9b078	2026-12-10T19:21:19.338Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	b49800c781	2026-12-11T02:23:04.756Z
+mastra	a66b409386	2026-12-11T12:53:58.072Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
