@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	c39ecb4e32	2026-12-11T21:33:24.260Z
+@clerk/react	299fe05748	2026-12-11T22:50:37.454Z
 @clerk/react-router	c4483f7102	2026-12-11T22:50:41.811Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1365,7 +1365,7 @@
 @mastra/client-js	4de74e920d	2026-12-11T12:26:38.268Z
 @mastra/libsql	27b46a3c57	2026-12-11T12:26:37.575Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	221cbbd2fb	2026-12-11T12:29:19.185Z
+@mastra/pg	6afbb59633	2026-12-11T23:13:07.031Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	779d833bac	2026-12-11T01:11:59.658Z
 @vercel/cli-support	1615683733	2026-12-11T19:29:41.552Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	643aa65bbe	2026-12-11T19:22:43.035Z
+@vercel/gatsby-plugin-vercel-builder	c3ce94a4f9	2026-12-11T23:15:07.828Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	02ef8b17ed	2026-12-10T01:51:50.594Z
 @vercel/react-router	79b6b8cc5c	2026-12-11T01:13:48.870Z
