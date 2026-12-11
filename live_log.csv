@@ -14693,3 +14693,27 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T16:53:12Z,2026-12-11T16:46:23Z,6.8,supabase,4.0.0-next.114,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T16:53:15Z,2026-12-11T16:42:09Z,11.1,@supabase/cli-linux-x64,3.7.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T16:53:15Z,2026-12-11T16:44:44Z,8.5,@supabase/cli-linux-x64,4.0.0-next.114,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:40Z,2026-12-11T17:17:46Z,14.9,@clerk/react,6.22.0-canary.v20261211171318,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:40Z,2026-12-11T17:30:23Z,2.3,@clerk/react,6.22.0-canary.v20261211172552,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:41Z,2026-12-11T17:24:32Z,8.1,@vercel/gatsby-plugin-vercel-builder,2.2.98-snapshot-1a9c81e7f6d2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T17:32:41Z,2026-12-11T17:09:38Z,23.1,@astrojs/vite-plugin-astro,0.1.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:41Z,2026-12-11T17:07:33Z,25.1,@supabase/cli-linux-x64-musl,4.0.0-next.115,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:41Z,2026-12-11T17:12:57Z,19.7,@supabase/cli-linux-x64-musl,3.7.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:41Z,2026-12-11T17:18:46Z,13.9,@zag-js/file-upload,2.0.0-next.5,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-11T17:32:42Z,2026-12-11T17:15:53Z,16.8,@zag-js/date-picker,2.0.0-next.5,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-11T17:32:43Z,2026-12-11T17:15:52Z,16.9,@zag-js/color-picker,2.0.0-next.5,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-11T17:32:44Z,2026-12-11T17:15:50Z,16.9,@zag-js/async-list,2.0.0-next.5,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-11T17:32:44Z,2026-12-11T17:16:44Z,16.0,@zag-js/image-cropper,2.0.0-next.5,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-11T17:32:44Z,2026-12-11T17:15:53Z,16.9,@zag-js/date-input,2.0.0-next.5,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-11T17:32:45Z,2026-12-11T17:21:28Z,11.3,@launchdarkly/js-client-sdk-common,1.35.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:45Z,2026-12-11T17:29:36Z,3.1,@verdaccio/logger,8.1.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:45Z,2026-12-11T17:29:31Z,3.2,@verdaccio/logger-commons,8.1.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:45Z,2026-12-11T17:27:32Z,5.2,@cubejs-client/core,1.8.39,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:46Z,2026-12-11T17:15:37Z,17.2,@strapi/logger,0.0.0-experimental.21a858f4643c3c1c86bdf3c2b493e4eab346bf5a,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-11T17:32:47Z,2026-12-11T16:52:19Z,40.5,@better-auth/infra,0.4.36,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T17:32:47Z,2026-12-11T17:15:17Z,17.5,@strapi/typescript-utils,0.0.0-experimental.21a858f4643c3c1c86bdf3c2b493e4eab346bf5a,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-11T17:32:47Z,2026-12-11T17:14:03Z,18.7,@prismicio/client,7.23.1-pr.509.8502822,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:47Z,2026-12-11T17:19:19Z,13.5,@prismicio/client,7.23.1-canary.1e0d79f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:49Z,2026-12-11T17:30:47Z,2.0,@carbon/feature-flags,2.0.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:49Z,2026-12-11T17:18:36Z,14.2,@clerk/react-router,3.7.20-canary.v20261211171318,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T17:32:50Z,2026-12-11T16:53:15Z,39.6,@materializeinc/sql-pretty,26.56.0-dev.0.25947,OK,line,0,0,,def-,False,False,30.0
