@@ -14166,3 +14166,32 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T00:02:50Z,2026-12-10T23:42:30Z,20.3,react-native-enriched-markdown,1.3.0-nightly-20261210-31a9b832e,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-11T00:02:51Z,2026-12-10T23:42:08Z,20.7,@netlify/zip-it-and-ship-it,16.8.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-11T00:02:53Z,2026-12-10T23:58:39Z,4.2,@depot/cli,0.0.1-cli.2.103.46,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T00:32:46Z,2026-12-11T00:13:13Z,19.5,@ckeditor/ckeditor5-markdown-gfm,49.3.0-alpha.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-11T00:32:49Z,2026-12-11T00:14:51Z,18.0,@ckeditor/ckeditor5-easy-image,49.3.0-alpha.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-11T00:32:50Z,2026-12-11T00:07:10Z,25.7,@openai/codex-responses-api-proxy,0.178.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:32:50Z,2026-12-10T23:42:39Z,50.2,@netlify/config,25.9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:32:52Z,2026-12-10T23:02:54Z,90.0,@microsoft/vally-cli,0.23.0,OK,overall,0,0,,microsoft1es,False,False,30.0
+2026-12-11T00:32:53Z,2026-12-10T23:35:34Z,57.3,@mintlify/cli,4.1.159,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T00:32:56Z,2026-12-10T23:02:37Z,90.3,@microsoft/vally-server,0.23.0,OK,overall,0,0,,microsoft1es,False,False,30.0
+2026-12-11T00:32:57Z,2026-12-10T22:56:39Z,96.3,@wordpress/priority-queue,3.40.2,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-11T00:32:57Z,2026-12-10T23:43:48Z,49.2,@netlify/build,37.11.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:33:02Z,2026-12-10T23:31:43Z,61.3,mint,4.3.159,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T00:33:02Z,2026-12-10T23:41:53Z,51.2,@netlify/functions-utils,7.1.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:33:03Z,2026-12-10T22:55:16Z,97.8,@wordpress/date,5.40.2,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-11T00:33:04Z,2026-12-10T22:12:17Z,140.8,@netlify/local-functions-proxy,2.0.4,OK,line,3,1,publisher_new;maint_added,GitHub Actions,True,False,30.0
+2026-12-11T00:33:04Z,2026-12-11T00:13:47Z,19.3,@vercel/cli-support,69.0.0-snapshot-4e8f63fb001c,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T00:33:04Z,2026-12-10T22:54:51Z,98.2,@wordpress/block-serialization-default-parser,5.40.2,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-11T00:33:04Z,2026-12-11T00:20:26Z,12.6,react-native-audio-api,1.1.0-nightly-d68632c-20261211,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:33:04Z,2026-12-10T22:40:25Z,112.7,@astryxdesign/cli,0.7.23-canary.g75da3e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:33:04Z,2026-12-10T23:35:35Z,57.5,@astryxdesign/cli,0.7.23-canary.g53d70bc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:33:06Z,2026-12-10T22:55:18Z,97.8,@wordpress/api-fetch,7.40.2,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-11T00:33:07Z,2026-12-10T22:48:16Z,104.9,@graphql-mesh/string-interpolation,0.6.2-alpha-20261210224240-018282f1a149bf2194e23f5a7f138e783c790563,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:33:08Z,2026-12-11T00:10:31Z,22.6,nitro-nightly,3.0.1-20261211-000611-22939c50,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:33:12Z,2026-12-10T23:16:21Z,76.8,@prismicio/client,7.23.1-canary.1f30794,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:33:13Z,2026-12-10T22:57:46Z,95.4,@wordpress/babel-preset-default,8.40.2,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-11T00:33:14Z,2026-12-10T23:00:40Z,92.6,yeoman-test,11.8.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:33:16Z,2026-12-10T22:57:50Z,95.4,@wordpress/eslint-plugin,24.2.2,OK,line,0,1,maint_added,gutenbergplugin,False,False,30.0
+2026-12-11T00:33:18Z,2026-12-10T22:56:03Z,97.2,@wordpress/dependency-extraction-webpack-plugin,6.40.2,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-11T00:33:18Z,2026-12-10T23:23:08Z,70.2,@11ty/eleventy-dev-server,3.0.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T00:33:19Z,2026-12-10T22:54:58Z,98.4,@wordpress/stylelint-config,23.32.2,OK,line,0,1,maint_added,gutenbergplugin,False,False,30.0
+2026-12-11T00:33:19Z,2026-12-11T00:05:56Z,27.4,@vercel/react-router,1.3.8-snapshot-4e8f63fb001c,OK,line,0,0,,GitHub Actions,True,False,30.0
