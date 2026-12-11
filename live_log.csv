@@ -14661,3 +14661,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T16:03:05Z,2026-12-11T15:39:54Z,23.2,@algolia/monitoring,1.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T16:03:05Z,2026-12-11T15:39:50Z,23.3,@algolia/client-insights,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T16:03:05Z,2026-12-11T15:39:45Z,23.3,@algolia/abtesting,1.33.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:23:14Z,2026-12-11T15:04:39Z,78.6,@babel/cli,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:23:15Z,2026-12-11T15:16:34Z,66.7,@sentry/rollup-plugin,11.27.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-11T16:23:15Z,2026-12-11T15:25:26Z,57.8,@lingui/babel-plugin-lingui-macro,6.13.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:23:15Z,2026-12-11T15:39:42Z,43.6,@algolia/logger-console,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:23:16Z,2026-12-11T15:52:02Z,31.2,@trigger.dev/build,0.0.0-buildvars-20261211154728,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T16:23:16Z,2026-12-11T16:09:12Z,14.1,@trigger.dev/build,0.0.0-prerelease-buildvars-20261211160529,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T16:23:17Z,2026-12-11T15:43:50Z,39.4,@sanity/cli,8.41.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:23:30Z,2026-12-11T15:53:32Z,30.0,@trigger.dev/schema-to-json,0.0.0-buildvars-20261211154728,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T16:23:30Z,2026-12-11T16:09:09Z,14.3,@trigger.dev/schema-to-json,0.0.0-prerelease-buildvars-20261211160529,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T16:23:30Z,2026-12-11T16:00:48Z,22.7,@analogjs/vite-plugin-angular,3.1.1-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:23:31Z,2026-12-11T15:36:30Z,47.0,@mintlify/cli,4.1.165,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T16:23:35Z,2026-12-11T15:58:55Z,24.7,@analogjs/vitest-angular,3.1.1-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:23:36Z,2026-12-11T15:50:13Z,33.4,apify-client,3.0.1-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:23:37Z,2026-12-11T16:19:08Z,4.5,@dynamic-labs/sdk-api-core,0.232.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T16:23:38Z,2026-12-11T15:33:39Z,50.0,mint,4.3.165,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T16:23:38Z,2026-12-11T16:20:56Z,2.7,@astryxdesign/cli,0.7.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:23:40Z,2026-12-11T15:50:38Z,33.0,@unovis/vue,1.8.2-beta.20261211.g7453b12586d1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:23:40Z,2026-12-11T16:09:14Z,14.4,@materializeinc/sql-pretty,26.56.0-dev.0.25944,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T16:23:40Z,2026-12-11T16:17:45Z,5.9,@materializeinc/sql-pretty,26.56.0-dev.0.25945,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T16:23:41Z,2026-12-11T16:06:45Z,16.9,@trpc/server,11.36.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:23:43Z,2026-12-11T16:05:49Z,17.9,@trpc/client,11.36.12,OK,line,0,0,,GitHub Actions,True,True,30.0
