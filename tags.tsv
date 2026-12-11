@@ -2327,14 +2327,14 @@
 @storybook/manager-api	7bb37e8958	2026-11-27T08:52:51Z
 @storybook/preset-react-webpack	3f403344b4	2026-12-10T14:12:37.694Z
 @storybook/preset-server-webpack	fdca1a6976	2026-11-27T08:52:51Z
-@storybook/react	bd8a352372	2026-12-10T14:14:45.931Z
+@storybook/react	99d848cb2e	2026-12-11T10:39:37.618Z
 @storybook/react-docgen-typescript-plugin	020b3588d3	2026-11-27T08:52:51Z
 @storybook/react-vite	3f403344b4	2026-12-10T14:11:48.018Z
 @storybook/router	b991c76948	2026-11-27T08:52:51Z
 @storybook/server	c56a68f8e4	2026-11-27T08:52:51Z
 @storybook/tanstack-react	6a822034cb	2026-12-10T14:14:09.785Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
-@storybook/vue3	6197f11a0d	2026-12-10T14:11:22.869Z
+@storybook/vue3	9696d8a0ec	2026-12-11T10:39:29.676Z
 @strapi/logger	543af583d6	2026-12-11T06:42:45.980Z
 @strapi/typescript-utils	543af583d6	2026-12-11T06:42:16.740Z
 @streamdown/math	f24908651f	2026-12-09T10:17:08.730Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	2aa3d5fb5a	2026-12-11T00:01:46.600Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	cde47d8e8c	2026-12-10T22:07:22.892Z
+hyperframes	5120c27923	2026-12-11T10:17:22.822Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	4d7aeed1d5	2026-12-11T08:20:10.872Z
@@ -6383,7 +6383,7 @@ stealthy-require	62c215752a	2026-11-29T01:35:38Z
 steno	a2eab543d5	2026-11-28T01:43:37Z
 stopcock	f24908651f	2026-11-28T01:43:37Z
 storyblok	0947aceffc	2026-11-28T01:43:37Z
-storybook	a0dee4199e	2026-12-10T14:19:41.465Z
+storybook	853cd6da20	2026-12-11T10:44:51.687Z
 storybook-addon-mock	50f26e8aa3	2026-11-28T01:43:37Z
 storybook-addon-mock-date	397e042821	2026-12-02T02:37:39Z
 storybook-addon-module-mock	6c1513a85d	2026-11-28T01:43:37Z
