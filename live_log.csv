@@ -14336,3 +14336,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T08:32:44Z,2026-12-11T08:03:06Z,29.6,@typescript/typescript-win32-arm64,7.2.0-dev.20261211.1,OK,line,0,0,,microsoft1es,False,False,30.0
 2026-12-11T08:32:44Z,2026-12-11T08:14:05Z,18.6,@modelcontextprotocol/server-filesystem,2.4.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T08:32:45Z,2026-12-11T08:02:48Z,29.9,@typescript/typescript-linux-arm,7.2.0-dev.20261211.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-11T09:02:39Z,2026-12-11T08:37:40Z,25.0,@vue/shared,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:02:39Z,2026-12-11T08:32:00Z,30.7,@vue/compiler-core,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:02:40Z,2026-12-11T08:32:25Z,30.2,@vue/compiler-dom,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:02:40Z,2026-12-11T08:33:01Z,29.6,@vue/compiler-sfc,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:02:41Z,2026-12-11T08:33:35Z,29.1,@vue/compiler-ssr,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:02:41Z,2026-12-11T08:33:48Z,28.9,@vue/reactivity,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:02:41Z,2026-12-11T08:40:44Z,22.0,vue,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:02:42Z,2026-12-11T08:37:43Z,25.0,@vue/runtime-dom,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:02:43Z,2026-12-11T08:38:08Z,24.6,@vue/runtime-core,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:02:43Z,2026-12-11T08:38:25Z,24.3,@vue/server-renderer,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:02:43Z,2026-12-11T08:57:11Z,5.5,@deepseek-ai/cordis-plugin-loader,1.2.0-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
