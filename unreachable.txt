@@ -1,8 +1,10 @@
+fb-watchman
 @supabase/auth-js
 color
 json-schema-to-ts
 fast-string-truncated-width
 fast-string-width
+reflect-metadata
 rrweb-cssom
 effect
 mdast-util-mdx-jsx
@@ -70,10 +72,8 @@ ret
 @babel/plugin-transform-private-property-in-object
 pdfjs-dist
 openai
-detect-newline
 sucrase
 style-to-js
-v8-to-istanbul
 @types/esrecurse
 @aws-crypto/sha256-js
 @oxc-resolver/binding-linux-x64-gnu
@@ -104,5 +104,6 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
+hoist-non-react-statics
 strtok3
-util
+@bramus/specificity

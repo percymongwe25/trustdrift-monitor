@@ -14596,3 +14596,37 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T15:03:09Z,2026-12-11T14:45:02Z,18.1,@supabase/cli-linux-x64-musl,4.0.0-next.113,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T15:03:09Z,2026-12-11T14:46:27Z,16.7,@fallow-cli/linux-x64-gnu,3.57.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T15:03:09Z,2026-12-11T14:40:14Z,22.9,@metamask/json-rpc-engine,11.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:40Z,2026-12-11T15:04:40Z,28.0,@babel/parser,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:40Z,2026-12-11T15:11:03Z,21.6,@babel/parser,7.29.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:40Z,2026-12-11T15:04:25Z,28.3,@babel/traverse,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:41Z,2026-12-11T15:04:24Z,28.3,@babel/core,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:41Z,2026-12-11T15:10:59Z,21.7,@babel/core,7.29.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:42Z,2026-12-11T15:04:34Z,28.1,@babel/helpers,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:42Z,2026-12-11T15:11:03Z,21.7,@babel/helpers,7.29.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:43Z,2026-12-11T15:04:35Z,28.1,@babel/compat-data,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:43Z,2026-12-11T15:04:39Z,28.1,@babel/helper-globals,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:43Z,2026-12-11T15:04:28Z,28.3,@babel/plugin-transform-typescript,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:43Z,2026-12-11T15:11:03Z,21.7,@babel/plugin-transform-typescript,7.29.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:44Z,2026-12-11T15:17:17Z,15.4,@sentry/server-utils,11.27.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-11T15:32:44Z,2026-12-11T14:57:54Z,34.8,cz-conventional-changelog,6.1.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:45Z,2026-12-11T15:19:39Z,13.1,@lingui/react,6.13.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:45Z,2026-12-11T15:19:35Z,13.2,@lingui/babel-plugin-extract-messages,6.13.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:46Z,2026-12-11T15:20:21Z,12.4,@lingui/format-po,6.13.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:46Z,2026-12-11T15:20:31Z,12.3,@lingui/cli,6.13.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:49Z,2026-12-11T15:14:24Z,18.4,@mdxeditor/editor,4.6.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:52Z,2026-12-11T14:38:17Z,54.6,@trigger.dev/build,4.9.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:54Z,2026-12-11T14:47:47Z,45.1,@fallow-cli/linux-x64-musl,3.57.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:55Z,2026-12-11T15:04:24Z,28.5,@babel/standalone,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:55Z,2026-12-11T15:10:59Z,21.9,@babel/standalone,7.29.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:32:58Z,2026-12-11T14:55:54Z,37.1,@nx/angular,24.2.0-pr.36527.421b370,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:33:00Z,2026-12-11T14:35:16Z,57.7,@trigger.dev/schema-to-json,4.9.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:33:00Z,2026-12-11T14:49:27Z,43.6,@analogjs/vite-plugin-angular,3.1.1-beta.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:33:02Z,2026-12-11T15:18:56Z,14.1,@takumi-rs/core,2.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:33:02Z,2026-12-11T15:30:58Z,2.1,@shopify/cli,5.2.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:33:14Z,2026-12-11T15:20:29Z,12.8,@takumi-rs/wasm,2.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:33:15Z,2026-12-11T15:16:12Z,17.1,@sentry/esbuild-plugin,11.27.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-11T15:33:15Z,2026-12-11T15:20:33Z,12.7,takumi-js,2.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:33:15Z,2026-12-11T15:14:56Z,18.3,@sentry/angular,11.27.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-11T15:33:16Z,2026-12-11T15:17:55Z,15.3,@sentry/react-router,11.27.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-11T15:33:17Z,2026-12-11T15:08:31Z,24.8,@dynamic-labs/sdk-api-core,0.231.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T15:33:17Z,2026-12-11T15:19:48Z,13.5,proxy-chain,3.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
