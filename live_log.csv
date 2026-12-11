@@ -14682,3 +14682,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T16:23:40Z,2026-12-11T16:17:45Z,5.9,@materializeinc/sql-pretty,26.56.0-dev.0.25945,OK,line,0,0,,def-,False,False,30.0
 2026-12-11T16:23:41Z,2026-12-11T16:06:45Z,16.9,@trpc/server,11.36.12,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T16:23:43Z,2026-12-11T16:05:49Z,17.9,@trpc/client,11.36.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:53:05Z,2026-12-11T16:27:01Z,26.1,@openclaw/brave-plugin,2026.12.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:53:05Z,2026-12-11T16:42:35Z,10.5,@supabase/cli-linux-x64-musl,3.7.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:53:05Z,2026-12-11T16:43:14Z,9.9,@supabase/cli-linux-x64-musl,4.0.0-next.114,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:53:06Z,2026-12-11T16:49:59Z,3.1,@trigger.dev/build,0.0.0-prerelease-buildvars-20261211164513,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T16:53:07Z,2026-12-11T16:49:49Z,3.3,hyperframes,0.10.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:53:09Z,2026-12-11T16:48:27Z,4.7,@trigger.dev/schema-to-json,0.0.0-prerelease-buildvars-20261211164513,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T16:53:09Z,2026-12-11T16:26:36Z,26.6,@privy-io/api-types,0.29.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T16:53:10Z,2026-12-11T16:44:48Z,8.4,@materializeinc/sql-pretty,26.56.0-dev.0.25946,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T16:53:12Z,2026-12-11T16:46:23Z,6.8,supabase,4.0.0-next.114,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:53:15Z,2026-12-11T16:42:09Z,11.1,@supabase/cli-linux-x64,3.7.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:53:15Z,2026-12-11T16:44:44Z,8.5,@supabase/cli-linux-x64,4.0.0-next.114,OK,line,0,0,,GitHub Actions,True,True,30.0
