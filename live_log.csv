@@ -14431,3 +14431,41 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T13:02:40Z,2026-12-11T10:56:27Z,126.2,@storybook/cli,11.0.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T13:02:48Z,2026-12-11T12:53:58Z,8.8,mastra,1.43.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T13:03:01Z,2026-12-11T12:54:21Z,8.7,@takumi-rs/core,2.23.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:40Z,2026-12-11T13:24:28Z,8.2,@next/eslint-plugin-next,16.6.0-canary.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:40Z,2026-12-11T13:24:43Z,7.9,eslint-config-next,16.6.0-canary.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:42Z,2026-12-11T11:54:05Z,98.6,@tinyhttp/router,2.2.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:42Z,2026-12-11T11:14:37Z,138.1,takumi-js,2.23.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:42Z,2026-12-11T12:56:22Z,36.3,apify-client,2.26.2-beta.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:44Z,2026-12-11T11:49:46Z,103.0,@mastra/libsql,0.0.0-evented-engine-beta-20261211114241,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:44Z,2026-12-11T12:26:37Z,66.1,@mastra/libsql,1.35.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:45Z,2026-12-11T12:43:39Z,49.1,addons-scanner-utils,17.4.0,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-11T13:32:45Z,2026-12-11T13:26:35Z,6.2,proxy-chain,3.0.4-beta.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:45Z,2026-12-11T11:49:29Z,103.3,@mastra/client-js,0.0.0-evented-engine-beta-20261211114241,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:45Z,2026-12-11T12:26:38Z,66.1,@mastra/client-js,1.66.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:47Z,2026-12-11T12:43:43Z,49.1,@graphql-hive/cli,0.69.2-alpha-20261211124113-7b5881fac19ae198cdb43d4fcbcd504bba27b3cc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:49Z,2026-12-11T11:36:21Z,116.5,@astryxdesign/cli,0.7.23-canary.g34a2c3f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:49Z,2026-12-11T12:49:01Z,43.8,@astryxdesign/cli,0.7.23-canary.g0394259,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:51Z,2026-12-11T13:17:07Z,15.7,react-native-css,0.0.0-nightly.38ab914,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-11T13:32:52Z,2026-12-11T12:57:53Z,35.0,@eslint-zod/utils,8.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:53Z,2026-12-11T11:47:08Z,105.7,@graphql-mesh/string-interpolation,0.6.3-alpha-20261211114033-08cb71ecac9b6eed56b434ee5dc9513a3ca8b6e3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:53Z,2026-12-11T12:12:58Z,79.9,@graphql-mesh/string-interpolation,0.6.3-alpha-20261211120630-f28692e9b410d01923195cf6723b065144c8f7fb,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:54Z,2026-12-11T12:11:37Z,81.3,nitro-nightly,3.0.1-20261211-120817-b2414e71,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:32:58Z,2026-12-11T12:50:46Z,42.2,@strapi/logger,0.0.0-experimental.041d77ca38e7daa71d163c1a5341c4646685a782,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-11T13:32:59Z,2026-12-11T12:51:07Z,41.9,@strapi/typescript-utils,0.0.0-experimental.041d77ca38e7daa71d163c1a5341c4646685a782,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-11T13:32:59Z,2026-12-11T12:04:24Z,88.6,@oh-my-pi/pi-coding-agent,19.5.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:04Z,2026-12-11T12:46:42Z,46.4,@limrun/api,0.93.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:05Z,2026-12-11T12:10:44Z,82.3,@kubb/plugin-faker,5.7.0-canary.20261211T120809,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:05Z,2026-12-11T13:04:29Z,28.6,@kubb/plugin-faker,5.7.0-canary.20261211T130053,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:05Z,2026-12-11T13:27:38Z,5.5,@kubb/plugin-faker,5.6.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:06Z,2026-12-11T12:10:12Z,82.9,@kubb/plugin-client,6.9.0-canary.20261211T120809,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:06Z,2026-12-11T13:03:32Z,29.6,@kubb/plugin-client,6.9.0-canary.20261211T130054,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:06Z,2026-12-11T13:27:25Z,5.7,@kubb/plugin-client,6.8.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:07Z,2026-12-11T12:17:27Z,75.7,@cornerstonejs/dicom-image-loader,5.29.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:07Z,2026-12-11T12:39:24Z,53.7,node-opcua-date-time,2.193.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:08Z,2026-12-11T12:25:57Z,67.2,@comunica/bus-http,5.6.0,OK,line,0,0,,rubensworks,False,False,30.0
+2026-12-11T13:33:09Z,2026-12-11T13:08:05Z,25.1,node-opcua-service-translate-browse-path,2.193.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:09Z,2026-12-11T13:29:38Z,3.5,node-opcua-service-session,2.193.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T13:33:09Z,2026-12-11T13:30:46Z,2.4,@tryvital/vital-core-react-native,6.1.0,OK,line,0,0,,andersatvital,False,False,30.0
+2026-12-11T13:33:10Z,2026-12-11T12:20:13Z,72.9,devextreme-angular,26.1.8-build-26342-1934,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T13:33:10Z,2026-12-11T12:27:57Z,65.2,@comunica/actor-http-proxy,5.6.0,OK,line,0,0,,rubensworks,False,False,30.0
+2026-12-11T13:33:11Z,2026-12-11T13:09:16Z,23.9,@clerk/react-router,3.7.20-canary.v20261211130541,OK,line,0,0,,GitHub Actions,True,True,30.0
