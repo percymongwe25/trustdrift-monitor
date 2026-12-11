@@ -227,3 +227,9 @@
 - published 2026-12-09T12:09:09Z, detected 2026-12-09T12:33:01Z (lag 24 min)
 - path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
 - A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+# TrustDrift alert(s)
+
+### REVIEW: [ngx-cookie-service@22.2.2](https://www.npmjs.com/package/ngx-cookie-service/v/22.2.2)
+- published 2026-12-11T09:38:59Z, detected 2026-12-11T10:02:43Z (lag 24 min)
+- path score 9, content score 0; signals: tp_dropped, att_dropped, publisher_new; publisher: stevermeister
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
