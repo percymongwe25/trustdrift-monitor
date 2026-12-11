@@ -548,7 +548,7 @@
 @cloudflare/util-logger	ed9994d4ac	2026-11-27T05:00:24Z
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
-@cloudflare/vite-plugin	a491fee168	2026-12-10T18:47:54.543Z
+@cloudflare/vite-plugin	a8c084026d	2026-12-11T09:55:42.364Z
 @cloudflare/workers-types	c832b45fed	2026-12-10T15:27:03.473Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	e22c2cb12e	2026-12-10T20:20:25.349Z
+@openclaw/brave-plugin	763da45ec1	2026-12-11T10:12:44.992Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -3185,7 +3185,7 @@ abort-controller-x	73e0add001	2026-11-27T08:52:51Z
 abs-svg-path	045f1e29ca	2026-11-27T08:52:51Z
 abstract-logging	8ba95b50ef	2026-11-27T08:52:51Z
 acme-client	5cdb2e7e5b	2026-11-27T08:52:51Z
-acorn	6e70614f16	2026-12-11T07:41:46.948Z
+acorn	7ac79f8b05	2026-12-11T09:56:17.369Z
 acorn-jsx	e0e5249613	2026-11-27T08:52:51Z
 acorn-loose	f1fe9d99ad	2026-11-27T08:52:51Z
 acorn-typescript	ed49ce79ef	2026-11-27T08:52:51Z
