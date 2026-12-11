@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	f7b35f2760	2026-12-11T11:53:03.026Z
+@materializeinc/sql-pretty	488e82c449	2026-12-11T13:55:29.185Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1547,8 +1547,8 @@
 @netlify/zip-it-and-ship-it	093cc9ee70	2026-12-10T23:42:08.825Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	786d0d31c8	2026-12-11T11:56:08.711Z
-@next/env	053261e4c0	2026-12-11T09:06:29.432Z
+@next/bundle-analyzer	feffcbe941	2026-12-11T13:23:33.054Z
+@next/env	feffcbe941	2026-12-11T13:22:44.843Z
 @next/eslint-plugin-next	feffcbe941	2026-12-11T13:24:28.491Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
@@ -3560,7 +3560,7 @@ bootstrap-sass	45a15d85fb	2026-11-27T18:37:23Z
 bootstrap.native	fd633c58c2	2026-12-10T09:41:54.585Z
 bourbon	0cbae67b6b	2026-11-27T18:37:23Z
 bower-config	3c30ec98af	2026-11-27T18:37:23Z
-bplist-parser	69ec026f6f	2026-12-10T20:14:08.110Z
+bplist-parser	18ce6c8279	2026-12-11T13:58:02.756Z
 broccoli-babel-transpiler	b5ebdc69ab	2026-11-27T18:37:23Z
 broccoli-clean-css	9d5ec7bdad	2026-11-27T18:37:23Z
 broccoli-file-creator	2872c2eec4	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	e1bca47cd9	2026-12-11T00:34:22.920Z
+next	feffcbe941	2026-12-11T13:36:24.213Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -6937,7 +6937,7 @@ vue-quill-editor	68fe4db304	2026-11-28T01:43:37Z
 vue-recaptcha	b7e5d8a1c2	2026-11-28T01:43:37Z
 vue-recaptcha-v3	8ba95b50ef	2026-11-28T01:43:37Z
 vue-resizable	970a8897c5	2026-11-28T01:43:37Z
-vue-router	79f8212a89	2026-12-10T15:37:46.500Z
+vue-router	cc7890e259	2026-12-11T13:53:49.630Z
 vue-router-mock	3de527eb58	2026-11-28T01:43:37Z
 vue-runtime-helpers	0fff78a841	2026-11-28T01:43:37Z
 vue-server-renderer	a50b8d1e38	2026-11-28T01:43:37Z

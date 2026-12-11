@@ -14469,3 +14469,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T13:33:10Z,2026-12-11T12:20:13Z,72.9,devextreme-angular,26.1.8-build-26342-1934,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-11T13:33:10Z,2026-12-11T12:27:57Z,65.2,@comunica/actor-http-proxy,5.6.0,OK,line,0,0,,rubensworks,False,False,30.0
 2026-12-11T13:33:11Z,2026-12-11T13:09:16Z,23.9,@clerk/react-router,3.7.20-canary.v20261211130541,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T14:02:39Z,2026-12-11T13:22:44Z,39.9,@next/env,16.6.0-canary.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T14:02:39Z,2026-12-11T13:36:24Z,26.3,next,16.6.0-canary.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T14:02:52Z,2026-12-11T13:58:02Z,4.8,bplist-parser,0.9.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T14:02:52Z,2026-12-11T12:37:26Z,85.4,@materializeinc/sql-pretty,26.56.0-dev.0.25935,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T14:02:52Z,2026-12-11T13:00:18Z,62.6,@materializeinc/sql-pretty,26.56.0-dev.0.25936,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T14:02:52Z,2026-12-11T13:51:13Z,11.6,@materializeinc/sql-pretty,26.56.0-dev.0.25937,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T14:02:52Z,2026-12-11T13:55:29Z,7.4,@materializeinc/sql-pretty,26.56.0-dev.0.25938,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T14:02:53Z,2026-12-11T13:53:49Z,9.1,vue-router,5.7.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T14:02:54Z,2026-12-11T13:23:33Z,39.4,@next/bundle-analyzer,16.6.0-canary.15,OK,line,0,0,,GitHub Actions,True,True,30.0
