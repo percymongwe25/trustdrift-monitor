@@ -1365,7 +1365,7 @@
 @mastra/client-js	79734ab348	2026-12-11T02:15:00.098Z
 @mastra/libsql	24a71844c4	2026-12-11T02:17:31.378Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	a3736f6915	2026-12-11T01:49:53.711Z
+@mastra/pg	16429261a6	2026-12-11T02:16:31.514Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	5da5f9b078	2026-12-10T19:21:19.338Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	ce19c21938	2026-12-11T01:56:02.443Z
+mastra	b49800c781	2026-12-11T02:23:04.756Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
