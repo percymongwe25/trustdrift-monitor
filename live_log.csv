@@ -14256,3 +14256,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T02:33:07Z,2026-12-11T01:37:50Z,55.3,@infisical/cli,0.45.21,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T02:33:07Z,2026-12-11T02:12:11Z,20.9,@clerk/react-router,3.7.20-canary.v20261211020833,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T02:33:08Z,2026-12-11T02:02:29Z,30.6,@materializeinc/sql-pretty,26.55.0-dev.0.25930,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T03:02:38Z,2026-12-11T02:43:47Z,18.9,@lexical/markdown,0.54.1-nightly.20261211.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T03:02:40Z,2026-12-11T02:44:15Z,18.4,@lexical/react,0.54.1-nightly.20261211.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T03:02:44Z,2026-12-11T02:14:01Z,48.7,@clerk/react,6.22.0-canary.v20261211020833,OK,line,0,0,,GitHub Actions,True,True,30.0

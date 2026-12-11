@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	809550b0bb	2026-12-10T21:58:48.988Z
+@clerk/react	1404bfc02a	2026-12-11T02:14:01.646Z
 @clerk/react-router	534181c525	2026-12-11T02:12:11.923Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1282,8 +1282,8 @@
 @launchdarkly/session-replay	f47ddea537	2026-11-27T05:00:24Z
 @ledgerhq/cryptoassets-evm-signatures	5be3363583	2026-11-27T05:00:24Z
 @lexical/file	69445a3aec	2026-11-27T05:00:24Z
-@lexical/markdown	def64ad327	2026-12-10T02:43:20.749Z
-@lexical/react	def64ad327	2026-12-10T02:44:18.289Z
+@lexical/markdown	0072451296	2026-12-11T02:43:47.937Z
+@lexical/react	0072451296	2026-12-11T02:44:15.526Z
 @lezer/common	a07c57332c	2026-11-27T05:00:24Z
 @lezer/css	25639a8cb1	2026-11-27T05:00:24Z
 @lezer/generator	2a6bcb38bf	2026-11-27T05:00:24Z
