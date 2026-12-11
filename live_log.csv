@@ -14630,3 +14630,34 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T15:33:16Z,2026-12-11T15:17:55Z,15.3,@sentry/react-router,11.27.0,OK,line,0,0,,sentry-bot,False,False,30.0
 2026-12-11T15:33:17Z,2026-12-11T15:08:31Z,24.8,@dynamic-labs/sdk-api-core,0.231.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
 2026-12-11T15:33:17Z,2026-12-11T15:19:48Z,13.5,proxy-chain,3.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:41Z,2026-12-11T15:04:34Z,58.1,@babel/plugin-transform-regenerator,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:41Z,2026-12-11T15:47:39Z,15.0,engine.io-client,6.6.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:44Z,2026-12-11T15:50:35Z,12.2,light-my-request,6.8.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:44Z,2026-12-11T15:51:26Z,11.3,light-my-request,7.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:45Z,2026-12-11T15:19:24Z,43.3,@lingui/detect-locale,6.13.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:45Z,2026-12-11T15:36:27Z,26.3,node-opcua-alarm-condition,2.193.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:46Z,2026-12-11T15:37:02Z,25.7,node-opcua-client,2.193.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:50Z,2026-12-11T15:18:28Z,44.4,takumi-pdf,0.22.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:50Z,2026-12-11T15:06:33Z,56.3,@progress/kendo-react-dateinputs,18.1.1-develop.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T16:02:52Z,2026-12-11T15:40:50Z,22.0,node-opcua-server,2.193.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:54Z,2026-12-11T15:36:05Z,26.8,@materializeinc/sql-pretty,26.56.0-dev.0.25943,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T16:02:55Z,2026-12-11T15:35:03Z,27.9,node-opcua-client-proxy,2.193.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:56Z,2026-12-11T15:16:39Z,46.3,@sentry/webpack-plugin,11.27.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-11T16:02:57Z,2026-12-11T15:15:19Z,47.6,@sentry/server-runtime-injection,11.27.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-11T16:02:58Z,2026-12-11T15:19:08Z,43.8,@sentry/vite-plugin,11.27.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-11T16:02:58Z,2026-12-11T15:04:38Z,58.3,@babel/eslint-parser,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:59Z,2026-12-11T15:39:58Z,23.0,@algolia/client-common,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:02:59Z,2026-12-11T15:47:48Z,15.2,@algolia/client-search,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:00Z,2026-12-11T15:43:33Z,19.4,@algolia/requester-node-http,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:01Z,2026-12-11T15:39:41Z,23.3,@algolia/requester-browser-xhr,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:01Z,2026-12-11T15:41:41Z,21.3,@algolia/client-analytics,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:02Z,2026-12-11T15:41:43Z,21.3,@algolia/client-personalization,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:02Z,2026-12-11T15:40:51Z,22.2,@algolia/recommend,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:03Z,2026-12-11T15:04:26Z,58.6,@babel/preset-flow,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:03Z,2026-12-11T15:42:38Z,20.4,@algolia/client-abtesting,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:04Z,2026-12-11T15:39:41Z,23.4,@algolia/requester-fetch,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:04Z,2026-12-11T15:41:46Z,21.3,@algolia/ingestion,1.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:04Z,2026-12-11T15:39:50Z,23.2,@algolia/client-query-suggestions,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:05Z,2026-12-11T15:39:54Z,23.2,@algolia/monitoring,1.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:05Z,2026-12-11T15:39:50Z,23.3,@algolia/client-insights,5.67.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T16:03:05Z,2026-12-11T15:39:45Z,23.3,@algolia/abtesting,1.33.0,OK,line,0,0,,GitHub Actions,True,True,30.0
