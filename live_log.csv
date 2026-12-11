@@ -14728,3 +14728,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T18:32:41Z,2026-12-11T18:31:36Z,1.1,@loaders.gl/images,5.0.7,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T19:02:39Z,2026-12-11T18:34:02Z,28.6,@trigger.dev/schema-to-json,0.0.0-prerelease-buildvars-20261211183033,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-11T19:02:41Z,2026-12-11T17:46:51Z,75.8,apps,0.0.1-beta.152,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-11T19:32:39Z,2026-12-11T19:05:33Z,27.1,eslint-scope,9.1.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T19:32:39Z,2026-12-11T17:34:55Z,117.7,@vercel/cli-support,69.1.0-snapshot-1a9c81e7f6d2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T19:32:39Z,2026-12-11T19:29:41Z,3.0,@vercel/cli-support,69.1.0-snapshot-42c6effb3b02,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T19:32:39Z,2026-12-11T17:44:16Z,108.4,@graphql-mesh/string-interpolation,0.6.3-alpha-20261211174013-3937ba59676a19662f90ec8dcc109626d2a920d1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T19:32:39Z,2026-12-11T18:02:07Z,90.5,@graphql-mesh/string-interpolation,0.6.3-alpha-20261211175840-bc60d325484b5b3bd344cb189a7e07deede13d80,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T19:32:40Z,2026-12-11T18:21:56Z,70.7,nitro-nightly,3.0.1-20261211-181938-6d8bef6b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T19:32:40Z,2026-12-11T18:56:15Z,36.4,nitro-nightly,3.0.1-20261211-185427-d6198558,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T19:32:45Z,2026-12-11T18:17:04Z,75.7,@oh-my-pi/pi-coding-agent,19.5.1,OK,line,0,0,,GitHub Actions,True,True,30.0
