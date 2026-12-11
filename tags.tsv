@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	0ff471f5e2	2026-12-10T11:50:21.317Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	b7f14b3bfd	2026-12-11T09:40:00.924Z
+@astryxdesign/cli	12455207a7	2026-12-11T10:39:31.337Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -983,7 +983,7 @@
 @fastify/merge-json-schemas	b642f7bd9c	2026-12-07T08:00:18Z
 @fastify/redis	af1db15a80	2026-11-27T05:00:24Z
 @fastify/secure-session	28f2e7269a	2026-11-27T05:00:24Z
-@fastify/session	b57f319bd5	2026-11-29T01:35:38Z
+@fastify/session	6c52b8cb0e	2026-12-11T11:14:29.392Z
 @fastify/view	d7e11994e1	2026-11-27T05:00:24Z
 @feathersjs/hooks	35c46b3ce8	2026-12-04T05:16:18Z
 @feathersjs/schema	d9f3daada7	2026-11-27T05:00:24Z
@@ -1431,12 +1431,12 @@
 @microsoft/fast-colors	5b1b77c2d6	2026-11-27T05:00:24Z
 @microsoft/fetch-event-source	144c6bd50b	2026-11-27T05:00:24Z
 @microsoft/kiota-serialization-json	9e2d886ec6	2026-12-08T16:12:24.927Z
-@microsoft/m365-spec-parser	c3a510be5d	2026-12-10T10:26:17.105Z
-@microsoft/m365agentstoolkit-cli	5425aac2ca	2026-12-10T10:26:32.316Z
+@microsoft/m365-spec-parser	f60a026215	2026-12-11T10:22:59.756Z
+@microsoft/m365agentstoolkit-cli	6c4bc3e189	2026-12-11T10:28:48.012Z
 @microsoft/microsoft-graph-client	4ecd46e1db	2026-11-27T05:00:24Z
 @microsoft/recognizers-text-date-time	65c8f5065e	2026-11-27T05:00:24Z
 @microsoft/sp-image-helper	88f62e0a3f	2026-11-27T05:00:24Z
-@microsoft/teamsfx-api	aec7ca8676	2026-12-10T10:24:30.272Z
+@microsoft/teamsfx-api	cca38dc604	2026-12-11T10:23:14.965Z
 @microsoft/tsdoc	cab2782eb7	2026-11-27T05:00:24Z
 @microsoft/tsdoc-config	850d648b90	2026-11-27T05:00:24Z
 @microsoft/vally-cli	b2f66bbf69	2026-12-10T23:02:54.062Z
@@ -1817,7 +1817,7 @@
 @progress/kendo-angular-pdf-export	545c920e5c	2026-11-27T17:19:10Z
 @progress/kendo-angular-popup	985fb9bbbe	2026-12-11T09:36:39.315Z
 @progress/kendo-angular-progressbar	6585b7730c	2026-11-27T17:18:18Z
-@progress/kendo-angular-schematics	287c14e277	2026-12-11T09:38:53.879Z
+@progress/kendo-angular-schematics	a236c791ae	2026-12-11T10:20:38.210Z
 @progress/kendo-angular-treeview	1ac4a53758	2026-11-27T17:19:55Z
 @progress/kendo-angular-upload	621ebbbf30	2026-11-27T17:18:24Z
 @progress/kendo-angular-utils	5529f99c0c	2026-11-27T17:21:19Z
@@ -1826,7 +1826,7 @@
 @progress/kendo-draggable-common	2ef0e490ae	2026-11-27T08:52:51Z
 @progress/kendo-file-saver	7cedfc212e	2026-11-27T08:52:51Z
 @progress/kendo-intl	1650cba04d	2026-11-27T08:52:51Z
-@progress/kendo-react-dateinputs	5bc4ece15e	2026-12-11T09:14:43.663Z
+@progress/kendo-react-dateinputs	a2305884b3	2026-12-11T11:27:12.226Z
 @progress/kendo-theme-default	67aace6fd3	2026-12-10T14:21:09.403Z
 @progress/kendo-vue-common	172aa702be	2026-11-27T15:10:27Z
 @prometheus-io/client	441394ff20	2026-11-27T08:52:51Z
@@ -2315,7 +2315,7 @@
 @storybook/addon-styling-webpack	58af04915e	2026-12-01T13:29:47Z
 @storybook/addon-webpack5-compiler-babel	c56cd25309	2026-11-27T08:52:51Z
 @storybook/angular	99d848cb2e	2026-12-11T10:37:37.677Z
-@storybook/angular-vite	6a822034cb	2026-12-10T14:10:52.782Z
+@storybook/angular-vite	cc63bc0de2	2026-12-11T10:55:50.590Z
 @storybook/api	c2bc5b20bd	2026-11-27T08:52:51Z
 @storybook/builder-vite	c0d2470ca2	2026-12-11T10:58:24.878Z
 @storybook/builder-webpack5	6197f11a0d	2026-12-10T14:10:08.953Z
@@ -2332,7 +2332,7 @@
 @storybook/react-vite	c0d2470ca2	2026-12-11T10:55:09.847Z
 @storybook/router	b991c76948	2026-11-27T08:52:51Z
 @storybook/server	c56a68f8e4	2026-11-27T08:52:51Z
-@storybook/tanstack-react	6a822034cb	2026-12-10T14:14:09.785Z
+@storybook/tanstack-react	cc63bc0de2	2026-12-11T10:39:26.499Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	9696d8a0ec	2026-12-11T10:39:29.676Z
 @strapi/logger	543af583d6	2026-12-11T06:42:45.980Z
@@ -4489,9 +4489,9 @@ gradient-string	ada7a57f4e	2026-11-27T18:37:23Z
 gradle-to-js	69d6b79081	2026-12-04T23:41:59Z
 grant	d7a49d51dc	2026-11-27T18:37:23Z
 grant-koa	64cae38b7e	2026-11-27T18:37:23Z
-graphile-build	221bd0c061	2026-12-07T13:54:43Z
-graphile-build-pg	c69c3ec471	2026-12-07T13:54:11Z
-graphile-utils	8636b45393	2026-12-07T13:53:42Z
+graphile-build	9731befe41	2026-12-11T10:46:50.138Z
+graphile-build-pg	ca3a66e61d	2026-12-11T11:02:45.929Z
+graphile-utils	9645d7dd52	2026-12-11T10:45:48.255Z
 graphile-worker	12b6ac4d6b	2026-12-02T10:49:45Z
 graphology-shortest-path	f10ea0d906	2026-11-27T18:37:23Z
 graphology-simple-path	86216e164a	2026-11-27T18:37:23Z
@@ -6534,7 +6534,7 @@ tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
 tailwindcss	c56ed5e70a	2026-12-09T17:40:28.892Z
 takumi-js	6ad2fdc0d4	2026-11-28T01:43:37Z
-takumi-pdf	45a50a8c12	2026-11-28T01:43:37Z
+takumi-pdf	57f6c666d9	2026-12-11T10:42:45.082Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
 tap	e5508287e0	2026-11-28T01:43:37Z
 tap-parser	3dff27a4ed	2026-11-28T01:43:37Z

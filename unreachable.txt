@@ -1,3 +1,8 @@
+@webassemblyjs/wasm-gen
+asap
+loader-utils
+eslint-import-resolver-typescript
+@flmngr/flmngr-react
 @babel/helper-remap-async-to-generator
 oxc-resolver
 ansis
@@ -87,9 +92,6 @@ got
 util
 hast-util-parse-selector
 stream-shift
-string-argv
-@aws-sdk/util-user-agent-browser
-tunnel-agent
-@babel/plugin-transform-modules-systemjs
-react-transition-group
-@swc/core-linux-x64-gnu
+v8-compile-cache-lib
+@babel/preset-modules
+@next/eslint-plugin-next
