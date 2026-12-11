@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	0ff471f5e2	2026-12-10T11:50:21.317Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	790c6de034	2026-12-11T06:45:23.885Z
+@astryxdesign/cli	bff4b99b28	2026-12-11T08:48:29.749Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1048,7 +1048,7 @@
 @gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
-@github/copilot-language-server-darwin-arm64	55bcc6ad47	2026-12-11T00:28:49.236Z
+@github/copilot-language-server-darwin-arm64	52587bbfc4	2026-12-11T08:18:08.732Z
 @github/copilot-language-server-win32-x64	6a95053fa0	2026-11-27T05:00:24Z
 @github/markdown-toolbar-element	e1763e8a44	2026-11-27T05:00:24Z
 @glimmer/runtime	c7ca526cb9	2026-11-27T05:00:24Z
@@ -1548,7 +1548,7 @@
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	e1bca47cd9	2026-12-11T00:22:22.543Z
-@next/env	e1bca47cd9	2026-12-11T00:25:22.143Z
+@next/env	053261e4c0	2026-12-11T09:06:29.432Z
 @next/eslint-plugin-next	e1bca47cd9	2026-12-11T00:23:39.317Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
@@ -1826,7 +1826,7 @@
 @progress/kendo-draggable-common	2ef0e490ae	2026-11-27T08:52:51Z
 @progress/kendo-file-saver	7cedfc212e	2026-11-27T08:52:51Z
 @progress/kendo-intl	1650cba04d	2026-11-27T08:52:51Z
-@progress/kendo-react-dateinputs	8c02180f73	2026-12-09T13:07:14.802Z
+@progress/kendo-react-dateinputs	5bc4ece15e	2026-12-11T09:14:43.663Z
 @progress/kendo-theme-default	67aace6fd3	2026-12-10T14:21:09.403Z
 @progress/kendo-vue-common	172aa702be	2026-11-27T15:10:27Z
 @prometheus-io/client	441394ff20	2026-11-27T08:52:51Z
@@ -2577,7 +2577,7 @@
 @trigger.dev/build	e726b4048e	2026-12-10T11:41:07.672Z
 @trigger.dev/schema-to-json	bace86fbf6	2026-12-10T11:38:39.859Z
 @trpc/client	cd386f50c3	2026-12-11T08:22:46.442Z
-@trpc/server	cd386f50c3	2026-12-11T08:21:38.348Z
+@trpc/server	b4e8727f8e	2026-12-11T08:34:22.116Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
 @tryvital/vital-core-react-native	ed2e02ad12	2026-11-27T08:52:51Z
 @ts-jison/lexer	edecdc7962	2026-11-27T08:52:51Z
@@ -3044,7 +3044,7 @@
 @vue/cli-plugin-vuex	4534a9eb99	2026-11-29T01:35:38Z
 @vue/cli-service	4534a9eb99	2026-11-27T08:52:51Z
 @vue/cli-shared-utils	4534a9eb99	2026-11-27T08:52:51Z
-@vue/compat	10acbfdd81	2026-12-04T07:57:47Z
+@vue/compat	ded196e47f	2026-12-11T08:39:39.585Z
 @vue/compiler-core	ded196e47f	2026-12-11T08:32:00.569Z
 @vue/compiler-dom	ded196e47f	2026-12-11T08:32:25.496Z
 @vue/compiler-sfc	cc6c9d5b4e	2026-12-11T08:33:01.981Z
@@ -3953,7 +3953,7 @@ detective-sass	8643b548f9	2026-11-29T01:35:38Z
 detective-scss	d0318a8cab	2026-11-27T18:37:23Z
 detective-typescript	195206cb04	2026-11-27T18:37:23Z
 devextreme-angular	9fcea4bc9e	2026-12-03T12:03:41Z
-devtools-protocol	74ffbb8d45	2026-12-10T04:40:18.160Z
+devtools-protocol	03881c703a	2026-12-11T04:36:57.149Z
 dezalgo	7b736f5fec	2026-11-27T18:37:23Z
 diagnostic-channel	62c215752a	2026-11-27T18:37:23Z
 diagnostics	76ebd7e8e1	2026-11-27T18:37:23Z
@@ -4151,7 +4151,7 @@ eslint-plugin-jest	f8f3b2a49d	2026-12-11T07:26:51.570Z
 eslint-plugin-jest-dom	b64bbaed65	2026-12-09T22:53:29.363Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
-eslint-plugin-jsdoc	058417e3de	2026-12-08T10:36:49.577Z
+eslint-plugin-jsdoc	844fae1f6f	2026-12-11T09:13:08.652Z
 eslint-plugin-json	d2cf622039	2026-11-29T01:35:38Z
 eslint-plugin-json-format	8ba95b50ef	2026-11-27T18:37:23Z
 eslint-plugin-jsonc	b53eb5fff1	2026-11-27T18:37:23Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	f5b1e792f3	2026-12-10T16:23:47.111Z
+supabase	12203a7c9c	2026-12-11T09:03:37.798Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z

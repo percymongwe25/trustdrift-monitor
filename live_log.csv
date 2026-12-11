@@ -14347,3 +14347,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T09:02:43Z,2026-12-11T08:38:08Z,24.6,@vue/runtime-core,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T09:02:43Z,2026-12-11T08:38:25Z,24.3,@vue/server-renderer,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T09:02:43Z,2026-12-11T08:57:11Z,5.5,@deepseek-ai/cordis-plugin-loader,1.2.0-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-11T09:32:37Z,2026-12-11T09:06:29Z,26.1,@next/env,16.6.0-canary.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:32:38Z,2026-12-11T04:36:57Z,295.7,devtools-protocol,0.0.1769413,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:32:38Z,2026-12-11T07:36:32Z,116.1,@astryxdesign/cli,0.7.23-canary.ge01e0a9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:32:38Z,2026-12-11T08:48:29Z,44.1,@astryxdesign/cli,0.7.23-canary.g3735d80,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:32:40Z,2026-12-11T08:39:39Z,53.0,@vue/compat,3.6.0-rc.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:32:40Z,2026-12-11T09:14:43Z,17.9,@progress/kendo-react-dateinputs,18.1.0-develop.3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T09:32:41Z,2026-12-11T08:18:08Z,74.5,@github/copilot-language-server-darwin-arm64,1.580.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T09:32:42Z,2026-12-11T08:41:14Z,51.5,supabase,3.7.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:32:42Z,2026-12-11T09:03:37Z,29.1,supabase,4.0.0-next.112,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:32:44Z,2026-12-11T08:34:22Z,58.4,@trpc/server,11.36.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T09:32:46Z,2026-12-11T09:13:08Z,19.6,eslint-plugin-jsdoc,65.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
