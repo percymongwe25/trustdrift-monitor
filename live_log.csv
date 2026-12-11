@@ -14533,3 +14533,66 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T14:33:00Z,2026-12-11T13:59:47Z,33.2,@deepseek-ai/dsh-schedule,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
 2026-12-11T14:33:00Z,2026-12-11T13:48:56Z,44.1,@deepseek-ai/dsh-session-title-first-prompt-llm,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
 2026-12-11T14:33:00Z,2026-12-11T13:46:43Z,46.3,@deepseek-ai/dsh-command-goal,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:41Z,2026-12-11T13:49:48Z,72.9,@deepseek-ai/dsh-session-log-deepseek,0.3.0-alpha.1,OK,overall,0,2,young_dep,imccyu,False,False,30.0
+2026-12-11T15:02:41Z,2026-12-11T13:51:09Z,71.5,@deepseek-ai/dsh-web-fetch-http,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:41Z,2026-12-11T14:00:35Z,62.1,@deepseek-ai/dsh-client-ui-approval,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:41Z,2026-12-11T14:48:04Z,14.6,@analogjs/vitest-angular,3.1.1-beta.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:41Z,2026-12-11T13:58:08Z,64.6,@deepseek-ai/dsh-sdk-jsonrpc-server,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:42Z,2026-12-11T13:41:45Z,80.9,@deepseek-ai/dsh-http-proxy,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:42Z,2026-12-11T14:49:49Z,12.9,eslint-plugin-lingui,0.17.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:42Z,2026-12-11T13:56:42Z,66.0,@deepseek-ai/dsh-client-file-upload,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:43Z,2026-12-11T14:02:28Z,60.2,@deepseek-ai/dsh-client-ui-open-in-app,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:43Z,2026-12-11T13:42:51Z,79.9,@deepseek-ai/dsh-working-directory,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:43Z,2026-12-11T13:44:26Z,78.3,@deepseek-ai/dsh-agent-preset,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:43Z,2026-12-11T13:57:07Z,65.6,@deepseek-ai/dsh-api-terminal-controller,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:43Z,2026-12-11T13:47:46Z,74.9,@deepseek-ai/dsh-llm-deepseek-api-key,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:43Z,2026-12-11T13:47:04Z,75.7,@deepseek-ai/dsh-otel,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:43Z,2026-12-11T14:02:49Z,59.9,@deepseek-ai/dsh-client-product-analytics,0.3.0-alpha.1,OK,overall,0,2,young_dep,imccyu,False,False,30.0
+2026-12-11T15:02:44Z,2026-12-11T14:03:51Z,58.9,@deepseek-ai/dsh-client-ui-settings-session-log,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:44Z,2026-12-11T13:38:47Z,84.0,proxy-chain,3.0.4-beta.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:44Z,2026-12-11T14:06:05Z,56.7,@deepseek-ai/dsh-tool-schedule,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:44Z,2026-12-11T13:55:03Z,67.7,@deepseek-ai/dsh-session-title-all-prompts-llm,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:44Z,2026-12-11T13:55:22Z,67.4,@deepseek-ai/dsh-experimental-worktree,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:45Z,2026-12-11T13:54:56Z,67.8,@deepseek-ai/dsh-tool-session-query,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:45Z,2026-12-11T13:57:59Z,64.8,@deepseek-ai/dsh-experimental-session-titles-bundle,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:45Z,2026-12-11T13:54:39Z,68.1,@deepseek-ai/dsh-experimental-inspector-profile,0.3.0-alpha.1,OK,overall,0,2,young_dep,imccyu,False,False,30.0
+2026-12-11T15:02:46Z,2026-12-11T13:57:07Z,65.6,@deepseek-ai/dsh-experimental-client-ui-cot-translation,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:46Z,2026-12-11T13:54:14Z,68.5,@deepseek-ai/dsh-experimental-session-inspector,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:46Z,2026-12-11T13:53:30Z,69.3,@deepseek-ai/dsh-experimental-translator,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:46Z,2026-12-11T13:53:00Z,69.8,oauth2-mock-server,9.4.0,OK,line,0,0,,poveden,False,False,30.0
+2026-12-11T15:02:46Z,2026-12-11T14:37:33Z,25.2,@astryxdesign/cli,0.7.23-canary.gb57b747,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:48Z,2026-12-11T14:04:35Z,58.2,json-p3,3.1.0,OK,line,0,0,,jg-rp,False,False,30.0
+2026-12-11T15:02:48Z,2026-12-11T13:55:30Z,67.3,@deepseek-ai/dsh-experimental-forge-session,0.3.0-alpha.1,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-11T15:02:48Z,2026-12-11T14:59:53Z,2.9,@payloadcms/plugin-seo,4.0.0-internal.f940f98,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-11T15:02:49Z,2026-12-11T13:37:40Z,85.1,nitro-nightly,3.0.1-20261211-133220-b2414e71,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:49Z,2026-12-11T13:58:09Z,64.7,nitro-nightly,3.0.1-20261211-135521-1540c33e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:49Z,2026-12-11T14:02:47Z,60.0,nitro-nightly,3.0.1-20261211-140059-a0f320cc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:49Z,2026-12-11T14:03:06Z,59.7,nitro-nightly,3.0.1-20261211-135846-be832454,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:49Z,2026-12-11T14:21:08Z,41.7,nitro-nightly,3.0.261211-rc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:53Z,2026-12-11T14:59:43Z,3.2,@payloadcms/plugin-redirects,4.0.0-internal.f940f98,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-11T15:02:53Z,2026-12-11T14:37:07Z,25.8,@kubb/plugin-faker,5.7.0-canary.20261211T143332,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:54Z,2026-12-11T14:36:37Z,26.3,@kubb/plugin-client,6.10.0-canary.20261211T143332,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:54Z,2026-12-11T14:46:37Z,16.3,@kubb/plugin-client,6.9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:55Z,2026-12-11T13:53:55Z,69.0,@cornerstonejs/dicom-image-loader,5.29.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:56Z,2026-12-11T14:01:22Z,61.6,@duffel/api,4.32.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:56Z,2026-12-11T13:41:07Z,81.8,node-opcua-pseudo-session,2.193.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:57Z,2026-12-11T15:01:16Z,1.7,@payloadcms/plugin-search,4.0.0-internal.f940f98,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-11T15:02:57Z,2026-12-11T14:39:57Z,23.0,@materializeinc/sql-pretty,26.56.0-dev.0.25939,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T15:02:57Z,2026-12-11T14:42:29Z,20.5,@materializeinc/sql-pretty,26.56.0-dev.0.25940,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T15:02:57Z,2026-12-11T14:46:07Z,16.8,@materializeinc/sql-pretty,26.56.0-dev.0.25941,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T15:02:57Z,2026-12-11T14:54:09Z,8.8,@materializeinc/sql-pretty,26.55.0-rc.2.25942,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T15:02:59Z,2026-12-11T14:25:14Z,37.7,@redocly/openapi-core,2.91.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:02:59Z,2026-12-11T14:55:35Z,7.4,@storybook/addon-a11y,11.0.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:03Z,2026-12-11T14:58:25Z,4.6,resend,6.43.2-preview-security-checks.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:03Z,2026-12-11T14:24:43Z,38.3,nitro,3.0.261211-rc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:04Z,2026-12-11T14:43:07Z,20.0,supabase,3.7.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:04Z,2026-12-11T14:46:56Z,16.1,supabase,4.0.0-next.113,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:06Z,2026-12-11T14:38:54Z,24.2,@supabase/cli-linux-x64,3.7.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:06Z,2026-12-11T14:41:59Z,21.1,@supabase/cli-linux-x64,4.0.0-next.113,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:06Z,2026-12-11T14:57:25Z,5.7,@nx/eslint-plugin,24.2.0-pr.36527.421b370,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:07Z,2026-12-11T14:31:16Z,31.8,@redocly/cli,2.91.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:08Z,2026-12-11T14:55:24Z,7.7,@nx/webpack,24.2.0-pr.36527.421b370,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:09Z,2026-12-11T14:38:58Z,24.2,@supabase/cli-linux-x64-musl,3.7.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:09Z,2026-12-11T14:45:02Z,18.1,@supabase/cli-linux-x64-musl,4.0.0-next.113,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:09Z,2026-12-11T14:46:27Z,16.7,@fallow-cli/linux-x64-gnu,3.57.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T15:03:09Z,2026-12-11T14:40:14Z,22.9,@metamask/json-rpc-engine,11.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
