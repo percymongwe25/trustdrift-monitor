@@ -217,7 +217,7 @@
 @astrojs/language-server	fd0af30a88	2026-12-10T11:48:48.042Z
 @astrojs/react	7c81bd957e	2026-12-10T11:49:05.192Z
 @astrojs/runtime	82a107aca2	2026-12-10T11:50:41.495Z
-@astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
+@astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	0ff471f5e2	2026-12-10T11:50:21.317Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
 @astryxdesign/cli	12455207a7	2026-12-11T10:39:31.337Z
@@ -2325,7 +2325,7 @@
 @storybook/core-events	b991c76948	2026-11-29T01:35:38Z
 @storybook/csf	65dde5658b	2026-11-27T08:52:51Z
 @storybook/manager-api	7bb37e8958	2026-11-27T08:52:51Z
-@storybook/preset-react-webpack	3f403344b4	2026-12-10T14:12:37.694Z
+@storybook/preset-react-webpack	c0d2470ca2	2026-12-11T10:40:03.076Z
 @storybook/preset-server-webpack	fdca1a6976	2026-11-27T08:52:51Z
 @storybook/react	99d848cb2e	2026-12-11T10:39:37.618Z
 @storybook/react-docgen-typescript-plugin	020b3588d3	2026-11-27T08:52:51Z
@@ -6859,7 +6859,7 @@ vite-plugin-rnw	2a74269182	2026-11-28T01:43:37Z
 vite-plugin-singlefile	9d64d0e13d	2026-11-28T01:43:37Z
 vite-plugin-solid	7a63404ff1	2026-11-28T01:43:37Z
 vite-plugin-static-copy	37749f3688	2026-11-28T01:43:37Z
-vite-plugin-storybook-nextjs	6a822034cb	2026-12-10T14:14:43.948Z
+vite-plugin-storybook-nextjs	cc63bc0de2	2026-12-11T10:39:01.018Z
 vite-plugin-svgr	be2b7606b6	2026-11-28T01:43:37Z
 vite-plugin-vue-devtools	ccabcc29df	2026-12-11T04:29:45.097Z
 vite-plugin-vue-inspector	5fe2261681	2026-11-28T01:43:37Z

@@ -14423,3 +14423,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T12:02:47Z,2026-12-11T11:07:07Z,55.7,@upstash/redis,0.0.0-ci.4bd8793a6579154f6c441e034e4595928aa9d76f-20261211110434,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T12:02:47Z,2026-12-11T11:56:08Z,6.7,@next/bundle-analyzer,16.6.0-canary.14,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T12:02:48Z,2026-12-11T10:39:08Z,83.7,@storybook/builder-webpack5,11.0.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T12:32:39Z,2026-12-11T10:39:01Z,113.6,vite-plugin-storybook-nextjs,11.0.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T12:32:40Z,2026-12-11T10:40:03Z,112.6,@storybook/preset-react-webpack,11.0.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T12:32:44Z,2026-12-11T11:12:21Z,80.4,@astrojs/starlight,0.43.3,OK,line,0,0,,GitHub Actions,True,True,30.0
