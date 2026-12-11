@@ -14321,3 +14321,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T07:32:53Z,2026-12-11T07:25:15Z,7.6,@payloadcms/plugin-seo,4.0.0-canary.20261211,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T07:32:54Z,2026-12-11T07:24:06Z,8.8,@payloadcms/plugin-redirects,4.0.0-canary.20261211,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T07:32:54Z,2026-12-11T07:24:12Z,8.7,@payloadcms/plugin-search,4.0.0-canary.20261211,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T08:02:42Z,2026-12-11T07:41:46Z,20.9,acorn,8.19.1,OK,line,0,0,,marijn,False,False,30.0
+2026-12-11T08:02:42Z,2026-12-11T07:26:51Z,35.8,eslint-plugin-jest,29.17.5,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -106,5 +106,13 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-w3c-keyname
-got
+@babel/plugin-transform-modules-umd
+@bramus/specificity
+@rollup/plugin-babel
+@repeaterjs/repeater
+@kurkle/color
+react-freeze
+react-native-reanimated
+@firebase/remote-config-types
+@aws-sdk/client-cognito-identity
+http_ece

@@ -3185,7 +3185,7 @@ abort-controller-x	73e0add001	2026-11-27T08:52:51Z
 abs-svg-path	045f1e29ca	2026-11-27T08:52:51Z
 abstract-logging	8ba95b50ef	2026-11-27T08:52:51Z
 acme-client	5cdb2e7e5b	2026-11-27T08:52:51Z
-acorn	5533143ad6	2026-11-27T08:52:51Z
+acorn	6e70614f16	2026-12-11T07:41:46.948Z
 acorn-jsx	e0e5249613	2026-11-27T08:52:51Z
 acorn-loose	f1fe9d99ad	2026-11-27T08:52:51Z
 acorn-typescript	ed49ce79ef	2026-11-27T08:52:51Z
@@ -4147,7 +4147,7 @@ eslint-plugin-html	a92627931f	2026-11-27T18:37:23Z
 eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
-eslint-plugin-jest	f79ab9c9ae	2026-12-08T19:50:55.642Z
+eslint-plugin-jest	f8f3b2a49d	2026-12-11T07:26:51.570Z
 eslint-plugin-jest-dom	b64bbaed65	2026-12-09T22:53:29.363Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
