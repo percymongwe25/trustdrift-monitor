@@ -14717,3 +14717,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T17:32:49Z,2026-12-11T17:30:47Z,2.0,@carbon/feature-flags,2.0.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T17:32:49Z,2026-12-11T17:18:36Z,14.2,@clerk/react-router,3.7.20-canary.v20261211171318,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T17:32:50Z,2026-12-11T16:53:15Z,39.6,@materializeinc/sql-pretty,26.56.0-dev.0.25947,OK,line,0,0,,def-,False,False,30.0
+2026-12-11T18:02:42Z,2026-12-11T17:39:04Z,23.6,bare-fs,4.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T18:02:42Z,2026-12-11T16:55:09Z,67.6,supabase,3.7.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T18:02:42Z,2026-12-11T17:13:00Z,49.7,supabase,4.0.0-next.115,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T18:02:42Z,2026-12-11T17:16:51Z,45.8,supabase,3.7.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T18:02:46Z,2026-12-11T17:07:38Z,55.1,@supabase/cli-linux-x64,4.0.0-next.115,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T18:02:46Z,2026-12-11T17:15:02Z,47.7,@supabase/cli-linux-x64,3.7.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T18:02:46Z,2026-12-11T17:51:05Z,11.7,@clerk/react,6.22.0-canary.v20261211174655,OK,line,0,0,,GitHub Actions,True,True,30.0

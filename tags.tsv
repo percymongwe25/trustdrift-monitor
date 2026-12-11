@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	622e141e06	2026-12-11T17:30:23.096Z
+@clerk/react	3f8073fad9	2026-12-11T17:51:05.302Z
 @clerk/react-router	468a259653	2026-12-11T17:18:36.721Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	264426e2ba	2026-12-11T16:44:44.170Z
+@supabase/cli-linux-x64	58901878cc	2026-12-11T17:15:02.258Z
 @supabase/cli-linux-x64-musl	58901878cc	2026-12-11T17:12:57.272Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
@@ -3510,7 +3510,7 @@ babylon	7aad7dc110	2026-11-27T08:52:51Z
 bach	8ba95b50ef	2026-11-27T08:52:51Z
 bare-bundle	0fc5e6edb5	2026-11-27T08:52:51Z
 bare-events	e018a419ab	2026-12-01T11:38:48Z
-bare-fs	ae72a51aa7	2026-12-11T11:16:35.128Z
+bare-fs	c3c733f6cf	2026-12-11T17:39:04.185Z
 bare-host-parser	b642f7bd9c	2026-11-27T08:52:51Z
 bare-http-parser	481a7c5369	2026-11-27T08:52:51Z
 bare-logger	836a706cf4	2026-11-27T08:52:51Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	3b5781cc62	2026-12-11T16:46:23.289Z
+supabase	5a0cedad45	2026-12-11T17:16:51.604Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
