@@ -14792,3 +14792,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T21:32:49Z,2026-12-11T21:31:10Z,1.7,@clerk/react-router,3.7.21-snapshot.v20261211212807,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-11T21:32:50Z,2026-12-11T21:28:06Z,4.7,@materializeinc/sql-pretty,26.56.0-dev.0.25950,OK,line,0,0,,def-,False,False,30.1
 2026-12-11T21:32:51Z,2026-12-11T21:04:44Z,28.1,resend,6.44.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T22:02:40Z,2026-12-11T21:42:02Z,20.6,storybook,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:02:49Z,2026-12-11T21:33:45Z,29.1,@storybook/react,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:02Z,2026-12-11T21:33:13Z,29.8,@storybook/builder-vite,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:10Z,2026-12-11T21:33:19Z,29.8,@storybook/react-vite,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:11Z,2026-12-11T21:33:21Z,29.8,eslint-plugin-storybook,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:13Z,2026-12-11T21:31:56Z,31.3,@storybook/builder-webpack5,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:15Z,2026-12-11T21:33:29Z,29.8,vite-plugin-storybook-nextjs,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:16Z,2026-12-11T21:08:31Z,54.7,@clerk/react,6.22.1-canary.v20261211210424,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:16Z,2026-12-11T21:11:19Z,51.9,@clerk/react,6.22.1-snapshot.v20261211210723,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:16Z,2026-12-11T21:19:27Z,43.8,@clerk/react,6.20.2-snapshot.v20261211211352,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:16Z,2026-12-11T21:21:55Z,41.3,@clerk/react,6.22.1-canary.v20261211211727,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:16Z,2026-12-11T21:31:10Z,32.1,@clerk/react,6.22.1-snapshot.v20261211212807,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:16Z,2026-12-11T21:33:24Z,29.9,@clerk/react,6.22.1-snapshot.v20261211212855,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:18Z,2026-12-11T21:33:39Z,29.6,@storybook/preset-react-webpack,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:20Z,2026-12-11T21:39:02Z,24.3,@react-grab/cli,0.2.0-dev.25eae2a,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:22Z,2026-12-11T20:58:54Z,64.5,@expo/eas-build-job,28.3.0,OK,line,0,1,maint_added,GitHub Actions,True,True,29.9
+2026-12-11T22:03:23Z,2026-12-11T20:58:45Z,64.6,@expo/logger,28.3.0,OK,line,0,1,maint_added,GitHub Actions,True,True,29.9
+2026-12-11T22:03:24Z,2026-12-11T21:00:12Z,63.2,@expo/turtle-spawn,28.3.0,OK,line,0,1,maint_added,GitHub Actions,True,True,29.9
+2026-12-11T22:03:24Z,2026-12-11T21:35:39Z,27.8,@storybook/vue3,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:26Z,2026-12-11T20:56:44Z,66.7,hyperframes,0.10.36,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:03:28Z,2026-12-11T21:36:50Z,26.6,@storybook/cli,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
