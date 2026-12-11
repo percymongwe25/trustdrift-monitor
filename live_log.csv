@@ -14244,3 +14244,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T02:02:43Z,2026-12-11T01:56:02Z,6.7,mastra,0.0.0-evented-dec10-20261211014439,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T02:02:52Z,2026-12-11T01:35:11Z,27.7,@depot/cli,0.0.1-cli.2.103.48,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T02:02:53Z,2026-12-11T01:40:52Z,22.0,@neon/config,1.14.20,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T02:32:58Z,2026-12-11T02:14:17Z,18.7,@mintlify/cli,4.1.161,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T02:32:58Z,2026-12-11T02:27:52Z,5.1,@mintlify/cli,4.1.162,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T02:33:02Z,2026-12-11T01:41:16Z,51.8,@google/gemini-cli,0.75.0-nightly.20261211.g3b93d2ada,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-11T02:33:05Z,2026-12-11T01:48:42Z,44.4,@mastra/libsql,0.0.0-evented-dec10-20261211014439,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:33:05Z,2026-12-11T02:17:31Z,15.6,@mastra/libsql,1.35.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:33:05Z,2026-12-11T02:10:25Z,22.7,mint,4.3.161,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T02:33:05Z,2026-12-11T02:25:22Z,7.7,mint,4.3.162,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T02:33:05Z,2026-12-11T01:47:58Z,45.1,@mastra/client-js,0.0.0-evented-dec10-20261211014439,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:33:05Z,2026-12-11T02:15:00Z,18.1,@mastra/client-js,1.65.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:33:07Z,2026-12-11T01:37:50Z,55.3,@infisical/cli,0.45.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:33:07Z,2026-12-11T02:12:11Z,20.9,@clerk/react-router,3.7.20-canary.v20261211020833,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:33:08Z,2026-12-11T02:02:29Z,30.6,@materializeinc/sql-pretty,26.55.0-dev.0.25930,OK,line,0,0,,def-,False,False,30.0

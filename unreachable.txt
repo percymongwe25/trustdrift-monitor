@@ -1,8 +1,3 @@
-@babel/plugin-transform-async-to-generator
-@supabase/postgrest-js
-string-length
-@types/lodash
-is-extendable
 @asamuzakjp/dom-selector
 pretty-ms
 recharts
@@ -99,6 +94,14 @@ memfs
 @octokit/endpoint
 hoist-non-react-statics
 @babel/plugin-transform-modules-umd
-hast-util-parse-selector
-cssom
-v8-compile-cache-lib
+strtok3
+node-gyp
+@bramus/specificity
+w3c-keyname
+util
+stream-shift
+tunnel-agent
+@types/js-cookie
+@panva/hkdf
+@babel/eslint-parser
+eta

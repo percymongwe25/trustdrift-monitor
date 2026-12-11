@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	809550b0bb	2026-12-10T21:58:48.988Z
-@clerk/react-router	763517e164	2026-12-10T21:59:41.025Z
+@clerk/react-router	534181c525	2026-12-11T02:12:11.923Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -1071,7 +1071,7 @@
 @google-cloud/sql	5288bfa55a	2026-12-09T17:25:21.179Z
 @google-cloud/storage	073714c559	2026-11-29T01:35:38Z
 @google-cloud/tasks	1f40ce4da9	2026-12-08T00:21:13Z
-@google/gemini-cli	79f5fa6d21	2026-12-10T01:31:19.749Z
+@google/gemini-cli	2171fc8e64	2026-12-11T01:41:16.130Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
 @grafana/e2e-selectors	c62b2794db	2026-12-09T01:55:51.942Z
@@ -1177,7 +1177,7 @@
 @iconify/vue	0ee23d26a9	2026-12-05T06:55:13Z
 @img/colour	4339f966b9	2026-11-29T01:35:38Z
 @indoorequal/vue-maplibre-gl	2118dc9761	2026-11-27T05:00:24Z
-@infisical/cli	20a9026941	2026-12-09T19:25:48.144Z
+@infisical/cli	a1a350bb9d	2026-12-11T01:37:50.825Z
 @influxdata/influxdb-client	4c8d420643	2026-12-01T11:44:24Z
 @inlang/plugin-message-format	2812f59326	2026-11-27T05:00:24Z
 @inquirer/core	6226d253c8	2026-12-06T22:25:57Z
@@ -1362,14 +1362,14 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	3fa4800f9c	2026-12-10T21:01:09.701Z
-@mastra/libsql	994a582d94	2026-12-10T19:14:31.397Z
+@mastra/client-js	79734ab348	2026-12-11T02:15:00.098Z
+@mastra/libsql	24a71844c4	2026-12-11T02:17:31.378Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	a3736f6915	2026-12-11T01:49:53.711Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	0b14b62629	2026-12-11T00:06:05.736Z
+@materializeinc/sql-pretty	e046028d3b	2026-12-11T02:02:29.969Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	880088c7b1	2026-12-09T07:19:03.257Z
 @milkdown/plugin-trailing	880088c7b1	2026-12-09T07:19:07.439Z
 @milkdown/plugin-upload	880088c7b1	2026-12-09T07:19:10.928Z
-@mintlify/cli	3fda6607f4	2026-12-11T00:42:27.008Z
+@mintlify/cli	a690d46813	2026-12-11T02:27:52.112Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -5220,7 +5220,7 @@ minimizer-webpack-plugin	004ae03132	2026-12-08T15:32:28.203Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
-mint	67723996cd	2026-12-11T00:41:36.544Z
+mint	0ed2271e62	2026-12-11T02:25:22.035Z
 mitt	22db5c53a8	2026-11-29T01:35:38Z
 mjml-image	def6b8fd12	2026-11-29T01:35:38Z
 mjml-migrate	bc6f1edb98	2026-11-27T18:37:23Z
