@@ -14215,3 +14215,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T01:03:03Z,2026-12-10T23:33:36Z,89.4,react-native-screens,4.32.0-nightly-20261210-56c383218,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-11T01:03:03Z,2026-12-10T23:39:15Z,83.8,react-native-reanimated,4.9.0-nightly-20261210-3d7507fd0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-11T01:03:04Z,2026-12-10T23:48:54Z,74.2,react-native-worklets,0.15.0-nightly-20261210-3d7507fd0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T01:22:55Z,2026-12-11T00:22:22Z,60.6,@next/bundle-analyzer,16.6.0-canary.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T01:22:56Z,2026-12-11T00:06:20Z,76.6,@vercel/gatsby-plugin-vercel-builder,2.2.97-snapshot-4e8f63fb001c,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T01:22:56Z,2026-12-11T01:14:12Z,8.7,@vercel/gatsby-plugin-vercel-builder,2.2.97,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T01:22:56Z,2026-12-11T00:01:46Z,81.2,hyparquet,1.35.1,OK,line,0,0,,platypii,False,False,30.0
+2026-12-11T01:22:57Z,2026-12-11T00:13:42Z,69.2,@ckeditor/ckeditor5-image,49.3.0-alpha.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-11T01:22:57Z,2026-12-11T01:16:56Z,6.0,@ckeditor/ckeditor5-image,0.0.0-nightly-20261211.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-11T01:23:03Z,2026-12-11T00:12:56Z,70.1,@ckeditor/ckeditor5-remove-format,49.3.0-alpha.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-11T01:23:03Z,2026-12-11T01:14:30Z,8.5,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261211.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-11T01:23:04Z,2026-12-11T00:45:29Z,37.6,@depot/cli,0.0.1-cli.2.103.47,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T01:23:05Z,2026-12-11T01:13:53Z,9.2,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261211.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-11T01:23:10Z,2026-12-11T01:15:31Z,7.6,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261211.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-11T01:23:11Z,2026-12-11T00:46:19Z,36.9,@openai/codex-responses-api-proxy,0.177.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T01:23:12Z,2026-12-11T00:42:27Z,40.8,@mintlify/cli,4.1.160,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T01:23:19Z,2026-12-11T00:41:36Z,41.7,mint,4.3.160,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T01:23:19Z,2026-12-11T01:19:54Z,3.4,@vercel/cli-support,69.0.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T01:23:19Z,2026-12-11T00:57:04Z,26.3,@astryxdesign/cli,0.7.23-canary.gafb7255,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-11T01:23:22Z,2026-12-11T00:35:25Z,47.9,@strapi/logger,0.0.0-next.61436ce0db0818e03649e5904dbc9ec044cbae5d,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-11T01:23:22Z,2026-12-11T00:56:00Z,27.4,@amplitude/ampli,1.36.9,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T01:23:24Z,2026-12-11T00:36:27Z,47.0,@strapi/typescript-utils,0.0.0-next.61436ce0db0818e03649e5904dbc9ec044cbae5d,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-11T01:23:25Z,2026-12-11T01:13:48Z,9.6,@vercel/react-router,1.3.8,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T01:23:25Z,2026-12-11T01:16:27Z,7.0,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261211.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-11T01:23:26Z,2026-12-11T01:11:59Z,11.5,@vercel/cli-exec,2.0.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
