@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	c39ecb4e32	2026-12-11T21:33:24.260Z
-@clerk/react-router	98c5326ab6	2026-12-11T21:31:10.565Z
+@clerk/react-router	c4483f7102	2026-12-11T22:50:41.811Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -549,7 +549,7 @@
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
 @cloudflare/vite-plugin	9647f24953	2026-12-11T09:55:42.364Z
-@cloudflare/workers-types	c832b45fed	2026-12-10T15:27:03.473Z
+@cloudflare/workers-types	b95b991713	2026-12-11T22:44:25.266Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
 @codecov/vite-plugin	caea906e85	2026-11-27T05:00:24Z
@@ -851,7 +851,7 @@
 @e18e/eslint-plugin	a0606cdb43	2026-11-29T01:35:38Z
 @e2b/cli	4d06537dbb	2026-11-28T09:41:03Z
 @earendil-works/pi-client	f24908651f	2026-11-29T01:35:38Z
-@earendil-works/pi-coding-agent	b958c12e1a	2026-12-10T21:52:16.716Z
+@earendil-works/pi-coding-agent	86ce527bac	2026-12-11T22:25:19.042Z
 @edge-runtime/cookies	3096ceadec	2026-11-28T09:41:03Z
 @edge-runtime/primitives	1546128c00	2026-11-28T09:41:03Z
 @editframe/api	4abdcfd053	2026-11-28T09:41:03Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	c6b4317168	2026-12-11T21:28:06.388Z
+@materializeinc/sql-pretty	5dc6138f81	2026-12-11T21:33:25.200Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -2307,7 +2307,7 @@
 @stoplight/yaml	88355c9835	2026-11-27T08:52:51Z
 @stoplight/yaml-ast-parser	685d4faff6	2026-11-27T08:52:51Z
 @storyblok/management-api-client	962500798f	2026-11-27T08:52:51Z
-@storybook/addon-a11y	d0a1fccda1	2026-12-11T14:55:35.235Z
+@storybook/addon-a11y	a0df3329b9	2026-12-11T21:32:56.064Z
 @storybook/addon-interactions	9bce807554	2026-11-27T08:52:51Z
 @storybook/addon-mdx-gfm	5858a83451	2026-11-27T08:52:51Z
 @storybook/addon-ondevice-actions	1b3a520e89	2026-12-01T23:40:14Z
@@ -6572,7 +6572,7 @@ thingies	8779a2c26a	2026-11-28T01:43:37Z
 three-render-objects	c07d00babd	2026-11-28T01:43:37Z
 throat	ef45ba3635	2026-11-28T01:43:37Z
 through	d973b38c9d	2026-11-28T01:43:37Z
-through2	87f2f920a9	2026-11-29T01:35:38Z
+through2	6f0307d79a	2026-12-11T22:18:57.286Z
 thunky	f24908651f	2026-11-28T01:43:37Z
 tiff	bcdf3669da	2026-11-28T01:43:37Z
 tildify	ada7a57f4e	2026-11-28T01:43:37Z

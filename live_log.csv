@@ -14825,3 +14825,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T22:32:58Z,2026-12-11T21:34:37Z,58.3,@storybook/tanstack-react,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T22:32:58Z,2026-12-11T21:32:41Z,60.3,@storybook/angular-vite,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T22:32:58Z,2026-12-11T22:18:13Z,14.8,@stripe/cli,1.56.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T23:02:49Z,2026-12-11T22:18:57Z,43.9,through2,5.0.14,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T23:02:49Z,2026-12-11T21:32:36Z,90.2,@clerk/react-router,3.7.21-snapshot.v20261211212855,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T23:02:49Z,2026-12-11T22:11:51Z,51.0,@clerk/react-router,3.7.21-canary.v20261211220633,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T23:02:49Z,2026-12-11T22:33:04Z,29.7,@clerk/react-router,3.7.21-canary.v20261211222723,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T23:02:49Z,2026-12-11T22:50:28Z,12.3,@clerk/react-router,3.7.22-canary.v20261211224241,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T23:02:49Z,2026-12-11T22:50:41Z,12.1,@clerk/react-router,3.7.21,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T23:02:50Z,2026-12-11T21:33:25Z,89.4,@materializeinc/sql-pretty,26.56.0-dev.0.25951,OK,line,0,0,,def-,False,False,30.1
+2026-12-11T23:02:51Z,2026-12-11T22:44:25Z,18.4,@cloudflare/workers-types,5.20261210.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T23:02:51Z,2026-12-11T21:32:56Z,89.9,@storybook/addon-a11y,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-11T23:02:54Z,2026-12-11T22:25:19Z,37.6,@earendil-works/pi-coding-agent,1.10.0,OK,line,0,0,,GitHub Actions,True,True,30.1
