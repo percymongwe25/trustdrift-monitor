@@ -14813,3 +14813,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T22:03:24Z,2026-12-11T21:35:39Z,27.8,@storybook/vue3,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-11T22:03:26Z,2026-12-11T20:56:44Z,66.7,hyperframes,0.10.36,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-11T22:03:28Z,2026-12-11T21:36:50Z,26.6,@storybook/cli,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T22:32:40Z,2026-12-11T22:10:34Z,22.1,tensorlake,0.6.2,OK,overall,3,0,att_dropped,GitHub Actions,True,False,30.0
+2026-12-11T22:32:42Z,2026-12-11T21:01:45Z,91.0,mcp-proxy,6.11.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T22:32:42Z,2026-12-11T21:38:05Z,54.6,@microlink/react-json-view,1.31.57,OK,line,0,0,,kikobeats,False,False,30.0
+2026-12-11T22:32:42Z,2026-12-11T22:27:32Z,5.2,@microlink/react-json-view,1.31.58,OK,line,0,0,,kikobeats,False,False,30.0
+2026-12-11T22:32:43Z,2026-12-11T21:32:39Z,60.1,@storybook/angular,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T22:32:54Z,2026-12-11T22:16:39Z,16.2,@chat-adapter/state-redis,4.48.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T22:32:54Z,2026-12-11T21:45:38Z,47.3,@testing-library/angular,19.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T22:32:55Z,2026-12-11T21:31:50Z,61.1,@astryxdesign/cli,0.7.24-canary.ge2431f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T22:32:57Z,2026-12-11T22:05:33Z,27.4,@amplitude/unified,1.3.5-prereleasedelete-me.0,OK,line,3,0,att_dropped,GitHub Actions,True,False,30.0
+2026-12-11T22:32:58Z,2026-12-11T21:34:37Z,58.3,@storybook/tanstack-react,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T22:32:58Z,2026-12-11T21:32:41Z,60.3,@storybook/angular-vite,11.1.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T22:32:58Z,2026-12-11T22:18:13Z,14.8,@stripe/cli,1.56.3,OK,line,0,0,,GitHub Actions,True,True,30.0

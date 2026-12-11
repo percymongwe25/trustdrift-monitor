@@ -106,5 +106,4 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-@babel/plugin-transform-modules-umd
-strtok3
+hoist-non-react-statics
