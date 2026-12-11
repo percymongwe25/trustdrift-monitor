@@ -14237,3 +14237,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T01:23:25Z,2026-12-11T01:13:48Z,9.6,@vercel/react-router,1.3.8,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-11T01:23:25Z,2026-12-11T01:16:27Z,7.0,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261211.0,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-11T01:23:26Z,2026-12-11T01:11:59Z,11.5,@vercel/cli-exec,2.0.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T02:02:39Z,2026-12-11T01:50:06Z,12.6,webpack-sources,3.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:02:39Z,2026-12-11T01:49:59Z,12.7,viem,0.0.0-6d7929dfb27ec37231cf15929db5090950987a05,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:02:41Z,2026-12-11T01:39:22Z,23.3,workflow,5.10.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:02:43Z,2026-12-11T01:49:53Z,12.8,@mastra/pg,0.0.0-evented-dec10-20261211014439,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:02:43Z,2026-12-11T01:56:02Z,6.7,mastra,0.0.0-evented-dec10-20261211014439,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:02:52Z,2026-12-11T01:35:11Z,27.7,@depot/cli,0.0.1-cli.2.103.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T02:02:53Z,2026-12-11T01:40:52Z,22.0,@neon/config,1.14.20,OK,line,0,0,,GitHub Actions,True,False,30.0
