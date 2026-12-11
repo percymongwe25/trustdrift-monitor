@@ -1540,7 +1540,7 @@
 @netlify/local-functions-proxy-linux-arm64	62c215752a	2026-11-27T05:00:24Z
 @netlify/local-functions-proxy-linux-x64	0fff78a841	2026-12-10T22:11:07.452Z
 @netlify/local-functions-proxy-win32-x64	62c215752a	2026-11-27T05:00:24Z
-@netlify/open-api	8c4b494819	2026-12-09T16:55:25.130Z
+@netlify/open-api	632800c8ec	2026-12-11T10:31:56.871Z
 @netlify/run-utils	419b6df279	2026-11-27T05:00:24Z
 @netlify/server-dev	1185d18fbe	2026-12-10T11:58:30.239Z
 @netlify/serverless-functions-api	b75fe4cc59	2026-12-04T13:44:42Z
@@ -2314,10 +2314,10 @@
 @storybook/addon-queryparams	004b5fa67b	2026-11-27T08:52:51Z
 @storybook/addon-styling-webpack	58af04915e	2026-12-01T13:29:47Z
 @storybook/addon-webpack5-compiler-babel	c56cd25309	2026-11-27T08:52:51Z
-@storybook/angular	bd8a352372	2026-12-10T14:10:25.082Z
+@storybook/angular	99d848cb2e	2026-12-11T10:37:37.677Z
 @storybook/angular-vite	6a822034cb	2026-12-10T14:10:52.782Z
 @storybook/api	c2bc5b20bd	2026-11-27T08:52:51Z
-@storybook/builder-vite	3f403344b4	2026-12-10T14:11:26.387Z
+@storybook/builder-vite	c0d2470ca2	2026-12-11T10:58:24.878Z
 @storybook/builder-webpack5	6197f11a0d	2026-12-10T14:10:08.953Z
 @storybook/cli	bd8a352372	2026-12-10T14:11:01.107Z
 @storybook/client-api	c2bc5b20bd	2026-11-29T01:35:38Z
@@ -2329,7 +2329,7 @@
 @storybook/preset-server-webpack	fdca1a6976	2026-11-27T08:52:51Z
 @storybook/react	99d848cb2e	2026-12-11T10:39:37.618Z
 @storybook/react-docgen-typescript-plugin	020b3588d3	2026-11-27T08:52:51Z
-@storybook/react-vite	3f403344b4	2026-12-10T14:11:48.018Z
+@storybook/react-vite	c0d2470ca2	2026-12-11T10:55:09.847Z
 @storybook/router	b991c76948	2026-11-27T08:52:51Z
 @storybook/server	c56a68f8e4	2026-11-27T08:52:51Z
 @storybook/tanstack-react	6a822034cb	2026-12-10T14:14:09.785Z
@@ -2430,7 +2430,7 @@
 @tailwindcss/vite	2282090132	2026-12-09T17:42:03.915Z
 @tailwindcss/webpack	1f40ef4cf2	2026-12-09T17:40:06.826Z
 @takumi-rs/core	6ad2fdc0d4	2026-11-27T08:52:51Z
-@takumi-rs/wasm	6ad2fdc0d4	2026-11-27T08:52:51Z
+@takumi-rs/wasm	31e80fd02a	2026-12-11T10:41:27.588Z
 @tamagui/build	2ea5666c82	2026-11-27T08:52:51Z
 @tannin/sprintf	6524ffde2d	2026-11-27T08:52:51Z
 @tanstack/ai-event-client	845d7d0f5a	2026-11-30T12:07:57Z
@@ -5733,7 +5733,7 @@ proxy	90147a7ff5	2026-11-28T01:43:37Z
 proxy-addr	9ea910fb13	2026-11-29T01:35:38Z
 proxy-agent	b3e983dd01	2026-11-28T01:43:37Z
 proxy-agent-negotiate	f24908651f	2026-11-28T01:43:37Z
-proxy-chain	7f8528ec1c	2026-12-10T11:32:53.564Z
+proxy-chain	67d3954077	2026-12-11T10:43:48.840Z
 proxy-compare	246b46aea8	2026-11-28T01:43:37Z
 proxy-from-env	1acd5deb30	2026-11-28T01:43:37Z
 proxy-memoize	246b46aea8	2026-11-28T01:43:37Z
@@ -6363,7 +6363,7 @@ sqs-producer	ff594ce773	2026-11-28T01:43:37Z
 squeak	35fef34cb8	2026-11-28T01:43:37Z
 squirrelly	62ccbc88dc	2026-11-28T01:43:37Z
 srt-parser-2	d6dc4b8c41	2026-11-28T01:43:37Z
-srvx	886b91b3b2	2026-12-10T00:46:14.878Z
+srvx	8c9ed1dfeb	2026-12-11T10:55:05.603Z
 ssf	1cf47c83c7	2026-11-28T01:43:37Z
 ssh-config	e0e5249613	2026-12-04T13:20:48Z
 ssh2	0dab1ec6f2	2026-11-28T01:43:37Z
