@@ -14770,3 +14770,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T20:32:48Z,2026-12-11T20:31:32Z,1.3,react-native-quick-crypto,1.1.11,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-11T20:32:49Z,2026-12-11T20:21:07Z,11.7,@mintlify/cli,4.1.166,OK,line,0,0,,GitHub Actions,True,False,30.1
 2026-12-11T20:32:53Z,2026-12-11T20:17:17Z,15.6,mint,4.3.166,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-11T20:52:54Z,2026-12-11T20:31:18Z,21.6,openai,7.73.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T20:52:56Z,2026-12-11T19:38:12Z,74.7,@graphql-mesh/string-interpolation,0.6.3-alpha-20261211193413-8e9c3a05a60e2b6457693c2968666ad2f23fb996,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T20:52:56Z,2026-12-11T19:41:49Z,71.1,@graphql-mesh/string-interpolation,0.6.3-alpha-20261211193833-f593432a42d8ad8af1fe046300abd8a6390894b2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T20:52:56Z,2026-12-11T19:50:52Z,62.1,@graphql-mesh/string-interpolation,0.6.3-alpha-20261211194748-a01404b1c344f4aa7dec02027741ddd17715052e,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T20:52:58Z,2026-12-11T20:05:36Z,47.4,@clerk/react-router,3.7.21-canary.v20261211200056,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T20:52:58Z,2026-12-11T20:49:30Z,3.5,@clerk/react-router,3.7.21-canary.v20261211204447,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T20:53:00Z,2026-12-11T20:46:32Z,6.5,@materializeinc/sql-pretty,26.56.0-dev.0.25949,OK,line,0,0,,def-,False,False,29.9
+2026-12-11T20:53:01Z,2026-12-11T20:30:50Z,22.2,@trpc/server,11.36.13,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T20:53:04Z,2026-12-11T20:30:25Z,22.6,@trpc/client,11.36.13,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T20:53:04Z,2026-12-11T20:31:35Z,21.5,@sveltejs/load-config,0.2.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T20:53:04Z,2026-12-11T20:06:57Z,46.1,@clerk/react,6.22.1-canary.v20261211200056,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T20:53:04Z,2026-12-11T20:49:48Z,3.3,@clerk/react,6.22.1-canary.v20261211204447,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T20:53:06Z,2026-12-11T20:50:15Z,2.9,react-native-quick-crypto,2.0.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,29.9

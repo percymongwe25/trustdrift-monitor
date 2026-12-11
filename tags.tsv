@@ -531,8 +531,8 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	7453b9386c	2026-12-11T18:53:30.414Z
-@clerk/react-router	9fde7174c9	2026-12-11T18:52:09.918Z
+@clerk/react	8b8a2c9410	2026-12-11T20:49:48.978Z
+@clerk/react-router	121151c451	2026-12-11T20:49:30.232Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	a7be15bad1	2026-12-11T12:43:43.511Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
-@graphql-mesh/string-interpolation	4608b87e6f	2026-12-11T18:02:07.972Z
+@graphql-mesh/string-interpolation	daad595006	2026-12-11T19:50:52.932Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	806334cc34	2026-12-11T18:46:33.813Z
+@materializeinc/sql-pretty	e98d1267b6	2026-12-11T20:46:32.019Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -2372,7 +2372,7 @@
 @sveltejs/acorn-typescript	02554255f3	2026-11-27T08:52:51Z
 @sveltejs/adapter-server	86216e164a	2026-11-29T01:35:38Z
 @sveltejs/kit	b875cdec35	2026-12-08T15:13:29.859Z
-@sveltejs/load-config	195efb7492	2026-11-27T08:52:51Z
+@sveltejs/load-config	cb34599f50	2026-12-11T20:31:35.209Z
 @sveltejs/package	f251069073	2026-11-29T01:35:38Z
 @sveltejs/vite-plugin-svelte	c26bdee5f8	2026-12-03T08:24:46Z
 @sveltejs/vite-plugin-svelte-inspector	b8f4428c3c	2026-11-27T08:52:51Z
@@ -2576,8 +2576,8 @@
 @trezor/websocket-client	fdca1adae4	2026-11-27T08:52:51Z
 @trigger.dev/build	95241c3bf5	2026-12-11T18:34:02.342Z
 @trigger.dev/schema-to-json	d3cba231cf	2026-12-11T18:34:02.020Z
-@trpc/client	1d5e1a47f3	2026-12-11T16:05:49.763Z
-@trpc/server	1d5e1a47f3	2026-12-11T16:06:45.505Z
+@trpc/client	da70875b4a	2026-12-11T20:30:25.878Z
+@trpc/server	da70875b4a	2026-12-11T20:30:50.136Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
 @tryvital/vital-core-react-native	8795968f77	2026-12-11T13:30:46.297Z
 @ts-jison/lexer	edecdc7962	2026-11-27T08:52:51Z
@@ -5450,7 +5450,7 @@ onecolor	90147a7ff5	2026-11-28T01:43:37Z
 oneline	8020a1a0ec	2026-11-28T01:43:37Z
 onnxruntime-common	77076a3afa	2026-11-28T01:43:37Z
 open-color	8d6dbc581c	2026-11-28T01:43:37Z
-openai	e2e10ead0d	2026-12-09T22:31:48.603Z
+openai	954293252c	2026-12-11T20:31:18.022Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
@@ -5909,7 +5909,7 @@ react-native-nitro-image	509247db95	2026-11-29T01:35:38Z
 react-native-paper-dates	7fba58d133	2026-11-28T01:43:37Z
 react-native-portalize	3fc7e1f357	2026-11-28T01:43:37Z
 react-native-promise-rejection-utils	16d68b32f5	2026-11-28T01:43:37Z
-react-native-quick-crypto	f5c4ae3dbb	2026-12-11T20:31:32.769Z
+react-native-quick-crypto	e9a5abd53d	2026-12-11T20:50:15.135Z
 react-native-reanimated	4988b5b6af	2026-12-10T23:39:15.251Z
 react-native-screens	e94ed9960e	2026-12-10T23:33:36.760Z
 react-native-shake	0469fc1c9d	2026-11-29T01:35:38Z
