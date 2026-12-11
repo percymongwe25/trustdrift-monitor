@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	0ff471f5e2	2026-12-10T11:50:21.317Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	40bf7661e6	2026-12-11T05:35:56.271Z
+@astryxdesign/cli	790c6de034	2026-12-11T06:45:23.885Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1341,7 +1341,7 @@
 @lovable.dev/vite-plugin-dev-server-bridge	06d71764aa	2026-11-27T05:00:24Z
 @lovable.dev/vite-tanstack-config	dc3ef8e71e	2026-12-09T19:35:31.980Z
 @lucide/angular	5dc2bdcee0	2026-11-28T06:08:14Z
-@lucide/vue	8571332a5a	2026-12-08T06:10:14Z
+@lucide/vue	7f158db1c8	2026-12-11T06:19:30.645Z
 @lukeed/uuid	8ba95b50ef	2026-11-29T01:35:38Z
 @lwc/babel-plugin-component	86535080ef	2026-12-09T16:50:56.018Z
 @lwc/engine-server	101303f2d7	2026-12-09T16:51:23.539Z
@@ -1713,9 +1713,9 @@
 @panva/hkdf	3da1a629af	2026-11-27T05:00:24Z
 @parcel/transformer-babel	2723663dba	2026-11-29T18:41:26Z
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
-@payloadcms/plugin-redirects	6de144b59a	2026-12-10T20:31:02.858Z
-@payloadcms/plugin-search	6de144b59a	2026-12-10T20:31:08.471Z
-@payloadcms/plugin-seo	6de144b59a	2026-12-10T20:32:40.574Z
+@payloadcms/plugin-redirects	109efc1cdd	2026-12-11T07:24:06.841Z
+@payloadcms/plugin-search	109efc1cdd	2026-12-11T07:24:12.627Z
+@payloadcms/plugin-seo	109efc1cdd	2026-12-11T07:25:15.757Z
 @peculiar/json-schema	ada7a57f4e	2026-11-27T05:00:24Z
 @percy/cli	9e2df2e989	2026-12-09T08:45:18.247Z
 @percy/cli-app	9e2df2e989	2026-12-09T08:45:38.092Z
@@ -2010,7 +2010,7 @@
 @rsbuild/plugin-babel	ec7d28a0ca	2026-11-27T08:52:51Z
 @rsbuild/plugin-react	d69268675b	2026-11-27T08:52:51Z
 @rsbuild/plugin-sass	f565c4cc4d	2026-12-01T10:36:44Z
-@rsbuild/plugin-svgr	c8f12a6f14	2026-12-03T02:01:48Z
+@rsbuild/plugin-svgr	86e9ec58a3	2026-12-11T06:37:33.532Z
 @rsbuild/plugin-vue	d5e815a27a	2026-11-27T08:52:51Z
 @rsdoctor/rspack-plugin	176e97fc45	2026-12-08T09:09:10Z
 @rsdoctor/webpack-plugin	d45966acce	2026-11-27T08:52:51Z
@@ -2136,7 +2136,7 @@
 @shanghaikid/parquetjs	dac7ca7c61	2026-11-29T01:35:38Z
 @shikijs/markdown-it	598afe9232	2026-12-07T07:27:22Z
 @shopify/admin-api-client	8ba95b50ef	2026-11-27T08:52:51Z
-@shopify/cli	c03e29e927	2026-12-10T06:25:12.026Z
+@shopify/cli	1f966252ec	2026-12-11T06:27:33.019Z
 @shopify/eslint-plugin	2c218eebda	2026-11-29T01:35:38Z
 @shopify/graphql-client	8ba95b50ef	2026-11-27T08:52:51Z
 @shopify/liquid-html-parser	aca0c5fa90	2026-11-30T15:17:53Z

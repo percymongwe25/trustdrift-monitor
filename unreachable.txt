@@ -106,15 +106,5 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-memfs
-@octokit/endpoint
-@babel/plugin-transform-modules-umd
-node-gyp
-stream-shift
-string-argv
-tunnel-agent
-validate-npm-package-license
-cssom
-v8-compile-cache-lib
-@next/eslint-plugin-next
-is-unsafe
+w3c-keyname
+got
