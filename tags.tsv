@@ -220,7 +220,7 @@
 @astrojs/starlight	f12824988a	2026-11-29T01:35:38Z
 @astrojs/vite-plugin-astro	0ff471f5e2	2026-12-10T11:50:21.317Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	093f5c2c14	2026-12-11T00:57:04.077Z
+@astryxdesign/cli	5c03aa9cb2	2026-12-11T02:44:52.404Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -826,7 +826,7 @@
 @docusaurus/babel	b9410776a4	2026-12-10T19:04:25.466Z
 @docusaurus/bundler	b9410776a4	2026-12-10T19:04:34.333Z
 @docusaurus/logger	d09c19935f	2026-12-10T19:04:14.071Z
-@docusaurus/plugin-client-redirects	d09c19935f	2026-12-10T19:05:45.092Z
+@docusaurus/plugin-client-redirects	5e78408241	2026-12-11T03:42:34.239Z
 @docusaurus/plugin-content-blog	d09c19935f	2026-12-10T19:06:08.381Z
 @docusaurus/plugin-content-docs	d09c19935f	2026-12-10T19:06:40.876Z
 @docusaurus/plugin-content-pages	d09c19935f	2026-12-10T19:04:58.635Z
@@ -1037,7 +1037,7 @@
 @gar/promise-retry	8a9376301d	2026-11-27T05:00:24Z
 @gatsbyjs/reach-router	dfccf26693	2026-11-27T05:00:24Z
 @gatsbyjs/webpack-hot-middleware	096fff135d	2026-11-27T05:00:24Z
-@generaltranslation/api	ae6235c9aa	2026-12-04T18:16:09Z
+@generaltranslation/api	3b31088b94	2026-12-11T02:35:34.230Z
 @genspark/cli	02b908ac4c	2026-12-10T17:55:02.887Z
 @getpaseo/client	f510b0fff5	2026-11-27T17:47:40Z
 @getpaseo/server	f510b0fff5	2026-11-27T18:02:06Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	f4e749266d	2026-12-10T22:12:15.752Z
+@ionic/angular	464a119449	2026-12-11T03:48:20.395Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z

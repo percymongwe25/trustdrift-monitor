@@ -14267,3 +14267,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T04:02:48Z,2026-12-11T02:43:47Z,79.0,@salesforce/cli,2.163.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T04:03:03Z,2026-12-11T02:33:04Z,90.0,mint,4.3.163,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-11T04:03:03Z,2026-12-11T03:33:28Z,29.6,mint,4.3.164,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T04:32:39Z,2026-12-11T02:35:34Z,117.1,@generaltranslation/api,12.0.0-samsara.17,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T04:32:39Z,2026-12-11T02:44:52Z,107.8,@astryxdesign/cli,0.7.23-canary.gee39fc5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T04:32:41Z,2026-12-11T03:42:34Z,50.1,@docusaurus/plugin-client-redirects,4.0.0-canary-7226-a57580b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T04:32:42Z,2026-12-11T03:48:20Z,44.4,@ionic/angular,9.1.1-dev.11796960454.19949e30,OK,line,0,0,,GitHub Actions,True,True,30.0
