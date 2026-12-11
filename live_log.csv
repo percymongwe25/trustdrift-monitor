@@ -14295,3 +14295,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T06:02:49Z,2026-12-11T03:39:48Z,143.0,@docusaurus/plugin-css-cascade-layers,4.0.0-canary-7226-a57580b,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-11T06:02:50Z,2026-12-11T04:29:45Z,93.1,vite-plugin-vue-devtools,9.0.0-rc.6,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-11T06:02:52Z,2026-12-11T05:42:38Z,20.2,victory-shared-events,38.2.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-11T06:32:38Z,2026-12-11T06:13:47Z,18.9,lucide-react,1.90.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T06:32:39Z,2026-12-11T04:52:21Z,100.3,@openai/codex-responses-api-proxy,0.176.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T06:32:39Z,2026-12-11T06:00:31Z,32.1,@openai/codex-responses-api-proxy,0.177.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T06:32:39Z,2026-12-11T05:38:47Z,53.9,@prisma/management-api-sdk,1.115.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T06:32:39Z,2026-12-11T04:27:26Z,125.2,@mintlify/cli,4.1.164,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-11T06:32:45Z,2026-12-11T04:28:50Z,123.9,@fluentui/react-image,0.0.0-nightly-20261211-0406.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-11T06:32:47Z,2026-12-11T05:35:56Z,56.9,@astryxdesign/cli,0.7.23-canary.g373372f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-11T06:32:49Z,2026-12-11T06:16:06Z,16.7,@larksuite/cli,1.0.101,OK,line,0,0,,GitHub Actions,True,True,30.0
