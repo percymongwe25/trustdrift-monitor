@@ -15043,3 +15043,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T09:02:47Z,2026-12-12T08:12:46Z,50.0,@graphql-mesh/string-interpolation,0.6.3-alpha-20261212080854-2b40ca6307998d6e4036d4b81d0e9edab5d4b62b,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T09:02:47Z,2026-12-12T08:49:28Z,13.3,@graphql-mesh/string-interpolation,0.6.3-alpha-20261212084530-115da0752dc2d82918c83ddbc608011af4c9aa03,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T09:02:47Z,2026-12-12T08:59:43Z,3.1,@graphql-mesh/string-interpolation,0.6.3-alpha-20261212085613-c4fb963ca04524eb1e65ada6e831564309cc85f7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:32:37Z,2026-12-12T08:12:11Z,80.4,@excalidraw/math,0.18.0-0d9da45,OK,line,0,0,,dwelle,False,False,30.0
+2026-12-12T09:32:38Z,2026-12-12T08:07:38Z,85.0,ts-loader,10.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.0
