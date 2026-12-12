@@ -202,7 +202,7 @@
 @architect/parser	e07d1cde91	2026-11-27T05:00:24Z
 @arcjet/cache	1fc030947c	2026-11-27T05:00:24Z
 @arco-design/color	c2f7a112b8	2026-11-27T05:00:24Z
-@arethetypeswrong/cli	03761e15d2	2026-11-27T05:00:24Z
+@arethetypeswrong/cli	fc456fb8e9	2026-12-12T17:21:47.685Z
 @argos-ci/api-client	0c6bf62902	2026-12-06T17:24:02Z
 @argos-ci/cli	91f3e810d8	2026-12-06T17:25:04Z
 @ariakit/react-components	d580e0fd77	2026-11-27T05:00:24Z
@@ -975,7 +975,7 @@
 @fastify/ajv-compiler	26f5de8623	2026-12-09T15:12:41.170Z
 @fastify/auth	a90d893c05	2026-11-27T05:00:24Z
 @fastify/basic-auth	dec3428e05	2026-11-27T05:00:24Z
-@fastify/compress	c07c7ad963	2026-11-28T10:39:23Z
+@fastify/compress	ba0faa5534	2026-12-12T17:48:04.820Z
 @fastify/cookie	7e0db91080	2026-11-27T05:00:24Z
 @fastify/fast-json-stringify-compiler	04589dd913	2026-11-27T05:00:24Z
 @fastify/forwarded	1e2a2dc6ff	2026-12-05T17:59:54Z
@@ -2596,11 +2596,11 @@
 @tsparticles/plugin-rgb-color	af9fbb7139	2026-11-29T01:35:38Z
 @tsparticles/shape-image	2d6b40b5d9	2026-11-27T08:52:51Z
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
-@turbo/darwin-64	b6e97e2685	2026-12-12T15:52:39.619Z
-@turbo/darwin-arm64	b6e97e2685	2026-12-12T15:50:45.345Z
-@turbo/linux-64	b6e97e2685	2026-12-12T15:52:56.707Z
-@turbo/linux-arm64	b6e97e2685	2026-12-12T15:53:05.960Z
-@turbo/windows-64	b6e97e2685	2026-12-12T15:51:43.234Z
+@turbo/darwin-64	5cb1e541dd	2026-12-12T17:39:02.938Z
+@turbo/darwin-arm64	5cb1e541dd	2026-12-12T17:39:10.580Z
+@turbo/linux-64	5cb1e541dd	2026-12-12T17:39:51.437Z
+@turbo/linux-arm64	5cb1e541dd	2026-12-12T17:39:29.169Z
+@turbo/windows-64	5cb1e541dd	2026-12-12T17:39:37.664Z
 @turbo/windows-arm64	b6e97e2685	2026-12-12T15:51:53.870Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
 @turnkey/api-key-stamper	bce9265b4b	2026-12-04T21:11:09Z
@@ -4091,7 +4091,7 @@ eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
 eslint-config-standard	ed8744433b	2026-11-27T18:37:23Z
 eslint-config-standard-jsx	2fac17364a	2026-11-27T18:37:23Z
-eslint-config-turbo	94430a2344	2026-12-12T15:51:56.010Z
+eslint-config-turbo	834380d2a6	2026-12-12T17:39:26.250Z
 eslint-config-universe	fb253037da	2026-12-09T22:11:37.221Z
 eslint-config-xo	9d856d435e	2026-11-29T01:35:38Z
 eslint-config-xo-react	410c6d5e26	2026-11-27T18:37:23Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	94430a2344	2026-12-12T15:51:20.107Z
+eslint-plugin-turbo	834380d2a6	2026-12-12T17:41:13.333Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	d4f16ff3b0	2026-11-29T01:35:38Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z
@@ -6671,10 +6671,10 @@ ttest	1e2a2dc6ff	2026-11-28T01:43:37Z
 ttl	551f503d8e	2026-11-28T01:43:37Z
 tunnel	84ecd06228	2026-11-28T01:43:37Z
 tunnel-agent	cca4616641	2026-11-28T01:43:37Z
-turbo	28293a3ec6	2026-12-12T15:52:05.841Z
+turbo	1110e5090e	2026-12-12T17:39:55.673Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
-turbo-ignore	94430a2344	2026-12-12T15:51:04.587Z
+turbo-ignore	834380d2a6	2026-12-12T17:41:57.582Z
 turbo-linux-64	365fe55447	2026-11-28T01:43:37Z
 turbo-linux-arm64	365fe55447	2026-11-29T01:35:38Z
 turbo-windows-64	365fe55447	2026-11-28T01:43:37Z
