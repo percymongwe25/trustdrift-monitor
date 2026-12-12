@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	e12d9ae374	2026-12-12T01:45:20.554Z
+@astryxdesign/cli	a4488e9893	2026-12-12T03:43:22.663Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -826,7 +826,7 @@
 @docusaurus/babel	9ae2bf3f8d	2026-12-12T03:38:48.215Z
 @docusaurus/bundler	9ae2bf3f8d	2026-12-12T03:40:49.390Z
 @docusaurus/logger	a724021305	2026-12-12T03:38:09.347Z
-@docusaurus/plugin-client-redirects	5e78408241	2026-12-11T03:42:34.239Z
+@docusaurus/plugin-client-redirects	a724021305	2026-12-12T03:39:17.464Z
 @docusaurus/plugin-content-blog	a724021305	2026-12-12T03:40:42.020Z
 @docusaurus/plugin-content-docs	a724021305	2026-12-12T03:41:18.777Z
 @docusaurus/plugin-content-pages	a724021305	2026-12-12T03:39:20.834Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	6840737b8a	2026-12-12T02:58:10.518Z
+@materializeinc/sql-pretty	d914bcbf88	2026-12-12T03:04:15.573Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -4175,7 +4175,7 @@ eslint-plugin-prettier	76a15000b2	2026-11-27T18:37:23Z
 eslint-plugin-qunit	ad9d31f9f7	2026-11-27T18:37:23Z
 eslint-plugin-react	c4b93c62de	2026-11-27T18:37:23Z
 eslint-plugin-react-compiler	b23bb11707	2026-11-27T18:37:23Z
-eslint-plugin-react-debug	813ea7a034	2026-12-02T15:13:32Z
+eslint-plugin-react-debug	8f37d658f4	2026-12-12T03:57:27.978Z
 eslint-plugin-react-dom	813ea7a034	2026-12-02T15:11:54Z
 eslint-plugin-react-hooks	096dd6547d	2026-12-10T16:22:04.182Z
 eslint-plugin-react-hooks-extra	738da6c19b	2026-11-27T18:37:23Z

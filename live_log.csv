@@ -14952,3 +14952,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T03:55:25Z,2026-12-12T03:41:18Z,14.1,@docusaurus/plugin-css-cascade-layers,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
 2026-12-12T03:55:26Z,2026-12-12T02:56:07Z,59.3,@formatjs/cli,6.23.4,OK,line,0,0,,GitHub Actions,True,True,22.5
 2026-12-12T03:55:29Z,2026-12-12T02:55:40Z,59.8,@formatjs/cli-lib,10.6.4,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T04:07:43Z,2026-12-12T02:41:29Z,86.2,@astryxdesign/cli,0.7.24-canary.g0889119,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-12T04:07:43Z,2026-12-12T03:43:22Z,24.4,@astryxdesign/cli,0.7.24-canary.g16d31ef,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-12T04:07:45Z,2026-12-12T03:39:17Z,28.5,@docusaurus/plugin-client-redirects,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-12T04:07:46Z,2026-12-12T03:57:27Z,10.3,eslint-plugin-react-debug,5.30.9,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-12T04:07:47Z,2026-12-12T03:04:15Z,63.5,@materializeinc/sql-pretty,26.56.0-dev.0.25962,OK,line,0,0,,def-,False,False,12.4
