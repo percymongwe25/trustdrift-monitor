@@ -14871,3 +14871,38 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T00:33:19Z,2026-12-12T00:16:47Z,16.5,@ckeditor/ckeditor5-format-painter,49.3.0-alpha.3,OK,line,0,0,,CircleCI,True,False,30.1
 2026-12-12T00:33:20Z,2026-12-12T00:05:07Z,28.2,@materializeinc/sql-pretty,26.56.0-dev.0.25952,OK,line,0,0,,def-,False,False,30.1
 2026-12-12T00:33:20Z,2026-12-12T00:05:30Z,27.8,@materializeinc/sql-pretty,26.56.0-dev.0.25953,OK,line,0,0,,def-,False,False,30.1
+2026-12-12T01:02:41Z,2026-12-12T00:04:59Z,57.7,@next/eslint-plugin-next,16.6.0-canary.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:41Z,2026-12-12T00:45:30Z,17.2,babel-preset-expo,58.0.30,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-12T01:02:43Z,2026-12-12T00:43:54Z,18.8,@expo/metro-config,58.0.27,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-12T01:02:45Z,2026-12-12T00:44:06Z,18.7,expo-file-system,58.0.18,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-12T01:02:45Z,2026-12-12T00:45:43Z,17.0,@expo/cli,58.1.25,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-12T01:02:48Z,2026-12-11T23:33:13Z,89.6,react-native-screens,4.32.0-nightly-20261211-7d2258c25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:48Z,2026-12-11T23:38:11Z,84.6,react-native-reanimated,4.9.0-nightly-20261211-deddf4f25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:49Z,2026-12-11T23:40:26Z,82.4,react-native-worklets,0.15.0-nightly-20261211-deddf4f25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:49Z,2026-12-12T00:43:52Z,18.9,@expo/router-server,58.0.27,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-12T01:02:49Z,2026-12-12T00:42:48Z,20.0,@expo/metro-file-map,58.0.10,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-12T01:02:49Z,2026-12-12T00:46:49Z,16.0,expo-router,58.1.0,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-12T01:02:51Z,2026-12-12T00:44:35Z,18.3,expo-dev-client,58.0.23,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-12T01:02:51Z,2026-12-11T23:19:34Z,103.3,@changesets/write,1.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:52Z,2026-12-11T23:31:51Z,91.0,@apollo/client,4.3.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:53Z,2026-12-12T00:33:27Z,29.4,@upstash/redis,0.0.0-ci.4bd8793a6579154f6c441e034e4595928aa9d76f-20261212003024,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:53Z,2026-12-12T00:05:04Z,57.8,@next/bundle-analyzer,16.6.0-canary.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:54Z,2026-12-12T00:04:51Z,58.0,@nx/eslint-plugin,24.2.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:54Z,2026-12-12T00:51:10Z,11.7,discord-api-types,0.38.63-next.bdd245bd.1797036445,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:55Z,2026-12-12T00:05:21Z,57.6,@nx/webpack,24.2.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:56Z,2026-12-12T00:05:19Z,57.6,@nx/angular,24.2.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:02:57Z,2026-12-12T00:44:26Z,18.5,expo-app-metrics,58.1.2,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-12T01:02:57Z,2026-12-12T00:14:40Z,48.3,@ckeditor/ckeditor5-image,49.3.0-alpha.3,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-12T01:02:59Z,2026-12-12T00:12:53Z,50.1,@ckeditor/ckeditor5-remove-format,49.3.0-alpha.3,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-12T01:02:59Z,2026-12-12T00:13:58Z,49.0,@ckeditor/ckeditor5-markdown-gfm,49.3.0-alpha.3,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-12T01:03:01Z,2026-12-12T00:14:18Z,48.7,@ckeditor/ckeditor5-easy-image,49.3.0-alpha.3,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-12T01:03:01Z,2026-12-12T00:10:46Z,52.3,pgsql-parser,13.20.1,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
+2026-12-12T01:03:01Z,2026-12-12T00:11:05Z,51.9,pgsql-parser,14.2.1,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
+2026-12-12T01:03:01Z,2026-12-12T00:11:08Z,51.9,pgsql-parser,16.2.1,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
+2026-12-12T01:03:01Z,2026-12-12T00:11:39Z,51.4,pgsql-parser,15.2.1,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
+2026-12-12T01:03:01Z,2026-12-12T00:12:09Z,50.9,pgsql-parser,17.10.1,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
+2026-12-12T01:03:03Z,2026-12-12T00:21:44Z,41.3,@a2ui/markdown-it,0.2.6,OK,line,0,0,,a2ui-team,False,False,30.0
+2026-12-12T01:03:03Z,2026-12-12T00:08:16Z,54.8,@generaltranslation/api,12.0.0-samsara.18,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:03:03Z,2026-12-12T00:21:15Z,41.8,react-native-audio-api,1.1.0-nightly-a592528-20261212,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:03:03Z,2026-12-12T00:56:33Z,6.5,@astryxdesign/cli,0.7.24-canary.gfbee89c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T01:03:04Z,2026-12-12T00:42:32Z,20.5,@amplitude/unified,1.3.5,OK,line,3,0,att_dropped,GitHub Actions,True,False,30.0
