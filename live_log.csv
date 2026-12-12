@@ -15210,3 +15210,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T18:02:42Z,2026-12-12T17:39:26Z,23.3,eslint-config-turbo,2.11.15-canary.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T18:02:42Z,2026-12-12T17:39:37Z,23.1,@turbo/windows-64,2.11.15-canary.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T18:02:42Z,2026-12-12T17:39:02Z,23.7,@turbo/darwin-64,2.11.15-canary.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T18:22:49Z,2026-12-12T17:47:36Z,35.2,http-cookie-agent,8.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T18:22:49Z,2026-12-12T17:40:45Z,42.1,@turbo/windows-arm64,2.11.15-canary.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T18:22:49Z,2026-12-12T17:50:34Z,32.3,@openai/codex-responses-api-proxy,0.178.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T18:22:50Z,2026-12-12T17:07:17Z,75.6,apps,0.0.1-beta.153,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-12T18:22:52Z,2026-12-12T17:32:35Z,50.3,@astryxdesign/cli,0.7.24-canary.gad659c0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T18:22:55Z,2026-12-12T18:15:54Z,7.0,@fastify/compress,9.4.2,OK,line,0,0,,GitHub Actions,True,True,30.0
