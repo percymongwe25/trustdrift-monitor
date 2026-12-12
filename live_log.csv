@@ -15217,3 +15217,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T18:22:52Z,2026-12-12T17:32:35Z,50.3,@astryxdesign/cli,0.7.24-canary.gad659c0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T18:22:55Z,2026-12-12T18:15:54Z,7.0,@fastify/compress,9.4.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T19:02:38Z,2026-12-12T18:36:15Z,26.4,@astryxdesign/cli,0.7.24-canary.ge8ff54e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T19:44:50Z,2026-12-12T18:45:03Z,59.8,sql-escaper,1.10.5,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-12T19:44:50Z,2026-12-12T18:59:08Z,45.7,@openclaw/brave-plugin,2026.12.12-beta.2,OK,line,0,0,,GitHub Actions,True,True,12.2
+2026-12-12T19:44:50Z,2026-12-12T19:09:16Z,35.6,@loaders.gl/images,5.0.8,OK,line,0,0,,GitHub Actions,True,True,12.2
