@@ -15234,3 +15234,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T22:32:41Z,2026-12-12T22:07:13Z,25.5,circuit-json,0.0.571,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T22:32:41Z,2026-12-12T22:05:51Z,26.8,@materializeinc/sql-pretty,26.56.0-dev.0.25972,OK,line,0,0,,def-,False,False,30.0
 2026-12-12T22:32:42Z,2026-12-12T22:31:13Z,1.5,eslint-plugin-unicorn,81.0.0,OK,overall,0,0,,sindresorhus,False,False,30.0
+2026-12-12T23:02:46Z,2026-12-12T22:22:21Z,40.4,tsx,4.23.16,OK,line,0,0,,GitHub Actions,True,True,30.1
