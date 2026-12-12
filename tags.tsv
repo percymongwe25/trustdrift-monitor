@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	bc0f925877	2026-12-12T13:57:46.903Z
+@materializeinc/sql-pretty	3c8abd0038	2026-12-12T15:58:56.871Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -2598,7 +2598,7 @@
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
 @turbo/darwin-64	0baad6698c	2026-12-10T18:02:51.585Z
 @turbo/darwin-arm64	0baad6698c	2026-12-10T18:03:00.555Z
-@turbo/linux-64	0baad6698c	2026-12-10T18:04:15.553Z
+@turbo/linux-64	b6e97e2685	2026-12-12T15:52:56.707Z
 @turbo/linux-arm64	0baad6698c	2026-12-10T18:04:25.155Z
 @turbo/windows-64	0baad6698c	2026-12-10T18:03:29.892Z
 @turbo/windows-arm64	0baad6698c	2026-12-10T18:03:39.714Z
@@ -4458,7 +4458,7 @@ glob-parent	5fe2261681	2026-11-27T18:37:23Z
 glob-promise	4403554d60	2026-11-27T18:37:23Z
 glob-to-regex.js	551f503d8e	2026-11-27T18:37:23Z
 glob2base	94483708e4	2026-11-27T18:37:23Z
-global-agent	f2609fab51	2026-11-27T18:37:23Z
+global-agent	9fe92b471d	2026-12-12T14:49:34.590Z
 global-cache-dir	d0318a8cab	2026-11-27T18:37:23Z
 global-modules-path	ada7a57f4e	2026-11-27T18:37:23Z
 global-prefix	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -6671,7 +6671,7 @@ ttest	1e2a2dc6ff	2026-11-28T01:43:37Z
 ttl	551f503d8e	2026-11-28T01:43:37Z
 tunnel	84ecd06228	2026-11-28T01:43:37Z
 tunnel-agent	cca4616641	2026-11-28T01:43:37Z
-turbo	5e7ceefed0	2026-12-10T18:04:25.625Z
+turbo	28293a3ec6	2026-12-12T15:52:05.841Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
 turbo-ignore	5dd44ced05	2026-12-10T18:05:54.790Z
