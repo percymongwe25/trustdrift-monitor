@@ -15053,3 +15053,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T10:02:39Z,2026-12-12T09:33:34Z,29.1,@angular-eslint/builder,22.8.1-alpha.33,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T10:02:40Z,2026-12-12T09:33:06Z,29.6,@angular-eslint/schematics,22.8.1-alpha.33,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T10:02:41Z,2026-12-12T09:33:32Z,29.1,angular-eslint,22.8.1-alpha.33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T10:32:39Z,2026-12-12T09:37:50Z,54.8,@deepseek-ai/cordis-plugin-loader,1.2.0,OK,line,0,0,,imccyu,False,False,30.0
