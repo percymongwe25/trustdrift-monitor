@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	726704f3d3	2026-12-12T11:04:49.455Z
+@materializeinc/sql-pretty	31c4726ea2	2026-12-12T12:25:57.362Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -2198,7 +2198,7 @@
 @solana/web3.js	9237664d18	2026-11-27T08:52:51Z
 @solid-primitives/event-bus	9c15b37ca5	2026-12-01T03:23:39Z
 @solid-primitives/event-listener	d02dd6bf63	2026-12-01T03:23:38Z
-@solid-primitives/static-store	6c51528265	2026-12-01T03:23:56Z
+@solid-primitives/static-store	8a8de24601	2026-12-12T12:12:13.191Z
 @solidity-parser/parser	23ffbeeb57	2026-11-27T08:52:51Z
 @solidjs/babel-plugin	92c71e14d1	2026-12-06T10:15:49Z
 @solidjs/router	41f96556a3	2026-11-27T08:52:51Z
@@ -2579,7 +2579,7 @@
 @trpc/client	da70875b4a	2026-12-11T20:30:25.878Z
 @trpc/server	da70875b4a	2026-12-11T20:30:50.136Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
-@tryvital/vital-core-react-native	8795968f77	2026-12-11T13:30:46.297Z
+@tryvital/vital-core-react-native	5f29517976	2026-12-12T11:56:04.415Z
 @ts-jison/lexer	edecdc7962	2026-11-27T08:52:51Z
 @ts-safeql/sql-tag	7752b9f2a2	2026-11-27T08:52:51Z
 @ts-stack/markdown	bdb8d6c656	2026-11-27T08:52:51Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	2aa3d5fb5a	2026-12-11T00:01:46.600Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	dd4cc50e31	2026-12-12T08:23:37.090Z
+hyperframes	060a233ae2	2026-12-12T12:03:17.535Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	4d7aeed1d5	2026-12-11T08:20:10.872Z
@@ -5939,7 +5939,7 @@ react-redux	11b7ab5c6e	2026-11-28T01:43:37Z
 react-refresh	dc01fb5269	2026-12-10T16:25:33.289Z
 react-refresh-typescript	45af723e65	2026-11-29T01:35:38Z
 react-render-to-markdown	d129ba4521	2026-11-28T01:43:37Z
-react-resizable-panels	b3c147a754	2026-12-07T23:26:33Z
+react-resizable-panels	e8c49719a0	2026-12-12T12:23:16.397Z
 react-resize-detector	102346a050	2026-11-28T01:43:37Z
 react-responsive	db4f061181	2026-11-29T01:35:38Z
 react-responsive-carousel	2999df319e	2026-11-28T01:43:37Z

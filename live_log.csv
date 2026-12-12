@@ -15156,3 +15156,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T12:02:50Z,2026-12-12T11:05:19Z,57.5,@graphql-mesh/string-interpolation,0.6.3-alpha-20261212110153-ddfc807239277ed003b9d0864ed45612e455bd2f,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T12:02:50Z,2026-12-12T11:09:48Z,53.0,@graphql-mesh/string-interpolation,0.6.3-alpha-20261212110309-9ab6bd95a06e677af2160afdaf7f47445003fa17,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T12:02:50Z,2026-12-12T11:18:41Z,44.1,@graphql-mesh/string-interpolation,0.6.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T12:32:39Z,2026-12-12T12:23:16Z,9.4,react-resizable-panels,4.27.3,OK,line,0,0,,brianvaughn,False,False,30.0
+2026-12-12T12:32:40Z,2026-12-12T11:56:04Z,36.6,@tryvital/vital-core-react-native,6.1.1,OK,line,0,0,,andersatvital,False,False,30.0
+2026-12-12T12:32:40Z,2026-12-12T12:25:57Z,6.7,@materializeinc/sql-pretty,26.56.0-dev.0.25964,OK,line,0,0,,def-,False,False,30.0
+2026-12-12T12:32:41Z,2026-12-12T12:12:13Z,20.5,@solid-primitives/static-store,1.0.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T12:32:41Z,2026-12-12T12:03:17Z,29.4,hyperframes,0.10.38,OK,line,0,0,,GitHub Actions,True,True,30.0
