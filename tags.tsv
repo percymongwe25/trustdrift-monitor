@@ -962,7 +962,7 @@
 @expo/server	46383db09a	2026-11-27T05:00:24Z
 @expo/spawn-async	6e170039e3	2026-11-27T05:00:24Z
 @expo/template-file	80beaadb9f	2026-11-27T05:00:24Z
-@expo/turtle-spawn	07e973d486	2026-12-11T21:00:12.456Z
+@expo/turtle-spawn	b39cecb70c	2026-12-12T15:29:58.839Z
 @expo/xcpretty	6e06eec5ac	2026-11-27T05:00:24Z
 @expressots/cli	7d436fc3d9	2026-12-05T05:30:38Z
 @factorialco/specbandit	c5f119dcf9	2026-11-27T05:00:24Z
@@ -1601,7 +1601,7 @@
 @nuxt/vite-server	82a54d155f	2026-11-30T16:09:04Z
 @nuxtjs/eslint-config	aa2e535413	2026-11-29T01:35:38Z
 @nuxtjs/eslint-module	f97c2cc858	2026-11-27T05:00:24Z
-@nx/angular	a5f2bea039	2026-12-12T00:05:19.534Z
+@nx/angular	6f6e93d8af	2026-12-12T14:29:08.740Z
 @nx/eslint-plugin	6f6e93d8af	2026-12-12T14:28:18.251Z
 @nx/webpack	6f6e93d8af	2026-12-12T14:28:19.358Z
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
@@ -3999,7 +3999,7 @@ duckdb-async	1664e228ea	2026-11-27T18:37:23Z
 dup	b642f7bd9c	2026-11-27T18:37:23Z
 duplexer	c944e07909	2026-11-27T18:37:23Z
 duplexify	4a094a52de	2026-11-27T18:37:23Z
-eas-build-cache-provider	bdaca58901	2026-12-11T20:58:45.175Z
+eas-build-cache-provider	41f08f3529	2026-12-12T15:28:55.208Z
 easings-css	2872c2eec4	2026-11-27T18:37:23Z
 eazy-logger	90147a7ff5	2026-11-27T18:37:23Z
 ebay-oauth-nodejs-client	f3e45a7060	2026-11-27T18:37:23Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	2aa3d5fb5a	2026-12-11T00:01:46.600Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	060a233ae2	2026-12-12T12:03:17.535Z
+hyperframes	a9c716d64d	2026-12-12T14:50:15.867Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	4d7aeed1d5	2026-12-11T08:20:10.872Z

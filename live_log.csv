@@ -15177,3 +15177,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T15:02:41Z,2026-12-12T13:04:49Z,117.9,discord-api-types,0.38.63,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-12T15:02:41Z,2026-12-12T14:05:55Z,56.8,oxc-transform-react,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
 2026-12-12T15:02:41Z,2026-12-12T14:28:19Z,34.4,@nx/webpack,24.2.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T15:32:37Z,2026-12-12T15:29:58Z,2.6,@expo/turtle-spawn,28.3.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T15:32:37Z,2026-12-12T14:50:15Z,42.4,hyperframes,0.10.39,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T15:32:39Z,2026-12-12T14:29:08Z,63.5,@nx/angular,24.2.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T15:32:41Z,2026-12-12T15:28:55Z,3.8,eas-build-cache-provider,28.3.1,OK,line,0,0,,GitHub Actions,True,True,30.0
