@@ -15063,3 +15063,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T11:02:41Z,2026-12-12T10:50:39Z,12.0,@graphql-mesh/string-interpolation,0.6.3-alpha-20261212104639-4d046420adb229f4552dee7e705d6b7dd74d04ac,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T11:02:41Z,2026-12-12T11:00:46Z,1.9,@graphql-mesh/string-interpolation,0.6.3-alpha-20261212105659-88c850aae93dbb190ced385c77c653376a9f6bb3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T11:02:41Z,2026-12-12T11:02:17Z,0.4,@graphql-mesh/string-interpolation,0.6.3-alpha-20261212105808-ff951d2cf1eca93a686bf6e99420614d816fa451,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T11:32:37Z,2026-12-12T11:11:37Z,21.0,@progress/kendo-angular-intl,27.0.1-develop.10,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-12T11:32:40Z,2026-12-12T10:58:01Z,34.6,@progress/kendo-angular-common,27.0.1-develop.10,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-12T11:32:40Z,2026-12-12T10:57:36Z,35.1,@progress/kendo-angular-buttons,27.0.1-develop.10,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-12T11:32:42Z,2026-12-12T10:58:01Z,34.7,@progress/kendo-angular-l10n,27.0.1-develop.10,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-12T11:32:42Z,2026-12-12T10:59:07Z,33.6,@progress/kendo-angular-popup,27.0.1-develop.10,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-12T11:32:43Z,2026-12-12T11:04:49Z,27.9,@materializeinc/sql-pretty,26.56.0-dev.0.25963,OK,line,0,0,,def-,False,False,30.0
+2026-12-12T11:32:44Z,2026-12-12T10:58:53Z,33.8,@progress/kendo-angular-grid,27.0.1-develop.10,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-12T11:32:46Z,2026-12-12T10:57:46Z,35.0,@progress/kendo-angular-dialog,27.0.1-develop.10,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-12T11:32:47Z,2026-12-12T10:57:10Z,35.6,@progress/kendo-angular-icons,27.0.1-develop.10,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-12T11:32:47Z,2026-12-12T11:29:16Z,3.5,supabase,4.0.0-next.116,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T11:32:51Z,2026-12-12T11:21:19Z,11.5,@supabase/cli-linux-x64,4.0.0-next.116,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T11:32:51Z,2026-12-12T10:24:41Z,68.2,discord-api-types,0.38.63-next.1be43243.1797070916,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T11:32:51Z,2026-12-12T10:27:08Z,65.7,discord-api-types,0.38.63-next.80394487.1797071069,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T11:32:51Z,2026-12-12T10:27:31Z,65.3,discord-api-types,0.38.63-next.c144d313.1797070977,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T11:32:51Z,2026-12-12T10:51:30Z,41.4,discord-api-types,0.38.63-next.71b59f35.1797072554,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T11:32:52Z,2026-12-12T11:19:44Z,13.1,@supabase/cli-linux-x64-musl,4.0.0-next.116,OK,line,0,0,,GitHub Actions,True,True,30.0
