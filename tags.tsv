@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	31c4726ea2	2026-12-12T12:25:57.362Z
+@materializeinc/sql-pretty	bc0f925877	2026-12-12T13:57:46.903Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -5376,14 +5376,14 @@ node-html-markdown	0ff4cd303a	2026-11-28T01:43:37Z
 node-html-parser	7c9c9e27eb	2026-12-12T02:14:15.048Z
 node-mock-http	0ae94227bd	2026-11-28T01:43:37Z
 node-mocks-http	3819b69441	2026-11-29T01:35:38Z
-node-opcua-alarm-condition	ff71337828	2026-12-11T15:36:27.687Z
+node-opcua-alarm-condition	f04d6eafc7	2026-12-12T13:18:01.119Z
 node-opcua-binary-stream	31b722faf5	2026-12-04T16:53:30Z
-node-opcua-client	5f747a0a33	2026-12-11T15:37:02.231Z
+node-opcua-client	7a597434dc	2026-12-12T13:19:19.654Z
 node-opcua-client-proxy	a025ae84b7	2026-12-11T15:35:03.371Z
 node-opcua-crypto	30115b3d3b	2026-12-03T21:08:28Z
 node-opcua-date-time	043ea09fdf	2026-12-11T12:39:24.856Z
 node-opcua-pseudo-session	9876b03668	2026-12-11T13:41:07.361Z
-node-opcua-server	d4ba9864aa	2026-12-11T15:40:50.615Z
+node-opcua-server	21131149d3	2026-12-12T13:21:28.641Z
 node-opcua-service-session	22d3612752	2026-12-11T13:29:38.571Z
 node-opcua-service-translate-browse-path	ff71337828	2026-12-11T13:08:05.682Z
 node-polyfill-webpack-plugin	90147a7ff5	2026-11-28T01:43:37Z
