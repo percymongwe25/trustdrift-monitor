@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	c07642be02	2026-12-12T08:43:46.524Z
+@astryxdesign/cli	5ec07b0d7c	2026-12-12T10:32:14.076Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	e7e5073e70	2026-12-11T23:56:00.273Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
-@graphql-mesh/string-interpolation	53c73bf29d	2026-12-12T08:59:43.718Z
+@graphql-mesh/string-interpolation	b4864347f9	2026-12-12T11:02:17.856Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1817,7 +1817,7 @@
 @progress/kendo-angular-pdf-export	545c920e5c	2026-11-27T17:19:10Z
 @progress/kendo-angular-popup	dcff3d66bc	2026-12-11T10:19:59.570Z
 @progress/kendo-angular-progressbar	6585b7730c	2026-11-27T17:18:18Z
-@progress/kendo-angular-schematics	a236c791ae	2026-12-11T10:20:38.210Z
+@progress/kendo-angular-schematics	25f7112a19	2026-12-12T10:59:27.282Z
 @progress/kendo-angular-treeview	1ac4a53758	2026-11-27T17:19:55Z
 @progress/kendo-angular-upload	621ebbbf30	2026-11-27T17:18:24Z
 @progress/kendo-angular-utils	5529f99c0c	2026-11-27T17:21:19Z
