@@ -15026,3 +15026,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T08:32:41Z,2026-12-12T08:10:03Z,22.6,@typescript/typescript-linux-arm64,7.2.0-dev.20261212.1,OK,line,0,0,,microsoft1es,False,False,29.9
 2026-12-12T08:32:41Z,2026-12-12T08:08:50Z,23.9,@typescript/typescript-darwin-arm64,7.2.0-dev.20261212.1,OK,line,0,0,,microsoft1es,False,False,29.9
 2026-12-12T08:32:41Z,2026-12-12T08:08:16Z,24.4,@typescript/typescript-win32-x64,7.2.0-dev.20261212.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-12T09:02:37Z,2026-12-12T08:27:59Z,34.6,caniuse-lite,1.0.30001833,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:38Z,2026-12-12T08:07:54Z,54.7,@typescript/typescript-darwin-x64,7.2.0-dev.20261212.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-12T09:02:38Z,2026-12-12T08:23:37Z,39.0,hyperframes,0.10.37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:38Z,2026-12-12T08:27:17Z,35.4,@oclif/plugin-plugins,7.0.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:39Z,2026-12-12T08:09:13Z,53.4,@typescript/typescript-win32-arm64,7.2.0-dev.20261212.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-12T09:02:39Z,2026-12-12T08:07:56Z,54.7,@typescript/typescript-linux-arm,7.2.0-dev.20261212.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-12T09:02:40Z,2026-12-12T07:59:16Z,63.4,verdaccio,9.0.0-next-9.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:40Z,2026-12-12T08:30:44Z,31.9,verdaccio,9.0.0-next-9.49,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:40Z,2026-12-12T08:44:26Z,18.2,verdaccio,7.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:43Z,2026-12-12T08:01:16Z,61.5,@verdaccio/logger,9.0.0-next-9.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:43Z,2026-12-12T08:31:34Z,31.2,@verdaccio/logger,9.0.0-next-9.49,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:44Z,2026-12-12T07:51:06Z,71.6,appium-remote-debugger,19.1.45,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:45Z,2026-12-12T08:28:14Z,34.5,apify-client,3.0.1-beta.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:46Z,2026-12-12T08:43:46Z,19.0,@astryxdesign/cli,0.7.24-canary.g1925d8f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:47Z,2026-12-12T08:12:46Z,50.0,@graphql-mesh/string-interpolation,0.6.3-alpha-20261212080854-2b40ca6307998d6e4036d4b81d0e9edab5d4b62b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:47Z,2026-12-12T08:49:28Z,13.3,@graphql-mesh/string-interpolation,0.6.3-alpha-20261212084530-115da0752dc2d82918c83ddbc608011af4c9aa03,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T09:02:47Z,2026-12-12T08:59:43Z,3.1,@graphql-mesh/string-interpolation,0.6.3-alpha-20261212085613-c4fb963ca04524eb1e65ada6e831564309cc85f7,OK,line,0,0,,GitHub Actions,True,True,30.0
