@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	950f8dcc12	2026-12-12T18:36:15.317Z
+@astryxdesign/cli	474598dd92	2026-12-12T19:34:50.228Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -3262,7 +3262,7 @@ apache-arrow	4ac16c5c4f	2026-11-27T08:52:51Z
 apg-lite	c15d0194dc	2026-11-29T01:35:38Z
 api	060e783142	2026-12-10T18:24:35.318Z
 api-ref-bundler	845d7d0f5a	2026-12-06T13:09:51Z
-apify-client	b705715bb6	2026-12-12T08:28:14.155Z
+apify-client	11373efadf	2026-12-12T19:05:21.156Z
 apollo-angular	7b7c3f3e92	2026-11-27T08:52:51Z
 apollo-client	aedb8e74c5	2026-11-29T01:35:38Z
 apollo-codegen-typescript	384e5f194a	2026-11-27T08:52:51Z

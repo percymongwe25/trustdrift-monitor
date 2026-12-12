@@ -19,9 +19,7 @@ pretty-ms
 recharts
 postcss-load-config
 isobject
-socks-proxy-agent
 cookie-es
-hast-util-to-jsx-runtime
 mdast-util-mdx-expression
 mdast-util-mdxjs-esm
 @webassemblyjs/wasm-gen
@@ -106,3 +104,6 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
+@babel/plugin-transform-modules-umd
+@babel/plugin-transform-modules-amd
+validate-npm-package-license
