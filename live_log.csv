@@ -14843,3 +14843,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-11T23:32:46Z,2026-12-11T23:15:07Z,17.6,@vercel/gatsby-plugin-vercel-builder,2.2.98,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-11T23:32:47Z,2026-12-11T22:59:33Z,33.2,@mastra/pg,1.41.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-11T23:32:47Z,2026-12-11T23:13:07Z,19.7,@mastra/pg,0.0.0-evented-engine-beta-20261211230828,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T00:02:39Z,2026-12-11T23:05:05Z,57.6,mastra,1.43.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:02:39Z,2026-12-11T23:21:28Z,41.2,mastra,0.0.0-evented-engine-beta-20261211230828,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:02:52Z,2026-12-11T22:12:50Z,110.0,@amplitude/experiment-js-client,1.25.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:02:53Z,2026-12-11T23:43:31Z,19.4,react-native-enriched-markdown,1.3.0-nightly-20261211-f3656fb30,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:02:53Z,2026-12-11T23:31:41Z,31.2,@openai/codex-responses-api-proxy,0.177.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:02:53Z,2026-12-11T22:58:36Z,64.3,@mastra/libsql,1.35.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:02:53Z,2026-12-11T23:12:56Z,49.9,@mastra/libsql,0.0.0-evented-engine-beta-20261211230828,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:02:54Z,2026-12-11T23:27:07Z,35.8,pgsql-parser,18.4.10,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-12T00:02:55Z,2026-12-11T23:26:57Z,36.0,plpgsql-deparser,18.3.16,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-12T00:02:55Z,2026-12-11T23:29:56Z,33.0,plpgsql-parser,18.6.17,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-12T00:02:55Z,2026-12-11T22:56:56Z,66.0,@mastra/client-js,1.66.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:02:55Z,2026-12-11T23:13:12Z,49.7,@mastra/client-js,0.0.0-evented-engine-beta-20261211230828,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:02:57Z,2026-12-11T23:55:30Z,7.4,@graphql-hive/cli,0.69.2-alpha-20261211235339-4fc15575ce5c260666faf6bae9e914d4d92c3093,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:02:57Z,2026-12-11T23:56:00Z,6.9,@graphql-hive/cli,0.70.0-alpha-20261211235349-5ed674970de90c8843ffa1fb4f6b4781c7aa47c0,OK,overall,0,2,young_dep,GitHub Actions,True,True,29.9
+2026-12-12T00:03:00Z,2026-12-11T22:32:03Z,90.9,@vercel/cli-support,69.1.0-snapshot-a4fb8ec374d5,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-12T00:03:00Z,2026-12-11T23:20:40Z,42.3,@vercel/cli-support,69.1.0,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-12T00:03:00Z,2026-12-11T22:35:36Z,87.4,@astryxdesign/cli,0.7.24-canary.g508b364,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:03:00Z,2026-12-11T23:34:08Z,28.9,@astryxdesign/cli,0.7.24-canary.g8902bda,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:03:02Z,2026-12-11T23:49:49Z,13.2,@graphql-mesh/string-interpolation,0.6.3-alpha-20261211234452-f825327ca90c57449d4f87874019b6daaa94a1d8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:03:02Z,2026-12-11T23:50:22Z,12.7,@graphql-mesh/string-interpolation,0.6.3-alpha-20261211234016-8fcb89b16f574197a0c52cc5d5816d7a068029b3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:03:02Z,2026-12-12T00:01:55Z,1.1,@graphql-mesh/string-interpolation,0.6.3-alpha-20261211235451-b913c892e021b86f275467a91c6bc52fffe82f90,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T00:03:03Z,2026-12-11T23:32:32Z,30.5,@nkzw/oxlint-config,4.2.0,OK,line,0,0,,cpojer,False,False,29.9
