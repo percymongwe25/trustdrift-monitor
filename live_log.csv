@@ -15008,3 +15008,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T06:32:52Z,2026-12-12T06:14:49Z,18.1,lucide-react,1.91.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T06:32:53Z,2026-12-12T05:39:44Z,53.1,sql-escaper,1.10.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T06:32:53Z,2026-12-12T05:39:24Z,53.5,bullmq,6.7.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T07:32:37Z,2026-12-12T07:11:51Z,20.8,groq,7.1.0-next.52,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T07:32:38Z,2026-12-12T06:10:40Z,82.0,@lucide/vue,1.91.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T07:32:38Z,2026-12-12T06:21:11Z,71.5,@shopify/cli,0.0.0-nightly-20261212061255,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T07:32:49Z,2026-12-12T07:11:39Z,21.2,mcp-proxy,6.11.8,OK,line,0,0,,GitHub Actions,True,True,29.9

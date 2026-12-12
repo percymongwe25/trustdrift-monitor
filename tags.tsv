@@ -1341,7 +1341,7 @@
 @lovable.dev/vite-plugin-dev-server-bridge	06d71764aa	2026-11-27T05:00:24Z
 @lovable.dev/vite-tanstack-config	8347b9c647	2026-12-12T03:39:46.747Z
 @lucide/angular	5dc2bdcee0	2026-11-28T06:08:14Z
-@lucide/vue	7f158db1c8	2026-12-11T06:19:30.645Z
+@lucide/vue	6836d46046	2026-12-12T06:10:40.258Z
 @lukeed/uuid	8ba95b50ef	2026-11-29T01:35:38Z
 @lwc/babel-plugin-component	86535080ef	2026-12-09T16:50:56.018Z
 @lwc/engine-server	101303f2d7	2026-12-09T16:51:23.539Z
@@ -2136,7 +2136,7 @@
 @shanghaikid/parquetjs	dac7ca7c61	2026-11-29T01:35:38Z
 @shikijs/markdown-it	598afe9232	2026-12-07T07:27:22Z
 @shopify/admin-api-client	8ba95b50ef	2026-11-27T08:52:51Z
-@shopify/cli	c79795fc8c	2026-12-11T15:30:58.414Z
+@shopify/cli	c2dd39f7de	2026-12-12T06:21:11.064Z
 @shopify/eslint-plugin	2c218eebda	2026-11-29T01:35:38Z
 @shopify/graphql-client	8ba95b50ef	2026-11-27T08:52:51Z
 @shopify/liquid-html-parser	aca0c5fa90	2026-11-30T15:17:53Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	9c00bc7889	2026-12-07T09:32:53Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	e1fa50d152	2026-12-10T15:13:54.655Z
+groq	5e62c6fa16	2026-12-12T07:11:51.592Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -5124,7 +5124,7 @@ matrix-widget-api	e479e97469	2026-11-29T01:35:38Z
 maxstache	3fc7e1f357	2026-11-29T01:35:38Z
 maxstache-stream	7b736f5fec	2026-11-29T01:35:38Z
 maybe-random-string	b642f7bd9c	2026-11-27T18:37:23Z
-mcp-proxy	218ed46825	2026-12-11T21:01:45.177Z
+mcp-proxy	e4d52515b1	2026-12-12T07:11:39.661Z
 md5-file	db20a940e3	2026-11-27T18:37:23Z
 md5-typescript	0ae94227bd	2026-11-27T18:37:23Z
 md5hex	b642f7bd9c	2026-11-27T18:37:23Z
