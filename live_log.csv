@@ -15235,3 +15235,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T22:32:41Z,2026-12-12T22:05:51Z,26.8,@materializeinc/sql-pretty,26.56.0-dev.0.25972,OK,line,0,0,,def-,False,False,30.0
 2026-12-12T22:32:42Z,2026-12-12T22:31:13Z,1.5,eslint-plugin-unicorn,81.0.0,OK,overall,0,0,,sindresorhus,False,False,30.0
 2026-12-12T23:02:46Z,2026-12-12T22:22:21Z,40.4,tsx,4.23.16,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-12T23:32:39Z,2026-12-12T22:46:41Z,46.0,eslint-config-xo,9.0.0,OK,overall,0,0,,sindresorhus,False,False,29.9
+2026-12-12T23:32:41Z,2026-12-12T22:33:43Z,59.0,@astryxdesign/cli,0.7.24-canary.g631ee90,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T23:32:41Z,2026-12-12T23:30:49Z,1.9,@astryxdesign/cli,0.7.24-canary.g9f448df,OK,line,0,0,,GitHub Actions,True,True,29.9

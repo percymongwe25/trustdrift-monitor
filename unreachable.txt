@@ -1,5 +1,3 @@
-@babel/plugin-transform-regenerator
-@babel/plugin-transform-template-literals
 @aws-sdk/util-endpoints
 @typescript/typescript-linux-x64
 @webassemblyjs/helper-api-error
@@ -87,13 +85,8 @@ react-transition-group
 @babel/plugin-transform-modules-amd
 token-types
 validate-npm-package-license
-cssom
-v8-compile-cache-lib
 react-day-picker
+@smithy/smithy-client
 querystringify
-@swc/core-linux-x64-gnu
-promise
 @clack/prompts
-@aws-crypto/supports-web-crypto
-turbo
-postcss-nested
+@octokit/plugin-paginate-rest
