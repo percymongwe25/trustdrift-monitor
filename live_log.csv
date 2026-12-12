@@ -14912,3 +14912,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T01:32:40Z,2026-12-12T00:10:28Z,82.2,@nkzw/oxlint-config,4.2.1,OK,line,0,0,,cpojer,False,False,30.0
 2026-12-12T01:32:40Z,2026-12-12T00:25:15Z,67.4,@archildata/api-types,0.0.124,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-12T01:32:40Z,2026-12-12T01:18:10Z,14.5,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261212.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-12T02:02:37Z,2026-12-12T01:16:47Z,45.8,discord-api-types,0.38.63-next.d26d31fd.1797037807,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T02:02:38Z,2026-12-12T01:53:59Z,8.7,@takumi-rs/core,2.23.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T02:02:38Z,2026-12-12T01:14:37Z,48.0,@ckeditor/ckeditor5-image,0.0.0-nightly-20261212.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-12T02:02:40Z,2026-12-12T01:13:45Z,48.9,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261212.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-12T02:02:40Z,2026-12-12T01:14:02Z,48.6,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261212.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-12T02:02:42Z,2026-12-12T01:15:03Z,47.7,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261212.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-12T02:02:43Z,2026-12-12T01:53:08Z,9.6,@takumi-rs/wasm,2.23.2,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	f6d53f76ae	2026-12-12T00:14:18.620Z
+@ckeditor/ckeditor5-easy-image	fa9bb42ed7	2026-12-12T01:15:03.404Z
 @ckeditor/ckeditor5-format-painter	fa9bb42ed7	2026-12-12T01:18:10.680Z
-@ckeditor/ckeditor5-image	f6d53f76ae	2026-12-12T00:14:40.201Z
-@ckeditor/ckeditor5-markdown-gfm	f6d53f76ae	2026-12-12T00:13:58.125Z
-@ckeditor/ckeditor5-remove-format	f6d53f76ae	2026-12-12T00:12:53.337Z
+@ckeditor/ckeditor5-image	fa9bb42ed7	2026-12-12T01:14:37.064Z
+@ckeditor/ckeditor5-markdown-gfm	fa9bb42ed7	2026-12-12T01:14:02.569Z
+@ckeditor/ckeditor5-remove-format	fa9bb42ed7	2026-12-12T01:13:45.425Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -2429,8 +2429,8 @@
 @tailwindcss/postcss	2282090132	2026-12-09T17:40:48.483Z
 @tailwindcss/vite	2282090132	2026-12-09T17:42:03.915Z
 @tailwindcss/webpack	1f40ef4cf2	2026-12-09T17:40:06.826Z
-@takumi-rs/core	5e94477031	2026-12-11T15:18:56.660Z
-@takumi-rs/wasm	5e94477031	2026-12-11T15:20:29.171Z
+@takumi-rs/core	1b4bd5989d	2026-12-12T01:53:59.027Z
+@takumi-rs/wasm	1b4bd5989d	2026-12-12T01:53:08.725Z
 @tamagui/build	2ea5666c82	2026-11-27T08:52:51Z
 @tannin/sprintf	6524ffde2d	2026-11-27T08:52:51Z
 @tanstack/ai-event-client	845d7d0f5a	2026-11-30T12:07:57Z
@@ -3963,7 +3963,7 @@ dinero.js	917691d6f6	2026-11-29T01:35:38Z
 dingtalk-stream	ec9bc80383	2026-11-27T18:37:23Z
 director	a32b878191	2026-11-27T18:37:23Z
 dirty-chai	7bd9245c23	2026-11-27T18:37:23Z
-discord-api-types	31e93d7502	2026-12-12T00:51:10.856Z
+discord-api-types	7a06f1e655	2026-12-12T01:16:47.965Z
 dmd	c77fe0b58f	2026-11-27T18:37:23Z
 dmg-builder	b360588bc3	2026-12-06T16:25:24Z
 dns-over-http-resolver	66e12d5943	2026-11-27T18:37:23Z
