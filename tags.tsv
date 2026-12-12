@@ -949,12 +949,12 @@
 @expo/cli	9f06c3ad73	2026-12-12T04:32:52.161Z
 @expo/config-plugins	33247a78a7	2026-12-09T22:24:37.540Z
 @expo/config-types	1313c40523	2026-12-09T22:14:22.758Z
-@expo/eas-build-job	129ac97d6c	2026-12-11T20:58:54.483Z
+@expo/eas-build-job	11c1500003	2026-12-12T15:29:02.452Z
 @expo/expo-modules-macros-plugin	57494bb9e5	2026-11-27T05:00:24Z
 @expo/image-utils	aba8b33f63	2026-12-09T22:22:15.177Z
 @expo/json-file	ec8324af5a	2026-12-09T22:14:24.201Z
 @expo/local-build-cache-provider	91b0711982	2026-12-09T22:26:13.774Z
-@expo/logger	07e973d486	2026-12-11T20:58:45.873Z
+@expo/logger	b39cecb70c	2026-12-12T15:31:57.659Z
 @expo/metro-config	091936d803	2026-12-12T04:29:24.611Z
 @expo/metro-file-map	31c38e1ec5	2026-12-12T00:42:48.319Z
 @expo/prebuild-config	cf5830b3c7	2026-12-09T22:29:22.835Z
@@ -2597,9 +2597,9 @@
 @tsparticles/shape-image	2d6b40b5d9	2026-11-27T08:52:51Z
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
 @turbo/darwin-64	0baad6698c	2026-12-10T18:02:51.585Z
-@turbo/darwin-arm64	0baad6698c	2026-12-10T18:03:00.555Z
+@turbo/darwin-arm64	b6e97e2685	2026-12-12T15:50:45.345Z
 @turbo/linux-64	b6e97e2685	2026-12-12T15:52:56.707Z
-@turbo/linux-arm64	0baad6698c	2026-12-10T18:04:25.155Z
+@turbo/linux-arm64	b6e97e2685	2026-12-12T15:53:05.960Z
 @turbo/windows-64	0baad6698c	2026-12-10T18:03:29.892Z
 @turbo/windows-arm64	0baad6698c	2026-12-10T18:03:39.714Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	5dd44ced05	2026-12-10T18:03:40.199Z
+eslint-plugin-turbo	94430a2344	2026-12-12T15:51:20.107Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	d4f16ff3b0	2026-11-29T01:35:38Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z
@@ -6674,7 +6674,7 @@ tunnel-agent	cca4616641	2026-11-28T01:43:37Z
 turbo	28293a3ec6	2026-12-12T15:52:05.841Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
-turbo-ignore	5dd44ced05	2026-12-10T18:05:54.790Z
+turbo-ignore	94430a2344	2026-12-12T15:51:04.587Z
 turbo-linux-64	365fe55447	2026-11-28T01:43:37Z
 turbo-linux-arm64	365fe55447	2026-11-29T01:35:38Z
 turbo-windows-64	365fe55447	2026-11-28T01:43:37Z
