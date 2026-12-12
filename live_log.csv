@@ -15170,3 +15170,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T14:02:41Z,2026-12-12T13:10:46Z,51.9,@materializeinc/sql-pretty,26.56.0-dev.0.25968,OK,line,0,0,,def-,False,False,29.9
 2026-12-12T14:02:41Z,2026-12-12T13:57:46Z,4.9,@materializeinc/sql-pretty,26.56.0-dev.0.25969,OK,line,0,0,,def-,False,False,29.9
 2026-12-12T14:32:59Z,2026-12-12T13:26:37Z,66.4,strtok3,10.9.0,OK,line,0,0,,borewit,False,False,30.1
+2026-12-12T15:02:38Z,2026-12-12T13:49:23Z,73.3,react-window,2.5.6,OK,line,0,0,,brianvaughn,False,False,29.9
+2026-12-12T15:02:38Z,2026-12-12T13:13:51Z,108.8,@trpc/server,11.36.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T15:02:40Z,2026-12-12T13:14:25Z,108.2,@trpc/client,11.36.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T15:02:40Z,2026-12-12T14:28:18Z,34.4,@nx/eslint-plugin,24.2.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T15:02:41Z,2026-12-12T13:04:49Z,117.9,discord-api-types,0.38.63,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T15:02:41Z,2026-12-12T14:05:55Z,56.8,oxc-transform-react,0.162.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-12T15:02:41Z,2026-12-12T14:28:19Z,34.4,@nx/webpack,24.2.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,29.9

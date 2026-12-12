@@ -1602,8 +1602,8 @@
 @nuxtjs/eslint-config	aa2e535413	2026-11-29T01:35:38Z
 @nuxtjs/eslint-module	f97c2cc858	2026-11-27T05:00:24Z
 @nx/angular	a5f2bea039	2026-12-12T00:05:19.534Z
-@nx/eslint-plugin	a5f2bea039	2026-12-12T00:04:51.875Z
-@nx/webpack	a5f2bea039	2026-12-12T00:05:21.947Z
+@nx/eslint-plugin	6f6e93d8af	2026-12-12T14:28:18.251Z
+@nx/webpack	6f6e93d8af	2026-12-12T14:28:19.358Z
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
@@ -2576,8 +2576,8 @@
 @trezor/websocket-client	fdca1adae4	2026-11-27T08:52:51Z
 @trigger.dev/build	95241c3bf5	2026-12-11T18:34:02.342Z
 @trigger.dev/schema-to-json	d3cba231cf	2026-12-11T18:34:02.020Z
-@trpc/client	da70875b4a	2026-12-11T20:30:25.878Z
-@trpc/server	da70875b4a	2026-12-11T20:30:50.136Z
+@trpc/client	ab48794bb8	2026-12-12T13:14:25.957Z
+@trpc/server	ab48794bb8	2026-12-12T13:13:51.220Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
 @tryvital/vital-core-react-native	5f29517976	2026-12-12T11:56:04.415Z
 @ts-jison/lexer	edecdc7962	2026-11-27T08:52:51Z
@@ -3963,7 +3963,7 @@ dinero.js	917691d6f6	2026-11-29T01:35:38Z
 dingtalk-stream	ec9bc80383	2026-11-27T18:37:23Z
 director	a32b878191	2026-11-27T18:37:23Z
 dirty-chai	7bd9245c23	2026-11-27T18:37:23Z
-discord-api-types	213ea060c2	2026-12-12T10:51:30.370Z
+discord-api-types	af56a150a9	2026-12-12T13:04:49.457Z
 dmd	c77fe0b58f	2026-11-27T18:37:23Z
 dmg-builder	b360588bc3	2026-12-06T16:25:24Z
 dns-over-http-resolver	66e12d5943	2026-11-27T18:37:23Z
@@ -5473,7 +5473,7 @@ output-file-sync	8ba95b50ef	2026-11-28T01:43:37Z
 overlayscrollbars-react	a016eebe3d	2026-11-28T01:43:37Z
 oxc-parser	8ca7e89363	2026-12-07T13:14:55Z
 oxc-resolver	61a02cd925	2026-12-03T08:52:12Z
-oxc-transform-react	2b5c943c13	2026-11-28T01:43:37Z
+oxc-transform-react	8ca7e89363	2026-12-12T14:05:55.099Z
 oxlint-plugin-eslint	f889017750	2026-12-07T10:43:59Z
 oxlint-plugin-react-doctor	c274c456a9	2026-12-01T11:14:26Z
 oxlint-tsgolint	718272ef36	2026-11-28T01:43:37Z
@@ -5979,7 +5979,7 @@ react-universal-interface	264dba5eb1	2026-11-28T01:43:37Z
 react-use	ab51db55d8	2026-11-29T01:35:38Z
 react-virtualized-auto-sizer	ed4de2be20	2026-11-28T01:43:37Z
 react-webcam	0bee654e9a	2026-11-28T01:43:37Z
-react-window	ab61c19f1e	2026-12-07T22:56:51Z
+react-window	d6556ec8c5	2026-12-12T13:49:23.272Z
 react-with-styles-interface-css	d57dd9831c	2026-11-28T01:43:37Z
 react18-json-view	3308ee8c80	2026-11-28T01:43:37Z
 read-all-stream	2cf98bf3cc	2026-11-28T01:43:37Z
