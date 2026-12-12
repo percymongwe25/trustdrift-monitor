@@ -1,3 +1,13 @@
+react-router-dom
+@types/tough-cookie
+babel-preset-current-node-syntax
+through2
+@aws-sdk/util-user-agent-node
+bare-fs
+ts-interface-checker
+msgpackr-extract
+devtools-protocol
+p-queue
 handlebars
 commondir
 bare-path
@@ -102,8 +112,3 @@ postcss-js
 component-emitter
 @unrs/resolver-binding-linux-x64-musl
 @aws-sdk/util-locate-window
-error-stack-parser-es
-rou3
-sass
-jest-pnp-resolver
-@google-cloud/projectify
