@@ -14922,3 +14922,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T02:32:38Z,2026-12-12T01:54:58Z,37.7,takumi-js,2.23.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T02:32:38Z,2026-12-12T01:22:27Z,70.2,@google/gemini-cli,0.75.0-nightly.20261212.g2ecf9dce4,OK,overall,0,0,,google-wombot,False,False,30.0
 2026-12-12T02:32:41Z,2026-12-12T01:45:20Z,47.3,@astryxdesign/cli,0.7.24-canary.gc09a144,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T03:02:39Z,2026-12-12T01:52:51Z,69.8,takumi-pdf,0.22.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T03:02:39Z,2026-12-12T02:02:03Z,60.6,@clerk/react-router,3.7.22-canary.v20261212015733,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T03:02:39Z,2026-12-12T02:35:42Z,27.0,@clerk/react-router,3.7.22-canary.v20261212023000,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T03:02:40Z,2026-12-12T02:05:50Z,56.8,@materializeinc/sql-pretty,26.56.0-dev.0.25954,OK,line,0,0,,def-,False,False,30.0
+2026-12-12T03:02:40Z,2026-12-12T02:07:59Z,54.7,@materializeinc/sql-pretty,26.56.0-dev.0.25956,OK,line,0,0,,def-,False,False,30.0
+2026-12-12T03:02:40Z,2026-12-12T02:08:22Z,54.3,@materializeinc/sql-pretty,26.56.0-dev.0.25955,OK,line,0,0,,def-,False,False,30.0
+2026-12-12T03:02:40Z,2026-12-12T02:34:47Z,27.9,@materializeinc/sql-pretty,26.56.0-dev.0.25957,OK,line,0,0,,def-,False,False,30.0
+2026-12-12T03:02:40Z,2026-12-12T02:35:08Z,27.5,@materializeinc/sql-pretty,26.56.0-dev.0.25958,OK,line,0,0,,def-,False,False,30.0
+2026-12-12T03:02:40Z,2026-12-12T02:39:39Z,23.0,@materializeinc/sql-pretty,26.56.0-dev.0.25960,OK,line,0,0,,def-,False,False,30.0
+2026-12-12T03:02:40Z,2026-12-12T02:41:17Z,21.4,@materializeinc/sql-pretty,26.56.0-dev.0.25959,OK,line,0,0,,def-,False,False,30.0
+2026-12-12T03:02:40Z,2026-12-12T02:58:10Z,4.5,@materializeinc/sql-pretty,26.56.0-dev.0.25961,OK,line,0,0,,def-,False,False,30.0
+2026-12-12T03:02:42Z,2026-12-12T02:13:34Z,49.1,node-html-parser,9.0.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T03:02:42Z,2026-12-12T02:14:15Z,48.5,node-html-parser,9.0.20,OK,line,0,0,,GitHub Actions,True,True,30.0
