@@ -14935,3 +14935,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T03:02:40Z,2026-12-12T02:58:10Z,4.5,@materializeinc/sql-pretty,26.56.0-dev.0.25961,OK,line,0,0,,def-,False,False,30.0
 2026-12-12T03:02:42Z,2026-12-12T02:13:34Z,49.1,node-html-parser,9.0.19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-12T03:02:42Z,2026-12-12T02:14:15Z,48.5,node-html-parser,9.0.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T03:55:17Z,2026-12-12T02:02:03Z,113.2,@clerk/react,6.22.2-canary.v20261212015733,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:17Z,2026-12-12T02:35:11Z,80.1,@clerk/react,6.22.2-canary.v20261212023000,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:18Z,2026-12-12T03:39:46Z,15.5,@lovable.dev/vite-tanstack-config,2.31.0,OK,line,0,0,,GitHub Actions,True,False,22.5
+2026-12-12T03:55:18Z,2026-12-12T03:00:22Z,54.9,@openclaw/brave-plugin,2026.12.10,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:19Z,2026-12-12T03:38:09Z,17.2,@docusaurus/logger,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:19Z,2026-12-12T03:41:18Z,14.0,@docusaurus/plugin-content-docs,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:21Z,2026-12-12T03:39:20Z,16.0,@docusaurus/plugin-content-pages,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:22Z,2026-12-12T03:40:42Z,14.7,@docusaurus/plugin-content-blog,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:23Z,2026-12-12T03:40:18Z,15.1,@docusaurus/plugin-sitemap,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:23Z,2026-12-12T03:43:29Z,11.9,@docusaurus/plugin-google-gtag,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:23Z,2026-12-12T03:39:31Z,15.9,@docusaurus/plugin-debug,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:24Z,2026-12-12T03:40:49Z,14.6,@docusaurus/bundler,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:25Z,2026-12-12T03:38:48Z,16.6,@docusaurus/babel,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:25Z,2026-12-12T03:40:01Z,15.4,@docusaurus/plugin-svgr,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:25Z,2026-12-12T03:41:18Z,14.1,@docusaurus/plugin-css-cascade-layers,4.0.0-canary-7230-b8aafaf,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:26Z,2026-12-12T02:56:07Z,59.3,@formatjs/cli,6.23.4,OK,line,0,0,,GitHub Actions,True,True,22.5
+2026-12-12T03:55:29Z,2026-12-12T02:55:40Z,59.8,@formatjs/cli-lib,10.6.4,OK,line,0,0,,GitHub Actions,True,True,22.5
