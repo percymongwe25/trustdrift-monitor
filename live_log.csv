@@ -14919,3 +14919,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T02:02:40Z,2026-12-12T01:14:02Z,48.6,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261212.0,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-12T02:02:42Z,2026-12-12T01:15:03Z,47.7,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261212.0,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-12T02:02:43Z,2026-12-12T01:53:08Z,9.6,@takumi-rs/wasm,2.23.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T02:32:38Z,2026-12-12T01:54:58Z,37.7,takumi-js,2.23.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-12T02:32:38Z,2026-12-12T01:22:27Z,70.2,@google/gemini-cli,0.75.0-nightly.20261212.g2ecf9dce4,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-12T02:32:41Z,2026-12-12T01:45:20Z,47.3,@astryxdesign/cli,0.7.24-canary.gc09a144,OK,line,0,0,,GitHub Actions,True,True,30.0
