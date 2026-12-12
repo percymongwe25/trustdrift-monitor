@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	a4488e9893	2026-12-12T03:43:22.663Z
+@astryxdesign/cli	2d9d037549	2026-12-12T04:41:20.384Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -918,7 +918,7 @@
 @eslint-react/core	8f37d658f4	2026-12-12T03:57:56.532Z
 @eslint-react/eslint	8f37d658f4	2026-12-12T03:56:33.289Z
 @eslint-react/eslint-plugin	8f37d658f4	2026-12-12T03:59:33.240Z
-@eslint-react/kit	813ea7a034	2026-12-02T15:12:24Z
+@eslint-react/kit	8f37d658f4	2026-12-12T03:57:38.984Z
 @eslint-react/shared	8f37d658f4	2026-12-12T03:56:46.843Z
 @eslint-zod/utils	9d856d435e	2026-12-11T12:57:53.426Z
 @eslint/compat	2872c2eec4	2026-11-27T05:00:24Z
@@ -1037,7 +1037,7 @@
 @gar/promise-retry	8a9376301d	2026-11-27T05:00:24Z
 @gatsbyjs/reach-router	dfccf26693	2026-11-27T05:00:24Z
 @gatsbyjs/webpack-hot-middleware	096fff135d	2026-11-27T05:00:24Z
-@generaltranslation/api	b46cb53476	2026-12-12T00:08:16.745Z
+@generaltranslation/api	aaeddbe7b1	2026-12-12T04:29:24.817Z
 @genspark/cli	02b908ac4c	2026-12-10T17:55:02.887Z
 @getpaseo/client	f510b0fff5	2026-11-27T17:47:40Z
 @getpaseo/server	f510b0fff5	2026-11-27T18:02:06Z
@@ -1540,7 +1540,7 @@
 @netlify/local-functions-proxy-linux-arm64	62c215752a	2026-11-27T05:00:24Z
 @netlify/local-functions-proxy-linux-x64	0fff78a841	2026-12-10T22:11:07.452Z
 @netlify/local-functions-proxy-win32-x64	62c215752a	2026-11-27T05:00:24Z
-@netlify/open-api	632800c8ec	2026-12-11T10:31:56.871Z
+@netlify/open-api	683425f5d3	2026-12-12T04:16:11.107Z
 @netlify/run-utils	419b6df279	2026-11-27T05:00:24Z
 @netlify/server-dev	1185d18fbe	2026-12-10T11:58:30.239Z
 @netlify/serverless-functions-api	b75fe4cc59	2026-12-04T13:44:42Z
