@@ -15222,3 +15222,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T19:44:50Z,2026-12-12T19:09:16Z,35.6,@loaders.gl/images,5.0.8,OK,line,0,0,,GitHub Actions,True,True,12.2
 2026-12-12T20:02:42Z,2026-12-12T19:05:21Z,57.4,apify-client,3.0.1-beta.8,OK,line,0,0,,GitHub Actions,True,True,17.9
 2026-12-12T20:02:43Z,2026-12-12T19:34:50Z,27.9,@astryxdesign/cli,0.7.24-canary.gbe1eceb,OK,line,0,0,,GitHub Actions,True,True,17.9
+2026-12-12T20:32:43Z,2026-12-12T20:13:33Z,19.2,@openai/codex-responses-api-proxy,0.178.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
