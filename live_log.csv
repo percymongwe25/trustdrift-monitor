@@ -15362,3 +15362,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T06:02:50Z,2026-12-13T05:23:42Z,39.1,typescript-eslint,8.75.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-13T06:02:50Z,2026-12-13T04:07:44Z,115.1,@typescript-eslint/rule-tester,8.75.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-13T06:02:50Z,2026-12-13T05:22:53Z,40.0,@typescript-eslint/rule-tester,8.75.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T07:02:38Z,2026-12-13T04:24:41Z,158.0,@react-native/eslint-plugin,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T07:02:39Z,2026-12-13T04:25:42Z,156.9,@react-native/typescript-config,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T07:02:39Z,2026-12-13T04:24:37Z,158.0,@react-native/eslint-config,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T07:02:39Z,2026-12-13T04:45:57Z,136.7,@analogjs/vite-plugin-angular,3.1.1-beta.8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T07:02:40Z,2026-12-13T05:43:07Z,79.6,@renovatebot/base-image,14.11.1,OK,line,0,0,,GitHub Actions,True,True,29.9
