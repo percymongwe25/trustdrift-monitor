@@ -15287,3 +15287,29 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T02:32:46Z,2026-12-13T01:34:28Z,58.3,@google/gemini-cli,0.75.0-nightly.20261213.g2ecf9dce4,OK,line,0,0,,google-wombot,False,False,30.1
 2026-12-13T02:32:48Z,2026-12-13T01:41:39Z,51.2,@renovatebot/base-image,14.9.8,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-13T03:02:38Z,2026-12-13T02:34:12Z,28.4,@oh-my-pi/pi-coding-agent,19.6.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T03:32:38Z,2026-12-13T03:10:37Z,22.0,@typescript-eslint/types,8.75.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:38Z,2026-12-13T03:21:12Z,11.4,@typescript-eslint/types,8.75.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:39Z,2026-12-13T03:10:50Z,21.8,@typescript-eslint/typescript-estree,8.75.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:39Z,2026-12-13T03:21:46Z,10.9,@typescript-eslint/typescript-estree,8.75.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:41Z,2026-12-13T03:10:43Z,22.0,@typescript-eslint/visitor-keys,8.75.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:41Z,2026-12-13T03:21:20Z,11.4,@typescript-eslint/visitor-keys,8.75.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:42Z,2026-12-13T03:11:17Z,21.4,@typescript-eslint/scope-manager,8.75.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:42Z,2026-12-13T03:21:32Z,11.2,@typescript-eslint/scope-manager,8.75.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:42Z,2026-12-13T03:11:01Z,21.7,@typescript-eslint/utils,8.75.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:42Z,2026-12-13T03:21:39Z,11.0,@typescript-eslint/utils,8.75.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:43Z,2026-12-13T03:11:02Z,21.7,@typescript-eslint/parser,8.75.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:43Z,2026-12-13T03:21:40Z,11.0,@typescript-eslint/parser,8.75.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:44Z,2026-12-13T03:11:08Z,21.6,@typescript-eslint/type-utils,8.75.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:44Z,2026-12-13T03:22:07Z,10.6,@typescript-eslint/type-utils,8.75.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:45Z,2026-12-13T03:11:35Z,21.2,@typescript-eslint/project-service,8.75.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:45Z,2026-12-13T03:21:17Z,11.5,@typescript-eslint/project-service,8.75.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:45Z,2026-12-13T03:11:42Z,21.1,@typescript-eslint/eslint-plugin,8.75.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:45Z,2026-12-13T03:22:19Z,10.4,@typescript-eslint/eslint-plugin,8.75.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:47Z,2026-12-13T03:11:25Z,21.4,typescript-eslint,8.75.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:47Z,2026-12-13T03:22:03Z,10.7,typescript-eslint,8.75.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:47Z,2026-12-13T02:30:38Z,62.2,@materializeinc/sql-pretty,26.56.0-dev.0.25976,OK,line,0,0,,def-,False,False,30.0
+2026-12-13T03:32:47Z,2026-12-13T02:40:44Z,52.1,@materializeinc/sql-pretty,26.56.0-dev.0.25977,OK,line,0,0,,def-,False,False,30.0
+2026-12-13T03:32:47Z,2026-12-13T02:41:13Z,51.6,@materializeinc/sql-pretty,26.56.0-dev.0.25978,OK,line,0,0,,def-,False,False,30.0
+2026-12-13T03:32:47Z,2026-12-13T02:41:34Z,51.2,@materializeinc/sql-pretty,26.56.0-dev.0.25979,OK,line,0,0,,def-,False,False,30.0
+2026-12-13T03:32:49Z,2026-12-13T03:13:54Z,18.9,node-html-parser,9.0.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T03:32:49Z,2026-12-13T03:11:51Z,21.0,@tauri-apps/api,3.0.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
