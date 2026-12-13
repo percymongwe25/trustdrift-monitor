@@ -15406,3 +15406,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T09:03:01Z,2026-12-13T08:59:29Z,3.5,node-opcua-server,2.195.0,OK,line,0,0,,GitHub Actions,True,True,27.4
 2026-12-13T09:03:02Z,2026-12-13T08:54:55Z,8.1,node-opcua-client-proxy,2.195.0,OK,line,0,0,,GitHub Actions,True,True,27.4
 2026-12-13T09:32:38Z,2026-12-13T08:38:38Z,54.0,posthtml-render,3.1.1,OK,overall,0,0,,voischev,False,False,30.0
+2026-12-13T10:32:45Z,2026-12-13T09:25:57Z,66.8,@html-eslint/parser,0.70.0,OK,overall,0,0,,yeonjuan-joah,False,False,29.9
+2026-12-13T10:32:45Z,2026-12-13T09:27:23Z,65.4,@html-eslint/eslint-plugin,0.70.0,OK,overall,0,0,,yeonjuan-joah,False,False,29.9
+2026-12-13T10:32:45Z,2026-12-13T09:25:55Z,66.8,@html-eslint/template-syntax-parser,0.70.0,OK,overall,0,0,,yeonjuan-joah,False,False,29.9
+2026-12-13T10:32:46Z,2026-12-13T09:25:55Z,66.8,@html-eslint/template-parser,0.70.0,OK,overall,0,0,,yeonjuan-joah,False,False,29.9
+2026-12-13T10:32:46Z,2026-12-13T09:36:14Z,56.5,@astryxdesign/cli,0.7.24-canary.g4717d0b,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T10:32:47Z,2026-12-13T09:27:16Z,65.5,@html-eslint/types,0.70.0,OK,overall,0,0,,yeonjuan-joah,False,False,29.9
+2026-12-13T10:32:47Z,2026-12-13T09:24:56Z,67.9,@libp2p/crypto,5.2.1-8216d41a8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T10:32:47Z,2026-12-13T10:26:26Z,6.4,@libp2p/crypto,5.2.1-0fa571002,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T10:32:49Z,2026-12-13T10:14:02Z,18.8,@event-driven-io/emmett,1.0.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T10:32:49Z,2026-12-13T10:15:21Z,17.5,@event-driven-io/emmett-postgresql,1.0.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T10:32:50Z,2026-12-13T09:25:57Z,66.9,@html-eslint/core,0.70.0,OK,overall,0,0,,yeonjuan-joah,False,False,29.9
