@@ -15336,3 +15336,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T05:02:41Z,2026-12-13T02:39:34Z,143.1,@astryxdesign/cli,0.7.24-canary.ge73b067,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-13T05:02:41Z,2026-12-13T04:43:59Z,18.7,@astryxdesign/cli,0.7.24-canary.gecbae51,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-13T05:02:44Z,2026-12-13T04:53:50Z,8.9,harden-react-markdown,1.1.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T05:32:43Z,2026-12-13T05:19:31Z,13.2,@playwright/test,1.67.0-alpha-2026-12-13,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:45Z,2026-12-13T04:24:32Z,68.2,@react-native/dev-middleware,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:45Z,2026-12-13T04:26:15Z,66.5,@react-native/debugger-frontend,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:46Z,2026-12-13T04:26:37Z,66.2,@react-native/virtualized-lists,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:46Z,2026-12-13T04:37:12Z,55.6,react-native,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:53Z,2026-12-13T04:24:49Z,68.1,@react-native/gradle-plugin,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:54Z,2026-12-13T04:24:35Z,68.3,@react-native/community-cli-plugin,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:54Z,2026-12-13T04:24:27Z,68.4,@react-native/debugger-shell,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:54Z,2026-12-13T04:25:15Z,67.6,@react-native/babel-preset,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:55Z,2026-12-13T04:25:20Z,67.6,@react-native/metro-babel-transformer,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:55Z,2026-12-13T04:25:49Z,67.1,@react-native/metro-config,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:55Z,2026-12-13T04:24:05Z,68.8,@react-native/asset-utils,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T05:32:55Z,2026-12-13T04:25:14Z,67.7,@react-native/jest-preset,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,30.1
