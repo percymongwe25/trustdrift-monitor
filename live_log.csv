@@ -15471,3 +15471,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T17:32:42Z,2026-12-13T17:19:03Z,13.6,@tanstack/markdown,1.2.2,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-13T18:02:39Z,2026-12-13T16:09:45Z,112.9,harden-react-markdown,1.1.11,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-13T18:02:39Z,2026-12-13T16:41:51Z,80.8,harden-react-markdown,1.1.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T18:32:38Z,2026-12-13T18:15:54Z,16.7,@materializeinc/sql-pretty,26.56.0-dev.0.25984,OK,line,0,0,,def-,False,False,30.0
+2026-12-13T18:32:38Z,2026-12-13T18:16:59Z,15.7,@materializeinc/sql-pretty,26.56.0-dev.0.25986,OK,line,0,0,,def-,False,False,30.0
+2026-12-13T18:32:38Z,2026-12-13T18:22:09Z,10.5,@materializeinc/sql-pretty,26.56.0-dev.0.25985,OK,line,0,0,,def-,False,False,30.0
+2026-12-13T18:32:38Z,2026-12-13T18:28:17Z,4.3,@materializeinc/sql-pretty,26.56.0-dev.0.25987,OK,line,0,0,,def-,False,False,30.0
+2026-12-13T18:32:39Z,2026-12-13T16:54:30Z,98.1,eslint-plugin-jsdoc,65.8.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T18:32:41Z,2026-12-13T17:53:10Z,39.5,@fallow-cli/linux-x64-gnu,3.58.0,OK,line,0,0,,GitHub Actions,True,True,30.0
