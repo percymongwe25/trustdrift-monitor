@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	a1466330e9	2026-12-12T22:05:51.772Z
+@materializeinc/sql-pretty	3fe365977f	2026-12-12T22:53:43.075Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	093cc9ee70	2026-12-10T23:42:08.825Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	2b30bb1592	2026-12-12T00:05:04.983Z
+@next/bundle-analyzer	d6da83e76d	2026-12-12T23:52:37.200Z
 @next/env	2b30bb1592	2026-12-12T00:06:33.121Z
 @next/eslint-plugin-next	2b30bb1592	2026-12-12T00:04:59.569Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -2598,8 +2598,8 @@
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
 @turbo/darwin-64	5cb1e541dd	2026-12-12T17:39:02.938Z
 @turbo/darwin-arm64	5cb1e541dd	2026-12-12T17:39:10.580Z
-@turbo/linux-64	5cb1e541dd	2026-12-12T17:39:51.437Z
-@turbo/linux-arm64	5cb1e541dd	2026-12-12T17:39:29.169Z
+@turbo/linux-64	d93af52f3f	2026-12-12T23:48:14.902Z
+@turbo/linux-arm64	d93af52f3f	2026-12-12T23:46:22.555Z
 @turbo/windows-64	5cb1e541dd	2026-12-12T17:39:37.664Z
 @turbo/windows-arm64	5cb1e541dd	2026-12-12T17:40:45.351Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	834380d2a6	2026-12-12T17:41:13.333Z
+eslint-plugin-turbo	c5a85719a6	2026-12-12T23:47:05.801Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	69f6d151b1	2026-12-12T22:31:13.396Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z

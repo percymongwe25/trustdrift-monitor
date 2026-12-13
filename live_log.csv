@@ -15238,3 +15238,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-12T23:32:39Z,2026-12-12T22:46:41Z,46.0,eslint-config-xo,9.0.0,OK,overall,0,0,,sindresorhus,False,False,29.9
 2026-12-12T23:32:41Z,2026-12-12T22:33:43Z,59.0,@astryxdesign/cli,0.7.24-canary.g631ee90,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-12T23:32:41Z,2026-12-12T23:30:49Z,1.9,@astryxdesign/cli,0.7.24-canary.g9f448df,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T00:02:38Z,2026-12-12T23:48:14Z,14.4,@turbo/linux-64,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:02:38Z,2026-12-12T22:53:43Z,68.9,@materializeinc/sql-pretty,26.55.0-rc.3.25973,OK,line,0,0,,def-,False,False,30.0
+2026-12-13T00:02:39Z,2026-12-12T23:52:37Z,10.0,@next/bundle-analyzer,16.6.0-canary.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:02:40Z,2026-12-12T23:46:22Z,16.3,@turbo/linux-arm64,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:02:40Z,2026-12-12T23:47:05Z,15.6,eslint-plugin-turbo,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
