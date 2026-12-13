@@ -15477,3 +15477,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T18:32:38Z,2026-12-13T18:28:17Z,4.3,@materializeinc/sql-pretty,26.56.0-dev.0.25987,OK,line,0,0,,def-,False,False,30.0
 2026-12-13T18:32:39Z,2026-12-13T16:54:30Z,98.1,eslint-plugin-jsdoc,65.8.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-13T18:32:41Z,2026-12-13T17:53:10Z,39.5,@fallow-cli/linux-x64-gnu,3.58.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T19:02:40Z,2026-12-13T17:53:57Z,68.7,@fallow-cli/linux-x64-musl,3.58.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T19:02:40Z,2026-12-13T17:34:17Z,88.4,@astryxdesign/cli,0.7.24-canary.gea6661b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T19:02:40Z,2026-12-13T18:04:11Z,58.5,@astryxdesign/cli,0.7.24,OK,line,0,0,,GitHub Actions,True,True,30.0
