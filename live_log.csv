@@ -15539,3 +15539,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T23:02:51Z,2026-12-13T21:45:04Z,77.8,@jimp/plugin-mask,2.3.1,OK,line,0,0,,alisowski,False,False,30.2
 2026-12-13T23:02:52Z,2026-12-13T21:39:01Z,83.9,@typescript-eslint/rule-tester,8.75.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-13T23:02:52Z,2026-12-13T22:03:59Z,58.9,@analogjs/vite-plugin-angular,3.1.1-beta.9,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-13T23:32:37Z,2026-12-13T22:07:08Z,85.5,@analogjs/vitest-angular,3.1.1-beta.9,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-13T23:32:38Z,2026-12-13T21:34:47Z,117.8,@astryxdesign/cli,0.7.25-canary.gde0e725,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-13T23:32:38Z,2026-12-13T22:39:26Z,53.2,@astryxdesign/cli,0.7.25-canary.g26c0074,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-13T23:32:39Z,2026-12-13T23:26:03Z,6.6,viem,0.0.0-9356d017408c908679c27b25e02f4cf2712abbac,OK,line,0,0,,GitHub Actions,True,True,29.8
