@@ -2528,7 +2528,7 @@
 @textlint/regexp-string-matcher	ed4de2be20	2026-11-29T01:35:38Z
 @textlint/source-code-fixer	bb340fa657	2026-11-30T02:27:42Z
 @textlint/textlint-plugin-markdown	34afd945f8	2026-11-30T02:24:57Z
-@thallesp/nestjs-better-auth	40fe69f087	2026-11-27T08:52:51Z
+@thallesp/nestjs-better-auth	716680ace8	2026-12-13T20:02:15.544Z
 @thednp/event-listener	2872c2eec4	2026-12-07T18:42:22Z
 @theme-ui/color-modes	5ab52af91a	2026-11-27T08:52:51Z
 @theme-ui/css	5ab52af91a	2026-11-27T08:52:51Z
@@ -6655,7 +6655,7 @@ ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
 ts-morph	c5b2866dc0	2026-11-28T01:43:37Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
-ts-proto	b416ef66a3	2026-12-08T15:41:50.607Z
+ts-proto	9928b38c01	2026-12-13T18:42:05.173Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
 tsconfig-paths-webpack-plugin	c366a58e90	2026-11-29T01:35:38Z
 tsconfig-to-swcconfig	8fa006f410	2026-11-28T01:43:37Z
