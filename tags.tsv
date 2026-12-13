@@ -421,7 +421,7 @@
 @bacons/xcode	687e75a99c	2026-11-29T01:35:38Z
 @balena/abstract-sql-compiler	c53a40870c	2026-11-28T07:56:02Z
 @balena/abstract-sql-to-typescript	2042165420	2026-11-28T01:01:20Z
-@base44/sdk	909346820e	2026-12-08T13:36:27.850Z
+@base44/sdk	2c9e665232	2026-12-13T12:32:58.940Z
 @base44/vite-plugin	4f44de09f6	2026-11-30T10:21:05Z
 @bcherny/json-schema-ref-parser	92b3104e6f	2026-11-27T05:00:24Z
 @better-auth-ui/core	31ca1888f9	2026-11-27T05:00:24Z
@@ -723,7 +723,7 @@
 @datocms/cma-client-node	39d50bba1f	2026-11-27T05:00:24Z
 @daveyplate/better-auth-tanstack	051818d427	2026-11-27T05:00:24Z
 @daveyplate/better-auth-ui	938d55a48c	2026-11-27T05:00:24Z
-@daypicker/react	5e6fabae4a	2026-11-27T05:00:24Z
+@daypicker/react	a7fa7a12e3	2026-12-13T11:48:48.379Z
 @daytona/analytics-api-client	bf9b10c5d1	2026-12-07T20:09:29Z
 @daytona/api-client	bf9b10c5d1	2026-12-07T20:08:32Z
 @daytona/toolbox-api-client	bf9b10c5d1	2026-12-07T20:08:00Z
@@ -1608,7 +1608,7 @@
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
 @oclif/plugin-plugins	54594b5822	2026-12-12T08:27:17.427Z
-@oclif/plugin-update	18360eb146	2026-12-06T11:47:15Z
+@oclif/plugin-update	87aca83b97	2026-12-13T11:49:11.967Z
 @oclif/test	aa16173b23	2026-11-27T05:00:24Z
 @octokit/auth-action	470ddfb862	2026-11-29T01:35:38Z
 @octokit/auth-token	d116c77fe0	2026-11-27T05:00:24Z
@@ -2157,7 +2157,7 @@
 @size-limit/file	c8ab3b7f8d	2026-11-27T08:52:51Z
 @size-limit/webpack	c8ab3b7f8d	2026-11-27T08:52:51Z
 @slack/web-api	3568a5b99d	2026-12-11T04:58:28.715Z
-@slidev/parser	20ca91e929	2026-11-29T09:45:16Z
+@slidev/parser	04780672c2	2026-12-13T12:36:34.130Z
 @slorber/static-site-generator-webpack-plugin	d10240b030	2026-11-27T08:52:51Z
 @smithy/config-resolver	8ef9104c19	2026-11-27T08:52:51Z
 @smithy/eventstream-serde-config-resolver	c6abcbec62	2026-11-29T01:35:38Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	2aa3d5fb5a	2026-12-11T00:01:46.600Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	ce63583e57	2026-12-12T20:55:32.244Z
+hyperframes	d450511c77	2026-12-13T12:47:14.385Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	4d7aeed1d5	2026-12-11T08:20:10.872Z

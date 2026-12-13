@@ -15423,3 +15423,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T12:32:37Z,2026-12-13T10:51:23Z,101.2,@libp2p/crypto,5.2.1-f05341627,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-13T12:32:37Z,2026-12-13T11:15:50Z,76.8,@libp2p/crypto,5.2.1-0a9632168,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-13T12:32:39Z,2026-12-13T11:26:13Z,66.4,@materializeinc/sql-pretty,26.56.0-dev.0.25981,OK,line,0,0,,def-,False,False,29.9
+2026-12-13T13:02:38Z,2026-12-13T12:47:14Z,15.4,hyperframes,0.10.41,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T13:02:38Z,2026-12-13T11:48:48Z,73.8,@daypicker/react,10.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T13:02:38Z,2026-12-13T11:49:11Z,73.4,@oclif/plugin-update,5.0.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T13:02:39Z,2026-12-13T12:32:58Z,29.7,@base44/sdk,0.8.66,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T13:02:39Z,2026-12-13T12:36:34Z,26.1,@slidev/parser,53.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0

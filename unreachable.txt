@@ -1,3 +1,4 @@
+devtools-protocol
 p-queue
 handlebars
 commondir
@@ -107,6 +108,3 @@ error-stack-parser-es
 rou3
 sass
 jest-pnp-resolver
-@jsonjoy.com/util
-tabbable
-hast-util-from-parse5
