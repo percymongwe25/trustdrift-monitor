@@ -1,3 +1,6 @@
+luxon
+standardwebhooks
+uglify-js
 secure-json-parse
 through
 @xtuc/ieee754
@@ -71,4 +74,6 @@ querystringify
 postcss-import
 is-in-ssh
 @swc/core-linux-x64-gnu
-@clack/prompts
+@aws-crypto/supports-web-crypto
+@smithy/util-uri-escape
+js-cookie
