@@ -15419,3 +15419,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T10:32:50Z,2026-12-13T09:25:57Z,66.9,@html-eslint/core,0.70.0,OK,overall,0,0,,yeonjuan-joah,False,False,29.9
 2026-12-13T11:32:46Z,2026-12-13T10:32:52Z,59.9,@astryxdesign/cli,0.7.24-canary.g0c1de68,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-13T11:32:46Z,2026-12-13T11:30:37Z,2.1,@astryxdesign/cli,0.7.24-canary.g1809c3b,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T12:02:59Z,2026-12-13T11:48:41Z,14.3,react-day-picker,10.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
