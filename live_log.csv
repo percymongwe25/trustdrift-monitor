@@ -15533,3 +15533,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T22:02:49Z,2026-12-13T20:22:22Z,100.4,@thallesp/nestjs-better-auth,3.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-13T22:32:38Z,2026-12-13T21:25:08Z,67.5,@materializeinc/sql-pretty,26.56.0-dev.0.25989,OK,line,0,0,,def-,False,False,30.0
 2026-12-13T22:32:39Z,2026-12-13T21:06:41Z,86.0,@tanstack/vue-form,2.0.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T23:02:47Z,2026-12-13T21:06:40Z,116.1,@tanstack/react-form,2.0.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-13T23:02:47Z,2026-12-13T21:45:32Z,77.3,jimp,2.3.1,OK,line,0,0,,alisowski,False,False,30.2
+2026-12-13T23:02:51Z,2026-12-13T21:45:05Z,77.8,@jimp/plugin-color,2.3.1,OK,line,0,0,,alisowski,False,False,30.2
+2026-12-13T23:02:51Z,2026-12-13T21:45:04Z,77.8,@jimp/plugin-mask,2.3.1,OK,line,0,0,,alisowski,False,False,30.2
+2026-12-13T23:02:52Z,2026-12-13T21:39:01Z,83.9,@typescript-eslint/rule-tester,8.75.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-13T23:02:52Z,2026-12-13T22:03:59Z,58.9,@analogjs/vite-plugin-angular,3.1.1-beta.9,OK,line,0,0,,GitHub Actions,True,True,30.2

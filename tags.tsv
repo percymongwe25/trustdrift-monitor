@@ -90,7 +90,7 @@
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	72fedff4cc	2026-12-12T00:42:32.290Z
-@analogjs/vite-plugin-angular	d9b1d7ddd6	2026-12-13T04:45:57.265Z
+@analogjs/vite-plugin-angular	d254c5dd0d	2026-12-13T22:03:59.182Z
 @analogjs/vitest-angular	d9b1d7ddd6	2026-12-13T04:46:35.668Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
@@ -1216,10 +1216,10 @@
 @jest/create-cache-key-function	eb378eb9d5	2026-11-27T05:00:24Z
 @jeswr/stream-to-string	0ff4cd303a	2026-11-27T05:00:24Z
 @jetstreamapp/soql-parser-js	2bdacf45be	2026-12-13T00:17:28.792Z
-@jimp/plugin-color	1336a97e60	2026-12-04T08:14:49Z
+@jimp/plugin-color	fc0cd7b135	2026-12-13T21:45:05.796Z
 @jimp/plugin-gaussian	30ea03d394	2026-11-27T05:00:24Z
 @jimp/plugin-invert	30ea03d394	2026-11-29T01:35:38Z
-@jimp/plugin-mask	1336a97e60	2026-12-04T08:14:47Z
+@jimp/plugin-mask	fc0cd7b135	2026-12-13T21:45:04.569Z
 @jimp/plugin-normalize	30ea03d394	2026-11-29T01:35:38Z
 @jimp/plugin-scale	30ea03d394	2026-11-27T05:00:24Z
 @johngw/array	23f56efb90	2026-11-27T05:00:24Z
@@ -2454,7 +2454,7 @@
 @tanstack/query-db-collection	740cc5e9c5	2026-12-02T06:00:41Z
 @tanstack/query-devtools	4cd1f6b3dd	2026-12-08T08:32:40Z
 @tanstack/react-db	303391b3b7	2026-12-10T00:50:42.190Z
-@tanstack/react-form	53bb0a7634	2026-11-27T08:52:51Z
+@tanstack/react-form	70fc854ea9	2026-12-13T21:06:40.152Z
 @tanstack/react-query	3146308119	2026-12-08T08:32:09Z
 @tanstack/react-query-devtools	19e3a3ee17	2026-12-08T08:32:45Z
 @tanstack/react-router	fc718e4ff5	2026-12-05T18:59:55Z
@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	3110c2013d	2026-12-13T21:38:36.137Z
 @typescript-eslint/project-service	3d4f136a1e	2026-12-13T21:40:10.393Z
-@typescript-eslint/rule-tester	1c99f7b147	2026-12-13T13:56:18.874Z
+@typescript-eslint/rule-tester	690467e00a	2026-12-13T21:39:01.004Z
 @typescript-eslint/scope-manager	e079d72331	2026-12-13T21:39:42.234Z
 @typescript-eslint/type-utils	0a8cf54004	2026-12-13T21:38:40.804Z
 @typescript-eslint/types	e079d72331	2026-12-13T21:38:33.768Z
@@ -4814,7 +4814,7 @@ jest-useragent-mock	045f1e29ca	2026-11-27T18:37:23Z
 jest-watch-typeahead	862a266c38	2026-11-27T18:37:23Z
 jest-websocket-mock	bdd38d5aac	2026-11-27T18:37:23Z
 jetifier	b60082ac9b	2026-11-27T18:37:23Z
-jimp	1336a97e60	2026-12-04T08:15:59Z
+jimp	fc0cd7b135	2026-12-13T21:45:32.363Z
 jira2md	246b46aea8	2026-11-27T18:37:23Z
 jiti	eb1f76d688	2026-11-27T18:37:23Z
 joi-to-json	df408bb560	2026-11-27T18:37:23Z
