@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	6924d25521	2026-12-13T01:14:39.199Z
-@ckeditor/ckeditor5-format-painter	5771435e3f	2026-12-13T00:15:52.107Z
+@ckeditor/ckeditor5-format-painter	6924d25521	2026-12-13T01:16:44.535Z
 @ckeditor/ckeditor5-image	6924d25521	2026-12-13T01:15:04.105Z
 @ckeditor/ckeditor5-markdown-gfm	6924d25521	2026-12-13T01:13:30.497Z
 @ckeditor/ckeditor5-remove-format	6924d25521	2026-12-13T01:14:08.123Z
@@ -840,7 +840,7 @@
 @dot/log	2945ae7976	2026-11-27T05:00:24Z
 @dprint/json	0cae5c15c5	2026-11-27T05:00:24Z
 @dprint/markdown	1bdb8ba460	2026-12-09T04:44:07.684Z
-@dprint/typescript	728ee406d1	2026-12-06T22:53:43Z
+@dprint/typescript	4a3b346bf6	2026-12-13T01:31:51.813Z
 @dsnp/parquetjs	aca83c8577	2026-11-29T01:35:38Z
 @duckdb/node-api	e1cb4af65b	2026-11-27T05:00:24Z
 @duffel/api	831c4a9328	2026-12-11T14:01:22.114Z
