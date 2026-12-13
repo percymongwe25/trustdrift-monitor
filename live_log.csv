@@ -15382,3 +15382,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T08:23:00Z,2026-12-13T07:10:37Z,72.4,@iconify-json/tabler,1.2.51,OK,line,0,0,,cyberalien,False,False,20.3
 2026-12-13T08:23:00Z,2026-12-13T07:12:44Z,70.3,@iconify-json/vscode-icons,1.2.106,OK,line,0,0,,cyberalien,False,False,20.3
 2026-12-13T08:23:00Z,2026-12-13T07:40:21Z,42.6,@libp2p/crypto,5.2.1-d76ea49e5,OK,line,0,0,,GitHub Actions,True,True,20.3
+2026-12-13T08:35:15Z,2026-12-13T08:13:54Z,21.4,@graphql-codegen/typescript,7.0.2-alpha-20261213081218-c4e3094d7813cd0f47e2c8517805f1462b201500,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-13T08:35:16Z,2026-12-13T08:13:54Z,21.4,@graphql-codegen/typescript-operations,7.0.5-alpha-20261213081218-c4e3094d7813cd0f47e2c8517805f1462b201500,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-13T08:35:16Z,2026-12-13T08:05:03Z,30.2,@typescript/typescript-linux-arm64,7.2.0-dev.20261213.1,OK,line,0,0,,microsoft1es,False,False,12.3
+2026-12-13T08:35:17Z,2026-12-13T08:04:52Z,30.4,@typescript/typescript-darwin-arm64,7.2.0-dev.20261213.1,OK,line,0,0,,microsoft1es,False,False,12.3

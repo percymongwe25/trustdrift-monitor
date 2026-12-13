@@ -1082,8 +1082,8 @@
 @graphile/logger	b3a51962bf	2026-11-27T05:00:24Z
 @graphiql/toolkit	7a970266a2	2026-11-27T05:00:24Z
 @graphql-codegen/client-preset	cc4847e1f6	2026-11-27T05:00:24Z
-@graphql-codegen/typescript	15c7caacab	2026-12-06T06:56:00Z
-@graphql-codegen/typescript-operations	8b0d72d770	2026-12-06T06:56:20Z
+@graphql-codegen/typescript	4fb16ee692	2026-12-13T08:13:54.688Z
+@graphql-codegen/typescript-operations	fba688c805	2026-12-13T08:13:54.674Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	e7e5073e70	2026-12-11T23:56:00.273Z
@@ -2862,12 +2862,12 @@
 @typescript/native-preview-win32-arm64	2d1e5441e0	2026-11-27T08:52:51Z
 @typescript/native-preview-win32-x64	2d1e5441e0	2026-11-29T01:35:38Z
 @typescript/typescript-aix-ppc64	5a720c6e95	2026-12-04T18:23:15Z
-@typescript/typescript-darwin-arm64	23d1533303	2026-12-12T08:08:50.556Z
+@typescript/typescript-darwin-arm64	806b21043c	2026-12-13T08:04:52.603Z
 @typescript/typescript-darwin-x64	23d1533303	2026-12-12T08:07:54.252Z
 @typescript/typescript-freebsd-arm64	5a720c6e95	2026-12-04T18:17:00Z
 @typescript/typescript-freebsd-x64	5a720c6e95	2026-12-04T18:17:36Z
 @typescript/typescript-linux-arm	23d1533303	2026-12-12T08:07:56.971Z
-@typescript/typescript-linux-arm64	23d1533303	2026-12-12T08:10:03.012Z
+@typescript/typescript-linux-arm64	806b21043c	2026-12-13T08:05:03.762Z
 @typescript/typescript-linux-loong64	5a720c6e95	2026-12-04T18:18:52Z
 @typescript/typescript-linux-mips64el	5a720c6e95	2026-12-04T18:18:26Z
 @typescript/typescript-linux-ppc64	5a720c6e95	2026-12-04T18:18:33Z
