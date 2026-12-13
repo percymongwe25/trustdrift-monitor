@@ -15313,3 +15313,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T03:32:47Z,2026-12-13T02:41:34Z,51.2,@materializeinc/sql-pretty,26.56.0-dev.0.25979,OK,line,0,0,,def-,False,False,30.0
 2026-12-13T03:32:49Z,2026-12-13T03:13:54Z,18.9,node-html-parser,9.0.21,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-13T03:32:49Z,2026-12-13T03:11:51Z,21.0,@tauri-apps/api,3.0.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T04:02:45Z,2026-12-13T03:11:08Z,51.6,@typescript-eslint/rule-tester,8.75.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T04:02:45Z,2026-12-13T03:21:46Z,41.0,@typescript-eslint/rule-tester,8.75.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
