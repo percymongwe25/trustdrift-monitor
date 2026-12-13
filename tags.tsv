@@ -1180,7 +1180,7 @@
 @infisical/cli	a1a350bb9d	2026-12-11T01:37:50.825Z
 @influxdata/influxdb-client	4c8d420643	2026-12-01T11:44:24Z
 @inlang/plugin-message-format	2812f59326	2026-11-27T05:00:24Z
-@inquirer/core	6226d253c8	2026-12-06T22:25:57Z
+@inquirer/core	9ee2b56d04	2026-12-13T19:06:40.719Z
 @instantdb/react	f104e15603	2026-11-29T01:35:38Z
 @instantdb/react-common	61faed0367	2026-11-27T05:00:24Z
 @internationalized/date	6f697b876d	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	6fe665eccb	2026-12-13T18:28:17.891Z
+@materializeinc/sql-pretty	8462aa2649	2026-12-13T18:48:53.387Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
