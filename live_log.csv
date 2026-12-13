@@ -15367,3 +15367,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T07:02:39Z,2026-12-13T04:24:37Z,158.0,@react-native/eslint-config,0.90.0-nightly-20261213-49b677da3,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-13T07:02:39Z,2026-12-13T04:45:57Z,136.7,@analogjs/vite-plugin-angular,3.1.1-beta.8,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-13T07:02:40Z,2026-12-13T05:43:07Z,79.6,@renovatebot/base-image,14.11.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-13T07:32:40Z,2026-12-13T07:23:07Z,9.5,@payloadcms/plugin-redirects,4.0.0-canary.20261213,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T07:32:40Z,2026-12-13T06:40:47Z,51.9,@expressots/cli,4.5.2,OK,line,0,0,,rsaz,False,False,30.0
+2026-12-13T07:32:41Z,2026-12-13T07:22:22Z,10.3,@payloadcms/plugin-search,4.0.0-canary.20261213,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T07:32:42Z,2026-12-13T07:19:51Z,12.9,@materializeinc/sql-pretty,26.56.0-dev.0.25980,OK,line,0,0,,def-,False,False,30.0
+2026-12-13T07:32:43Z,2026-12-13T07:09:29Z,23.2,@iconify-json/simple-icons,1.2.107,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-13T07:32:43Z,2026-12-13T07:04:12Z,28.5,@iconify-json/lucide,1.2.166,OK,line,0,0,,cyberalien,False,False,30.0

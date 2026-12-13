@@ -964,7 +964,7 @@
 @expo/template-file	80beaadb9f	2026-11-27T05:00:24Z
 @expo/turtle-spawn	b39cecb70c	2026-12-12T15:29:58.839Z
 @expo/xcpretty	6e06eec5ac	2026-11-27T05:00:24Z
-@expressots/cli	7d436fc3d9	2026-12-05T05:30:38Z
+@expressots/cli	d91adae11f	2026-12-13T06:40:47.542Z
 @factorialco/specbandit	c5f119dcf9	2026-11-27T05:00:24Z
 @fal-ai/client	43e96273a9	2026-11-29T01:35:38Z
 @fallow-cli/linux-x64-gnu	c84ebf1cd2	2026-12-11T14:46:27.490Z
@@ -1161,14 +1161,14 @@
 @iconify-json/heroicons	d6dc4b8c41	2026-11-27T05:00:24Z
 @iconify-json/ic	60d52f5ef1	2026-11-27T05:00:24Z
 @iconify-json/logos	19d58bba50	2026-11-27T05:00:24Z
-@iconify-json/lucide	570439daf5	2026-12-07T06:55:05Z
+@iconify-json/lucide	8ae39b69d1	2026-12-13T07:04:12.543Z
 @iconify-json/material-symbols	caf7f9c997	2026-12-04T06:29:30Z
 @iconify-json/mdi	861396b7e7	2026-11-27T05:00:24Z
 @iconify-json/mingcute	e7485b1968	2026-11-27T05:00:24Z
 @iconify-json/octicon	0577167904	2026-11-27T05:00:24Z
 @iconify-json/ph	2f22c8ea08	2026-11-27T05:00:24Z
 @iconify-json/ri	11116815d4	2026-11-27T05:00:24Z
-@iconify-json/simple-icons	1ad8bce2b0	2026-12-07T08:35:47Z
+@iconify-json/simple-icons	01ff8368a8	2026-12-13T07:09:29.312Z
 @iconify-json/solar	f0abaf51a2	2026-11-30T07:20:45Z
 @iconify-json/svg-spinners	636e6c023c	2026-11-29T01:35:38Z
 @iconify-json/tabler	294aaffed9	2026-12-10T07:05:44.096Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	ac38cc8a42	2026-12-13T02:41:34.330Z
+@materializeinc/sql-pretty	b2c28655b8	2026-12-13T07:19:51.199Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -1713,8 +1713,8 @@
 @panva/hkdf	3da1a629af	2026-11-27T05:00:24Z
 @parcel/transformer-babel	2723663dba	2026-11-29T18:41:26Z
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
-@payloadcms/plugin-redirects	5924b79139	2026-12-12T07:22:25.137Z
-@payloadcms/plugin-search	5924b79139	2026-12-12T07:22:51.271Z
+@payloadcms/plugin-redirects	ffb8d3949a	2026-12-13T07:23:07.577Z
+@payloadcms/plugin-search	ffb8d3949a	2026-12-13T07:22:22.118Z
 @payloadcms/plugin-seo	5924b79139	2026-12-12T07:23:34.801Z
 @peculiar/json-schema	ada7a57f4e	2026-11-27T05:00:24Z
 @percy/cli	9e2df2e989	2026-12-09T08:45:18.247Z
