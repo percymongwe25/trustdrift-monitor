@@ -15243,3 +15243,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T00:02:39Z,2026-12-12T23:52:37Z,10.0,@next/bundle-analyzer,16.6.0-canary.17,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-13T00:02:40Z,2026-12-12T23:46:22Z,16.3,@turbo/linux-arm64,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-13T00:02:40Z,2026-12-12T23:47:05Z,15.6,eslint-plugin-turbo,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:32:40Z,2026-12-12T23:53:36Z,39.1,@next/env,16.6.0-canary.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:32:40Z,2026-12-13T00:04:34Z,28.1,next,16.6.0-canary.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:32:54Z,2026-12-12T23:52:32Z,40.4,@next/eslint-plugin-next,16.6.0-canary.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:32:54Z,2026-12-12T23:46:28Z,46.4,turbo,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:32:56Z,2026-12-12T23:53:22Z,39.6,eslint-config-next,16.6.0-canary.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:32:57Z,2026-12-12T23:46:06Z,46.9,@turbo/darwin-arm64,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:32:57Z,2026-12-12T23:46:51Z,46.1,turbo-ignore,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:32:58Z,2026-12-12T23:46:19Z,46.7,eslint-config-turbo,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:32:58Z,2026-12-13T00:26:47Z,6.2,mastra,1.43.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:33:04Z,2026-12-12T23:46:31Z,46.6,@turbo/windows-64,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:33:04Z,2026-12-12T23:45:57Z,47.1,@turbo/darwin-64,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:33:05Z,2026-12-13T00:14:37Z,18.5,@ckeditor/ckeditor5-image,49.3.0-alpha.4,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-13T00:33:06Z,2026-12-13T00:13:20Z,19.8,@ckeditor/ckeditor5-remove-format,49.3.0-alpha.4,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-13T00:33:06Z,2026-12-13T00:14:24Z,18.7,@ckeditor/ckeditor5-markdown-gfm,49.3.0-alpha.4,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-13T00:33:08Z,2026-12-13T00:14:24Z,18.7,@ckeditor/ckeditor5-easy-image,49.3.0-alpha.4,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-13T00:33:09Z,2026-12-12T23:47:41Z,45.5,@turbo/windows-arm64,2.11.15-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:33:09Z,2026-12-13T00:19:15Z,13.9,@mastra/libsql,1.35.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:33:09Z,2026-12-12T23:43:54Z,49.3,@renovatebot/base-image,14.9.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:33:09Z,2026-12-13T00:21:19Z,11.8,@mastra/client-js,1.66.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T00:33:10Z,2026-12-13T00:22:24Z,10.8,react-native-audio-api,1.1.0-nightly-a592528-20261213,OK,line,0,0,,GitHub Actions,True,True,30.0
