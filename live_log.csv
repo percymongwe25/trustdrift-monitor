@@ -15466,3 +15466,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T15:32:38Z,2026-12-13T15:01:15Z,31.4,discord-api-types,0.38.64-next.7fd1ca83.1797173801,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-13T16:32:38Z,2026-12-13T15:50:14Z,42.4,eslint-plugin-unicorn,81.0.2,OK,overall,0,0,,sindresorhus,False,False,29.9
 2026-12-13T17:02:36Z,2026-12-13T15:39:07Z,83.5,@loaders.gl/images,5.0.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T17:32:39Z,2026-12-13T16:45:21Z,47.3,@base44/sdk,0.8.67,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T17:32:40Z,2026-12-13T16:01:41Z,91.0,apify-client,3.0.1-beta.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-13T17:32:42Z,2026-12-13T17:19:03Z,13.6,@tanstack/markdown,1.2.2,OK,line,0,0,,GitHub Actions,True,True,30.1
