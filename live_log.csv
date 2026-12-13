@@ -15374,3 +15374,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T07:32:43Z,2026-12-13T07:09:29Z,23.2,@iconify-json/simple-icons,1.2.107,OK,line,0,0,,cyberalien,False,False,30.0
 2026-12-13T07:32:43Z,2026-12-13T07:04:12Z,28.5,@iconify-json/lucide,1.2.166,OK,line,0,0,,cyberalien,False,False,30.0
 2026-12-13T08:02:38Z,2026-12-13T07:47:24Z,15.2,appium-remote-debugger,19.1.46,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T08:22:57Z,2026-12-13T08:10:37Z,12.3,typescript,7.2.0-dev.20261213.1,OK,line,0,0,,microsoft1es,False,False,20.3
+2026-12-13T08:22:58Z,2026-12-13T08:05:07Z,17.9,@typescript/typescript-linux-x64,7.2.0-dev.20261213.1,OK,line,0,0,,microsoft1es,False,False,20.3
+2026-12-13T08:22:59Z,2026-12-13T07:24:37Z,58.4,@iconify/json,2.2.569,OK,line,0,0,,cyberalien,False,False,20.3
+2026-12-13T08:22:59Z,2026-12-13T07:04:35Z,78.4,@iconify-json/material-symbols,1.2.103,OK,line,0,0,,cyberalien,False,False,20.3
+2026-12-13T08:22:59Z,2026-12-13T07:25:25Z,57.6,@payloadcms/plugin-seo,4.0.0-canary.20261213,OK,line,0,0,,GitHub Actions,True,True,20.3
+2026-12-13T08:23:00Z,2026-12-13T07:10:37Z,72.4,@iconify-json/tabler,1.2.51,OK,line,0,0,,cyberalien,False,False,20.3
+2026-12-13T08:23:00Z,2026-12-13T07:12:44Z,70.3,@iconify-json/vscode-icons,1.2.106,OK,line,0,0,,cyberalien,False,False,20.3
+2026-12-13T08:23:00Z,2026-12-13T07:40:21Z,42.6,@libp2p/crypto,5.2.1-d76ea49e5,OK,line,0,0,,GitHub Actions,True,True,20.3
