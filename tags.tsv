@@ -209,7 +209,7 @@
 @ariakit/react-store	5fcb6ceace	2026-11-27T05:00:24Z
 @ariakit/react-utils	439094ab5d	2026-11-27T05:00:24Z
 @arizeai/phoenix-client	b3e983dd01	2026-11-27T05:00:24Z
-@asamuzakjp/css-color	5e350ed53d	2026-11-27T05:00:24Z
+@asamuzakjp/css-color	97d146d49b	2026-12-13T14:52:16.986Z
 @asamuzakjp/dom-selector	995277856b	2026-12-05T03:10:08Z
 @asamuzakjp/generational-cache	06203882e6	2026-11-27T05:00:24Z
 @asamuzakjp/nwsapi	eff5d0d0cc	2026-11-27T05:00:24Z
@@ -3963,7 +3963,7 @@ dinero.js	917691d6f6	2026-11-29T01:35:38Z
 dingtalk-stream	ec9bc80383	2026-11-27T18:37:23Z
 director	a32b878191	2026-11-27T18:37:23Z
 dirty-chai	7bd9245c23	2026-11-27T18:37:23Z
-discord-api-types	af56a150a9	2026-12-12T13:04:49.457Z
+discord-api-types	b5b926e18e	2026-12-13T15:01:15.682Z
 dmd	c77fe0b58f	2026-11-27T18:37:23Z
 dmg-builder	b360588bc3	2026-12-06T16:25:24Z
 dns-over-http-resolver	66e12d5943	2026-11-27T18:37:23Z

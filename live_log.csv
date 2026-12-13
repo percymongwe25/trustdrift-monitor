@@ -15462,3 +15462,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T14:32:47Z,2026-12-13T13:56:18Z,36.5,@typescript-eslint/rule-tester,8.75.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-13T15:02:39Z,2026-12-13T14:27:21Z,35.3,got,16.3.2,OK,line,0,0,,sindresorhus,False,False,30.0
 2026-12-13T15:02:44Z,2026-12-13T14:32:05Z,30.7,@astryxdesign/cli,0.7.24-canary.gf0f6050,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T15:32:37Z,2026-12-13T14:52:16Z,40.3,@asamuzakjp/css-color,8.0.0,OK,overall,0,0,,asamuzakjp,False,False,30.0
+2026-12-13T15:32:38Z,2026-12-13T15:01:15Z,31.4,discord-api-types,0.38.64-next.7fd1ca83.1797173801,OK,line,0,0,,GitHub Actions,True,True,30.0
