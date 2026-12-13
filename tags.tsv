@@ -531,8 +531,8 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	3fb2a7bd0f	2026-12-12T02:35:11.129Z
-@clerk/react-router	108722f111	2026-12-12T02:35:42.000Z
+@clerk/react	765abc5256	2026-12-13T13:23:58.014Z
+@clerk/react-router	a04d6354f3	2026-12-13T13:23:27.471Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -1082,8 +1082,8 @@
 @graphile/logger	b3a51962bf	2026-11-27T05:00:24Z
 @graphiql/toolkit	7a970266a2	2026-11-27T05:00:24Z
 @graphql-codegen/client-preset	cc4847e1f6	2026-11-27T05:00:24Z
-@graphql-codegen/typescript	4fb16ee692	2026-12-13T08:13:54.688Z
-@graphql-codegen/typescript-operations	fba688c805	2026-12-13T08:13:54.674Z
+@graphql-codegen/typescript	48452d801e	2026-12-13T12:53:00.962Z
+@graphql-codegen/typescript-operations	7d48640345	2026-12-13T12:52:10.042Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	e7e5073e70	2026-12-11T23:56:00.273Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	4628840143	2026-12-13T11:26:13.012Z
+@materializeinc/sql-pretty	c5dd468d01	2026-12-13T13:12:51.853Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
