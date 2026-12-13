@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	8462aa2649	2026-12-13T18:48:53.387Z
+@materializeinc/sql-pretty	cd5c50f7b6	2026-12-13T21:25:08.195Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
@@ -2488,7 +2488,7 @@
 @tanstack/start-storage-context	783b5f4495	2026-12-05T18:59:01Z
 @tanstack/valibot-adapter	637f9b7710	2026-11-27T08:52:51Z
 @tanstack/virtual-file-routes	a2a5b7480e	2026-11-27T08:52:51Z
-@tanstack/vue-form	53bb0a7634	2026-11-27T08:52:51Z
+@tanstack/vue-form	70fc854ea9	2026-12-13T21:06:41.653Z
 @tanstack/vue-query	3146308119	2026-12-08T08:33:40Z
 @tanstack/vue-router	6b86a7bd2a	2026-12-05T18:59:02Z
 @tanstack/vue-router-devtools	365546f1fa	2026-12-05T19:01:32Z

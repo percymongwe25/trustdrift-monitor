@@ -15531,3 +15531,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T22:02:49Z,2026-12-13T20:17:46Z,105.1,@thallesp/nestjs-better-auth,3.0.0-rc.3,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-13T22:02:49Z,2026-12-13T20:21:47Z,101.0,@thallesp/nestjs-better-auth,2.8.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-13T22:02:49Z,2026-12-13T20:22:22Z,100.4,@thallesp/nestjs-better-auth,3.0.0-rc.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-13T22:32:38Z,2026-12-13T21:25:08Z,67.5,@materializeinc/sql-pretty,26.56.0-dev.0.25989,OK,line,0,0,,def-,False,False,30.0
+2026-12-13T22:32:39Z,2026-12-13T21:06:41Z,86.0,@tanstack/vue-form,2.0.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
