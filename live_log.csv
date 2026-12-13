@@ -15373,3 +15373,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T07:32:42Z,2026-12-13T07:19:51Z,12.9,@materializeinc/sql-pretty,26.56.0-dev.0.25980,OK,line,0,0,,def-,False,False,30.0
 2026-12-13T07:32:43Z,2026-12-13T07:09:29Z,23.2,@iconify-json/simple-icons,1.2.107,OK,line,0,0,,cyberalien,False,False,30.0
 2026-12-13T07:32:43Z,2026-12-13T07:04:12Z,28.5,@iconify-json/lucide,1.2.166,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-13T08:02:38Z,2026-12-13T07:47:24Z,15.2,appium-remote-debugger,19.1.46,OK,line,0,0,,GitHub Actions,True,True,30.0
