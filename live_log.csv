@@ -15386,3 +15386,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T08:35:16Z,2026-12-13T08:13:54Z,21.4,@graphql-codegen/typescript-operations,7.0.5-alpha-20261213081218-c4e3094d7813cd0f47e2c8517805f1462b201500,OK,line,0,0,,GitHub Actions,True,True,12.3
 2026-12-13T08:35:16Z,2026-12-13T08:05:03Z,30.2,@typescript/typescript-linux-arm64,7.2.0-dev.20261213.1,OK,line,0,0,,microsoft1es,False,False,12.3
 2026-12-13T08:35:17Z,2026-12-13T08:04:52Z,30.4,@typescript/typescript-darwin-arm64,7.2.0-dev.20261213.1,OK,line,0,0,,microsoft1es,False,False,12.3
+2026-12-13T09:02:54Z,2026-12-13T08:05:18Z,57.6,@typescript/typescript-win32-x64,7.2.0-dev.20261213.1,OK,line,0,0,,microsoft1es,False,False,27.4
+2026-12-13T09:02:54Z,2026-12-13T08:44:15Z,18.7,@zag-js/file-upload,2.0.0-next.6,OK,line,0,0,,segunadebayo,False,False,27.4
+2026-12-13T09:02:54Z,2026-12-13T08:43:23Z,19.5,@zag-js/date-picker,2.0.0-next.6,OK,line,0,0,,segunadebayo,False,False,27.4
+2026-12-13T09:02:55Z,2026-12-13T08:43:43Z,19.2,@zag-js/color-picker,2.0.0-next.6,OK,line,0,0,,segunadebayo,False,False,27.4
+2026-12-13T09:02:56Z,2026-12-13T08:04:55Z,58.0,@typescript/typescript-darwin-x64,7.2.0-dev.20261213.1,OK,line,0,0,,microsoft1es,False,False,27.4
+2026-12-13T09:02:56Z,2026-12-13T08:44:43Z,18.2,@zag-js/async-list,2.0.0-next.6,OK,line,0,0,,segunadebayo,False,False,27.4
+2026-12-13T09:02:56Z,2026-12-13T08:43:24Z,19.5,@zag-js/image-cropper,2.0.0-next.6,OK,line,0,0,,segunadebayo,False,False,27.4
+2026-12-13T09:02:57Z,2026-12-13T08:46:15Z,16.7,@zag-js/date-input,2.0.0-next.6,OK,line,0,0,,segunadebayo,False,False,27.4
+2026-12-13T09:02:57Z,2026-12-13T08:05:15Z,57.7,@typescript/typescript-win32-arm64,7.2.0-dev.20261213.1,OK,line,0,0,,microsoft1es,False,False,27.4
+2026-12-13T09:02:57Z,2026-12-13T08:07:01Z,55.9,@typescript/typescript-linux-arm,7.2.0-dev.20261213.1,OK,line,0,0,,microsoft1es,False,False,27.4
+2026-12-13T09:02:57Z,2026-12-13T08:43:47Z,19.2,@renovatebot/base-image,14.11.2,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-13T09:02:57Z,2026-12-13T08:37:13Z,25.7,@astryxdesign/cli,0.7.24-canary.gbf883db,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-13T09:02:59Z,2026-12-13T08:54:28Z,8.5,node-opcua-alarm-condition,2.195.0,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-13T09:02:59Z,2026-12-13T08:53:59Z,9.0,node-opcua-pseudo-session,2.195.0,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-13T09:03:00Z,2026-12-13T08:56:24Z,6.6,node-opcua-client,2.195.0,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-13T09:03:01Z,2026-12-13T08:52:57Z,10.1,node-opcua-service-translate-browse-path,2.195.0,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-13T09:03:01Z,2026-12-13T08:52:48Z,10.2,node-opcua-service-session,2.195.0,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-13T09:03:01Z,2026-12-13T08:59:29Z,3.5,node-opcua-server,2.195.0,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-13T09:03:02Z,2026-12-13T08:54:55Z,8.1,node-opcua-client-proxy,2.195.0,OK,line,0,0,,GitHub Actions,True,True,27.4
