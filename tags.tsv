@@ -1547,8 +1547,8 @@
 @netlify/zip-it-and-ship-it	093cc9ee70	2026-12-10T23:42:08.825Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	d6da83e76d	2026-12-12T23:52:37.200Z
-@next/env	d6da83e76d	2026-12-12T23:53:36.502Z
+@next/bundle-analyzer	e7d28375bc	2026-12-13T23:47:46.410Z
+@next/env	e7d28375bc	2026-12-13T23:47:54.535Z
 @next/eslint-plugin-next	d6da83e76d	2026-12-12T23:52:32.505Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
@@ -2576,8 +2576,8 @@
 @trezor/websocket-client	fdca1adae4	2026-11-27T08:52:51Z
 @trigger.dev/build	95241c3bf5	2026-12-11T18:34:02.342Z
 @trigger.dev/schema-to-json	d3cba231cf	2026-12-11T18:34:02.020Z
-@trpc/client	ab48794bb8	2026-12-12T13:14:25.957Z
-@trpc/server	ab48794bb8	2026-12-12T13:13:51.220Z
+@trpc/client	9a130149d1	2026-12-13T23:15:37.049Z
+@trpc/server	9a130149d1	2026-12-13T23:15:51.466Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
 @tryvital/vital-core-react-native	5f29517976	2026-12-12T11:56:04.415Z
 @ts-jison/lexer	edecdc7962	2026-11-27T08:52:51Z

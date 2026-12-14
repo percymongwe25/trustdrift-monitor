@@ -15543,3 +15543,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-13T23:32:38Z,2026-12-13T21:34:47Z,117.8,@astryxdesign/cli,0.7.25-canary.gde0e725,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-13T23:32:38Z,2026-12-13T22:39:26Z,53.2,@astryxdesign/cli,0.7.25-canary.g26c0074,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-13T23:32:39Z,2026-12-13T23:26:03Z,6.6,viem,0.0.0-9356d017408c908679c27b25e02f4cf2712abbac,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-14T00:00:43Z,2026-12-13T23:47:54Z,12.8,@next/env,16.6.0-canary.18,OK,line,0,0,,GitHub Actions,True,True,28.1
+2026-12-14T00:00:43Z,2026-12-13T23:15:51Z,44.9,@trpc/server,11.36.15,OK,line,0,0,,GitHub Actions,True,True,28.1
+2026-12-14T00:00:45Z,2026-12-13T23:15:37Z,45.1,@trpc/client,11.36.15,OK,line,0,0,,GitHub Actions,True,True,28.1
+2026-12-14T00:00:45Z,2026-12-13T23:47:46Z,13.0,@next/bundle-analyzer,16.6.0-canary.18,OK,line,0,0,,GitHub Actions,True,True,28.1
