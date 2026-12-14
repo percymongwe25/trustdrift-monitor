@@ -16018,3 +16018,34 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T16:03:09Z,2026-12-14T15:19:38Z,43.5,@materializeinc/sql-pretty,26.56.0-dev.0.25994,OK,line,0,0,,def-,False,False,30.0
 2026-12-14T16:03:09Z,2026-12-14T15:49:39Z,13.5,@materializeinc/sql-pretty,26.56.0-dev.0.25995,OK,line,0,0,,def-,False,False,30.0
 2026-12-14T16:03:10Z,2026-12-14T15:44:36Z,18.6,@storybook/addon-a11y,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:32:43Z,2026-12-14T15:54:52Z,37.8,turbo,2.11.15-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:32:46Z,2026-12-14T15:54:46Z,38.0,@turbo/linux-64,2.11.15-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:32:46Z,2026-12-14T15:52:12Z,40.6,storybook,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:32:53Z,2026-12-14T16:08:03Z,24.8,supabase,3.7.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:32:53Z,2026-12-14T16:08:41Z,24.2,supabase,4.0.0-next.123,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:32:57Z,2026-12-14T16:02:57Z,30.0,@supabase/cli-linux-x64,3.7.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:32:57Z,2026-12-14T16:05:49Z,27.1,@supabase/cli-linux-x64,4.0.0-next.123,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:32:57Z,2026-12-14T15:48:58Z,44.0,@storybook/builder-webpack5,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:03Z,2026-12-14T15:53:54Z,39.1,@turbo/linux-arm64,2.11.15-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:03Z,2026-12-14T15:45:44Z,47.3,vite-plugin-storybook-nextjs,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:04Z,2026-12-14T16:15:46Z,17.3,@redocly/cli,2.92.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:07Z,2026-12-14T15:46:21Z,46.8,@storybook/preset-react-webpack,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:09Z,2026-12-14T15:56:40Z,36.5,eslint-plugin-turbo,2.11.15-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:09Z,2026-12-14T16:24:15Z,8.9,react-server-dom-webpack,0.0.0-experimental-7e9ed6ee-20261214,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:09Z,2026-12-14T16:25:51Z,7.3,react-server-dom-webpack,19.3.0-canary-7e9ed6ee-20261214,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:10Z,2026-12-14T15:56:34Z,36.6,@elastic/elasticsearch,9.7.0-unstable.20261214155101,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:11Z,2026-12-14T16:04:27Z,28.7,@supabase/cli-linux-x64-musl,3.7.0-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:11Z,2026-12-14T16:05:39Z,27.5,@supabase/cli-linux-x64-musl,4.0.0-next.123,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:11Z,2026-12-14T15:58:58Z,34.2,@graphiql/toolkit,1.1.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:12Z,2026-12-14T15:46:47Z,46.4,@storybook/vue3,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:14Z,2026-12-14T15:53:36Z,39.6,@turbo/darwin-arm64,2.11.15-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:14Z,2026-12-14T15:41:26Z,51.8,hyperframes,0.10.44,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:15Z,2026-12-14T15:53:54Z,39.4,turbo-ignore,2.11.15-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:16Z,2026-12-14T15:58:06Z,35.2,@pulumi/docker-build,0.1.0-alpha.1797262503,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:16Z,2026-12-14T15:46:59Z,46.3,@storybook/cli,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:19Z,2026-12-14T15:54:12Z,39.1,eslint-config-turbo,2.11.15-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:20Z,2026-12-14T15:54:07Z,39.2,@turbo/windows-64,2.11.15-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:20Z,2026-12-14T15:53:28Z,39.9,@turbo/darwin-64,2.11.15-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:20Z,2026-12-14T16:13:52Z,19.5,@redocly/respect-core,2.92.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:21Z,2026-12-14T16:00:16Z,33.1,@turbo/windows-arm64,2.11.15-canary.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T16:33:21Z,2026-12-14T15:44:49Z,48.5,@storybook/angular,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.1
