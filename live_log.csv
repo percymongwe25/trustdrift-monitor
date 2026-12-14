@@ -16134,3 +16134,40 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T17:53:12Z,2026-12-14T17:48:53Z,4.3,@kubb/plugin-client,6.10.0-canary.20261214T174641,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T18:32:39Z,2026-12-14T18:16:58Z,15.7,@clerk/react,6.22.2-canary.v20261214181117,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T18:32:40Z,2026-12-14T18:05:46Z,26.9,@vercel/gatsby-plugin-vercel-builder,2.2.99-snapshot-df696a2a8470,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T18:53:08Z,2026-12-14T18:32:18Z,20.8,@bramus/specificity,2.4.6,OK,line,0,0,,bramus,False,False,30.1
+2026-12-14T18:53:09Z,2026-12-14T18:20:20Z,32.8,mastra,1.43.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:24Z,2026-12-14T18:27:19Z,26.1,@analogjs/vite-plugin-angular,3.2.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:26Z,2026-12-14T18:27:58Z,25.5,@analogjs/vitest-angular,3.2.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:27Z,2026-12-14T18:17:18Z,36.1,@wordpress/priority-queue,4.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:27Z,2026-12-14T18:31:26Z,22.0,@dynamic-labs/sdk-api-core,0.235.0,OK,overall,0,0,,GitHub Actions,True,False,30.1
+2026-12-14T18:53:27Z,2026-12-14T18:51:29Z,2.0,@dynamic-labs/sdk-api-core,0.236.0,OK,overall,0,0,,GitHub Actions,True,False,30.1
+2026-12-14T18:53:28Z,2026-12-14T18:01:46Z,51.7,@cubejs-client/core,1.8.42,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:29Z,2026-12-14T18:16:24Z,37.1,@wordpress/date,6.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:30Z,2026-12-14T18:12:57Z,40.6,@mastra/client-js,1.66.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:32Z,2026-12-14T18:16:21Z,37.2,@vercel/cli-support,69.2.0-snapshot-df696a2a8470,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-14T18:53:33Z,2026-12-14T18:16:01Z,37.5,@wordpress/block-serialization-default-parser,6.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:33Z,2026-12-14T18:41:13Z,12.3,@generaltranslation/api,12.0.0-samsara.20,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:33Z,2026-12-14T18:16:05Z,37.5,@wordpress/api-fetch,8.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:35Z,2026-12-14T18:46:22Z,7.2,@strapi/logger,0.0.0-experimental.2b8bda0991f5ba75525d096200b6ac168a05e13e,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-14T18:53:36Z,2026-12-14T18:46:51Z,6.7,@strapi/typescript-utils,0.0.0-experimental.2b8bda0991f5ba75525d096200b6ac168a05e13e,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-14T18:53:36Z,2026-12-14T18:16:02Z,37.6,@wordpress/babel-preset-default,10.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:39Z,2026-12-14T18:17:02Z,36.6,@wordpress/eslint-plugin,28.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:42Z,2026-12-14T18:16:41Z,37.0,@wordpress/dependency-extraction-webpack-plugin,7.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:43Z,2026-12-14T18:02:46Z,50.9,@salesforce/plugin-auth,6.1.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:45Z,2026-12-14T18:19:04Z,34.7,@wordpress/stylelint-config,27.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:46Z,2026-12-14T18:15:56Z,37.8,@wordpress/npm-package-json-lint-config,6.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:46Z,2026-12-14T18:16:43Z,37.1,@wordpress/e2e-test-utils-playwright,3.1.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:47Z,2026-12-14T18:19:10Z,34.6,@wordpress/server-side-render,7.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:49Z,2026-12-14T18:43:47Z,10.0,@archildata/api-types,0.0.125,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-14T18:53:49Z,2026-12-14T18:16:35Z,37.2,@wordpress/image-cropper,2.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:50Z,2026-12-14T18:17:27Z,36.4,@wordpress/interactivity-router,3.0.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-14T18:53:51Z,2026-12-14T18:16:08Z,37.7,@clerk/react-router,3.7.22-canary.v20261214181117,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:51Z,2026-12-14T18:37:35Z,16.3,@clerk/react-router,3.7.22-canary.v20261214183247,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:53Z,2026-12-14T18:43:07Z,10.8,supabase,4.0.0-next.124,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:53Z,2026-12-14T18:43:12Z,10.7,supabase,3.7.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:58Z,2026-12-14T18:47:00Z,7.0,eslint-plugin-playwright,2.12.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:58Z,2026-12-14T18:40:31Z,13.5,@supabase/cli-linux-x64,3.7.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:58Z,2026-12-14T18:40:39Z,13.3,@supabase/cli-linux-x64,4.0.0-next.124,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:53:59Z,2026-12-14T18:37:35Z,16.4,@clerk/react,6.22.2-canary.v20261214183247,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:54:02Z,2026-12-14T18:40:31Z,13.5,@supabase/cli-linux-x64-musl,4.0.0-next.124,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T18:54:02Z,2026-12-14T18:40:37Z,13.4,@supabase/cli-linux-x64-musl,3.7.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.1
