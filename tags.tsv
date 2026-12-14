@@ -306,7 +306,7 @@
 @aws-sdk/credential-provider-sso	e29f8e96b1	2026-12-14T19:51:48.578Z
 @aws-sdk/dsql-signer	f7756f94c6	2026-12-14T19:51:32.509Z
 @aws-sdk/endpoint-cache	f12b740005	2026-11-29T01:35:38Z
-@aws-sdk/middleware-logger	7cc5a9fafa	2026-12-09T19:41:06.258Z
+@aws-sdk/middleware-logger	9fc3e067a6	2026-12-14T19:51:50.212Z
 @aws-sdk/middleware-sdk-api-gateway	b6635e1f55	2026-12-04T19:45:48Z
 @aws-sdk/rds-signer	f7756f94c6	2026-12-14T19:53:16.747Z
 @aws-sdk/region-config-resolver	eac4c8767a	2026-12-14T19:51:55.646Z
@@ -1363,7 +1363,7 @@
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
 @mastra/client-js	2fa21845f4	2026-12-14T18:12:57.296Z
-@mastra/libsql	f3bb1c338c	2026-12-14T13:06:05.949Z
+@mastra/libsql	9971844329	2026-12-14T22:10:45.361Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	6b4cc9b606	2026-12-14T13:05:18.711Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
@@ -1519,7 +1519,7 @@
 @native-html/transient-render-engine	dfd1adac99	2026-11-27T05:00:24Z
 @neoconfetti/react	b642f7bd9c	2026-11-29T01:35:38Z
 @neon/auth	f128bbf670	2026-11-27T05:00:24Z
-@neon/config	3ed051dfb1	2026-12-11T01:40:52.036Z
+@neon/config	208af31b24	2026-12-14T22:17:18.767Z
 @neondatabase/api-client	00477211de	2026-11-27T05:00:24Z
 @neondatabase/auth	5210ed2d61	2026-11-27T05:00:24Z
 @neondatabase/auth-ui	dfe3273f80	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	f2c1fa2f9d	2026-12-14T08:19:22.630Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	e8109e97d9	2026-12-14T20:19:30.984Z
+@openai/codex-responses-api-proxy	0c785a33c8	2026-12-14T22:30:09.927Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	5da5f9b078	2026-12-10T19:21:19.338Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	bb3aa471e3	2026-12-14T18:20:20.838Z
+mastra	a26c0cd290	2026-12-14T22:20:13.607Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -5450,7 +5450,7 @@ onecolor	90147a7ff5	2026-11-28T01:43:37Z
 oneline	8020a1a0ec	2026-11-28T01:43:37Z
 onnxruntime-common	77076a3afa	2026-11-28T01:43:37Z
 open-color	8d6dbc581c	2026-11-28T01:43:37Z
-openai	d80895d658	2026-12-12T04:39:26.333Z
+openai	f98e3b15cb	2026-12-14T22:35:21.972Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
