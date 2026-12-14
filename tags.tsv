@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	9a3d6c20e3	2026-12-14T07:20:45.644Z
 @typescript-eslint/project-service	df44d3ad38	2026-12-14T07:21:20.045Z
-@typescript-eslint/rule-tester	8e0d0a465b	2026-12-14T05:35:51.851Z
+@typescript-eslint/rule-tester	f43e163531	2026-12-14T07:20:52.691Z
 @typescript-eslint/scope-manager	65a6a17bb1	2026-12-14T07:21:00.512Z
 @typescript-eslint/type-utils	e5282cdc18	2026-12-14T07:20:51.628Z
 @typescript-eslint/types	65a6a17bb1	2026-12-14T07:20:44.840Z
@@ -2862,8 +2862,8 @@
 @typescript/native-preview-win32-arm64	2d1e5441e0	2026-11-27T08:52:51Z
 @typescript/native-preview-win32-x64	2d1e5441e0	2026-11-29T01:35:38Z
 @typescript/typescript-aix-ppc64	5a720c6e95	2026-12-04T18:23:15Z
-@typescript/typescript-darwin-arm64	806b21043c	2026-12-13T08:04:52.603Z
-@typescript/typescript-darwin-x64	806b21043c	2026-12-13T08:04:55.792Z
+@typescript/typescript-darwin-arm64	c2373865d6	2026-12-14T08:27:19.620Z
+@typescript/typescript-darwin-x64	c2373865d6	2026-12-14T08:26:54.613Z
 @typescript/typescript-freebsd-arm64	5a720c6e95	2026-12-04T18:17:00Z
 @typescript/typescript-freebsd-x64	5a720c6e95	2026-12-04T18:17:36Z
 @typescript/typescript-linux-arm	806b21043c	2026-12-13T08:07:01.157Z
@@ -2880,7 +2880,7 @@
 @typescript/typescript-openbsd-x64	5a720c6e95	2026-12-04T18:19:06Z
 @typescript/typescript-sunos-x64	5a720c6e95	2026-12-04T18:28:45Z
 @typescript/typescript-win32-arm64	806b21043c	2026-12-13T08:05:15.312Z
-@typescript/typescript-win32-x64	806b21043c	2026-12-13T08:05:18.631Z
+@typescript/typescript-win32-x64	c2373865d6	2026-12-14T08:29:23.485Z
 @typescript/typescript6	ef45ba3635	2026-11-27T08:52:51Z
 @typescript/vfs	aea83dea0b	2026-11-27T08:52:51Z
 @typespec/http	22f1feb82d	2026-12-09T14:26:20.529Z
