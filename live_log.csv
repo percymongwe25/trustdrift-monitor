@@ -15785,3 +15785,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T10:03:03Z,2026-12-14T09:41:45Z,21.3,@vaadin/date-picker,25.4.0,OK,line,0,0,,vaadin-owner,False,False,30.1
 2026-12-14T10:03:03Z,2026-12-14T10:01:12Z,1.9,@progress/kendo-angular-dialog,27.0.1-develop.11,OK,line,0,0,,GitHub Actions,True,False,30.1
 2026-12-14T10:03:04Z,2026-12-14T10:00:07Z,3.0,@progress/kendo-angular-icons,27.0.1-develop.11,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-14T10:32:40Z,2026-12-14T10:26:39Z,6.0,@lezer/lr,1.4.14,OK,line,0,0,,marijn,False,False,29.9
+2026-12-14T10:32:40Z,2026-12-14T10:26:18Z,6.4,@lezer/yaml,1.1.0,OK,line,0,0,,marijn,False,False,29.9
+2026-12-14T10:32:40Z,2026-12-14T10:28:39Z,4.0,@codemirror/lang-yaml,6.1.4,OK,line,0,0,,marijn,False,False,29.9
+2026-12-14T10:32:40Z,2026-12-14T10:24:37Z,8.0,supabase,3.7.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-14T10:32:43Z,2026-12-14T10:23:51Z,8.9,sql-formatter,15.10.1,OK,line,0,0,,nene,False,False,29.9
+2026-12-14T10:32:43Z,2026-12-14T10:20:34Z,12.2,@supabase/cli-linux-x64,3.7.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-14T10:32:43Z,2026-12-14T10:24:25Z,8.3,@supabase/cli-linux-x64,4.0.0-next.117,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-14T10:32:44Z,2026-12-14T10:02:36Z,30.1,discord-api-types,0.38.64-next.9ba41915.1797242361,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-14T10:32:44Z,2026-12-14T10:20:34Z,12.2,@supabase/cli-linux-x64-musl,3.7.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-14T10:32:44Z,2026-12-14T10:22:55Z,9.8,@supabase/cli-linux-x64-musl,4.0.0-next.117,OK,line,0,0,,GitHub Actions,True,True,29.9
