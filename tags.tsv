@@ -1698,7 +1698,7 @@
 @oxc-parser/binding-linux-riscv64-musl	8ca7e89363	2026-12-07T13:07:24Z
 @oxc-parser/binding-linux-s390x-gnu	8ca7e89363	2026-12-07T13:06:37Z
 @oxc-parser/binding-linux-x64-gnu	8ca7e89363	2026-12-07T13:08:31Z
-@oxc-parser/binding-linux-x64-musl	8ca7e89363	2026-12-07T13:08:05Z
+@oxc-parser/binding-linux-x64-musl	41962a679e	2026-12-14T14:30:51.361Z
 @oxc-parser/binding-openharmony-arm64	8ca7e89363	2026-12-07T13:06:18Z
 @oxc-parser/binding-wasm32-wasi	8ca7e89363	2026-12-07T13:07:38Z
 @oxc-parser/binding-win32-arm64-msvc	8ca7e89363	2026-12-07T13:06:04Z
@@ -1969,7 +1969,7 @@
 @remix-run/test	845d7d0f5a	2026-11-27T08:52:51Z
 @remix-run/web-file	8b306ab28e	2026-11-29T01:35:38Z
 @remotion/bundler	d154d610d1	2026-12-14T13:40:52.456Z
-@remotion/lambda	d154d610d1	2026-12-14T13:41:45.414Z
+@remotion/lambda	f801415b2f	2026-12-14T13:41:45.414Z
 @remotion/renderer	d154d610d1	2026-12-14T13:46:12.847Z
 @remotion/studio-server	9d45a798ac	2026-12-14T13:40:10.978Z
 @remotion/web-renderer	9d45a798ac	2026-12-14T13:40:45.659Z
@@ -2110,7 +2110,7 @@
 @sentry/esbuild-plugin	c8a07f24d5	2026-12-11T15:16:12.010Z
 @sentry/mcp-server	b59f1d5dd5	2026-12-10T01:57:29.494Z
 @sentry/react-native	516871bc1c	2026-12-10T11:10:43.590Z
-@sentry/react-router	eedf4cd133	2026-12-11T15:17:55.964Z
+@sentry/react-router	9b5d28ab86	2026-12-14T14:04:08.108Z
 @sentry/rollup-plugin	c8a07f24d5	2026-12-11T15:16:34.535Z
 @sentry/server-runtime-injection	6b0093c08f	2026-12-11T15:15:19.428Z
 @sentry/server-utils	fd7a5d553c	2026-12-14T14:02:01.059Z
