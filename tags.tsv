@@ -681,7 +681,7 @@
 @cubejs-backend/api-gateway	ba1994e54c	2026-11-27T17:12:53Z
 @cubejs-backend/server	ba1994e54c	2026-11-27T17:13:12Z
 @cubejs-client/core	6963053ba2	2026-12-13T04:31:01.071Z
-@cucumber/gherkin	f01bcc0348	2026-12-01T21:04:20Z
+@cucumber/gherkin	37a1b57ba0	2026-12-14T01:01:02.802Z
 @currents/mcp	c3651a1299	2026-11-27T05:00:24Z
 @cush/relative	b642f7bd9c	2026-11-27T05:00:24Z
 @customerio/jist	acb6110978	2026-11-29T01:35:38Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	2588b52565	2026-12-12T18:59:08.991Z
+@openclaw/brave-plugin	f637e31534	2026-12-14T00:29:36.482Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -3174,7 +3174,7 @@
 @zencoderai/slack-mcp-server	16d68b32f5	2026-11-27T08:52:51Z
 @zenstackhq/server	927e077325	2026-11-27T08:52:51Z
 @ziloen/remark-math	5a1e02faea	2026-11-27T08:52:51Z
-@zip.js/zip.js	24b0b4c299	2026-11-29T02:31:13Z
+@zip.js/zip.js	3e0358fc52	2026-12-14T00:55:47.818Z
 @zkochan/js-yaml	faccda8d0e	2026-11-27T08:52:51Z
 @zkochan/rimraf	8f45c62e9a	2026-11-27T08:52:51Z
 @zone-eu/mailsplit	617117ac67	2026-11-27T08:52:51Z
@@ -4633,7 +4633,7 @@ http-terminator	234ed9807b	2026-11-27T18:37:23Z
 http-vary	8a9376301d	2026-11-27T18:37:23Z
 http-z	8c5e74d4fb	2026-11-27T18:37:23Z
 http2-proxy	4c555a2d51	2026-11-27T18:37:23Z
-http_ece	3da1a629af	2026-11-29T01:35:38Z
+http_ece	f3e45a7060	2026-12-13T23:55:40.378Z
 https-proxy-agent	797e5869a2	2026-11-29T01:35:38Z
 httpxy	66a60f5c9d	2026-11-27T18:37:23Z
 httpyac	faad89fdbb	2026-11-27T18:37:23Z
@@ -5373,7 +5373,7 @@ node-gyp-build	c54180f291	2026-11-28T01:43:37Z
 node-gyp-build-optional-packages	42d77b4843	2026-11-28T01:43:37Z
 node-html-better-parser	74033e9aee	2026-11-28T01:43:37Z
 node-html-markdown	0ff4cd303a	2026-11-28T01:43:37Z
-node-html-parser	c1dd009a4b	2026-12-13T03:13:54.793Z
+node-html-parser	c0b8690bc3	2026-12-14T00:56:56.615Z
 node-mock-http	0ae94227bd	2026-11-28T01:43:37Z
 node-mocks-http	3819b69441	2026-11-29T01:35:38Z
 node-opcua-alarm-condition	2ec91b9d39	2026-12-13T08:54:28.186Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	31bf0cf2e5	2026-12-13T23:26:03.017Z
+viem	ac56ef7520	2026-12-14T00:49:44.403Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

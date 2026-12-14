@@ -15556,3 +15556,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T00:32:40Z,2026-12-14T00:03:53Z,28.8,@materializeinc/sql-pretty,26.56.0-dev.0.25990,OK,line,0,0,,def-,False,False,19.7
 2026-12-14T00:32:40Z,2026-12-14T00:06:06Z,26.6,@materializeinc/sql-pretty,26.56.0-dev.0.25991,OK,line,0,0,,def-,False,False,19.7
 2026-12-14T00:32:41Z,2026-12-14T00:24:47Z,7.9,@github/copilot-language-server-darwin-arm64,1.580.2,OK,line,0,0,,GitHub Actions,True,False,19.7
+2026-12-14T01:02:38Z,2026-12-14T00:56:56Z,5.7,node-html-parser,9.0.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:38Z,2026-12-13T23:55:40Z,67.0,http_ece,1.2.2,OK,line,0,0,,martinthomson,False,False,30.0
+2026-12-14T01:02:38Z,2026-12-13T23:33:43Z,88.9,viem,0.0.0-pr-5831-f768874,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:38Z,2026-12-13T23:47:28Z,75.2,viem,0.0.0-pr-5831-a481c17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:38Z,2026-12-13T23:58:36Z,64.0,viem,0.0.0-pr-5831-c481464,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:38Z,2026-12-14T00:08:35Z,54.1,viem,0.0.0-c25ce162d262ce80041899e684b852132221de18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:38Z,2026-12-14T00:09:00Z,53.6,viem,0.0.0-pr-5831-473b3c3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:38Z,2026-12-14T00:21:53Z,40.8,viem,0.0.0-pr-5831-3072c34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:38Z,2026-12-14T00:33:46Z,28.9,viem,0.0.0-pr-5832-b257d47,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:38Z,2026-12-14T00:38:28Z,24.2,viem,0.0.0-pr-5834-396d9b7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:38Z,2026-12-14T00:38:36Z,24.0,viem,0.0.0-8c6d6939293a1aaea3143cbe1561d2c0c3a285b5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:38Z,2026-12-14T00:47:59Z,14.7,viem,0.0.0-pr-5831-f9ba9a6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:38Z,2026-12-14T00:49:44Z,12.9,viem,0.0.0-pr-5834-45ed117,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:42Z,2026-12-14T00:55:47Z,6.9,@zip.js/zip.js,2.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:42Z,2026-12-14T01:01:02Z,1.7,@cucumber/gherkin,43.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:02:42Z,2026-12-14T00:29:36Z,33.1,@openclaw/brave-plugin,2026.11.33,OK,line,0,0,,GitHub Actions,True,True,30.0
