@@ -15649,3 +15649,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T06:03:08Z,2026-12-14T05:47:12Z,15.9,viem,0.0.0-pr-5835-ad8b427,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T06:32:39Z,2026-12-14T05:35:51Z,56.8,@typescript-eslint/rule-tester,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T06:32:39Z,2026-12-14T05:17:55Z,74.7,tokenx,2.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T07:02:38Z,2026-12-14T06:34:17Z,28.3,@antv/util,3.3.12,OK,line,3,1,publisher_new;maint_added,GitHub Actions,True,True,30.0
+2026-12-14T07:02:38Z,2026-12-14T05:22:06Z,100.5,appium-uiautomator2-server,11.7.12,OK,line,0,0,,GitHub Actions,True,True,30.0

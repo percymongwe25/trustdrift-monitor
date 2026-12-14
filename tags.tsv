@@ -167,7 +167,7 @@
 @antv/g-webgpu-engine	b820f439ba	2026-11-27T05:00:24Z
 @antv/matrix-util	6753db2da4	2026-11-29T01:35:38Z
 @antv/path-util	246b46aea8	2026-11-27T05:00:24Z
-@antv/util	4df916228d	2026-11-29T01:35:38Z
+@antv/util	5630c1716d	2026-12-14T06:34:17.907Z
 @aparajita/capacitor-biometric-auth	10ec22d2f7	2026-11-27T05:00:24Z
 @apidevtools/json-schema-ref-parser	c0c0deb0e3	2026-11-29T01:35:38Z
 @apidevtools/swagger-methods	d6a3a85be4	2026-11-27T05:00:24Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	2c68ea7a1c	2026-12-13T07:47:24.611Z
-appium-uiautomator2-server	35b72fe3e4	2026-12-13T23:52:12.212Z
+appium-uiautomator2-server	aba014ab6f	2026-12-14T05:22:06.694Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	265a81da06	2026-12-12T17:07:17.086Z
