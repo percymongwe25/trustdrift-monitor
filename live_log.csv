@@ -16243,3 +16243,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T20:32:47Z,2026-12-14T19:53:46Z,39.0,@aws-sdk/client-codebuild,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-14T20:32:47Z,2026-12-14T19:54:08Z,38.6,@aws-sdk/client-cloudtrail,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-14T20:32:47Z,2026-12-14T19:52:28Z,40.3,@analogjs/vite-plugin-angular,3.2.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:02:39Z,2026-12-14T20:20:50Z,41.8,@anthropic-ai/sdk,1.21.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:02:40Z,2026-12-14T20:42:12Z,20.5,@google-cloud/storage,9.1.0,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-14T21:02:41Z,2026-12-14T20:19:30Z,43.2,@openai/codex-responses-api-proxy,0.178.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:02:41Z,2026-12-14T19:46:02Z,76.6,@tinyhttp/router,2.2.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:02:42Z,2026-12-14T19:55:55Z,66.8,@mintlify/cli,4.1.167,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T21:02:42Z,2026-12-14T20:02:49Z,59.9,@mintlify/cli,4.1.168,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T21:02:42Z,2026-12-14T20:19:22Z,43.3,@mintlify/cli,4.1.169,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T21:02:42Z,2026-12-14T21:02:15Z,0.4,@mintlify/cli,4.1.170,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T21:02:46Z,2026-12-14T19:53:38Z,69.1,@analogjs/vitest-angular,3.2.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:02:46Z,2026-12-14T19:53:59Z,68.8,@salesforce/cli,2.162.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:02:54Z,2026-12-14T19:54:35Z,68.3,@aws-sdk/client-config-service,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T21:02:57Z,2026-12-14T20:44:45Z,18.2,babel-plugin-relay,0.0.0-main-3cbd4843,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:02:58Z,2026-12-14T19:51:03Z,71.9,mint,4.3.167,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T21:02:58Z,2026-12-14T19:59:58Z,63.0,mint,4.3.168,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T21:02:58Z,2026-12-14T20:25:27Z,37.5,mint,4.3.169,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T21:02:58Z,2026-12-14T21:01:15Z,1.7,mint,4.3.170,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T21:02:58Z,2026-12-14T20:14:30Z,48.5,@uiw/react-color-swatch,2.10.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:02:59Z,2026-12-14T20:59:09Z,3.8,@generaltranslation/api,12.0.0-samsara.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:02:59Z,2026-12-14T19:51:32Z,71.4,@aws-sdk/dsql-signer,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T21:02:59Z,2026-12-14T20:02:23Z,60.6,circuit-json,0.0.572,OK,line,0,0,,GitHub Actions,True,True,30.0

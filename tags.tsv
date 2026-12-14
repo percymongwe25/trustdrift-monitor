@@ -91,7 +91,7 @@
 @amplitude/session-replay-dom-privacy	705a089e8b	2026-11-30T23:40:43Z
 @amplitude/unified	72fedff4cc	2026-12-12T00:42:32.290Z
 @analogjs/vite-plugin-angular	bbf3f11757	2026-12-14T19:52:28.559Z
-@analogjs/vitest-angular	e7ec89e07e	2026-12-14T19:04:33.438Z
+@analogjs/vitest-angular	bbf3f11757	2026-12-14T19:53:38.791Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -155,7 +155,7 @@
 @ant-design/react-slick	0ff4cd303a	2026-11-27T05:00:24Z
 @ant-design/x-markdown	ed2aca857c	2026-11-27T05:00:24Z
 @antfu/eslint-config	10ec22d2f7	2026-11-27T05:00:24Z
-@anthropic-ai/sdk	5ff7a49bd1	2026-12-10T18:18:07.822Z
+@anthropic-ai/sdk	9f73c45c94	2026-12-14T20:20:50.200Z
 @antora/expand-path-helper	ada7a57f4e	2026-11-27T05:00:24Z
 @antv/color-util	836a706cf4	2026-11-29T01:35:38Z
 @antv/dom-util	ed4de2be20	2026-11-27T05:00:24Z
@@ -274,7 +274,7 @@
 @aws-sdk/client-codebuild	40a79345ac	2026-12-14T19:53:46.698Z
 @aws-sdk/client-cognito-identity	40a79345ac	2026-12-14T19:54:02.439Z
 @aws-sdk/client-cognito-identity-provider	40a79345ac	2026-12-14T19:55:35.100Z
-@aws-sdk/client-config-service	c129b84b4f	2026-12-10T19:47:05.574Z
+@aws-sdk/client-config-service	40a79345ac	2026-12-14T19:54:35.120Z
 @aws-sdk/client-dynamodb	40a79345ac	2026-12-14T19:55:43.918Z
 @aws-sdk/client-ec2	54461d12c2	2026-12-14T20:00:26.046Z
 @aws-sdk/client-ecr	40a79345ac	2026-12-14T19:54:49.637Z
@@ -304,7 +304,7 @@
 @aws-sdk/client-textract	428ff1aa73	2026-12-14T20:01:32.710Z
 @aws-sdk/credential-provider-http	a98a58b525	2026-12-14T19:51:41.694Z
 @aws-sdk/credential-provider-sso	e29f8e96b1	2026-12-14T19:51:48.578Z
-@aws-sdk/dsql-signer	85ec39a7bc	2026-12-10T19:43:26.120Z
+@aws-sdk/dsql-signer	f7756f94c6	2026-12-14T19:51:32.509Z
 @aws-sdk/endpoint-cache	f12b740005	2026-11-29T01:35:38Z
 @aws-sdk/middleware-logger	7cc5a9fafa	2026-12-09T19:41:06.258Z
 @aws-sdk/middleware-sdk-api-gateway	b6635e1f55	2026-12-04T19:45:48Z
@@ -1037,7 +1037,7 @@
 @gar/promise-retry	8a9376301d	2026-11-27T05:00:24Z
 @gatsbyjs/reach-router	dfccf26693	2026-11-27T05:00:24Z
 @gatsbyjs/webpack-hot-middleware	096fff135d	2026-11-27T05:00:24Z
-@generaltranslation/api	586769632c	2026-12-14T18:41:13.756Z
+@generaltranslation/api	f6124a1e9b	2026-12-14T20:59:09.390Z
 @genspark/cli	636172f48f	2026-12-14T12:59:16.163Z
 @getpaseo/client	f510b0fff5	2026-11-27T17:47:40Z
 @getpaseo/server	f510b0fff5	2026-11-27T18:02:06Z
@@ -1069,7 +1069,7 @@
 @google-cloud/secret-manager	9581e5b632	2026-12-08T00:19:08Z
 @google-cloud/spanner-api	ed8316d9c5	2026-12-08T00:19:28Z
 @google-cloud/sql	5288bfa55a	2026-12-09T17:25:21.179Z
-@google-cloud/storage	073714c559	2026-11-29T01:35:38Z
+@google-cloud/storage	9a8f6e30d7	2026-12-14T20:42:12.393Z
 @google-cloud/tasks	1f40ce4da9	2026-12-08T00:21:13Z
 @google/gemini-cli	0fd2e9aa5a	2026-12-14T01:22:50.696Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	880088c7b1	2026-12-09T07:19:03.257Z
 @milkdown/plugin-trailing	880088c7b1	2026-12-09T07:19:07.439Z
 @milkdown/plugin-upload	880088c7b1	2026-12-09T07:19:10.928Z
-@mintlify/cli	a0af890b71	2026-12-11T20:21:07.915Z
+@mintlify/cli	4a96f922ea	2026-12-14T21:02:15.324Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	f2c1fa2f9d	2026-12-14T08:19:22.630Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	332076ac67	2026-12-14T17:45:11.654Z
+@openai/codex-responses-api-proxy	e8109e97d9	2026-12-14T20:19:30.984Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2035,7 +2035,7 @@
 @rx-angular/template	2271cb7dea	2026-11-27T08:52:51Z
 @sagold/json-pointer	b1b9f7da5d	2026-11-27T08:52:51Z
 @sagold/json-query	e86d595027	2026-11-27T08:52:51Z
-@salesforce/cli	1b241b93e9	2026-12-14T19:15:28.339Z
+@salesforce/cli	5b6fc8942b	2026-12-14T19:53:59.279Z
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
@@ -2537,7 +2537,7 @@
 @tinyhttp/cookie-signature	8a479df19c	2026-11-27T08:52:51Z
 @tinyhttp/logger	5ce6d7513a	2026-11-27T08:52:51Z
 @tinyhttp/proxy-addr	246b46aea8	2026-11-27T08:52:51Z
-@tinyhttp/router	a2504b285e	2026-12-14T17:02:31.008Z
+@tinyhttp/router	894a8e3763	2026-12-14T19:46:02.951Z
 @tinymce/tinymce-angular	bd0f818e12	2026-11-27T08:52:51Z
 @tinymce/tinymce-vue	ddc795fb56	2026-11-27T08:52:51Z
 @tippyjs/react	328e6a18a6	2026-11-27T08:52:51Z
@@ -2912,7 +2912,7 @@
 @uiw/react-color-shade-slider	27eadc8409	2026-12-13T20:33:12.228Z
 @uiw/react-color-sketch	27eadc8409	2026-12-13T20:33:16.621Z
 @uiw/react-color-slider	27eadc8409	2026-12-13T20:33:20.469Z
-@uiw/react-color-swatch	49a6b9767d	2026-12-09T03:15:26.030Z
+@uiw/react-color-swatch	27eadc8409	2026-12-14T20:14:30.496Z
 @uiw/react-color-wheel	27eadc8409	2026-12-13T20:33:28.803Z
 @uiw/react-drag-event-interactive	27eadc8409	2026-12-13T20:34:22.923Z
 @uiw/react-json-view	1b3814eb94	2026-11-27T08:52:51Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	9371f5f3cd	2026-12-14T08:48:30.015Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	58904c69d3	2026-12-10T17:49:58.559Z
+babel-plugin-relay	39dfd949e9	2026-12-14T20:44:45.179Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -3661,7 +3661,7 @@ chrome-trace-event	7b736f5fec	2026-11-27T18:37:23Z
 chrono-node	4d779ab8d6	2026-11-27T18:37:23Z
 cipher-base	3fc7e1f357	2026-11-27T18:37:23Z
 circ-json	7b736f5fec	2026-11-27T18:37:23Z
-circuit-json	7f699cc8c2	2026-12-12T22:07:13.157Z
+circuit-json	d15a28b2b7	2026-12-14T20:02:23.730Z
 citty	7752b9f2a2	2026-11-29T01:35:38Z
 clang-format	b9b0a8a169	2026-11-27T18:37:23Z
 classcat	dfefe9e1db	2026-11-27T18:37:23Z
@@ -5220,7 +5220,7 @@ minimizer-webpack-plugin	812365c1f7	2026-12-11T19:52:08.445Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
-mint	2feeb7ccb7	2026-12-11T20:17:17.036Z
+mint	47774b6302	2026-12-14T21:01:15.550Z
 mitt	22db5c53a8	2026-11-29T01:35:38Z
 mjml-image	def6b8fd12	2026-11-29T01:35:38Z
 mjml-migrate	bc6f1edb98	2026-11-27T18:37:23Z
