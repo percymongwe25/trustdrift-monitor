@@ -2599,7 +2599,7 @@
 @turbo/darwin-64	d93af52f3f	2026-12-12T23:45:57.295Z
 @turbo/darwin-arm64	d93af52f3f	2026-12-12T23:46:06.333Z
 @turbo/linux-64	8f6defa841	2026-12-14T01:34:54.489Z
-@turbo/linux-arm64	d93af52f3f	2026-12-12T23:46:22.555Z
+@turbo/linux-arm64	8f6defa841	2026-12-14T01:32:32.468Z
 @turbo/windows-64	d93af52f3f	2026-12-12T23:46:31.192Z
 @turbo/windows-arm64	d93af52f3f	2026-12-12T23:47:41.737Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	c5a85719a6	2026-12-12T23:47:05.801Z
+eslint-plugin-turbo	c3145f315f	2026-12-14T01:34:05.073Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	1501c9c42c	2026-12-13T15:50:14.762Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z
