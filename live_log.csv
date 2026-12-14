@@ -15597,3 +15597,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T03:02:40Z,2026-12-14T02:45:30Z,17.2,mastra,1.43.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-14T03:02:51Z,2026-12-14T01:32:43Z,90.1,@turbo/windows-64,2.11.15-canary.5,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-14T03:02:52Z,2026-12-14T01:31:33Z,91.3,@turbo/darwin-64,2.11.15-canary.5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-14T03:32:38Z,2026-12-14T01:32:23Z,120.3,@turbo/windows-arm64,2.11.15-canary.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T03:32:39Z,2026-12-14T02:53:31Z,39.1,@cubejs-client/core,1.8.41,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T03:32:39Z,2026-12-14T02:44:23Z,48.3,@renovatebot/base-image,14.11.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T03:32:40Z,2026-12-14T03:10:50Z,21.8,@prettier/plugin-oxc,0.2.5,OK,line,0,0,,fisker,False,False,30.0

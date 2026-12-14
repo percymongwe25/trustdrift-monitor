@@ -1,7 +1,3 @@
-emittery
-read-pkg
-quick-lru
-@babel/plugin-transform-async-generator-functions
 @babel/plugin-syntax-async-generators
 react-redux
 @swc/core
@@ -80,4 +76,4 @@ react-day-picker
 @smithy/smithy-client
 is-unsafe
 querystringify
-@swc/core-linux-x64-gnu
+is-in-ssh

@@ -680,7 +680,7 @@
 @ctrl/tinycolor	9ebec2dc19	2026-11-29T01:35:38Z
 @cubejs-backend/api-gateway	ba1994e54c	2026-11-27T17:12:53Z
 @cubejs-backend/server	ba1994e54c	2026-11-27T17:13:12Z
-@cubejs-client/core	6963053ba2	2026-12-13T04:31:01.071Z
+@cubejs-client/core	1f6c09ebfe	2026-12-14T02:53:31.130Z
 @cucumber/gherkin	37a1b57ba0	2026-12-14T01:01:02.802Z
 @currents/mcp	c3651a1299	2026-11-27T05:00:24Z
 @cush/relative	b642f7bd9c	2026-11-27T05:00:24Z
@@ -1779,7 +1779,7 @@
 @postman/tunnel-agent	39520f77aa	2026-11-27T05:00:24Z
 @preeternal/react-native-cookie-manager	b53a999fad	2026-12-09T23:00:55.530Z
 @prefresh/babel-plugin	60a80b924d	2026-11-27T05:00:24Z
-@prettier/plugin-oxc	cb34599f50	2026-11-27T05:00:24Z
+@prettier/plugin-oxc	9ffbc82a6d	2026-12-14T03:10:50.336Z
 @prettier/plugin-php	0cae5c15c5	2026-11-27T05:00:24Z
 @prettier/plugin-xml	b9ff96e50d	2026-11-27T05:00:24Z
 @primeicons/vue	a2c2bf4fb5	2026-11-27T08:52:51Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	b9941e5e4b	2026-12-07T10:33:05Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	cc0f948193	2026-12-14T00:34:46.443Z
+@renovatebot/base-image	4793bc0081	2026-12-14T02:44:23.324Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	2d567ca50e	2026-12-13T20:13:06.294Z
 @reown/appkit-common	2d567ca50e	2026-12-13T20:13:16.818Z
@@ -2601,7 +2601,7 @@
 @turbo/linux-64	8f6defa841	2026-12-14T01:34:54.489Z
 @turbo/linux-arm64	8f6defa841	2026-12-14T01:32:32.468Z
 @turbo/windows-64	8f6defa841	2026-12-14T01:32:43.583Z
-@turbo/windows-arm64	d93af52f3f	2026-12-12T23:47:41.737Z
+@turbo/windows-arm64	8f6defa841	2026-12-14T01:32:23.058Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
 @turnkey/api-key-stamper	bce9265b4b	2026-12-04T21:11:09Z
 @turnkey/http	1478b84b1d	2026-12-04T21:09:16Z
