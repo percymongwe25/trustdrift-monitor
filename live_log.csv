@@ -15624,3 +15624,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T04:32:53Z,2026-12-14T03:41:42Z,51.2,@react-native/asset-utils,0.90.0-nightly-20261214-843ba9889,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T04:32:53Z,2026-12-14T02:52:40Z,100.2,@lexical/react,0.54.1-nightly.20261214.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T04:32:55Z,2026-12-14T03:42:50Z,50.1,@react-native/jest-preset,0.90.0-nightly-20261214-843ba9889,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T05:02:39Z,2026-12-14T04:23:45Z,38.9,@openclaw/brave-plugin,2026.12.12-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T05:02:40Z,2026-12-14T03:55:16Z,67.4,hyperframes,0.10.43,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T05:02:41Z,2026-12-14T03:44:10Z,78.5,@react-native/eslint-plugin,0.90.0-nightly-20261214-843ba9889,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T05:02:41Z,2026-12-14T03:43:18Z,79.4,@react-native/typescript-config,0.90.0-nightly-20261214-843ba9889,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T05:02:41Z,2026-12-14T03:42:34Z,80.1,@react-native/eslint-config,0.90.0-nightly-20261214-843ba9889,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T05:02:42Z,2026-12-14T04:30:49Z,31.9,@fluentui/react-image,0.0.0-nightly-20261214-0407.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-14T05:02:44Z,2026-12-14T04:44:52Z,17.9,@renovatebot/base-image,14.11.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T05:02:44Z,2026-12-14T04:41:23Z,21.3,@astryxdesign/cli,0.7.25-canary.g5e8d62b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T05:02:46Z,2026-12-14T04:29:16Z,33.5,@larksuite/cli,1.0.102-beta.0,OK,line,0,0,,GitHub Actions,True,True,30.0
