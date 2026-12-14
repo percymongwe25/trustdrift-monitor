@@ -15801,3 +15801,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T11:02:44Z,2026-12-14T10:16:17Z,46.5,@graphql-hive/cli,0.70.0-alpha-20261214101256-28c80b1ecaf97a3e908c610700183f54f627d7f3,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-14T11:02:44Z,2026-12-14T10:32:19Z,30.4,@graphql-hive/cli,0.70.0-rc-20261214102921-a8492c17a8c0f94d3c4ace3d239a3cb8ba2160aa,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-14T11:02:44Z,2026-12-14T10:47:47Z,14.9,@graphql-hive/cli,0.70.0-alpha-20261214103757-4fdd15e83fe435fa88807c9e079836399224101e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T11:32:43Z,2026-12-14T11:19:45Z,13.0,watchpack,2.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:32:43Z,2026-12-14T10:04:17Z,88.4,@progress/kendo-angular-schematics,27.0.1-develop.11,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T11:32:44Z,2026-12-14T11:07:40Z,25.1,@limrun/api,0.97.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:32:45Z,2026-12-14T10:25:31Z,67.2,mediasoup-client,3.27.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:32:46Z,2026-12-14T10:09:30Z,83.3,@argos-ci/cli,7.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:32:47Z,2026-12-14T10:02:23Z,90.4,node-opcua-pseudo-session,2.196.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:32:49Z,2026-12-14T10:08:40Z,84.1,node-opcua-client,2.196.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:32:51Z,2026-12-14T11:23:57Z,8.9,@progress/kendo-react-dateinputs,18.1.1-develop.3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T11:32:52Z,2026-12-14T10:05:17Z,87.6,node-opcua-server,2.196.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:32:53Z,2026-12-14T10:13:28Z,79.4,@progress/kendo-angular-intl,27.0.1-develop.11,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T11:32:55Z,2026-12-14T10:03:58Z,88.9,@progress/kendo-angular-common,27.0.1-develop.11,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T11:32:56Z,2026-12-14T10:05:04Z,87.9,@progress/kendo-angular-buttons,27.0.1-develop.11,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T11:32:57Z,2026-12-14T11:12:19Z,20.6,@materializeinc/sql-pretty,26.56.0-dev.0.25992,OK,line,0,0,,def-,False,False,30.0
+2026-12-14T11:32:57Z,2026-12-14T11:13:29Z,19.5,@materializeinc/sql-pretty,26.56.0-dev.0.25993,OK,line,0,0,,def-,False,False,30.0
+2026-12-14T11:32:58Z,2026-12-14T10:03:43Z,89.2,@progress/kendo-angular-grid,27.0.1-develop.11,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T11:33:00Z,2026-12-14T10:06:42Z,86.3,node-opcua-client-proxy,2.196.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:33:00Z,2026-12-14T11:24:15Z,8.8,@module-federation/webpack-bundler-runtime,0.0.0-feat-enhanced-runtime-unification-20261214111846,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:33:01Z,2026-12-14T10:38:49Z,54.2,supabase,4.0.0-next.117,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:33:01Z,2026-12-14T11:25:54Z,7.1,supabase,3.7.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:33:04Z,2026-12-14T11:16:13Z,16.8,@supabase/cli-linux-x64,3.7.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:33:04Z,2026-12-14T11:19:52Z,13.2,@supabase/cli-linux-x64,4.0.0-next.118,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:33:04Z,2026-12-14T11:24:47Z,8.3,@module-federation/manifest,0.0.0-feat-enhanced-runtime-unification-20261214111846,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:33:05Z,2026-12-14T11:25:57Z,7.1,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261214111846,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:33:06Z,2026-12-14T11:15:15Z,17.8,@supabase/cli-linux-x64-musl,3.7.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T11:33:06Z,2026-12-14T11:17:21Z,15.7,@supabase/cli-linux-x64-musl,4.0.0-next.118,OK,line,0,0,,GitHub Actions,True,True,30.0
