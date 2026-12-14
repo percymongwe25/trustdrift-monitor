@@ -471,7 +471,7 @@
 @bundle-stats/plugin-webpack-validate	a9da11687c	2026-11-27T05:00:24Z
 @bundled-es-modules/cookie	8ba95b50ef	2026-11-27T05:00:24Z
 @bundled-es-modules/tough-cookie	54cb2f2d8b	2026-11-29T01:35:38Z
-@buoy-gg/highlight-updates	c76455ead1	2026-12-14T21:31:07.349Z
+@buoy-gg/highlight-updates	88983bdef3	2026-12-14T21:31:07.349Z
 @bytedance/doudian-open-cli	7367370aeb	2026-11-29T01:35:38Z
 @c15t/astro	e741a01051	2026-11-27T05:00:24Z
 @c15t/nextjs	ee83a650a4	2026-11-27T05:00:24Z
@@ -1713,9 +1713,9 @@
 @panva/hkdf	3da1a629af	2026-11-27T05:00:24Z
 @parcel/transformer-babel	2723663dba	2026-11-29T18:41:26Z
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
-@payloadcms/plugin-redirects	ffb8d3949a	2026-12-13T07:23:07.577Z
-@payloadcms/plugin-search	ffb8d3949a	2026-12-13T07:22:22.118Z
-@payloadcms/plugin-seo	ffb8d3949a	2026-12-13T07:25:25.039Z
+@payloadcms/plugin-redirects	f7a4a9601e	2026-12-14T21:51:41.634Z
+@payloadcms/plugin-search	f7a4a9601e	2026-12-14T21:52:05.553Z
+@payloadcms/plugin-seo	f7a4a9601e	2026-12-14T21:52:13.073Z
 @peculiar/json-schema	ada7a57f4e	2026-11-27T05:00:24Z
 @percy/cli	9e2df2e989	2026-12-09T08:45:18.247Z
 @percy/cli-app	9e2df2e989	2026-12-09T08:45:38.092Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	779d833bac	2026-12-11T01:11:59.658Z
-@vercel/cli-support	2bde260060	2026-12-14T18:16:21.129Z
+@vercel/cli-support	c626c4375c	2026-12-14T21:28:00.447Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	8858f86843	2026-12-14T21:21:23.936Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -4472,11 +4472,11 @@ goober	1fc51e616e	2026-11-28T07:56:28Z
 good-listener	f3e45a7060	2026-11-27T18:37:23Z
 google-ads-api	f527057831	2026-11-27T18:37:23Z
 google-artifactregistry-auth	e5c8f2d5da	2026-11-27T18:37:23Z
-google-auth-library	4f2c4b01b2	2026-12-08T00:21:14Z
+google-auth-library	8f4b37bf37	2026-12-14T21:41:47.948Z
 google-closure-compiler	eb46cbded8	2026-12-11T05:51:02.517Z
 google-closure-compiler-java	eb46cbded8	2026-12-11T05:49:10.320Z
 google-closure-compiler-linux	eb46cbded8	2026-12-11T05:48:22.531Z
-google-gax	90b35d4c83	2026-12-08T00:21:40Z
+google-gax	a4471567b3	2026-12-14T21:42:17.956Z
 google-libphonenumber	e8143fecbc	2026-12-06T19:01:56Z
 google-logging-utils	d7752b72dc	2026-12-08T00:20:46Z
 google-sql-syntax-ts	8a9376301d	2026-11-27T18:37:23Z
