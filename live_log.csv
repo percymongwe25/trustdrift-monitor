@@ -15767,3 +15767,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T09:32:44Z,2026-12-14T08:27:34Z,65.2,@typescript/typescript-linux-arm64,7.2.0-dev.20261214.1,OK,line,0,0,,microsoft1es,False,False,30.1
 2026-12-14T09:32:44Z,2026-12-14T08:57:53Z,34.8,@redocly/cli,0.0.0-snapshot.1797238185,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-14T09:32:45Z,2026-12-14T09:09:47Z,23.0,@openclaw/brave-plugin,2026.12.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:50Z,2026-12-14T09:25:51Z,37.0,vite,8.4.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:54Z,2026-12-14T09:58:16Z,4.6,@chat-adapter/state-redis,4.49.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:54Z,2026-12-14T09:02:44Z,60.2,@graphql-hive/cli,0.70.0-alpha-20261214085926-1246dcc2b4e169b14d460a692e98f1f2625dc789,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:54Z,2026-12-14T09:08:47Z,54.1,@graphql-hive/cli,0.69.2-rc-20261214090458-b2eaa47c8ecc0b382c87f94a63af22dcb8fc18c9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:54Z,2026-12-14T09:10:16Z,52.6,@graphql-hive/cli,0.70.0-alpha-20261214090725-802da23c4bcc10602e60e0173be4b8bfb86ff246,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:54Z,2026-12-14T09:32:45Z,30.2,@graphql-hive/cli,0.70.0-alpha-20261214093037-dd40b7efb80d84987d928ffc9a1eed38776ee4cb,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:54Z,2026-12-14T09:49:07Z,13.8,@graphql-hive/cli,0.70.0-alpha-20261214094520-05bb245a07051a9d81b8c449c9ba2faa31f46559,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:54Z,2026-12-14T09:51:00Z,11.9,@graphql-hive/cli,0.70.0-rc-20261214094516-45d46ee0a517ec53b8468412fd8a528c761f782b,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:54Z,2026-12-14T09:54:57Z,8.0,@graphql-hive/cli,0.70.0-alpha-20261214095156-9ba9d1a333f50b413fa5ab2e6649cbac0ceda2f3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:57Z,2026-12-14T09:46:33Z,16.4,@astryxdesign/cli,0.7.25-canary.g1cd9f6f,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:59Z,2026-12-14T09:23:54Z,39.1,@limrun/api,0.96.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:02:59Z,2026-12-14T10:00:32Z,2.5,node-opcua-alarm-condition,2.196.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T10:03:00Z,2026-12-14T09:56:09Z,6.8,@progress/kendo-react-dateinputs,18.1.1-develop.2,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-14T10:03:01Z,2026-12-14T10:01:28Z,1.5,@progress/kendo-angular-l10n,27.0.1-develop.11,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-14T10:03:02Z,2026-12-14T10:01:01Z,2.0,@progress/kendo-angular-popup,27.0.1-develop.11,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-14T10:03:03Z,2026-12-14T09:41:45Z,21.3,@vaadin/date-picker,25.4.0,OK,line,0,0,,vaadin-owner,False,False,30.1
+2026-12-14T10:03:03Z,2026-12-14T10:01:12Z,1.9,@progress/kendo-angular-dialog,27.0.1-develop.11,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-14T10:03:04Z,2026-12-14T10:00:07Z,3.0,@progress/kendo-angular-icons,27.0.1-develop.11,OK,line,0,0,,GitHub Actions,True,False,30.1
