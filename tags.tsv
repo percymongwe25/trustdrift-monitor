@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	dc28ba30ce	2026-12-14T16:32:24.993Z
+@clerk/react	11c93ab1d0	2026-12-14T18:16:58.108Z
 @clerk/react-router	987f9b2321	2026-12-14T16:33:25.906Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	779d833bac	2026-12-11T01:11:59.658Z
 @vercel/cli-support	bb13588ebe	2026-12-11T23:20:40.245Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	c3ce94a4f9	2026-12-11T23:15:07.828Z
+@vercel/gatsby-plugin-vercel-builder	428b6cb8fa	2026-12-14T18:05:46.961Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	02ef8b17ed	2026-12-10T01:51:50.594Z
 @vercel/react-router	79b6b8cc5c	2026-12-11T01:13:48.870Z

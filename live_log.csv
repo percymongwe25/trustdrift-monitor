@@ -16132,3 +16132,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T17:53:10Z,2026-12-14T17:35:20Z,17.8,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214173334,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T17:53:10Z,2026-12-14T17:48:33Z,4.6,@kubb/plugin-faker,5.7.0-canary.20261214T174640,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T17:53:12Z,2026-12-14T17:48:53Z,4.3,@kubb/plugin-client,6.10.0-canary.20261214T174641,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T18:32:39Z,2026-12-14T18:16:58Z,15.7,@clerk/react,6.22.2-canary.v20261214181117,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T18:32:40Z,2026-12-14T18:05:46Z,26.9,@vercel/gatsby-plugin-vercel-builder,2.2.99-snapshot-df696a2a8470,OK,line,0,0,,GitHub Actions,True,False,30.0
