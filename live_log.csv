@@ -15931,3 +15931,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T14:05:49Z,2026-12-14T14:04:12Z,1.6,@pulumi/docker-build,0.1.0-alpha.1797255565,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-14T14:32:39Z,2026-12-14T14:30:51Z,1.8,@oxc-parser/binding-linux-x64-musl,0.163.0,OK,overall,0,0,,GitHub Actions,True,True,17.5
 2026-12-14T14:32:39Z,2026-12-14T14:04:08Z,28.5,@sentry/react-router,10.78.1,OK,line,0,0,,sentry-bot,False,False,17.5
+2026-12-14T15:02:58Z,2026-12-14T14:41:59Z,21.0,oxc-parser,0.163.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T15:02:59Z,2026-12-14T14:31:36Z,31.4,@oxc-parser/binding-linux-x64-gnu,0.163.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T15:02:59Z,2026-12-14T14:53:15Z,9.7,@limrun/api,0.98.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T15:03:00Z,2026-12-14T14:27:43Z,35.3,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214142456,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T15:03:00Z,2026-12-14T14:33:36Z,29.4,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214143049,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T15:03:00Z,2026-12-14T14:39:19Z,23.7,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214143603,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T15:03:00Z,2026-12-14T14:42:26Z,20.6,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214144009,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T15:03:00Z,2026-12-14T14:56:19Z,6.7,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214145200,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T15:03:00Z,2026-12-14T14:20:55Z,42.1,@angular/fire,22.0.1-canary.20261214141354.sha-aa691de,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-14T15:03:02Z,2026-12-14T14:35:33Z,27.5,@prisma/orm-family-sql,8.0.1-dev.63,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T15:03:02Z,2026-12-14T14:45:47Z,17.3,@redocly/openapi-core,0.0.0-snapshot.1797259406,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T15:03:02Z,2026-12-14T14:55:17Z,7.8,@redocly/openapi-core,0.0.0-snapshot.1797259978,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T15:03:03Z,2026-12-14T14:33:14Z,29.8,@oxc-parser/binding-linux-arm64-gnu,0.163.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
