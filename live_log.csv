@@ -15647,3 +15647,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T06:03:08Z,2026-12-14T05:36:10Z,27.0,typescript-eslint,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T06:03:08Z,2026-12-14T04:51:04Z,72.1,viem,0.0.0-pr-5835-1cd0243,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T06:03:08Z,2026-12-14T05:47:12Z,15.9,viem,0.0.0-pr-5835-ad8b427,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:32:39Z,2026-12-14T05:35:51Z,56.8,@typescript-eslint/rule-tester,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:32:39Z,2026-12-14T05:17:55Z,74.7,tokenx,2.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
