@@ -241,10 +241,10 @@
 @auth0/angular-jwt	2a1b7082a9	2026-11-27T05:00:24Z
 @auth0/auth0-angular	05d26f2ab9	2026-12-02T13:21:03Z
 @aws-amplify/amplify-cli-logger	71c10aaef5	2026-11-27T05:00:24Z
-@aws-amplify/api	2e78ebc077	2026-12-10T12:43:33.137Z
-@aws-amplify/api-graphql	02a0c3d380	2026-12-10T12:45:04.324Z
-@aws-amplify/api-rest	f9c63351fc	2026-12-10T12:43:33.347Z
-@aws-amplify/auth	42788f0969	2026-12-10T12:47:07.085Z
+@aws-amplify/api	8812aa1ea8	2026-12-14T13:16:48.662Z
+@aws-amplify/api-graphql	36c1c7e457	2026-12-14T13:14:48.442Z
+@aws-amplify/api-rest	a7c9e54ee6	2026-12-14T13:17:47.216Z
+@aws-amplify/auth	16d50d88fb	2026-12-14T13:14:48.150Z
 @aws-amplify/backend-auth	3f26ffdf08	2026-11-27T05:00:24Z
 @aws-amplify/cache	ff6e58e891	2026-11-27T05:00:24Z
 @aws-amplify/cli	8f060e741b	2026-12-04T11:51:06Z
@@ -880,7 +880,7 @@
 @electron/fuses	6c6df34b69	2026-11-28T09:41:03Z
 @electron/node-gyp	f75a9d1a65	2026-11-27T05:00:24Z
 @element-plus/icons-vue	722536920d	2026-11-27T05:00:24Z
-@elevenlabs/client	10b826ea3a	2026-12-11T19:53:24.480Z
+@elevenlabs/client	a43ee3c13e	2026-12-14T11:56:37.514Z
 @elevenlabs/react	013ce26349	2026-12-14T11:55:35.946Z
 @eloqnt/format-json	c944e07909	2026-12-03T10:34:33Z
 @elysiajs/bearer	cb90e7b245	2026-11-27T05:00:24Z
@@ -1365,7 +1365,7 @@
 @mastra/client-js	cc4813311f	2026-12-14T11:58:58.280Z
 @mastra/libsql	b5f0723e30	2026-12-13T00:19:15.678Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	6db372c8ed	2026-12-13T00:19:48.113Z
+@mastra/pg	6b4cc9b606	2026-12-14T13:05:18.711Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -2360,7 +2360,7 @@
 @supabase/auth-js	1af2480195	2026-11-30T11:56:09Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
 @supabase/cli-linux-x64	1d4a7d854c	2026-12-14T13:02:21.397Z
-@supabase/cli-linux-x64-musl	b938c0faf7	2026-12-14T11:17:21.270Z
+@supabase/cli-linux-x64-musl	0aefef8e6d	2026-12-14T13:04:51.099Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
 @supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	a0aaf5025b	2026-12-14T12:43:57.244Z
 @typescript-eslint/project-service	01b78903e8	2026-12-14T12:45:31.253Z
-@typescript-eslint/rule-tester	f43e163531	2026-12-14T07:20:52.691Z
+@typescript-eslint/rule-tester	88afe11b45	2026-12-14T12:44:03.643Z
 @typescript-eslint/scope-manager	1bd53ae1db	2026-12-14T12:45:42.954Z
 @typescript-eslint/type-utils	33c46e05c6	2026-12-14T12:44:03.224Z
 @typescript-eslint/types	1bd53ae1db	2026-12-14T12:47:27.384Z
@@ -5473,8 +5473,8 @@ output-file-sync	8ba95b50ef	2026-11-28T01:43:37Z
 overlayscrollbars-react	a016eebe3d	2026-11-28T01:43:37Z
 oxc-parser	8ca7e89363	2026-12-07T13:14:55Z
 oxc-resolver	61a02cd925	2026-12-03T08:52:12Z
-oxc-transform-react	8ca7e89363	2026-12-12T14:05:55.099Z
-oxlint-plugin-eslint	f889017750	2026-12-07T10:43:59Z
+oxc-transform-react	41962a679e	2026-12-14T12:03:57.125Z
+oxlint-plugin-eslint	4d7aeed1d5	2026-12-14T12:26:22.454Z
 oxlint-plugin-react-doctor	c274c456a9	2026-12-01T11:14:26Z
 oxlint-tsgolint	718272ef36	2026-11-28T01:43:37Z
 p-all	9a34bce565	2026-11-28T01:43:37Z
