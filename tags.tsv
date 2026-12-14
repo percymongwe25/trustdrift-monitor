@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	6924d25521	2026-12-13T01:14:39.199Z
-@ckeditor/ckeditor5-format-painter	6924d25521	2026-12-13T01:16:44.535Z
+@ckeditor/ckeditor5-format-painter	8508051e04	2026-12-14T00:16:12.667Z
 @ckeditor/ckeditor5-image	6924d25521	2026-12-13T01:15:04.105Z
 @ckeditor/ckeditor5-markdown-gfm	6924d25521	2026-12-13T01:13:30.497Z
 @ckeditor/ckeditor5-remove-format	6924d25521	2026-12-13T01:14:08.123Z
@@ -1048,7 +1048,7 @@
 @gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
-@github/copilot-language-server-darwin-arm64	52587bbfc4	2026-12-11T08:18:08.732Z
+@github/copilot-language-server-darwin-arm64	5c4acb89de	2026-12-14T00:24:47.612Z
 @github/copilot-language-server-win32-x64	6a95053fa0	2026-11-27T05:00:24Z
 @github/markdown-toolbar-element	e1763e8a44	2026-11-27T05:00:24Z
 @glimmer/runtime	c7ca526cb9	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	cd5c50f7b6	2026-12-13T21:25:08.195Z
+@materializeinc/sql-pretty	ecd4f74883	2026-12-14T00:06:06.807Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	27b5c5b981	2026-12-07T17:50:27Z
