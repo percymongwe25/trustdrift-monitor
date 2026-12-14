@@ -15633,3 +15633,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T05:02:44Z,2026-12-14T04:44:52Z,17.9,@renovatebot/base-image,14.11.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T05:02:44Z,2026-12-14T04:41:23Z,21.3,@astryxdesign/cli,0.7.25-canary.g5e8d62b,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T05:02:46Z,2026-12-14T04:29:16Z,33.5,@larksuite/cli,1.0.102-beta.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:02:59Z,2026-12-14T05:36:41Z,26.3,@typescript-eslint/types,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:02:59Z,2026-12-14T05:36:23Z,26.6,@typescript-eslint/typescript-estree,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:00Z,2026-12-14T05:35:25Z,27.6,@typescript-eslint/visitor-keys,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:01Z,2026-12-14T05:35:58Z,27.1,@typescript-eslint/scope-manager,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:01Z,2026-12-14T05:35:44Z,27.3,@typescript-eslint/utils,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:02Z,2026-12-14T05:36:35Z,26.4,@typescript-eslint/parser,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:03Z,2026-12-14T05:23:52Z,39.2,playwright,1.67.0-alpha-2026-12-14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:04Z,2026-12-14T05:35:53Z,27.2,@typescript-eslint/type-utils,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:04Z,2026-12-14T05:36:16Z,26.8,@typescript-eslint/project-service,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:05Z,2026-12-14T05:36:25Z,26.7,@typescript-eslint/eslint-plugin,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:06Z,2026-12-14T05:23:04Z,40.0,@playwright/test,1.67.0-alpha-2026-12-14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:08Z,2026-12-14T05:36:10Z,27.0,typescript-eslint,8.75.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:08Z,2026-12-14T04:51:04Z,72.1,viem,0.0.0-pr-5835-1cd0243,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T06:03:08Z,2026-12-14T05:47:12Z,15.9,viem,0.0.0-pr-5835-ad8b427,OK,line,0,0,,GitHub Actions,True,True,30.0
