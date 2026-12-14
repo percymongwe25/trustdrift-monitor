@@ -1,3 +1,5 @@
+quick-lru
+@babel/plugin-transform-async-generator-functions
 @babel/plugin-syntax-async-generators
 react-redux
 @swc/core
@@ -76,4 +78,14 @@ react-day-picker
 @smithy/smithy-client
 is-unsafe
 querystringify
-is-in-ssh
+@aws-sdk/region-config-resolver
+citty
+promise
+async-retry
+mitt
+@aws-crypto/supports-web-crypto
+cli-table3
+denque
+turbo
+@octokit/plugin-paginate-rest
+@octokit/auth-token

@@ -1794,7 +1794,7 @@
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	48fd15c2e6	2026-12-11T17:19:19.081Z
+@prismicio/client	0ad8d48af9	2026-12-14T03:03:54.529Z
 @privy-io/api-types	8246cdd3d5	2026-12-11T16:26:36.348Z
 @privy-io/expo	cec4ac8cec	2026-12-10T17:58:21.394Z
 @privy-io/js-sdk-core	34a249544d	2026-12-10T17:58:47.768Z
@@ -1871,9 +1871,9 @@
 @react-native-masked-view/masked-view	35a3e69dd0	2026-11-27T08:52:51Z
 @react-native/asset-utils	fd95649a9b	2026-12-13T04:24:05.827Z
 @react-native/assets-registry	6cc27ea75a	2026-12-07T12:48:48Z
-@react-native/babel-plugin-codegen	e22a077cbd	2026-12-13T04:25:02.465Z
+@react-native/babel-plugin-codegen	bd746565d6	2026-12-14T03:43:08.690Z
 @react-native/babel-preset	e22a077cbd	2026-12-13T04:25:15.827Z
-@react-native/codegen	e22a077cbd	2026-12-13T04:25:28.210Z
+@react-native/codegen	bd746565d6	2026-12-14T03:43:56.068Z
 @react-native/community-cli-plugin	e22a077cbd	2026-12-13T04:24:35.685Z
 @react-native/debugger-frontend	e22a077cbd	2026-12-13T04:26:15.249Z
 @react-native/debugger-shell	137bee37b9	2026-12-13T04:24:27.435Z
@@ -1882,11 +1882,11 @@
 @react-native/eslint-plugin	e22a077cbd	2026-12-13T04:24:41.290Z
 @react-native/gradle-plugin	e22a077cbd	2026-12-13T04:24:49.675Z
 @react-native/jest-preset	e5f5bdf88a	2026-12-13T04:25:14.941Z
-@react-native/js-polyfills	e22a077cbd	2026-12-13T04:25:11.660Z
+@react-native/js-polyfills	bd746565d6	2026-12-14T03:42:48.736Z
 @react-native/metro-babel-transformer	e22a077cbd	2026-12-13T04:25:20.795Z
 @react-native/metro-config	e22a077cbd	2026-12-13T04:25:49.630Z
 @react-native/normalize-color	1acd5deb30	2026-11-27T08:52:51Z
-@react-native/normalize-colors	e22a077cbd	2026-12-13T04:26:28.496Z
+@react-native/normalize-colors	bd746565d6	2026-12-14T03:42:44.941Z
 @react-native/typescript-config	e22a077cbd	2026-12-13T04:25:42.485Z
 @react-native/virtualized-lists	e22a077cbd	2026-12-13T04:26:37.090Z
 @react-navigation/elements	7f39bb722d	2026-12-06T15:01:55Z
@@ -2157,7 +2157,7 @@
 @size-limit/file	c8ab3b7f8d	2026-11-27T08:52:51Z
 @size-limit/webpack	c8ab3b7f8d	2026-11-27T08:52:51Z
 @slack/web-api	3568a5b99d	2026-12-11T04:58:28.715Z
-@slidev/parser	04780672c2	2026-12-13T12:36:34.130Z
+@slidev/parser	e95bd2a210	2026-12-14T02:01:15.484Z
 @slorber/static-site-generator-webpack-plugin	d10240b030	2026-11-27T08:52:51Z
 @smithy/config-resolver	8ef9104c19	2026-11-27T08:52:51Z
 @smithy/eventstream-serde-config-resolver	c6abcbec62	2026-11-29T01:35:38Z
