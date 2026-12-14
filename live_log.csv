@@ -16230,3 +16230,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T20:03:15Z,2026-12-14T19:15:24Z,47.8,@supabase/cli-linux-x64-musl,3.7.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-14T20:03:15Z,2026-12-14T19:22:49Z,40.4,@supabase/cli-linux-x64-musl,4.0.0-next.125,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-14T20:03:15Z,2026-12-14T19:53:14Z,10.0,@aws-sdk/client-api-gateway,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,29.9
+2026-12-14T20:32:39Z,2026-12-14T20:01:55Z,30.7,fastq,1.20.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T20:32:39Z,2026-12-14T19:51:28Z,41.2,@aws-sdk/token-providers,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T20:32:41Z,2026-12-14T19:51:41Z,41.0,@aws-sdk/credential-provider-http,3.973.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T20:32:41Z,2026-12-14T19:51:48Z,40.9,@aws-sdk/credential-provider-sso,3.974.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T20:32:42Z,2026-12-14T19:54:50Z,37.9,@aws-sdk/client-s3,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T20:32:46Z,2026-12-14T20:01:32Z,31.2,@aws-sdk/client-textract,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T20:32:46Z,2026-12-14T19:52:29Z,40.3,@aws-sdk/client-acm,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T20:32:46Z,2026-12-14T19:56:20Z,36.4,@aws-sdk/client-eks,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T20:32:46Z,2026-12-14T20:08:04Z,24.7,utilium,3.16.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T20:32:47Z,2026-12-14T19:56:30Z,36.3,@aws-sdk/client-kendra,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T20:32:47Z,2026-12-14T19:53:46Z,39.0,@aws-sdk/client-codebuild,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T20:32:47Z,2026-12-14T19:54:08Z,38.6,@aws-sdk/client-cloudtrail,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T20:32:47Z,2026-12-14T19:52:28Z,40.3,@analogjs/vite-plugin-angular,3.2.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
