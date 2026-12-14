@@ -203,7 +203,7 @@
 @arcjet/cache	1fc030947c	2026-11-27T05:00:24Z
 @arco-design/color	c2f7a112b8	2026-11-27T05:00:24Z
 @arethetypeswrong/cli	fc456fb8e9	2026-12-12T17:21:47.685Z
-@argos-ci/api-client	0c6bf62902	2026-12-06T17:24:02Z
+@argos-ci/api-client	26af56dcbb	2026-12-14T10:08:49.419Z
 @argos-ci/cli	91f3e810d8	2026-12-06T17:25:04Z
 @ariakit/react-components	d580e0fd77	2026-11-27T05:00:24Z
 @ariakit/react-store	5fcb6ceace	2026-11-27T05:00:24Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	7d48640345	2026-12-13T12:52:10.042Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	5818d2e642	2026-12-14T09:54:57.339Z
+@graphql-hive/cli	f91ceac1f9	2026-12-14T10:47:47.932Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	f40042aeb4	2026-12-12T11:18:41.303Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
@@ -5733,7 +5733,7 @@ proxy	90147a7ff5	2026-11-28T01:43:37Z
 proxy-addr	9ea910fb13	2026-11-29T01:35:38Z
 proxy-agent	b3e983dd01	2026-11-28T01:43:37Z
 proxy-agent-negotiate	f24908651f	2026-11-28T01:43:37Z
-proxy-chain	0492112e3c	2026-12-14T08:41:43.270Z
+proxy-chain	0a62d9c988	2026-12-14T10:57:34.984Z
 proxy-compare	246b46aea8	2026-11-28T01:43:37Z
 proxy-from-env	1acd5deb30	2026-11-28T01:43:37Z
 proxy-memoize	246b46aea8	2026-11-28T01:43:37Z
