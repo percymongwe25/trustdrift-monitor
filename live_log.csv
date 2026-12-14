@@ -16067,3 +16067,47 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T17:02:45Z,2026-12-14T16:10:39Z,52.1,@dynamic-labs/sdk-api-core,0.234.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
 2026-12-14T17:02:45Z,2026-12-14T16:41:59Z,20.8,@astryxdesign/cli,0.7.25-canary.g67578db,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T17:02:46Z,2026-12-14T16:36:46Z,26.0,@types/angular,1.8.10,OK,line,0,0,,types,False,False,30.0
+2026-12-14T17:32:40Z,2026-12-14T17:06:51Z,25.8,@typescript-eslint/types,8.76.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:40Z,2026-12-14T17:12:17Z,20.4,@typescript-eslint/types,8.76.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:41Z,2026-12-14T17:07:03Z,25.6,@typescript-eslint/typescript-estree,8.76.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:41Z,2026-12-14T17:11:31Z,21.2,@typescript-eslint/typescript-estree,8.76.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:43Z,2026-12-14T17:06:57Z,25.8,@typescript-eslint/visitor-keys,8.76.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:43Z,2026-12-14T17:11:03Z,21.7,@typescript-eslint/visitor-keys,8.76.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:43Z,2026-12-14T17:07:11Z,25.5,@typescript-eslint/scope-manager,8.76.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:43Z,2026-12-14T17:11:37Z,21.1,@typescript-eslint/scope-manager,8.76.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:44Z,2026-12-14T17:06:25Z,26.3,@typescript-eslint/utils,8.76.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:44Z,2026-12-14T17:11:21Z,21.4,@typescript-eslint/utils,8.76.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:45Z,2026-12-14T17:07:16Z,25.5,@typescript-eslint/parser,8.76.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:45Z,2026-12-14T17:11:22Z,21.4,@typescript-eslint/parser,8.76.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:46Z,2026-12-14T17:07:23Z,25.4,@typescript-eslint/type-utils,8.76.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:46Z,2026-12-14T17:12:17Z,20.5,@typescript-eslint/type-utils,8.76.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:47Z,2026-12-14T17:06:28Z,26.3,@typescript-eslint/project-service,8.76.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:47Z,2026-12-14T17:14:53Z,17.9,@typescript-eslint/project-service,8.76.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:47Z,2026-12-14T17:07:34Z,25.2,@typescript-eslint/eslint-plugin,8.76.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:47Z,2026-12-14T17:14:31Z,18.3,@typescript-eslint/eslint-plugin,8.76.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:49Z,2026-12-14T17:07:39Z,25.2,typescript-eslint,8.76.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:49Z,2026-12-14T17:11:44Z,21.1,typescript-eslint,8.76.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:51Z,2026-12-14T16:39:00Z,53.8,@strapi/logger,0.0.0-experimental.e6616372ce2a103a3ab48f78ef2eb1dbd5a27b28,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-14T17:32:51Z,2026-12-14T16:35:31Z,57.3,@strapi/typescript-utils,0.0.0-experimental.e6616372ce2a103a3ab48f78ef2eb1dbd5a27b28,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-14T17:32:52Z,2026-12-14T17:13:56Z,18.9,@prismicio/client,7.23.2-pr.512.21ba417,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:52Z,2026-12-14T17:20:13Z,12.7,@prismicio/client,7.23.2-canary.d4da888,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:54Z,2026-12-14T16:12:19Z,80.6,@progress/kendo-theme-default,14.11.2-dev.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:54Z,2026-12-14T16:46:02Z,46.9,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214164346,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:54Z,2026-12-14T16:50:24Z,42.5,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214164838,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:54Z,2026-12-14T16:57:47Z,35.1,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214165229,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:54Z,2026-12-14T17:00:40Z,32.2,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214165723,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:54Z,2026-12-14T17:03:23Z,29.5,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214170133,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:54Z,2026-12-14T17:24:42Z,8.2,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214172315,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:54Z,2026-12-14T17:30:58Z,1.9,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214172811,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:56Z,2026-12-14T17:10:22Z,22.6,vue-sfc-transformer,0.3.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:56Z,2026-12-14T15:56:47Z,96.1,@callstack/repack-dev-server,5.5.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:57Z,2026-12-14T16:33:25Z,59.5,@clerk/react-router,3.7.22-canary.v20261214162543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:57Z,2026-12-14T17:22:21Z,10.6,@materializeinc/sql-pretty,26.56.0-dev.0.25996,OK,line,0,0,,def-,False,False,30.0
+2026-12-14T17:32:58Z,2026-12-14T16:24:35Z,68.4,react-reconciler,0.0.0-experimental-7e9ed6ee-20261214,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:58Z,2026-12-14T16:25:10Z,67.8,react-reconciler,0.34.0-canary-7e9ed6ee-20261214,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:59Z,2026-12-14T16:11:42Z,81.3,@redocly/openapi-core,2.92.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:32:59Z,2026-12-14T16:39:57Z,53.0,@redocly/openapi-core,0.0.0-snapshot.1797266291,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:33:00Z,2026-12-14T16:25:18Z,67.7,react-test-renderer,0.0.0-experimental-7e9ed6ee-20261214,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:33:00Z,2026-12-14T16:27:20Z,65.7,react-test-renderer,19.3.0-canary-7e9ed6ee-20261214,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:33:01Z,2026-12-14T15:45:12Z,107.8,eslint-plugin-storybook,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T17:33:01Z,2026-12-14T16:56:22Z,36.7,viem,0.0.0-pr-5835-efa07c6,OK,line,0,0,,GitHub Actions,True,True,30.0
