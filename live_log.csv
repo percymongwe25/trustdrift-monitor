@@ -15972,3 +15972,49 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T15:33:00Z,2026-12-14T14:48:10Z,44.8,@redocly/respect-core,0.0.0-snapshot.1797259406,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T15:33:00Z,2026-12-14T14:56:34Z,36.4,@redocly/respect-core,0.0.0-snapshot.1797259978,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T15:33:01Z,2026-12-14T14:58:01Z,35.0,@analogjs/vite-plugin-angular,3.1.1-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:39Z,2026-12-14T15:24:39Z,38.0,fastq,1.20.4,OK,line,0,0,,matteo.collina,False,False,30.0
+2026-12-14T16:02:40Z,2026-12-14T15:46:26Z,16.2,@storybook/react,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:47Z,2026-12-14T15:44:22Z,18.4,@storybook/builder-vite,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:51Z,2026-12-14T15:46:00Z,16.8,@storybook/react-vite,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:52Z,2026-12-14T14:57:08Z,65.7,@analogjs/vitest-angular,3.1.1-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:52Z,2026-12-14T15:36:47Z,26.1,oclif,6.0.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:54Z,2026-12-14T15:49:19Z,13.6,@dynamic-labs/sdk-api-core,0.233.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T16:02:55Z,2026-12-14T14:41:12Z,81.7,@renovatebot/base-image,14.12.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:55Z,2026-12-14T14:42:09Z,80.8,@graphql-hive/cli,0.70.0-alpha-20261214143957-e67e7e80dc2a4009321170fa353587aef7e2956b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:55Z,2026-12-14T14:43:12Z,79.7,@graphql-hive/cli,0.70.0-alpha-20261214144008-f356a45ba701ccbc0b6837ca54a57eec168f439a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:55Z,2026-12-14T14:43:40Z,79.2,@graphql-hive/cli,0.70.0-alpha-20261214144058-769769e6fdd2d0750d0861adcecb130db8484e13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:55Z,2026-12-14T14:44:57Z,78.0,@graphql-hive/cli,0.70.0-alpha-20261214144002-02275a1b8852588bcf166b4bbd5fc583b9754f33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:55Z,2026-12-14T15:33:55Z,29.0,@graphql-hive/cli,0.70.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:58Z,2026-12-14T15:06:43Z,56.2,@matrix-org/matrix-sdk-crypto-wasm,19.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:58Z,2026-12-14T14:49:55Z,73.1,@astryxdesign/cli,0.7.25-canary.gf4a172a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:02:58Z,2026-12-14T15:42:07Z,20.9,@astryxdesign/cli,0.7.25-canary.g663ef4d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:00Z,2026-12-14T15:20:57Z,42.0,@medusajs/cache-redis,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:00Z,2026-12-14T15:20:56Z,42.1,@medusajs/event-bus-redis,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:01Z,2026-12-14T15:18:25Z,44.6,@medusajs/cache-inmemory,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:01Z,2026-12-14T15:19:24Z,43.6,@medusajs/event-bus-local,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:01Z,2026-12-14T15:21:11Z,41.8,@medusajs/file-s3,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:01Z,2026-12-14T15:18:01Z,45.0,@medusajs/api-key,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:01Z,2026-12-14T15:18:20Z,44.7,@medusajs/auth,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:03Z,2026-12-14T15:19:49Z,43.2,@medusajs/workflow-engine-redis,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:03Z,2026-12-14T15:20:12Z,42.8,@medusajs/locking-redis,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:03Z,2026-12-14T15:18:18Z,44.7,@medusajs/file-local,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:03Z,2026-12-14T15:19:27Z,43.6,@medusajs/file,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:04Z,2026-12-14T15:18:18Z,44.8,@medusajs/caching-redis,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:04Z,2026-12-14T15:51:15Z,11.8,reg-cli,0.19.0-rc5,OK,line,0,0,,bokuweb,False,False,30.0
+2026-12-14T16:03:05Z,2026-12-14T15:20:45Z,42.3,@medusajs/test-utils,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:05Z,2026-12-14T15:45:46Z,17.3,@storybook/tanstack-react,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:05Z,2026-12-14T15:37:53Z,25.2,@jupyterlab/nbformat,4.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:05Z,2026-12-14T15:44:21Z,18.7,@storybook/angular-vite,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:06Z,2026-12-14T15:31:23Z,31.7,@progress/kendo-theme-default,14.11.2-dev.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:07Z,2026-12-14T15:30:28Z,32.6,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214152812,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:07Z,2026-12-14T15:37:00Z,26.1,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214153241,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:07Z,2026-12-14T15:39:45Z,23.4,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214153730,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:07Z,2026-12-14T15:44:42Z,18.4,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214154123,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:07Z,2026-12-14T15:48:16Z,14.8,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214154629,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:07Z,2026-12-14T15:56:21Z,6.8,@hyperdx/otel-web-session-recorder,0.0.0-next-20261214155336,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:08Z,2026-12-14T15:21:51Z,41.3,@prisma/orm-family-sql,8.0.1-dev.64,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T16:03:08Z,2026-12-14T15:51:19Z,11.8,@buoy-gg/highlight-updates,7.0.110,OK,line,0,0,,lovesworking,False,False,30.0
+2026-12-14T16:03:08Z,2026-12-14T15:25:41Z,37.5,@progress/kendo-react-dateinputs,18.1.1-develop.5,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T16:03:09Z,2026-12-14T15:19:38Z,43.5,@materializeinc/sql-pretty,26.56.0-dev.0.25994,OK,line,0,0,,def-,False,False,30.0
+2026-12-14T16:03:09Z,2026-12-14T15:49:39Z,13.5,@materializeinc/sql-pretty,26.56.0-dev.0.25995,OK,line,0,0,,def-,False,False,30.0
+2026-12-14T16:03:10Z,2026-12-14T15:44:36Z,18.6,@storybook/addon-a11y,11.1.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
