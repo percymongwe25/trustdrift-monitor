@@ -15572,3 +15572,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T01:02:42Z,2026-12-14T00:55:47Z,6.9,@zip.js/zip.js,2.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T01:02:42Z,2026-12-14T01:01:02Z,1.7,@cucumber/gherkin,43.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T01:02:42Z,2026-12-14T00:29:36Z,33.1,@openclaw/brave-plugin,2026.11.33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:32:40Z,2026-12-14T00:04:39Z,88.0,@discordjs/formatters,1.0.0-dev.1797206530-a48c46c3d,OK,line,0,0,,crawl,False,True,30.0
+2026-12-14T01:32:41Z,2026-12-14T00:14:11Z,78.5,@ckeditor/ckeditor5-image,49.3.0-alpha.5,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-14T01:32:41Z,2026-12-14T01:15:27Z,17.2,@ckeditor/ckeditor5-image,0.0.0-nightly-20261214.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-14T01:32:42Z,2026-12-14T00:15:18Z,77.4,@ckeditor/ckeditor5-remove-format,49.3.0-alpha.5,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-14T01:32:42Z,2026-12-14T01:13:58Z,18.7,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261214.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-14T01:32:43Z,2026-12-14T00:14:33Z,78.2,@ckeditor/ckeditor5-markdown-gfm,49.3.0-alpha.5,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-14T01:32:43Z,2026-12-14T01:14:12Z,18.5,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261214.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-14T01:32:44Z,2026-12-14T00:44:05Z,48.7,tree-sitter-cli,0.27.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:32:45Z,2026-12-14T00:15:17Z,77.5,@ckeditor/ckeditor5-easy-image,49.3.0-alpha.5,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-14T01:32:45Z,2026-12-14T01:14:59Z,17.8,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261214.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-14T01:32:46Z,2026-12-14T01:22:50Z,9.9,@google/gemini-cli,0.75.0-nightly.20261214.g1ae374fd5,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-14T01:32:48Z,2026-12-14T00:34:46Z,58.0,@renovatebot/base-image,14.11.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:32:48Z,2026-12-14T00:21:14Z,71.6,react-native-audio-api,1.1.0-nightly-a592528-20261214,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T01:32:49Z,2026-12-14T01:00:42Z,32.1,@astryxdesign/cli,0.7.25-canary.gb6a3c3c,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	9f41cb0cb5	2026-12-13T22:39:26.539Z
+@astryxdesign/cli	5d28400e27	2026-12-14T01:00:42.641Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	6924d25521	2026-12-13T01:14:39.199Z
+@ckeditor/ckeditor5-easy-image	53d23c0bce	2026-12-14T01:14:59.378Z
 @ckeditor/ckeditor5-format-painter	8508051e04	2026-12-14T00:16:12.667Z
-@ckeditor/ckeditor5-image	6924d25521	2026-12-13T01:15:04.105Z
-@ckeditor/ckeditor5-markdown-gfm	6924d25521	2026-12-13T01:13:30.497Z
-@ckeditor/ckeditor5-remove-format	6924d25521	2026-12-13T01:14:08.123Z
+@ckeditor/ckeditor5-image	53d23c0bce	2026-12-14T01:15:27.432Z
+@ckeditor/ckeditor5-markdown-gfm	53d23c0bce	2026-12-14T01:14:12.357Z
+@ckeditor/ckeditor5-remove-format	53d23c0bce	2026-12-14T01:13:58.639Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -820,7 +820,7 @@
 @digitalbazaar/http-client	65df83df6a	2026-11-27T05:00:24Z
 @directus/schema	b7239f2d62	2026-11-27T05:00:24Z
 @discord/markdown-wasm	01e4a70ebf	2026-11-27T05:00:24Z
-@discordjs/formatters	bbee72c255	2026-12-13T00:03:34.901Z
+@discordjs/formatters	2380166e5a	2026-12-14T00:04:39.544Z
 @discourse/lint-configs	914ca935b2	2026-11-27T05:00:24Z
 @discoveryjs/json-ext	f24908651f	2026-11-27T05:00:24Z
 @docusaurus/babel	9ae2bf3f8d	2026-12-12T03:38:48.215Z
@@ -1071,7 +1071,7 @@
 @google-cloud/sql	5288bfa55a	2026-12-09T17:25:21.179Z
 @google-cloud/storage	073714c559	2026-11-29T01:35:38Z
 @google-cloud/tasks	1f40ce4da9	2026-12-08T00:21:13Z
-@google/gemini-cli	37c6fe72ef	2026-12-13T01:34:28.073Z
+@google/gemini-cli	0fd2e9aa5a	2026-12-14T01:22:50.696Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
 @grafana/e2e-selectors	c62b2794db	2026-12-09T01:55:51.942Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	b9941e5e4b	2026-12-07T10:33:05Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	3de486c6f9	2026-12-13T08:43:47.655Z
+@renovatebot/base-image	cc0f948193	2026-12-14T00:34:46.443Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	2d567ca50e	2026-12-13T20:13:06.294Z
 @reown/appkit-common	2d567ca50e	2026-12-13T20:13:16.818Z
@@ -5885,7 +5885,7 @@ react-native	b7a9f5b1b0	2026-12-13T04:37:12.224Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
-react-native-audio-api	3a52e96a88	2026-12-13T00:22:24.724Z
+react-native-audio-api	31f997461b	2026-12-14T00:21:14.241Z
 react-native-base64	7752b9f2a2	2026-11-28T01:43:37Z
 react-native-builder-bob	837c287bed	2026-11-28T01:43:37Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z
@@ -6625,7 +6625,7 @@ tough-cookie	21a6ee03f2	2026-12-11T18:20:17.570Z
 tough-cookie-file-store	1e2a2dc6ff	2026-12-08T21:58:05.078Z
 toxiproxy-node-client	90147a7ff5	2026-11-28T01:43:37Z
 trace-event-lib	d080c003fd	2026-11-28T01:43:37Z
-tree-sitter-cli	ca9a70a39d	2026-11-28T01:43:37Z
+tree-sitter-cli	63a8b4074d	2026-12-14T00:44:05.261Z
 tree-sitter-css	561ea1a78c	2026-11-28T01:43:37Z
 tree-sitter-json	05c7d81508	2026-11-28T01:43:37Z
 tree-sitter-typescript	0e733c5a70	2026-11-28T01:43:37Z
