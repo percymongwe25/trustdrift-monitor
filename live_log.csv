@@ -16296,3 +16296,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T22:02:41Z,2026-12-14T21:52:13Z,10.5,@payloadcms/plugin-seo,4.0.0-internal.ef6f631,OK,line,0,0,,elliotpayload,False,False,30.0
 2026-12-14T22:02:42Z,2026-12-14T21:51:41Z,11.0,@payloadcms/plugin-redirects,4.0.0-internal.ef6f631,OK,line,0,0,,elliotpayload,False,False,30.0
 2026-12-14T22:02:42Z,2026-12-14T21:52:05Z,10.6,@payloadcms/plugin-search,4.0.0-internal.ef6f631,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-14T22:32:46Z,2026-12-14T19:52:51Z,159.9,@aws-sdk/util-endpoints,3.996.62,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-14T22:32:47Z,2026-12-14T19:52:01Z,160.8,@aws-sdk/util-user-agent-node,3.973.79,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-14T22:32:47Z,2026-12-14T20:20:11Z,132.6,strtok3,10.10.0,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.1
+2026-12-14T22:32:48Z,2026-12-14T21:57:04Z,35.7,webpack-dev-server,6.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T22:32:51Z,2026-12-14T21:46:30Z,46.3,@google-cloud/pubsub,6.5.1,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-14T22:32:53Z,2026-12-14T22:17:41Z,15.2,viem,0.0.0-pr-5843-20ad92a,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T22:32:53Z,2026-12-14T22:25:45Z,7.1,viem,0.0.0-pr-5844-a958f3b,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T22:32:53Z,2026-12-14T22:27:47Z,5.1,viem,0.0.0-pr-5843-4dbb51c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-14T22:32:55Z,2026-12-14T21:41:30Z,51.4,@google-cloud/bigquery,9.7.2,OK,line,0,0,,google-wombot,False,False,30.1
+2026-12-14T22:32:56Z,2026-12-14T22:30:17Z,2.6,@vercel/gatsby-plugin-vercel-builder,2.2.99,OK,line,0,0,,GitHub Actions,True,False,30.1

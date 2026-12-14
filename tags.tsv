@@ -314,11 +314,11 @@
 @aws-sdk/util-arn-parser	656c0fa584	2026-12-14T19:52:22.338Z
 @aws-sdk/util-create-request	0863ef407e	2026-12-04T19:51:45Z
 @aws-sdk/util-dynamodb	3c55bb2f9f	2026-12-07T19:39:59Z
-@aws-sdk/util-endpoints	b3184b21b0	2026-12-09T19:40:56.120Z
+@aws-sdk/util-endpoints	92a626ef7f	2026-12-14T19:52:51.967Z
 @aws-sdk/util-format-url	880ef96b97	2026-12-14T19:52:52.180Z
 @aws-sdk/util-locate-window	e30ccc4b1e	2026-11-27T05:00:24Z
 @aws-sdk/util-user-agent-browser	3a32826fc1	2026-12-14T19:52:22.818Z
-@aws-sdk/util-user-agent-node	e80418ca30	2026-12-09T19:42:18.354Z
+@aws-sdk/util-user-agent-node	3a329929b8	2026-12-14T19:52:01.693Z
 @aws/dsql-lint	89dbf72055	2026-11-27T05:00:24Z
 @axe-core/cli	a9805f0713	2026-11-27T05:00:24Z
 @axiomhq/winston	0ff4cd303a	2026-11-27T05:00:24Z
@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	529ffdce92	2026-12-14T21:31:52.346Z
+@clerk/react	71f61173cd	2026-12-14T21:31:52.346Z
 @clerk/react-router	1723d6ceb6	2026-12-14T21:27:50.411Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1055,7 +1055,7 @@
 @gltf-transform/cli	bf68820d25	2026-11-27T05:00:24Z
 @google-analytics/data	cdc35831fc	2026-12-08T00:21:47Z
 @google-automations/git-file-utils	a092ffd5eb	2026-12-07T22:02:18Z
-@google-cloud/bigquery	c74dbc2492	2026-12-09T17:24:58.874Z
+@google-cloud/bigquery	71eb9ff613	2026-12-14T21:41:30.727Z
 @google-cloud/bigquery-storage-api	ed8316d9c5	2026-12-08T00:15:29Z
 @google-cloud/cloud-sql-connector	5a8b40c121	2026-11-29T01:35:38Z
 @google-cloud/cloudbuild	c418d61782	2026-12-09T17:27:57.873Z
@@ -1064,7 +1064,7 @@
 @google-cloud/logging	a6b3f8cecb	2026-12-08T00:13:23Z
 @google-cloud/logging-api	a3d3d8d2e0	2026-12-08T00:16:34Z
 @google-cloud/projectify	decb543841	2026-12-08T00:13:07Z
-@google-cloud/pubsub	9f166165d1	2026-12-08T00:14:59Z
+@google-cloud/pubsub	6b2b1dd5f6	2026-12-14T21:46:30.209Z
 @google-cloud/pubsub-api	4303d8267a	2026-12-08T00:21:16Z
 @google-cloud/secret-manager	9581e5b632	2026-12-08T00:19:08Z
 @google-cloud/spanner-api	ed8316d9c5	2026-12-08T00:19:28Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	779d833bac	2026-12-11T01:11:59.658Z
 @vercel/cli-support	c626c4375c	2026-12-14T21:28:00.447Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	8858f86843	2026-12-14T21:21:23.936Z
+@vercel/gatsby-plugin-vercel-builder	cc419e6ff6	2026-12-14T22:30:17.594Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	02ef8b17ed	2026-12-10T01:51:50.594Z
 @vercel/react-router	79b6b8cc5c	2026-12-11T01:13:48.870Z
@@ -6469,7 +6469,7 @@ strip-markdown	d36d1dd956	2026-11-28T01:43:37Z
 strip-test-selectors	32e66ce198	2026-11-28T01:43:37Z
 stripe	95a34eed57	2026-12-09T19:44:04.916Z
 strnum	5b2129b066	2026-11-28T01:43:37Z
-strtok3	60119072ca	2026-12-12T13:26:37.908Z
+strtok3	84703cded7	2026-12-14T20:20:11.561Z
 structured-headers	12f1e28ed9	2026-11-28T01:43:37Z
 stx-router	f879b6b012	2026-11-28T01:43:37Z
 style-loader	1e2a2dc6ff	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	eb00295cc3	2026-12-14T20:31:32.839Z
+viem	acf5c4d318	2026-12-14T22:27:47.631Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -6986,7 +6986,7 @@ webpack-config-single-spa-ts	e3a36c98c9	2026-11-28T01:43:37Z
 webpack-core	bb1b390509	2026-11-29T01:35:38Z
 webpack-deadcode-plugin	4af8b3f75a	2026-11-28T01:43:37Z
 webpack-dev-middleware	f93001df66	2026-12-10T21:26:34.160Z
-webpack-dev-server	4d47cb136b	2026-12-08T01:41:48Z
+webpack-dev-server	8a6957d086	2026-12-14T21:57:04.868Z
 webpack-filter-warnings-plugin	903898807b	2026-11-28T01:43:37Z
 webpack-font-preload-plugin	1a30522974	2026-11-28T01:43:37Z
 webpack-format-messages	246b46aea8	2026-11-28T01:43:37Z
