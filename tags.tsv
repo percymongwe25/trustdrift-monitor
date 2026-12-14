@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	1cfb085542	2026-12-14T09:46:33.177Z
+@astryxdesign/cli	10744a8594	2026-12-14T11:39:19.364Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -700,7 +700,7 @@
 @danielmoncada/angular-datetime-picker	01ba62e76f	2026-11-27T05:00:24Z
 @darabonba/typescript	3fc7e1f357	2026-11-27T05:00:24Z
 @darraghor/eslint-plugin-nestjs-typed	8ea139f422	2026-11-27T05:00:24Z
-@databases/sql	4541e60128	2026-12-10T15:23:49.875Z
+@databases/sql	13a0ce5450	2026-12-14T11:32:06.302Z
 @databricks/databricks-sql-kernel-linux-arm64-gnu	eff56ec294	2026-12-09T04:38:19.393Z
 @databricks/databricks-sql-kernel-linux-x64-gnu	eff56ec294	2026-12-09T04:38:30.310Z
 @databricks/databricks-sql-kernel-linux-x64-musl	e88be107ec	2026-11-27T05:00:24Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	7d48640345	2026-12-13T12:52:10.042Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	f91ceac1f9	2026-12-14T10:47:47.932Z
+@graphql-hive/cli	8c4ce5f58a	2026-12-14T12:31:08.595Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	f40042aeb4	2026-12-12T11:18:41.303Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
@@ -1253,7 +1253,7 @@
 @jsx-email/doiuse-email	7b736f5fec	2026-11-27T05:00:24Z
 @juicesharp/rpiv-config	f74d0af9e5	2026-11-27T05:00:24Z
 @jumpn/utils-array	fc7a33aa7b	2026-11-27T05:00:24Z
-@jupyterlab/nbformat	117e105e40	2026-12-10T12:46:32.578Z
+@jupyterlab/nbformat	f4a56ad9bd	2026-12-14T11:48:50.276Z
 @keycloak/keycloak-admin-client	31528c0c38	2026-11-27T05:00:24Z
 @keyv/redis	1729e44e70	2026-12-07T18:51:31Z
 @khanacademy/simple-markdown	c4584c3e2c	2026-11-27T05:00:24Z
@@ -1362,7 +1362,7 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	7e87d033d3	2026-12-13T00:21:19.488Z
+@mastra/client-js	cc4813311f	2026-12-14T11:58:58.280Z
 @mastra/libsql	b5f0723e30	2026-12-13T00:19:15.678Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	6db372c8ed	2026-12-13T00:19:48.113Z
@@ -3887,7 +3887,7 @@ custom-elements-manifest	1acd5deb30	2026-11-29T01:35:38Z
 cwd	3f7b053fba	2026-11-27T18:37:23Z
 cycle	8a9376301d	2026-11-27T18:37:23Z
 cypress-axe	7498adc58a	2026-11-27T18:37:23Z
-cypress-circleci-reporter	73e0add001	2026-11-27T18:37:23Z
+cypress-circleci-reporter	cca4616641	2026-12-14T11:53:59.622Z
 cypress-fail-on-console-error	8795968f77	2026-11-27T18:37:23Z
 cypress-file-upload	0baeda91b1	2026-11-27T18:37:23Z
 cypress-plugin-api	aca0c5fa90	2026-11-27T18:37:23Z
@@ -4303,7 +4303,7 @@ fast-formula-parser	637799285c	2026-11-29T01:35:38Z
 fast-json-parse	8a9376301d	2026-11-27T18:37:23Z
 fast-json-patch	9334e41592	2026-12-08T17:45:24.557Z
 fast-json-stable-stringify	1acd5deb30	2026-11-27T18:37:23Z
-fast-json-stringify	6851ef8a41	2026-12-05T16:53:32Z
+fast-json-stringify	f92eab6e77	2026-12-14T12:10:39.110Z
 fast-jwt	3a661c09cc	2026-12-10T11:24:53.094Z
 fast-png	9d856d435e	2026-11-27T18:37:23Z
 fast-stream-to-buffer	b642f7bd9c	2026-11-27T18:37:23Z
