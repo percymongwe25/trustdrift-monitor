@@ -1,3 +1,5 @@
+@asamuzakjp/dom-selector
+pretty-ms
 recharts
 postcss-load-config
 isobject
@@ -96,11 +98,4 @@ strtok3
 node-gyp
 @bramus/specificity
 w3c-keyname
-@edge-runtime/primitives
-@solid-primitives/event-listener
-p-throttle
-@changesets/config
-postcss-custom-properties
-@react-aria/utils
-@pmmmwh/react-refresh-webpack-plugin
-@lezer/yaml
+string-argv
