@@ -881,7 +881,7 @@
 @electron/node-gyp	f75a9d1a65	2026-11-27T05:00:24Z
 @element-plus/icons-vue	722536920d	2026-11-27T05:00:24Z
 @elevenlabs/client	10b826ea3a	2026-12-11T19:53:24.480Z
-@elevenlabs/react	cd7c482f04	2026-12-11T19:54:24.252Z
+@elevenlabs/react	013ce26349	2026-12-14T11:55:35.946Z
 @eloqnt/format-json	c944e07909	2026-12-03T10:34:33Z
 @elysiajs/bearer	cb90e7b245	2026-11-27T05:00:24Z
 @elysiajs/cookie	6b68fb7261	2026-11-27T05:00:24Z
@@ -2574,8 +2574,8 @@
 @tremor/react	4b44a2ccc8	2026-11-29T01:35:38Z
 @trezor/crypto-utils	fdca1adae4	2026-11-27T08:52:51Z
 @trezor/websocket-client	fdca1adae4	2026-11-27T08:52:51Z
-@trigger.dev/build	95241c3bf5	2026-12-11T18:34:02.342Z
-@trigger.dev/schema-to-json	d3cba231cf	2026-12-11T18:34:02.020Z
+@trigger.dev/build	4fc6d373d7	2026-12-14T11:56:17.181Z
+@trigger.dev/schema-to-json	779394a6ec	2026-12-14T11:54:15.656Z
 @trpc/client	9a130149d1	2026-12-13T23:15:37.049Z
 @trpc/server	9a130149d1	2026-12-13T23:15:51.466Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z

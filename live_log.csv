@@ -15826,3 +15826,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T11:33:05Z,2026-12-14T11:25:57Z,7.1,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261214111846,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T11:33:06Z,2026-12-14T11:15:15Z,17.8,@supabase/cli-linux-x64-musl,3.7.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T11:33:06Z,2026-12-14T11:17:21Z,15.7,@supabase/cli-linux-x64-musl,4.0.0-next.118,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T12:02:39Z,2026-12-14T11:56:17Z,6.4,@trigger.dev/build,4.9.8-envvars-rehearsal.20261214115011,OK,line,3,0,att_dropped,GitHub Actions,True,False,30.0
+2026-12-14T12:02:39Z,2026-12-14T11:55:35Z,7.1,@elevenlabs/react,1.26.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T12:02:40Z,2026-12-14T11:54:15Z,8.4,@trigger.dev/schema-to-json,4.9.8-envvars-rehearsal.20261214115011,OK,line,3,0,att_dropped,GitHub Actions,True,False,30.0
