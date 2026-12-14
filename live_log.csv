@@ -15887,3 +15887,45 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T14:02:43Z,2026-12-14T12:07:34Z,115.2,mastra,1.43.1-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T14:02:43Z,2026-12-14T13:14:40Z,48.0,mastra,0.0.0-evented-engine-beta-20261214125947,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T14:02:54Z,2026-12-14T12:46:35Z,76.3,@redocly/respect-core,0.0.0-snapshot.1797252061,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T14:05:15Z,2026-12-14T14:02:01Z,3.2,@sentry/server-utils,10.78.1,OK,line,0,0,,sentry-bot,False,False,12.5
+2026-12-14T14:05:15Z,2026-12-14T14:01:37Z,3.6,@sentry/angular,10.78.1,OK,line,0,0,,sentry-bot,False,False,12.5
+2026-12-14T14:05:16Z,2026-12-14T13:06:05Z,59.2,@mastra/libsql,0.0.0-evented-engine-beta-20261214125947,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:17Z,2026-12-14T13:02:06Z,63.2,@css-inline/css-inline,0.28.0,OK,overall,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:18Z,2026-12-14T13:05:06Z,60.2,@css-inline/css-inline-linux-x64-gnu,0.28.0,OK,overall,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:18Z,2026-12-14T12:32:07Z,93.2,@renovatebot/base-image,14.12.1,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:18Z,2026-12-14T13:04:16Z,61.0,@mastra/client-js,0.0.0-evented-engine-beta-20261214125947,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:20Z,2026-12-14T13:01:37Z,63.7,@graphql-hive/cli,0.70.0-alpha-20261214125541-816367f2b21bfc73c0ddb96ceaa8a353132e5f1f,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:20Z,2026-12-14T13:17:53Z,47.5,@graphql-hive/cli,0.70.0-rc-20261214131527-ec152344ed0b6262f8187b6b689dd3e0f3d9f736,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:24Z,2026-12-14T13:41:45Z,23.6,@remotion/lambda,4.0.550,OK,line,0,0,,jonny,False,False,12.5
+2026-12-14T14:05:27Z,2026-12-14T12:45:22Z,80.1,@astryxdesign/cli,0.7.25-canary.g4096746,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:29Z,2026-12-14T13:02:08Z,63.3,@css-inline/css-inline-linux-x64-musl,0.28.0,OK,overall,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:29Z,2026-12-14T12:53:36Z,71.9,@medusajs/cache-redis,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:29Z,2026-12-14T12:53:39Z,71.8,@medusajs/event-bus-redis,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:30Z,2026-12-14T12:55:06Z,70.4,@medusajs/cache-inmemory,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:30Z,2026-12-14T13:06:15Z,59.3,@medusajs/event-bus-local,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:30Z,2026-12-14T12:55:19Z,70.2,@medusajs/file-s3,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:31Z,2026-12-14T12:54:06Z,71.4,@medusajs/api-key,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:31Z,2026-12-14T12:57:08Z,68.4,@medusajs/auth,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:32Z,2026-12-14T12:57:29Z,68.0,@medusajs/workflow-engine-redis,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:32Z,2026-12-14T12:53:29Z,72.1,@medusajs/locking-redis,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:33Z,2026-12-14T12:56:19Z,69.2,@medusajs/file-local,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:33Z,2026-12-14T12:56:10Z,69.4,@medusajs/file,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:33Z,2026-12-14T12:54:17Z,71.3,@medusajs/caching-redis,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:34Z,2026-12-14T13:32:28Z,33.1,@strapi/logger,0.0.0-experimental.74b7eb650eaa935a2f40e1d95e23d841dc48e219,OK,line,0,0,,bassel17,False,False,12.5
+2026-12-14T14:05:34Z,2026-12-14T13:31:59Z,33.6,@strapi/typescript-utils,0.0.0-experimental.74b7eb650eaa935a2f40e1d95e23d841dc48e219,OK,line,0,0,,bassel17,False,False,12.5
+2026-12-14T14:05:35Z,2026-12-14T13:04:07Z,61.5,@medusajs/test-utils,2.24.0-snapshot-20261214124617,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:36Z,2026-12-14T13:24:10Z,41.4,@datadog/mobile-react-native-session-replay,3.14.0,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:36Z,2026-12-14T13:46:20Z,19.3,@prisma/orm-family-sql,8.0.1-dev.62,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:36Z,2026-12-14T13:20:31Z,45.1,@callstack/reassure-logger,1.7.0,OK,line,0,0,,mdjastrzebski,False,False,12.5
+2026-12-14T14:05:37Z,2026-12-14T13:27:19Z,38.3,@progress/kendo-react-dateinputs,18.1.1-develop.4,OK,line,0,0,,GitHub Actions,True,False,12.5
+2026-12-14T14:05:38Z,2026-12-14T12:59:16Z,66.4,@genspark/cli,1.16.7,OK,line,0,0,,kira.mainfunc.ai,False,False,12.5
+2026-12-14T14:05:38Z,2026-12-14T12:55:29Z,70.2,cypress-circleci-reporter,0.6.1,OK,overall,0,0,,ksocha,False,False,12.5
+2026-12-14T14:05:39Z,2026-12-14T13:46:31Z,19.1,react-devtools-core,8.0.1,OK,overall,0,0,,hoxyq,False,False,12.5
+2026-12-14T14:05:39Z,2026-12-14T13:12:52Z,52.8,supabase,4.0.0-next.121,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-14T14:05:42Z,2026-12-14T13:18:17Z,47.4,@walletconnect/sign-client,2.26.2,OK,line,0,0,,reown-npm-org,False,True,12.5
+2026-12-14T14:05:42Z,2026-12-14T13:38:03Z,27.7,@walletconnect/sign-client,2.26.3-canary-0,OK,line,0,0,,reown-npm-org,False,True,12.5
+2026-12-14T14:05:43Z,2026-12-14T13:46:12Z,19.5,@remotion/renderer,4.0.550,OK,line,0,0,,jonny,False,False,12.5
+2026-12-14T14:05:45Z,2026-12-14T13:40:52Z,24.9,@remotion/bundler,4.0.550,OK,line,0,0,,jonny,False,False,12.5
+2026-12-14T14:05:47Z,2026-12-14T13:40:45Z,25.0,@remotion/web-renderer,4.0.550,OK,line,0,0,,jonny,False,False,12.5
+2026-12-14T14:05:48Z,2026-12-14T13:40:10Z,25.6,@remotion/studio-server,4.0.550,OK,line,0,0,,jonny,False,False,12.5
+2026-12-14T14:05:49Z,2026-12-14T14:04:12Z,1.6,@pulumi/docker-build,0.1.0-alpha.1797255565,OK,line,0,0,,GitHub Actions,True,True,12.5
