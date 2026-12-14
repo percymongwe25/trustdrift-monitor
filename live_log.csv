@@ -16263,3 +16263,30 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T21:02:59Z,2026-12-14T20:59:09Z,3.8,@generaltranslation/api,12.0.0-samsara.21,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-14T21:02:59Z,2026-12-14T19:51:32Z,71.4,@aws-sdk/dsql-signer,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-14T21:02:59Z,2026-12-14T20:02:23Z,60.6,circuit-json,0.0.572,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:40Z,2026-12-14T20:28:34Z,64.1,@buoy-gg/highlight-updates,7.0.111,OK,line,0,0,,lovesworking,False,False,30.0
+2026-12-14T21:32:40Z,2026-12-14T21:31:07Z,1.5,@buoy-gg/highlight-updates,7.0.112,OK,line,0,0,,lovesworking,False,False,30.0
+2026-12-14T21:32:40Z,2026-12-14T20:14:14Z,78.4,@clerk/react-router,3.7.22-canary.v20261214200533,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:40Z,2026-12-14T21:27:50Z,4.8,@clerk/react-router,3.7.22-canary.v20261214212315,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:41Z,2026-12-14T20:06:29Z,86.2,@materializeinc/sql-pretty,26.56.0-dev.0.25997,OK,line,0,0,,def-,False,False,30.0
+2026-12-14T21:32:41Z,2026-12-14T20:47:09Z,45.5,@materializeinc/sql-pretty,26.56.0-dev.0.25998,OK,line,0,0,,def-,False,False,30.0
+2026-12-14T21:32:41Z,2026-12-14T20:55:28Z,37.2,@materializeinc/sql-pretty,26.56.0-dev.0.25999,OK,line,0,0,,def-,False,False,30.0
+2026-12-14T21:32:41Z,2026-12-14T21:01:41Z,31.0,@materializeinc/sql-pretty,26.56.0-dev.0.26000,OK,line,0,0,,def-,False,False,30.0
+2026-12-14T21:32:41Z,2026-12-14T21:22:57Z,9.7,@materializeinc/sql-pretty,26.56.0-dev.0.26001,OK,line,0,0,,def-,False,False,30.0
+2026-12-14T21:32:42Z,2026-12-14T21:17:25Z,15.3,resend,6.45.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:42Z,2026-12-14T20:02:20Z,90.4,@aws-sdk/client-ssm,3.1190.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-14T21:32:46Z,2026-12-14T20:22:17Z,70.5,viem,0.0.0-059cea954c75a129ba24d032759e46f95b5b070f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:46Z,2026-12-14T20:31:32Z,61.2,viem,0.0.0-pr-5839-3e3273a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:48Z,2026-12-14T20:19:16Z,73.5,supabase,3.7.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:48Z,2026-12-14T21:06:26Z,26.4,supabase,4.0.0-next.126,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:48Z,2026-12-14T21:15:37Z,17.2,supabase,3.7.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:51Z,2026-12-14T20:12:14Z,80.6,@supabase/cli-linux-x64,3.7.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:51Z,2026-12-14T20:13:48Z,79.0,@supabase/cli-linux-x64,4.0.0-next.126,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:51Z,2026-12-14T21:05:16Z,27.6,@supabase/cli-linux-x64,3.7.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:51Z,2026-12-14T20:13:18Z,79.6,@clerk/react,6.22.2-canary.v20261214200533,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:51Z,2026-12-14T21:31:52Z,1.0,@clerk/react,6.22.2-canary.v20261214212315,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:52Z,2026-12-14T21:21:23Z,11.5,@vercel/gatsby-plugin-vercel-builder,2.2.99-snapshot-56b272ca0594,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-14T21:32:52Z,2026-12-14T21:28:02Z,4.8,workflow,5.11.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:54Z,2026-12-14T20:13:48Z,79.1,@supabase/cli-linux-x64-musl,4.0.0-next.126,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:54Z,2026-12-14T20:17:18Z,75.6,@supabase/cli-linux-x64-musl,3.7.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:54Z,2026-12-14T21:05:13Z,27.7,@supabase/cli-linux-x64-musl,3.7.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-14T21:32:54Z,2026-12-14T21:18:31Z,14.4,@testcontainers/redis,12.2.3,OK,line,0,0,,cristianrgreco,False,False,30.0
