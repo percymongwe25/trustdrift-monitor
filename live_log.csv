@@ -16673,3 +16673,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T13:03:02Z,2026-12-15T11:49:30Z,73.5,supabase,4.0.0-next.128,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T13:03:02Z,2026-12-15T11:55:50Z,67.2,supabase,3.7.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T13:03:02Z,2026-12-15T12:11:36Z,51.4,supabase,4.0.0-next.129,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T13:32:39Z,2026-12-15T12:59:57Z,32.7,unplugin,3.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T13:32:40Z,2026-12-15T12:43:10Z,49.5,@supabase/postgrest-js,2.120.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T13:32:41Z,2026-12-15T11:46:04Z,106.6,@supabase/cli-linux-x64,4.0.0-next.128,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T13:32:41Z,2026-12-15T11:50:50Z,101.8,@supabase/cli-linux-x64,3.7.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T13:32:41Z,2026-12-15T12:09:27Z,83.2,@supabase/cli-linux-x64,4.0.0-next.129,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T13:32:41Z,2026-12-15T12:24:15Z,68.4,@next/bundle-analyzer,16.6.0-canary.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T13:32:42Z,2026-12-15T12:51:45Z,40.9,@redocly/cli,2.93.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T13:32:44Z,2026-12-15T12:08:59Z,83.8,@openclaw/brave-plugin,2026.12.15-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T13:32:44Z,2026-12-15T12:43:13Z,49.5,groq,7.1.0-next.80,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T13:32:45Z,2026-12-15T12:08:30Z,84.3,@supabase/cli-linux-x64-musl,4.0.0-next.129,OK,line,0,0,,GitHub Actions,True,True,30.0

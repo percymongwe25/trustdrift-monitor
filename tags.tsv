@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	093cc9ee70	2026-12-10T23:42:08.825Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	3d0fa2870e	2026-12-14T23:49:49.706Z
+@next/bundle-analyzer	e10489dd44	2026-12-15T12:24:15.017Z
 @next/env	e10489dd44	2026-12-15T12:23:02.293Z
 @next/eslint-plugin-next	e10489dd44	2026-12-15T12:24:10.774Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	708aaf45aa	2026-12-15T07:49:31.419Z
+@openclaw/brave-plugin	6dc7259586	2026-12-15T12:08:59.078Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -1940,7 +1940,7 @@
 @redis/time-series	a684504361	2026-12-03T11:11:48Z
 @redocly/ajv	a6e650ecee	2026-11-27T08:52:51Z
 @redocly/api-docs	7094ab10e8	2026-11-27T14:30:35Z
-@redocly/cli	80fa24333d	2026-12-14T16:47:18.245Z
+@redocly/cli	495d9009e3	2026-12-15T12:51:45.896Z
 @redocly/cli-otel	73e0add001	2026-12-10T12:01:33.272Z
 @redocly/mock-server	79c8b2c109	2026-12-10T16:32:00.094Z
 @redocly/openapi-core	495d9009e3	2026-12-15T12:48:44.375Z
@@ -2359,11 +2359,11 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	63c5630002	2026-12-15T11:35:27.839Z
-@supabase/cli-linux-x64-musl	d93941ac5e	2026-12-15T11:50:52.123Z
+@supabase/cli-linux-x64	fa0943fdbd	2026-12-15T12:09:27.857Z
+@supabase/cli-linux-x64-musl	fa0943fdbd	2026-12-15T12:08:30.141Z
 @supabase/gotrue-js	df3629ca87	2026-11-30T11:56:20Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
-@supabase/postgrest-js	1af2480195	2026-11-30T11:56:07Z
+@supabase/postgrest-js	e644bc7b7e	2026-12-15T12:43:10.745Z
 @supabase/server	2ddfcc40f9	2026-12-01T11:20:02Z
 @supabase/ssr	3a10d744ab	2026-11-27T08:52:51Z
 @supercharge/promise-pool	4b3291d985	2026-11-27T08:52:51Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	9c00bc7889	2026-12-07T09:32:53Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	8e6d6aa757	2026-12-15T07:13:49.975Z
+groq	f814bccc92	2026-12-15T12:43:13.854Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -6760,7 +6760,7 @@ unixify	b642f7bd9c	2026-11-28T01:43:37Z
 unleash-client	abcafddf58	2026-11-28T01:43:37Z
 unpic	f51f0459b9	2026-11-28T01:43:37Z
 unpipe	b642f7bd9c	2026-11-28T01:43:37Z
-unplugin	414feec4a0	2026-11-28T01:43:37Z
+unplugin	6dc13673b9	2026-12-15T12:59:57.688Z
 unplugin-vue	fee997cb3a	2026-11-28T01:43:37Z
 unplugin-vue-components	91dcf7ad10	2026-11-28T01:43:37Z
 unplugin-vue-define-options	c136781c82	2026-11-28T01:43:37Z
