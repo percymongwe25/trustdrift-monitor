@@ -16475,3 +16475,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T04:32:57Z,2026-12-15T04:30:27Z,2.5,@fluentui/react-image,0.0.0-nightly-20261215-0407.1,OK,line,0,0,,uifabricteam,False,False,30.0
 2026-12-15T04:32:59Z,2026-12-15T04:26:09Z,6.8,@tapjs/test,4.4.12,OK,line,0,0,,isaacs,False,False,30.0
 2026-12-15T04:33:01Z,2026-12-15T04:26:47Z,6.2,tap,21.8.2,OK,line,0,0,,isaacs,False,False,30.0
+2026-12-15T05:02:39Z,2026-12-15T04:41:41Z,21.0,@react-native/babel-plugin-codegen,0.90.0-nightly-20261215-f98910d35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T05:02:39Z,2026-12-15T03:42:03Z,80.6,@astryxdesign/cli,0.7.26-canary.g7f9f07b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T05:02:39Z,2026-12-15T04:41:46Z,20.9,@astryxdesign/cli,0.7.26-canary.g7d858ff,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T05:02:41Z,2026-12-15T03:41:43Z,81.0,@docusaurus/plugin-client-redirects,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T05:02:42Z,2026-12-15T04:17:37Z,45.1,@uppy/image-editor,5.0.2,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T05:02:42Z,2026-12-15T03:58:46Z,63.9,@prisma/orm-family-sql,8.0.1-dev.65,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T05:02:42Z,2026-12-15T04:27:26Z,35.3,@tapjs/reporter,4.5.2,OK,line,0,0,,isaacs,False,False,30.0
+2026-12-15T05:02:42Z,2026-12-15T04:26:27Z,36.3,@tapjs/node-serialize,4.3.14,OK,line,0,0,,isaacs,False,False,30.0
+2026-12-15T05:02:43Z,2026-12-15T04:26:35Z,36.1,@tapjs/typescript,3.5.14,OK,line,0,0,,isaacs,False,False,30.0
+2026-12-15T05:02:43Z,2026-12-15T03:50:18Z,72.4,@clerk/react-router,3.7.22-canary.v20261215034424,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T05:02:44Z,2026-12-15T04:43:07Z,19.6,@react-native/community-cli-plugin,0.90.0-nightly-20261215-f98910d35,OK,line,0,0,,GitHub Actions,True,True,30.0
