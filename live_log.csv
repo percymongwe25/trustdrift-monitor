@@ -16392,3 +16392,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T01:02:40Z,2026-12-15T00:04:19Z,58.3,@materializeinc/sql-pretty,26.56.0-dev.0.26002,OK,line,0,0,,def-,False,False,30.0
 2026-12-15T01:02:40Z,2026-12-15T00:05:21Z,57.3,@materializeinc/sql-pretty,26.56.0-dev.0.26003,OK,line,0,0,,def-,False,False,30.0
 2026-12-15T01:02:41Z,2026-12-15T01:00:00Z,2.7,@github/copilot-language-server-darwin-arm64,1.580.3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T01:32:38Z,2026-12-15T01:20:05Z,12.6,msw,3.0.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T01:32:40Z,2026-12-15T01:07:46Z,24.9,@supabase/cli-linux-x64,3.7.0-beta.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T01:32:40Z,2026-12-15T01:09:16Z,23.4,@supabase/cli-linux-x64,4.0.0-next.127,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T01:32:40Z,2026-12-15T00:02:46Z,89.9,@typescript-eslint/rule-tester,8.76.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T01:32:41Z,2026-12-15T01:07:48Z,24.9,@supabase/cli-linux-x64-musl,3.7.0-beta.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T01:32:41Z,2026-12-15T01:09:50Z,22.9,@supabase/cli-linux-x64-musl,4.0.0-next.127,OK,line,0,0,,GitHub Actions,True,True,30.0
