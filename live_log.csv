@@ -17095,3 +17095,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T19:33:23Z,2026-12-15T19:04:35Z,28.8,@turbo/darwin-arm64,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T19:33:24Z,2026-12-15T19:01:52Z,31.5,turbo-ignore,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T19:33:24Z,2026-12-15T19:01:42Z,31.7,eslint-config-turbo,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T20:02:39Z,2026-12-15T19:48:15Z,14.4,@aws-sdk/token-providers,3.1191.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-15T20:02:44Z,2026-12-15T19:47:40Z,15.1,@aws-sdk/client-s3,3.1191.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-15T20:02:51Z,2026-12-15T19:55:03Z,7.8,@aws-sdk/client-sts,3.1191.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-15T20:02:54Z,2026-12-15T19:55:57Z,6.9,@aws-sdk/client-sso,3.1191.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-15T20:02:54Z,2026-12-15T19:48:05Z,14.8,@aws-sdk/client-bedrock-runtime,3.1191.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-15T20:02:55Z,2026-12-15T19:49:38Z,13.3,@electron-forge/maker-zip,8.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T20:02:56Z,2026-12-15T19:19:13Z,43.7,@neon/config,1.15.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T20:02:56Z,2026-12-15T19:51:40Z,11.3,@electron-forge/template-webpack,8.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T20:02:57Z,2026-12-15T19:50:32Z,12.4,@electron-forge/template-base,8.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T20:02:57Z,2026-12-15T19:49:48Z,13.2,@electron-forge/template-vite,8.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T20:02:58Z,2026-12-15T19:49:56Z,13.0,@aws-sdk/client-config-service,3.1191.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-15T20:02:58Z,2026-12-15T20:01:20Z,1.6,mint,4.3.173,OK,line,0,0,,GitHub Actions,True,False,30.0

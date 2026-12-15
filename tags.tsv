@@ -265,7 +265,7 @@
 @aws-sdk/client-api-gateway	428ff1aa73	2026-12-14T19:53:14.052Z
 @aws-sdk/client-athena	40a79345ac	2026-12-14T19:55:36.153Z
 @aws-sdk/client-bedrock	f7756f94c6	2026-12-14T19:53:41.288Z
-@aws-sdk/client-bedrock-runtime	f7756f94c6	2026-12-14T19:53:47.218Z
+@aws-sdk/client-bedrock-runtime	fcb0db636c	2026-12-15T19:48:05.663Z
 @aws-sdk/client-cloudformation	6e7ccea3f1	2026-12-14T19:54:02.767Z
 @aws-sdk/client-cloudfront	29bdd26012	2026-12-14T19:55:10.967Z
 @aws-sdk/client-cloudtrail	40a79345ac	2026-12-14T19:54:08.891Z
@@ -274,7 +274,7 @@
 @aws-sdk/client-codebuild	40a79345ac	2026-12-14T19:53:46.698Z
 @aws-sdk/client-cognito-identity	40a79345ac	2026-12-14T19:54:02.439Z
 @aws-sdk/client-cognito-identity-provider	40a79345ac	2026-12-14T19:55:35.100Z
-@aws-sdk/client-config-service	40a79345ac	2026-12-14T19:54:35.120Z
+@aws-sdk/client-config-service	19272f1b96	2026-12-15T19:49:56.548Z
 @aws-sdk/client-dynamodb	40a79345ac	2026-12-14T19:55:43.918Z
 @aws-sdk/client-ec2	54461d12c2	2026-12-14T20:00:26.046Z
 @aws-sdk/client-ecr	40a79345ac	2026-12-14T19:54:49.637Z
@@ -289,7 +289,7 @@
 @aws-sdk/client-lambda	428ff1aa73	2026-12-14T19:58:38.029Z
 @aws-sdk/client-personalize-events	9bcb579e80	2026-12-14T19:57:05.595Z
 @aws-sdk/client-rds	e4cdbef307	2026-12-14T20:00:14.585Z
-@aws-sdk/client-s3	d19864e6f3	2026-12-14T19:54:50.149Z
+@aws-sdk/client-s3	b131398f19	2026-12-15T19:47:40.882Z
 @aws-sdk/client-scheduler	f7756f94c6	2026-12-14T20:00:56.642Z
 @aws-sdk/client-secrets-manager	40a79345ac	2026-12-14T19:58:54.954Z
 @aws-sdk/client-ses	e4cdbef307	2026-12-14T20:02:04.139Z
@@ -298,9 +298,9 @@
 @aws-sdk/client-sns	e4cdbef307	2026-12-14T19:59:10.982Z
 @aws-sdk/client-sqs	e4cdbef307	2026-12-14T20:01:19.653Z
 @aws-sdk/client-ssm	40a79345ac	2026-12-14T20:02:20.352Z
-@aws-sdk/client-sso	7f642da286	2026-12-14T19:58:46.224Z
+@aws-sdk/client-sso	d4c8ce550f	2026-12-15T19:55:57.351Z
 @aws-sdk/client-sso-oidc	9bcb579e80	2026-12-14T20:01:25.563Z
-@aws-sdk/client-sts	e4cdbef307	2026-12-14T19:59:23.263Z
+@aws-sdk/client-sts	bd2dd1ccce	2026-12-15T19:55:03.994Z
 @aws-sdk/client-textract	428ff1aa73	2026-12-14T20:01:32.710Z
 @aws-sdk/credential-provider-http	a98a58b525	2026-12-14T19:51:41.694Z
 @aws-sdk/credential-provider-sso	e29f8e96b1	2026-12-14T19:51:48.578Z
@@ -310,7 +310,7 @@
 @aws-sdk/middleware-sdk-api-gateway	b6635e1f55	2026-12-04T19:45:48Z
 @aws-sdk/rds-signer	f7756f94c6	2026-12-14T19:53:16.747Z
 @aws-sdk/region-config-resolver	eac4c8767a	2026-12-14T19:51:55.646Z
-@aws-sdk/token-providers	f7756f94c6	2026-12-14T19:51:28.188Z
+@aws-sdk/token-providers	fcb0db636c	2026-12-15T19:48:15.620Z
 @aws-sdk/util-arn-parser	656c0fa584	2026-12-14T19:52:22.338Z
 @aws-sdk/util-create-request	0863ef407e	2026-12-04T19:51:45Z
 @aws-sdk/util-dynamodb	3c55bb2f9f	2026-12-07T19:39:59Z
@@ -867,12 +867,12 @@
 @elastic/esql-parser	0959ef68a8	2026-11-28T09:41:03Z
 @elastic/eui-test-helpers	ad3601a266	2026-11-28T09:41:03Z
 @electric-sql/pglite	94d7161eed	2026-12-08T18:14:02.125Z
-@electron-forge/maker-zip	6d44068b32	2026-11-29T01:35:38Z
+@electron-forge/maker-zip	305c7775dd	2026-12-15T19:49:38.399Z
 @electron-forge/plugin-webpack	6d44068b32	2026-11-28T09:41:03Z
-@electron-forge/template-base	6d44068b32	2026-11-28T09:41:03Z
-@electron-forge/template-vite	6d44068b32	2026-11-28T09:41:03Z
+@electron-forge/template-base	305c7775dd	2026-12-15T19:50:32.180Z
+@electron-forge/template-vite	305c7775dd	2026-12-15T19:49:48.379Z
 @electron-forge/template-vite-typescript	c61d9d5c97	2026-11-29T01:35:38Z
-@electron-forge/template-webpack	6d44068b32	2026-11-29T01:35:38Z
+@electron-forge/template-webpack	305c7775dd	2026-12-15T19:51:40.180Z
 @electron-forge/template-webpack-typescript	c61d9d5c97	2026-11-28T09:41:03Z
 @electron-internal/extract-zip	cf2cea38c3	2026-12-01T22:09:22Z
 @electron-toolkit/eslint-config-prettier	5fe8a8fa86	2026-11-28T09:41:03Z
@@ -1519,7 +1519,7 @@
 @native-html/transient-render-engine	dfd1adac99	2026-11-27T05:00:24Z
 @neoconfetti/react	b642f7bd9c	2026-11-29T01:35:38Z
 @neon/auth	f128bbf670	2026-11-27T05:00:24Z
-@neon/config	4a74bc71cc	2026-12-15T02:09:14.668Z
+@neon/config	76e16fcb15	2026-12-15T19:19:13.196Z
 @neondatabase/api-client	00477211de	2026-11-27T05:00:24Z
 @neondatabase/auth	5210ed2d61	2026-11-27T05:00:24Z
 @neondatabase/auth-ui	dfe3273f80	2026-11-27T05:00:24Z
@@ -5220,7 +5220,7 @@ minimizer-webpack-plugin	c332afe600	2026-12-15T01:57:40.936Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
-mint	59486fa3cd	2026-12-15T18:28:58.976Z
+mint	378411b9ec	2026-12-15T20:01:20.988Z
 mitt	22db5c53a8	2026-11-29T01:35:38Z
 mjml-image	def6b8fd12	2026-11-29T01:35:38Z
 mjml-migrate	bc6f1edb98	2026-11-27T18:37:23Z
