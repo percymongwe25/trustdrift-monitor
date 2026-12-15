@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	aceefd952d	2026-12-15T04:41:46.575Z
+@astryxdesign/cli	b3e9f90a54	2026-12-15T05:48:37.187Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	f1ac5176be	2026-12-14T06:22:25.686Z
+@ionic/angular	1d15fc6c6f	2026-12-15T06:17:33.358Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1713,9 +1713,9 @@
 @panva/hkdf	3da1a629af	2026-11-27T05:00:24Z
 @parcel/transformer-babel	2723663dba	2026-11-29T18:41:26Z
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
-@payloadcms/plugin-redirects	f7a4a9601e	2026-12-14T21:51:41.634Z
+@payloadcms/plugin-redirects	0afd9dd2c7	2026-12-15T07:26:22.733Z
 @payloadcms/plugin-search	f7a4a9601e	2026-12-14T21:52:05.553Z
-@payloadcms/plugin-seo	f7a4a9601e	2026-12-14T21:52:13.073Z
+@payloadcms/plugin-seo	0afd9dd2c7	2026-12-15T07:25:18.435Z
 @peculiar/json-schema	ada7a57f4e	2026-11-27T05:00:24Z
 @percy/cli	9e2df2e989	2026-12-09T08:45:18.247Z
 @percy/cli-app	9e2df2e989	2026-12-09T08:45:38.092Z
@@ -2157,7 +2157,7 @@
 @size-limit/file	c8ab3b7f8d	2026-11-27T08:52:51Z
 @size-limit/webpack	c8ab3b7f8d	2026-11-27T08:52:51Z
 @slack/web-api	3568a5b99d	2026-12-11T04:58:28.715Z
-@slidev/parser	e95bd2a210	2026-12-14T02:01:15.484Z
+@slidev/parser	20bd810d46	2026-12-15T05:05:28.237Z
 @slorber/static-site-generator-webpack-plugin	d10240b030	2026-11-27T08:52:51Z
 @smithy/config-resolver	8ef9104c19	2026-11-27T08:52:51Z
 @smithy/eventstream-serde-config-resolver	c6abcbec62	2026-11-29T01:35:38Z
