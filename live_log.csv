@@ -17278,3 +17278,42 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T22:33:01Z,2026-12-15T20:51:34Z,101.5,@backstage/config-loader,1.11.6,OK,line,0,0,,patriko,False,False,30.0
 2026-12-15T22:33:02Z,2026-12-15T19:04:39Z,208.4,@bundle-stats/cli-utils,5.0.0-alpha.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T22:33:02Z,2026-12-15T21:06:58Z,86.1,@backstage/plugin-events-node,0.5.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:02:51Z,2026-12-15T20:33:20Z,149.5,@mastra/client-js,1.66.0-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:02:52Z,2026-12-15T20:54:07Z,128.8,@graphql-hive/cli,0.70.2-alpha-20261215205211-d40a77e7ef4c30090ac090950bc96113873892f8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:02:52Z,2026-12-15T20:54:36Z,128.3,@graphql-hive/cli,0.70.2-alpha-20261215205202-d3aeeb7bd5de01046e04c12adffe67d231ed6103,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:02:52Z,2026-12-15T20:54:53Z,128.0,@graphql-hive/cli,0.70.2-alpha-20261215205202-f0277f6d8f829815455ecab324a90a9f9ee549f4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:02:52Z,2026-12-15T21:33:44Z,89.1,@graphql-hive/cli,0.70.2-alpha-20261215213058-67bb72b35e5b5e1dab34eb7b4965985f61fb689f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:02:52Z,2026-12-15T21:33:57Z,88.9,@graphql-hive/cli,0.70.2-alpha-20261215213053-2e3a68b55b5671ee71546de796c0a328ec282ab6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:02:55Z,2026-12-15T20:48:26Z,134.5,@backstage/backend-app-api,1.9.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:02:57Z,2026-12-15T20:59:41Z,123.3,@astryxdesign/cli,0.7.26-canary.g7dfb1fb,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:02:58Z,2026-12-15T21:04:15Z,118.7,@backstage/plugin-catalog-node,4.0.0,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-15T23:02:59Z,2026-12-15T21:27:05Z,95.9,launchdarkly-api-typescript,27.0.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T23:02:59Z,2026-12-15T20:59:23Z,123.6,@graphql-mesh/string-interpolation,0.6.4-alpha-20261215205705-eaef522610af5c1c07e5f36a3e0cf329c28b9144,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:02:59Z,2026-12-15T21:53:02Z,70.0,@graphql-mesh/string-interpolation,0.6.4-alpha-20261215214938-ca4e063543f0db3c04be5d39111026daa58d4a72,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:02:59Z,2026-12-15T22:02:52Z,60.1,@graphql-mesh/string-interpolation,0.6.4-alpha-20261215215843-39522bc033c69a65b6e750b885f45954ddeb0886,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:02:59Z,2026-12-15T23:00:03Z,2.9,@graphql-mesh/string-interpolation,0.6.4-alpha-20261215225734-b8296b18c675713b7f2b10347246587df8eb485e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:03:00Z,2026-12-15T20:55:08Z,127.9,@backstage/core-plugin-api,1.13.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:01Z,2026-12-15T20:47:08Z,135.9,@oh-my-pi/pi-coding-agent,19.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:03:05Z,2026-12-15T20:49:44Z,133.4,@backstage/cli,0.37.0,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:13Z,2026-12-15T20:53:05Z,130.1,@backstage/eslint-plugin,0.4.0,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:14Z,2026-12-15T20:52:07Z,131.1,@backstage/core-app-api,1.20.9,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:14Z,2026-12-15T22:29:32Z,33.7,@infisical/cli,0.46.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:03:14Z,2026-12-15T21:19:15Z,104.0,@backstage/test-utils,1.8.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:17Z,2026-12-15T20:52:38Z,130.6,@backstage/cli-module-new,0.1.10,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:17Z,2026-12-15T20:50:44Z,132.5,@backstage/cli-defaults,0.1.9,OK,line,0,2,young_dep,patriko,False,False,30.0
+2026-12-15T23:03:18Z,2026-12-15T20:50:31Z,132.8,@backstage/cli-module-build,0.2.0,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:18Z,2026-12-15T20:50:19Z,133.0,@backstage/cli-module-config,0.1.10,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:18Z,2026-12-15T20:51:12Z,132.1,@backstage/cli-module-test-jest,0.1.9,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:19Z,2026-12-15T20:50:35Z,132.7,@backstage/cli-module-lint,0.2.0,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:19Z,2026-12-15T20:50:38Z,132.7,@backstage/cli-module-maintenance,0.1.8,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:19Z,2026-12-15T20:51:35Z,131.7,@backstage/cli-module-migrate,0.2.4,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:19Z,2026-12-15T20:50:27Z,132.9,@backstage/cli-module-github,0.1.7,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:20Z,2026-12-15T21:36:26Z,86.9,@angular/fire,22.0.1-canary.20261215212305.sha-fc0fb34,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-15T23:03:21Z,2026-12-15T20:52:59Z,130.4,@backstage/cli-module-auth,0.1.7,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:21Z,2026-12-15T20:51:52Z,131.5,@backstage/cli-module-info,0.1.7,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:22Z,2026-12-15T20:52:37Z,130.7,@backstage/cli-module-translations,0.1.7,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:22Z,2026-12-15T21:11:26Z,111.9,@backstage/plugin-proxy-backend,0.6.21,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:22Z,2026-12-15T21:10:41Z,112.7,@backstage/plugin-proxy-node,0.1.22,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:03:23Z,2026-12-15T22:21:05Z,42.3,@clerk/react-router,3.7.23-canary.v20261215221536,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:03:23Z,2026-12-15T21:35:54Z,87.5,@materializeinc/sql-pretty,26.56.0-dev.0.26015,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T23:03:24Z,2026-12-15T21:21:47Z,101.6,@techdocs/cli,1.15.1,OK,line,0,0,,patriko,False,False,30.0
