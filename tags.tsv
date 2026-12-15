@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	413ab76011	2026-12-14T23:38:23.597Z
+@clerk/react	75d02195e4	2026-12-15T02:22:08.675Z
 @clerk/react-router	d33107edb7	2026-12-15T01:51:17.748Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -3626,7 +3626,7 @@ caniuse-lite	e6617bcb85	2026-12-12T08:27:59.204Z
 canonicalize	3939af18b8	2026-11-27T18:37:23Z
 canvas-color-tracker	e4fafcf5f3	2026-11-27T18:37:23Z
 capnweb	27398074a7	2026-12-10T20:08:03.637Z
-case	6c1513a85d	2026-11-27T18:37:23Z
+case	813fc6ca2a	2026-12-15T01:45:24.154Z
 case-sensitive-paths-webpack-plugin	8faa8c5798	2026-11-27T18:37:23Z
 cashaddrjs	6488e364fd	2026-11-27T18:37:23Z
 cbor-extract	e1763e8a44	2026-11-27T18:37:23Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	a3dcd8cc39	2026-12-14T21:15:37.253Z
+supabase	3cf773bdf0	2026-12-15T01:15:14.012Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	2139c92eff	2026-12-14T23:23:20.653Z
+viem	8008ba9810	2026-12-15T02:28:08.944Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -7063,7 +7063,7 @@ yaml-diff-patch	0ff4cd303a	2026-11-29T01:35:38Z
 yaml-eslint-parser	9e2d3ebfcc	2026-11-28T09:41:03Z
 yaml-front-matter	69424e01c9	2026-11-28T09:41:03Z
 yaml-js	acb6110978	2026-11-28T09:41:03Z
-yaml-language-server	78cab5cb84	2026-12-10T20:57:29.847Z
+yaml-language-server	0a12b1a354	2026-12-15T01:32:35.798Z
 yaml-lint	7498adc58a	2026-11-28T09:41:03Z
 yaml-loader	18ce6c8279	2026-11-28T09:41:03Z
 yaml-to-momoa	32e66ce198	2026-11-28T09:41:03Z
