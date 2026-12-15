@@ -17065,3 +17065,33 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T19:03:15Z,2026-12-15T18:07:11Z,56.1,@infisical/cli,0.45.22,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T19:03:15Z,2026-12-15T19:00:19Z,2.9,@uiw/react-color-name,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T19:03:15Z,2026-12-15T18:55:46Z,7.5,windmill-client,1.910.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:32:40Z,2026-12-15T18:55:01Z,37.6,next,16.5.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:05Z,2026-12-15T19:05:13Z,27.9,@aws-crypto/supports-web-crypto,6.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:05Z,2026-12-15T19:03:52Z,29.2,turbo,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:08Z,2026-12-15T19:04:37Z,28.5,@aws-crypto/sha256-browser,6.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:08Z,2026-12-15T19:04:27Z,28.7,@aws-crypto/crc32,6.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:09Z,2026-12-15T19:26:33Z,6.6,metro-cache,0.87.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:09Z,2026-12-15T19:26:44Z,6.4,metro-config,0.87.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:10Z,2026-12-15T19:26:37Z,6.5,metro-cache-key,0.87.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:10Z,2026-12-15T19:26:25Z,6.8,metro-babel-transformer,0.87.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:11Z,2026-12-15T19:28:47Z,4.4,metro-file-map,0.87.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:11Z,2026-12-15T19:04:27Z,28.7,@aws-crypto/crc32c,6.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:11Z,2026-12-15T18:29:59Z,63.2,@clerk/react-router,3.7.23-canary.v20261215182455,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:11Z,2026-12-15T19:02:06Z,31.1,@clerk/react-router,3.7.23-canary.v20261215185756,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:11Z,2026-12-15T19:22:51Z,10.3,@clerk/react-router,3.7.23-canary.v20261215191808,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:13Z,2026-12-15T18:45:23Z,47.8,@materializeinc/sql-pretty,26.56.0-dev.0.26009,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T19:33:13Z,2026-12-15T19:05:48Z,27.4,@materializeinc/sql-pretty,26.56.0-dev.0.26010,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T19:33:13Z,2026-12-15T19:21:00Z,12.2,@materializeinc/sql-pretty,26.56.0-dev.0.26011,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T19:33:14Z,2026-12-15T18:48:19Z,44.9,@redocly/openapi-core,0.0.0-snapshot.1797360362,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:15Z,2026-12-15T19:10:28Z,22.8,viem,0.0.0-pr-5870-aa68ca3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:17Z,2026-12-15T19:11:36Z,21.7,@google-cloud/cloud-sql-connector,1.13.2,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-15T19:33:18Z,2026-12-15T18:42:54Z,50.4,@next/bundle-analyzer,16.5.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:18Z,2026-12-15T19:00:50Z,32.5,@turbo/linux-arm64,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:19Z,2026-12-15T18:53:10Z,40.2,@redocly/cli,0.0.0-snapshot.1797360362,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:21Z,2026-12-15T19:02:58Z,30.4,@clerk/react,6.22.3-canary.v20261215185756,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:21Z,2026-12-15T19:23:21Z,10.0,@clerk/react,6.22.3-canary.v20261215191808,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:22Z,2026-12-15T18:59:01Z,34.4,@lovable.dev/vite-tanstack-config,2.31.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T19:33:23Z,2026-12-15T19:02:36Z,30.8,eslint-plugin-turbo,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:23Z,2026-12-15T19:04:35Z,28.8,@turbo/darwin-arm64,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:24Z,2026-12-15T19:01:52Z,31.5,turbo-ignore,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:33:24Z,2026-12-15T19:01:42Z,31.7,eslint-config-turbo,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
