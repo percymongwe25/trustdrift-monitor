@@ -17239,3 +17239,42 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T22:02:54Z,2026-12-15T19:49:34Z,133.3,@aws-sdk/client-cloudtrail,3.1191.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-15T22:02:54Z,2026-12-15T21:37:45Z,25.2,@zag-js/date-input,2.0.0-next.7,OK,line,0,0,,segunadebayo,False,False,30.0
 2026-12-15T22:02:55Z,2026-12-15T20:40:13Z,82.7,mastra,1.44.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:40Z,2026-12-15T22:15:52Z,16.8,@typescript-eslint/types,8.76.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:40Z,2026-12-15T22:26:23Z,6.3,@typescript-eslint/types,8.76.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:41Z,2026-12-15T22:16:54Z,15.8,@typescript-eslint/typescript-estree,8.76.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:41Z,2026-12-15T22:26:02Z,6.6,@typescript-eslint/typescript-estree,8.76.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:43Z,2026-12-15T22:16:47Z,15.9,@typescript-eslint/visitor-keys,8.76.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:43Z,2026-12-15T22:25:05Z,7.6,@typescript-eslint/visitor-keys,8.76.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:43Z,2026-12-15T22:17:00Z,15.7,@typescript-eslint/scope-manager,8.76.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:43Z,2026-12-15T22:26:37Z,6.1,@typescript-eslint/scope-manager,8.76.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:44Z,2026-12-15T22:17:34Z,15.2,@typescript-eslint/utils,8.76.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:44Z,2026-12-15T22:26:12Z,6.5,@typescript-eslint/utils,8.76.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:44Z,2026-12-15T22:16:14Z,16.5,@typescript-eslint/parser,8.76.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:44Z,2026-12-15T22:25:21Z,7.4,@typescript-eslint/parser,8.76.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:46Z,2026-12-15T22:17:10Z,15.6,@typescript-eslint/type-utils,8.76.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:46Z,2026-12-15T22:25:26Z,7.3,@typescript-eslint/type-utils,8.76.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:47Z,2026-12-15T22:15:56Z,16.8,@typescript-eslint/project-service,8.76.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:47Z,2026-12-15T22:25:06Z,7.7,@typescript-eslint/project-service,8.76.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:47Z,2026-12-15T22:16:53Z,15.9,@typescript-eslint/eslint-plugin,8.76.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:47Z,2026-12-15T22:25:57Z,6.8,@typescript-eslint/eslint-plugin,8.76.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:49Z,2026-12-15T22:17:25Z,15.4,typescript-eslint,8.76.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:49Z,2026-12-15T22:25:41Z,7.1,typescript-eslint,8.76.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:49Z,2026-12-15T21:09:35Z,83.2,@depot/cli,0.0.1-cli.2.103.51,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:49Z,2026-12-15T21:31:17Z,61.5,@depot/cli,0.0.1-cli.2.103.52,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:50Z,2026-12-15T20:51:41Z,101.1,@backstage/cli-common,0.4.0,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-15T22:32:50Z,2026-12-15T20:51:26Z,101.4,@backstage/config,1.3.12,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T22:32:50Z,2026-12-15T22:19:39Z,13.2,@openai/codex-responses-api-proxy,0.178.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:32:51Z,2026-12-15T20:53:13Z,99.6,@backstage/backend-plugin-api,1.12.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T22:32:52Z,2026-12-15T20:49:35Z,103.3,@backstage/catalog-client,1.16.5,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T22:32:52Z,2026-12-15T20:03:20Z,149.5,@mintlify/cli,4.1.173,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T22:32:52Z,2026-12-15T20:20:49Z,132.0,@mintlify/cli,4.1.174,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T22:32:57Z,2026-12-15T21:11:05Z,81.9,@google/gemini-cli,0.75.0-preview.0,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-15T22:32:57Z,2026-12-15T21:22:01Z,70.9,@google/gemini-cli,0.74.0,OK,overall,0,0,,google-wombot,False,False,30.0
+2026-12-15T22:32:59Z,2026-12-15T20:33:25Z,119.6,@mastra/libsql,1.35.0-alpha.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:33:00Z,2026-12-15T22:23:43Z,9.3,@dynamic-labs/sdk-api-core,0.241.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T22:33:00Z,2026-12-15T20:20:51Z,132.1,mint,4.3.174,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T22:33:00Z,2026-12-15T19:04:21Z,208.6,@bundle-stats/plugin-webpack-filter,5.0.0-alpha.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:33:01Z,2026-12-15T19:04:43Z,208.3,@bundle-stats/plugin-webpack-validate,5.0.0-alpha.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:33:01Z,2026-12-15T20:51:34Z,101.5,@backstage/config-loader,1.11.6,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T22:33:02Z,2026-12-15T19:04:39Z,208.4,@bundle-stats/cli-utils,5.0.0-alpha.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T22:33:02Z,2026-12-15T21:06:58Z,86.1,@backstage/plugin-events-node,0.5.1,OK,line,0,0,,patriko,False,False,30.0
