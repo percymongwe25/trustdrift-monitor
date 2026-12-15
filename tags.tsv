@@ -519,10 +519,10 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	24376931e7	2026-12-15T01:14:20.439Z
+@ckeditor/ckeditor5-easy-image	3a3606561b	2026-12-15T06:39:29.622Z
 @ckeditor/ckeditor5-format-painter	24376931e7	2026-12-15T01:16:12.454Z
 @ckeditor/ckeditor5-image	3a3606561b	2026-12-15T06:40:24.185Z
-@ckeditor/ckeditor5-markdown-gfm	24376931e7	2026-12-15T01:13:53.746Z
+@ckeditor/ckeditor5-markdown-gfm	3a3606561b	2026-12-15T06:38:22.686Z
 @ckeditor/ckeditor5-remove-format	3a3606561b	2026-12-15T06:38:27.933Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	361bb74e76	2026-12-14T13:40:45.659Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	40e27c4889	2026-12-15T02:46:30.177Z
+@renovatebot/base-image	eb89d8891c	2026-12-15T05:46:36.842Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	2d567ca50e	2026-12-13T20:13:06.294Z
 @reown/appkit-common	2d567ca50e	2026-12-13T20:13:16.818Z
@@ -5576,7 +5576,7 @@ pg-query-stream	3749800832	2026-11-28T01:43:37Z
 pg-sql2	15771daba2	2026-11-28T01:43:37Z
 pglite-prisma-adapter	b820f439ba	2026-11-29T01:35:38Z
 pgsql-ast-parser	d10e503087	2026-11-28T01:43:37Z
-pgsql-parser	b05df079ac	2026-12-12T00:12:09.526Z
+pgsql-parser	caef7652f2	2026-12-15T04:38:42.189Z
 php-date-formatter	506b58cccb	2026-11-28T01:43:37Z
 pica	adb1dec9f5	2026-11-28T01:43:37Z
 pickier	e229573d6a	2026-11-28T01:43:37Z
@@ -5595,8 +5595,8 @@ playwright	44a358dd2e	2026-12-15T05:23:55.409Z
 playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
-plpgsql-deparser	39ae59e732	2026-12-11T23:26:57.867Z
-plpgsql-parser	fe611bcf6b	2026-12-11T23:29:56.897Z
+plpgsql-deparser	d085a2cdfe	2026-12-15T04:39:56.403Z
+plpgsql-parser	a0a5e695df	2026-12-15T04:41:32.322Z
 pm2-multimeter	c944e07909	2026-11-29T01:35:38Z
 png-to-ico	d6a3a85be4	2026-11-28T01:43:37Z
 pngjs	5fe2261681	2026-11-28T01:43:37Z
