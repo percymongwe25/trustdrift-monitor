@@ -16525,3 +16525,34 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T08:32:43Z,2026-12-15T07:26:26Z,66.3,@cloudflare/workers-types,5.20261214.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T08:32:43Z,2026-12-15T06:23:25Z,129.3,viem,0.0.0-pr-5852-1a62d09,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T08:32:43Z,2026-12-15T06:31:34Z,121.2,viem,0.0.0-pr-5846-27615f4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:39Z,2026-12-15T08:32:09Z,30.5,typescript,7.2.0-dev.20261215.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-15T09:02:41Z,2026-12-15T08:31:33Z,31.1,@swc/core-linux-x64-gnu,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:41Z,2026-12-15T08:27:13Z,35.5,@typescript/typescript-linux-arm64,7.2.0-dev.20261215.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-15T09:02:42Z,2026-12-15T08:30:36Z,32.1,@swc/core-linux-arm64-gnu,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:42Z,2026-12-15T08:38:19Z,24.4,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:42Z,2026-12-15T08:38:36Z,24.1,@angular-eslint/eslint-plugin,22.8.1-alpha.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:43Z,2026-12-15T08:38:03Z,24.7,@angular-eslint/eslint-plugin-template,22.8.1-alpha.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:44Z,2026-12-15T08:38:25Z,24.3,@angular-eslint/utils,22.8.1-alpha.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:44Z,2026-12-15T08:38:24Z,24.3,@angular-eslint/template-parser,22.8.1-alpha.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:45Z,2026-12-15T08:18:40Z,44.1,@clerk/react,6.22.2-canary.v20261215081240,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:46Z,2026-12-15T08:31:15Z,31.5,@swc/core-linux-arm64-musl,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:46Z,2026-12-15T08:37:48Z,25.0,@angular-eslint/builder,22.8.1-alpha.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:47Z,2026-12-15T08:40:42Z,22.1,@angular-eslint/schematics,22.8.1-alpha.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:48Z,2026-12-15T07:49:31Z,73.3,@openclaw/brave-plugin,2026.12.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:49Z,2026-12-15T08:30:46Z,32.0,@swc/core-darwin-arm64,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:49Z,2026-12-15T08:39:15Z,23.6,angular-eslint,22.8.1-alpha.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:50Z,2026-12-15T08:27:01Z,35.8,@typescript/typescript-darwin-arm64,7.2.0-dev.20261215.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-15T09:02:50Z,2026-12-15T08:30:51Z,32.0,@swc/core-win32-x64-msvc,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:50Z,2026-12-15T08:31:41Z,31.1,@swc/core-darwin-x64,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:50Z,2026-12-15T07:13:49Z,109.0,groq,7.1.0-next.64,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:51Z,2026-12-15T08:32:59Z,29.9,@swc/core-win32-arm64-msvc,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:51Z,2026-12-15T08:27:27Z,35.4,@typescript/typescript-win32-x64,7.2.0-dev.20261215.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-15T09:02:51Z,2026-12-15T08:37:22Z,25.5,@cspell/dict-css,4.1.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:52Z,2026-12-15T08:31:22Z,31.5,@swc/core-win32-ia32-msvc,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:52Z,2026-12-15T08:31:26Z,31.4,@swc/core-linux-arm-gnueabihf,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:52Z,2026-12-15T08:38:04Z,24.8,@cspell/dict-markdown,2.0.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:53Z,2026-12-15T08:27:05Z,35.8,@typescript/typescript-darwin-x64,7.2.0-dev.20261215.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-15T09:02:53Z,2026-12-15T08:27:23Z,35.5,@typescript/typescript-win32-arm64,7.2.0-dev.20261215.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-15T09:02:53Z,2026-12-15T08:31:38Z,31.3,@swc/core-linux-s390x-gnu,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:53Z,2026-12-15T08:32:01Z,30.9,@swc/core-linux-ppc64-gnu,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:02:54Z,2026-12-15T08:27:09Z,35.7,@typescript/typescript-linux-arm,7.2.0-dev.20261215.1,OK,line,0,0,,microsoft1es,False,False,30.0
