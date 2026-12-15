@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	b11003f189	2026-12-14T17:35:11.443Z
+@astryxdesign/cli	2fd9a2c2b4	2026-12-15T01:12:52.123Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -471,7 +471,7 @@
 @bundle-stats/plugin-webpack-validate	a9da11687c	2026-11-27T05:00:24Z
 @bundled-es-modules/cookie	8ba95b50ef	2026-11-27T05:00:24Z
 @bundled-es-modules/tough-cookie	54cb2f2d8b	2026-11-29T01:35:38Z
-@buoy-gg/highlight-updates	88983bdef3	2026-12-14T21:31:07.349Z
+@buoy-gg/highlight-updates	9352e0db7e	2026-12-15T02:00:59.919Z
 @bytedance/doudian-open-cli	7367370aeb	2026-11-29T01:35:38Z
 @c15t/astro	e741a01051	2026-11-27T05:00:24Z
 @c15t/nextjs	ee83a650a4	2026-11-27T05:00:24Z
@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	4dab2c4635	2026-12-15T00:16:44.677Z
-@ckeditor/ckeditor5-format-painter	4dab2c4635	2026-12-15T00:17:14.026Z
-@ckeditor/ckeditor5-image	53d23c0bce	2026-12-14T01:15:27.432Z
-@ckeditor/ckeditor5-markdown-gfm	4dab2c4635	2026-12-15T00:13:24.476Z
-@ckeditor/ckeditor5-remove-format	53d23c0bce	2026-12-14T01:13:58.639Z
+@ckeditor/ckeditor5-easy-image	24376931e7	2026-12-15T01:14:20.439Z
+@ckeditor/ckeditor5-format-painter	24376931e7	2026-12-15T01:16:12.454Z
+@ckeditor/ckeditor5-image	24376931e7	2026-12-15T01:15:06.232Z
+@ckeditor/ckeditor5-markdown-gfm	24376931e7	2026-12-15T01:13:53.746Z
+@ckeditor/ckeditor5-remove-format	24376931e7	2026-12-15T01:14:10.935Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	413ab76011	2026-12-14T23:38:23.597Z
-@clerk/react-router	6f43be27a4	2026-12-14T23:41:12.773Z
+@clerk/react-router	d33107edb7	2026-12-15T01:51:17.748Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -809,7 +809,7 @@
 @deepseek-ai/libreoffice-kit	ac617cb6c6	2026-12-01T08:33:15Z
 @definitelytyped/typescript-versions	849e4d1b40	2026-11-27T05:00:24Z
 @depay/web3-mock-evm	9a0062167a	2026-11-27T05:00:24Z
-@depot/cli	2a3db09470	2026-12-11T01:35:11.806Z
+@depot/cli	10f35547a8	2026-12-15T00:16:22.022Z
 @derekstride/tree-sitter-sql	0ea0821aac	2026-11-27T05:00:24Z
 @descope/escape-markdown	1ed38b6308	2026-12-07T14:30:41Z
 @devcontainers/cli	47f4902fc9	2026-12-04T14:49:38Z
@@ -1071,7 +1071,7 @@
 @google-cloud/sql	5288bfa55a	2026-12-09T17:25:21.179Z
 @google-cloud/storage	9a8f6e30d7	2026-12-14T20:42:12.393Z
 @google-cloud/tasks	1f40ce4da9	2026-12-08T00:21:13Z
-@google/gemini-cli	0fd2e9aa5a	2026-12-14T01:22:50.696Z
+@google/gemini-cli	ca75569ff8	2026-12-15T01:27:19.264Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
 @grafana/e2e-selectors	c62b2794db	2026-12-09T01:55:51.942Z
@@ -1362,10 +1362,10 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	409e787c28	2026-12-14T22:11:15.926Z
+@mastra/client-js	61edbebc3e	2026-12-15T01:08:15.066Z
 @mastra/libsql	9971844329	2026-12-14T22:10:45.361Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	6b4cc9b606	2026-12-14T13:05:18.711Z
+@mastra/pg	63015de020	2026-12-15T01:08:46.486Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	104b3cb8a5	2026-12-14T15:45:46.747Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	f61510d249	2026-12-14T15:46:47.870Z
-@strapi/logger	6e87b5a783	2026-12-14T18:46:22.048Z
-@strapi/typescript-utils	6e87b5a783	2026-12-14T18:46:51.868Z
+@strapi/logger	f8e7761521	2026-12-15T00:36:08.839Z
+@strapi/typescript-utils	f8e7761521	2026-12-15T00:35:39.831Z
 @streamdown/math	f24908651f	2026-12-09T10:17:08.730Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	5da5f9b078	2026-12-10T19:21:19.338Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	a26c0cd290	2026-12-14T22:20:13.607Z
+mastra	37f317eaee	2026-12-15T01:25:31.883Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -5216,7 +5216,7 @@ minecraft-folder-path	845d7d0f5a	2026-11-27T18:37:23Z
 mini-css-extract-plugin	588a874a18	2026-11-27T18:37:23Z
 mini-html-webpack-plugin	9334e41592	2026-11-27T18:37:23Z
 minimalistic-crypto-utils	05a4b223f2	2026-11-27T18:37:23Z
-minimizer-webpack-plugin	812365c1f7	2026-12-11T19:52:08.445Z
+minimizer-webpack-plugin	c332afe600	2026-12-15T01:57:40.936Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
@@ -5733,7 +5733,7 @@ proxy	90147a7ff5	2026-11-28T01:43:37Z
 proxy-addr	9ea910fb13	2026-11-29T01:35:38Z
 proxy-agent	b3e983dd01	2026-11-28T01:43:37Z
 proxy-agent-negotiate	f24908651f	2026-11-28T01:43:37Z
-proxy-chain	0a62d9c988	2026-12-14T10:57:34.984Z
+proxy-chain	7d8bde436c	2026-12-15T01:37:14.772Z
 proxy-compare	246b46aea8	2026-11-28T01:43:37Z
 proxy-from-env	1acd5deb30	2026-11-28T01:43:37Z
 proxy-memoize	246b46aea8	2026-11-28T01:43:37Z
@@ -7018,7 +7018,7 @@ which	5fe2261681	2026-11-28T01:43:37Z
 which-command	32e66ce198	2026-11-28T01:43:37Z
 which-typed-array	b51410bae2	2026-11-28T01:43:37Z
 wif	db20a940e3	2026-11-28T01:43:37Z
-windmill-client	d85e5f2753	2026-12-12T06:45:50.901Z
+windmill-client	3664cb649b	2026-12-15T00:44:32.268Z
 wink-tokenizer	f862809e8c	2026-11-29T01:35:38Z
 winston	a0163a256d	2026-11-28T01:43:37Z
 winston-daily-rotate-file	ad8eb9bfa2	2026-11-28T01:43:37Z
