@@ -16358,3 +16358,32 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T00:02:55Z,2026-12-14T22:49:57Z,73.0,@pulumi/docker-build,0.1.0-alpha.1797287258,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T00:02:55Z,2026-12-14T22:59:04Z,63.9,@pulumi/docker-build,0.1.0-alpha.1797287943,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T00:02:56Z,2026-12-14T23:27:02Z,35.9,@azure/cosmos,4.10.4,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-15T00:32:41Z,2026-12-14T23:55:14Z,37.4,@typescript-eslint/types,8.76.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:41Z,2026-12-15T00:01:58Z,30.7,@typescript-eslint/types,8.76.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:41Z,2026-12-14T23:56:18Z,36.4,@typescript-eslint/typescript-estree,8.76.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:41Z,2026-12-15T00:03:28Z,29.2,@typescript-eslint/typescript-estree,8.76.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:43Z,2026-12-14T23:56:42Z,36.0,@typescript-eslint/visitor-keys,8.76.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:43Z,2026-12-15T00:02:01Z,30.7,@typescript-eslint/visitor-keys,8.76.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:43Z,2026-12-14T23:55:52Z,36.8,@typescript-eslint/scope-manager,8.76.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:43Z,2026-12-15T00:02:14Z,30.5,@typescript-eslint/scope-manager,8.76.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:44Z,2026-12-14T23:56:29Z,36.2,@typescript-eslint/utils,8.76.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:44Z,2026-12-15T00:02:20Z,30.4,@typescript-eslint/utils,8.76.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:44Z,2026-12-14T23:55:39Z,37.1,@typescript-eslint/parser,8.76.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:44Z,2026-12-15T00:02:21Z,30.4,@typescript-eslint/parser,8.76.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:45Z,2026-12-14T23:55:44Z,37.0,@typescript-eslint/type-utils,8.76.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:45Z,2026-12-15T00:03:47Z,29.0,@typescript-eslint/type-utils,8.76.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:46Z,2026-12-14T23:58:12Z,34.6,@typescript-eslint/project-service,8.76.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:46Z,2026-12-15T00:02:00Z,30.8,@typescript-eslint/project-service,8.76.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:46Z,2026-12-14T23:56:18Z,36.5,@typescript-eslint/eslint-plugin,8.76.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:46Z,2026-12-15T00:03:29Z,29.3,@typescript-eslint/eslint-plugin,8.76.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:47Z,2026-12-14T23:56:01Z,36.8,typescript-eslint,8.76.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:47Z,2026-12-15T00:03:34Z,29.2,typescript-eslint,8.76.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:32:47Z,2026-12-15T00:04:47Z,28.0,next,16.6.0-canary.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:33:00Z,2026-12-14T23:50:36Z,42.4,@next/eslint-plugin-next,16.6.0-canary.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:33:01Z,2026-12-15T00:18:21Z,14.7,markdown-it,15.1.0,OK,line,0,0,,vitaly,False,False,30.0
+2026-12-15T00:33:01Z,2026-12-15T00:13:24Z,19.6,@ckeditor/ckeditor5-markdown-gfm,49.3.0-alpha.6,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-15T00:33:03Z,2026-12-15T00:16:44Z,16.3,@ckeditor/ckeditor5-easy-image,49.3.0-alpha.6,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-15T00:33:04Z,2026-12-14T23:41:08Z,51.9,@langchain/google-gauth,2.3.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:33:04Z,2026-12-15T00:12:19Z,20.8,@mintlify/cli,4.1.171,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T00:33:07Z,2026-12-15T00:08:47Z,24.3,mint,4.3.171,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T00:33:07Z,2026-12-15T00:21:50Z,11.3,react-native-audio-api,1.1.0-nightly-ae1fb09-20261215,OK,line,0,0,,GitHub Actions,True,True,30.0

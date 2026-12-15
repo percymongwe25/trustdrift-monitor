@@ -1,6 +1,5 @@
 fb-watchman
 @supabase/auth-js
-color
 json-schema-to-ts
 fast-string-truncated-width
 fast-string-width
@@ -10,7 +9,6 @@ effect
 mdast-util-mdx-jsx
 @sindresorhus/merge-streams
 @babel/plugin-transform-async-to-generator
-@supabase/postgrest-js
 string-length
 @types/lodash
 is-extendable
@@ -41,7 +39,6 @@ arrify
 @babel/plugin-transform-template-literals
 @aws-sdk/util-endpoints
 @typescript/typescript-linux-x64
-@webassemblyjs/helper-api-error
 @webassemblyjs/wast-printer
 resolve-cwd
 @webassemblyjs/wasm-parser
@@ -50,7 +47,6 @@ babel-plugin-polyfill-regenerator
 unicode-property-aliases-ecmascript
 @aws-crypto/util
 language-subtag-registry
-node-gyp-build-optional-packages
 chrome-trace-event
 emittery
 read-pkg
@@ -61,7 +57,6 @@ react-redux
 @swc/core
 synckit
 react-markdown
-pend
 luxon
 standardwebhooks
 uglify-js
@@ -107,7 +102,7 @@ cluster-key-slot
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
 memfs
-strtok3
-string-argv
-@babel/preset-modules
-@next/eslint-plugin-next
+hoist-non-react-statics
+hast-util-parse-selector
+tunnel-agent
+@babel/plugin-transform-modules-systemjs
