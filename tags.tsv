@@ -1436,7 +1436,7 @@
 @microsoft/microsoft-graph-client	4ecd46e1db	2026-11-27T05:00:24Z
 @microsoft/recognizers-text-date-time	65c8f5065e	2026-11-27T05:00:24Z
 @microsoft/sp-image-helper	88f62e0a3f	2026-11-27T05:00:24Z
-@microsoft/teamsfx-api	cca38dc604	2026-12-11T10:23:14.965Z
+@microsoft/teamsfx-api	90e7af646e	2026-12-15T10:33:05.823Z
 @microsoft/tsdoc	cab2782eb7	2026-11-27T05:00:24Z
 @microsoft/tsdoc-config	850d648b90	2026-11-27T05:00:24Z
 @microsoft/vally-cli	b2f66bbf69	2026-12-10T23:02:54.062Z
@@ -1788,7 +1788,7 @@
 @prisma/client	598c2429cf	2026-12-10T17:46:57.656Z
 @prisma/client-runtime-utils	ec11f1d80d	2026-12-10T17:29:04.268Z
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
-@prisma/management-api-sdk	83103c62b4	2026-12-11T19:22:56.320Z
+@prisma/management-api-sdk	2291f589e3	2026-12-15T11:19:02.086Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
 @prisma/orm-family-sql	c7ce070e74	2026-12-15T10:11:51.808Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
@@ -1871,9 +1871,9 @@
 @react-native-masked-view/masked-view	35a3e69dd0	2026-11-27T08:52:51Z
 @react-native/asset-utils	3929dc97f8	2026-12-15T04:41:31.426Z
 @react-native/assets-registry	6cc27ea75a	2026-12-07T12:48:48Z
-@react-native/babel-plugin-codegen	5b46399ddb	2026-12-15T04:41:41.325Z
+@react-native/babel-plugin-codegen	d8925fe256	2026-12-15T11:17:13.866Z
 @react-native/babel-preset	bd746565d6	2026-12-14T03:43:13.793Z
-@react-native/codegen	bd746565d6	2026-12-14T03:43:56.068Z
+@react-native/codegen	61bf82561c	2026-12-15T11:17:07.408Z
 @react-native/community-cli-plugin	5b46399ddb	2026-12-15T04:43:07.521Z
 @react-native/debugger-frontend	bd746565d6	2026-12-14T03:46:53.918Z
 @react-native/debugger-shell	b3b64d4f77	2026-12-14T03:42:04.932Z
@@ -1882,11 +1882,11 @@
 @react-native/eslint-plugin	bd746565d6	2026-12-14T03:44:10.149Z
 @react-native/gradle-plugin	bd746565d6	2026-12-14T03:43:47.689Z
 @react-native/jest-preset	3e0dac11ae	2026-12-14T03:42:50.985Z
-@react-native/js-polyfills	bd746565d6	2026-12-14T03:42:48.736Z
+@react-native/js-polyfills	61bf82561c	2026-12-15T11:16:56.608Z
 @react-native/metro-babel-transformer	bd746565d6	2026-12-14T03:43:47.935Z
 @react-native/metro-config	bd746565d6	2026-12-14T03:42:36.442Z
 @react-native/normalize-color	1acd5deb30	2026-11-27T08:52:51Z
-@react-native/normalize-colors	bd746565d6	2026-12-14T03:42:44.941Z
+@react-native/normalize-colors	61bf82561c	2026-12-15T11:16:59.811Z
 @react-native/typescript-config	bd746565d6	2026-12-14T03:43:18.065Z
 @react-native/virtualized-lists	bd746565d6	2026-12-14T03:43:42.970Z
 @react-navigation/elements	7f39bb722d	2026-12-06T15:01:55Z

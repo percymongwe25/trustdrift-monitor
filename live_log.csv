@@ -16622,3 +16622,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T11:02:58Z,2026-12-15T10:10:42Z,52.3,@solana/subscribable,8.7.0-canary-20261215100452,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T11:02:58Z,2026-12-15T10:11:53Z,51.1,@solana/rpc-transport-http,8.7.0-canary-20261215100452,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T11:02:59Z,2026-12-15T10:43:52Z,19.1,@supabase/cli-linux-x64-musl,3.7.0-beta.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T11:32:39Z,2026-12-15T11:16:59Z,15.7,@react-native/normalize-colors,0.89.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T11:32:39Z,2026-12-15T11:17:07Z,15.5,@react-native/codegen,0.89.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T11:32:40Z,2026-12-15T11:16:56Z,15.7,@react-native/js-polyfills,0.89.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T11:32:40Z,2026-12-15T11:17:13Z,15.5,@react-native/babel-plugin-codegen,0.89.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T11:32:41Z,2026-12-15T11:19:02Z,13.7,@prisma/management-api-sdk,1.117.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T11:32:41Z,2026-12-15T10:33:05Z,59.6,@microsoft/teamsfx-api,0.24.6-beta.2026121510.0,OK,line,0,0,,microsoft1es,False,False,30.0
