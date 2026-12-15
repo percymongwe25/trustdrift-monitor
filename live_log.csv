@@ -16451,3 +16451,27 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T04:02:47Z,2026-12-15T03:20:44Z,42.0,@clerk/react,6.22.2-canary.v20261215031530,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T04:02:47Z,2026-12-15T03:49:48Z,13.0,@clerk/react,6.22.2-canary.v20261215034424,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T04:02:48Z,2026-12-15T03:26:22Z,36.4,eslint-plugin-turbo,2.11.15-canary.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:38Z,2026-12-15T02:56:17Z,96.3,eslint-plugin-cypress,7.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:38Z,2026-12-15T03:40:43Z,51.9,@docusaurus/logger,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:38Z,2026-12-15T03:43:09Z,49.5,@docusaurus/plugin-content-docs,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:41Z,2026-12-15T03:41:16Z,51.4,@docusaurus/plugin-content-pages,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:42Z,2026-12-15T03:42:03Z,50.6,@docusaurus/plugin-content-blog,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:42Z,2026-12-15T03:41:26Z,51.3,@docusaurus/plugin-sitemap,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:43Z,2026-12-15T03:41:09Z,51.6,@docusaurus/plugin-google-gtag,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:43Z,2026-12-15T03:41:04Z,51.7,@docusaurus/plugin-debug,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:44Z,2026-12-15T03:41:26Z,51.3,@docusaurus/bundler,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:45Z,2026-12-15T03:40:25Z,52.3,@docusaurus/babel,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:45Z,2026-12-15T03:41:30Z,51.3,@docusaurus/plugin-svgr,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:46Z,2026-12-15T03:41:00Z,51.8,@docusaurus/plugin-css-cascade-layers,4.0.0-canary-7236-d77c0e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:46Z,2026-12-15T03:24:57Z,67.8,@turbo/darwin-arm64,2.11.15-canary.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:46Z,2026-12-15T03:25:38Z,67.1,turbo-ignore,2.11.15-canary.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:47Z,2026-12-15T03:27:27Z,65.3,eslint-config-turbo,2.11.15-canary.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:47Z,2026-12-15T03:26:52Z,65.9,mastra,1.43.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:56Z,2026-12-15T03:25:20Z,67.6,@turbo/windows-64,2.11.15-canary.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:57Z,2026-12-15T03:24:18Z,68.6,@turbo/darwin-64,2.11.15-canary.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:57Z,2026-12-15T03:26:00Z,67.0,@turbo/windows-arm64,2.11.15-canary.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:57Z,2026-12-15T03:55:06Z,37.8,@openai/codex-responses-api-proxy,0.178.0-alpha.5.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:57Z,2026-12-15T04:16:57Z,16.0,@openai/codex-responses-api-proxy,0.179.0-alpha.3,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T04:32:57Z,2026-12-15T04:30:27Z,2.5,@fluentui/react-image,0.0.0-nightly-20261215-0407.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-15T04:32:59Z,2026-12-15T04:26:09Z,6.8,@tapjs/test,4.4.12,OK,line,0,0,,isaacs,False,False,30.0
+2026-12-15T04:33:01Z,2026-12-15T04:26:47Z,6.2,tap,21.8.2,OK,line,0,0,,isaacs,False,False,30.0
