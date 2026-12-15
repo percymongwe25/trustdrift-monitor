@@ -16512,3 +16512,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T08:02:42Z,2026-12-15T06:17:33Z,105.1,@ionic/angular,9.1.1-nightly.20261215,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T08:02:44Z,2026-12-15T05:05:28Z,177.3,@slidev/parser,53.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T08:02:44Z,2026-12-15T07:26:22Z,36.4,@payloadcms/plugin-redirects,4.0.0-canary.20261215,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T08:32:38Z,2026-12-15T08:31:10Z,1.5,@swc/core-linux-x64-musl,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T08:32:38Z,2026-12-15T05:36:52Z,175.8,@prisma/orm-family-sql,8.0.1-dev.66,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T08:32:38Z,2026-12-15T06:20:49Z,131.8,@prisma/orm-family-sql,8.0.1-dev.67,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T08:32:38Z,2026-12-15T07:28:26Z,64.2,@prisma/orm-family-sql,8.0.1-dev.68,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T08:32:38Z,2026-12-15T08:23:42Z,8.9,@prisma/orm-family-sql,8.0.1-dev.69,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T08:32:39Z,2026-12-15T06:41:58Z,110.7,@ckeditor/ckeditor5-format-painter,49.3.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-15T08:32:40Z,2026-12-15T08:18:41Z,14.0,@clerk/react-router,3.7.22-canary.v20261215081240,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T08:32:41Z,2026-12-15T07:25:27Z,67.2,@payloadcms/plugin-search,4.0.0-canary.20261215,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T08:32:42Z,2026-12-15T05:59:12Z,153.5,@materializeinc/sql-pretty,26.56.0-dev.0.26004,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T08:32:42Z,2026-12-15T06:00:58Z,151.7,@materializeinc/sql-pretty,26.56.0-dev.0.26005,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T08:32:43Z,2026-12-15T07:26:26Z,66.3,@cloudflare/workers-types,5.20261214.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T08:32:43Z,2026-12-15T06:23:25Z,129.3,viem,0.0.0-pr-5852-1a62d09,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T08:32:43Z,2026-12-15T06:31:34Z,121.2,viem,0.0.0-pr-5846-27615f4,OK,line,0,0,,GitHub Actions,True,True,30.0
