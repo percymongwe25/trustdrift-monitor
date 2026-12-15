@@ -16328,3 +16328,33 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-14T23:32:46Z,2026-12-14T22:34:56Z,57.8,@renovatebot/base-image,14.13.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-14T23:32:46Z,2026-12-14T22:11:15Z,81.5,@mastra/client-js,1.66.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-14T23:32:48Z,2026-12-14T22:37:51Z,54.9,@vercel/cli-support,69.2.0,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-15T00:02:41Z,2026-12-14T23:49:59Z,12.7,@next/env,16.6.0-canary.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:41Z,2026-12-14T23:50:52Z,11.8,eslint-config-next,16.6.0-canary.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:42Z,2026-12-14T23:47:59Z,14.7,flow-parser,0.347.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:43Z,2026-12-14T23:31:29Z,31.2,@deck.gl/json,10.0.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:43Z,2026-12-14T23:00:35Z,62.1,eslint-plugin-ember,13.11.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:45Z,2026-12-14T23:17:48Z,45.0,@stripe/cli,1.56.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:45Z,2026-12-14T22:45:53Z,76.9,@clerk/react-router,3.7.22-canary.v20261214223916,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:45Z,2026-12-14T23:03:31Z,59.2,@clerk/react-router,3.7.22-canary.v20261214225052,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:45Z,2026-12-14T23:10:00Z,52.8,@clerk/react-router,3.7.22-canary.v20261214230442,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:45Z,2026-12-14T23:27:42Z,35.0,@clerk/react-router,3.7.22-canary.v20261214232213,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:45Z,2026-12-14T23:41:12Z,21.5,@clerk/react-router,3.7.22-canary.v20261214233453,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:46Z,2026-12-14T23:33:24Z,29.4,react-native-screens,4.32.0-nightly-20261214-87321c3eb,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:46Z,2026-12-14T23:53:33Z,9.2,less,5.0.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:48Z,2026-12-14T23:37:55Z,24.9,react-native-reanimated,4.9.0-nightly-20261214-10455b80e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:49Z,2026-12-14T23:43:29Z,19.3,react-native-worklets,0.15.0-nightly-20261214-10455b80e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:50Z,2026-12-14T22:32:17Z,90.5,electron,46.0.0-beta.4,OK,line,0,0,,electron-nightly,False,False,30.0
+2026-12-15T00:02:50Z,2026-12-14T23:23:20Z,39.5,viem,0.0.0-a18c32b31d72a1c6134d0a95e099a925fc0e65ec,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:52Z,2026-12-14T23:31:45Z,31.1,eslint-plugin-jsdoc,65.8.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:53Z,2026-12-14T22:50:10Z,72.7,markdown-to-jsx,9.12.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:53Z,2026-12-14T23:49:49Z,13.1,@next/bundle-analyzer,16.6.0-canary.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:54Z,2026-12-14T22:44:51Z,78.0,@clerk/react,6.22.2-canary.v20261214223916,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:54Z,2026-12-14T22:56:29Z,66.4,@clerk/react,6.22.2-canary.v20261214225052,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:54Z,2026-12-14T23:10:00Z,52.9,@clerk/react,6.22.2-canary.v20261214230442,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:54Z,2026-12-14T23:28:13Z,34.7,@clerk/react,6.22.2-canary.v20261214232213,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:54Z,2026-12-14T23:38:23Z,24.5,@clerk/react,6.22.2-canary.v20261214233453,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:55Z,2026-12-14T23:09:21Z,53.6,@typescript-eslint/rule-tester,8.76.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:55Z,2026-12-14T23:56:35Z,6.3,@typescript-eslint/rule-tester,8.76.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:55Z,2026-12-14T22:49:57Z,73.0,@pulumi/docker-build,0.1.0-alpha.1797287258,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:55Z,2026-12-14T22:59:04Z,63.9,@pulumi/docker-build,0.1.0-alpha.1797287943,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T00:02:56Z,2026-12-14T23:27:02Z,35.9,@azure/cosmos,4.10.4,OK,line,0,0,,microsoft1es,False,False,30.0
