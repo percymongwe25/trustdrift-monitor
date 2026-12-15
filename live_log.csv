@@ -16651,3 +16651,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T12:02:39Z,2026-12-15T11:35:33Z,27.1,@supabase/cli-linux-x64-musl,3.7.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,17.7
 2026-12-15T12:02:39Z,2026-12-15T11:46:04Z,16.6,@supabase/cli-linux-x64-musl,4.0.0-next.128,OK,line,0,0,,GitHub Actions,True,True,17.7
 2026-12-15T12:02:39Z,2026-12-15T11:50:52Z,11.8,@supabase/cli-linux-x64-musl,3.7.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,17.7
+2026-12-15T12:32:41Z,2026-12-15T12:24:10Z,8.5,@next/eslint-plugin-next,16.6.0-canary.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T12:32:41Z,2026-12-15T12:23:41Z,9.0,eslint-config-next,16.6.0-canary.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T12:32:43Z,2026-12-15T11:07:38Z,85.1,@mdxeditor/editor,4.6.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T12:32:45Z,2026-12-15T12:04:35Z,28.2,@sanity/cli,8.42.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T12:32:58Z,2026-12-15T11:23:53Z,69.1,hyperframes,0.10.46,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T12:32:59Z,2026-12-15T12:05:17Z,27.7,@sanity/cli-core,3.19.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T12:33:00Z,2026-12-15T11:18:27Z,74.6,@react-native/eslint-plugin,0.89.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T12:33:00Z,2026-12-15T11:16:40Z,76.3,@react-native/typescript-config,0.89.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T12:33:00Z,2026-12-15T11:17:30Z,75.5,@react-native/eslint-config,0.89.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T12:33:01Z,2026-12-15T12:05:21Z,27.7,oauth2-mock-server,9.5.0,OK,line,0,0,,poveden,False,False,30.0
+2026-12-15T12:33:01Z,2026-12-15T12:31:37Z,1.4,@renovatebot/base-image,14.13.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T12:33:01Z,2026-12-15T11:50:27Z,42.6,@graphql-hive/cli,0.70.1-alpha-20261215114831-5fdb4402bd71a98cff04d4cabec7da394285ef32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T12:33:01Z,2026-12-15T12:14:04Z,19.0,@graphql-hive/cli,0.70.1-rc-20261215120913-a4eee52a71571ca1846880e52dae33c5e4af62a8,OK,line,0,0,,GitHub Actions,True,True,30.0
