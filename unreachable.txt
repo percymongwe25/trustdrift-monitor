@@ -106,10 +106,4 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-memfs
-@octokit/endpoint
-w3c-keyname
-@aws-sdk/util-user-agent-browser
-@babel/plugin-transform-modules-amd
-validate-npm-package-license
-postcss-import
+node-gyp
