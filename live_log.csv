@@ -16556,3 +16556,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T09:02:53Z,2026-12-15T08:31:38Z,31.3,@swc/core-linux-s390x-gnu,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T09:02:53Z,2026-12-15T08:32:01Z,30.9,@swc/core-linux-ppc64-gnu,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T09:02:54Z,2026-12-15T08:27:09Z,35.7,@typescript/typescript-linux-arm,7.2.0-dev.20261215.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-15T09:32:39Z,2026-12-15T08:39:49Z,52.8,@astryxdesign/cli,0.7.26-canary.g42c6561,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:32:41Z,2026-12-15T08:03:46Z,88.9,react-native-css,0.0.0-nightly.fc35ef5,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-15T09:32:42Z,2026-12-15T08:36:21Z,56.4,@prisma/orm-family-sql,8.0.1-dev.70,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:32:42Z,2026-12-15T09:20:08Z,12.6,@prisma/orm-family-sql,8.0.1-dev.71,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T09:32:43Z,2026-12-15T09:05:03Z,27.7,@argos-ci/cli,7.3.1,OK,line,0,0,,GitHub Actions,True,True,30.0
