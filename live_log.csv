@@ -17162,3 +17162,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T20:32:59Z,2026-12-15T20:04:40Z,28.3,@replit/connectors-sdk,0.9.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
 2026-12-15T20:33:00Z,2026-12-15T19:26:23Z,66.6,metro-babel-register,0.87.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T20:33:01Z,2026-12-15T19:54:17Z,38.7,@wp-playground/cli,3.1.71,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T21:02:39Z,2026-12-15T20:26:00Z,36.6,yargs-parser,22.0.1,OK,overall,3,1,publisher_new;maint_added,GitHub Actions,True,True,30.0
+2026-12-15T21:02:45Z,2026-12-15T19:51:38Z,71.1,@electron-forge/plugin-webpack,8.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T21:02:46Z,2026-12-15T19:41:33Z,81.2,graphile-build-pg,5.3.1-aardvark.main-20261215193536,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T21:02:48Z,2026-12-15T20:58:26Z,4.4,@backstage/plugin-auth-backend-module-guest-provider,0.2.26,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T21:02:49Z,2026-12-15T20:58:29Z,4.3,@backstage/plugin-auth-backend-module-github-provider,0.5.10,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T21:02:50Z,2026-12-15T20:49:33Z,13.3,@backstage/backend-test-utils,1.13.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T21:02:53Z,2026-12-15T20:59:29Z,3.4,@backstage/plugin-auth-react,0.1.34,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T21:02:54Z,2026-12-15T20:53:27Z,9.4,@backstage/e2e-test-utils,0.1.3,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T21:02:54Z,2026-12-15T20:05:14Z,57.7,@clerk/react-router,3.7.23-canary.v20261215195921,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T21:02:55Z,2026-12-15T20:15:41Z,47.2,@materializeinc/sql-pretty,26.56.0-dev.0.26013,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T21:02:55Z,2026-12-15T20:17:30Z,45.4,@materializeinc/sql-pretty,26.56.0-dev.0.26012,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T21:02:55Z,2026-12-15T20:44:08Z,18.8,@materializeinc/sql-pretty,26.56.0-dev.0.26014,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T21:02:56Z,2026-12-15T19:53:28Z,69.5,@aws-sdk/client-secrets-manager,3.1191.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-15T21:03:01Z,2026-12-15T19:53:49Z,69.2,@aws-sdk/client-sqs,3.1191.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-15T21:03:02Z,2026-12-15T19:36:13Z,86.8,webpack-dev-server,6.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T21:03:06Z,2026-12-15T19:52:25Z,70.7,@aws-sdk/client-lambda,3.1191.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-15T21:03:07Z,2026-12-15T19:50:32Z,72.6,@aws-sdk/client-dynamodb,3.1191.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
