@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	7f50364440	2026-12-15T20:04:15.512Z
+@clerk/react	14be88e42f	2026-12-15T22:20:34.088Z
 @clerk/react-router	752c485a28	2026-12-15T22:21:05.190Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1866,7 +1866,7 @@
 @react-native-community/datetimepicker	5bb4402d51	2026-12-10T10:01:12.175Z
 @react-native-community/eslint-config	234ed9807b	2026-11-29T01:35:38Z
 @react-native-community/eslint-plugin	35fef34cb8	2026-11-27T08:52:51Z
-@react-native-community/netinfo	2420c70724	2026-11-29T01:35:38Z
+@react-native-community/netinfo	1de1e5b876	2026-12-15T23:27:16.597Z
 @react-native-community/template	84f432ed93	2026-11-27T08:52:51Z
 @react-native-masked-view/masked-view	35a3e69dd0	2026-11-27T08:52:51Z
 @react-native/asset-utils	dcdcd0566e	2026-12-15T11:16:08.900Z
@@ -1889,10 +1889,10 @@
 @react-native/normalize-colors	61bf82561c	2026-12-15T11:16:59.811Z
 @react-native/typescript-config	61bf82561c	2026-12-15T11:16:40.368Z
 @react-native/virtualized-lists	61bf82561c	2026-12-15T11:16:27.449Z
-@react-navigation/elements	7f39bb722d	2026-12-06T15:01:55Z
-@react-navigation/native	08b34f3154	2026-12-06T15:01:52Z
-@react-navigation/native-stack	94c2740d58	2026-12-06T15:01:59Z
-@react-navigation/routers	29aae46428	2026-11-29T01:35:38Z
+@react-navigation/elements	d354003657	2026-12-15T22:31:19.127Z
+@react-navigation/native	b439ef195b	2026-12-15T22:32:18.024Z
+@react-navigation/native-stack	6f7b7ed5a3	2026-12-15T22:31:21.499Z
+@react-navigation/routers	2709282eda	2026-12-15T22:30:50.958Z
 @react-pdf/fns	9334e41592	2026-11-29T01:35:38Z
 @react-pdf/image	f1cad56552	2026-11-29T01:35:38Z
 @react-pdf/render	a5a8706161	2026-11-27T08:52:51Z
@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	de2f60db1d	2026-12-15T22:25:21.962Z
 @typescript-eslint/project-service	e54a6268e7	2026-12-15T22:25:06.114Z
-@typescript-eslint/rule-tester	7339ce3489	2026-12-15T20:31:02.902Z
+@typescript-eslint/rule-tester	f6888eaf9f	2026-12-15T22:25:46.269Z
 @typescript-eslint/scope-manager	798eb9e2d2	2026-12-15T22:26:37.519Z
 @typescript-eslint/type-utils	fe32c759df	2026-12-15T22:25:26.925Z
 @typescript-eslint/types	798eb9e2d2	2026-12-15T22:26:23.761Z
@@ -3252,7 +3252,7 @@ ansi-reset	045f1e29ca	2026-11-29T01:35:38Z
 ansi-sequence-parser	2b95b3e664	2026-11-27T08:52:51Z
 ansi-strikethrough	045f1e29ca	2026-11-29T01:35:38Z
 ansi-white	045f1e29ca	2026-11-29T01:35:38Z
-ansis	61d1857e7f	2026-12-14T23:18:22.923Z
+ansis	43d5f43f3b	2026-12-15T23:05:26.493Z
 ant-design-vue	3fa49ad6b6	2026-11-27T08:52:51Z
 antd-dayjs-webpack-plugin	e1f5b0ca88	2026-11-27T08:52:51Z
 antd-style	b5be26dbab	2026-11-27T08:52:51Z
@@ -5893,7 +5893,7 @@ react-native-config	45e92f02fa	2026-11-28T01:43:37Z
 react-native-crypto	5ad5df61e6	2026-11-28T01:43:37Z
 react-native-css	7a2dc6bcf8	2026-12-15T18:00:18.047Z
 react-native-css-interop	51636524d5	2026-11-28T01:43:37Z
-react-native-drawer-layout	f035db5447	2026-12-06T15:01:49Z
+react-native-drawer-layout	3119e1f071	2026-12-15T22:30:50.598Z
 react-native-enriched-markdown	6dd9e860fb	2026-12-13T23:47:07.984Z
 react-native-fast-image	e5af0649c9	2026-11-28T01:43:37Z
 react-native-file-logger	d580e0fd77	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	a5223badaa	2026-12-15T19:34:53.895Z
+viem	3af4138357	2026-12-15T22:02:14.713Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -7032,7 +7032,7 @@ workbox-cli	46bb0f7db0	2026-11-28T01:43:37Z
 workbox-webpack-plugin	46bb0f7db0	2026-11-29T01:35:38Z
 worker-loader	b2df4fffea	2026-11-28T01:43:37Z
 workers-tagged-logger	0ff4cd303a	2026-11-28T01:43:37Z
-workflow	59960bf4c5	2026-12-14T21:28:02.941Z
+workflow	16a6390398	2026-12-15T22:38:17.254Z
 world-countries	3939af18b8	2026-11-28T01:43:37Z
 wouter	39bfba2e6d	2026-11-28T01:43:37Z
 wouter-preact	0cca846dc8	2026-11-28T01:43:37Z
@@ -7063,7 +7063,7 @@ yaml-diff-patch	0ff4cd303a	2026-11-29T01:35:38Z
 yaml-eslint-parser	9e2d3ebfcc	2026-11-28T09:41:03Z
 yaml-front-matter	69424e01c9	2026-11-28T09:41:03Z
 yaml-js	acb6110978	2026-11-28T09:41:03Z
-yaml-language-server	0a12b1a354	2026-12-15T01:32:35.798Z
+yaml-language-server	6c9b88fab1	2026-12-15T22:31:40.326Z
 yaml-lint	7498adc58a	2026-11-28T09:41:03Z
 yaml-loader	18ce6c8279	2026-11-28T09:41:03Z
 yaml-to-momoa	32e66ce198	2026-11-28T09:41:03Z

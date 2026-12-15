@@ -17317,3 +17317,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T23:03:23Z,2026-12-15T22:21:05Z,42.3,@clerk/react-router,3.7.23-canary.v20261215221536,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T23:03:23Z,2026-12-15T21:35:54Z,87.5,@materializeinc/sql-pretty,26.56.0-dev.0.26015,OK,line,0,0,,def-,False,False,30.0
 2026-12-15T23:03:24Z,2026-12-15T21:21:47Z,101.6,@techdocs/cli,1.15.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-15T23:32:39Z,2026-12-15T23:05:12Z,27.4,ansis,4.6.0-node10,OK,line,0,0,,webdiscus,False,False,30.0
+2026-12-15T23:32:39Z,2026-12-15T23:05:26Z,27.2,ansis,4.6.0,OK,line,0,0,,webdiscus,False,False,30.0
+2026-12-15T23:32:39Z,2026-12-15T22:30:50Z,61.8,react-native-drawer-layout,5.0.0-alpha.21,OK,line,0,0,,satya164,False,False,30.0
+2026-12-15T23:32:40Z,2026-12-15T21:52:05Z,100.6,viem,0.0.0-ce181f41daab5771f4db773152f90f79ec4ef341,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:32:40Z,2026-12-15T21:54:30Z,98.2,viem,0.0.0-pr-5872-fba5b62,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:32:40Z,2026-12-15T22:02:14Z,90.4,viem,0.0.0-8707612404df3f18e102394300379b19b935ecf8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:32:42Z,2026-12-15T22:30:50Z,61.9,@react-navigation/routers,8.0.0-alpha.22,OK,line,0,0,,satya164,False,False,30.0
+2026-12-15T23:32:42Z,2026-12-15T22:32:18Z,60.4,@react-navigation/native,8.0.0-alpha.52,OK,line,0,0,,satya164,False,False,30.0
+2026-12-15T23:32:42Z,2026-12-15T22:31:19Z,61.4,@react-navigation/elements,3.0.0-alpha.56,OK,line,0,0,,satya164,False,False,30.0
+2026-12-15T23:32:43Z,2026-12-15T22:13:32Z,79.2,yaml-language-server,2.1.1-9af1ee9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:32:43Z,2026-12-15T22:31:40Z,61.0,yaml-language-server,2.1.1-e75f021.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:32:43Z,2026-12-15T22:31:21Z,61.4,@react-navigation/native-stack,8.0.0-alpha.60,OK,line,0,0,,satya164,False,False,30.0
+2026-12-15T23:32:44Z,2026-12-15T23:23:17Z,9.4,@react-native-community/netinfo,12.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:32:44Z,2026-12-15T23:27:16Z,5.5,@react-native-community/netinfo,12.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:32:44Z,2026-12-15T22:20:34Z,72.2,@clerk/react,6.22.3-canary.v20261215221536,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:32:45Z,2026-12-15T22:17:11Z,75.6,@typescript-eslint/rule-tester,8.76.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:32:45Z,2026-12-15T22:25:46Z,67.0,@typescript-eslint/rule-tester,8.76.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T23:32:45Z,2026-12-15T22:38:17Z,54.5,workflow,5.12.0,OK,line,0,0,,GitHub Actions,True,True,30.0
