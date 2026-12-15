@@ -1,4 +1,3 @@
-@babel/plugin-transform-private-methods
 unicode-property-aliases-ecmascript
 @aws-crypto/util
 language-subtag-registry
@@ -82,6 +81,5 @@ cssom
 v8-compile-cache-lib
 react-day-picker
 @babel/preset-modules
-is-unsafe
-is-in-ssh
-perfect-debounce
+@smithy/smithy-client
+citty

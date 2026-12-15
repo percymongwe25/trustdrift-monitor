@@ -1519,7 +1519,7 @@
 @native-html/transient-render-engine	dfd1adac99	2026-11-27T05:00:24Z
 @neoconfetti/react	b642f7bd9c	2026-11-29T01:35:38Z
 @neon/auth	f128bbf670	2026-11-27T05:00:24Z
-@neon/config	208af31b24	2026-12-14T22:17:18.767Z
+@neon/config	4a74bc71cc	2026-12-15T02:09:14.668Z
 @neondatabase/api-client	00477211de	2026-11-27T05:00:24Z
 @neondatabase/auth	5210ed2d61	2026-11-27T05:00:24Z
 @neondatabase/auth-ui	dfe3273f80	2026-11-27T05:00:24Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	2aa3d5fb5a	2026-12-11T00:01:46.600Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	d387a9e203	2026-12-14T15:41:26.243Z
+hyperframes	88c60ce774	2026-12-15T02:01:46.490Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	4d7aeed1d5	2026-12-11T08:20:10.872Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	5da5f9b078	2026-12-10T19:21:19.338Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	37f317eaee	2026-12-15T01:25:31.883Z
+mastra	0566a0102f	2026-12-15T02:22:31.792Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z

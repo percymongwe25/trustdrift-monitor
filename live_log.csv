@@ -16428,3 +16428,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T02:32:50Z,2026-12-15T01:50:46Z,42.1,@clerk/react,6.22.2-canary.v20261215014505,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T02:32:50Z,2026-12-15T02:22:08Z,10.7,@clerk/react,6.22.2-canary.v20261215021805,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T02:32:51Z,2026-12-15T01:45:24Z,47.5,case,2.0.0-rc1,OK,overall,0,0,,nbubna,False,False,30.0
+2026-12-15T03:02:39Z,2026-12-15T02:01:46Z,60.9,hyperframes,0.10.45,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T03:02:39Z,2026-12-15T02:22:31Z,40.1,mastra,1.43.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T03:02:48Z,2026-12-15T02:09:14Z,53.6,@neon/config,1.14.22,OK,line,0,0,,GitHub Actions,True,False,29.9
