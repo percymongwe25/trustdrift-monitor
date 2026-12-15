@@ -16486,3 +16486,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T05:02:43Z,2026-12-15T04:26:35Z,36.1,@tapjs/typescript,3.5.14,OK,line,0,0,,isaacs,False,False,30.0
 2026-12-15T05:02:43Z,2026-12-15T03:50:18Z,72.4,@clerk/react-router,3.7.22-canary.v20261215034424,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T05:02:44Z,2026-12-15T04:43:07Z,19.6,@react-native/community-cli-plugin,0.90.0-nightly-20261215-f98910d35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T05:32:39Z,2026-12-15T04:41:31Z,51.1,@react-native/asset-utils,0.90.0-nightly-20261215-f98910d35,OK,line,0,0,,GitHub Actions,True,True,30.0
