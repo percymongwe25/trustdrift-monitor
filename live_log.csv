@@ -16561,3 +16561,30 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T09:32:42Z,2026-12-15T08:36:21Z,56.4,@prisma/orm-family-sql,8.0.1-dev.70,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T09:32:42Z,2026-12-15T09:20:08Z,12.6,@prisma/orm-family-sql,8.0.1-dev.71,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T09:32:43Z,2026-12-15T09:05:03Z,27.7,@argos-ci/cli,7.3.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:39Z,2026-12-15T08:31:18Z,91.4,@typescript/typescript-linux-x64,7.2.0-dev.20261215.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-15T10:02:40Z,2026-12-15T08:31:40Z,91.0,@swc/core,1.16.31-nightly-20261215.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:40Z,2026-12-15T09:34:46Z,27.9,@swc/core,1.16.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:43Z,2026-12-15T04:41:11Z,321.5,devtools-protocol,0.0.1772697,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:43Z,2026-12-15T09:33:36Z,29.1,@swc/core-linux-x64-gnu,1.16.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:44Z,2026-12-15T09:33:47Z,28.9,@swc/core-linux-x64-musl,1.16.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:44Z,2026-12-15T08:45:27Z,77.3,@materializeinc/sql-pretty,26.56.0-dev.0.26006,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T10:02:45Z,2026-12-15T09:40:52Z,21.9,@module-federation/webpack-bundler-runtime,0.0.0-feat-enhanced-runtime-unification-20261215093710,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:45Z,2026-12-15T08:37:57Z,84.8,viem,0.0.0-6427febd93ccd786e54710d11cbe5f7638d09db6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:45Z,2026-12-15T08:46:00Z,76.8,viem,0.0.0-pr-5855-d4c52e3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:45Z,2026-12-15T09:48:37Z,14.1,viem,0.0.0-pr-5857-548e14d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:48Z,2026-12-15T09:33:07Z,29.7,@algolia/autocomplete-plugin-algolia-insights,1.19.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:48Z,2026-12-15T09:33:20Z,29.5,@swc/core-linux-arm64-musl,1.16.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:48Z,2026-12-15T09:41:19Z,21.5,@module-federation/manifest,0.0.0-feat-enhanced-runtime-unification-20261215093710,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:49Z,2026-12-15T09:41:01Z,21.8,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261215093710,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:50Z,2026-12-15T09:33:20Z,29.5,@swc/core-darwin-arm64,1.16.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:50Z,2026-12-15T09:33:26Z,29.4,@swc/core-win32-x64-msvc,1.16.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:50Z,2026-12-15T09:33:15Z,29.6,@swc/core-darwin-x64,1.16.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T10:02:50Z,2026-12-15T09:16:40Z,46.2,@reown/appkit,2.0.1-bitcoin-regtest-2.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T10:02:51Z,2026-12-15T09:17:21Z,45.5,@reown/appkit-scaffold-ui,2.0.1-bitcoin-regtest-2.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T10:02:52Z,2026-12-15T09:17:17Z,45.6,@reown/appkit-polyfills,2.0.1-bitcoin-regtest-2.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T10:02:52Z,2026-12-15T09:16:41Z,46.2,@reown/appkit-utils,2.0.1-bitcoin-regtest-2.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T10:02:53Z,2026-12-15T09:16:24Z,46.5,@reown/appkit-ui,2.0.1-bitcoin-regtest-2.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T10:02:54Z,2026-12-15T09:17:19Z,45.6,@reown/appkit-controllers,2.0.1-bitcoin-regtest-2.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T10:02:54Z,2026-12-15T09:17:18Z,45.6,@reown/appkit-common,2.0.1-bitcoin-regtest-2.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T10:02:54Z,2026-12-15T09:16:23Z,46.5,@reown/appkit-wallet,2.0.1-bitcoin-regtest-2.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T10:02:55Z,2026-12-15T09:33:01Z,29.9,@swc/core-win32-arm64-msvc,1.16.31,OK,line,0,0,,GitHub Actions,True,True,30.0
