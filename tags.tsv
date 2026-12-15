@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	4dab2c4635	2026-12-15T00:16:44.677Z
-@ckeditor/ckeditor5-format-painter	53d23c0bce	2026-12-14T01:16:57.981Z
+@ckeditor/ckeditor5-format-painter	4dab2c4635	2026-12-15T00:17:14.026Z
 @ckeditor/ckeditor5-image	53d23c0bce	2026-12-14T01:15:27.432Z
 @ckeditor/ckeditor5-markdown-gfm	4dab2c4635	2026-12-15T00:13:24.476Z
 @ckeditor/ckeditor5-remove-format	53d23c0bce	2026-12-14T01:13:58.639Z
@@ -1048,7 +1048,7 @@
 @gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
-@github/copilot-language-server-darwin-arm64	5c4acb89de	2026-12-14T00:24:47.612Z
+@github/copilot-language-server-darwin-arm64	022ed8bc55	2026-12-15T01:00:00.253Z
 @github/copilot-language-server-win32-x64	6a95053fa0	2026-11-27T05:00:24Z
 @github/markdown-toolbar-element	e1763e8a44	2026-11-27T05:00:24Z
 @glimmer/runtime	c7ca526cb9	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	46baceb879	2026-12-14T21:22:57.588Z
+@materializeinc/sql-pretty	abbf86aec9	2026-12-15T00:05:21.308Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	d9e64be3f6	2026-12-14T15:06:43.520Z
@@ -5064,7 +5064,7 @@ markdown-escape	0ff4cd303a	2026-11-27T18:37:23Z
 markdown-escapes	8ba95b50ef	2026-11-27T18:37:23Z
 markdown-exit	d1e44eca1d	2026-11-27T18:37:23Z
 markdown-extensions	0ff4cd303a	2026-11-27T18:37:23Z
-markdown-it	e997000990	2026-12-15T00:18:21.775Z
+markdown-it	267177139d	2026-12-15T00:59:53.801Z
 markdown-it-abbr	0ff4cd303a	2026-11-27T18:37:23Z
 markdown-it-anchor	3ed7627c3f	2026-11-27T18:37:23Z
 markdown-it-async	4492737c0e	2026-11-27T18:37:23Z

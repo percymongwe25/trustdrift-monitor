@@ -16387,3 +16387,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T00:33:04Z,2026-12-15T00:12:19Z,20.8,@mintlify/cli,4.1.171,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-15T00:33:07Z,2026-12-15T00:08:47Z,24.3,mint,4.3.171,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-15T00:33:07Z,2026-12-15T00:21:50Z,11.3,react-native-audio-api,1.1.0-nightly-ae1fb09-20261215,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T01:02:38Z,2026-12-15T00:59:53Z,2.7,markdown-it,14.3.4,OK,line,0,0,,vitaly,False,False,30.0
+2026-12-15T01:02:38Z,2026-12-15T00:17:14Z,45.4,@ckeditor/ckeditor5-format-painter,49.3.0-alpha.6,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-15T01:02:40Z,2026-12-15T00:04:19Z,58.3,@materializeinc/sql-pretty,26.56.0-dev.0.26002,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T01:02:40Z,2026-12-15T00:05:21Z,57.3,@materializeinc/sql-pretty,26.56.0-dev.0.26003,OK,line,0,0,,def-,False,False,30.0
+2026-12-15T01:02:41Z,2026-12-15T01:00:00Z,2.7,@github/copilot-language-server-darwin-arm64,1.580.3,OK,line,0,0,,GitHub Actions,True,False,30.0
