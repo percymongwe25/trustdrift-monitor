@@ -1,3 +1,10 @@
+mdast-util-mdx-expression
+mdast-util-mdxjs-esm
+@webassemblyjs/wasm-gen
+asap
+loader-utils
+eslint-import-resolver-typescript
+@flmngr/flmngr-react
 @babel/helper-remap-async-to-generator
 oxc-resolver
 ansis
@@ -22,7 +29,6 @@ language-subtag-registry
 node-gyp-build-optional-packages
 chrome-trace-event
 emittery
-read-pkg
 quick-lru
 @babel/plugin-transform-async-generator-functions
 @babel/plugin-syntax-async-generators
@@ -87,8 +93,5 @@ got
 util
 hast-util-parse-selector
 stream-shift
-string-argv
-@aws-sdk/util-user-agent-browser
-tunnel-agent
-@babel/plugin-transform-modules-systemjs
-@clack/prompts
+react-transition-group
+promise

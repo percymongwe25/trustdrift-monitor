@@ -16628,3 +16628,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T11:32:40Z,2026-12-15T11:17:13Z,15.5,@react-native/babel-plugin-codegen,0.89.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-15T11:32:41Z,2026-12-15T11:19:02Z,13.7,@prisma/management-api-sdk,1.117.0,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-15T11:32:41Z,2026-12-15T10:33:05Z,59.6,@microsoft/teamsfx-api,0.24.6-beta.2026121510.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-15T11:44:59Z,2026-12-15T11:32:38Z,12.4,vite,8.4.4,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:03Z,2026-12-15T10:44:08Z,60.9,@microsoft/m365agentstoolkit-cli,1.1.21-beta.2026121510.0,OK,line,0,0,,microsoft1es,False,False,12.3
+2026-12-15T11:45:03Z,2026-12-15T11:35:10Z,9.9,nitro-nightly,3.0.1-20261215-113254-666c03f1,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:06Z,2026-12-15T10:56:33Z,48.5,imagescript,4.4.0,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:06Z,2026-12-15T10:45:53Z,59.2,@prisma/orm-family-sql,8.0.1-dev.73,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:06Z,2026-12-15T11:16:31Z,28.6,@react-native/dev-middleware,0.89.1,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:07Z,2026-12-15T11:17:57Z,27.2,@react-native/debugger-frontend,0.89.1,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:07Z,2026-12-15T11:16:27Z,28.7,@react-native/virtualized-lists,0.89.1,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:07Z,2026-12-15T11:16:13Z,28.9,@react-native/gradle-plugin,0.89.1,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:08Z,2026-12-15T11:16:35Z,28.5,@react-native/community-cli-plugin,0.89.1,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:08Z,2026-12-15T11:15:59Z,29.1,@react-native/debugger-shell,0.89.1,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:08Z,2026-12-15T11:17:31Z,27.6,@react-native/babel-preset,0.89.1,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:09Z,2026-12-15T11:09:49Z,35.3,@graphql-codegen/typescript,7.0.2,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:10Z,2026-12-15T11:16:18Z,28.9,@react-native/metro-babel-transformer,0.89.1,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:11Z,2026-12-15T11:09:49Z,35.4,@graphql-codegen/typescript-operations,7.0.5,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:11Z,2026-12-15T11:16:52Z,28.3,@react-native/metro-config,0.89.1,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:11Z,2026-12-15T11:38:57Z,6.2,supabase,3.7.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:14Z,2026-12-15T11:16:08Z,29.1,@react-native/asset-utils,0.89.1,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-15T11:45:14Z,2026-12-15T11:35:27Z,9.8,@supabase/cli-linux-x64,3.7.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,12.3
