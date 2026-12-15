@@ -16878,3 +16878,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T16:33:01Z,2026-12-15T16:03:46Z,29.3,@zag-js/date-input,1.49.3,OK,line,0,0,,segunadebayo,False,False,30.1
 2026-12-15T16:33:02Z,2026-12-15T16:00:47Z,32.2,@trigger.dev/schema-to-json,4.9.8,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-15T16:33:02Z,2026-12-15T16:21:57Z,11.1,@redocly/respect-core,0.0.0-snapshot.1797351379,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T17:02:39Z,2026-12-15T16:26:00Z,36.6,react-is,19.3.0-canary-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:39Z,2026-12-15T16:26:39Z,36.0,react-is,0.0.0-experimental-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:39Z,2026-12-15T16:23:28Z,39.2,react,19.3.0-canary-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:39Z,2026-12-15T16:25:59Z,36.7,react,0.0.0-experimental-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:40Z,2026-12-15T16:25:45Z,36.9,react-dom,0.0.0-experimental-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:40Z,2026-12-15T16:26:40Z,36.0,react-dom,19.3.0-canary-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:41Z,2026-12-15T16:24:16Z,38.4,eslint-plugin-react-hooks,7.1.1-canary-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:41Z,2026-12-15T16:24:24Z,38.3,eslint-plugin-react-hooks,0.0.0-experimental-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:41Z,2026-12-15T16:24:10Z,38.5,react-refresh,0.19.0-canary-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:41Z,2026-12-15T16:25:54Z,36.8,react-refresh,0.0.0-experimental-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:42Z,2026-12-15T16:56:14Z,6.5,fast-csv,5.0.9,OK,line,0,0,,juan-c2fo,False,False,29.9
+2026-12-15T17:02:43Z,2026-12-15T16:55:05Z,7.6,@openai/codex-responses-api-proxy,0.179.0-alpha.4,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:43Z,2026-12-15T15:56:31Z,66.2,@prisma/management-api-sdk,1.119.0,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-15T17:02:43Z,2026-12-15T16:12:45Z,50.0,@deepseek-ai/cordis-plugin-loader,1.2.1,OK,line,0,0,,imccyu,False,False,29.9
+2026-12-15T17:02:43Z,2026-12-15T16:09:36Z,53.1,@keycloak/keycloak-admin-client,26.8.3,OK,line,0,0,,keycloak.bot,False,False,29.9
+2026-12-15T17:02:44Z,2026-12-15T16:18:43Z,44.0,@graphql-hive/cli,0.70.2-rc-20261215161454-aada66942c397e4054d165450282925baf7b7cb2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:47Z,2026-12-15T16:55:52Z,6.9,@graphql-mesh/string-interpolation,0.6.4-alpha-20261215165314-0ac35bfbf0ccb8e929cf572063bc714b9cbe4874,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T17:02:47Z,2026-12-15T16:41:48Z,21.0,@strapi/logger,0.0.0-experimental.011608cc48c1e9e1b8e3eab5cf14838823925ca5,OK,line,0,0,,bassel17,False,False,29.9
+2026-12-15T17:02:48Z,2026-12-15T16:41:46Z,21.0,@strapi/typescript-utils,0.0.0-experimental.011608cc48c1e9e1b8e3eab5cf14838823925ca5,OK,line,0,0,,bassel17,False,False,29.9
