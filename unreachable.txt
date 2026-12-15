@@ -1,3 +1,4 @@
+mdast-util-mdx-expression
 mdast-util-mdxjs-esm
 @webassemblyjs/wasm-gen
 asap
@@ -24,14 +25,11 @@ babel-plugin-polyfill-regenerator
 @babel/plugin-transform-private-methods
 unicode-property-aliases-ecmascript
 @aws-crypto/util
-language-subtag-registry
-node-gyp-build-optional-packages
 chrome-trace-event
 emittery
 read-pkg
 quick-lru
 @babel/plugin-transform-async-generator-functions
-@babel/plugin-syntax-async-generators
 react-redux
 @swc/core
 synckit
@@ -41,9 +39,7 @@ luxon
 standardwebhooks
 uglify-js
 secure-json-parse
-through
 @xtuc/ieee754
-ret
 @babel/plugin-transform-private-property-in-object
 pdfjs-dist
 openai
@@ -53,7 +49,6 @@ style-to-js
 v8-to-istanbul
 @types/esrecurse
 @aws-crypto/sha256-js
-@oxc-resolver/binding-linux-x64-gnu
 @tailwindcss/postcss
 co
 @tootallnate/once
@@ -61,15 +56,12 @@ co
 duplexify
 react-router-dom
 @types/tough-cookie
-babel-preset-current-node-syntax
 through2
 @aws-sdk/util-user-agent-node
 bare-fs
 ts-interface-checker
 msgpackr-extract
-devtools-protocol
 p-queue
-handlebars
 commondir
 bare-path
 @types/jest
@@ -78,7 +70,6 @@ bare-path
 @babel/plugin-transform-block-scoped-functions
 terser-webpack-plugin
 cluster-key-slot
-@polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
 memfs
@@ -93,4 +84,14 @@ got
 util
 hast-util-parse-selector
 stream-shift
-citty
+string-argv
+@aws-sdk/util-user-agent-browser
+tunnel-agent
+@babel/plugin-transform-modules-systemjs
+react-transition-group
+validate-npm-package-license
+cssom
+v8-compile-cache-lib
+react-day-picker
+@babel/preset-modules
+@smithy/smithy-client
