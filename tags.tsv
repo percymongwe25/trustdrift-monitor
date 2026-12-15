@@ -521,9 +521,9 @@
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	24376931e7	2026-12-15T01:14:20.439Z
 @ckeditor/ckeditor5-format-painter	24376931e7	2026-12-15T01:16:12.454Z
-@ckeditor/ckeditor5-image	24376931e7	2026-12-15T01:15:06.232Z
+@ckeditor/ckeditor5-image	3a3606561b	2026-12-15T06:40:24.185Z
 @ckeditor/ckeditor5-markdown-gfm	24376931e7	2026-12-15T01:13:53.746Z
-@ckeditor/ckeditor5-remove-format	24376931e7	2026-12-15T01:14:10.935Z
+@ckeditor/ckeditor5-remove-format	3a3606561b	2026-12-15T06:38:27.933Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -636,11 +636,11 @@
 @crowdin/crowdin-api-client	d61d15a434	2026-11-29T01:35:38Z
 @crxjs/vite-plugin	4d6d883281	2026-11-29T01:35:38Z
 @cspell/cspell-json-reporter	873a1b137d	2026-12-02T07:50:26Z
-@cspell/dict-css	2191373cfd	2026-11-27T05:00:24Z
-@cspell/dict-markdown	416cdb62de	2026-11-27T05:00:24Z
-@cspell/dict-sql	5ad5df61e6	2026-11-27T05:00:24Z
-@cspell/dict-typescript	a092ffd5eb	2026-11-29T01:35:38Z
-@cspell/dict-vue	91bde58963	2026-11-29T01:35:38Z
+@cspell/dict-css	4a094a52de	2026-12-15T05:10:00.251Z
+@cspell/dict-markdown	b0e3ca4bf8	2026-12-15T05:54:35.726Z
+@cspell/dict-sql	f7af49a963	2026-12-15T05:55:25.356Z
+@cspell/dict-typescript	e834fdd496	2026-12-15T05:56:30.636Z
+@cspell/dict-vue	68fe4db304	2026-12-15T05:54:02.512Z
 @cspell/eslint-plugin	873a1b137d	2026-12-02T07:47:55Z
 @cspell/filetypes	72138cef34	2026-12-02T07:47:20Z
 @css-inline/css-inline	bcb99574a2	2026-12-14T13:02:06.792Z
@@ -1341,7 +1341,7 @@
 @lovable.dev/vite-plugin-dev-server-bridge	06d71764aa	2026-11-27T05:00:24Z
 @lovable.dev/vite-tanstack-config	8347b9c647	2026-12-12T03:39:46.747Z
 @lucide/angular	5dc2bdcee0	2026-11-28T06:08:14Z
-@lucide/vue	6836d46046	2026-12-12T06:10:40.258Z
+@lucide/vue	de7f290032	2026-12-15T06:12:15.423Z
 @lukeed/uuid	8ba95b50ef	2026-11-29T01:35:38Z
 @lwc/babel-plugin-component	86535080ef	2026-12-09T16:50:56.018Z
 @lwc/engine-server	101303f2d7	2026-12-09T16:51:23.539Z
@@ -1834,7 +1834,7 @@
 @protobufjs/eventemitter	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/fetch	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/path	0fff78a841	2026-11-27T08:52:51Z
-@pulumi/docker-build	91e2d352d7	2026-12-14T22:59:04.211Z
+@pulumi/docker-build	2d72ca2896	2026-12-15T06:19:09.614Z
 @pushforge/builder	049f1cb6f1	2026-11-27T08:52:51Z
 @qdrant/openapi-typescript-fetch	6abaa09dce	2026-11-27T08:52:51Z
 @quasar/vite-plugin	3de527eb58	2026-11-27T08:52:51Z
@@ -2136,7 +2136,7 @@
 @shanghaikid/parquetjs	dac7ca7c61	2026-11-29T01:35:38Z
 @shikijs/markdown-it	598afe9232	2026-12-07T07:27:22Z
 @shopify/admin-api-client	8ba95b50ef	2026-11-27T08:52:51Z
-@shopify/cli	c2dd39f7de	2026-12-12T06:21:11.064Z
+@shopify/cli	4057571646	2026-12-15T06:24:25.696Z
 @shopify/eslint-plugin	2c218eebda	2026-11-29T01:35:38Z
 @shopify/graphql-client	8ba95b50ef	2026-11-27T08:52:51Z
 @shopify/liquid-html-parser	6cea8f700e	2026-12-14T19:30:52.950Z
@@ -5038,7 +5038,7 @@ lru-cache	8c00fa4dae	2026-12-10T03:51:47.351Z
 lru-memoizer	ada7a57f4e	2026-11-29T01:35:38Z
 lru-queue	32e66ce198	2026-11-27T18:37:23Z
 lru.min	5b4584953b	2026-11-27T18:37:23Z
-lucide-react	07822dc5d6	2026-12-12T06:14:49.619Z
+lucide-react	5706a746a8	2026-12-15T06:13:50.175Z
 luxon	83c1cab065	2026-11-27T18:37:23Z
 lws-body-parser	246b46aea8	2026-11-27T18:37:23Z
 lws-compress	97aac7ab45	2026-11-27T18:37:23Z
