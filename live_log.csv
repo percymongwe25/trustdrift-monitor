@@ -16966,3 +16966,102 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T18:33:06Z,2026-12-15T17:32:02Z,61.1,@ngtools/webpack,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
 2026-12-15T18:33:07Z,2026-12-15T17:30:54Z,62.2,@angular-devkit/build-webpack,0.2204.0-next.1,OK,overall,0,0,,google-wombot,False,False,30.0
 2026-12-15T18:33:07Z,2026-12-15T17:29:22Z,63.8,@angular-devkit/build-angular,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-15T19:02:40Z,2026-12-15T18:43:55Z,18.7,@next/env,16.5.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:40Z,2026-12-15T18:43:09Z,19.5,@next/eslint-plugin-next,16.5.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:41Z,2026-12-15T18:44:00Z,18.7,eslint-config-next,16.5.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:42Z,2026-12-15T19:00:43Z,2.0,@turbo/linux-64,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:42Z,2026-12-15T18:47:53Z,14.8,fast-csv,6.1.0,OK,overall,0,0,,juan-c2fo,False,False,30.0
+2026-12-15T19:02:43Z,2026-12-15T17:54:11Z,68.5,@nuxt/cli,4.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:45Z,2026-12-15T18:53:56Z,8.8,@aws-amplify/auth,6.22.1-unstable-a55ff14-20261215185001,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:46Z,2026-12-15T17:29:59Z,92.8,@reown/appkit,2.0.1-919cd78d29a96df1d842190aa4b496d358901a7f.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:46Z,2026-12-15T18:14:14Z,48.5,@reown/appkit,2.0.1-6ee9c0afd62aec79bc8122718f3ab8909a038c43.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:47Z,2026-12-15T18:52:53Z,9.9,@aws-amplify/api-graphql,4.10.4-unstable-a55ff14-20261215185001,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:48Z,2026-12-15T18:53:52Z,8.9,@aws-amplify/api-rest,4.7.3-unstable-a55ff14-20261215185001,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:49Z,2026-12-15T18:45:05Z,17.7,groq,7.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:49Z,2026-12-15T18:54:24Z,8.4,@aws-amplify/api,6.4.5-unstable-a55ff14-20261215185001,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:50Z,2026-12-15T17:32:14Z,90.6,@reown/appkit-scaffold-ui,2.0.1-919cd78d29a96df1d842190aa4b496d358901a7f.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:50Z,2026-12-15T18:11:49Z,51.0,@reown/appkit-scaffold-ui,2.0.1-6ee9c0afd62aec79bc8122718f3ab8909a038c43.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:51Z,2026-12-15T17:30:05Z,92.8,@reown/appkit-polyfills,2.0.1-919cd78d29a96df1d842190aa4b496d358901a7f.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:51Z,2026-12-15T18:11:27Z,51.4,@reown/appkit-polyfills,2.0.1-6ee9c0afd62aec79bc8122718f3ab8909a038c43.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:51Z,2026-12-15T18:24:40Z,38.2,@expo/eas-build-job,28.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:52Z,2026-12-15T17:29:09Z,93.7,@reown/appkit-utils,2.0.1-919cd78d29a96df1d842190aa4b496d358901a7f.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:52Z,2026-12-15T18:11:44Z,51.1,@reown/appkit-utils,2.0.1-6ee9c0afd62aec79bc8122718f3ab8909a038c43.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:53Z,2026-12-15T17:30:14Z,92.6,@reown/appkit-ui,2.0.1-919cd78d29a96df1d842190aa4b496d358901a7f.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:53Z,2026-12-15T18:12:54Z,50.0,@reown/appkit-ui,2.0.1-6ee9c0afd62aec79bc8122718f3ab8909a038c43.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:53Z,2026-12-15T17:30:38Z,92.3,@reown/appkit-controllers,2.0.1-919cd78d29a96df1d842190aa4b496d358901a7f.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:53Z,2026-12-15T18:12:18Z,50.6,@reown/appkit-controllers,2.0.1-6ee9c0afd62aec79bc8122718f3ab8909a038c43.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:54Z,2026-12-15T17:32:07Z,90.8,@reown/appkit-common,2.0.1-919cd78d29a96df1d842190aa4b496d358901a7f.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:54Z,2026-12-15T18:11:48Z,51.1,@reown/appkit-common,2.0.1-6ee9c0afd62aec79bc8122718f3ab8909a038c43.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:54Z,2026-12-15T17:32:13Z,90.7,@reown/appkit-wallet,2.0.1-919cd78d29a96df1d842190aa4b496d358901a7f.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:54Z,2026-12-15T18:11:51Z,51.0,@reown/appkit-wallet,2.0.1-6ee9c0afd62aec79bc8122718f3ab8909a038c43.0,OK,line,0,0,,reown-npm-org,False,True,30.0
+2026-12-15T19:02:55Z,2026-12-15T17:29:48Z,93.1,@supabase/cli-linux-x64-musl,3.7.0-beta.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:55Z,2026-12-15T17:35:55Z,87.0,@supabase/cli-linux-x64-musl,4.0.0-next.131,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:55Z,2026-12-15T18:14:57Z,48.0,@supabase/cli-linux-x64-musl,3.7.0-beta.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:55Z,2026-12-15T18:22:58Z,39.9,@supabase/cli-linux-x64-musl,4.0.0-next.132,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:55Z,2026-12-15T18:23:31Z,39.4,@expo/logger,28.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:55Z,2026-12-15T18:23:14Z,39.7,@expo/turtle-spawn,28.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:56Z,2026-12-15T17:48:13Z,74.7,@algolia/logger-console,5.68.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:56Z,2026-12-15T17:56:06Z,66.8,@formatjs/cli,6.23.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:58Z,2026-12-15T19:01:01Z,2.0,@turbo/windows-64,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:58Z,2026-12-15T18:59:55Z,3.1,@turbo/darwin-64,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:58Z,2026-12-15T18:49:04Z,13.9,@redocly/respect-core,0.0.0-snapshot.1797360362,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:59Z,2026-12-15T18:59:15Z,3.7,@depot/cli,0.0.1-cli.2.103.50,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:59Z,2026-12-15T19:01:09Z,1.8,@turbo/windows-arm64,2.11.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:02:59Z,2026-12-15T17:31:49Z,91.2,@angular/ssr,22.4.0-next.1,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-15T19:02:59Z,2026-12-15T17:49:07Z,73.9,@formatjs/cli-lib,10.6.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:00Z,2026-12-15T18:31:29Z,31.5,@mintlify/cli,4.1.172,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T19:03:03Z,2026-12-15T18:59:59Z,3.1,@uiw/color-convert,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:03Z,2026-12-15T19:01:44Z,1.3,@uiw/react-drag-event-interactive,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:03Z,2026-12-15T18:46:11Z,16.9,@atlaskit/css,1.1.11,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
+2026-12-15T19:03:04Z,2026-12-15T19:00:28Z,2.6,@uiw/react-color-saturation,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:04Z,2026-12-15T19:00:22Z,2.7,@uiw/react-color-alpha,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:04Z,2026-12-15T18:28:58Z,34.1,mint,4.3.172,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-15T19:03:04Z,2026-12-15T19:00:17Z,2.8,@uiw/react-color-hue,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T19:01:36Z,1.5,@uiw/react-color-swatch,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T19:00:02Z,3.0,@uiw/react-color-editable-input,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:41:07Z,22.0,@renovatebot/base-image,14.13.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T19:00:36Z,2.5,@uiw/react-color-sketch,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T17:34:08Z,89.0,@graphql-hive/cli,0.70.2-alpha-20261215173119-373f2ba8810584fbdd8df4ec7daef3b6dff750da,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T17:34:25Z,88.7,@graphql-hive/cli,0.70.2-alpha-20261215173121-0b7154effcfc0aff3f9b606ae1497067e51c0b48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T17:34:39Z,88.4,@graphql-hive/cli,0.70.2-alpha-20261215173126-59a4af9fce9f962c52c8008dc9ce630d8abbf7c1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T17:34:51Z,88.2,@graphql-hive/cli,0.70.2-alpha-20261215173125-7f509ce6d1ce2d2608dc43911a91b5e8472bdbf1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T17:36:15Z,86.8,@graphql-hive/cli,0.70.2-alpha-20261215173123-d3a7b0331e071e5d49d8a8978c12c51d2357648a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T17:36:47Z,86.3,@graphql-hive/cli,0.70.2-rc-20261215173401-4dd42a255519251a6488e9b990b31aa371a7ab8d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:12:02Z,51.0,@graphql-hive/cli,0.70.2-alpha-20261215180959-5856069320ebb140f741f6534a9c9b8865a45845,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:12:19Z,50.8,@graphql-hive/cli,0.70.2-alpha-20261215181004-84f0da10121fb82542fdca622dae24ddfadfba74,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:12:38Z,50.5,@graphql-hive/cli,0.70.2-alpha-20261215180957-5bb631042a6a8a9fd6d8b9527563fbba390bce48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:13:04Z,50.0,@graphql-hive/cli,0.70.2-alpha-20261215180949-3a339bc24733ba37041977f158f890113b384489,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:13:51Z,49.2,@graphql-hive/cli,0.70.2-alpha-20261215180957-3e881e1d626af6a9f942c60b76a7087e8c840fd7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:28:25Z,34.7,@graphql-hive/cli,0.70.2-alpha-20261215182511-8c91d32cbf1d1b08ba6dd03694fcc5a543923355,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:29:28Z,33.6,@graphql-hive/cli,0.70.2-alpha-20261215182536-14c6bcc980f4202e3f0f5b0fb921359a636b2045,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:30:12Z,32.9,@graphql-hive/cli,0.70.2-rc-20261215182726-bb706666d0b34f50536228fcfb66c3a585e63ccf,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:30:26Z,32.7,@graphql-hive/cli,0.70.2-alpha-20261215182517-11f9f7650163673c52be2a048c5a4f22edce40f2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:30:56Z,32.2,@graphql-hive/cli,0.70.2-alpha-20261215182507-1e64550538759a0cbfec294085df0190904849e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:36:22Z,26.7,@graphql-hive/cli,0.70.2-alpha-20261215183428-fb8100b9eaf89c48b98a0f4616333e3395088998,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:37:30Z,25.6,@graphql-hive/cli,0.70.2-alpha-20261215183432-57e0311a5c6492f6eca2b93d3fec1c17ee76bac7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:39:34Z,23.5,@graphql-hive/cli,0.70.2-alpha-20261215183432-b1e60f9a0bc57a62e3a3e5b565a60039aa947f5f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:39:50Z,23.3,@graphql-hive/cli,0.70.2-rc-20261215183615-ec3c98a6624b5c436ae3c495412bb86d40edd6a5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:52:50Z,10.2,@graphql-hive/cli,0.70.2-alpha-20261215185022-aac22e9132b85f89a2074123c4170b5d80408a9b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:53:44Z,9.3,@graphql-hive/cli,0.70.2-alpha-20261215185013-08e622c0cc0153b69d01a8267dbd2f49d9af3864,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:05Z,2026-12-15T18:55:18Z,7.8,@graphql-hive/cli,0.70.2-alpha-20261215185018-9bce5e878edfade22b2dbafaa2f6bbc9948139c3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:10Z,2026-12-15T18:25:26Z,37.7,@generaltranslation/api,12.0.0-samsara.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:10Z,2026-12-15T17:58:41Z,64.5,@astryxdesign/cli,0.7.26-canary.g983fec7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:10Z,2026-12-15T18:57:01Z,6.2,@astryxdesign/cli,0.7.26-canary.g2c8e78a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:11Z,2026-12-15T18:00:18Z,62.9,react-native-css,0.0.0-nightly.cafe59d,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-15T19:03:12Z,2026-12-15T19:00:49Z,2.4,@uiw/react-color-wheel,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:12Z,2026-12-15T18:59:55Z,3.3,@uiw/react-color-github,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:13Z,2026-12-15T19:00:27Z,2.8,@uiw/react-color-editable-input-hsla,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:13Z,2026-12-15T19:01:50Z,1.4,@uiw/react-color-chrome,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:13Z,2026-12-15T19:00:38Z,2.6,@uiw/react-color-colorful,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:13Z,2026-12-15T19:00:34Z,2.7,@uiw/react-color-shade-slider,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:13Z,2026-12-15T19:01:16Z,1.9,@uiw/react-color-material,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:13Z,2026-12-15T17:41:04Z,82.1,imagescript,4.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:13Z,2026-12-15T18:23:11Z,40.0,eas-build-cache-provider,28.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:14Z,2026-12-15T18:59:52Z,3.4,@uiw/react-color-circle,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:14Z,2026-12-15T19:00:55Z,2.3,@uiw/react-color-block,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:14Z,2026-12-15T19:01:36Z,1.6,@uiw/react-color-compact,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:14Z,2026-12-15T18:59:28Z,3.8,@uiw/react-color,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:15Z,2026-12-15T19:00:43Z,2.5,@uiw/react-color-slider,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:15Z,2026-12-15T18:07:11Z,56.1,@infisical/cli,0.45.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:15Z,2026-12-15T19:00:19Z,2.9,@uiw/react-color-name,2.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-15T19:03:15Z,2026-12-15T18:55:46Z,7.5,windmill-client,1.910.0,OK,line,0,0,,GitHub Actions,True,True,30.0
