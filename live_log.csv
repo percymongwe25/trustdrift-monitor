@@ -16845,3 +16845,36 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-15T15:53:29Z,2026-12-15T15:37:11Z,16.3,@typescript-eslint/rule-tester,8.76.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-15T15:53:29Z,2026-12-15T15:46:04Z,7.4,@typescript-eslint/rule-tester,8.76.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-15T15:53:30Z,2026-12-15T15:44:34Z,8.9,@graphql-hive/cli,0.70.2-alpha-20261215154205-45d649917aa4e4e068bd6004607abed4525210d6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-15T16:32:44Z,2026-12-15T16:27:26Z,5.3,@databases/sql,4.0.0-canary-34,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:44Z,2026-12-15T16:14:18Z,18.4,@graphql-mesh/string-interpolation,0.6.4-alpha-20261215161052-8762a612d68e5c52b2783fd8e4fa9d5dc761d875,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:45Z,2026-12-15T16:07:14Z,25.5,@clerk/react-router,3.7.22-canary.v20261215155828,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:45Z,2026-12-15T16:15:23Z,17.4,@clerk/react-router,3.7.22-canary.v20261215161032,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:46Z,2026-12-15T16:24:35Z,8.2,react-reconciler,0.34.0-canary-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:46Z,2026-12-15T16:27:46Z,5.0,react-reconciler,0.0.0-experimental-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:46Z,2026-12-15T16:18:38Z,14.1,@redocly/openapi-core,0.0.0-snapshot.1797351379,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:47Z,2026-12-15T16:24:15Z,8.5,react-test-renderer,19.3.0-canary-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:47Z,2026-12-15T16:27:59Z,4.8,react-test-renderer,0.0.0-experimental-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:47Z,2026-12-15T16:06:11Z,26.6,viem,0.0.0-pr-5866-4432bac,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:47Z,2026-12-15T16:27:41Z,5.1,viem,0.0.0-aa03c611fd77a3111c8749fe6681718f015f3d82,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:49Z,2026-12-15T16:24:32Z,8.3,@redocly/cli,0.0.0-snapshot.1797351379,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:51Z,2026-12-15T16:03:24Z,29.5,@clerk/react,6.22.2-canary.v20261215155828,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:51Z,2026-12-15T16:15:23Z,17.5,@clerk/react,6.22.2-canary.v20261215161032,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:52Z,2026-12-15T16:24:13Z,8.7,react-server-dom-webpack,19.3.0-canary-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:52Z,2026-12-15T16:25:17Z,7.6,react-server-dom-webpack,0.0.0-experimental-fa623797-20261215,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:53Z,2026-12-15T16:00:10Z,32.7,@aws-amplify/auth,6.22.1-unstable-5c4b945-20261215155554,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:54Z,2026-12-15T15:58:16Z,34.6,@aws-amplify/api-graphql,4.10.4-unstable-5c4b945-20261215155554,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:55Z,2026-12-15T15:58:37Z,34.3,@aws-amplify/api-rest,4.7.3-unstable-5c4b945-20261215155554,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:55Z,2026-12-15T16:01:06Z,31.8,@aws-amplify/api,6.4.5-unstable-5c4b945-20261215155554,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:32:57Z,2026-12-15T16:02:32Z,30.4,@zag-js/file-upload,1.49.3,OK,line,0,0,,segunadebayo,False,False,30.1
+2026-12-15T16:32:57Z,2026-12-15T16:02:17Z,30.7,@zag-js/date-utils,1.49.3,OK,line,0,0,,segunadebayo,False,False,30.1
+2026-12-15T16:32:57Z,2026-12-15T16:02:52Z,30.1,@zag-js/date-picker,1.49.3,OK,line,0,0,,segunadebayo,False,False,30.1
+2026-12-15T16:32:58Z,2026-12-15T16:03:21Z,29.6,@zag-js/file-utils,1.49.3,OK,line,0,0,,segunadebayo,False,False,30.1
+2026-12-15T16:32:59Z,2026-12-15T16:02:32Z,30.4,@zag-js/color-picker,1.49.3,OK,line,0,0,,segunadebayo,False,False,30.1
+2026-12-15T16:33:00Z,2026-12-15T16:02:40Z,30.3,@zag-js/color-utils,1.49.3,OK,line,0,0,,segunadebayo,False,False,30.1
+2026-12-15T16:33:00Z,2026-12-15T16:00:16Z,32.7,@trigger.dev/build,4.9.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:33:01Z,2026-12-15T16:02:16Z,30.7,@zag-js/json-tree-utils,1.49.3,OK,line,0,0,,segunadebayo,False,False,30.1
+2026-12-15T16:33:01Z,2026-12-15T16:02:45Z,30.3,@zag-js/async-list,1.49.3,OK,line,0,0,,segunadebayo,False,False,30.1
+2026-12-15T16:33:01Z,2026-12-15T16:02:25Z,30.6,@zag-js/image-cropper,1.49.3,OK,line,0,0,,segunadebayo,False,False,30.1
+2026-12-15T16:33:01Z,2026-12-15T16:03:46Z,29.3,@zag-js/date-input,1.49.3,OK,line,0,0,,segunadebayo,False,False,30.1
+2026-12-15T16:33:02Z,2026-12-15T16:00:47Z,32.2,@trigger.dev/schema-to-json,4.9.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-15T16:33:02Z,2026-12-15T16:21:57Z,11.1,@redocly/respect-core,0.0.0-snapshot.1797351379,OK,line,0,0,,GitHub Actions,True,True,30.1
