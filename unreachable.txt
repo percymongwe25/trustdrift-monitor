@@ -4,6 +4,7 @@ color
 json-schema-to-ts
 fast-string-truncated-width
 fast-string-width
+reflect-metadata
 rrweb-cssom
 effect
 mdast-util-mdx-jsx
@@ -106,5 +107,4 @@ cluster-key-slot
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
 memfs
-@octokit/endpoint
 hoist-non-react-statics
