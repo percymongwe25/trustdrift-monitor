@@ -17551,3 +17551,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T06:32:47Z,2026-12-16T05:49:29Z,43.3,slate-react,0.147.11-20261216054614,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T06:32:47Z,2026-12-16T05:49:38Z,43.1,slate-react,0.147.11-20261216054719,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T06:32:47Z,2026-12-16T05:49:51Z,42.9,slate-react,0.147.11-20261216054736,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:02:39Z,2026-12-16T06:33:20Z,29.3,turbo,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:02:41Z,2026-12-16T06:32:16Z,30.4,@turbo/linux-64,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:02:41Z,2026-12-16T06:31:36Z,31.1,@turbo/darwin-arm64,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:02:41Z,2026-12-16T06:32:52Z,29.8,turbo-ignore,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:02:41Z,2026-12-16T06:22:29Z,40.2,@pulumi/docker-build,0.1.0-alpha.1797400601,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:02:42Z,2026-12-16T06:31:50Z,30.9,eslint-config-turbo,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:02:42Z,2026-12-16T06:35:05Z,27.6,@turbo/windows-64,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:02:42Z,2026-12-16T06:31:31Z,31.2,@turbo/darwin-64,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:02:42Z,2026-12-16T06:10:17Z,52.4,@lucide/vue,1.93.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:02:42Z,2026-12-16T06:19:11Z,43.5,@shopify/cli,0.0.0-nightly-20261216061039,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:02:52Z,2026-12-16T06:11:55Z,51.0,@ckeditor/ckeditor5-image,49.3.1,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-16T07:02:54Z,2026-12-16T06:10:09Z,52.8,@ckeditor/ckeditor5-remove-format,49.3.1,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-16T07:02:54Z,2026-12-16T06:10:21Z,52.5,@ckeditor/ckeditor5-markdown-gfm,49.3.1,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-16T07:02:55Z,2026-12-16T06:11:31Z,51.4,@ckeditor/ckeditor5-easy-image,49.3.1,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-16T07:02:56Z,2026-12-16T06:32:11Z,30.8,@turbo/windows-arm64,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
