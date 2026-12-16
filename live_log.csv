@@ -17353,3 +17353,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T00:33:28Z,2026-12-16T00:08:02Z,25.4,@materializeinc/sql-pretty,26.56.0-dev.0.26017,OK,line,0,0,,def-,False,False,29.9
 2026-12-16T00:33:28Z,2026-12-16T00:08:21Z,25.1,@materializeinc/sql-pretty,26.56.0-dev.0.26018,OK,line,0,0,,def-,False,False,29.9
 2026-12-16T00:33:30Z,2026-12-15T23:48:03Z,45.4,@open-pencil/fig,0.19.0-nightly.20261215,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T01:02:45Z,2026-12-15T23:34:43Z,88.0,react-native-screens,4.32.0-nightly-20261215-901ad8e22,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:02:45Z,2026-12-15T23:38:23Z,84.4,react-native-reanimated,4.9.0-nightly-20261215-c49d1395d,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:02:47Z,2026-12-15T23:40:59Z,81.8,react-native-worklets,0.15.0-nightly-20261215-c49d1395d,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:02:48Z,2026-12-16T00:35:05Z,27.7,viem,0.0.0-pr-5875-330553f,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:02:50Z,2026-12-15T23:41:48Z,81.0,@apollo/client,4.4.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:02:52Z,2026-12-16T00:32:51Z,30.0,@upstash/redis,0.0.0-ci.4bd8793a6579154f6c441e034e4595928aa9d76f-20261216002937,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:02:52Z,2026-12-15T23:51:07Z,71.7,@next/bundle-analyzer,16.6.0-canary.21,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:02:52Z,2026-12-15T23:46:41Z,76.2,@react-native-community/netinfo,12.1.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:02:52Z,2026-12-16T00:01:19Z,61.6,@react-native-community/netinfo,12.1.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:02:53Z,2026-12-16T00:15:22Z,47.5,@clerk/react,6.22.3-canary.v20261216001037,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:02:53Z,2026-12-16T00:59:53Z,3.0,@clerk/react,6.22.3-canary.v20261216005517,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:02:54Z,2026-12-15T23:47:30Z,75.4,@nuxt/nitro-server,5.0.0-alpha.0,OK,overall,0,2,young_dep,GitHub Actions,True,True,30.1
+2026-12-16T01:02:55Z,2026-12-15T23:45:23Z,77.5,json-2-csv,5.7.0,OK,line,0,0,,mrodrig,False,False,30.1
+2026-12-16T01:02:55Z,2026-12-16T00:30:40Z,32.3,json-2-csv,5.7.1,OK,line,0,0,,mrodrig,False,False,30.1
+2026-12-16T01:02:56Z,2026-12-16T00:06:04Z,56.9,doc-path,4.2.0,OK,line,0,0,,mrodrig,False,False,30.1
+2026-12-16T01:02:56Z,2026-12-16T00:03:47Z,59.1,@discordjs/formatters,1.0.0-dev.1797379334-5f90d922d,OK,line,0,0,,crawl,False,True,30.1
+2026-12-16T01:02:56Z,2026-12-15T23:47:27Z,75.5,@nuxt/vite-server,5.0.0-alpha.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
