@@ -101,12 +101,12 @@
 @angular-builders/custom-esbuild	c453d65111	2026-11-27T05:00:24Z
 @angular-builders/custom-webpack	dde0719b5f	2026-11-27T05:00:24Z
 @angular-builders/jest	107bb9ed0b	2026-11-27T05:00:24Z
-@angular-devkit/architect	67e4e1808e	2026-12-15T17:29:51.041Z
-@angular-devkit/build-angular	fc1ced1c26	2026-12-15T17:29:22.130Z
-@angular-devkit/build-webpack	67e4e1808e	2026-12-15T17:30:54.724Z
+@angular-devkit/architect	3aa9e4074c	2026-12-16T19:00:30.749Z
+@angular-devkit/build-angular	a146533e6c	2026-12-16T19:01:03.839Z
+@angular-devkit/build-webpack	3aa9e4074c	2026-12-16T19:02:06.222Z
 @angular-devkit/core	f241b4a7a2	2026-12-16T19:00:38.241Z
 @angular-devkit/schematics	f241b4a7a2	2026-12-16T18:59:18.202Z
-@angular-devkit/schematics-cli	fc1ced1c26	2026-12-15T17:28:27.507Z
+@angular-devkit/schematics-cli	a146533e6c	2026-12-16T18:59:41.068Z
 @angular-eslint/builder	42f6d7ade6	2026-12-16T01:36:36.995Z
 @angular-eslint/bundled-angular-compiler	3705512660	2026-12-16T01:36:17.464Z
 @angular-eslint/eslint-plugin	42f6d7ade6	2026-12-16T01:36:31.323Z
@@ -118,10 +118,10 @@
 @angular-slider/ngx-slider	cde0dff7d6	2026-11-29T01:35:38Z
 @angular/animations	918b98a242	2026-12-10T00:24:52.756Z
 @angular/aria	cf48ea6356	2026-12-16T08:39:07.699Z
-@angular/build	ddc9e988ce	2026-12-15T17:30:41.845Z
+@angular/build	b4dace6ba9	2026-12-16T19:00:52.271Z
 @angular/cdk	d358f3894f	2026-12-16T08:41:43.233Z
 @angular/cdk-experimental	d358f3894f	2026-12-16T08:40:15.077Z
-@angular/cli	af4431add8	2026-12-15T17:30:43.491Z
+@angular/cli	61cea1f492	2026-12-16T18:59:53.402Z
 @angular/common	918b98a242	2026-12-10T00:29:35.801Z
 @angular/compiler	918b98a242	2026-12-10T00:26:10.312Z
 @angular/compiler-cli	918b98a242	2026-12-10T00:25:45.840Z
@@ -142,7 +142,7 @@
 @angular/pwa	a146533e6c	2026-12-16T18:59:05.596Z
 @angular/router	8d70e5ad92	2026-12-10T00:25:43.451Z
 @angular/service-worker	900f63b763	2026-12-10T00:25:45.742Z
-@angular/ssr	3f71e8df07	2026-12-15T17:31:49.706Z
+@angular/ssr	ce05aeab5c	2026-12-16T18:59:07.555Z
 @angular/upgrade	440d8dfccc	2026-11-27T05:00:24Z
 @angular/youtube-player	4930c911d3	2026-11-27T05:00:24Z
 @ankhorage/color-theory	fc7a33aa7b	2026-11-27T05:00:24Z
@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	da0c69731a	2026-12-16T18:18:49.472Z
+@clerk/react	21cb5eea84	2026-12-16T19:19:01.440Z
 @clerk/react-router	8cc1303dec	2026-12-16T19:03:03.765Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -548,7 +548,7 @@
 @cloudflare/util-logger	ed9994d4ac	2026-11-27T05:00:24Z
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
-@cloudflare/vite-plugin	715e7a42dd	2026-12-16T08:36:50.553Z
+@cloudflare/vite-plugin	70cf45a28d	2026-12-16T18:34:34.108Z
 @cloudflare/workers-types	c42e21e0c5	2026-12-15T07:26:26.285Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	880088c7b1	2026-12-09T07:19:03.257Z
 @milkdown/plugin-trailing	880088c7b1	2026-12-09T07:19:07.439Z
 @milkdown/plugin-upload	880088c7b1	2026-12-09T07:19:10.928Z
-@mintlify/cli	6ecfa92e89	2026-12-16T18:50:36.377Z
+@mintlify/cli	deb30411c2	2026-12-16T19:17:55.452Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	093cc9ee70	2026-12-10T23:42:08.825Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	5afbf47424	2026-12-16T11:58:42.468Z
+@next/bundle-analyzer	ce624b0740	2026-12-16T18:38:43.489Z
 @next/env	ce624b0740	2026-12-16T18:40:24.460Z
 @next/eslint-plugin-next	ce624b0740	2026-12-16T18:39:09.750Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -1556,7 +1556,7 @@
 @ng-bootstrap/ng-bootstrap	ac0e49785b	2026-11-27T05:00:24Z
 @ngneat/overview	e20a6a5ecf	2026-11-27T05:00:24Z
 @ngrx/router-store	91d622c14f	2026-11-29T01:35:38Z
-@ngtools/webpack	af4431add8	2026-12-15T17:32:02.818Z
+@ngtools/webpack	61cea1f492	2026-12-16T18:59:43.137Z
 @ngx-translate/core	ca80edf5a9	2026-11-27T05:00:24Z
 @ngx-translate/http-loader	ca80edf5a9	2026-11-27T05:00:24Z
 @ngxs/logger-plugin	e6cdf9b851	2026-11-27T05:00:24Z
@@ -2081,7 +2081,7 @@
 @scalar/use-toasts	1cf47c83c7	2026-12-16T12:49:57.664Z
 @scaleleap/pg-format	b642f7bd9c	2026-11-27T08:52:51Z
 @schedule-x/event-modal	42925b22a4	2026-11-27T08:52:51Z
-@schematics/angular	80207c0fb4	2026-12-15T17:30:04.126Z
+@schematics/angular	f241b4a7a2	2026-12-16T18:59:44.864Z
 @schummar/icu-type-parser	2efbdc07b4	2026-11-29T01:35:38Z
 @secretlint/config-creator	f71a79016f	2026-11-27T08:52:51Z
 @secretlint/config-loader	f71a79016f	2026-11-27T08:52:51Z
@@ -2360,7 +2360,7 @@
 @supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
 @supabase/cli-linux-x64	f194d49544	2026-12-16T18:31:05.792Z
-@supabase/cli-linux-x64-musl	2aff01a43c	2026-12-16T18:25:34.027Z
+@supabase/cli-linux-x64-musl	f194d49544	2026-12-16T18:33:36.799Z
 @supabase/gotrue-js	4c24441bc5	2026-12-15T12:43:27.146Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	e644bc7b7e	2026-12-15T12:43:10.745Z
@@ -2972,10 +2972,10 @@
 @vaadin/date-time-picker	9d739e968f	2026-11-27T14:48:25Z
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
-@vercel/cli-exec	be428733e3	2026-12-16T06:21:31.658Z
+@vercel/cli-exec	c1af518196	2026-12-16T18:45:01.902Z
 @vercel/cli-support	69938a7f3b	2026-12-16T18:52:58.880Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	725274a35a	2026-12-16T06:22:41.967Z
+@vercel/gatsby-plugin-vercel-builder	9db0525b7b	2026-12-16T18:44:44.330Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	02ef8b17ed	2026-12-10T01:51:50.594Z
 @vercel/react-router	2e74c8b178	2026-12-16T18:44:21.271Z
@@ -4013,7 +4013,7 @@ ee-first	62c215752a	2026-11-29T01:35:38Z
 effect	918ee2c1e6	2026-12-06T19:50:15Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
-electron	6f46a04bc4	2026-12-16T16:04:14.329Z
+electron	873036148c	2026-12-16T19:19:12.760Z
 electron-builder-squirrel-windows	b360588bc3	2026-12-06T16:26:21Z
 electron-updater-yaml	0fff78a841	2026-11-27T18:37:23Z
 electron-vite	027282e941	2026-11-27T18:37:23Z
@@ -4147,7 +4147,7 @@ eslint-plugin-html	a92627931f	2026-11-27T18:37:23Z
 eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
-eslint-plugin-jest	f8f3b2a49d	2026-12-11T07:26:51.570Z
+eslint-plugin-jest	ffe18e0316	2026-12-16T18:57:51.561Z
 eslint-plugin-jest-dom	582f2bf6d3	2026-12-16T18:00:04.570Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -4298,7 +4298,7 @@ fake-xml-http-request	f2d9f5c2e5	2026-11-27T18:37:23Z
 fast-array-diff	f24908651f	2026-11-27T18:37:23Z
 fast-average-color	6b315788dd	2026-11-27T18:37:23Z
 fast-content-type-parse	292975deb0	2026-11-27T18:37:23Z
-fast-csv	b6c3fcc6ea	2026-12-16T17:16:13.484Z
+fast-csv	41920779cc	2026-12-16T17:16:13.484Z
 fast-formula-parser	637799285c	2026-11-29T01:35:38Z
 fast-json-parse	8a9376301d	2026-11-27T18:37:23Z
 fast-json-patch	2c976cd59e	2026-12-14T19:55:57.295Z
@@ -6141,7 +6141,7 @@ request-promise-core	d2359bb670	2026-11-28T01:43:37Z
 require-from-string	3de527eb58	2026-11-29T01:35:38Z
 require-resolve	5c98550de0	2026-11-28T01:43:37Z
 requirejs-config-file	1e2a2dc6ff	2026-11-28T01:43:37Z
-resend	599932832f	2026-12-16T18:11:38.329Z
+resend	56ab3b76ee	2026-12-16T18:37:03.097Z
 reset-css	d1e793fb35	2026-11-28T01:43:37Z
 resize-image-data	acb6110978	2026-11-28T01:43:37Z
 resolve-cwd	ada7a57f4e	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	1e68a0cd91	2026-12-16T15:45:05.836Z
+supabase	08efd0b559	2026-12-16T18:35:11.113Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -7063,7 +7063,7 @@ yaml-diff-patch	0ff4cd303a	2026-11-29T01:35:38Z
 yaml-eslint-parser	9e2d3ebfcc	2026-11-28T09:41:03Z
 yaml-front-matter	69424e01c9	2026-11-28T09:41:03Z
 yaml-js	acb6110978	2026-11-28T09:41:03Z
-yaml-language-server	6c9b88fab1	2026-12-15T22:31:40.326Z
+yaml-language-server	7d9e838933	2026-12-16T18:44:32.476Z
 yaml-lint	7498adc58a	2026-11-28T09:41:03Z
 yaml-loader	18ce6c8279	2026-11-28T09:41:03Z
 yaml-to-momoa	32e66ce198	2026-11-28T09:41:03Z
