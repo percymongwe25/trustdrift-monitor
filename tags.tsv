@@ -203,8 +203,8 @@
 @arcjet/cache	1fc030947c	2026-11-27T05:00:24Z
 @arco-design/color	c2f7a112b8	2026-11-27T05:00:24Z
 @arethetypeswrong/cli	fc456fb8e9	2026-12-12T17:21:47.685Z
-@argos-ci/api-client	26af56dcbb	2026-12-14T10:08:49.419Z
-@argos-ci/cli	2458601ae9	2026-12-15T09:05:03.852Z
+@argos-ci/api-client	cdf2242afd	2026-12-16T10:31:13.592Z
+@argos-ci/cli	1feea81cf5	2026-12-16T10:29:23.847Z
 @ariakit/react-components	d580e0fd77	2026-11-27T05:00:24Z
 @ariakit/react-store	5fcb6ceace	2026-11-27T05:00:24Z
 @ariakit/react-utils	439094ab5d	2026-11-27T05:00:24Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	a712019b34	2026-12-16T08:41:52.604Z
+@astryxdesign/cli	d4a5800296	2026-12-16T10:30:04.312Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	1a48c6c82b	2026-12-16T00:57:14.583Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
-@graphql-mesh/string-interpolation	0c4d6a208d	2026-12-16T05:51:59.793Z
+@graphql-mesh/string-interpolation	4f558dd35e	2026-12-16T10:28:21.086Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	e64660c0c0	2026-12-16T00:08:21.291Z
+@materializeinc/sql-pretty	1af3f0ed31	2026-12-16T10:08:08.266Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	d9e64be3f6	2026-12-14T15:06:43.520Z
@@ -1431,12 +1431,12 @@
 @microsoft/fast-colors	5b1b77c2d6	2026-11-27T05:00:24Z
 @microsoft/fetch-event-source	144c6bd50b	2026-11-27T05:00:24Z
 @microsoft/kiota-serialization-json	fcbc166e19	2026-12-16T00:56:45.607Z
-@microsoft/m365-spec-parser	c408b1a100	2026-12-16T06:57:09.143Z
-@microsoft/m365agentstoolkit-cli	e46635a62f	2026-12-16T06:58:21.982Z
+@microsoft/m365-spec-parser	3a74778636	2026-12-16T10:27:39.087Z
+@microsoft/m365agentstoolkit-cli	c04af2ddf2	2026-12-16T10:29:53.013Z
 @microsoft/microsoft-graph-client	4ecd46e1db	2026-11-27T05:00:24Z
 @microsoft/recognizers-text-date-time	65c8f5065e	2026-11-27T05:00:24Z
 @microsoft/sp-image-helper	88f62e0a3f	2026-11-27T05:00:24Z
-@microsoft/teamsfx-api	ea7bb6a03c	2026-12-16T06:56:24.296Z
+@microsoft/teamsfx-api	777dba464f	2026-12-16T10:27:53.315Z
 @microsoft/tsdoc	cab2782eb7	2026-11-27T05:00:24Z
 @microsoft/tsdoc-config	850d648b90	2026-11-27T05:00:24Z
 @microsoft/vally-cli	b2f66bbf69	2026-12-10T23:02:54.062Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	c9bbfe6e4a	2026-12-15T15:56:31.892Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	6cf1886edc	2026-12-16T08:48:35.366Z
+@prisma/orm-family-sql	7d5a28d326	2026-12-16T09:56:39.240Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -4574,7 +4574,7 @@ hermes-parser	f66d9e5abb	2026-11-27T18:37:23Z
 hex-color-regex	f24908651f	2026-11-27T18:37:23Z
 hex-rgb	db20a940e3	2026-11-27T18:37:23Z
 highcharts-angular	9389feca19	2026-11-27T18:37:23Z
-highcharts-vue	3de527eb58	2026-11-29T01:35:38Z
+highcharts-vue	5a169d1af2	2026-12-16T10:18:52.397Z
 highlightjs-vue	6cf55d829b	2026-11-27T18:37:23Z
 hijack-stream	8ba95b50ef	2026-11-27T18:37:23Z
 history	3404ca5ed0	2026-11-27T18:37:23Z
@@ -4668,7 +4668,7 @@ image-ssim	86216e164a	2026-11-27T18:37:23Z
 image-to-base64	4492737c0e	2026-11-27T18:37:23Z
 image-to-pdf	d6a3a85be4	2026-11-27T18:37:23Z
 image-type	8795968f77	2026-11-27T18:37:23Z
-imagescript	9d63ce4462	2026-12-15T17:41:04.848Z
+imagescript	39f06e65bc	2026-12-16T10:23:14.674Z
 img-loader	1e2a2dc6ff	2026-11-27T18:37:23Z
 immutable-json-patch	6b198ed66b	2026-11-27T18:37:23Z
 import-fresh	292975deb0	2026-11-27T18:37:23Z
@@ -5455,7 +5455,7 @@ openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
 openapi-jsonschema-parameters	bdd23f3554	2026-11-28T01:43:37Z
-openapi-merge-cli	5a169d1af2	2026-11-29T01:35:38Z
+openapi-merge-cli	ed4de2be20	2026-12-16T10:07:05.475Z
 openapi-path-templating	25e75b9266	2026-11-28T01:43:37Z
 openapi-server-url-templating	35fef34cb8	2026-11-28T01:43:37Z
 openapi-typescript	1f1e9bc394	2026-11-28T01:43:37Z

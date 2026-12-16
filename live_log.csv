@@ -17764,3 +17764,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T10:02:43Z,2026-12-16T09:32:45Z,30.0,@daytona/toolbox-api-client,0.241.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T10:02:43Z,2026-12-16T09:32:47Z,29.9,@daytona/api-client,0.241.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T10:02:43Z,2026-12-16T09:31:44Z,31.0,@daytona/analytics-api-client,0.241.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T10:32:39Z,2026-12-16T10:31:13Z,1.4,@argos-ci/api-client,0.42.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T10:32:40Z,2026-12-16T10:27:53Z,4.8,@microsoft/teamsfx-api,0.24.6-alpha.4fbf050a7c.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T10:32:41Z,2026-12-16T10:27:39Z,5.0,@microsoft/m365-spec-parser,0.3.6-alpha.4fbf050a7c.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T10:32:41Z,2026-12-16T09:34:59Z,57.7,@astryxdesign/cli,0.7.27-canary.gd8daf91,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T10:32:41Z,2026-12-16T10:30:04Z,2.6,@astryxdesign/cli,0.7.27-canary.g9f8959a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T10:32:43Z,2026-12-16T10:29:53Z,2.8,@microsoft/m365agentstoolkit-cli,1.1.21-alpha.4fbf050a7c.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T10:32:44Z,2026-12-16T10:23:51Z,8.9,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216101839-68370af8ca42b3156b76966471ac82b361cc2247,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T10:32:44Z,2026-12-16T10:28:21Z,4.4,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216102311-0bba29c1e161edebfb9db06696149e6e4bff317a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T10:32:44Z,2026-12-16T10:23:14Z,9.5,imagescript,4.4.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T10:32:45Z,2026-12-16T09:56:39Z,36.1,@prisma/orm-family-sql,8.0.1-dev.82,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T10:32:45Z,2026-12-16T10:29:23Z,3.4,@argos-ci/cli,7.3.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T10:32:45Z,2026-12-16T10:18:52Z,13.9,highcharts-vue,2.0.3,OK,line,3,1,publisher_new;maint_added,GitHub Actions,True,True,30.0
+2026-12-16T10:32:45Z,2026-12-16T10:07:05Z,25.7,openapi-merge-cli,2.0.4,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T10:32:46Z,2026-12-16T10:08:08Z,24.6,@materializeinc/sql-pretty,26.56.0-dev.0.26019,OK,line,0,0,,def-,False,False,30.0
