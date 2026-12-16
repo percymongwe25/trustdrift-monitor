@@ -17877,3 +17877,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T13:33:01Z,2026-12-16T12:07:26Z,85.6,bson,7.4.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-16T13:33:01Z,2026-12-16T12:18:01Z,75.0,electron,44.13.0,OK,line,0,0,,electron-nightly,False,False,30.1
 2026-12-16T13:33:02Z,2026-12-16T12:50:29Z,42.6,@scalar/json-magic,0.24.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T14:02:45Z,2026-12-16T12:51:48Z,71.0,@scalar/openapi-parser,0.29.37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T14:02:45Z,2026-12-16T12:50:45Z,72.0,@scalar/client-side-rendering,0.4.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T14:02:45Z,2026-12-16T12:50:13Z,72.5,@scalar/json-schema-validator,0.1.33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T14:02:46Z,2026-12-16T13:07:31Z,55.2,@scalar/api-reference,1.88.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T14:02:50Z,2026-12-16T12:49:57Z,72.9,@scalar/use-toasts,0.11.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T14:02:50Z,2026-12-16T12:51:39Z,71.2,@scalar/oas-utils,0.20.37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T14:02:51Z,2026-12-16T12:55:10Z,67.7,@scalar/api-client,3.33.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T14:02:53Z,2026-12-16T13:25:00Z,37.9,@sanity/runtime-cli,17.28.3-next.gdd790d3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-16T14:02:55Z,2026-12-16T13:10:26Z,52.5,@shopify/cli,5.2.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T14:03:10Z,2026-12-16T13:56:58Z,6.2,@storybook/angular,0.0.0-pr-38349-sha-bb8861d1,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-16T14:03:10Z,2026-12-16T13:58:46Z,4.4,@storybook/angular,0.0.0-pr-38350-sha-a354c620,OK,line,3,0,att_dropped,GitHub Actions,True,False,30.0
+2026-12-16T14:03:10Z,2026-12-16T14:00:07Z,3.1,@storybook/angular,0.0.0-pr-38351-sha-a4e0a03a,OK,line,3,0,att_dropped,GitHub Actions,True,False,30.0
+2026-12-16T14:03:22Z,2026-12-16T13:43:34Z,19.8,@prisma/cli-engine,0.12.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T14:03:22Z,2026-12-16T13:55:19Z,8.1,addons-scanner-utils,17.5.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T14:03:22Z,2026-12-16T13:11:04Z,52.3,@salesforce/cli,2.163.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T14:03:30Z,2026-12-16T13:40:07Z,23.4,@renovatebot/base-image,14.14.2,OK,line,0,0,,GitHub Actions,True,True,30.0
