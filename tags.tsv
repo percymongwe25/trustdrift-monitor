@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	42de1f086a	2026-12-16T01:14:51.512Z
-@ckeditor/ckeditor5-format-painter	42de1f086a	2026-12-16T01:17:00.047Z
+@ckeditor/ckeditor5-format-painter	98308bfed5	2026-12-16T06:12:37.966Z
 @ckeditor/ckeditor5-image	42de1f086a	2026-12-16T01:13:47.091Z
 @ckeditor/ckeditor5-markdown-gfm	42de1f086a	2026-12-16T01:15:25.554Z
 @ckeditor/ckeditor5-remove-format	42de1f086a	2026-12-16T01:13:37.888Z
@@ -2497,7 +2497,7 @@
 @tanstack/vue-start-client	31ed5cea8f	2026-12-05T18:58:41Z
 @tanstack/vue-start-server	9e4e179853	2026-12-05T18:59:01Z
 @tanstack/vue-table	a68ef8f4c8	2026-11-27T08:52:51Z
-@tanstack/vue-virtual	83d99b17dc	2026-12-14T12:39:34.701Z
+@tanstack/vue-virtual	90c9de5c18	2026-12-16T06:19:54.584Z
 @tanstack/zod-adapter	637f9b7710	2026-11-27T08:52:51Z
 @tapjs/node-serialize	23991d6657	2026-12-15T04:26:27.713Z
 @tapjs/reporter	9f9dc95baa	2026-12-15T04:27:26.465Z
@@ -2972,13 +2972,13 @@
 @vaadin/date-time-picker	9d739e968f	2026-11-27T14:48:25Z
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
-@vercel/cli-exec	779d833bac	2026-12-11T01:11:59.658Z
+@vercel/cli-exec	be428733e3	2026-12-16T06:21:31.658Z
 @vercel/cli-support	f700f455c6	2026-12-14T22:37:51.254Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	cc419e6ff6	2026-12-14T22:30:17.594Z
+@vercel/gatsby-plugin-vercel-builder	725274a35a	2026-12-16T06:22:41.967Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	02ef8b17ed	2026-12-10T01:51:50.594Z
-@vercel/react-router	79b6b8cc5c	2026-12-11T01:13:48.870Z
+@vercel/react-router	1dd052ea08	2026-12-16T06:22:19.421Z
 @vercel/remote-rush	2d8bfcca00	2026-11-27T08:52:51Z
 @verdaccio/file-locking	e4172ca463	2026-11-29T18:41:06Z
 @verdaccio/logger	7ba0276355	2026-12-12T08:31:34.237Z
@@ -4473,9 +4473,9 @@ good-listener	f3e45a7060	2026-11-27T18:37:23Z
 google-ads-api	f527057831	2026-11-27T18:37:23Z
 google-artifactregistry-auth	e5c8f2d5da	2026-11-27T18:37:23Z
 google-auth-library	8f4b37bf37	2026-12-14T21:41:47.948Z
-google-closure-compiler	3c93513b63	2026-12-15T09:58:05.896Z
-google-closure-compiler-java	3c93513b63	2026-12-15T09:56:20.283Z
-google-closure-compiler-linux	3c93513b63	2026-12-15T10:02:33.284Z
+google-closure-compiler	37ea14b700	2026-12-16T05:51:55.172Z
+google-closure-compiler-java	37ea14b700	2026-12-16T05:54:03.886Z
+google-closure-compiler-linux	37ea14b700	2026-12-16T05:50:13.508Z
 google-gax	a4471567b3	2026-12-14T21:42:17.956Z
 google-libphonenumber	e8143fecbc	2026-12-06T19:01:56Z
 google-logging-utils	d7752b72dc	2026-12-08T00:20:46Z
@@ -5038,7 +5038,7 @@ lru-cache	8c00fa4dae	2026-12-10T03:51:47.351Z
 lru-memoizer	ada7a57f4e	2026-11-29T01:35:38Z
 lru-queue	32e66ce198	2026-11-27T18:37:23Z
 lru.min	5b4584953b	2026-11-27T18:37:23Z
-lucide-react	5706a746a8	2026-12-15T06:13:50.175Z
+lucide-react	03e870be53	2026-12-16T06:11:14.248Z
 luxon	83c1cab065	2026-11-27T18:37:23Z
 lws-body-parser	246b46aea8	2026-11-27T18:37:23Z
 lws-compress	97aac7ab45	2026-11-27T18:37:23Z
@@ -6303,7 +6303,7 @@ sitemap	ac96a18dcd	2026-11-28T01:43:37Z
 size-limit	c8ab3b7f8d	2026-11-28T01:43:37Z
 sjcl	886b91b3b2	2026-11-28T01:43:37Z
 slackify-markdown	db20a940e3	2026-11-29T01:35:38Z
-slate-react	f72d245f57	2026-12-10T19:13:03.773Z
+slate-react	655c5cceb6	2026-12-16T05:49:51.928Z
 slate-react-placeholder	439094ab5d	2026-11-29T01:35:38Z
 sleep-promise	797e5869a2	2026-11-28T01:43:37Z
 slice-ansi	a829943a45	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	d963c31603	2026-12-16T05:06:57.707Z
+viem	b737bb6671	2026-12-16T06:21:37.906Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

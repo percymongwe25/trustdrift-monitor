@@ -17538,3 +17538,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T06:02:40Z,2026-12-16T05:39:35Z,23.1,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216053707-5a48a748a1817aadf7c5501f6212ec3a78486079,OK,line,0,0,,GitHub Actions,True,True,24.2
 2026-12-16T06:02:40Z,2026-12-16T05:42:55Z,19.7,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216054036-13e1ca40b2d3fa8c8c341e0a85118b18f83f960a,OK,line,0,0,,GitHub Actions,True,True,24.2
 2026-12-16T06:02:40Z,2026-12-16T05:51:59Z,10.7,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216054719-80ae5a69f12cdfcacdc587c9ae1be77b5ff807f4,OK,line,0,0,,GitHub Actions,True,True,24.2
+2026-12-16T06:32:40Z,2026-12-16T06:11:14Z,21.4,lucide-react,1.93.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T06:32:40Z,2026-12-16T06:22:19Z,10.3,@vercel/react-router,1.3.9-snapshot-510a39cf45a5,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-16T06:32:40Z,2026-12-16T05:50:13Z,42.5,google-closure-compiler-linux,20261214.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T06:32:40Z,2026-12-16T05:51:55Z,40.8,google-closure-compiler,20261214.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T06:32:42Z,2026-12-16T06:12:37Z,20.1,@ckeditor/ckeditor5-format-painter,49.3.1,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-16T06:32:44Z,2026-12-16T05:54:03Z,38.7,google-closure-compiler-java,20261214.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T06:32:44Z,2026-12-16T06:21:31Z,11.2,@vercel/cli-exec,2.0.1-snapshot-510a39cf45a5,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-16T06:32:44Z,2026-12-16T06:21:37Z,11.1,viem,0.0.0-pr-5875-fb7fd63,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T06:32:46Z,2026-12-16T06:19:54Z,12.9,@tanstack/vue-virtual,3.14.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T06:32:46Z,2026-12-16T06:22:41Z,10.1,@vercel/gatsby-plugin-vercel-builder,2.2.100-snapshot-510a39cf45a5,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-16T06:32:47Z,2026-12-16T05:49:29Z,43.3,slate-react,0.147.11-20261216054614,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T06:32:47Z,2026-12-16T05:49:38Z,43.1,slate-react,0.147.11-20261216054719,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T06:32:47Z,2026-12-16T05:49:51Z,42.9,slate-react,0.147.11-20261216054736,OK,line,0,0,,GitHub Actions,True,True,30.0
