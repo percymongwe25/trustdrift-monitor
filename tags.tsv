@@ -531,8 +531,8 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	c9e2e0ace3	2026-12-16T19:46:59.962Z
-@clerk/react-router	ff08f330f2	2026-12-16T19:47:31.614Z
+@clerk/react	2be9cf45aa	2026-12-16T21:31:33.061Z
+@clerk/react-router	9c677371b3	2026-12-16T21:32:04.980Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -1061,10 +1061,10 @@
 @google-cloud/cloudbuild	c418d61782	2026-12-09T17:27:57.873Z
 @google-cloud/firestore	3c403d618e	2026-11-27T05:00:24Z
 @google-cloud/firestore-api	0f0cd37307	2026-12-08T00:16:21Z
-@google-cloud/logging	a6b3f8cecb	2026-12-08T00:13:23Z
+@google-cloud/logging	a86edd3535	2026-12-16T20:23:03.994Z
 @google-cloud/logging-api	a3d3d8d2e0	2026-12-08T00:16:34Z
 @google-cloud/projectify	decb543841	2026-12-08T00:13:07Z
-@google-cloud/pubsub	6b2b1dd5f6	2026-12-14T21:46:30.209Z
+@google-cloud/pubsub	c87c7a125e	2026-12-16T20:23:57.615Z
 @google-cloud/pubsub-api	4303d8267a	2026-12-08T00:21:16Z
 @google-cloud/secret-manager	9581e5b632	2026-12-08T00:19:08Z
 @google-cloud/spanner-api	ed8316d9c5	2026-12-08T00:19:28Z
@@ -1479,7 +1479,7 @@
 @modelcontextprotocol/server-everything	d6a47964b3	2026-12-05T09:12:28Z
 @modelcontextprotocol/server-filesystem	3cb72695d4	2026-12-11T08:14:05.823Z
 @modelcontextprotocol/server-memory	e1763e8a44	2026-12-05T09:12:22Z
-@modelcontextprotocol/server-pdf	ed4de2be20	2026-11-27T05:00:24Z
+@modelcontextprotocol/server-pdf	4492737c0e	2026-12-16T20:12:05.069Z
 @modelcontextprotocol/server-sequential-thinking	5ad5df61e6	2026-12-05T09:12:03Z
 @module-federation/cli	d5df5e66e1	2026-12-15T09:41:01.544Z
 @module-federation/manifest	d5df5e66e1	2026-12-15T09:41:19.596Z
@@ -2599,7 +2599,7 @@
 @turbo/darwin-64	c12fb4d8eb	2026-12-16T16:38:10.896Z
 @turbo/darwin-arm64	c12fb4d8eb	2026-12-16T16:37:49.513Z
 @turbo/linux-64	00260cb01d	2026-12-16T20:48:37.028Z
-@turbo/linux-arm64	c12fb4d8eb	2026-12-16T16:38:06.910Z
+@turbo/linux-arm64	00260cb01d	2026-12-16T20:46:16.210Z
 @turbo/windows-64	c12fb4d8eb	2026-12-16T16:38:46.759Z
 @turbo/windows-arm64	c12fb4d8eb	2026-12-16T16:38:24.551Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	c7b4aac557	2026-12-16T20:44:03.421Z
 @typescript-eslint/project-service	b635f22b22	2026-12-16T20:43:44.607Z
-@typescript-eslint/rule-tester	97dc6e7f7e	2026-12-16T07:45:43.720Z
+@typescript-eslint/rule-tester	852587f2b1	2026-12-16T20:43:39.528Z
 @typescript-eslint/scope-manager	57a4963b50	2026-12-16T20:43:57.540Z
 @typescript-eslint/type-utils	8e12077190	2026-12-16T20:43:17.711Z
 @typescript-eslint/types	57a4963b50	2026-12-16T20:43:08.970Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	935d73231f	2026-12-16T19:59:56.691Z
 @vercel/cli-support	bf259a09f4	2026-12-16T20:07:27.139Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	9db0525b7b	2026-12-16T18:44:44.330Z
+@vercel/gatsby-plugin-vercel-builder	735b7ee6d6	2026-12-16T20:02:41.641Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	02ef8b17ed	2026-12-10T01:51:50.594Z
 @vercel/react-router	5b267569b8	2026-12-16T20:00:17.629Z
@@ -4013,7 +4013,7 @@ ee-first	62c215752a	2026-11-29T01:35:38Z
 effect	918ee2c1e6	2026-12-06T19:50:15Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
-electron	dd42f8c322	2026-12-16T19:48:16.556Z
+electron	9e1fa5e069	2026-12-16T20:59:20.963Z
 electron-builder-squirrel-windows	b360588bc3	2026-12-06T16:26:21Z
 electron-updater-yaml	0fff78a841	2026-11-27T18:37:23Z
 electron-vite	027282e941	2026-11-27T18:37:23Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	e23478ebac	2026-12-16T16:40:52.889Z
+eslint-plugin-turbo	be364e1719	2026-12-16T20:45:59.277Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	1501c9c42c	2026-12-13T15:50:14.762Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z
@@ -4473,8 +4473,8 @@ good-listener	f3e45a7060	2026-11-27T18:37:23Z
 google-ads-api	f527057831	2026-11-27T18:37:23Z
 google-artifactregistry-auth	e5c8f2d5da	2026-11-27T18:37:23Z
 google-auth-library	8f4b37bf37	2026-12-14T21:41:47.948Z
-google-closure-compiler	37ea14b700	2026-12-16T05:51:55.172Z
-google-closure-compiler-java	37ea14b700	2026-12-16T05:54:03.886Z
+google-closure-compiler	40217f3185	2026-12-16T21:04:08.379Z
+google-closure-compiler-java	40217f3185	2026-12-16T21:03:28.650Z
 google-closure-compiler-linux	37ea14b700	2026-12-16T05:50:13.508Z
 google-gax	a4471567b3	2026-12-14T21:42:17.956Z
 google-libphonenumber	e8143fecbc	2026-12-06T19:01:56Z
@@ -4593,7 +4593,7 @@ htm	97aac7ab45	2026-11-27T18:37:23Z
 html-dom-parser	e20a6a5ecf	2026-12-09T21:15:57.570Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
-html-react-parser	98a5dfff18	2026-12-09T21:43:53.761Z
+html-react-parser	9423efcfa9	2026-12-16T20:23:29.179Z
 html-to-image	4910c7d177	2026-11-27T18:37:23Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
@@ -4639,7 +4639,7 @@ httpxy	66a60f5c9d	2026-11-27T18:37:23Z
 httpyac	faad89fdbb	2026-11-27T18:37:23Z
 humanize-string	1e2a2dc6ff	2026-11-27T18:37:23Z
 humanparser	cdfa6954e3	2026-11-27T18:37:23Z
-hyparquet	2aa3d5fb5a	2026-12-11T00:01:46.600Z
+hyparquet	b1df5a24f9	2026-12-16T21:29:19.073Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
 hyperframes	3ffab50996	2026-12-15T11:23:53.160Z
@@ -6241,7 +6241,7 @@ sass-migrator	4eb7d64158	2026-11-28T01:43:37Z
 sass-mq	7c24129c5a	2026-11-28T01:43:37Z
 sass-resources-loader	abd44d7795	2026-11-28T01:43:37Z
 satteri	940c4b5a76	2026-11-28T01:43:37Z
-sax	f715b4f417	2026-12-16T18:31:34.537Z
+sax	10ae7df22c	2026-12-16T21:00:06.756Z
 saxes	d9295e36e8	2026-11-28T01:43:37Z
 sb-promise-queue	2872c2eec4	2026-11-28T01:43:37Z
 schema-utils	968f17ae71	2026-12-09T16:47:03.891Z
