@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	5765312e05	2026-12-16T03:14:33.061Z
+@clerk/react	aeee265422	2026-12-16T09:27:28.617Z
 @clerk/react-router	e0bcb5e3cf	2026-12-16T09:24:35.650Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -724,9 +724,9 @@
 @daveyplate/better-auth-tanstack	051818d427	2026-11-27T05:00:24Z
 @daveyplate/better-auth-ui	938d55a48c	2026-11-27T05:00:24Z
 @daypicker/react	a7fa7a12e3	2026-12-13T11:48:48.379Z
-@daytona/analytics-api-client	bf9b10c5d1	2026-12-07T20:09:29Z
-@daytona/api-client	bf9b10c5d1	2026-12-07T20:08:32Z
-@daytona/toolbox-api-client	bf9b10c5d1	2026-12-07T20:08:00Z
+@daytona/analytics-api-client	c8e3533546	2026-12-16T09:31:44.139Z
+@daytona/api-client	c8e3533546	2026-12-16T09:32:47.523Z
+@daytona/toolbox-api-client	c8e3533546	2026-12-16T09:32:45.636Z
 @daytonaio/api-client	9aff562c55	2026-12-16T09:31:53.046Z
 @daytonaio/toolbox-api-client	0bf1572da3	2026-12-16T09:31:50.286Z
 @deck.gl/json	ab555e1e09	2026-12-14T23:31:29.491Z
@@ -5918,7 +5918,7 @@ react-native-svg	cb597632f2	2026-11-30T17:17:57Z
 react-native-ui-datepicker	e5d30422d1	2026-11-28T01:43:37Z
 react-native-url-polyfill	67f8d112d8	2026-11-29T01:35:38Z
 react-native-uuid	ada7a57f4e	2026-11-28T01:43:37Z
-react-native-view-shot	031ef7cbec	2026-11-28T13:33:51Z
+react-native-view-shot	bdddd53d63	2026-12-16T09:39:50.884Z
 react-native-web	a40e7a57e7	2026-12-14T08:48:32.462Z
 react-native-worklets	498fa24561	2026-12-15T23:40:59.509Z
 react-native-zip-archive	e4775af20b	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	6a2604b985	2026-12-16T07:14:05.702Z
+viem	8f2b4f7252	2026-12-16T09:05:01.109Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
