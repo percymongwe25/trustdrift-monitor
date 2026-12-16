@@ -18390,3 +18390,30 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T23:02:48Z,2026-12-16T22:44:39Z,18.2,@renovatebot/base-image,14.14.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T23:02:49Z,2026-12-16T22:22:01Z,40.8,@mastra/client-js,1.66.0-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T23:02:51Z,2026-12-16T22:35:08Z,27.7,@astryxdesign/cli,0.7.28-canary.g3d149dd,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T23:27:05Z,2026-12-16T23:04:26Z,22.6,nitro-nightly,3.0.1-20261216-230210-0008d73a,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:10Z,2026-12-16T23:06:06Z,21.1,@prismicio/client,7.23.2-pr.514.09ade8e,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:10Z,2026-12-16T23:21:53Z,5.3,@prismicio/client,7.23.2-pr.514.bc659e3,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:10Z,2026-12-16T23:26:34Z,0.6,@prismicio/client,7.23.2-pr.514.27aad87,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:11Z,2026-12-16T22:13:08Z,74.1,@prisma/orm-family-sql,8.0.1-dev.89,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:12Z,2026-12-16T22:17:32Z,69.7,graphile-build-pg,5.3.1-aardvark.next-20261216221157,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:13Z,2026-12-16T22:48:10Z,39.0,@cornerstonejs/dicom-image-loader,5.29.7,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:14Z,2026-12-16T22:27:15Z,60.0,@buoy-gg/highlight-updates,7.0.115,OK,line,0,0,,lovesworking,False,False,24.4
+2026-12-16T23:27:14Z,2026-12-16T23:07:23Z,19.8,@buoy-gg/highlight-updates,7.0.116,OK,line,0,0,,lovesworking,False,False,24.4
+2026-12-16T23:27:14Z,2026-12-16T23:00:14Z,27.0,@clerk/react-router,3.7.23-canary.v20261216225610,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:14Z,2026-12-16T23:24:02Z,3.2,@clerk/react-router,3.7.23-canary.v20261216231742,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:15Z,2026-12-16T22:32:17Z,55.0,@materializeinc/sql-pretty,26.56.0-dev.0.26032,OK,line,0,0,,def-,False,False,24.4
+2026-12-16T23:27:15Z,2026-12-16T22:19:57Z,67.3,@expo/prebuild-config,59.0.2,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:16Z,2026-12-16T22:20:48Z,66.5,babel-preset-expo,59.0.3,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:19Z,2026-12-16T22:20:07Z,67.2,@expo/metro-config,59.0.3,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:21Z,2026-12-16T22:17:12Z,70.2,expo-file-system,59.0.2,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:21Z,2026-12-16T22:23:03Z,64.3,@expo/cli,59.0.3,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:24Z,2026-12-16T22:19:35Z,67.8,@expo/router-server,59.0.3,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:24Z,2026-12-16T22:19:55Z,67.5,@expo/local-build-cache-provider,59.0.2,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:24Z,2026-12-16T22:21:04Z,66.3,expo-router,59.0.3,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:27Z,2026-12-16T22:54:53Z,32.6,sass-embedded,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:28Z,2026-12-16T22:32:41Z,54.8,viem,0.0.0-pr-5885-fbf6c05,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:28Z,2026-12-16T22:45:31Z,42.0,viem,0.0.0-pr-5877-fee56bd,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:28Z,2026-12-16T22:45:59Z,41.5,viem,0.0.0-pr-5885-dcf7d5d,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:28Z,2026-12-16T22:59:57Z,27.5,viem,0.0.0-ca54d52d80d9e320063dfc60d693a91d8f73664d,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:28Z,2026-12-16T23:01:04Z,26.4,viem,0.0.0-pr-5877-7de80fe,OK,line,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:27:30Z,2026-12-16T22:52:42Z,34.8,sass-embedded-linux-x64,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,24.4
