@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	a7349f9e27	2026-12-16T08:39:57.042Z
+@supabase/cli-linux-x64	aa11c4e32f	2026-12-16T10:37:08.021Z
 @supabase/cli-linux-x64-musl	a7349f9e27	2026-12-16T08:40:44.206Z
 @supabase/gotrue-js	4c24441bc5	2026-12-15T12:43:27.146Z
 @supabase/mcp-server-supabase	755f9bab11	2026-11-29T01:35:38Z
@@ -3002,7 +3002,7 @@
 @vitejs/plugin-vue	5e252ac8f3	2026-12-02T04:33:45Z
 @vitejs/plugin-vue-jsx	11993ede0e	2026-12-01T13:06:14Z
 @vitest/eslint-plugin	bbdcb1f1ce	2026-11-27T08:52:51Z
-@vitest/pretty-format	27b0f5e712	2026-12-10T14:31:50.979Z
+@vitest/pretty-format	b72e0a5bf8	2026-12-16T10:29:51.357Z
 @vitest/runner	cba40fe2e5	2026-11-27T08:52:51Z
 @vladfrangu/async_event_emitter	ebc9c64884	2026-11-27T08:52:51Z
 @vltpkg/cache	845be22990	2026-12-08T23:39:45.882Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	fe67bdf97a	2026-12-16T08:46:29.337Z
+supabase	e0c3b94c09	2026-12-16T10:40:40.105Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z

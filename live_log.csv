@@ -17778,3 +17778,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T10:32:45Z,2026-12-16T10:18:52Z,13.9,highcharts-vue,2.0.3,OK,line,3,1,publisher_new;maint_added,GitHub Actions,True,True,30.0
 2026-12-16T10:32:45Z,2026-12-16T10:07:05Z,25.7,openapi-merge-cli,2.0.4,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T10:32:46Z,2026-12-16T10:08:08Z,24.6,@materializeinc/sql-pretty,26.56.0-dev.0.26019,OK,line,0,0,,def-,False,False,30.0
+2026-12-16T11:02:39Z,2026-12-16T10:29:51Z,32.8,@vitest/pretty-format,5.2.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T11:02:39Z,2026-12-16T10:22:16Z,40.4,supabase,3.7.0-beta.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T11:02:39Z,2026-12-16T10:36:58Z,25.7,supabase,4.0.0-next.135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T11:02:39Z,2026-12-16T10:40:40Z,22.0,supabase,3.7.0-beta.26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T11:02:42Z,2026-12-16T10:19:42Z,43.0,@supabase/cli-linux-x64,3.7.0-beta.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T11:02:42Z,2026-12-16T10:33:14Z,29.5,@supabase/cli-linux-x64,4.0.0-next.135,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T11:02:42Z,2026-12-16T10:37:08Z,25.6,@supabase/cli-linux-x64,3.7.0-beta.26,OK,line,0,0,,GitHub Actions,True,True,30.0
