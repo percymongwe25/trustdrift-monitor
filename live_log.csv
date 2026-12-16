@@ -17370,3 +17370,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T01:02:56Z,2026-12-16T00:06:04Z,56.9,doc-path,4.2.0,OK,line,0,0,,mrodrig,False,False,30.1
 2026-12-16T01:02:56Z,2026-12-16T00:03:47Z,59.1,@discordjs/formatters,1.0.0-dev.1797379334-5f90d922d,OK,line,0,0,,crawl,False,True,30.1
 2026-12-16T01:02:56Z,2026-12-15T23:47:27Z,75.5,@nuxt/vite-server,5.0.0-alpha.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T01:32:38Z,2026-12-16T00:13:26Z,79.2,@ckeditor/ckeditor5-image,49.3.1-alpha.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-16T01:32:38Z,2026-12-16T01:13:47Z,18.9,@ckeditor/ckeditor5-image,0.0.0-nightly-20261216.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-16T01:32:41Z,2026-12-16T00:12:39Z,80.0,@ckeditor/ckeditor5-remove-format,49.3.1-alpha.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-16T01:32:41Z,2026-12-16T01:13:37Z,19.1,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261216.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-16T01:32:41Z,2026-12-16T01:22:45Z,9.9,@depot/cli,0.0.1-cli.2.103.53,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T01:32:42Z,2026-12-16T00:14:48Z,77.9,@ckeditor/ckeditor5-markdown-gfm,49.3.1-alpha.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-16T01:32:42Z,2026-12-16T01:15:25Z,17.3,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261216.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-16T01:32:44Z,2026-12-16T00:14:02Z,78.7,@ckeditor/ckeditor5-easy-image,49.3.1-alpha.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-16T01:32:44Z,2026-12-16T01:14:51Z,17.9,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261216.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-16T01:32:45Z,2026-12-16T01:20:58Z,11.8,@formatjs/cli-lib,10.6.7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T01:32:46Z,2026-12-16T00:51:55Z,40.9,@copilotkit/a2ui-renderer,1.93.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T01:32:47Z,2026-12-16T01:02:49Z,30.0,@mintlify/cli,4.1.176,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-16T01:32:52Z,2026-12-16T01:18:45Z,14.1,@google/gemini-cli,0.76.0-nightly.20261216.g92fd5619b,OK,overall,0,0,,google-wombot,False,False,29.9
+2026-12-16T01:32:54Z,2026-12-16T01:01:49Z,31.1,mint,4.3.176,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-16T01:32:55Z,2026-12-16T00:06:23Z,86.5,@bundle-stats/plugin-webpack-filter,5.0.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T01:32:55Z,2026-12-16T00:06:21Z,86.6,@bundle-stats/plugin-webpack-validate,5.0.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T01:32:56Z,2026-12-16T00:06:36Z,86.3,@bundle-stats/cli-utils,5.0.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,29.9
