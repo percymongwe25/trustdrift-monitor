@@ -17465,3 +17465,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T04:03:00Z,2026-12-16T03:34:30Z,28.5,@docusaurus/plugin-client-redirects,4.0.0-canary-7241-30c5a95,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-16T04:03:00Z,2026-12-16T03:51:57Z,11.1,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216034915-9b4ddbcffe487ee5db6bcabe7f8f7115b20ee760,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-16T04:03:01Z,2026-12-16T03:26:14Z,36.8,@slidev/parser,53.5.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T04:32:39Z,2026-12-16T04:12:39Z,20.0,@react-native/normalize-colors,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T04:32:39Z,2026-12-16T04:10:06Z,22.6,@react-native/codegen,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T04:32:40Z,2026-12-16T04:17:24Z,15.3,@expo/config-plugins,59.0.1,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-16T04:32:41Z,2026-12-16T04:11:43Z,21.0,@react-native/js-polyfills,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T04:32:42Z,2026-12-16T04:09:14Z,23.5,@react-native/babel-plugin-codegen,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T04:32:42Z,2026-12-16T04:12:46Z,19.9,@expo/config-types,59.0.1,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-16T04:32:43Z,2026-12-16T04:10:13Z,22.5,@react-native/eslint-plugin,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T04:32:43Z,2026-12-16T04:10:20Z,22.4,@react-native/typescript-config,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T04:32:43Z,2026-12-16T04:10:09Z,22.6,@react-native/eslint-config,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,30.0
