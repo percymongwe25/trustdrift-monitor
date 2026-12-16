@@ -17387,3 +17387,26 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T01:32:55Z,2026-12-16T00:06:23Z,86.5,@bundle-stats/plugin-webpack-filter,5.0.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,29.9
 2026-12-16T01:32:55Z,2026-12-16T00:06:21Z,86.6,@bundle-stats/plugin-webpack-validate,5.0.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,29.9
 2026-12-16T01:32:56Z,2026-12-16T00:06:36Z,86.3,@bundle-stats/cli-utils,5.0.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T02:02:41Z,2026-12-16T00:56:45Z,65.9,@microsoft/kiota-serialization-json,1.0.0-preview.117,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-16T02:02:41Z,2026-12-16T00:57:14Z,65.5,@graphql-hive/cli,0.70.2-alpha-20261216005347-b22010bb650348dbb04f7c8782f2ae42e912bd45,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:44Z,2026-12-16T00:28:48Z,93.9,@generaltranslation/api,12.0.0-samsara.23,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:44Z,2026-12-16T00:19:23Z,103.3,react-native-audio-api,1.1.0-nightly-757319b-20261216,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:45Z,2026-12-16T00:06:26Z,116.3,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216000048-cfadcc6c381d3f7b737a11db67aef0598a080892,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:45Z,2026-12-16T00:09:56Z,112.8,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216000628-37da1eec54050112f8431423a965b465782c3001,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:45Z,2026-12-16T01:32:27Z,30.3,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216013001-33776056cae493682826347e9337bb94fdaaeefb,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:45Z,2026-12-16T01:40:43Z,22.0,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216013813-accac4d4db69215e97cf06828dc41d4b588031cc,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:45Z,2026-12-16T01:49:46Z,13.0,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216014700-9b3c99d69b6e567bf23c6960ae2eed6716fd760b,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:45Z,2026-12-16T02:00:32Z,2.2,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216015711-906764e862b8d968c5436a652b36fe707ef2a813,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:46Z,2026-12-16T00:31:59Z,90.8,@strapi/logger,0.0.0-next.db33b8835c22081d87200891e7ce91f4e7612042,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-16T02:02:47Z,2026-12-16T00:32:36Z,90.2,@strapi/typescript-utils,0.0.0-next.db33b8835c22081d87200891e7ce91f4e7612042,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-16T02:02:47Z,2026-12-16T01:04:24Z,58.4,@infisical/cli,0.46.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:48Z,2026-12-16T01:17:00Z,45.8,@sap-cloud-sdk/http-client,4.10.1-20261216011450.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:48Z,2026-12-16T00:45:33Z,77.2,@archildata/api-types,0.0.128,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-16T02:02:48Z,2026-12-16T01:17:00Z,45.8,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261216.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-16T02:02:50Z,2026-12-16T01:00:14Z,62.6,@clerk/react-router,3.7.23-canary.v20261216005517,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:50Z,2026-12-16T01:51:35Z,11.2,@clerk/react-router,3.7.23-canary.v20261216014641,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:51Z,2026-12-16T00:59:44Z,63.1,@github/copilot-language-server-darwin-arm64,1.580.4,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-16T02:02:51Z,2026-12-16T01:24:29Z,38.4,@vue/language-core,3.4.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:52Z,2026-12-16T01:25:56Z,36.9,vue-component-type-helpers,3.4.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:52Z,2026-12-16T01:24:19Z,38.5,vue-tsc,3.4.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T02:02:53Z,2026-12-16T01:40:08Z,22.8,eslint-plugin-jsdoc,65.8.4,OK,line,0,0,,GitHub Actions,True,True,30.1
