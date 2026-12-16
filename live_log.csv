@@ -17813,3 +17813,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T12:02:54Z,2026-12-16T10:52:21Z,70.5,@prisma/orm-family-sql,8.0.1-dev.83,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T12:02:54Z,2026-12-16T12:01:01Z,1.9,@prisma/orm-family-sql,8.0.1-dev.84,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T12:02:54Z,2026-12-16T11:02:23Z,60.5,@redocly/openapi-core,0.0.0-snapshot.1797418805,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T12:32:39Z,2026-12-16T11:58:53Z,33.8,@next/env,16.6.0-canary.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T12:32:40Z,2026-12-16T12:16:40Z,16.0,next,16.6.0-canary.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T12:33:02Z,2026-12-16T11:58:58Z,34.1,@next/eslint-plugin-next,16.6.0-canary.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T12:33:02Z,2026-12-16T12:00:19Z,32.7,eslint-config-next,16.6.0-canary.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T12:33:04Z,2026-12-16T12:06:28Z,26.6,image-size,2.4.0,OK,line,0,0,,netroy,False,False,30.0
+2026-12-16T12:33:04Z,2026-12-16T11:58:42Z,34.4,@next/bundle-analyzer,16.6.0-canary.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T12:33:05Z,2026-12-16T11:56:12Z,36.9,mssql,12.8.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T12:33:06Z,2026-12-16T11:07:13Z,85.9,@redocly/cli,0.0.0-snapshot.1797418805,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T12:33:08Z,2026-12-16T12:26:14Z,6.9,@datadog/openfeature-node-server,2.10.1,OK,line,0,0,,GitHub Actions,True,True,30.0
