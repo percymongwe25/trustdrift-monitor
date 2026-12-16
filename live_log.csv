@@ -17593,3 +17593,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T07:32:53Z,2026-12-16T07:15:12Z,17.7,slate-react,0.147.11,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T07:32:54Z,2026-12-16T06:32:36Z,60.3,eslint-plugin-turbo,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T07:32:54Z,2026-12-16T07:11:43Z,21.2,groq,7.1.1-next.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:39Z,2026-12-16T07:38:41Z,24.0,@mistralai/mistralai,4.2.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:39Z,2026-12-16T07:44:45Z,17.9,@typescript-eslint/types,8.76.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:40Z,2026-12-16T07:44:56Z,17.7,@typescript-eslint/typescript-estree,8.76.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:41Z,2026-12-16T07:45:51Z,16.8,@typescript-eslint/visitor-keys,8.76.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:41Z,2026-12-16T07:45:32Z,17.2,@typescript-eslint/scope-manager,8.76.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:42Z,2026-12-16T07:47:09Z,15.5,@typescript-eslint/utils,8.76.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:42Z,2026-12-16T07:44:16Z,18.4,@typescript-eslint/parser,8.76.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:44Z,2026-12-16T07:45:43Z,17.0,@typescript-eslint/type-utils,8.76.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:44Z,2026-12-16T07:44:50Z,17.9,@typescript-eslint/project-service,8.76.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:44Z,2026-12-16T07:46:24Z,16.3,@typescript-eslint/eslint-plugin,8.76.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:45Z,2026-12-16T07:44:36Z,18.2,typescript-eslint,8.76.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:46Z,2026-12-16T07:29:18Z,33.5,@iconify-json/lucide,1.2.167,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-16T08:02:46Z,2026-12-16T07:41:34Z,21.2,@atlaskit/feature-gate-js-client,8.2.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-16T08:02:46Z,2026-12-16T08:01:51Z,0.9,@redocly/respect-core,2.94.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:47Z,2026-12-16T07:20:07Z,42.7,@rushstack/lookup-by-path,0.10.24,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T08:02:47Z,2026-12-16T07:33:22Z,29.4,@univerjs/sheets-numfmt,1.7.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:48Z,2026-12-16T07:36:14Z,26.6,@univerjs/sheets-numfmt-ui,1.7.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T08:02:48Z,2026-12-16T07:20:04Z,42.7,@rushstack/heft-config-file,0.20.21,OK,line,0,0,,microsoft1es,False,False,30.0
