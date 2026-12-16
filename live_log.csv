@@ -18417,3 +18417,29 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T23:27:28Z,2026-12-16T22:59:57Z,27.5,viem,0.0.0-ca54d52d80d9e320063dfc60d693a91d8f73664d,OK,line,0,0,,GitHub Actions,True,True,24.4
 2026-12-16T23:27:28Z,2026-12-16T23:01:04Z,26.4,viem,0.0.0-pr-5877-7de80fe,OK,line,0,0,,GitHub Actions,True,True,24.4
 2026-12-16T23:27:30Z,2026-12-16T22:52:42Z,34.8,sass-embedded-linux-x64,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,24.4
+2026-12-16T23:39:56Z,2026-12-16T22:39:31Z,60.4,@react-navigation/native,7.5.4,OK,line,0,0,,satya164,False,False,12.9
+2026-12-16T23:39:57Z,2026-12-16T22:40:24Z,59.5,@react-navigation/elements,2.9.48,OK,line,0,0,,satya164,False,False,12.9
+2026-12-16T23:39:57Z,2026-12-16T22:55:03Z,44.9,volar-service-typescript,0.1.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:39:57Z,2026-12-16T22:55:58Z,44.0,volar-service-css,0.1.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:39:57Z,2026-12-16T22:54:46Z,45.2,volar-service-typescript-twoslash-queries,0.1.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:39:57Z,2026-12-16T22:56:04Z,43.9,volar-service-yaml,0.1.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:39:58Z,2026-12-16T22:53:52Z,46.1,sass-embedded-linux-musl-x64,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:39:58Z,2026-12-16T22:39:36Z,60.4,@react-navigation/native-stack,7.21.3,OK,line,0,0,,satya164,False,False,12.9
+2026-12-16T23:39:58Z,2026-12-16T22:40:52Z,59.1,mssql,12.8.6,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:39:58Z,2026-12-16T22:37:22Z,62.6,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.36,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:39:58Z,2026-12-16T22:38:28Z,61.5,@angular-eslint/eslint-plugin,22.8.1-alpha.36,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:39:59Z,2026-12-16T22:37:57Z,62.0,@angular-eslint/eslint-plugin-template,22.8.1-alpha.36,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:00Z,2026-12-16T22:37:46Z,62.2,@angular-eslint/utils,22.8.1-alpha.36,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:00Z,2026-12-16T22:38:17Z,61.7,@angular-eslint/template-parser,22.8.1-alpha.36,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:00Z,2026-12-16T23:00:34Z,39.4,@clerk/react,6.22.3-canary.v20261216225610,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:00Z,2026-12-16T23:22:58Z,17.0,@clerk/react,6.22.3-canary.v20261216231742,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:01Z,2026-12-16T22:39:12Z,60.8,@angular-eslint/builder,22.8.1-alpha.36,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:02Z,2026-12-16T22:39:02Z,61.0,@angular-eslint/schematics,22.8.1-alpha.36,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:03Z,2026-12-16T22:38:07Z,61.9,angular-eslint,22.8.1-alpha.36,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:03Z,2026-12-16T23:37:15Z,2.8,ts-json-schema-generator,3.0.0--canary.2599.078b57a.0,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:04Z,2026-12-16T22:53:28Z,46.6,sass-embedded-linux-arm64,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:04Z,2026-12-16T22:52:55Z,47.1,sass-embedded-unknown-all,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:04Z,2026-12-16T22:54:02Z,46.0,sass-embedded-all-unknown,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:05Z,2026-12-16T22:54:10Z,45.9,sass-embedded-linux-musl-arm64,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:05Z,2026-12-16T22:44:54Z,55.2,@depot/cli,0.0.1-cli.2.103.54,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-16T23:40:05Z,2026-12-16T22:57:54Z,42.2,sass-embedded-win32-x64,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.9
