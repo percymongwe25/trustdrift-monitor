@@ -1013,7 +1013,7 @@
 @fluent-org/logger	8c9ed1dfeb	2026-11-27T05:00:24Z
 @fluentui/date-time-utilities	b3a2b6dcce	2026-11-27T05:00:24Z
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
-@fluentui/react-image	a156519de6	2026-12-15T04:30:27.062Z
+@fluentui/react-image	a523f8c39b	2026-12-16T04:31:31.334Z
 @fontsource/stix-two-math	5b1b77c2d6	2026-12-06T13:19:51Z
 @forge/api	17ca75c126	2026-12-08T01:52:22Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
@@ -1784,7 +1784,7 @@
 @prettier/plugin-xml	b9ff96e50d	2026-11-27T05:00:24Z
 @primeicons/vue	a2c2bf4fb5	2026-11-27T08:52:51Z
 @primer/css	2e6bd8be19	2026-11-27T08:52:51Z
-@prisma/cli-engine	dd97d7556e	2026-11-29T01:35:38Z
+@prisma/cli-engine	f86a6a348f	2026-12-16T04:54:45.829Z
 @prisma/client	598c2429cf	2026-12-10T17:46:57.656Z
 @prisma/client-runtime-utils	ec11f1d80d	2026-12-10T17:29:04.268Z
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
@@ -3130,7 +3130,7 @@
 @wordpress/babel-preset-default	7f052665e6	2026-12-14T18:16:02.715Z
 @wordpress/block-serialization-default-parser	86a86a36db	2026-12-14T18:16:01.092Z
 @wordpress/build	eb2545d8c2	2026-11-27T08:52:51Z
-@wordpress/date	1f6193fd54	2026-12-14T18:16:24.639Z
+@wordpress/date	3f6c67be15	2026-12-16T04:50:26.571Z
 @wordpress/dependency-extraction-webpack-plugin	dfdca543fd	2026-12-14T18:16:41.976Z
 @wordpress/e2e-test-utils-playwright	55f7d92b65	2026-12-14T18:16:43.093Z
 @wordpress/eslint-plugin	3309a3d7cf	2026-12-14T18:17:02.453Z
@@ -3138,7 +3138,7 @@
 @wordpress/interactivity-router	0eead49f8e	2026-12-14T18:17:27.649Z
 @wordpress/latex-to-mathml	5ab22d0f49	2026-11-27T08:52:51Z
 @wordpress/npm-package-json-lint-config	d373b4b139	2026-12-14T18:15:56.061Z
-@wordpress/priority-queue	eb0742de31	2026-12-14T18:17:18.297Z
+@wordpress/priority-queue	e280645642	2026-12-16T04:50:47.915Z
 @wordpress/router	0bf14c3acc	2026-11-27T08:52:51Z
 @wordpress/server-side-render	894bb23b2f	2026-12-14T18:19:10.247Z
 @wordpress/stylelint-config	75dfe857bd	2026-12-14T18:19:04.638Z

@@ -17474,3 +17474,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T04:32:43Z,2026-12-16T04:10:13Z,22.5,@react-native/eslint-plugin,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T04:32:43Z,2026-12-16T04:10:20Z,22.4,@react-native/typescript-config,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T04:32:43Z,2026-12-16T04:10:09Z,22.6,@react-native/eslint-config,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T05:02:38Z,2026-12-16T04:54:45Z,7.9,@prisma/cli-engine,0.11.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T05:02:39Z,2026-12-16T04:50:47Z,11.9,@wordpress/priority-queue,4.4.0,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-16T05:02:39Z,2026-12-16T04:31:31Z,31.1,@fluentui/react-image,0.0.0-nightly-20261216-0407.1,OK,line,0,0,,uifabricteam,False,False,30.0
+2026-12-16T05:02:40Z,2026-12-16T04:50:26Z,12.2,@wordpress/date,6.4.0,OK,line,0,0,,gutenbergplugin,False,False,30.0
