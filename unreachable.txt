@@ -106,11 +106,3 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-strtok3
-w3c-keyname
-hast-util-parse-selector
-stream-shift
-string-argv
-@babel/plugin-transform-modules-amd
-@smithy/smithy-client
-is-unsafe
