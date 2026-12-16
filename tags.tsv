@@ -1074,7 +1074,7 @@
 @google/gemini-cli	7eda8b8a40	2026-12-16T01:18:45.304Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
-@grafana/e2e-selectors	c62b2794db	2026-12-09T01:55:51.942Z
+@grafana/e2e-selectors	a0fbb7c440	2026-12-16T02:01:42.377Z
 @grafana/eslint-config	aabe361044	2026-11-27T05:00:24Z
 @grafana/faro-instrumentation-replay	eac40fa5f8	2026-11-27T05:00:24Z
 @grafana/tsconfig	d28319aac1	2026-11-27T05:00:24Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	1a48c6c82b	2026-12-16T00:57:14.583Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
-@graphql-mesh/string-interpolation	612de9d678	2026-12-16T02:00:32.880Z
+@graphql-mesh/string-interpolation	31d28c3d6e	2026-12-16T02:57:30.959Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	361bb74e76	2026-12-14T13:40:45.659Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	feac00adee	2026-12-15T18:41:07.369Z
+@renovatebot/base-image	1ccb76654a	2026-12-16T02:45:59.963Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -5450,7 +5450,7 @@ onecolor	90147a7ff5	2026-11-28T01:43:37Z
 oneline	8020a1a0ec	2026-11-28T01:43:37Z
 onnxruntime-common	77076a3afa	2026-11-28T01:43:37Z
 open-color	8d6dbc581c	2026-11-28T01:43:37Z
-openai	f98e3b15cb	2026-12-14T22:35:21.972Z
+openai	b664b20ea0	2026-12-16T02:11:53.930Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
