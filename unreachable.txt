@@ -112,5 +112,3 @@ ioredis
 interpret
 babel-plugin-macros
 camelcase-css
-component-emitter
-@unrs/resolver-binding-linux-x64-musl
