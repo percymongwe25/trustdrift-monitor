@@ -17566,3 +17566,30 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T07:02:54Z,2026-12-16T06:10:21Z,52.5,@ckeditor/ckeditor5-markdown-gfm,49.3.1,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-16T07:02:55Z,2026-12-16T06:11:31Z,51.4,@ckeditor/ckeditor5-easy-image,49.3.1,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-16T07:02:56Z,2026-12-16T06:32:11Z,30.8,@turbo/windows-arm64,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:40Z,2026-12-16T07:21:38Z,11.0,@rushstack/rush-azure-storage-build-cache-plugin,5.182.2,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T07:32:41Z,2026-12-16T07:18:44Z,13.9,@rushstack/rush-amazon-s3-build-cache-plugin,5.182.2,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T07:32:41Z,2026-12-16T07:19:14Z,13.5,@rushstack/rush-http-build-cache-plugin,5.182.2,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T07:32:41Z,2026-12-16T07:27:35Z,5.1,apify-client,3.0.1-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:43Z,2026-12-16T06:50:11Z,42.5,proxy-chain,3.0.5-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:43Z,2026-12-16T06:32:15Z,60.5,@vercel/cli-support,69.3.0-snapshot-510a39cf45a5,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-16T07:32:43Z,2026-12-16T06:56:24Z,36.3,@microsoft/teamsfx-api,0.24.6-beta.2026121606.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T07:32:44Z,2026-12-16T06:57:09Z,35.6,@microsoft/m365-spec-parser,0.3.6-beta.2026121606.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T07:32:44Z,2026-12-16T06:43:37Z,49.1,@astryxdesign/cli,0.7.27-canary.gb58f979,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:45Z,2026-12-16T07:21:27Z,11.3,@payloadcms/plugin-seo,4.0.0-canary.20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:46Z,2026-12-16T06:58:21Z,34.4,@microsoft/m365agentstoolkit-cli,1.1.21-beta.2026121606.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T07:32:46Z,2026-12-16T06:16:26Z,76.3,@ionic/angular,9.1.1-nightly.20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:48Z,2026-12-16T07:25:14Z,7.6,@payloadcms/plugin-redirects,4.0.0-canary.20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:48Z,2026-12-16T07:16:42Z,16.1,@microsoft/api-documenter,7.30.23,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T07:32:48Z,2026-12-16T06:32:32Z,60.3,@prisma/orm-family-sql,8.0.1-dev.78,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:48Z,2026-12-16T07:09:58Z,22.8,@prisma/orm-family-sql,8.0.1-dev.79,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:49Z,2026-12-16T07:20:26Z,12.4,@payloadcms/plugin-search,4.0.0-canary.20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:49Z,2026-12-16T07:18:33Z,14.3,@slack/web-api,8.9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:49Z,2026-12-16T07:14:05Z,18.7,viem,0.0.0-pr-5880-0863832,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:51Z,2026-12-16T07:16:51Z,16.0,@microsoft/api-extractor-model,7.33.19,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T07:32:52Z,2026-12-16T07:16:48Z,16.1,@microsoft/api-extractor,7.61.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T07:32:52Z,2026-12-16T06:32:55Z,60.0,@turbo/linux-arm64,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:53Z,2026-12-16T06:57:53Z,35.0,slate-react,0.147.11-20261216065507,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:53Z,2026-12-16T07:01:08Z,31.7,slate-react,0.147.11-20261216065852,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:53Z,2026-12-16T07:15:12Z,17.7,slate-react,0.147.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:54Z,2026-12-16T06:32:36Z,60.3,eslint-plugin-turbo,2.11.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T07:32:54Z,2026-12-16T07:11:43Z,21.2,groq,7.1.1-next.3,OK,line,0,0,,GitHub Actions,True,True,30.0
