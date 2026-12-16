@@ -18296,3 +18296,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T20:03:23Z,2026-12-16T19:54:25Z,9.0,@aws-sdk/client-eks,3.1192.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-16T20:03:23Z,2026-12-16T19:51:17Z,12.1,@aws-sdk/client-kendra,3.1192.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-16T20:03:24Z,2026-12-16T19:50:20Z,13.1,@aws-sdk/client-codebuild,3.1192.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-16T20:32:50Z,2026-12-16T19:54:19Z,38.5,inline-style-parser,0.2.10,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-16T20:32:50Z,2026-12-16T20:27:08Z,5.7,token-types,6.2.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.2
+2026-12-16T20:32:51Z,2026-12-16T19:52:14Z,40.6,@aws-sdk/client-cloudtrail,3.1192.0,OK,line,0,0,,aws-sdk-bot,False,False,30.2
+2026-12-16T20:32:54Z,2026-12-16T20:03:47Z,29.1,webpack-assets-manifest,6.5.7,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-16T20:32:55Z,2026-12-16T19:34:35Z,58.3,@devcontainers/cli,0.93.0,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-12-16T20:32:55Z,2026-12-16T20:07:27Z,25.5,@vercel/cli-support,69.4.0,OK,line,0,0,,GitHub Actions,True,False,30.2
+2026-12-16T20:32:55Z,2026-12-16T20:08:57Z,24.0,mongodb-client-encryption,8.0.0-alpha,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-12-16T20:32:56Z,2026-12-16T20:12:08Z,20.8,nitro-nightly,3.0.1-20261216-200919-d4b4512e,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-16T20:32:59Z,2026-12-16T20:11:50Z,21.1,@prismicio/client,7.23.2-pr.514.c70b1ed,OK,line,0,0,,GitHub Actions,True,True,30.2

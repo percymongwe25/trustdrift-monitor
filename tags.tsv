@@ -268,7 +268,7 @@
 @aws-sdk/client-bedrock-runtime	f38c484e77	2026-12-16T19:48:21.565Z
 @aws-sdk/client-cloudformation	19a03c3782	2026-12-16T19:53:10.077Z
 @aws-sdk/client-cloudfront	096ac3d2e5	2026-12-16T19:49:06.460Z
-@aws-sdk/client-cloudtrail	19272f1b96	2026-12-15T19:49:34.491Z
+@aws-sdk/client-cloudtrail	26eb97bb0c	2026-12-16T19:52:14.076Z
 @aws-sdk/client-cloudwatch	28e826b162	2026-12-16T19:49:13.027Z
 @aws-sdk/client-cloudwatch-logs	23e58f9e93	2026-12-16T19:51:21.784Z
 @aws-sdk/client-codebuild	26eb97bb0c	2026-12-16T19:50:20.809Z
@@ -812,7 +812,7 @@
 @depot/cli	e752adc7d5	2026-12-16T01:22:45.674Z
 @derekstride/tree-sitter-sql	0ea0821aac	2026-11-27T05:00:24Z
 @descope/escape-markdown	1ed38b6308	2026-12-07T14:30:41Z
-@devcontainers/cli	47f4902fc9	2026-12-04T14:49:38Z
+@devcontainers/cli	08a0964764	2026-12-16T19:34:35.349Z
 @devcycle/js-cloud-server-sdk	d4a04a665b	2026-11-27T05:00:24Z
 @devcycle/nodejs-server-sdk	7896809b5e	2026-11-27T05:00:24Z
 @develar/schema-utils	7cc78fd543	2026-11-27T05:00:24Z
@@ -1794,7 +1794,7 @@
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	ea9aa25968	2026-12-16T19:52:57.764Z
+@prismicio/client	cb96fce82c	2026-12-16T20:11:50.920Z
 @privy-io/api-types	8246cdd3d5	2026-12-11T16:26:36.348Z
 @privy-io/expo	cec4ac8cec	2026-12-10T17:58:21.394Z
 @privy-io/js-sdk-core	34a249544d	2026-12-10T17:58:47.768Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	935d73231f	2026-12-16T19:59:56.691Z
-@vercel/cli-support	69938a7f3b	2026-12-16T18:52:58.880Z
+@vercel/cli-support	bf259a09f4	2026-12-16T20:07:27.139Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	9db0525b7b	2026-12-16T18:44:44.330Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -4687,7 +4687,7 @@ inflation	1acd5deb30	2026-11-27T18:37:23Z
 injectpromise	b642f7bd9c	2026-11-27T18:37:23Z
 ink	e03b792be5	2026-11-27T18:37:23Z
 inline-css	1fe4d9bcd4	2026-11-27T18:37:23Z
-inline-style-parser	439094ab5d	2026-11-27T18:37:23Z
+inline-style-parser	51499be5f0	2026-12-16T19:54:19.813Z
 inquirer-promise	b642f7bd9c	2026-11-27T18:37:23Z
 insert-css	0ff4cd303a	2026-11-27T18:37:23Z
 int64-buffer	2b95b3e664	2026-11-29T01:35:38Z
@@ -5266,7 +5266,7 @@ monaco-editor-webpack-plugin	b53a999fad	2026-11-27T18:37:23Z
 monaco-yaml	3b1d11a3fe	2026-11-27T18:37:23Z
 mongo-dot-notation	97aac7ab45	2026-11-27T18:37:23Z
 mongodb-atlas-api-client	db20a940e3	2026-11-27T18:37:23Z
-mongodb-client-encryption	e984823ae4	2026-11-27T18:37:23Z
+mongodb-client-encryption	a0db07a161	2026-12-16T20:08:57.260Z
 mongodb-memory-server	7db3f6e2aa	2026-12-08T13:13:37.283Z
 mongodb-memory-server-core	7db3f6e2aa	2026-12-08T13:15:25.124Z
 moo-color	3de527eb58	2026-11-27T18:37:23Z
@@ -5354,7 +5354,7 @@ ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
 nitro	fe52073843	2026-12-11T14:24:43.950Z
-nitro-nightly	7aa92ac863	2026-12-16T11:35:26.870Z
+nitro-nightly	82646ec945	2026-12-16T20:12:08.763Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
 nock	f321708ea8	2026-11-28T14:16:18Z
@@ -6617,7 +6617,7 @@ token-lifecycle-simulator	481a7c5369	2026-11-28T01:43:37Z
 token-market-simulator	e1f5b0ca88	2026-11-28T01:43:37Z
 token-simulator	b642f7bd9c	2026-11-28T01:43:37Z
 token-stream	b642f7bd9c	2026-11-28T01:43:37Z
-token-types	e460e879ab	2026-11-28T01:43:37Z
+token-types	0ce9a55b22	2026-12-16T20:27:08.562Z
 tokenx	8faa8c5798	2026-12-14T05:17:55.551Z
 toml	9a34bce565	2026-11-28T01:43:37Z
 toml-eslint-parser	8a9376301d	2026-11-29T01:35:38Z
@@ -6975,7 +6975,7 @@ webdriverio	3a9296719b	2026-11-28T01:43:37Z
 webextension-polyfill	f303d6216c	2026-11-28T01:43:37Z
 webflow-api	6f8b903d6d	2026-11-28T01:43:37Z
 webpack	f43545e98d	2026-11-28T01:43:37Z
-webpack-assets-manifest	6b223e7dcb	2026-11-28T01:43:37Z
+webpack-assets-manifest	f2d1cc2913	2026-12-16T20:03:47.383Z
 webpack-bugsnag-plugins	6eaa7609eb	2026-11-28T01:43:37Z
 webpack-bundle-analyzer	f64875d8a4	2026-11-28T01:43:37Z
 webpack-bundle-tracker	e7b701e2c3	2026-11-28T01:43:37Z
