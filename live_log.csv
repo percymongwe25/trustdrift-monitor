@@ -17430,3 +17430,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T03:02:43Z,2026-12-16T02:17:10Z,45.5,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216021323-f62b49ec268a58629000d3dbefcf51cb8bc0e78b,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-16T03:02:43Z,2026-12-16T02:57:30Z,5.2,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216025442-63a330f67dc557c162fd0b843db658cac9818907,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-16T03:02:44Z,2026-12-16T02:01:42Z,61.0,@grafana/e2e-selectors,13.4.0-49682211801,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T03:32:49Z,2026-12-16T03:14:35Z,18.2,@buoy-gg/highlight-updates,7.0.114,OK,line,0,0,,lovesworking,False,False,30.1
+2026-12-16T03:32:49Z,2026-12-16T02:29:16Z,63.5,@clerk/react-router,3.7.23-canary.v20261216022528,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T03:32:49Z,2026-12-16T02:41:48Z,51.0,@clerk/react-router,3.7.23-canary.v20261216023748,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T03:32:49Z,2026-12-16T03:14:35Z,18.2,@clerk/react-router,3.7.23-canary.v20261216031033,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T03:32:50Z,2026-12-16T02:12:00Z,80.8,react-draggable,5.0.0,OK,overall,0,0,,strml,False,False,30.1
+2026-12-16T03:32:50Z,2026-12-16T02:24:03Z,68.8,viem,0.0.0-pr-5877-af858d6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T03:32:52Z,2026-12-16T02:37:56Z,54.9,@lexical/markdown,0.54.1-nightly.20261216.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T03:32:52Z,2026-12-16T02:38:19Z,54.6,@lexical/react,0.54.1-nightly.20261216.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T03:32:55Z,2026-12-16T02:42:38Z,50.3,@clerk/react,6.22.3-canary.v20261216023748,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T03:32:55Z,2026-12-16T03:14:33Z,18.4,@clerk/react,6.22.3-canary.v20261216031033,OK,line,0,0,,GitHub Actions,True,True,30.1
