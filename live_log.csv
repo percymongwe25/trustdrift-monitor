@@ -17533,3 +17533,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T05:38:38Z,2026-12-16T04:16:01Z,82.6,jest-expo,59.0.2,OK,line,0,0,,GitHub Actions,True,True,12.8
 2026-12-16T05:38:39Z,2026-12-16T04:09:35Z,89.1,@react-native/jest-preset,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,12.8
 2026-12-16T05:38:39Z,2026-12-16T04:15:49Z,82.8,@openclaw/brave-plugin,2026.12.15-beta.2,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-16T06:02:38Z,2026-12-16T05:04:26Z,58.2,@openai/codex-responses-api-proxy,0.180.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,24.2
+2026-12-16T06:02:38Z,2026-12-16T05:30:11Z,32.4,@astryxdesign/cli,0.7.27-canary.ge4312c0,OK,line,0,0,,GitHub Actions,True,True,24.2
+2026-12-16T06:02:40Z,2026-12-16T05:39:35Z,23.1,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216053707-5a48a748a1817aadf7c5501f6212ec3a78486079,OK,line,0,0,,GitHub Actions,True,True,24.2
+2026-12-16T06:02:40Z,2026-12-16T05:42:55Z,19.7,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216054036-13e1ca40b2d3fa8c8c341e0a85118b18f83f960a,OK,line,0,0,,GitHub Actions,True,True,24.2
+2026-12-16T06:02:40Z,2026-12-16T05:51:59Z,10.7,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216054719-80ae5a69f12cdfcacdc587c9ae1be77b5ff807f4,OK,line,0,0,,GitHub Actions,True,True,24.2
