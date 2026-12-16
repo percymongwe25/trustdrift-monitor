@@ -17837,3 +17837,43 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T13:02:43Z,2026-12-16T11:39:56Z,82.8,@renovatebot/base-image,14.14.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T13:02:43Z,2026-12-16T12:17:26Z,45.3,@wordpress/block-serialization-default-parser,6.4.1,OK,line,0,0,,gutenbergplugin,False,False,30.0
 2026-12-16T13:02:43Z,2026-12-16T12:51:17Z,11.4,@scalar/nextjs-api-reference,0.12.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T13:32:46Z,2026-12-16T12:35:05Z,57.7,@astryxdesign/cli,0.7.27-canary.g6276357,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:48Z,2026-12-16T12:20:22Z,72.4,@wordpress/api-fetch,8.4.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-16T13:32:49Z,2026-12-16T12:46:33Z,46.3,@medusajs/cache-redis,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:49Z,2026-12-16T12:42:45Z,50.1,@medusajs/event-bus-redis,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:50Z,2026-12-16T12:44:32Z,48.3,@medusajs/cache-inmemory,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:50Z,2026-12-16T12:44:36Z,48.2,@medusajs/event-bus-local,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:50Z,2026-12-16T12:42:56Z,49.9,@medusajs/file-s3,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:50Z,2026-12-16T12:44:31Z,48.3,@medusajs/api-key,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:51Z,2026-12-16T12:42:40Z,50.2,@medusajs/auth,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:51Z,2026-12-16T12:44:25Z,48.4,@medusajs/workflow-engine-redis,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:51Z,2026-12-16T12:42:57Z,49.9,@medusajs/locking-redis,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:52Z,2026-12-16T12:44:16Z,48.6,@medusajs/file-local,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:52Z,2026-12-16T12:42:45Z,50.1,@medusajs/file,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:52Z,2026-12-16T12:43:15Z,49.6,@medusajs/caching-redis,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:52Z,2026-12-16T12:11:13Z,81.7,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216120824-f3abe30a5e2d3fa2055ff8f6988185bc60f1bcf2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:52Z,2026-12-16T12:15:09Z,77.7,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216121221-2c574da671da420f6979532437525b0ede753ddd,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:52Z,2026-12-16T12:35:29Z,57.4,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216123049-0adc2acde390eb86be79562bbe2d0c921e8de38f,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:52Z,2026-12-16T12:41:05Z,51.8,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216123427-f84f51f8584b3f6d35e4cd1abe93de8eb2d666c2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:52Z,2026-12-16T12:48:14Z,44.6,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216124547-dab057a499f1c4c66894bbf089343df0ec423c4c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:52Z,2026-12-16T12:54:59Z,37.9,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216125042-d6fcb7ed264516d7a9b9a0001bd53df47317f503,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:52Z,2026-12-16T13:25:51Z,7.0,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216132327-b82b494c0086fcdac7daa4df127a37a89e2a5925,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:53Z,2026-12-16T12:51:35Z,41.3,@strapi/logger,0.0.0-experimental.0c3697eee1d2cc9756f7e51d7a5d6a53ffafbff6,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-16T13:32:53Z,2026-12-16T13:10:59Z,21.9,@strapi/logger,5.67.0,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-16T13:32:53Z,2026-12-16T13:23:49Z,9.1,@strapi/logger,0.0.0-experimental.47370b27aabf7f809aabd8d1a98d76ef4f94cfb9,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-16T13:32:54Z,2026-12-16T12:50:05Z,42.8,@strapi/typescript-utils,0.0.0-experimental.0c3697eee1d2cc9756f7e51d7a5d6a53ffafbff6,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-16T13:32:54Z,2026-12-16T13:11:52Z,21.0,@strapi/typescript-utils,5.67.0,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-16T13:32:54Z,2026-12-16T13:19:19Z,13.6,@strapi/typescript-utils,0.0.0-experimental.47370b27aabf7f809aabd8d1a98d76ef4f94cfb9,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-16T13:32:54Z,2026-12-16T12:20:21Z,72.6,@wordpress/babel-preset-default,10.4.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-16T13:32:56Z,2026-12-16T12:42:59Z,49.9,@medusajs/test-utils,2.24.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:32:56Z,2026-12-16T12:17:56Z,75.0,@wordpress/eslint-plugin,30.0.1,OK,overall,0,0,,gutenbergplugin,False,False,30.1
+2026-12-16T13:32:58Z,2026-12-16T12:17:37Z,75.3,@wordpress/dependency-extraction-webpack-plugin,8.0.1,OK,overall,0,0,,gutenbergplugin,False,False,30.1
+2026-12-16T13:32:58Z,2026-12-16T12:18:30Z,74.5,@wordpress/stylelint-config,28.0.1,OK,overall,0,0,,gutenbergplugin,False,False,30.1
+2026-12-16T13:32:58Z,2026-12-16T12:20:13Z,72.8,@wordpress/npm-package-json-lint-config,6.4.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-16T13:32:59Z,2026-12-16T12:18:09Z,74.8,@wordpress/e2e-test-utils-playwright,3.5.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-16T13:32:59Z,2026-12-16T12:17:45Z,75.2,@wordpress/server-side-render,7.4.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-16T13:33:00Z,2026-12-16T12:18:04Z,74.9,@wordpress/image-cropper,2.4.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-16T13:33:00Z,2026-12-16T12:17:32Z,75.5,@wordpress/interactivity-router,3.4.1,OK,line,0,0,,gutenbergplugin,False,False,30.1
+2026-12-16T13:33:01Z,2026-12-16T12:07:26Z,85.6,bson,7.4.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T13:33:01Z,2026-12-16T12:18:01Z,75.0,electron,44.13.0,OK,line,0,0,,electron-nightly,False,False,30.1
+2026-12-16T13:33:02Z,2026-12-16T12:50:29Z,42.6,@scalar/json-magic,0.24.6,OK,line,0,0,,GitHub Actions,True,True,30.1
