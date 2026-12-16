@@ -17478,3 +17478,40 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T05:02:39Z,2026-12-16T04:50:47Z,11.9,@wordpress/priority-queue,4.4.0,OK,line,0,0,,gutenbergplugin,False,False,30.0
 2026-12-16T05:02:39Z,2026-12-16T04:31:31Z,31.1,@fluentui/react-image,0.0.0-nightly-20261216-0407.1,OK,line,0,0,,uifabricteam,False,False,30.0
 2026-12-16T05:02:40Z,2026-12-16T04:50:26Z,12.2,@wordpress/date,6.4.0,OK,line,0,0,,gutenbergplugin,False,False,30.0
+2026-12-16T05:25:35Z,2026-12-16T04:50:18Z,35.3,@renovatebot/base-image,14.14.0,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:35Z,2026-12-16T04:49:30Z,36.1,@wordpress/block-serialization-default-parser,6.4.0,OK,line,0,0,,gutenbergplugin,False,False,23.0
+2026-12-16T05:25:35Z,2026-12-16T04:32:51Z,52.7,@astryxdesign/cli,0.7.27-canary.ge4220c3,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:37Z,2026-12-16T04:49:56Z,35.7,@wordpress/api-fetch,8.4.0,OK,line,0,0,,gutenbergplugin,False,False,23.0
+2026-12-16T05:25:38Z,2026-12-16T04:12:34Z,73.1,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216040914-dbf0f86c94cacf9237b3b4d947cae32fe8e33a8d,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:38Z,2026-12-16T04:33:00Z,52.6,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216042948-690cd608535e6e139fa7a44f95de9c40050b12b1,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:38Z,2026-12-16T04:40:46Z,44.9,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216043804-90a11cc019cd7d5a9f6f96685b0bf66d53cb410a,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:38Z,2026-12-16T04:54:53Z,30.8,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216045211-830ec2127e98e03c902ce4e23a1c59e145e123bd,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:38Z,2026-12-16T05:02:01Z,23.6,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216045941-6632e925ca969aefec931f531f2b169430bda1f9,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:38Z,2026-12-16T05:22:38Z,3.0,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216051711-94412c1a33ff15b0385946ae18b3674d8f121955,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:39Z,2026-12-16T04:35:26Z,50.2,@amplitude/ampli,1.36.10,OK,line,0,0,,GitHub Actions,True,False,23.0
+2026-12-16T05:25:40Z,2026-12-16T04:49:33Z,36.1,@wordpress/babel-preset-default,10.4.0,OK,line,0,0,,gutenbergplugin,False,False,23.0
+2026-12-16T05:25:41Z,2026-12-16T04:50:01Z,35.7,@wordpress/eslint-plugin,30.0.0,OK,overall,0,0,,gutenbergplugin,False,False,23.0
+2026-12-16T05:25:43Z,2026-12-16T04:49:21Z,36.4,@wordpress/dependency-extraction-webpack-plugin,8.0.0,OK,overall,0,0,,gutenbergplugin,False,False,23.0
+2026-12-16T05:25:43Z,2026-12-16T04:49:43Z,36.0,@wordpress/stylelint-config,28.0.0,OK,overall,0,0,,gutenbergplugin,False,False,23.0
+2026-12-16T05:25:44Z,2026-12-16T04:26:13Z,59.5,@forge/api,8.6.1,OK,line,0,0,,GitHub Actions,True,False,23.0
+2026-12-16T05:25:45Z,2026-12-16T04:49:45Z,36.0,@wordpress/npm-package-json-lint-config,6.4.0,OK,line,0,0,,gutenbergplugin,False,False,23.0
+2026-12-16T05:25:45Z,2026-12-16T04:52:16Z,33.5,@wordpress/e2e-test-utils-playwright,3.5.0,OK,line,0,0,,gutenbergplugin,False,False,23.0
+2026-12-16T05:25:46Z,2026-12-16T05:14:04Z,11.7,@prisma/orm-family-sql,8.0.1-dev.77,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:46Z,2026-12-16T04:52:41Z,33.1,@wordpress/server-side-render,7.4.0,OK,line,0,0,,gutenbergplugin,False,False,23.0
+2026-12-16T05:25:47Z,2026-12-16T05:06:08Z,19.6,@progress/kendo-dateinputs-common,0.4.15-develop.3,OK,line,0,0,,GitHub Actions,True,False,23.0
+2026-12-16T05:25:47Z,2026-12-16T04:49:48Z,36.0,@wordpress/image-cropper,2.4.0,OK,line,0,0,,gutenbergplugin,False,False,23.0
+2026-12-16T05:25:48Z,2026-12-16T04:53:31Z,32.3,@wordpress/interactivity-router,3.4.0,OK,line,0,0,,gutenbergplugin,False,False,23.0
+2026-12-16T05:25:48Z,2026-12-16T04:12:06Z,73.7,@react-native/dev-middleware,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:49Z,2026-12-16T04:11:58Z,73.8,@react-native/debugger-frontend,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:49Z,2026-12-16T04:11:47Z,74.0,@react-native/virtualized-lists,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:49Z,2026-12-16T04:21:06Z,64.7,react-native,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:59Z,2026-12-16T04:09:31Z,76.5,@react-native/gradle-plugin,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:59Z,2026-12-16T04:09:50Z,76.1,@react-native/community-cli-plugin,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:25:59Z,2026-12-16T04:19:36Z,66.4,@expo/prebuild-config,59.0.1,OK,line,0,1,maint_added,GitHub Actions,True,True,23.0
+2026-12-16T05:26:00Z,2026-12-16T04:10:31Z,75.5,@react-native/debugger-shell,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:26:00Z,2026-12-16T04:19:35Z,66.4,babel-preset-expo,59.0.2,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:26:02Z,2026-12-16T04:09:56Z,76.1,@react-native/babel-preset,0.90.0-nightly-20261216-40af4d8b1,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:26:03Z,2026-12-16T04:20:45Z,65.3,@expo/metro-config,59.0.2,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:26:04Z,2026-12-16T04:14:41Z,71.4,expo-file-system,59.0.1,OK,line,0,1,maint_added,GitHub Actions,True,True,23.0
+2026-12-16T05:26:04Z,2026-12-16T04:20:50Z,65.2,@expo/cli,59.0.2,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-16T05:26:07Z,2026-12-16T04:13:56Z,72.2,expo-server,59.0.1,OK,line,0,1,maint_added,GitHub Actions,True,True,23.0
