@@ -18095,3 +18095,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T17:32:47Z,2026-12-16T16:34:47Z,58.0,@tanstack/db,1.0.0-rc.1.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T17:32:48Z,2026-12-16T17:22:01Z,10.8,@react-router/serve,7.18.8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T17:32:48Z,2026-12-16T17:29:23Z,3.4,@react-router/serve,8.5.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T18:02:39Z,2026-12-16T17:23:10Z,39.5,react-router,7.18.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T18:02:39Z,2026-12-16T17:30:58Z,31.7,react-router,8.5.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T18:02:42Z,2026-12-16T17:22:51Z,39.8,react-router-dom,7.18.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T18:02:42Z,2026-12-16T16:46:18Z,76.4,@11ty/gray-matter,3.1.1,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-16T18:02:42Z,2026-12-16T17:21:50Z,40.9,@react-router/fs-routes,7.18.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T18:02:42Z,2026-12-16T17:30:22Z,32.3,@react-router/fs-routes,8.5.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T18:02:42Z,2026-12-16T17:52:44Z,10.0,@alwaysmeticulous/api,3.19.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T18:02:43Z,2026-12-16T17:13:10Z,49.5,@sentry/angular,10.78.2,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-16T18:02:43Z,2026-12-16T17:14:48Z,47.9,@sentry/react-router,10.78.2,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-16T18:02:44Z,2026-12-16T17:14:17Z,48.4,@dynamic-labs/sdk-api-core,0.243.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-16T18:02:44Z,2026-12-16T17:58:10Z,4.6,@astryxdesign/cli,0.7.27,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T18:02:46Z,2026-12-16T17:13:18Z,49.5,@graphql-mesh/string-interpolation,0.6.4-alpha-20261216170923-aa44e1fc1e79450173257db5745b9c6b39957b3c,OK,line,0,0,,GitHub Actions,True,True,30.0
