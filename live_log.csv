@@ -17634,3 +17634,75 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T08:32:51Z,2026-12-16T08:31:46Z,1.1,@deepseek-ai/dsh-otel,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
 2026-12-16T08:32:52Z,2026-12-16T07:59:30Z,33.4,@iconify/json,2.2.570,OK,line,0,0,,cyberalien,False,False,30.1
 2026-12-16T08:32:52Z,2026-12-16T07:35:04Z,57.8,@astryxdesign/cli,0.7.27-canary.ge07111b,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T09:02:42Z,2026-12-16T08:29:29Z,33.2,typescript,7.2.0-dev.20261216.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T09:02:43Z,2026-12-16T08:21:41Z,41.0,@medusajs/cache-redis,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:44Z,2026-12-16T08:36:30Z,26.2,@deepseek-ai/dsh-experimental-forge-session,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-16T09:02:44Z,2026-12-16T08:19:43Z,43.0,@medusajs/event-bus-redis,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:44Z,2026-12-16T08:18:38Z,44.1,@medusajs/cache-inmemory,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:44Z,2026-12-16T07:41:30Z,81.2,@iconify-json/tabler,1.2.52,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-16T09:02:44Z,2026-12-16T08:17:51Z,44.9,@medusajs/event-bus-local,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:45Z,2026-12-16T08:18:22Z,44.4,@medusajs/file-s3,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:45Z,2026-12-16T08:19:38Z,43.1,@medusajs/api-key,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:45Z,2026-12-16T08:20:40Z,42.1,@medusajs/auth,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:46Z,2026-12-16T08:25:03Z,37.7,@medusajs/workflow-engine-redis,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:46Z,2026-12-16T08:21:54Z,40.9,@medusajs/locking-redis,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:46Z,2026-12-16T08:20:53Z,41.9,@medusajs/file-local,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:46Z,2026-12-16T08:17:53Z,44.9,@medusajs/file,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:46Z,2026-12-16T07:46:23Z,76.4,@univerjs-pro/collaboration-client,1.7.0-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-16T09:02:49Z,2026-12-16T08:19:22Z,43.4,@medusajs/caching-redis,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:49Z,2026-12-16T07:46:59Z,75.8,@univerjs-pro/exchange-client,1.7.0-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-16T09:02:49Z,2026-12-16T07:46:57Z,75.9,@univerjs-pro/sheets-exchange-client,1.7.0-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-16T09:02:50Z,2026-12-16T08:35:39Z,27.2,@angular/aria,22.3.4,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:02:50Z,2026-12-16T08:39:07Z,23.7,@angular/aria,22.4.0-next.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:02:50Z,2026-12-16T08:18:37Z,44.2,@medusajs/test-utils,2.25.0-preview-20261216081044,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:50Z,2026-12-16T07:56:38Z,66.2,@web/test-runner-commands,1.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:50Z,2026-12-16T07:47:21Z,75.5,@univerjs-pro/docs-exchange-client,1.7.0-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-16T09:02:51Z,2026-12-16T07:43:57Z,78.9,@iconify-json/vscode-icons,1.2.107,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-16T09:02:51Z,2026-12-16T08:34:35Z,28.3,@angular/cdk-experimental,22.3.4,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:02:51Z,2026-12-16T08:40:15Z,22.6,@angular/cdk-experimental,22.4.0-next.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:02:51Z,2026-12-16T08:15:43Z,47.1,windmill-client,1.910.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:51Z,2026-12-16T08:32:51Z,30.0,@prisma/orm-family-sql,8.0.1-dev.80,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:51Z,2026-12-16T08:48:35Z,14.3,@prisma/orm-family-sql,8.0.1-dev.81,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:52Z,2026-12-16T08:35:23Z,27.5,@angular/material-luxon-adapter,22.3.4,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:02:52Z,2026-12-16T08:40:02Z,22.8,@angular/material-luxon-adapter,22.4.0-next.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:02:52Z,2026-12-16T08:39:18Z,23.6,@angular/material-date-fns-adapter,22.3.4,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:02:52Z,2026-12-16T08:39:56Z,22.9,@angular/material-date-fns-adapter,22.4.0-next.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:02:52Z,2026-12-16T08:56:18Z,6.6,@vaadin/date-picker,25.5.0-alpha1,OK,line,0,0,,vaadin-owner,False,False,30.0
+2026-12-16T09:02:53Z,2026-12-16T08:04:25Z,58.5,@redocly/openapi-core,2.94.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:53Z,2026-12-16T08:36:50Z,26.1,@cloudflare/vite-plugin,2.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:55Z,2026-12-16T08:26:03Z,36.9,@typescript/typescript-linux-arm64,7.2.0-dev.20261216.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T09:02:55Z,2026-12-16T08:08:19Z,54.6,supabase,3.7.0-beta.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:55Z,2026-12-16T08:14:48Z,48.1,supabase,4.0.0-next.133,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:55Z,2026-12-16T08:43:14Z,19.7,supabase,4.0.0-next.134,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:55Z,2026-12-16T08:46:29Z,16.4,supabase,3.7.0-beta.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:57Z,2026-12-16T08:03:24Z,59.6,@supabase/cli-linux-x64,3.7.0-beta.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:57Z,2026-12-16T08:06:53Z,56.1,@supabase/cli-linux-x64,4.0.0-next.133,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:57Z,2026-12-16T08:39:45Z,23.2,@supabase/cli-linux-x64,4.0.0-next.134,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:57Z,2026-12-16T08:39:57Z,23.0,@supabase/cli-linux-x64,3.7.0-beta.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:57Z,2026-12-16T08:35:32Z,27.4,@angular/cdk,22.3.4,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:02:57Z,2026-12-16T08:41:43Z,21.2,@angular/cdk,22.4.0-next.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:02:58Z,2026-12-16T08:07:26Z,55.5,@redocly/cli,2.94.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:59Z,2026-12-16T08:42:51Z,20.1,@openclaw/brave-plugin,2026.12.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:02:59Z,2026-12-16T07:45:43Z,77.3,@typescript-eslint/rule-tester,8.76.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:03:00Z,2026-12-16T08:35:44Z,27.3,@angular/material,22.3.4,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:03:00Z,2026-12-16T08:41:55Z,21.1,@angular/material,22.4.0-next.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:03:16Z,2026-12-16T08:26:51Z,36.4,@typescript/typescript-darwin-arm64,7.2.0-dev.20261216.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T09:03:16Z,2026-12-16T08:03:21Z,59.9,@supabase/cli-linux-x64-musl,3.7.0-beta.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:03:16Z,2026-12-16T08:08:58Z,54.3,@supabase/cli-linux-x64-musl,4.0.0-next.133,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:03:16Z,2026-12-16T08:36:25Z,26.8,@supabase/cli-linux-x64-musl,3.7.0-beta.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:03:16Z,2026-12-16T08:40:44Z,22.5,@supabase/cli-linux-x64-musl,4.0.0-next.134,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:03:16Z,2026-12-16T08:26:20Z,36.9,@typescript/typescript-win32-x64,7.2.0-dev.20261216.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T09:03:17Z,2026-12-16T08:24:24Z,38.9,@typescript/typescript-darwin-x64,7.2.0-dev.20261216.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T09:03:17Z,2026-12-16T08:30:37Z,32.7,@cloudflare/build-output-utils,1.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-16T09:03:17Z,2026-12-16T08:24:16Z,39.0,@typescript/typescript-win32-arm64,7.2.0-dev.20261216.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T09:03:17Z,2026-12-16T08:23:33Z,39.7,@deepseek-ai/dsh-session,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-16T09:03:17Z,2026-12-16T08:24:30Z,38.8,@typescript/typescript-linux-arm,7.2.0-dev.20261216.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T09:03:17Z,2026-12-16T08:24:11Z,39.1,@deepseek-ai/dsh-session-projection,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-16T09:03:18Z,2026-12-16T08:24:23Z,38.9,@deepseek-ai/dsh-util-crypto,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-16T09:03:18Z,2026-12-16T08:22:57Z,40.3,@deepseek-ai/dsh-session-persistence,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-16T09:03:18Z,2026-12-16T08:25:36Z,37.7,@deepseek-ai/dsh-home-paths,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-16T09:03:18Z,2026-12-16T08:34:35Z,28.7,@angular/material-moment-adapter,22.3.4,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:03:18Z,2026-12-16T08:41:05Z,22.2,@angular/material-moment-adapter,22.4.0-next.3,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-16T09:03:18Z,2026-12-16T08:25:00Z,38.3,@deepseek-ai/dsh-workspace,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-16T09:03:18Z,2026-12-16T08:26:58Z,36.3,@deepseek-ai/dsh-session-title,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-16T09:03:19Z,2026-12-16T08:29:37Z,33.7,@deepseek-ai/dsh-session-query,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.0
