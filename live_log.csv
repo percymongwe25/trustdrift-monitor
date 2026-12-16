@@ -18305,3 +18305,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T20:32:55Z,2026-12-16T20:08:57Z,24.0,mongodb-client-encryption,8.0.0-alpha,OK,overall,0,0,,GitHub Actions,True,True,30.2
 2026-12-16T20:32:56Z,2026-12-16T20:12:08Z,20.8,nitro-nightly,3.0.1-20261216-200919-d4b4512e,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-16T20:32:59Z,2026-12-16T20:11:50Z,21.1,@prismicio/client,7.23.2-pr.514.c70b1ed,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-16T21:03:01Z,2026-12-16T20:43:08Z,19.9,@typescript-eslint/types,8.76.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:01Z,2026-12-16T20:43:01Z,20.0,@typescript-eslint/typescript-estree,8.76.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:02Z,2026-12-16T20:42:53Z,20.1,@typescript-eslint/visitor-keys,8.76.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:03Z,2026-12-16T20:43:57Z,19.1,@typescript-eslint/scope-manager,8.76.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:03Z,2026-12-16T20:43:31Z,19.5,@typescript-eslint/utils,8.76.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:04Z,2026-12-16T20:44:03Z,19.0,@typescript-eslint/parser,8.76.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:05Z,2026-12-16T20:43:17Z,19.8,@typescript-eslint/type-utils,8.76.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:05Z,2026-12-16T20:43:44Z,19.4,@typescript-eslint/project-service,8.76.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:05Z,2026-12-16T20:46:21Z,16.7,@typescript-eslint/eslint-plugin,8.76.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:06Z,2026-12-16T20:44:54Z,18.2,typescript-eslint,8.76.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:07Z,2026-12-16T19:47:09Z,76.0,@aws-sdk/util-endpoints,3.996.63,OK,line,0,0,,aws-sdk-bot,False,False,29.9
+2026-12-16T21:03:07Z,2026-12-16T19:47:09Z,76.0,@aws-sdk/util-user-agent-node,3.973.80,OK,line,0,0,,aws-sdk-bot,False,False,29.9
+2026-12-16T21:03:07Z,2026-12-16T19:47:21Z,75.8,@aws-sdk/middleware-logger,3.972.64,OK,line,0,0,,aws-sdk-bot,False,False,29.9
+2026-12-16T21:03:08Z,2026-12-16T20:38:15Z,24.9,strtok3,10.10.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:08Z,2026-12-16T20:46:15Z,16.9,turbo,2.11.17-canary.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T21:03:10Z,2026-12-16T20:48:37Z,14.6,@turbo/linux-64,2.11.17-canary.2,OK,line,0,0,,GitHub Actions,True,True,29.9
