@@ -17343,3 +17343,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T00:02:56Z,2026-12-15T23:36:41Z,26.3,@astryxdesign/cli,0.7.26,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-16T00:02:58Z,2026-12-15T23:16:08Z,46.8,@graphql-mesh/string-interpolation,0.6.4-alpha-20261215231234-7537bf6b25128ea173682d1c5a6fdd7ffeeaf04d,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-16T00:02:58Z,2026-12-15T23:50:48Z,12.2,@graphql-mesh/string-interpolation,0.6.4-alpha-20261215234810-1ee01d62dc31d038b43cdc6a51383939a90dc1bd,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T00:32:40Z,2026-12-15T23:56:12Z,36.5,sax,1.6.2,OK,line,0,0,,isaacs,False,False,29.9
+2026-12-16T00:32:40Z,2026-12-15T23:50:55Z,41.8,@next/env,16.6.0-canary.21,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T00:32:41Z,2026-12-16T00:02:41Z,30.0,next,16.6.0-canary.21,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T00:33:25Z,2026-12-15T23:51:36Z,41.8,@next/eslint-plugin-next,16.6.0-canary.21,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T00:33:26Z,2026-12-16T00:16:03Z,17.4,@ckeditor/ckeditor5-format-painter,49.3.1-alpha.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-16T00:33:27Z,2026-12-16T00:16:12Z,17.3,@clerk/react-router,3.7.23-canary.v20261216001037,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-16T00:33:28Z,2026-12-16T00:07:35Z,25.9,@materializeinc/sql-pretty,26.56.0-dev.0.26016,OK,line,0,0,,def-,False,False,29.9
+2026-12-16T00:33:28Z,2026-12-16T00:08:02Z,25.4,@materializeinc/sql-pretty,26.56.0-dev.0.26017,OK,line,0,0,,def-,False,False,29.9
+2026-12-16T00:33:28Z,2026-12-16T00:08:21Z,25.1,@materializeinc/sql-pretty,26.56.0-dev.0.26018,OK,line,0,0,,def-,False,False,29.9
+2026-12-16T00:33:30Z,2026-12-15T23:48:03Z,45.4,@open-pencil/fig,0.19.0-nightly.20261215,OK,overall,0,0,,GitHub Actions,True,True,29.9

@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	3a3606561b	2026-12-15T06:39:29.622Z
-@ckeditor/ckeditor5-format-painter	3a3606561b	2026-12-15T06:41:58.413Z
+@ckeditor/ckeditor5-format-painter	f10298738e	2026-12-16T00:16:03.122Z
 @ckeditor/ckeditor5-image	3a3606561b	2026-12-15T06:40:24.185Z
 @ckeditor/ckeditor5-markdown-gfm	3a3606561b	2026-12-15T06:38:22.686Z
 @ckeditor/ckeditor5-remove-format	3a3606561b	2026-12-15T06:38:27.933Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	14be88e42f	2026-12-15T22:20:34.088Z
-@clerk/react-router	752c485a28	2026-12-15T22:21:05.190Z
+@clerk/react-router	5dce210615	2026-12-16T00:16:12.411Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	a581c9d6f3	2026-12-15T21:35:54.448Z
+@materializeinc/sql-pretty	e64660c0c0	2026-12-16T00:08:21.291Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	3e0ecdd3a7	2026-11-29T01:35:38Z
 @matrix-org/matrix-sdk-crypto-wasm	d9e64be3f6	2026-12-14T15:06:43.520Z
@@ -1548,8 +1548,8 @@
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	8784f2a7c9	2026-12-15T21:08:51.793Z
-@next/env	8784f2a7c9	2026-12-15T21:05:59.334Z
-@next/eslint-plugin-next	8784f2a7c9	2026-12-15T21:05:13.277Z
+@next/env	64128d80f4	2026-12-15T23:50:55.774Z
+@next/eslint-plugin-next	64128d80f4	2026-12-15T23:51:36.467Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -1633,7 +1633,7 @@
 @open-draft/deferred-promise	ada7a57f4e	2026-11-28T09:41:03Z
 @open-draft/logger	b3a51962bf	2026-11-28T09:41:03Z
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
-@open-pencil/fig	f2c1fa2f9d	2026-12-14T08:19:22.630Z
+@open-pencil/fig	ca51d5017d	2026-12-15T23:48:03.206Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
 @openai/codex-responses-api-proxy	ff7604349f	2026-12-15T22:19:39.202Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	8784f2a7c9	2026-12-15T21:16:00.724Z
+next	64128d80f4	2026-12-16T00:02:41.939Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -6241,7 +6241,7 @@ sass-migrator	4eb7d64158	2026-11-28T01:43:37Z
 sass-mq	7c24129c5a	2026-11-28T01:43:37Z
 sass-resources-loader	abd44d7795	2026-11-28T01:43:37Z
 satteri	940c4b5a76	2026-11-28T01:43:37Z
-sax	aa880e78bc	2026-11-28T01:43:37Z
+sax	2c3b466753	2026-12-15T23:56:12.066Z
 saxes	d9295e36e8	2026-11-28T01:43:37Z
 sb-promise-queue	2872c2eec4	2026-11-28T01:43:37Z
 schema-utils	968f17ae71	2026-12-09T16:47:03.891Z
