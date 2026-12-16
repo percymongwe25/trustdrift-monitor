@@ -17611,3 +17611,26 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T08:02:47Z,2026-12-16T07:33:22Z,29.4,@univerjs/sheets-numfmt,1.7.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T08:02:48Z,2026-12-16T07:36:14Z,26.6,@univerjs/sheets-numfmt-ui,1.7.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-16T08:02:48Z,2026-12-16T07:20:04Z,42.7,@rushstack/heft-config-file,0.20.21,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-16T08:32:42Z,2026-12-16T07:03:42Z,89.0,openai,7.76.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T08:32:44Z,2026-12-16T08:27:40Z,5.1,@deepseek-ai/dsh-session-format-v0-to-v1,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:44Z,2026-12-16T08:27:44Z,5.0,@deepseek-ai/dsh-session-format-v1-to-v2,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:45Z,2026-12-16T08:29:02Z,3.7,@deepseek-ai/dsh-goal,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:45Z,2026-12-16T08:26:33Z,6.2,@deepseek-ai/dsh-session-format-catalog,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:46Z,2026-12-16T08:27:02Z,5.7,@deepseek-ai/dsh-session-format,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:46Z,2026-12-16T08:28:47Z,4.0,@deepseek-ai/dsh-goal-round-driver,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:46Z,2026-12-16T08:28:51Z,3.9,@deepseek-ai/dsh-command-compact,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:46Z,2026-12-16T08:30:54Z,1.9,@deepseek-ai/dsh-session-title-llm,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:47Z,2026-12-16T08:24:27Z,8.3,@deepseek-ai/dsh-compaction-image-offload,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:47Z,2026-12-16T08:26:51Z,5.9,@deepseek-ai/dsh-session-format-v3-to-v4,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:47Z,2026-12-16T08:30:36Z,2.2,@deepseek-ai/dsh-sandbox-windows-acl,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:48Z,2026-12-16T08:29:28Z,3.3,@deepseek-ai/dsh-command-feedback,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:49Z,2026-12-16T07:43:38Z,49.2,@hocuspocus/extension-redis,4.11.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-16T08:32:50Z,2026-12-16T08:31:28Z,1.4,@deepseek-ai/dsh-session-title-first-prompt-llm,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:50Z,2026-12-16T08:30:36Z,2.2,@deepseek-ai/dsh-command-goal,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:50Z,2026-12-16T08:24:40Z,8.2,@deepseek-ai/dsh-http-proxy,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:50Z,2026-12-16T08:25:09Z,7.7,@deepseek-ai/dsh-working-directory,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:51Z,2026-12-16T08:27:20Z,5.5,@deepseek-ai/dsh-agent-preset,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:51Z,2026-12-16T08:29:06Z,3.7,@deepseek-ai/dsh-llm-deepseek-api-key,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:51Z,2026-12-16T08:31:46Z,1.1,@deepseek-ai/dsh-otel,0.3.0-rc.3,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-16T08:32:52Z,2026-12-16T07:59:30Z,33.4,@iconify/json,2.2.570,OK,line,0,0,,cyberalien,False,False,30.1
+2026-12-16T08:32:52Z,2026-12-16T07:35:04Z,57.8,@astryxdesign/cli,0.7.27-canary.ge07111b,OK,line,0,0,,GitHub Actions,True,True,30.1
