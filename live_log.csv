@@ -18619,3 +18619,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T05:32:45Z,2026-12-17T05:32:15Z,0.5,@astryxdesign/cli,0.7.28-canary.gbdd4244,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-17T05:32:46Z,2026-12-17T04:23:15Z,69.5,react-native-css,0.0.0-nightly.47890ed,OK,line,0,0,,onlydans,False,False,29.8
 2026-12-17T05:32:47Z,2026-12-17T05:01:24Z,31.4,@eslint-zod/utils,9.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-17T06:02:45Z,2026-12-17T05:36:03Z,26.7,@next/env,16.5.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:02:45Z,2026-12-17T05:48:56Z,13.8,next,16.5.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:02:58Z,2026-12-17T05:35:50Z,27.1,@next/eslint-plugin-next,16.5.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:02:59Z,2026-12-17T05:39:33Z,23.4,eslint-config-next,16.5.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:03:00Z,2026-12-17T05:46:01Z,17.0,@oh-my-pi/pi-coding-agent,19.7.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:03:04Z,2026-12-17T04:56:11Z,66.9,@prisma/orm-family-sql,8.0.1-dev.90,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:03:04Z,2026-12-17T04:13:55Z,109.2,@accio-ai/cli,0.1.71,OK,line,0,0,,dilei.lsy,False,False,30.0
+2026-12-17T06:03:05Z,2026-12-17T05:41:45Z,21.3,@serverless/typescript,4.50.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:03:05Z,2026-12-17T05:55:59Z,7.1,@ckeditor/ckeditor5-format-painter,47.7.7,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-17T06:03:06Z,2026-12-17T04:24:30Z,98.6,@github/copilot-language-server-darwin-arm64,1.581.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-17T06:03:07Z,2026-12-17T05:06:25Z,56.7,@cloudflare/workers-types,5.20261216.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:03:07Z,2026-12-17T04:34:43Z,88.4,electron,45.8.1,OK,line,0,0,,electron-nightly,False,False,30.0
+2026-12-17T06:03:07Z,2026-12-17T05:29:05Z,34.0,vue-component-type-helpers,4.0.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:03:07Z,2026-12-17T04:36:52Z,86.3,viem,0.0.0-c7bec25c08c37b825e79d5a3ad45ce7bf0a4d30e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:03:07Z,2026-12-17T04:52:23Z,70.7,viem,2.58.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:03:09Z,2026-12-17T05:03:18Z,59.9,@tanstack/vue-virtual,3.14.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:03:09Z,2026-12-17T05:35:55Z,27.2,@next/bundle-analyzer,16.5.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T06:03:10Z,2026-12-17T05:52:22Z,10.8,@ckeditor/ckeditor5-image,47.7.7,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-17T06:03:11Z,2026-12-17T05:51:57Z,11.2,@ckeditor/ckeditor5-remove-format,47.7.7,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-17T06:03:11Z,2026-12-17T05:53:41Z,9.5,@ckeditor/ckeditor5-markdown-gfm,47.7.7,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-17T06:03:12Z,2026-12-17T05:53:29Z,9.7,@ckeditor/ckeditor5-easy-image,47.7.7,OK,line,0,0,,CircleCI,True,False,30.0

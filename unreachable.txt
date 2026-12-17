@@ -10,7 +10,6 @@ effect
 mdast-util-mdx-jsx
 @sindresorhus/merge-streams
 @babel/plugin-transform-async-to-generator
-@supabase/postgrest-js
 string-length
 @types/lodash
 is-extendable
@@ -86,7 +85,6 @@ co
 duplexify
 react-router-dom
 @types/tough-cookie
-babel-preset-current-node-syntax
 through2
 @aws-sdk/util-user-agent-node
 bare-fs
@@ -106,4 +104,10 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-@octokit/endpoint
+@babel/plugin-transform-modules-umd
+node-gyp
+tunnel-agent
+@babel/plugin-transform-modules-systemjs
+react-transition-group
+@babel/plugin-transform-modules-amd
+v8-compile-cache-lib

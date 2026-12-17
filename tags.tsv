@@ -7,7 +7,7 @@
 @11ty/gray-matter	97aac7ab45	2026-12-16T16:46:18.140Z
 @a2a-js/sdk	310b662883	2026-11-29T01:35:38Z
 @a2ui/markdown-it	d82e107561	2026-12-12T00:21:44.340Z
-@accio-ai/cli	2653b69a89	2026-12-10T04:13:51.327Z
+@accio-ai/cli	60b969bb5f	2026-12-17T04:13:55.530Z
 @accounter/server	45c708bfcc	2026-11-28T07:07:57Z
 @acemir/cssom	d2d5f293eb	2026-11-27T05:00:24Z
 @action-validator/cli	cca4616641	2026-11-27T05:00:24Z
@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	3d11ae0017	2026-12-17T01:17:59.530Z
-@ckeditor/ckeditor5-format-painter	3d11ae0017	2026-12-17T01:16:37.839Z
-@ckeditor/ckeditor5-image	3d11ae0017	2026-12-17T01:17:21.936Z
-@ckeditor/ckeditor5-markdown-gfm	3d11ae0017	2026-12-17T01:15:08.861Z
-@ckeditor/ckeditor5-remove-format	3d11ae0017	2026-12-17T01:14:24.847Z
+@ckeditor/ckeditor5-easy-image	a7fdb9dfaa	2026-12-17T05:53:29.114Z
+@ckeditor/ckeditor5-format-painter	a7fdb9dfaa	2026-12-17T05:55:59.092Z
+@ckeditor/ckeditor5-image	a7fdb9dfaa	2026-12-17T05:52:22.325Z
+@ckeditor/ckeditor5-markdown-gfm	a7fdb9dfaa	2026-12-17T05:53:41.582Z
+@ckeditor/ckeditor5-remove-format	a7fdb9dfaa	2026-12-17T05:51:57.398Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -549,7 +549,7 @@
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
 @cloudflare/vite-plugin	70cf45a28d	2026-12-16T18:34:34.108Z
-@cloudflare/workers-types	c42e21e0c5	2026-12-15T07:26:26.285Z
+@cloudflare/workers-types	b23785caf8	2026-12-17T05:06:25.367Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
 @codecov/vite-plugin	caea906e85	2026-11-27T05:00:24Z
@@ -1048,7 +1048,7 @@
 @gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
-@github/copilot-language-server-darwin-arm64	67f9d04aa8	2026-12-17T00:28:11.442Z
+@github/copilot-language-server-darwin-arm64	4d8c842a40	2026-12-17T04:24:30.216Z
 @github/copilot-language-server-win32-x64	6a95053fa0	2026-11-27T05:00:24Z
 @github/markdown-toolbar-element	e1763e8a44	2026-11-27T05:00:24Z
 @glimmer/runtime	c7ca526cb9	2026-11-27T05:00:24Z
@@ -1547,9 +1547,9 @@
 @netlify/zip-it-and-ship-it	093cc9ee70	2026-12-10T23:42:08.825Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	5b68c26d7e	2026-12-17T00:56:14.830Z
-@next/env	5b68c26d7e	2026-12-17T00:55:32.909Z
-@next/eslint-plugin-next	5b68c26d7e	2026-12-17T00:55:20.149Z
+@next/bundle-analyzer	ef2d7e3ec5	2026-12-17T05:35:55.155Z
+@next/env	ef2d7e3ec5	2026-12-17T05:36:03.958Z
+@next/eslint-plugin-next	ef2d7e3ec5	2026-12-17T05:35:50.468Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	f5ced7a1f0	2026-12-05T23:04:45Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	152953f0f3	2026-12-15T20:47:08.806Z
+@oh-my-pi/pi-coding-agent	ba9f85e7f9	2026-12-17T05:46:01.056Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	25cd8dd73e	2026-12-16T12:12:08.244Z
 @platejs/math	149b9c1e42	2026-11-27T05:00:24Z
 @playwright/cli	3c9eff76fe	2026-12-10T22:32:31.752Z
-@playwright/test	d6272bb789	2026-12-17T05:18:10.995Z
+@playwright/test	0facb5fbd9	2026-12-17T05:18:10.995Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	450fbb539e	2026-12-16T18:28:14.065Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	5acfb86bce	2026-12-16T22:13:08.517Z
+@prisma/orm-family-sql	b01e24255b	2026-12-17T04:56:11.080Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -2126,7 +2126,7 @@
 @serverless/cli	d01af4cf9a	2026-11-27T08:52:51Z
 @serverless/dashboard-plugin	f44e615ab3	2026-11-27T08:52:51Z
 @serverless/event-mocks	62c215752a	2026-11-27T08:52:51Z
-@serverless/typescript	c17d50b047	2026-12-11T05:46:19.121Z
+@serverless/typescript	383ebaa9bd	2026-12-17T05:41:45.148Z
 @servie/events	ada7a57f4e	2026-11-27T08:52:51Z
 @serwist/build	d3ff3bef9c	2026-11-27T08:52:51Z
 @serwist/webpack-plugin	d3ff3bef9c	2026-11-27T08:52:51Z
@@ -2497,7 +2497,7 @@
 @tanstack/vue-start-client	31ed5cea8f	2026-12-05T18:58:41Z
 @tanstack/vue-start-server	9e4e179853	2026-12-05T18:59:01Z
 @tanstack/vue-table	a68ef8f4c8	2026-11-27T08:52:51Z
-@tanstack/vue-virtual	8c42a713fe	2026-12-16T16:23:48.571Z
+@tanstack/vue-virtual	3f369a5cfa	2026-12-17T05:03:18.211Z
 @tanstack/zod-adapter	637f9b7710	2026-11-27T08:52:51Z
 @tapjs/node-serialize	23991d6657	2026-12-15T04:26:27.713Z
 @tapjs/reporter	9f9dc95baa	2026-12-15T04:27:26.465Z
@@ -4013,7 +4013,7 @@ ee-first	62c215752a	2026-11-29T01:35:38Z
 effect	918ee2c1e6	2026-12-06T19:50:15Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
-electron	f91dabbe73	2026-12-17T02:20:53.789Z
+electron	7efef085f4	2026-12-17T04:34:43.728Z
 electron-builder-squirrel-windows	b360588bc3	2026-12-06T16:26:21Z
 electron-updater-yaml	0fff78a841	2026-11-27T18:37:23Z
 electron-vite	027282e941	2026-11-27T18:37:23Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	5b68c26d7e	2026-12-17T00:56:09.751Z
+eslint-config-next	ef2d7e3ec5	2026-12-17T05:39:33.456Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	5b68c26d7e	2026-12-17T01:07:22.490Z
+next	ef2d7e3ec5	2026-12-17T05:48:56.883Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	d6272bb789	2026-12-17T05:19:38.783Z
+playwright	0facb5fbd9	2026-12-17T05:19:38.783Z
 playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	42e07d5682	2026-12-17T03:43:07.386Z
+viem	bc9adcfa45	2026-12-17T04:52:23.928Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -6904,7 +6904,7 @@ vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	66756259ad	2026-12-08T04:26:49Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	d64f6431fe	2026-12-17T05:29:52.496Z
-vue-component-type-helpers	d8a87475ff	2026-12-16T01:25:56.428Z
+vue-component-type-helpers	d64f6431fe	2026-12-17T05:29:05.175Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z
