@@ -2136,7 +2136,7 @@
 @shanghaikid/parquetjs	dac7ca7c61	2026-11-29T01:35:38Z
 @shikijs/markdown-it	598afe9232	2026-12-07T07:27:22Z
 @shopify/admin-api-client	8ba95b50ef	2026-11-27T08:52:51Z
-@shopify/cli	c6e9a37ce4	2026-12-16T21:44:33.809Z
+@shopify/cli	d85630508d	2026-12-17T03:36:04.302Z
 @shopify/eslint-plugin	2c218eebda	2026-11-29T01:35:38Z
 @shopify/graphql-client	8ba95b50ef	2026-11-27T08:52:51Z
 @shopify/liquid-html-parser	6cea8f700e	2026-12-14T19:30:52.950Z
@@ -2596,12 +2596,12 @@
 @tsparticles/plugin-rgb-color	af9fbb7139	2026-11-29T01:35:38Z
 @tsparticles/shape-image	2d6b40b5d9	2026-11-27T08:52:51Z
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
-@turbo/darwin-64	00260cb01d	2026-12-16T20:45:17.850Z
-@turbo/darwin-arm64	00260cb01d	2026-12-16T20:45:27.600Z
+@turbo/darwin-64	ef68e7e3e5	2026-12-17T03:43:29.402Z
+@turbo/darwin-arm64	ef68e7e3e5	2026-12-17T03:44:06.214Z
 @turbo/linux-64	00260cb01d	2026-12-16T20:48:37.028Z
 @turbo/linux-arm64	00260cb01d	2026-12-16T20:46:16.210Z
-@turbo/windows-64	00260cb01d	2026-12-16T20:46:26.669Z
-@turbo/windows-arm64	00260cb01d	2026-12-16T20:47:04.573Z
+@turbo/windows-64	ef68e7e3e5	2026-12-17T03:44:03.613Z
+@turbo/windows-arm64	ef68e7e3e5	2026-12-17T03:44:10.052Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
 @turnkey/api-key-stamper	bce9265b4b	2026-12-04T21:11:09Z
 @turnkey/http	1478b84b1d	2026-12-04T21:09:16Z
@@ -5074,7 +5074,7 @@ markdown-it-container	1e2a2dc6ff	2026-11-27T18:37:23Z
 markdown-it-deflist	1e2a2dc6ff	2026-11-27T18:37:23Z
 markdown-it-dollarmath	73e0add001	2026-11-27T18:37:23Z
 markdown-it-emoji	2cf98bf3cc	2026-11-27T18:37:23Z
-markdown-it-footnote	1e2a2dc6ff	2026-11-27T18:37:23Z
+markdown-it-footnote	90147a7ff5	2026-12-17T03:41:45.813Z
 markdown-it-for-inline	8ba95b50ef	2026-11-27T18:37:23Z
 markdown-it-front-matter	cb34599f50	2026-11-29T01:35:38Z
 markdown-it-github	73e0add001	2026-11-27T18:37:23Z
