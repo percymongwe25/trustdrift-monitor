@@ -19406,3 +19406,39 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T21:35:27Z,2026-12-17T21:13:42Z,21.7,slate-react,0.148.0-20261217211218,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-17T21:35:29Z,2026-12-17T21:04:34Z,30.9,@typescript/typescript-darwin-arm64,7.1.2,OK,line,0,0,,microsoft1es,False,False,12.5
 2026-12-17T21:35:29Z,2026-12-17T21:01:46Z,33.7,@typescript/typescript-win32-x64,7.1.2,OK,line,0,0,,microsoft1es,False,False,12.5
+2026-12-17T22:02:39Z,2026-12-17T21:47:54Z,14.8,stripe,23.5.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:02:40Z,2026-12-17T21:07:17Z,55.4,ts-json-schema-generator,2.10.1--canary.2605.5275183.0,OK,line,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:02:42Z,2026-12-17T21:16:00Z,46.7,@mastra/pg,0.0.0-host-default-model-20261217211019,OK,line,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:02:42Z,2026-12-17T21:00:36Z,62.1,@typescript/typescript-darwin-x64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:42Z,2026-12-17T21:42:58Z,19.7,@sanity/runtime-cli,17.29.0-next.gca6d7ab,OK,line,0,0,,GitHub Actions,True,False,27.2
+2026-12-17T22:02:45Z,2026-12-17T21:05:57Z,56.8,@cloudflare/build-output-utils,1.0.4,OK,line,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:02:45Z,2026-12-17T21:19:10Z,43.6,mastra,0.0.0-host-default-model-20261217211019,OK,line,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:02:52Z,2026-12-17T21:01:40Z,61.2,@typescript/typescript-win32-arm64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:52Z,2026-12-17T21:00:48Z,62.1,@typescript/typescript-linux-arm,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:52Z,2026-12-17T21:03:30Z,59.4,@typescript/typescript-openbsd-x64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:52Z,2026-12-17T21:03:26Z,59.4,@typescript/typescript-openbsd-arm64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:52Z,2026-12-17T21:01:03Z,61.8,@typescript/typescript-sunos-x64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:52Z,2026-12-17T21:01:45Z,61.1,@typescript/typescript-freebsd-x64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:53Z,2026-12-17T21:01:09Z,61.7,@typescript/typescript-linux-s390x,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:53Z,2026-12-17T21:01:03Z,61.8,@typescript/typescript-linux-ppc64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:53Z,2026-12-17T21:00:25Z,62.5,@typescript/typescript-aix-ppc64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:53Z,2026-12-17T21:01:10Z,61.7,@typescript/typescript-freebsd-arm64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:53Z,2026-12-17T21:00:55Z,62.0,@typescript/typescript-linux-loong64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:53Z,2026-12-17T21:01:22Z,61.5,@typescript/typescript-netbsd-x64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:54Z,2026-12-17T21:01:17Z,61.6,@typescript/typescript-netbsd-arm64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:54Z,2026-12-17T21:03:07Z,59.8,@typescript/typescript-linux-riscv64,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:54Z,2026-12-17T21:00:59Z,61.9,@typescript/typescript-linux-mips64el,7.1.2,OK,line,0,0,,microsoft1es,False,False,27.2
+2026-12-17T22:02:54Z,2026-12-17T21:49:25Z,13.5,@openai/codex-responses-api-proxy,0.180.0-alpha.3,OK,overall,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:02:54Z,2026-12-17T20:46:34Z,76.3,@mintlify/cli,4.1.189,OK,line,0,0,,GitHub Actions,True,False,27.2
+2026-12-17T22:02:54Z,2026-12-17T21:48:11Z,14.7,@mintlify/cli,4.1.190,OK,line,0,0,,GitHub Actions,True,False,27.2
+2026-12-17T22:02:58Z,2026-12-17T21:02:42Z,60.3,@google/gemini-cli,0.75.0-preview.1,OK,line,0,0,,google-wombot,False,False,27.2
+2026-12-17T22:02:59Z,2026-12-17T21:16:48Z,46.2,@mastra/libsql,0.0.0-host-default-model-20261217211019,OK,line,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:02:59Z,2026-12-17T21:15:41Z,47.3,@fluentui/react-image,0.0.0-nightly-20261217-2017.1,OK,line,3,0,publisher_new,microsoft1es,False,False,27.2
+2026-12-17T22:03:01Z,2026-12-17T21:21:06Z,41.9,@atlaskit/css,1.1.12,OK,line,0,0,,GitHub Actions,True,False,27.2
+2026-12-17T22:03:02Z,2026-12-17T21:43:19Z,19.7,mint,4.3.190,OK,line,0,0,,GitHub Actions,True,False,27.2
+2026-12-17T22:03:02Z,2026-12-17T21:31:50Z,31.2,@renovatebot/base-image,14.15.3,OK,line,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:03:02Z,2026-12-17T21:14:04Z,49.0,@mastra/client-js,0.0.0-host-default-model-20261217211019,OK,line,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:03:03Z,2026-12-17T21:19:58Z,43.1,json-server,2.0.0-rc.2,OK,overall,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:03:05Z,2026-12-17T21:20:58Z,42.1,@atlaskit/primitives,23.2.0,OK,overall,0,0,,GitHub Actions,True,False,27.2
+2026-12-17T22:03:07Z,2026-12-17T21:30:30Z,32.6,@ton/crypto,4.0.2,OK,overall,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:03:07Z,2026-12-17T21:30:55Z,32.2,@astryxdesign/cli,0.7.29-canary.gceb644a,OK,line,0,0,,GitHub Actions,True,True,27.2
