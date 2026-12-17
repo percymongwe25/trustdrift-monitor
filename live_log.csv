@@ -18608,3 +18608,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T05:03:10Z,2026-12-17T04:33:25Z,29.7,@tybys/wasm-util,0.11.1,OK,overall,0,0,,GitHub Actions,True,True,30.3
 2026-12-17T05:03:10Z,2026-12-17T04:46:27Z,16.7,@tybys/wasm-util,0.11.2,OK,overall,0,0,,GitHub Actions,True,True,30.3
 2026-12-17T05:03:10Z,2026-12-17T03:44:03Z,79.1,eslint-plugin-turbo,2.11.17,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-17T05:32:40Z,2026-12-17T05:19:38Z,13.0,playwright,1.67.0-alpha-2026-12-17,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-17T05:32:41Z,2026-12-17T05:18:10Z,14.5,@playwright/test,1.67.0-alpha-2026-12-17,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-17T05:32:43Z,2026-12-17T03:34:05Z,118.6,@rsbuild/core,2.4.0-beta.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-17T05:32:44Z,2026-12-17T05:29:52Z,2.9,vue-component-meta,4.0.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-17T05:32:44Z,2026-12-17T03:47:22Z,105.4,turbo-ignore,2.11.17,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-17T05:32:45Z,2026-12-17T03:44:38Z,108.1,eslint-config-turbo,2.11.17,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-17T05:32:45Z,2026-12-17T04:45:55Z,46.8,@renovatebot/base-image,14.15.1,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-17T05:32:45Z,2026-12-17T04:30:58Z,61.8,@astryxdesign/cli,0.7.28-canary.g42beaf1,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-17T05:32:45Z,2026-12-17T05:32:15Z,0.5,@astryxdesign/cli,0.7.28-canary.gbdd4244,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-17T05:32:46Z,2026-12-17T04:23:15Z,69.5,react-native-css,0.0.0-nightly.47890ed,OK,line,0,0,,onlydans,False,False,29.8
+2026-12-17T05:32:47Z,2026-12-17T05:01:24Z,31.4,@eslint-zod/utils,9.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.8
