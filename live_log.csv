@@ -19147,3 +19147,29 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T17:32:50Z,2026-12-17T17:29:11Z,3.7,@clerk/react-router,3.7.24-canary.v20261217172251,OK,line,0,0,,GitHub Actions,True,True,17.4
 2026-12-17T17:32:51Z,2026-12-17T17:03:49Z,29.0,@materializeinc/sql-pretty,26.56.0-dev.0.26042,OK,line,0,0,,def-,False,False,17.4
 2026-12-17T17:32:51Z,2026-12-17T17:20:59Z,11.9,@materializeinc/sql-pretty,26.56.0-dev.0.26043,OK,line,0,0,,def-,False,False,17.4
+2026-12-17T18:02:41Z,2026-12-17T17:39:45Z,22.9,file-type,22.4.0,OK,line,0,0,,sindresorhus,False,False,29.9
+2026-12-17T18:02:43Z,2026-12-17T17:37:26Z,25.3,@isaacs/nonrecursive-glob-match,1.1.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T18:02:43Z,2026-12-17T17:46:56Z,15.8,url-template,3.3.0,OK,line,0,0,,bramstein,False,False,29.9
+2026-12-17T18:02:43Z,2026-12-17T17:55:04Z,7.7,@progress/kendo-angular-icons,27.1.0-develop.3,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T18:02:44Z,2026-12-17T17:57:51Z,4.9,fast-json-patch,3.2.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T18:02:44Z,2026-12-17T17:52:27Z,10.3,@angular/core,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:02:44Z,2026-12-17T17:49:53Z,12.8,@angular/compiler,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:02:44Z,2026-12-17T17:53:20Z,9.4,@angular/common,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:02:45Z,2026-12-17T17:52:40Z,10.1,@angular/platform-browser,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:02:45Z,2026-12-17T17:52:22Z,10.4,@angular/compiler-cli,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:02:46Z,2026-12-17T17:51:00Z,11.8,@angular/forms,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:02:47Z,2026-12-17T17:50:44Z,12.1,@angular/router,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:02:47Z,2026-12-17T17:49:23Z,13.4,@angular/animations,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:02:47Z,2026-12-17T17:50:08Z,12.7,@angular/platform-browser-dynamic,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:02:48Z,2026-12-17T17:06:47Z,56.0,@clerk/react,6.22.4-canary.v20261217165955,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T18:02:48Z,2026-12-17T17:27:50Z,35.0,@clerk/react,6.22.4-canary.v20261217172251,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T18:02:48Z,2026-12-17T17:55:48Z,7.0,@clerk/react,6.22.4-canary.v20261217174748,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T18:02:49Z,2026-12-17T17:51:41Z,11.1,@aws-lite/client,0.24.3,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T18:02:49Z,2026-12-17T17:51:36Z,11.2,@angular/language-service,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:02:49Z,2026-12-17T17:51:07Z,11.7,@angular/localize,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:02:50Z,2026-12-17T17:09:37Z,53.2,ts-json-schema-generator,2.10.1--canary.2607.16143c9.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T18:02:50Z,2026-12-17T17:21:39Z,41.2,ts-json-schema-generator,2.10.1--canary.2607.27eca8b.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T18:02:52Z,2026-12-17T17:09:18Z,53.6,@mastra/pg,0.0.0-evented-engine-beta-20261217170413,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T18:02:53Z,2026-12-17T17:18:04Z,44.8,mastra,0.0.0-evented-engine-beta-20261217170413,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T18:03:07Z,2026-12-17T17:51:46Z,11.3,@angular/service-worker,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T18:03:07Z,2026-12-17T17:50:11Z,12.9,@angular/platform-server,22.3.4,OK,line,0,0,,google-wombot,False,False,29.9
