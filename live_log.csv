@@ -19186,3 +19186,61 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T18:32:54Z,2026-12-17T17:58:35Z,34.3,@uiw/react-color-hue,2.10.10,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-17T18:32:54Z,2026-12-17T18:00:34Z,32.3,@uiw/react-color-swatch,2.10.10,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-17T18:32:54Z,2026-12-17T17:59:24Z,33.5,@uiw/react-color-editable-input,2.10.10,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-17T19:02:43Z,2026-12-17T18:25:52Z,36.9,typescript,7.2.0-dev.20261217.1,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-17T19:02:45Z,2026-12-17T18:04:04Z,58.7,@uiw/react-color-editable-input-rgba,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:45Z,2026-12-17T17:58:35Z,64.2,@uiw/react-color-sketch,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:46Z,2026-12-17T17:45:52Z,76.9,@astryxdesign/cli,0.7.28,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:48Z,2026-12-17T17:54:12Z,68.6,@progress/kendo-angular-schematics,27.1.0-develop.3,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T19:02:48Z,2026-12-17T18:01:40Z,61.1,@uiw/react-color-wheel,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:49Z,2026-12-17T17:59:16Z,63.5,@uiw/react-color-github,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:49Z,2026-12-17T17:58:07Z,64.7,@uiw/react-color-editable-input-hsla,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:49Z,2026-12-17T17:59:51Z,63.0,@uiw/react-color-chrome,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:50Z,2026-12-17T17:58:39Z,64.2,@uiw/react-color-colorful,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:50Z,2026-12-17T17:58:30Z,64.3,@uiw/react-color-shade-slider,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:51Z,2026-12-17T18:01:14Z,61.6,@uiw/react-color-material,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:51Z,2026-12-17T17:57:51Z,65.0,@uiw/react-color-circle,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:51Z,2026-12-17T18:00:27Z,62.4,@uiw/react-color-block,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:52Z,2026-12-17T17:58:34Z,64.3,@uiw/react-color-compact,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:52Z,2026-12-17T17:58:48Z,64.1,@uiw/react-color,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:54Z,2026-12-17T17:59:29Z,63.4,@uiw/react-color-slider,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:54Z,2026-12-17T18:00:11Z,62.7,@uiw/react-color-name,2.10.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:54Z,2026-12-17T18:05:43Z,57.2,windmill-client,1.912.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:54Z,2026-12-17T18:23:11Z,39.7,windmill-client,1.913.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:55Z,2026-12-17T17:46:10Z,76.7,@prisma/orm-family-sql,8.0.1-dev.98,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:55Z,2026-12-17T18:01:18Z,61.6,@prisma/orm-family-sql,8.0.1-dev.99,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:55Z,2026-12-17T18:35:09Z,27.8,@prisma/orm-family-sql,8.0.1-dev.100,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:55Z,2026-12-17T17:59:10Z,63.8,google-closure-compiler-linux,20261216.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:56Z,2026-12-17T18:49:09Z,13.8,@cornerstonejs/dicom-image-loader,6.0.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:02:57Z,2026-12-17T18:11:36Z,51.4,@angular/pwa,21.2.34,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:02:58Z,2026-12-17T17:58:43Z,64.3,google-closure-compiler,20261216.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:03:00Z,2026-12-17T18:00:55Z,62.1,@clerk/react-router,3.7.24-canary.v20261217174748,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:03:00Z,2026-12-17T18:24:48Z,38.2,@clerk/react-router,3.7.24-canary.v20261217181915,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:03:00Z,2026-12-17T18:43:10Z,19.8,@clerk/react-router,3.7.24-canary.v20261217183929,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:03:00Z,2026-12-17T19:01:17Z,1.7,@clerk/react-router,3.7.24-canary.v20261217185114,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:03:03Z,2026-12-17T17:59:00Z,64.0,google-closure-compiler-java,20261216.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:03:03Z,2026-12-17T18:05:27Z,57.6,@progress/kendo-angular-intl,27.1.0-develop.3,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T19:03:05Z,2026-12-17T17:53:32Z,69.6,@progress/kendo-angular-common,27.1.0-develop.3,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T19:03:05Z,2026-12-17T17:53:37Z,69.5,@progress/kendo-angular-buttons,27.1.0-develop.3,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T19:03:07Z,2026-12-17T17:54:02Z,69.1,@progress/kendo-angular-l10n,27.1.0-develop.3,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T19:03:07Z,2026-12-17T17:53:36Z,69.5,@progress/kendo-angular-popup,27.1.0-develop.3,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T19:03:08Z,2026-12-17T17:33:27Z,89.7,@redocly/mock-server,0.16.0-next.0,OK,overall,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T19:03:08Z,2026-12-17T17:53:41Z,69.5,@progress/kendo-angular-grid,27.1.0-develop.3,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T19:03:10Z,2026-12-17T17:53:43Z,69.4,@progress/kendo-angular-dialog,27.1.0-develop.3,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T19:03:11Z,2026-12-17T18:55:57Z,7.2,@modelcontextprotocol/client,2.6.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:03:11Z,2026-12-17T19:00:07Z,3.1,@redocly/openapi-core,0.0.0-snapshot.1797533809,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:03:12Z,2026-12-17T18:11:20Z,51.9,@angular-devkit/schematics-cli,21.2.34,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:12Z,2026-12-17T18:12:10Z,51.0,@angular-devkit/architect,0.2102.34,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:13Z,2026-12-17T18:11:26Z,51.8,@schematics/angular,21.2.34,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:14Z,2026-12-17T18:12:08Z,51.1,@angular/core,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:14Z,2026-12-17T18:42:36Z,20.6,@angular/core,21.2.28,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:14Z,2026-12-17T18:11:03Z,52.2,@angular/compiler,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:14Z,2026-12-17T18:43:01Z,20.2,@angular/compiler,21.2.28,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:15Z,2026-12-17T18:13:02Z,50.2,@angular/common,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:15Z,2026-12-17T18:42:59Z,20.3,@angular/common,21.2.28,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:15Z,2026-12-17T18:08:24Z,54.9,@angular/platform-browser,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:15Z,2026-12-17T18:43:15Z,20.0,@angular/platform-browser,21.2.28,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:16Z,2026-12-17T18:09:35Z,53.7,@angular/compiler-cli,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:16Z,2026-12-17T18:43:33Z,19.7,@angular/compiler-cli,21.2.28,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:17Z,2026-12-17T18:13:11Z,50.1,@angular/forms,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:17Z,2026-12-17T18:43:10Z,20.1,@angular/forms,21.2.28,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:03:17Z,2026-12-17T18:11:03Z,52.2,@angular/cli,21.2.34,OK,line,0,0,,google-wombot,False,False,29.9
