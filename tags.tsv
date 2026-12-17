@@ -234,7 +234,7 @@
 @atlaskit/feature-gate-js-client	217ea10c0b	2026-12-16T07:41:34.266Z
 @atlaskit/primitives	2bb1dec7aa	2026-12-17T03:21:08.308Z
 @atlassian/atlassian-jwt	8d0946b083	2026-11-27T05:00:24Z
-@atproto/lex-json	10e8698b7a	2026-12-07T15:39:18Z
+@atproto/lex-json	df8ab27412	2026-12-17T13:31:18.576Z
 @atproto/oauth-client-node	f38982b18c	2026-12-11T18:35:01.905Z
 @audio/decode-caf	1664e228ea	2026-11-29T01:35:38Z
 @auth/pg-adapter	13cb58beb5	2026-11-27T05:00:24Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	cc955f1ba0	2026-12-17T11:17:20.665Z
+@graphql-hive/cli	f3f68b5d96	2026-12-17T14:02:01.969Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	d3225a8daf	2026-12-16T17:13:18.187Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
@@ -1362,8 +1362,8 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	378968a48a	2026-12-17T12:31:45.533Z
-@mastra/libsql	601f520d55	2026-12-17T12:32:14.810Z
+@mastra/client-js	136b52e3d5	2026-12-17T13:55:15.575Z
+@mastra/libsql	87f07cb2e6	2026-12-17T13:53:54.050Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	32ecff8caa	2026-12-17T12:33:16.128Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
@@ -2095,7 +2095,7 @@
 @sendgrid/client	7dc41535f2	2026-11-27T08:52:51Z
 @sendgrid/eventwebhook	9d856d435e	2026-11-27T08:52:51Z
 @sentry-internal/server-utils	0d4fd20454	2026-11-27T08:52:51Z
-@sentry/angular	f9760050d1	2026-12-16T17:13:10.129Z
+@sentry/angular	aae46bb985	2026-12-17T13:49:23.356Z
 @sentry/babel-plugin-component-annotate	06003d4cb9	2026-11-29T01:35:38Z
 @sentry/bundler-plugin-core	06003d4cb9	2026-11-27T08:52:51Z
 @sentry/cli	ead0cb011b	2026-12-10T01:59:27.760Z
@@ -2110,10 +2110,10 @@
 @sentry/esbuild-plugin	c8a07f24d5	2026-12-11T15:16:12.010Z
 @sentry/mcp-server	b59f1d5dd5	2026-12-10T01:57:29.494Z
 @sentry/react-native	24de634867	2026-12-17T10:44:49.675Z
-@sentry/react-router	946d4f14ae	2026-12-16T17:14:48.681Z
+@sentry/react-router	1d891e4f1b	2026-12-17T13:43:24.079Z
 @sentry/rollup-plugin	c8a07f24d5	2026-12-11T15:16:34.535Z
 @sentry/server-runtime-injection	6b0093c08f	2026-12-11T15:15:19.428Z
-@sentry/server-utils	5860b9fec7	2026-12-16T17:13:12.180Z
+@sentry/server-utils	01654e4a85	2026-12-17T13:45:55.153Z
 @sentry/vite-plugin	c8a07f24d5	2026-12-11T15:19:08.440Z
 @sentry/webpack-plugin	c8a07f24d5	2026-12-11T15:16:39.634Z
 @serialport/binding-mock	2514035230	2026-11-27T08:52:51Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	935d73231f	2026-12-16T19:59:56.691Z
-@vercel/cli-support	bf259a09f4	2026-12-16T20:07:27.139Z
+@vercel/cli-support	9d00fec1a5	2026-12-17T13:10:30.247Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	c75f986f9f	2026-12-17T13:00:02.402Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -6544,7 +6544,7 @@ tar-fs	1647577e30	2026-11-29T01:35:38Z
 tar-mini	86216e164a	2026-11-28T01:43:37Z
 tar-stream	4b3291d985	2026-11-28T01:43:37Z
 teex	05a4b223f2	2026-11-28T01:43:37Z
-telnet-client	75eea7b936	2026-12-14T16:05:50.575Z
+telnet-client	9c1064b9d0	2026-12-17T13:14:00.751Z
 temp-dir	ada7a57f4e	2026-11-28T01:43:37Z
 temp-file	938d55a48c	2026-11-28T01:43:37Z
 tempfile	d0318a8cab	2026-11-28T01:43:37Z

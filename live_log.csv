@@ -18968,3 +18968,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T13:33:07Z,2026-12-17T12:53:39Z,39.5,@storybook/vue3,10.6.11,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-17T13:33:07Z,2026-12-17T13:00:12Z,32.9,@storybook/vue3,8.6.20,OK,line,0,1,maint_added,GitHub Actions,True,False,30.0
 2026-12-17T13:33:07Z,2026-12-17T13:00:51Z,32.3,@storybook/vue3,9.1.22,OK,line,0,1,maint_added,GitHub Actions,True,False,30.0
+2026-12-17T14:02:48Z,2026-12-17T13:45:55Z,16.9,@sentry/server-utils,11.28.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-17T14:02:48Z,2026-12-17T13:49:23Z,13.4,@sentry/angular,11.28.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-17T14:02:49Z,2026-12-17T13:43:24Z,19.4,@sentry/react-router,11.28.0,OK,line,0,0,,sentry-bot,False,False,30.1
+2026-12-17T14:02:49Z,2026-12-17T13:53:54Z,8.9,@mastra/libsql,1.35.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T14:02:49Z,2026-12-17T13:14:00Z,48.8,telnet-client,2.2.16,OK,line,0,0,,mkozjak,False,False,30.1
+2026-12-17T14:02:50Z,2026-12-17T13:31:18Z,31.5,@atproto/lex-json,0.2.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T14:02:50Z,2026-12-17T13:55:15Z,7.6,@mastra/client-js,1.66.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T14:02:51Z,2026-12-17T14:02:01Z,0.8,@graphql-hive/cli,0.70.2-rc-20261217135943-07bf173f2896bf25d3df79c96e612517ec1f28a7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T14:02:53Z,2026-12-17T13:10:30Z,52.4,@vercel/cli-support,69.5.0-snapshot-739fe2fd90ef,OK,line,0,0,,GitHub Actions,True,False,30.1
