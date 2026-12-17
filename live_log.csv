@@ -19476,3 +19476,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T23:03:17Z,2026-12-17T22:23:35Z,39.7,@vercel/cli-support,69.5.0-snapshot-a77de754e98c,OK,line,0,0,,GitHub Actions,True,False,29.8
 2026-12-17T23:03:18Z,2026-12-17T22:54:00Z,9.3,@netlify/server-dev,0.1.13,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-17T23:03:18Z,2026-12-17T22:30:34Z,32.7,@astryxdesign/cli,0.7.29-canary.gb078a6b,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-17T23:33:02Z,2026-12-17T23:09:49Z,23.2,playwright,1.66.0-beta-1797548503000,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-17T23:33:02Z,2026-12-17T23:12:20Z,20.7,playwright,1.66.0-beta-1797548724000,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-17T23:33:04Z,2026-12-17T23:12:24Z,20.7,@playwright/test,1.66.0-beta-1797548724000,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-17T23:33:04Z,2026-12-17T23:12:31Z,20.6,@playwright/test,1.66.0-beta-1797548503000,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-17T23:33:06Z,2026-12-17T22:53:10Z,39.9,@isaacs/nonrecursive-glob-match,1.1.7,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-17T23:33:06Z,2026-12-17T23:16:02Z,17.1,flow-parser,0.348.0,OK,overall,0,0,,GitHub Actions,True,True,30.4
+2026-12-17T23:33:07Z,2026-12-17T23:20:59Z,12.1,@stripe/cli,1.57.0,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-17T23:33:07Z,2026-12-17T23:25:22Z,7.8,oxlint-tsgolint,7.1.2000,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-17T23:33:07Z,2026-12-17T22:32:17Z,60.8,electron,46.0.0-beta.6,OK,line,0,0,,electron-nightly,False,False,30.4
+2026-12-17T23:33:07Z,2026-12-17T23:22:31Z,10.6,@trpc/server,11.37.1,OK,line,0,0,,GitHub Actions,True,True,30.4
