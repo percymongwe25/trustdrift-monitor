@@ -1482,8 +1482,8 @@
 @modelcontextprotocol/server-pdf	4492737c0e	2026-12-16T20:12:05.069Z
 @modelcontextprotocol/server-sequential-thinking	5ad5df61e6	2026-12-05T09:12:03Z
 @module-federation/cli	d5df5e66e1	2026-12-15T09:41:01.544Z
-@module-federation/manifest	d5df5e66e1	2026-12-15T09:41:19.596Z
-@module-federation/webpack-bundler-runtime	1ff1f12daf	2026-12-15T09:40:52.955Z
+@module-federation/manifest	7f09cc01ed	2026-12-17T07:15:15.593Z
+@module-federation/webpack-bundler-runtime	dba6a711e0	2026-12-17T07:14:17.604Z
 @modyfi/vite-plugin-yaml	62c215752a	2026-11-27T05:00:24Z
 @mollie/api-client	c80b675fad	2026-11-27T09:49:41Z
 @monaco-editor/react	8a95eb5b13	2026-11-29T01:35:38Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	2818b1da3a	2026-12-17T03:26:32.963Z
+@openclaw/brave-plugin	b20cf94bc2	2026-12-17T06:32:52.600Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	bc9adcfa45	2026-12-17T04:52:23.928Z
+viem	5d1a141281	2026-12-17T07:24:09.329Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -6986,7 +6986,7 @@ webpack-config-single-spa-ts	e3a36c98c9	2026-11-28T01:43:37Z
 webpack-core	bb1b390509	2026-11-29T01:35:38Z
 webpack-deadcode-plugin	4af8b3f75a	2026-11-28T01:43:37Z
 webpack-dev-middleware	f93001df66	2026-12-10T21:26:34.160Z
-webpack-dev-server	2f2b1b86ae	2026-12-15T19:36:13.651Z
+webpack-dev-server	f1637530d9	2026-12-17T06:57:20.445Z
 webpack-filter-warnings-plugin	903898807b	2026-11-28T01:43:37Z
 webpack-font-preload-plugin	1a30522974	2026-11-28T01:43:37Z
 webpack-format-messages	246b46aea8	2026-11-28T01:43:37Z
