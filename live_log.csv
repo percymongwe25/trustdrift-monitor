@@ -19018,3 +19018,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T14:32:56Z,2026-12-17T13:59:48Z,33.1,graphql-http,1.23.3-pr-174-92c32df,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-17T14:32:56Z,2026-12-17T14:27:41Z,5.3,graphql-http,1.23.3,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-17T14:32:56Z,2026-12-17T14:28:09Z,4.8,graphql-http,1.23.3-pr-179-1290002,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T15:02:41Z,2026-12-17T14:00:54Z,61.8,ts-json-schema-generator,2.10.1--canary.2603.e9283de.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T15:02:41Z,2026-12-17T14:29:53Z,32.8,ts-json-schema-generator,2.10.1--canary.2603.1596bb7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T15:02:41Z,2026-12-17T14:34:48Z,27.9,ts-json-schema-generator,2.10.1--canary.2603.dd2d45e.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T15:02:41Z,2026-12-17T14:45:31Z,17.2,ts-json-schema-generator,2.10.1--canary.2604.beedc90.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T15:02:43Z,2026-12-17T14:41:32Z,21.2,@zag-js/file-upload,1.49.4,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-17T15:02:43Z,2026-12-17T14:43:19Z,19.4,@zag-js/date-utils,1.49.4,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-17T15:02:43Z,2026-12-17T14:42:33Z,20.2,@zag-js/date-picker,1.49.4,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-17T15:02:45Z,2026-12-17T14:41:31Z,21.2,@zag-js/file-utils,1.49.4,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-17T15:02:45Z,2026-12-17T14:40:42Z,22.0,@zag-js/color-picker,1.49.4,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-17T15:02:46Z,2026-12-17T14:44:23Z,18.4,@zag-js/color-utils,1.49.4,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-17T15:02:46Z,2026-12-17T13:54:01Z,68.8,@mastra/pg,1.41.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T15:02:47Z,2026-12-17T14:41:18Z,21.5,@zag-js/json-tree-utils,1.49.4,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-17T15:02:47Z,2026-12-17T14:41:26Z,21.4,@zag-js/async-list,1.49.4,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-17T15:02:47Z,2026-12-17T14:43:28Z,19.3,@zag-js/image-cropper,1.49.4,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-17T15:02:48Z,2026-12-17T14:40:57Z,21.8,@zag-js/date-input,1.49.4,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-17T15:02:48Z,2026-12-17T14:56:33Z,6.2,@tanstack/vue-query,5.108.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T15:02:48Z,2026-12-17T14:01:41Z,61.1,mastra,1.44.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T15:02:56Z,2026-12-17T13:43:31Z,79.4,@sentry/esbuild-plugin,11.28.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-17T15:02:57Z,2026-12-17T14:14:12Z,48.7,@graphql-hive/cli,0.70.2,OK,line,0,0,,GitHub Actions,True,True,30.0
