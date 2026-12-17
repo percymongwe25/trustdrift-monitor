@@ -18593,3 +18593,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T03:45:05Z,2026-12-17T03:41:45Z,3.3,markdown-it-footnote,4.1.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,12.5
 2026-12-17T03:45:05Z,2026-12-17T03:36:04Z,9.0,@shopify/cli,5.2.8,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-17T03:45:22Z,2026-12-17T03:44:10Z,1.2,@turbo/windows-arm64,2.11.17,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-17T04:02:40Z,2026-12-17T03:45:48Z,16.9,turbo,2.11.17,OK,line,0,0,,GitHub Actions,True,True,17.6
+2026-12-17T04:02:43Z,2026-12-17T03:43:45Z,19.0,@turbo/linux-64,2.11.17,OK,line,0,0,,GitHub Actions,True,True,17.6
+2026-12-17T04:02:43Z,2026-12-17T03:21:08Z,41.6,@atlaskit/primitives,23.1.0,OK,overall,0,0,,GitHub Actions,True,False,17.6
+2026-12-17T04:02:46Z,2026-12-17T03:33:14Z,29.5,@astryxdesign/cli,0.7.28-canary.g2ae2bcc,OK,line,0,0,,GitHub Actions,True,True,17.6
+2026-12-17T04:02:48Z,2026-12-17T03:24:47Z,38.0,@fullcalendar/angular,7.2.0,OK,line,0,0,,arshaw,False,False,17.6
+2026-12-17T04:02:49Z,2026-12-17T03:36:34Z,26.3,@vltpkg/cache,1.10.1,OK,line,0,0,,GitHub Actions,True,False,17.6
+2026-12-17T04:02:50Z,2026-12-17T03:36:19Z,26.5,@vltpkg/cache-unzip,1.10.1,OK,line,0,0,,GitHub Actions,True,False,17.6
+2026-12-17T04:02:51Z,2026-12-17T03:38:41Z,24.2,@vltpkg/git,1.10.1,OK,line,0,0,,GitHub Actions,True,False,17.6
+2026-12-17T04:02:51Z,2026-12-17T03:38:23Z,24.5,@vltpkg/promise-spawn,1.10.1,OK,line,0,0,,GitHub Actions,True,False,17.6
