@@ -177,7 +177,7 @@
 @apimatic/proxy	82a107aca2	2026-11-27T05:00:24Z
 @apm-js-collab/code-transformer	6eb4b00c64	2026-11-27T05:00:24Z
 @apollo/cache-control-types	f24908651f	2026-11-27T05:00:24Z
-@apollo/client	84403b99eb	2026-12-15T23:41:48.401Z
+@apollo/client	38a792f715	2026-12-17T04:07:40.698Z
 @apollo/client-integration-nextjs	6a0a90c51d	2026-11-27T05:00:24Z
 @apollo/client-react-streaming	e3e6e7d156	2026-11-27T05:00:24Z
 @apollo/protobufjs	a32b878191	2026-11-27T05:00:24Z
@@ -2599,7 +2599,7 @@
 @turbo/darwin-64	ef68e7e3e5	2026-12-17T03:43:29.402Z
 @turbo/darwin-arm64	ef68e7e3e5	2026-12-17T03:44:06.214Z
 @turbo/linux-64	ef68e7e3e5	2026-12-17T03:43:45.356Z
-@turbo/linux-arm64	00260cb01d	2026-12-16T20:46:16.210Z
+@turbo/linux-arm64	ef68e7e3e5	2026-12-17T03:43:55.431Z
 @turbo/windows-64	ef68e7e3e5	2026-12-17T03:44:03.613Z
 @turbo/windows-arm64	ef68e7e3e5	2026-12-17T03:44:10.052Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	1cc46c60fb	2026-12-17T03:21:13.769Z
+viem	42e07d5682	2026-12-17T03:43:07.386Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
