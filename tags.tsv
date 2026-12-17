@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	6a56fe5643	2026-12-17T10:15:30.244Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	07c24cbf12	2026-12-17T10:02:27.292Z
+@prisma/orm-family-sql	0ae378f74d	2026-12-17T10:45:29.125Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -6141,7 +6141,7 @@ request-promise-core	d2359bb670	2026-11-28T01:43:37Z
 require-from-string	3de527eb58	2026-11-29T01:35:38Z
 require-resolve	5c98550de0	2026-11-28T01:43:37Z
 requirejs-config-file	1e2a2dc6ff	2026-11-28T01:43:37Z
-resend	56ab3b76ee	2026-12-16T18:37:03.097Z
+resend	36c6180f36	2026-12-17T10:36:45.761Z
 reset-css	d1e793fb35	2026-11-28T01:43:37Z
 resize-image-data	acb6110978	2026-11-28T01:43:37Z
 resolve-cwd	ada7a57f4e	2026-11-28T01:43:37Z
