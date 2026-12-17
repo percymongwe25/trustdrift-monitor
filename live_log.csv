@@ -18566,3 +18566,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T02:32:40Z,2026-12-17T02:12:44Z,19.9,viem,0.0.0-668d3725f3caa676e3f47fe03e2db4c5f0e1928d,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-17T02:32:42Z,2026-12-17T01:30:43Z,62.0,sass-embedded-linux-x64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-17T02:32:42Z,2026-12-17T01:50:50Z,41.9,@clerk/react,6.22.3-canary.v20261217014536,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T03:02:47Z,2026-12-17T02:29:24Z,33.4,mastra,1.44.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-17T03:02:53Z,2026-12-17T02:15:34Z,47.3,@openai/codex-responses-api-proxy,0.179.0-alpha.5.1,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-17T03:02:53Z,2026-12-17T02:02:18Z,60.6,@mintlify/cli,4.1.187,OK,line,0,0,,GitHub Actions,True,False,30.2
+2026-12-17T03:02:56Z,2026-12-17T02:47:19Z,15.6,@salesforce/cli,2.164.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-17T03:03:04Z,2026-12-17T01:35:17Z,87.8,sass-embedded-linux-riscv64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-12-17T03:03:04Z,2026-12-17T01:58:16Z,64.8,mint,4.3.187,OK,line,0,0,,GitHub Actions,True,False,30.2
+2026-12-17T03:03:05Z,2026-12-17T01:53:32Z,69.5,@renovatebot/base-image,14.14.6,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-17T03:03:05Z,2026-12-17T02:36:37Z,26.5,@renovatebot/base-image,14.15.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-17T03:03:05Z,2026-12-17T02:21:52Z,41.2,@mastra/client-js,1.66.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-17T03:03:06Z,2026-12-17T02:04:46Z,58.3,@prismicio/client,7.23.2-canary.3659e1d,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-17T03:03:06Z,2026-12-17T02:08:50Z,54.3,@prismicio/client,7.24.0,OK,line,0,0,,GitHub Actions,True,True,30.2
