@@ -18485,3 +18485,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T00:23:16Z,2026-12-17T00:20:15Z,3.0,mint,4.3.184,OK,line,0,0,,GitHub Actions,True,False,29.9
 2026-12-17T00:23:17Z,2026-12-17T00:19:04Z,4.2,json-server,2.0.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
 2026-12-17T00:23:21Z,2026-12-17T00:17:16Z,6.1,react-native-audio-api,1.1.0-nightly-757319b-20261217,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T01:03:06Z,2026-12-17T00:55:20Z,7.8,@next/eslint-plugin-next,16.6.0-canary.24,OK,line,0,0,,GitHub Actions,True,True,30.5
+2026-12-17T01:03:06Z,2026-12-17T00:56:09Z,6.9,eslint-config-next,16.6.0-canary.24,OK,line,0,0,,GitHub Actions,True,True,30.5
+2026-12-17T01:03:08Z,2026-12-17T00:36:03Z,27.1,sass,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.5
+2026-12-17T01:03:08Z,2026-12-17T00:29:03Z,34.1,@strapi/logger,0.0.0-next.ca417d10bb805b26bc73da5728b6f85e1d4cbe06,OK,line,0,0,,bassel17,False,False,30.5
+2026-12-17T01:03:08Z,2026-12-17T00:28:42Z,34.4,@strapi/typescript-utils,0.0.0-next.ca417d10bb805b26bc73da5728b6f85e1d4cbe06,OK,line,0,0,,bassel17,False,False,30.5
+2026-12-17T01:03:09Z,2026-12-17T00:51:21Z,11.8,@prismicio/client,7.23.2-pr.514.947ef2a,OK,line,0,0,,GitHub Actions,True,True,30.5
+2026-12-17T01:03:10Z,2026-12-17T00:58:51Z,4.3,@forge/api,8.6.2-next.0,OK,line,0,0,,GitHub Actions,True,False,30.5
+2026-12-17T01:03:11Z,2026-12-17T00:57:33Z,5.6,@electron-forge/plugin-webpack,8.1.2,OK,line,0,0,,GitHub Actions,True,True,30.5
+2026-12-17T01:03:12Z,2026-12-17T00:28:11Z,35.0,@github/copilot-language-server-darwin-arm64,1.580.5,OK,line,0,0,,GitHub Actions,True,False,30.5
+2026-12-17T01:03:12Z,2026-12-17T00:56:05Z,7.1,sass-embedded,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.5
+2026-12-17T01:03:13Z,2026-12-17T00:28:47Z,34.4,viem,0.0.0-pr-5887-4442efe,OK,line,0,0,,GitHub Actions,True,True,30.5
+2026-12-17T01:03:15Z,2026-12-17T00:54:41Z,8.6,sass-embedded-linux-x64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.5

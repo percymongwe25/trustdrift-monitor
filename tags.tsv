@@ -868,7 +868,7 @@
 @elastic/eui-test-helpers	ad3601a266	2026-11-28T09:41:03Z
 @electric-sql/pglite	94d7161eed	2026-12-08T18:14:02.125Z
 @electron-forge/maker-zip	305c7775dd	2026-12-15T19:49:38.399Z
-@electron-forge/plugin-webpack	305c7775dd	2026-12-15T19:51:38.039Z
+@electron-forge/plugin-webpack	e956ff53b5	2026-12-17T00:57:33.431Z
 @electron-forge/template-base	305c7775dd	2026-12-15T19:50:32.180Z
 @electron-forge/template-vite	305c7775dd	2026-12-15T19:49:48.379Z
 @electron-forge/template-vite-typescript	c61d9d5c97	2026-11-29T01:35:38Z
@@ -1015,7 +1015,7 @@
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
 @fluentui/react-image	a523f8c39b	2026-12-16T04:31:31.334Z
 @fontsource/stix-two-math	5b1b77c2d6	2026-12-06T13:19:51Z
-@forge/api	072f0bd2c8	2026-12-16T04:26:13.539Z
+@forge/api	b380e2f81f	2026-12-17T00:58:51.114Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
 @formatjs/cli	cc466a4204	2026-12-16T02:38:04.264Z
 @formatjs/cli-lib	08f874b4d8	2026-12-16T02:37:57.895Z
@@ -1048,7 +1048,7 @@
 @gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
-@github/copilot-language-server-darwin-arm64	19301e37eb	2026-12-16T00:59:44.635Z
+@github/copilot-language-server-darwin-arm64	67f9d04aa8	2026-12-17T00:28:11.442Z
 @github/copilot-language-server-win32-x64	6a95053fa0	2026-11-27T05:00:24Z
 @github/markdown-toolbar-element	e1763e8a44	2026-11-27T05:00:24Z
 @glimmer/runtime	c7ca526cb9	2026-11-27T05:00:24Z
@@ -1549,7 +1549,7 @@
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	ce624b0740	2026-12-16T18:38:43.489Z
 @next/env	ce624b0740	2026-12-16T18:40:24.460Z
-@next/eslint-plugin-next	ce624b0740	2026-12-16T18:39:09.750Z
+@next/eslint-plugin-next	5b68c26d7e	2026-12-17T00:55:20.149Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -1794,7 +1794,7 @@
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	0194734125	2026-12-16T23:42:50.483Z
+@prismicio/client	c28bc33d5c	2026-12-17T00:51:21.696Z
 @privy-io/api-types	8246cdd3d5	2026-12-11T16:26:36.348Z
 @privy-io/expo	cec4ac8cec	2026-12-10T17:58:21.394Z
 @privy-io/js-sdk-core	34a249544d	2026-12-10T17:58:47.768Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	a5ba4ab945	2026-12-16T15:49:45.609Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	905f0d1afd	2026-12-16T15:49:48.513Z
-@strapi/logger	9db54e1b24	2026-12-16T13:23:49.969Z
-@strapi/typescript-utils	9db54e1b24	2026-12-16T13:19:19.714Z
+@strapi/logger	a002849484	2026-12-17T00:29:03.770Z
+@strapi/typescript-utils	a002849484	2026-12-17T00:28:42.928Z
 @streamdown/math	f24908651f	2026-12-09T10:17:08.730Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	ce624b0740	2026-12-16T18:40:31.994Z
+eslint-config-next	5b68c26d7e	2026-12-17T00:56:09.751Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -6211,8 +6211,8 @@ sanitize-filename	53d3557410	2026-11-28T01:43:37Z
 sanitize.css	2e5f0bd5a6	2026-11-29T01:35:38Z
 sanity-plugin-internationalized-array	ba06a2c4ad	2026-12-09T16:00:42.396Z
 sanity-plugin-markdown	c61baa9923	2026-11-28T01:43:37Z
-sass	2084d9a075	2026-12-16T22:39:34.946Z
-sass-embedded	0ff4cd303a	2026-12-16T22:54:53.239Z
+sass	b9736ac881	2026-12-17T00:36:03.101Z
+sass-embedded	8ba95b50ef	2026-12-17T00:56:05.081Z
 sass-embedded-all-unknown	0ff4cd303a	2026-12-16T22:54:02.419Z
 sass-embedded-android-arm	0ff4cd303a	2026-12-16T22:51:04.363Z
 sass-embedded-android-arm64	0ff4cd303a	2026-12-16T22:51:08.683Z
@@ -6228,7 +6228,7 @@ sass-embedded-linux-musl-arm64	0ff4cd303a	2026-12-16T22:54:10.278Z
 sass-embedded-linux-musl-riscv64	0ff4cd303a	2026-12-16T22:51:39.669Z
 sass-embedded-linux-musl-x64	0ff4cd303a	2026-12-16T22:53:52.374Z
 sass-embedded-linux-riscv64	0ff4cd303a	2026-12-16T22:52:05.330Z
-sass-embedded-linux-x64	0ff4cd303a	2026-12-16T22:52:42.230Z
+sass-embedded-linux-x64	8ba95b50ef	2026-12-17T00:54:41.978Z
 sass-embedded-unknown-all	0ff4cd303a	2026-12-16T22:52:55.910Z
 sass-embedded-win32-arm64	0ff4cd303a	2026-12-16T22:51:11.473Z
 sass-embedded-win32-x64	0ff4cd303a	2026-12-16T22:57:54.755Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	14c390b917	2026-12-16T23:01:04.313Z
+viem	36af9ed876	2026-12-17T00:28:47.718Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
