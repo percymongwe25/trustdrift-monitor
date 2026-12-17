@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	86d2754888	2026-12-17T01:26:12.780Z
+@clerk/react	ea8a166457	2026-12-17T01:50:50.467Z
 @clerk/react-router	2fcf7e8da3	2026-12-17T01:50:31.820Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -6212,7 +6212,7 @@ sanitize.css	2e5f0bd5a6	2026-11-29T01:35:38Z
 sanity-plugin-internationalized-array	ba06a2c4ad	2026-12-09T16:00:42.396Z
 sanity-plugin-markdown	c61baa9923	2026-11-28T01:43:37Z
 sass	fb25d83100	2026-12-17T01:15:28.104Z
-sass-embedded	8ba95b50ef	2026-12-17T00:56:05.081Z
+sass-embedded	1acd5deb30	2026-12-17T01:31:04.394Z
 sass-embedded-all-unknown	1acd5deb30	2026-12-17T01:30:48.870Z
 sass-embedded-android-arm	1acd5deb30	2026-12-17T01:29:59.545Z
 sass-embedded-android-arm64	1acd5deb30	2026-12-17T01:29:32.456Z
@@ -6228,7 +6228,7 @@ sass-embedded-linux-musl-arm64	1acd5deb30	2026-12-17T01:30:08.718Z
 sass-embedded-linux-musl-riscv64	1acd5deb30	2026-12-17T01:28:18.468Z
 sass-embedded-linux-musl-x64	1acd5deb30	2026-12-17T01:29:55.961Z
 sass-embedded-linux-riscv64	8ba95b50ef	2026-12-17T00:54:55.103Z
-sass-embedded-linux-x64	8ba95b50ef	2026-12-17T00:54:41.978Z
+sass-embedded-linux-x64	1acd5deb30	2026-12-17T01:30:43.449Z
 sass-embedded-unknown-all	1acd5deb30	2026-12-17T01:30:23.643Z
 sass-embedded-win32-arm64	1acd5deb30	2026-12-17T01:30:18.702Z
 sass-embedded-win32-x64	1acd5deb30	2026-12-17T01:30:04.448Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	36af9ed876	2026-12-17T00:28:47.718Z
+viem	5daf126618	2026-12-17T02:12:44.603Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
