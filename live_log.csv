@@ -18741,3 +18741,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T10:32:52Z,2026-12-17T10:16:22Z,16.5,@redocly/respect-core,2.94.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-17T10:32:53Z,2026-12-17T10:15:30Z,17.4,@prisma/management-api-sdk,1.123.0,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-17T10:32:53Z,2026-12-17T10:17:59Z,14.9,apps,0.0.1-beta.155,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-17T10:45:13Z,2026-12-17T10:17:46Z,27.4,@graphql-hive/cli,0.70.2-alpha-20261217101349-ba5b931b3eb3bf196ddbfaa71ec80362fbcf228f,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-17T10:45:16Z,2026-12-17T10:34:18Z,11.0,@microsoft/teamsfx-api,0.24.6-alpha.5df91931a1.0,OK,line,0,0,,microsoft1es,False,False,12.6
+2026-12-17T10:45:16Z,2026-12-17T10:35:04Z,10.2,@microsoft/m365-spec-parser,0.3.6-alpha.5df91931a1.0,OK,line,0,0,,microsoft1es,False,False,12.6
+2026-12-17T10:45:17Z,2026-12-17T10:35:18Z,10.0,@microsoft/m365agentstoolkit-cli,1.1.21-alpha.5df91931a1.0,OK,line,0,0,,microsoft1es,False,False,12.6
+2026-12-17T10:45:17Z,2026-12-17T10:12:39Z,32.6,chanfana,3.7.1,OK,line,0,0,,GitHub Actions,True,True,12.6
