@@ -18724,3 +18724,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T10:02:52Z,2026-12-17T10:02:27Z,0.4,@prisma/orm-family-sql,8.0.1-dev.92,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-17T10:02:52Z,2026-12-17T09:34:07Z,28.8,@kubb/plugin-faker,5.7.0-canary.20261217T093219,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-17T10:02:53Z,2026-12-17T09:38:01Z,24.9,@kubb/plugin-client,6.10.0-canary.20261217T093220,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:39Z,2026-12-17T09:58:40Z,34.0,@progress/kendo-react-dateinputs,18.1.1-develop.8,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-17T10:32:40Z,2026-12-17T10:00:43Z,32.0,@clerk/react-router,3.7.23-canary.v20261217095409,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:41Z,2026-12-17T09:39:52Z,52.8,@materializeinc/sql-pretty,26.56.0-dev.0.26036,OK,line,0,0,,def-,False,False,30.0
+2026-12-17T10:32:42Z,2026-12-17T10:14:51Z,17.8,@redocly/openapi-core,2.94.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:43Z,2026-12-17T09:23:16Z,69.4,viem,0.0.0-pr-5892-4a195ee,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:45Z,2026-12-17T09:51:44Z,41.0,supabase,3.7.0-beta.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:45Z,2026-12-17T09:54:44Z,38.0,supabase,4.0.0-next.139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:48Z,2026-12-17T09:44:56Z,47.9,@supabase/cli-linux-x64,3.7.0-beta.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:48Z,2026-12-17T09:47:45Z,45.1,@supabase/cli-linux-x64,4.0.0-next.139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:49Z,2026-12-17T10:26:01Z,6.8,mssql,12.8.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:49Z,2026-12-17T10:20:25Z,12.4,@redocly/cli,2.94.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:51Z,2026-12-17T10:01:43Z,31.1,@clerk/react,6.22.3-canary.v20261217095409,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:52Z,2026-12-17T09:44:56Z,47.9,@supabase/cli-linux-x64-musl,3.7.0-beta.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:52Z,2026-12-17T09:49:16Z,43.6,@supabase/cli-linux-x64-musl,4.0.0-next.139,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:52Z,2026-12-17T10:16:22Z,16.5,@redocly/respect-core,2.94.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T10:32:53Z,2026-12-17T10:15:30Z,17.4,@prisma/management-api-sdk,1.123.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-17T10:32:53Z,2026-12-17T10:17:59Z,14.9,apps,0.0.1-beta.155,OK,line,0,0,,rhyssullivan,False,False,30.0

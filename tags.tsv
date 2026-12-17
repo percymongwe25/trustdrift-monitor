@@ -531,8 +531,8 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	0eff73cb40	2026-12-17T03:19:58.645Z
-@clerk/react-router	e364f6b439	2026-12-17T03:20:30.793Z
+@clerk/react	f86e47f65e	2026-12-17T10:01:43.765Z
+@clerk/react-router	4c2e798b38	2026-12-17T10:00:43.932Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	ba331fb1c2	2026-12-17T01:12:06.765Z
+@materializeinc/sql-pretty	a94bd29deb	2026-12-17T09:39:52.516Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1788,7 +1788,7 @@
 @prisma/client	598c2429cf	2026-12-10T17:46:57.656Z
 @prisma/client-runtime-utils	ec11f1d80d	2026-12-10T17:29:04.268Z
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
-@prisma/management-api-sdk	450fbb539e	2026-12-16T18:28:14.065Z
+@prisma/management-api-sdk	6a56fe5643	2026-12-17T10:15:30.244Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
 @prisma/orm-family-sql	07c24cbf12	2026-12-17T10:02:27.292Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
@@ -1826,7 +1826,7 @@
 @progress/kendo-draggable-common	2ef0e490ae	2026-11-27T08:52:51Z
 @progress/kendo-file-saver	7cedfc212e	2026-11-27T08:52:51Z
 @progress/kendo-intl	1650cba04d	2026-11-27T08:52:51Z
-@progress/kendo-react-dateinputs	e7b7aef814	2026-12-15T13:23:47.030Z
+@progress/kendo-react-dateinputs	e12558ae9b	2026-12-17T09:58:40.660Z
 @progress/kendo-theme-default	7a319ada0e	2026-12-15T13:44:12.452Z
 @progress/kendo-vue-common	172aa702be	2026-11-27T15:10:27Z
 @prometheus-io/client	441394ff20	2026-11-27T08:52:51Z
@@ -1940,12 +1940,12 @@
 @redis/time-series	a684504361	2026-12-03T11:11:48Z
 @redocly/ajv	a6e650ecee	2026-11-27T08:52:51Z
 @redocly/api-docs	7094ab10e8	2026-11-27T14:30:35Z
-@redocly/cli	dc26478b9f	2026-12-16T15:30:28.079Z
+@redocly/cli	5d1cbd16b2	2026-12-17T10:20:25.209Z
 @redocly/cli-otel	73e0add001	2026-12-10T12:01:33.272Z
 @redocly/mock-server	63792d27b9	2026-12-15T13:57:34.329Z
-@redocly/openapi-core	dc26478b9f	2026-12-16T15:26:06.003Z
+@redocly/openapi-core	5d1cbd16b2	2026-12-17T10:14:51.781Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
-@redocly/respect-core	dc26478b9f	2026-12-16T15:25:22.597Z
+@redocly/respect-core	5d1cbd16b2	2026-12-17T10:16:22.153Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
 @reductoai/portable-fonts	2d5d5e8113	2026-11-27T08:52:51Z
 @refinedev/nextjs-router	88a3ef782f	2026-11-27T08:52:51Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	f40d2a11eb	2026-12-17T08:36:59.158Z
-@supabase/cli-linux-x64-musl	f40d2a11eb	2026-12-17T08:39:44.018Z
+@supabase/cli-linux-x64	536b5365b7	2026-12-17T09:47:45.101Z
+@supabase/cli-linux-x64-musl	536b5365b7	2026-12-17T09:49:16.745Z
 @supabase/gotrue-js	4c24441bc5	2026-12-15T12:43:27.146Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	e644bc7b7e	2026-12-15T12:43:10.745Z
@@ -3278,7 +3278,7 @@ appium-remote-debugger	13b175d33a	2026-12-15T14:07:04.814Z
 appium-uiautomator2-server	aba014ab6f	2026-12-14T05:22:06.694Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
-apps	265a81da06	2026-12-12T17:07:17.086Z
+apps	409eea1063	2026-12-17T10:17:59.046Z
 archiver-zip-encrypted	0ff4cd303a	2026-11-29T01:35:38Z
 archy	b642f7bd9c	2026-11-27T08:52:51Z
 arg	d1e793fb35	2026-11-29T01:35:38Z
@@ -5282,7 +5282,7 @@ mqemitter	856ec0bef2	2026-11-27T18:37:23Z
 mri	845d7d0f5a	2026-11-29T01:35:38Z
 msgpackr-extract	cd95d50997	2026-11-27T18:37:23Z
 msnodesqlv8	06acfcdb03	2026-11-27T18:37:23Z
-mssql	320ef36ea4	2026-12-16T22:40:52.104Z
+mssql	427338d9f0	2026-12-17T10:26:01.952Z
 msw	17cf72f721	2026-12-15T01:20:05.376Z
 msw-storybook-addon	b485926e62	2026-12-14T17:29:23.492Z
 mu2	74a09a758d	2026-11-27T18:37:23Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	931dac0c59	2026-12-17T08:45:41.963Z
+supabase	75a0afddaf	2026-12-17T09:54:44.157Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	e24ee99c46	2026-12-17T07:34:11.597Z
+viem	1839bcf55d	2026-12-17T09:23:16.492Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
