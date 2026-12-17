@@ -1481,8 +1481,8 @@
 @modelcontextprotocol/server-memory	e1763e8a44	2026-12-05T09:12:22Z
 @modelcontextprotocol/server-pdf	4492737c0e	2026-12-16T20:12:05.069Z
 @modelcontextprotocol/server-sequential-thinking	5ad5df61e6	2026-12-05T09:12:03Z
-@module-federation/cli	7f09cc01ed	2026-12-17T07:15:27.904Z
-@module-federation/manifest	7f09cc01ed	2026-12-17T07:15:15.593Z
+@module-federation/cli	81d9505776	2026-12-17T08:53:15.550Z
+@module-federation/manifest	81d9505776	2026-12-17T08:55:05.192Z
 @module-federation/webpack-bundler-runtime	f2cb092fb0	2026-12-17T08:52:45.530Z
 @modyfi/vite-plugin-yaml	62c215752a	2026-11-27T05:00:24Z
 @mollie/api-client	c80b675fad	2026-11-27T09:49:41Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	f194d49544	2026-12-16T18:31:05.792Z
-@supabase/cli-linux-x64-musl	f194d49544	2026-12-16T18:33:36.799Z
+@supabase/cli-linux-x64	f40d2a11eb	2026-12-17T08:36:59.158Z
+@supabase/cli-linux-x64-musl	f40d2a11eb	2026-12-17T08:39:44.018Z
 @supabase/gotrue-js	4c24441bc5	2026-12-15T12:43:27.146Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	e644bc7b7e	2026-12-15T12:43:10.745Z
@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	b4bd69aec6	2026-12-17T08:08:12.745Z
 @typescript-eslint/project-service	30b16ce7be	2026-12-17T08:09:46.409Z
-@typescript-eslint/rule-tester	852587f2b1	2026-12-16T20:43:39.528Z
+@typescript-eslint/rule-tester	d66ff4270b	2026-12-17T08:11:09.363Z
 @typescript-eslint/scope-manager	ce5437997d	2026-12-17T08:12:59.855Z
 @typescript-eslint/type-utils	e70f9297ee	2026-12-17T08:08:37.360Z
 @typescript-eslint/types	ce5437997d	2026-12-17T08:08:43.405Z
@@ -3010,7 +3010,7 @@
 @vltpkg/git	3708ae22d3	2026-12-17T03:38:41.099Z
 @vltpkg/promise-spawn	3708ae22d3	2026-12-17T03:38:23.002Z
 @void/isr	a4293421f1	2026-11-27T08:52:51Z
-@volar/kit	0044f25adc	2026-12-06T18:57:32Z
+@volar/kit	59a0796d9c	2026-12-17T08:32:07.054Z
 @vonage/auth	7472c95926	2026-12-03T14:22:23Z
 @vscode-logging/logger	d9371edd50	2026-11-27T08:52:51Z
 @vscode-logging/types	d9371edd50	2026-11-27T08:52:51Z
@@ -6903,7 +6903,7 @@ vue-clipboard3	0ff4cd303a	2026-11-28T01:43:37Z
 vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	66756259ad	2026-12-08T04:26:49Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
-vue-component-meta	d64f6431fe	2026-12-17T05:29:52.496Z
+vue-component-meta	44bd879a81	2026-12-17T08:46:01.899Z
 vue-component-type-helpers	44bd879a81	2026-12-17T08:46:55.457Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
