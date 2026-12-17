@@ -19093,3 +19093,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T16:02:56Z,2026-12-17T15:54:43Z,8.2,@posthog/webpack-plugin,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
 2026-12-17T16:02:56Z,2026-12-17T15:50:34Z,12.4,mastra,0.0.0-feature-source-control-rewrite-branch-20261217153726,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-17T16:03:04Z,2026-12-17T15:28:29Z,34.6,@redocly/respect-core,2.95.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T16:32:41Z,2026-12-17T16:17:30Z,15.2,react,19.3.0-canary-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:41Z,2026-12-17T16:19:54Z,12.8,react,0.0.0-experimental-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:43Z,2026-12-17T16:20:36Z,12.1,react-dom,19.3.0-canary-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:43Z,2026-12-17T16:23:12Z,9.5,react-dom,0.0.0-experimental-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:43Z,2026-12-17T16:17:37Z,15.1,eslint-plugin-react-hooks,7.1.1-canary-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:43Z,2026-12-17T16:21:40Z,11.0,eslint-plugin-react-hooks,0.0.0-experimental-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:44Z,2026-12-17T16:20:37Z,12.1,react-refresh,0.0.0-experimental-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:44Z,2026-12-17T16:21:09Z,11.6,react-refresh,0.19.0-canary-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:45Z,2026-12-17T16:15:50Z,16.9,url-template,3.2.0,OK,line,0,0,,bramstein,False,False,30.0
+2026-12-17T16:32:45Z,2026-12-17T15:58:38Z,34.1,axios-cookiejar-support,7.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:45Z,2026-12-17T15:54:56Z,37.8,@posthog/rollup-plugin,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:46Z,2026-12-17T15:42:38Z,50.1,@mastra/libsql,0.0.0-feature-source-control-rewrite-branch-20261217153726,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:46Z,2026-12-17T15:41:51Z,50.9,@mastra/client-js,0.0.0-feature-source-control-rewrite-branch-20261217153726,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:48Z,2026-12-17T15:09:04Z,83.7,@graphql-hive/cli,0.70.3-alpha-20261217150710-16b735d583721f0e27805f570230875950090d9e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:51Z,2026-12-17T15:33:05Z,59.8,@astryxdesign/cli,0.7.28-canary.gcaa4e34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:55Z,2026-12-17T15:12:54Z,80.0,@databases/sql,4.0.0-canary-37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:55Z,2026-12-17T15:59:42Z,33.2,sanity-plugin-internationalized-array,6.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T16:32:57Z,2026-12-17T15:18:53Z,74.1,reg-cli,0.19.0,OK,line,0,0,,bokuweb,False,False,30.0
+2026-12-17T16:32:58Z,2026-12-17T15:34:41Z,58.3,@mongodb-js/devtools-proxy-support,0.7.36,OK,line,0,0,,GitHub Actions,True,True,30.0

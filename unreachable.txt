@@ -1,3 +1,4 @@
+http-cache-semantics
 fb-watchman
 @supabase/auth-js
 color
@@ -47,6 +48,7 @@ resolve-cwd
 @webassemblyjs/wasm-parser
 babel-plugin-polyfill-regenerator
 @babel/plugin-transform-private-methods
+unicode-property-aliases-ecmascript
 @aws-crypto/util
 language-subtag-registry
 node-gyp-build-optional-packages
@@ -87,6 +89,7 @@ react-router-dom
 @types/tough-cookie
 babel-preset-current-node-syntax
 through2
+@aws-sdk/util-user-agent-node
 bare-fs
 ts-interface-checker
 msgpackr-extract
@@ -100,7 +103,5 @@ bare-path
 @babel/preset-env
 @babel/plugin-transform-block-scoped-functions
 terser-webpack-plugin
-cluster-key-slot
-@polka/url
-@babel/plugin-transform-react-jsx
-@smithy/node-config-provider
+w3c-keyname
+string-argv
