@@ -18605,3 +18605,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T04:32:38Z,2026-12-17T03:43:07Z,49.5,viem,0.0.0-e8bb322be8a341807f016ecab76904175569c2a0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-17T04:32:40Z,2026-12-17T04:07:40Z,25.0,@apollo/client,4.4.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-17T04:32:42Z,2026-12-17T03:43:55Z,48.8,@turbo/linux-arm64,2.11.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T05:03:10Z,2026-12-17T04:33:25Z,29.7,@tybys/wasm-util,0.11.1,OK,overall,0,0,,GitHub Actions,True,True,30.3
+2026-12-17T05:03:10Z,2026-12-17T04:46:27Z,16.7,@tybys/wasm-util,0.11.2,OK,overall,0,0,,GitHub Actions,True,True,30.3
+2026-12-17T05:03:10Z,2026-12-17T03:44:03Z,79.1,eslint-plugin-turbo,2.11.17,OK,line,0,0,,GitHub Actions,True,True,30.3
