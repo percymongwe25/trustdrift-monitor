@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	cf94981547	2026-12-16T22:35:08.940Z
+@astryxdesign/cli	f1ae6c5e38	2026-12-16T23:32:23.721Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -680,7 +680,7 @@
 @ctrl/tinycolor	9ebec2dc19	2026-11-29T01:35:38Z
 @cubejs-backend/api-gateway	ba1994e54c	2026-11-27T17:12:53Z
 @cubejs-backend/server	ba1994e54c	2026-11-27T17:13:12Z
-@cubejs-client/core	72016cfd81	2026-12-16T15:01:27.937Z
+@cubejs-client/core	9a062b607b	2026-12-16T23:48:29.788Z
 @cucumber/gherkin	37a1b57ba0	2026-12-14T01:01:02.802Z
 @currents/mcp	c3651a1299	2026-11-27T05:00:24Z
 @cush/relative	b642f7bd9c	2026-11-27T05:00:24Z
@@ -1268,7 +1268,7 @@
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
 @kwsites/promise-deferred	62c215752a	2026-11-27T05:00:24Z
-@langchain/google-gauth	12658c50cb	2026-12-14T23:41:08.479Z
+@langchain/google-gauth	f61a2ea55f	2026-12-16T23:07:32.988Z
 @langchain/langgraph-api	ae602383e7	2026-12-15T02:07:39.638Z
 @langfuse/client	8da3f76c3a	2026-12-02T09:32:35Z
 @larksuite/cli	829d6d8978	2026-12-14T04:29:16.433Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	880088c7b1	2026-12-09T07:19:03.257Z
 @milkdown/plugin-trailing	880088c7b1	2026-12-09T07:19:07.439Z
 @milkdown/plugin-upload	880088c7b1	2026-12-09T07:19:10.928Z
-@mintlify/cli	959da552e9	2026-12-16T22:48:28.427Z
+@mintlify/cli	db69cbbf88	2026-12-16T23:32:54.421Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -5220,7 +5220,7 @@ minimizer-webpack-plugin	c332afe600	2026-12-15T01:57:40.936Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
-mint	da146c8dfa	2026-12-16T22:45:37.897Z
+mint	eadf8e9912	2026-12-17T00:01:42.757Z
 mitt	22db5c53a8	2026-11-29T01:35:38Z
 mjml-image	def6b8fd12	2026-11-29T01:35:38Z
 mjml-migrate	bc6f1edb98	2026-11-27T18:37:23Z
@@ -5450,7 +5450,7 @@ onecolor	90147a7ff5	2026-11-28T01:43:37Z
 oneline	8020a1a0ec	2026-11-28T01:43:37Z
 onnxruntime-common	77076a3afa	2026-11-28T01:43:37Z
 open-color	8d6dbc581c	2026-11-28T01:43:37Z
-openai	0599e73dc8	2026-12-16T07:03:42.954Z
+openai	306723efa8	2026-12-16T22:42:25.973Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
@@ -6218,7 +6218,7 @@ sass-embedded-android-arm	0ff4cd303a	2026-12-16T22:51:04.363Z
 sass-embedded-android-arm64	0ff4cd303a	2026-12-16T22:51:08.683Z
 sass-embedded-android-riscv64	0ff4cd303a	2026-12-16T22:51:56.035Z
 sass-embedded-android-x64	0ff4cd303a	2026-12-16T22:53:05.396Z
-sass-embedded-darwin-arm64	71036e6e2b	2026-12-08T21:47:40.309Z
+sass-embedded-darwin-arm64	0ff4cd303a	2026-12-16T22:53:42.987Z
 sass-embedded-darwin-x64	0ff4cd303a	2026-12-16T22:51:26.839Z
 sass-embedded-linux-arm	0ff4cd303a	2026-12-16T22:51:01.219Z
 sass-embedded-linux-arm64	0ff4cd303a	2026-12-16T22:53:28.055Z

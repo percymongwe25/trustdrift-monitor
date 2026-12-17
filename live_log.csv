@@ -18443,3 +18443,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-16T23:40:05Z,2026-12-16T22:54:10Z,45.9,sass-embedded-linux-musl-arm64,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.9
 2026-12-16T23:40:05Z,2026-12-16T22:44:54Z,55.2,@depot/cli,0.0.1-cli.2.103.54,OK,line,0,0,,GitHub Actions,True,True,12.9
 2026-12-16T23:40:05Z,2026-12-16T22:57:54Z,42.2,sass-embedded-win32-x64,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.9
+2026-12-17T00:02:46Z,2026-12-16T22:42:25Z,80.3,openai,7.77.0,OK,line,0,0,,GitHub Actions,True,True,22.8
+2026-12-17T00:02:47Z,2026-12-16T22:53:42Z,69.1,sass-embedded-darwin-arm64,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,22.8
+2026-12-17T00:02:47Z,2026-12-16T23:07:32Z,55.2,@langchain/google-gauth,2.3.11,OK,line,0,0,,GitHub Actions,True,True,22.8
+2026-12-17T00:02:47Z,2026-12-16T23:32:54Z,29.9,@mintlify/cli,4.1.181,OK,line,0,0,,GitHub Actions,True,False,22.8
+2026-12-17T00:02:50Z,2026-12-16T23:48:29Z,14.4,@cubejs-client/core,1.8.44,OK,line,0,0,,GitHub Actions,True,True,22.8
+2026-12-17T00:02:51Z,2026-12-16T23:30:56Z,31.9,mint,4.3.181,OK,line,0,0,,GitHub Actions,True,False,22.8
+2026-12-17T00:02:51Z,2026-12-17T00:01:42Z,1.1,mint,4.3.182,OK,line,0,0,,GitHub Actions,True,False,22.8
+2026-12-17T00:02:51Z,2026-12-16T23:32:23Z,30.5,@astryxdesign/cli,0.7.28-canary.gbb730fa,OK,line,0,0,,GitHub Actions,True,True,22.8
