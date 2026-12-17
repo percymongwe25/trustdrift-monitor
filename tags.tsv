@@ -1483,7 +1483,7 @@
 @modelcontextprotocol/server-sequential-thinking	5ad5df61e6	2026-12-05T09:12:03Z
 @module-federation/cli	7f09cc01ed	2026-12-17T07:15:27.904Z
 @module-federation/manifest	7f09cc01ed	2026-12-17T07:15:15.593Z
-@module-federation/webpack-bundler-runtime	dba6a711e0	2026-12-17T07:14:17.604Z
+@module-federation/webpack-bundler-runtime	f2cb092fb0	2026-12-17T08:52:45.530Z
 @modyfi/vite-plugin-yaml	62c215752a	2026-11-27T05:00:24Z
 @mollie/api-client	c80b675fad	2026-11-27T09:49:41Z
 @monaco-editor/react	8a95eb5b13	2026-11-29T01:35:38Z
@@ -1714,7 +1714,7 @@
 @parcel/transformer-babel	2723663dba	2026-11-29T18:41:26Z
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
 @payloadcms/plugin-redirects	8ab84c2a6c	2026-12-17T07:19:37.205Z
-@payloadcms/plugin-search	530843a7f9	2026-12-16T18:31:35.118Z
+@payloadcms/plugin-search	8ab84c2a6c	2026-12-17T07:19:41.091Z
 @payloadcms/plugin-seo	8ab84c2a6c	2026-12-17T07:19:52.683Z
 @peculiar/json-schema	ada7a57f4e	2026-11-27T05:00:24Z
 @percy/cli	9e2df2e989	2026-12-09T08:45:18.247Z
@@ -3061,7 +3061,7 @@
 @vue/eslint-config-prettier	821130f151	2026-11-27T08:52:51Z
 @vue/eslint-config-standard	da83a36e96	2026-11-27T08:52:51Z
 @vue/eslint-config-typescript	18c81e3533	2026-11-29T01:35:38Z
-@vue/language-core	7f4a963d4a	2026-12-16T01:24:29.126Z
+@vue/language-core	757be9e11a	2026-12-17T08:50:00.992Z
 @vue/preload-webpack-plugin	0ff4cd303a	2026-11-29T01:35:38Z
 @vue/reactivity	ded196e47f	2026-12-11T08:33:48.350Z
 @vue/reactivity-transform	470047c5b4	2026-11-27T08:52:51Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	08efd0b559	2026-12-16T18:35:11.113Z
+supabase	931dac0c59	2026-12-17T08:45:41.963Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	5d1a141281	2026-12-17T07:24:09.329Z
+viem	e24ee99c46	2026-12-17T07:34:11.597Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -6904,7 +6904,7 @@ vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	66756259ad	2026-12-08T04:26:49Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	d64f6431fe	2026-12-17T05:29:52.496Z
-vue-component-type-helpers	d64f6431fe	2026-12-17T05:29:05.175Z
+vue-component-type-helpers	44bd879a81	2026-12-17T08:46:55.457Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z
@@ -6951,7 +6951,7 @@ vue-template-es2015-compiler	8d6dbc581c	2026-11-28T01:43:37Z
 vue-tippy	2a4f0cd11c	2026-11-28T01:43:37Z
 vue-toastification	a712d5e78d	2026-11-28T01:43:37Z
 vue-ts-types	845be22990	2026-11-28T01:43:37Z
-vue-tsc	0e3c7753e3	2026-12-16T01:24:19.914Z
+vue-tsc	80a479bfe7	2026-12-17T08:45:18.199Z
 vue-types	3a095fff7a	2026-11-28T01:43:37Z
 vuedraggable	7de0c9c8d0	2026-11-29T01:35:38Z
 vueuc	17183d9742	2026-11-28T01:43:37Z
@@ -6985,7 +6985,7 @@ webpack-config-single-spa-react	280ad10fd5	2026-11-28T01:43:37Z
 webpack-config-single-spa-ts	e3a36c98c9	2026-11-28T01:43:37Z
 webpack-core	bb1b390509	2026-11-29T01:35:38Z
 webpack-deadcode-plugin	4af8b3f75a	2026-11-28T01:43:37Z
-webpack-dev-middleware	f93001df66	2026-12-10T21:26:34.160Z
+webpack-dev-middleware	a5df504bd5	2026-12-17T08:46:07.162Z
 webpack-dev-server	f1637530d9	2026-12-17T06:57:20.445Z
 webpack-filter-warnings-plugin	903898807b	2026-11-28T01:43:37Z
 webpack-font-preload-plugin	1a30522974	2026-11-28T01:43:37Z
