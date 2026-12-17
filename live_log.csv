@@ -18977,3 +18977,44 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T14:02:50Z,2026-12-17T13:55:15Z,7.6,@mastra/client-js,1.66.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-17T14:02:51Z,2026-12-17T14:02:01Z,0.8,@graphql-hive/cli,0.70.2-rc-20261217135943-07bf173f2896bf25d3df79c96e612517ec1f28a7,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-17T14:02:53Z,2026-12-17T13:10:30Z,52.4,@vercel/cli-support,69.5.0-snapshot-739fe2fd90ef,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-17T14:32:39Z,2026-12-17T13:32:31Z,60.1,@atproto/oauth-client-node,0.6.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:40Z,2026-12-17T13:37:21Z,55.3,@prisma/orm-family-sql,8.0.0-rc.29,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:40Z,2026-12-17T13:45:02Z,47.6,@prisma/orm-family-sql,8.0.1-dev.97,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:40Z,2026-12-17T14:25:58Z,6.7,@cornerstonejs/dicom-image-loader,5.29.8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:41Z,2026-12-17T14:14:57Z,17.7,@progress/kendo-react-dateinputs,18.2.0-develop.1,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T14:32:42Z,2026-12-17T13:49:29Z,43.2,@clerk/react-router,3.7.23-canary.v20261217134350,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:43Z,2026-12-17T13:46:17Z,46.4,@tanstack/devtools-event-client,0.5.2,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:43Z,2026-12-17T14:08:48Z,23.9,@cfworker/json-schema,4.1.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:44Z,2026-12-17T13:45:38Z,47.1,@sentry/webpack-plugin,11.28.0,OK,line,0,0,,sentry-bot,False,False,29.9
+2026-12-17T14:32:44Z,2026-12-17T13:41:25Z,51.3,@sentry/server-runtime-injection,11.28.0,OK,line,0,0,,sentry-bot,False,False,29.9
+2026-12-17T14:32:45Z,2026-12-17T13:44:05Z,48.7,@sentry/vite-plugin,11.28.0,OK,line,0,0,,sentry-bot,False,False,29.9
+2026-12-17T14:32:45Z,2026-12-17T14:03:45Z,29.0,supabase,3.8.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:45Z,2026-12-17T14:14:28Z,18.3,supabase,4.0.0-next.142,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:48Z,2026-12-17T13:52:48Z,40.0,@supabase/cli-linux-x64,3.8.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:48Z,2026-12-17T13:58:59Z,33.8,@supabase/cli-linux-x64,4.0.0-next.142,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:49Z,2026-12-17T14:26:45Z,6.1,@sentry/react-native,8.40.1,OK,line,0,0,,sentry-bot,False,False,29.9
+2026-12-17T14:32:50Z,2026-12-17T14:00:12Z,32.6,mssql,12.8.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:51Z,2026-12-17T13:48:56Z,43.9,@clerk/react,6.22.3-canary.v20261217134350,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:51Z,2026-12-17T14:13:22Z,19.5,slate-react,0.148.0-20261217141157,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:51Z,2026-12-17T14:15:46Z,17.1,slate-react,0.148.0-20261217141130,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:51Z,2026-12-17T14:20:28Z,12.4,slate-react,0.148.0-20261217141510,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:53Z,2026-12-17T13:55:55Z,37.0,@solana/subscribable,8.7.0-canary-20261217134611,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:53Z,2026-12-17T14:32:31Z,0.4,@solana/subscribable,8.7.0-canary-20261217142539,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:54Z,2026-12-17T13:56:45Z,36.2,@solana/rpc-transport-http,8.7.0-canary-20261217134611,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:55Z,2026-12-17T14:10:28Z,22.4,groq,7.2.0-next.15,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:55Z,2026-12-17T13:43:05Z,49.8,@sentry/rollup-plugin,11.28.0,OK,line,0,0,,sentry-bot,False,False,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:54:18Z,38.6,@supabase/cli-linux-x64-musl,3.8.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T14:10:59Z,21.9,@supabase/cli-linux-x64-musl,4.0.0-next.142,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:34:10Z,58.8,graphql-http,1.23.2-pr-169-fa617b9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:34:31Z,58.4,graphql-http,1.23.2-pr-166-47983e6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:35:58Z,57.0,graphql-http,1.23.2-pr-166-d2c2ca4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:37:57Z,55.0,graphql-http,1.23.2-pr-169-32d5980,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:38:16Z,54.7,graphql-http,1.23.2-pr-166-98ffdb2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:46:10Z,46.8,graphql-http,1.23.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:53:50Z,39.1,graphql-http,1.23.3-pr-172-f3d9393,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:54:32Z,38.4,graphql-http,1.23.3-pr-173-d793288,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:57:46Z,35.2,graphql-http,1.23.3-pr-174-5b6f644,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:58:05Z,34.8,graphql-http,1.23.3-pr-174-be830aa,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T13:59:48Z,33.1,graphql-http,1.23.3-pr-174-92c32df,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T14:27:41Z,5.3,graphql-http,1.23.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T14:32:56Z,2026-12-17T14:28:09Z,4.8,graphql-http,1.23.3-pr-179-1290002,OK,line,0,0,,GitHub Actions,True,True,29.9
