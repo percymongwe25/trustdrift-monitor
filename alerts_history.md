@@ -233,3 +233,9 @@
 - published 2026-12-11T09:38:59Z, detected 2026-12-11T10:02:43Z (lag 24 min)
 - path score 9, content score 0; signals: tp_dropped, att_dropped, publisher_new; publisher: stevermeister
 - A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+# TrustDrift alert(s)
+
+### REVIEW: [@redocly/mock-server@0.15.0](https://www.npmjs.com/package/@redocly/mock-server/v/0.15.0)
+- published 2026-12-17T11:52:46Z, detected 2026-12-17T12:32:47Z (lag 40 min)
+- path score 6, content score 0; signals: tp_dropped, publisher_new; publisher: volodymyr-rutskyi
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
