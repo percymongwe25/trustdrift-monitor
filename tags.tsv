@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	8112145e3a	2026-12-16T20:40:23.536Z
+@ionic/angular	e245f28b0b	2026-12-17T06:18:04.780Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -4858,7 +4858,7 @@ json-format	05a4b223f2	2026-11-27T18:37:23Z
 json-formatter-js	984947621b	2026-11-27T18:37:23Z
 json-lexer	845d7d0f5a	2026-11-27T18:37:23Z
 json-loader	c1a11a32dc	2026-11-27T18:37:23Z
-json-logic-engine	05f1fd0aeb	2026-11-27T18:37:23Z
+json-logic-engine	5af5b69648	2026-12-17T06:26:31.178Z
 json-logic-js	4d25206c58	2026-11-27T18:37:23Z
 json-merge-patch	63498e83a9	2026-11-29T01:35:38Z
 json-metaschema	35fef34cb8	2026-11-29T01:35:38Z
@@ -5038,7 +5038,7 @@ lru-cache	8c00fa4dae	2026-12-10T03:51:47.351Z
 lru-memoizer	ada7a57f4e	2026-11-29T01:35:38Z
 lru-queue	32e66ce198	2026-11-27T18:37:23Z
 lru.min	5b4584953b	2026-11-27T18:37:23Z
-lucide-react	03e870be53	2026-12-16T06:11:14.248Z
+lucide-react	9b80e0bc1e	2026-12-17T06:11:32.083Z
 luxon	83c1cab065	2026-11-27T18:37:23Z
 lws-body-parser	246b46aea8	2026-11-27T18:37:23Z
 lws-compress	97aac7ab45	2026-11-27T18:37:23Z

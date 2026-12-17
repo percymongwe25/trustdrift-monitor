@@ -18640,3 +18640,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T06:03:11Z,2026-12-17T05:51:57Z,11.2,@ckeditor/ckeditor5-remove-format,47.7.7,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-17T06:03:11Z,2026-12-17T05:53:41Z,9.5,@ckeditor/ckeditor5-markdown-gfm,47.7.7,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-17T06:03:12Z,2026-12-17T05:53:29Z,9.7,@ckeditor/ckeditor5-easy-image,47.7.7,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-17T06:32:38Z,2026-12-17T06:11:32Z,21.1,lucide-react,1.94.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T06:32:39Z,2026-12-17T06:26:31Z,6.1,json-logic-engine,5.0.10,OK,line,0,0,,totaltechgeek,False,False,29.9
+2026-12-17T06:32:39Z,2026-12-17T06:18:04Z,14.6,@ionic/angular,9.1.2-nightly.20261217,OK,line,0,0,,GitHub Actions,True,True,29.9
