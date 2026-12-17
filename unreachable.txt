@@ -1,4 +1,3 @@
-fb-watchman
 @supabase/auth-js
 color
 json-schema-to-ts
@@ -106,5 +105,3 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-hoist-non-react-statics
-@bramus/specificity
