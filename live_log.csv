@@ -18748,3 +18748,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T10:45:17Z,2026-12-17T10:12:39Z,32.6,chanfana,3.7.1,OK,line,0,0,,GitHub Actions,True,True,12.6
 2026-12-17T11:02:54Z,2026-12-17T10:45:29Z,17.4,@prisma/orm-family-sql,8.0.1-dev.93,OK,line,0,0,,GitHub Actions,True,True,17.4
 2026-12-17T11:02:55Z,2026-12-17T10:36:45Z,26.2,resend,6.48.0,OK,line,0,0,,GitHub Actions,True,True,17.4
+2026-12-17T11:32:39Z,2026-12-17T11:03:00Z,29.7,prosemirror-markdown,1.14.3,OK,line,0,0,,marijn,False,False,30.0
+2026-12-17T11:32:40Z,2026-12-17T11:14:38Z,18.0,viem,0.0.0-pr-5894-d2aa96e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T11:32:41Z,2026-12-17T10:52:00Z,40.7,@typescript/typescript-linux-arm64,7.2.0-dev.20261217.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-17T11:32:41Z,2026-12-17T11:22:43Z,10.0,@supabase/cli-linux-x64,3.7.0-beta.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T11:32:41Z,2026-12-17T11:31:00Z,1.7,@supabase/cli-linux-x64,4.0.0-next.140,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T11:32:42Z,2026-12-17T10:44:49Z,47.9,@sentry/react-native,8.40.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-17T11:32:42Z,2026-12-17T11:23:00Z,9.7,mssql,12.8.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T11:32:43Z,2026-12-17T11:10:46Z,22.0,@redocly/cli,2.95.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T11:32:43Z,2026-12-17T11:17:37Z,15.1,@redocly/cli,0.0.0-snapshot.1797505768,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T11:32:44Z,2026-12-17T10:51:49Z,40.9,@typescript/typescript-darwin-arm64,7.2.0-dev.20261217.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-17T11:32:44Z,2026-12-17T11:23:44Z,9.0,@supabase/cli-linux-x64-musl,3.7.0-beta.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T11:32:44Z,2026-12-17T11:28:59Z,3.7,@supabase/cli-linux-x64-musl,4.0.0-next.140,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T11:32:45Z,2026-12-17T10:52:17Z,40.5,@typescript/typescript-win32-x64,7.2.0-dev.20261217.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-17T11:32:45Z,2026-12-17T10:51:52Z,40.9,@typescript/typescript-darwin-x64,7.2.0-dev.20261217.1,OK,line,0,0,,microsoft1es,False,False,30.0

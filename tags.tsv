@@ -1940,7 +1940,7 @@
 @redis/time-series	a684504361	2026-12-03T11:11:48Z
 @redocly/ajv	a6e650ecee	2026-11-27T08:52:51Z
 @redocly/api-docs	7094ab10e8	2026-11-27T14:30:35Z
-@redocly/cli	5d1cbd16b2	2026-12-17T10:20:25.209Z
+@redocly/cli	12bd310527	2026-12-17T11:17:37.838Z
 @redocly/cli-otel	73e0add001	2026-12-10T12:01:33.272Z
 @redocly/mock-server	63792d27b9	2026-12-15T13:57:34.329Z
 @redocly/openapi-core	5d1cbd16b2	2026-12-17T10:14:51.781Z
@@ -2109,7 +2109,7 @@
 @sentry/cli-win32-x64	80b96d1c62	2026-12-07T21:56:26Z
 @sentry/esbuild-plugin	c8a07f24d5	2026-12-11T15:16:12.010Z
 @sentry/mcp-server	b59f1d5dd5	2026-12-10T01:57:29.494Z
-@sentry/react-native	516871bc1c	2026-12-10T11:10:43.590Z
+@sentry/react-native	24de634867	2026-12-17T10:44:49.675Z
 @sentry/react-router	946d4f14ae	2026-12-16T17:14:48.681Z
 @sentry/rollup-plugin	c8a07f24d5	2026-12-11T15:16:34.535Z
 @sentry/server-runtime-injection	6b0093c08f	2026-12-11T15:15:19.428Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	536b5365b7	2026-12-17T09:47:45.101Z
-@supabase/cli-linux-x64-musl	536b5365b7	2026-12-17T09:49:16.745Z
+@supabase/cli-linux-x64	2d0702e465	2026-12-17T11:31:00.654Z
+@supabase/cli-linux-x64-musl	2d0702e465	2026-12-17T11:28:59.965Z
 @supabase/gotrue-js	4c24441bc5	2026-12-15T12:43:27.146Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	e644bc7b7e	2026-12-15T12:43:10.745Z
@@ -2862,12 +2862,12 @@
 @typescript/native-preview-win32-arm64	2d1e5441e0	2026-11-27T08:52:51Z
 @typescript/native-preview-win32-x64	2d1e5441e0	2026-11-29T01:35:38Z
 @typescript/typescript-aix-ppc64	5a720c6e95	2026-12-04T18:23:15Z
-@typescript/typescript-darwin-arm64	e2a202c5ff	2026-12-16T08:26:51.114Z
-@typescript/typescript-darwin-x64	e2a202c5ff	2026-12-16T08:24:24.584Z
+@typescript/typescript-darwin-arm64	9c5aa332e6	2026-12-17T10:51:49.405Z
+@typescript/typescript-darwin-x64	9c5aa332e6	2026-12-17T10:51:52.028Z
 @typescript/typescript-freebsd-arm64	5a720c6e95	2026-12-04T18:17:00Z
 @typescript/typescript-freebsd-x64	5a720c6e95	2026-12-04T18:17:36Z
 @typescript/typescript-linux-arm	e2a202c5ff	2026-12-16T08:24:30.591Z
-@typescript/typescript-linux-arm64	e2a202c5ff	2026-12-16T08:26:03.634Z
+@typescript/typescript-linux-arm64	9c5aa332e6	2026-12-17T10:52:00.859Z
 @typescript/typescript-linux-loong64	5a720c6e95	2026-12-04T18:18:52Z
 @typescript/typescript-linux-mips64el	5a720c6e95	2026-12-04T18:18:26Z
 @typescript/typescript-linux-ppc64	5a720c6e95	2026-12-04T18:18:33Z
@@ -2880,7 +2880,7 @@
 @typescript/typescript-openbsd-x64	5a720c6e95	2026-12-04T18:19:06Z
 @typescript/typescript-sunos-x64	5a720c6e95	2026-12-04T18:28:45Z
 @typescript/typescript-win32-arm64	e2a202c5ff	2026-12-16T08:24:16.098Z
-@typescript/typescript-win32-x64	e2a202c5ff	2026-12-16T08:26:20.956Z
+@typescript/typescript-win32-x64	9c5aa332e6	2026-12-17T10:52:17.712Z
 @typescript/typescript6	ef45ba3635	2026-11-27T08:52:51Z
 @typescript/vfs	aea83dea0b	2026-11-27T08:52:51Z
 @typespec/http	22f1feb82d	2026-12-09T14:26:20.529Z
@@ -5282,7 +5282,7 @@ mqemitter	856ec0bef2	2026-11-27T18:37:23Z
 mri	845d7d0f5a	2026-11-29T01:35:38Z
 msgpackr-extract	cd95d50997	2026-11-27T18:37:23Z
 msnodesqlv8	06acfcdb03	2026-11-27T18:37:23Z
-mssql	427338d9f0	2026-12-17T10:26:01.952Z
+mssql	b6f37887c5	2026-12-17T11:23:00.658Z
 msw	17cf72f721	2026-12-15T01:20:05.376Z
 msw-storybook-addon	b485926e62	2026-12-14T17:29:23.492Z
 mu2	74a09a758d	2026-11-27T18:37:23Z
@@ -5724,7 +5724,7 @@ properties-file	1fc42cad65	2026-12-10T06:02:41.600Z
 properties-reader	246b46aea8	2026-11-28T01:43:37Z
 property-expr	836a706cf4	2026-11-29T01:35:38Z
 prosemirror-keymap	6b9d3c8355	2026-11-28T01:43:37Z
-prosemirror-markdown	b964df6ee9	2026-12-14T12:01:59.805Z
+prosemirror-markdown	bf2615cc8d	2026-12-17T11:03:00.058Z
 prosemirror-test-builder	43d227a4ba	2026-11-28T01:43:37Z
 proto-parser	e0c0ba0197	2026-11-28T01:43:37Z
 proto3-json-serializer	4112fa29ad	2026-12-08T00:20:57Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	1839bcf55d	2026-12-17T09:23:16.492Z
+viem	f3c70204db	2026-12-17T11:14:38.539Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
