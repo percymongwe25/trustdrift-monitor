@@ -18845,3 +18845,92 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T12:32:59Z,2026-12-17T11:37:16Z,55.7,ts-json-schema-generator,2.10.1--canary.2599.afc32ff.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-17T12:32:59Z,2026-12-17T11:37:49Z,55.2,ts-json-schema-generator,3.0.0-next.4,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-17T12:32:59Z,2026-12-17T12:18:20Z,14.6,ts-json-schema-generator,2.10.1--canary.2601.821ba9e.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T13:02:42Z,2026-12-17T12:32:52Z,29.8,strip-ansi,8.0.0,OK,overall,0,0,,sindresorhus,False,False,30.1
+2026-12-17T13:02:42Z,2026-12-17T12:59:32Z,3.2,storybook,8.6.20,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-17T13:02:42Z,2026-12-17T13:00:54Z,1.8,storybook,10.6.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:02:42Z,2026-12-17T13:01:41Z,1.0,storybook,9.1.22,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-17T13:02:47Z,2026-12-17T12:57:07Z,5.7,@storybook/react,10.6.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:02:47Z,2026-12-17T13:00:17Z,2.5,@storybook/react,9.1.22,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:02:47Z,2026-12-17T13:00:39Z,2.1,@storybook/react,8.6.20,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:02:55Z,2026-12-17T12:52:36Z,10.3,@storybook/builder-vite,10.6.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:02:55Z,2026-12-17T12:58:51Z,4.1,@storybook/builder-vite,8.6.20,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:02:55Z,2026-12-17T12:59:20Z,3.6,@storybook/builder-vite,9.1.22,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:02:59Z,2026-12-17T12:54:11Z,8.8,@storybook/react-vite,10.6.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:02:59Z,2026-12-17T12:58:39Z,4.3,@storybook/react-vite,9.1.22,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:02:59Z,2026-12-17T12:58:46Z,4.2,@storybook/react-vite,8.6.20,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:03:00Z,2026-12-17T12:54:32Z,8.5,@storybook/cli,10.6.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:00Z,2026-12-17T12:58:53Z,4.1,@storybook/cli,9.1.22,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:03:00Z,2026-12-17T12:59:08Z,3.9,@storybook/cli,8.6.20,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:03:03Z,2026-12-17T12:41:52Z,21.2,mastra,1.44.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:12Z,2026-12-17T12:31:48Z,31.4,@redocly/respect-core,0.0.0-snapshot.1797510526,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:13Z,2026-12-17T12:03:27Z,59.8,@netlify/open-api,3.2.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:14Z,2026-12-17T12:53:21Z,9.9,@storybook/angular,10.6.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:14Z,2026-12-17T12:58:24Z,4.8,@storybook/angular,9.1.22,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:03:14Z,2026-12-17T12:59:57Z,3.3,@storybook/angular,8.6.20,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:03:16Z,2026-12-17T12:02:06Z,61.2,@deepseek-ai/dsh-session-persistence-jsonl,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:17Z,2026-12-17T12:50:49Z,12.5,@netlify/config,25.9.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:20Z,2026-12-17T12:12:14Z,51.1,@deepseek-ai/dsh-api-remotes,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:20Z,2026-12-17T12:09:18Z,54.0,@deepseek-ai/dsh-file-reference,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:20Z,2026-12-17T12:13:56Z,49.4,@deepseek-ai/dsh-client-ui-sidebar,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:21Z,2026-12-17T12:08:48Z,54.5,@deepseek-ai/dsh-api-session-controller,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:21Z,2026-12-17T12:08:13Z,55.1,@deepseek-ai/dsh-util-workspace-path,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:21Z,2026-12-17T12:11:42Z,51.6,@deepseek-ai/dsh-client-ui-jobs,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:21Z,2026-12-17T12:11:36Z,51.8,@deepseek-ai/dsh-client-ui-goal,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:21Z,2026-12-17T12:15:22Z,48.0,@deepseek-ai/dsh-session-log-export,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:22Z,2026-12-17T12:12:02Z,51.3,@deepseek-ai/dsh-client-ui-permission-presets,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:22Z,2026-12-17T12:13:28Z,49.9,@deepseek-ai/dsh-client-ui-attachment,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:22Z,2026-12-17T12:03:48Z,59.6,@deepseek-ai/dsh-spill-local,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:22Z,2026-12-17T12:14:16Z,49.1,@deepseek-ai/dsh-client-ui-reference,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:22Z,2026-12-17T12:02:07Z,61.3,@deepseek-ai/dsh-tool-goal,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:23Z,2026-12-17T12:13:34Z,49.8,@deepseek-ai/dsh-client-ui-session,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:23Z,2026-12-17T12:13:28Z,49.9,@deepseek-ai/dsh-client-ui-schedule,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:23Z,2026-12-17T12:08:55Z,54.5,@deepseek-ai/dsh-session-reference,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:23Z,2026-12-17T12:07:51Z,55.5,@deepseek-ai/dsh-schedule,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:24Z,2026-12-17T12:02:37Z,60.8,@deepseek-ai/dsh-web-fetch-http,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:24Z,2026-12-17T12:10:32Z,52.9,@deepseek-ai/dsh-client-ui-approval,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:24Z,2026-12-17T12:09:11Z,54.2,@deepseek-ai/dsh-sdk-jsonrpc-server,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:24Z,2026-12-17T12:06:48Z,56.6,@deepseek-ai/dsh-client-file-upload,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:24Z,2026-12-17T12:51:15Z,12.2,@netlify/api,15.1.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:25Z,2026-12-17T12:32:14Z,31.2,@mastra/libsql,1.35.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:25Z,2026-12-17T12:13:20Z,50.1,@deepseek-ai/dsh-client-ui-open-in-app,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:25Z,2026-12-17T12:06:15Z,57.2,@deepseek-ai/dsh-api-terminal-controller,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:25Z,2026-12-17T12:11:19Z,52.1,@deepseek-ai/dsh-client-product-analytics,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:26Z,2026-12-17T12:14:39Z,48.8,@deepseek-ai/dsh-client-ui-settings-session-log,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:26Z,2026-12-17T12:52:24Z,11.0,@netlify/build,37.11.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:31Z,2026-12-17T12:26:01Z,37.5,@lwc/template-compiler,9.7.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:31Z,2026-12-17T12:28:53Z,34.6,@lwc/template-compiler,9.6.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:32Z,2026-12-17T12:23:47Z,39.7,@lwc/babel-plugin-component,9.7.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:32Z,2026-12-17T12:25:12Z,38.3,@lwc/babel-plugin-component,9.6.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:32Z,2026-12-17T12:08:13Z,55.3,@deepseek-ai/dsh-tool-schedule,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:33Z,2026-12-17T12:05:11Z,58.4,@deepseek-ai/dsh-session-title-all-prompts-llm,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:33Z,2026-12-17T12:03:59Z,59.6,@deepseek-ai/dsh-experimental-worktree,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:33Z,2026-12-17T12:05:24Z,58.1,@deepseek-ai/dsh-tool-session-query,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:33Z,2026-12-17T12:05:15Z,58.3,@deepseek-ai/dsh-experimental-session-titles-bundle,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:33Z,2026-12-17T12:07:21Z,56.2,@deepseek-ai/dsh-experimental-inspector-profile,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:34Z,2026-12-17T12:06:16Z,57.3,@deepseek-ai/dsh-experimental-client-ui-cot-translation,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:34Z,2026-12-17T12:04:44Z,58.8,@deepseek-ai/dsh-experimental-session-inspector,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:34Z,2026-12-17T12:06:12Z,57.4,@deepseek-ai/dsh-experimental-translator,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:34Z,2026-12-17T12:31:45Z,31.8,@mastra/client-js,1.66.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:35Z,2026-12-17T12:32:44Z,30.9,@ton/crypto,4.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:35Z,2026-12-17T12:51:55Z,11.7,@eslint-zod/utils,9.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:36Z,2026-12-17T12:32:07Z,31.5,@medusajs/cache-redis,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:37Z,2026-12-17T12:04:10Z,59.4,@deepseek-ai/dsh-experimental-forge-session,0.3.0-rc.4,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-17T13:03:37Z,2026-12-17T12:32:32Z,31.1,@medusajs/event-bus-redis,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:37Z,2026-12-17T12:32:08Z,31.5,@medusajs/cache-inmemory,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:37Z,2026-12-17T12:34:03Z,29.6,@medusajs/event-bus-local,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:38Z,2026-12-17T12:34:14Z,29.4,@medusajs/file-s3,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:38Z,2026-12-17T12:32:06Z,31.5,@medusajs/api-key,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:38Z,2026-12-17T12:32:58Z,30.7,@medusajs/auth,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:39Z,2026-12-17T12:32:31Z,31.1,@medusajs/workflow-engine-redis,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:39Z,2026-12-17T12:33:45Z,29.9,@medusajs/locking-redis,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:40Z,2026-12-17T12:32:42Z,31.0,@medusajs/file-local,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:40Z,2026-12-17T12:32:32Z,31.1,@medusajs/file,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:40Z,2026-12-17T12:32:21Z,31.3,@medusajs/caching-redis,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:41Z,2026-12-17T12:33:27Z,30.2,@medusajs/test-utils,2.24.2-snapshot-20261217122237,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:41Z,2026-12-17T12:55:28Z,8.2,@storybook/tanstack-react,10.6.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:41Z,2026-12-17T12:52:52Z,10.8,@storybook/angular-vite,10.6.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:42Z,2026-12-17T12:57:26Z,6.3,@storybook/addon-mdx-gfm,8.6.20,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:03:42Z,2026-12-17T12:37:34Z,26.1,@genspark/cli,1.16.8,OK,line,0,0,,kira.mainfunc.ai,False,False,30.1
+2026-12-17T13:03:42Z,2026-12-17T12:52:14Z,11.5,@storybook/addon-a11y,10.6.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-17T13:03:42Z,2026-12-17T12:58:35Z,5.1,@storybook/addon-a11y,9.1.22,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
+2026-12-17T13:03:42Z,2026-12-17T13:00:45Z,3.0,@storybook/addon-a11y,8.6.20,OK,line,0,1,maint_added,GitHub Actions,True,False,30.1
