@@ -548,7 +548,7 @@
 @cloudflare/util-logger	ed9994d4ac	2026-11-27T05:00:24Z
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
-@cloudflare/vite-plugin	70cf45a28d	2026-12-16T18:34:34.108Z
+@cloudflare/vite-plugin	e53b1b8bee	2026-12-17T21:11:44.190Z
 @cloudflare/workers-types	b23785caf8	2026-12-17T05:06:25.367Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
@@ -624,7 +624,7 @@
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	2c76294df0	2026-12-16T15:07:34.120Z
-@cornerstonejs/dicom-image-loader	50711b9a5e	2026-12-17T19:35:36.650Z
+@cornerstonejs/dicom-image-loader	76f2af423c	2026-12-17T20:45:36.831Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -1048,7 +1048,7 @@
 @gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
-@github/copilot-language-server-darwin-arm64	4d8c842a40	2026-12-17T04:24:30.216Z
+@github/copilot-language-server-darwin-arm64	eaefdbf6ce	2026-12-17T21:13:27.274Z
 @github/copilot-language-server-win32-x64	6a95053fa0	2026-11-27T05:00:24Z
 @github/markdown-toolbar-element	e1763e8a44	2026-11-27T05:00:24Z
 @glimmer/runtime	c7ca526cb9	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	3ab28d149c	2026-12-17T19:16:24.914Z
+@materializeinc/sql-pretty	533fa9810a	2026-12-17T21:13:30.251Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	9279fe3d35	2026-12-17T11:10:40.877Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	fb619f4017	2026-12-17T19:41:49.272Z
+@prisma/orm-family-sql	53e57c3a80	2026-12-17T20:50:45.426Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -2576,8 +2576,8 @@
 @trezor/websocket-client	fdca1adae4	2026-11-27T08:52:51Z
 @trigger.dev/build	15ba18f84d	2026-12-16T16:08:25.357Z
 @trigger.dev/schema-to-json	9c4fc6b7ca	2026-12-16T16:08:23.320Z
-@trpc/client	eb56e23f48	2026-12-17T13:17:22.080Z
-@trpc/server	eb56e23f48	2026-12-17T13:17:18.087Z
+@trpc/client	9558824732	2026-12-17T21:15:43.088Z
+@trpc/server	9558824732	2026-12-17T21:15:39.167Z
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
 @tryvital/vital-core-react-native	5f29517976	2026-12-12T11:56:04.415Z
 @ts-jison/lexer	edecdc7962	2026-11-27T08:52:51Z
@@ -2867,13 +2867,13 @@
 @typescript/typescript-freebsd-arm64	5a720c6e95	2026-12-04T18:17:00Z
 @typescript/typescript-freebsd-x64	5a720c6e95	2026-12-04T18:17:36Z
 @typescript/typescript-linux-arm	9c5aa332e6	2026-12-17T10:51:55.803Z
-@typescript/typescript-linux-arm64	9c5aa332e6	2026-12-17T10:52:00.859Z
+@typescript/typescript-linux-arm64	5e7fbccaf6	2026-12-17T21:01:21.573Z
 @typescript/typescript-linux-loong64	5a720c6e95	2026-12-04T18:18:52Z
 @typescript/typescript-linux-mips64el	5a720c6e95	2026-12-04T18:18:26Z
 @typescript/typescript-linux-ppc64	5a720c6e95	2026-12-04T18:18:33Z
 @typescript/typescript-linux-riscv64	5a720c6e95	2026-12-04T18:20:06Z
 @typescript/typescript-linux-s390x	5a720c6e95	2026-12-04T18:18:11Z
-@typescript/typescript-linux-x64	9c5aa332e6	2026-12-17T10:53:05.314Z
+@typescript/typescript-linux-x64	5e7fbccaf6	2026-12-17T21:01:14.547Z
 @typescript/typescript-netbsd-arm64	5a720c6e95	2026-12-04T18:18:23Z
 @typescript/typescript-netbsd-x64	5a720c6e95	2026-12-04T18:18:26Z
 @typescript/typescript-openbsd-arm64	5a720c6e95	2026-12-04T18:19:02Z
@@ -6467,7 +6467,7 @@ strip-json-comments-cli	ada7a57f4e	2026-11-28T01:43:37Z
 strip-literal	1e2a2dc6ff	2026-11-28T01:43:37Z
 strip-markdown	d36d1dd956	2026-11-28T01:43:37Z
 strip-test-selectors	32e66ce198	2026-11-28T01:43:37Z
-stripe	eb6f2de0ac	2026-12-17T20:54:24.850Z
+stripe	ca0ca6d3b0	2026-12-17T21:14:20.544Z
 strnum	5b2129b066	2026-11-28T01:43:37Z
 strtok3	739416d9e3	2026-12-16T20:38:15.162Z
 structured-headers	12f1e28ed9	2026-11-28T01:43:37Z
@@ -6702,7 +6702,7 @@ typedoc-plugin-coverage	67b5029d59	2026-11-28T01:43:37Z
 typedoc-plugin-frontmatter	8f2c3a0da1	2026-11-28T01:43:37Z
 typedoc-plugin-markdown	751b30e1cd	2026-11-28T01:43:37Z
 typesafe-path	7752b9f2a2	2026-11-28T01:43:37Z
-typescript	769af51022	2026-12-17T18:25:52.012Z
+typescript	465fea4f5b	2026-12-17T21:07:07.951Z
 typescript-auto-import-cache	3e74d16c8d	2026-11-28T01:43:37Z
 typescript-collections	a573a96489	2026-11-28T01:43:37Z
 typescript-compare	5c98550de0	2026-11-29T01:35:38Z
@@ -6832,7 +6832,7 @@ verdaccio	7a2abb35e8	2026-12-17T18:53:46.384Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	ea55833fed	2026-12-17T19:34:05.787Z
+viem	cd43cf4178	2026-12-17T20:37:06.259Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -6937,7 +6937,7 @@ vue-quill-editor	68fe4db304	2026-11-28T01:43:37Z
 vue-recaptcha	b7e5d8a1c2	2026-11-28T01:43:37Z
 vue-recaptcha-v3	8ba95b50ef	2026-11-28T01:43:37Z
 vue-resizable	970a8897c5	2026-11-28T01:43:37Z
-vue-router	a78823f674	2026-12-17T16:46:19.352Z
+vue-router	146c29f49f	2026-12-17T21:09:10.201Z
 vue-router-mock	3de527eb58	2026-11-28T01:43:37Z
 vue-runtime-helpers	0fff78a841	2026-11-28T01:43:37Z
 vue-server-renderer	a50b8d1e38	2026-11-28T01:43:37Z
