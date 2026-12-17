@@ -18554,3 +18554,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T01:33:17Z,2026-12-17T00:56:16Z,37.0,mint,4.3.186,OK,line,0,0,,GitHub Actions,True,False,29.7
 2026-12-17T01:33:17Z,2026-12-17T00:45:23Z,47.9,@astryxdesign/cli,0.7.28-canary.g89847d3,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-17T01:33:17Z,2026-12-17T01:31:11Z,2.1,@astryxdesign/cli,0.7.28-canary.gbb6d9a9,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T02:02:39Z,2026-12-17T01:15:28Z,47.2,sass,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T02:02:40Z,2026-12-17T01:46:19Z,16.3,react-resizable-panels,4.27.5,OK,line,0,0,,brianvaughn,False,False,29.9
+2026-12-17T02:02:40Z,2026-12-17T01:22:46Z,39.9,@archildata/api-types,0.0.130,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T02:02:40Z,2026-12-17T01:16:37Z,46.0,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261217.0,OK,line,0,0,,CircleCI,True,False,29.9
+2026-12-17T02:02:42Z,2026-12-17T01:11:46Z,50.9,@clerk/react-router,3.7.23-canary.v20261217010753,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T02:02:42Z,2026-12-17T01:27:17Z,35.4,@clerk/react-router,3.7.23-canary.v20261217012209,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T02:02:42Z,2026-12-17T01:50:31Z,12.2,@clerk/react-router,3.7.23-canary.v20261217014536,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T02:02:43Z,2026-12-17T01:12:06Z,50.6,@materializeinc/sql-pretty,26.56.0-dev.0.26035,OK,line,0,0,,def-,False,False,29.9
