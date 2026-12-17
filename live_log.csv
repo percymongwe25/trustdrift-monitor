@@ -19442,3 +19442,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T22:03:05Z,2026-12-17T21:20:58Z,42.1,@atlaskit/primitives,23.2.0,OK,overall,0,0,,GitHub Actions,True,False,27.2
 2026-12-17T22:03:07Z,2026-12-17T21:30:30Z,32.6,@ton/crypto,4.0.2,OK,overall,0,0,,GitHub Actions,True,True,27.2
 2026-12-17T22:03:07Z,2026-12-17T21:30:55Z,32.2,@astryxdesign/cli,0.7.29-canary.gceb644a,OK,line,0,0,,GitHub Actions,True,True,27.2
+2026-12-17T22:32:54Z,2026-12-17T22:15:30Z,17.4,stripe,23.5.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-17T22:32:55Z,2026-12-17T22:21:56Z,11.0,fast-csv,6.2.3,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.3
+2026-12-17T22:32:56Z,2026-12-17T22:06:54Z,26.0,supabase,3.8.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-17T22:32:56Z,2026-12-17T22:13:58Z,19.0,supabase,4.0.0-next.144,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-17T22:32:58Z,2026-12-17T22:02:59Z,30.0,@supabase/cli-linux-x64,3.8.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-17T22:32:58Z,2026-12-17T22:10:03Z,22.9,@supabase/cli-linux-x64,4.0.0-next.144,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-17T22:32:58Z,2026-12-17T22:15:13Z,17.8,@vercel/gatsby-plugin-vercel-builder,2.2.102-snapshot-a77de754e98c,OK,line,0,0,,GitHub Actions,True,False,30.3
+2026-12-17T22:32:59Z,2026-12-17T22:10:41Z,22.3,gradle-to-js,3.0.4,OK,line,0,0,,GitHub Actions,True,True,30.3

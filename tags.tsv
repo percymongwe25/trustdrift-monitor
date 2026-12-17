@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	a1d573bfa7	2026-12-17T16:12:30.637Z
+@supabase/cli-linux-x64	4e377fae13	2026-12-17T22:10:03.861Z
 @supabase/cli-linux-x64-musl	a1d573bfa7	2026-12-17T16:12:29.474Z
 @supabase/gotrue-js	4c24441bc5	2026-12-15T12:43:27.146Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	935d73231f	2026-12-16T19:59:56.691Z
 @vercel/cli-support	51a9317441	2026-12-17T20:23:55.865Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	479d142187	2026-12-17T20:15:50.509Z
+@vercel/gatsby-plugin-vercel-builder	ce41210a87	2026-12-17T22:15:13.702Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	fdfd28d2d9	2026-12-17T20:09:54.225Z
 @vercel/react-router	5b267569b8	2026-12-16T20:00:17.629Z
@@ -4298,7 +4298,7 @@ fake-xml-http-request	f2d9f5c2e5	2026-11-27T18:37:23Z
 fast-array-diff	f24908651f	2026-11-27T18:37:23Z
 fast-average-color	6b315788dd	2026-11-27T18:37:23Z
 fast-content-type-parse	292975deb0	2026-11-27T18:37:23Z
-fast-csv	41920779cc	2026-12-16T17:16:13.484Z
+fast-csv	12a0546c3c	2026-12-17T22:21:56.011Z
 fast-formula-parser	637799285c	2026-11-29T01:35:38Z
 fast-json-parse	8a9376301d	2026-11-27T18:37:23Z
 fast-json-patch	45258e4fa3	2026-12-17T17:57:51.294Z
@@ -4486,7 +4486,7 @@ googleapis	dd04c64ec6	2026-12-03T22:22:27Z
 got	c3c281961a	2026-12-13T14:27:21.574Z
 gradient-path	25e75b9266	2026-11-27T18:37:23Z
 gradient-string	ada7a57f4e	2026-11-27T18:37:23Z
-gradle-to-js	69d6b79081	2026-12-04T23:41:59Z
+gradle-to-js	91c4974e2d	2026-12-17T22:10:41.147Z
 grant	d7a49d51dc	2026-11-27T18:37:23Z
 grant-koa	64cae38b7e	2026-11-27T18:37:23Z
 graphile-build	9731befe41	2026-12-11T10:46:50.138Z
@@ -6467,7 +6467,7 @@ strip-json-comments-cli	ada7a57f4e	2026-11-28T01:43:37Z
 strip-literal	1e2a2dc6ff	2026-11-28T01:43:37Z
 strip-markdown	d36d1dd956	2026-11-28T01:43:37Z
 strip-test-selectors	32e66ce198	2026-11-28T01:43:37Z
-stripe	04d3ea2f9b	2026-12-17T21:47:54.596Z
+stripe	d7bb4133eb	2026-12-17T22:15:30.031Z
 strnum	5b2129b066	2026-11-28T01:43:37Z
 strtok3	739416d9e3	2026-12-16T20:38:15.162Z
 structured-headers	12f1e28ed9	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	2e003f5f41	2026-12-17T16:21:50.414Z
+supabase	7016b9f308	2026-12-17T22:13:58.104Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
