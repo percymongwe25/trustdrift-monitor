@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	ce716d2f0c	2026-12-17T13:48:56.471Z
+@clerk/react	1e35f4d674	2026-12-17T15:50:35.420Z
 @clerk/react-router	20fab1e7d3	2026-12-17T14:40:58.632Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -705,7 +705,7 @@
 @databricks/databricks-sql-kernel-linux-x64-gnu	eff56ec294	2026-12-09T04:38:30.310Z
 @databricks/databricks-sql-kernel-linux-x64-musl	e88be107ec	2026-11-27T05:00:24Z
 @databricks/sql	222f675b98	2026-12-09T10:39:08.264Z
-@datadog/datadog-api-client	702c549b59	2026-12-08T20:08:18.000Z
+@datadog/datadog-api-client	e2e3232fea	2026-12-17T14:56:46.646Z
 @datadog/mobile-react-native-session-replay	3c1bcebf25	2026-12-14T13:24:10.548Z
 @datadog/openfeature-node-server	6a530d84c0	2026-12-16T12:26:14.314Z
 @datadog/vite-plugin	40746bc6a1	2026-12-17T09:56:08.091Z
@@ -1180,7 +1180,7 @@
 @infisical/cli	1a3af2590f	2026-12-16T01:04:24.461Z
 @influxdata/influxdb-client	4c8d420643	2026-12-01T11:44:24Z
 @inlang/plugin-message-format	2812f59326	2026-11-27T05:00:24Z
-@inquirer/core	9ee2b56d04	2026-12-13T19:06:40.719Z
+@inquirer/core	6d8cb9a4ac	2026-12-17T15:47:29.464Z
 @instantdb/react	f104e15603	2026-11-29T01:35:38Z
 @instantdb/react-common	61faed0367	2026-11-27T05:00:24Z
 @internationalized/date	6f697b876d	2026-11-27T05:00:24Z
@@ -1365,7 +1365,7 @@
 @mastra/client-js	92ede950c8	2026-12-17T13:55:15.575Z
 @mastra/libsql	bbe2b8e643	2026-12-17T13:53:54.050Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	e0b93f14ef	2026-12-17T13:54:01.361Z
+@mastra/pg	a9dfea1cb1	2026-12-17T15:44:18.865Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -1557,8 +1557,8 @@
 @ngneat/overview	e20a6a5ecf	2026-11-27T05:00:24Z
 @ngrx/router-store	91d622c14f	2026-11-29T01:35:38Z
 @ngtools/webpack	61cea1f492	2026-12-16T18:59:43.137Z
-@ngx-translate/core	ca80edf5a9	2026-11-27T05:00:24Z
-@ngx-translate/http-loader	ca80edf5a9	2026-11-27T05:00:24Z
+@ngx-translate/core	a4637027fd	2026-12-17T15:58:51.016Z
+@ngx-translate/http-loader	a4637027fd	2026-12-17T16:00:57.280Z
 @ngxs/logger-plugin	e6cdf9b851	2026-11-27T05:00:24Z
 @ngxs/router-plugin	e6cdf9b851	2026-11-27T05:00:24Z
 @nicolo-ribaudo/eslint-scope-5-internals	2e7e766159	2026-11-29T01:35:38Z
@@ -1772,9 +1772,9 @@
 @portabletext/plugin-markdown-shortcuts	0765fa2282	2026-12-09T12:16:24.680Z
 @portabletext/react	c588dfdc9a	2026-11-29T01:35:38Z
 @portabletext/to-html	d36d1dd956	2026-11-29T01:35:38Z
-@posthog/plugin-utils	5ad5df61e6	2026-12-10T12:57:59.406Z
+@posthog/plugin-utils	ada7a57f4e	2026-12-17T15:53:45.576Z
 @posthog/rollup-plugin	1f668ecda8	2026-12-10T12:57:57.148Z
-@posthog/webpack-plugin	bdb621b5db	2026-12-10T19:12:56.565Z
+@posthog/webpack-plugin	7d059c4137	2026-12-17T15:54:43.102Z
 @postman/tough-cookie	9e203814d7	2026-11-27T05:00:24Z
 @postman/tunnel-agent	39520f77aa	2026-11-27T05:00:24Z
 @preeternal/react-native-cookie-manager	b53a999fad	2026-12-09T23:00:55.530Z
@@ -1940,12 +1940,12 @@
 @redis/time-series	a684504361	2026-12-03T11:11:48Z
 @redocly/ajv	a6e650ecee	2026-11-27T08:52:51Z
 @redocly/api-docs	7094ab10e8	2026-11-27T14:30:35Z
-@redocly/cli	7c3ced8be2	2026-12-17T12:35:50.484Z
+@redocly/cli	2938125655	2026-12-17T15:32:31.685Z
 @redocly/cli-otel	73e0add001	2026-12-10T12:01:33.272Z
 @redocly/mock-server	691b6e78c3	2026-12-17T11:52:46.094Z
 @redocly/openapi-core	7c3ced8be2	2026-12-17T12:31:02.436Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
-@redocly/respect-core	7c3ced8be2	2026-12-17T12:31:48.333Z
+@redocly/respect-core	2938125655	2026-12-17T15:28:29.703Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
 @reductoai/portable-fonts	2d5d5e8113	2026-11-27T08:52:51Z
 @refinedev/nextjs-router	88a3ef782f	2026-11-27T08:52:51Z
@@ -2189,12 +2189,12 @@
 @softr/lint	d21afef3cb	2026-11-27T08:52:51Z
 @solana-program/token	6eb4b00c64	2026-12-15T15:07:23.737Z
 @solana-program/token-2022	caa350670f	2026-12-14T16:39:48.641Z
-@solana/rpc-transport-http	58c20cd2e2	2026-12-17T13:56:45.187Z
+@solana/rpc-transport-http	94c9e00c03	2026-12-17T14:37:22.822Z
 @solana/spl-token	b7c47c61ae	2026-11-27T08:52:51Z
 @solana/spl-token-group	05cb237f7b	2026-11-27T08:52:51Z
 @solana/spl-token-metadata	54cb2f2d8b	2026-11-29T01:35:38Z
 @solana/spl-token-registry	4ae05f9b98	2026-11-27T08:52:51Z
-@solana/subscribable	02a20eaa11	2026-12-17T14:32:31.130Z
+@solana/subscribable	5793e877e1	2026-12-17T14:32:31.130Z
 @solana/web3.js	9237664d18	2026-11-27T08:52:51Z
 @solid-primitives/event-bus	9c15b37ca5	2026-12-01T03:23:39Z
 @solid-primitives/event-listener	d02dd6bf63	2026-12-01T03:23:38Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	b269c85413	2026-12-17T13:58:59.936Z
-@supabase/cli-linux-x64-musl	b269c85413	2026-12-17T14:10:59.471Z
+@supabase/cli-linux-x64	e16e2d0072	2026-12-17T15:09:42.098Z
+@supabase/cli-linux-x64-musl	e16e2d0072	2026-12-17T15:12:18.115Z
 @supabase/gotrue-js	4c24441bc5	2026-12-15T12:43:27.146Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	e644bc7b7e	2026-12-15T12:43:10.745Z
@@ -2443,7 +2443,7 @@
 @tanstack/devtools-event-client	ff07071f9c	2026-12-17T13:46:17.855Z
 @tanstack/electric-db-collection	d629ff4127	2026-12-16T16:31:44.463Z
 @tanstack/eslint-config	73e0add001	2026-11-27T08:52:51Z
-@tanstack/eslint-plugin-query	74b2aa6e98	2026-12-08T08:36:39Z
+@tanstack/eslint-plugin-query	29c4cd95c4	2026-12-17T14:57:59.551Z
 @tanstack/eslint-plugin-router	a1009312eb	2026-12-05T19:03:26Z
 @tanstack/eslint-plugin-start	32e66ce198	2026-11-27T08:52:51Z
 @tanstack/expo-db-sqlite-persistence	d629ff4127	2026-12-16T16:31:13.849Z
@@ -2846,13 +2846,13 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	8fd7d77d89	2026-12-17T15:20:37.087Z
 @typescript-eslint/project-service	4dae8b83f7	2026-12-17T15:19:12.276Z
-@typescript-eslint/rule-tester	d66ff4270b	2026-12-17T08:11:09.363Z
+@typescript-eslint/rule-tester	0f924c10bf	2026-12-17T15:19:41.876Z
 @typescript-eslint/scope-manager	e0a34a013a	2026-12-17T15:18:54.601Z
-@typescript-eslint/type-utils	a5ccc7b3cf	2026-12-17T15:22:43.935Z
+@typescript-eslint/type-utils	63b2d4852a	2026-12-17T15:22:43.935Z
 @typescript-eslint/types	e0a34a013a	2026-12-17T15:19:38.171Z
 @typescript-eslint/typescript-estree	8fd7d77d89	2026-12-17T15:19:50.962Z
-@typescript-eslint/utils	a5ccc7b3cf	2026-12-17T15:21:29.460Z
-@typescript-eslint/visitor-keys	350539cb50	2026-12-17T15:21:15.161Z
+@typescript-eslint/utils	63b2d4852a	2026-12-17T15:21:29.460Z
+@typescript-eslint/visitor-keys	e0a34a013a	2026-12-17T15:21:15.161Z
 @typescript/native-preview	260fcafcd3	2026-11-27T08:52:51Z
 @typescript/native-preview-darwin-arm64	2d1e5441e0	2026-11-27T08:52:51Z
 @typescript/native-preview-darwin-x64	2d1e5441e0	2026-11-27T08:52:51Z
@@ -3656,7 +3656,7 @@ chelaile-mcp-server	f24908651f	2026-11-27T18:37:23Z
 chmodrp	63498e83a9	2026-11-27T18:37:23Z
 chokidar	d0318a8cab	2026-12-10T13:08:33.434Z
 chroma-js	4b3291d985	2026-11-27T18:37:23Z
-chrome-devtools-mcp	3635e696aa	2026-12-09T14:55:26.885Z
+chrome-devtools-mcp	0dab1ec6f2	2026-12-17T15:58:41.904Z
 chrome-trace-event	7b736f5fec	2026-11-27T18:37:23Z
 chrono-node	4d779ab8d6	2026-11-27T18:37:23Z
 cipher-base	3fc7e1f357	2026-11-27T18:37:23Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	5da5f9b078	2026-12-10T19:21:19.338Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	fc75b2fc61	2026-12-17T14:01:41.549Z
+mastra	df3e6e4449	2026-12-17T15:50:34.502Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -5972,7 +5972,7 @@ react-textarea-autosize	73654f1849	2026-11-29T01:35:38Z
 react-time-ago	162ef188fb	2026-11-29T01:35:38Z
 react-to-print	4b3291d985	2026-11-28T01:43:37Z
 react-toastify	f46ae48ce1	2026-11-28T01:43:37Z
-react-tooltip	60fee29438	2026-11-28T01:43:37Z
+react-tooltip	8c1b3cce10	2026-12-17T15:05:34.191Z
 react-transition-group	1b443c23fb	2026-11-28T01:43:37Z
 react-uid	8faa8c5798	2026-11-28T01:43:37Z
 react-universal-interface	264dba5eb1	2026-11-28T01:43:37Z
@@ -6303,7 +6303,7 @@ sitemap	ac96a18dcd	2026-11-28T01:43:37Z
 size-limit	c8ab3b7f8d	2026-11-28T01:43:37Z
 sjcl	886b91b3b2	2026-11-28T01:43:37Z
 slackify-markdown	db20a940e3	2026-11-29T01:35:38Z
-slate-react	7fd1851942	2026-12-17T14:20:28.960Z
+slate-react	9dca0880f7	2026-12-17T15:08:33.115Z
 slate-react-placeholder	439094ab5d	2026-11-29T01:35:38Z
 sleep-promise	797e5869a2	2026-11-28T01:43:37Z
 slice-ansi	a829943a45	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	42420e691b	2026-12-17T14:14:28.159Z
+supabase	8db2a59d7c	2026-12-17T15:14:46.853Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	e8263675ee	2026-12-17T14:45:31.722Z
+ts-json-schema-generator	205f70a90f	2026-12-17T15:32:31.359Z
 ts-loader	8dabd7fac1	2026-12-12T08:07:38.602Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
@@ -6708,7 +6708,7 @@ typescript-collections	a573a96489	2026-11-28T01:43:37Z
 typescript-compare	5c98550de0	2026-11-29T01:35:38Z
 typescript-compiler	42f1289722	2026-11-28T01:43:37Z
 typescript-coverage-report	f2d9f5c2e5	2026-11-28T01:43:37Z
-typescript-eslint	afe0997ec2	2026-12-17T15:22:01.679Z
+typescript-eslint	4164bd001e	2026-12-17T15:22:01.679Z
 typescript-event-target	0fff78a841	2026-11-28T01:43:37Z
 typescript-json-schema	77931bce1b	2026-11-28T01:43:37Z
 typescript-language-server	ce5a89a7d8	2026-11-28T01:43:37Z
@@ -6779,7 +6779,7 @@ uri-template-lite	71d0f7d024	2026-11-28T01:43:37Z
 uri-template-matcher	0fff78a841	2026-11-28T01:43:37Z
 url-loader	8f5c7e826d	2026-11-28T01:43:37Z
 url-or-path	d9bfb8a513	2026-11-28T01:43:37Z
-url-template	97aac7ab45	2026-11-28T01:43:37Z
+url-template	f49924474c	2026-12-17T15:57:57.305Z
 urlpattern-polyfill	bdc49825dc	2026-11-29T01:35:38Z
 use-disposable	1e60ce294d	2026-11-28T01:43:37Z
 use-file-picker	1529cab647	2026-11-28T01:43:37Z
@@ -7063,7 +7063,7 @@ yaml-diff-patch	0ff4cd303a	2026-11-29T01:35:38Z
 yaml-eslint-parser	9e2d3ebfcc	2026-11-28T09:41:03Z
 yaml-front-matter	69424e01c9	2026-11-28T09:41:03Z
 yaml-js	acb6110978	2026-11-28T09:41:03Z
-yaml-language-server	7d9e838933	2026-12-16T18:44:32.476Z
+yaml-language-server	77d2a5bafb	2026-12-17T14:47:44.641Z
 yaml-lint	7498adc58a	2026-11-28T09:41:03Z
 yaml-loader	18ce6c8279	2026-11-28T09:41:03Z
 yaml-to-momoa	32e66ce198	2026-11-28T09:41:03Z
