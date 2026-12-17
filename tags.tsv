@@ -169,7 +169,7 @@
 @antv/path-util	246b46aea8	2026-11-27T05:00:24Z
 @antv/util	5630c1716d	2026-12-14T06:34:17.907Z
 @aparajita/capacitor-biometric-auth	10ec22d2f7	2026-11-27T05:00:24Z
-@apidevtools/json-schema-ref-parser	24eb3eff12	2026-12-16T11:59:14.878Z
+@apidevtools/json-schema-ref-parser	305b293b3f	2026-12-17T17:12:43.229Z
 @apidevtools/swagger-methods	d6a3a85be4	2026-11-27T05:00:24Z
 @apidevtools/swagger-parser	b190cfbfd6	2026-11-27T05:00:24Z
 @apimatic/convert-to-stream	fe96be53be	2026-11-27T05:00:24Z
@@ -1363,7 +1363,7 @@
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
 @mastra/client-js	2b7d9b5cec	2026-12-17T15:41:51.932Z
-@mastra/libsql	cd67ef965e	2026-12-17T15:42:38.991Z
+@mastra/libsql	3b115a140a	2026-12-17T17:09:09.009Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	a9dfea1cb1	2026-12-17T15:44:18.865Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
@@ -3274,7 +3274,7 @@ apollo3-cache-persist	fe458c28da	2026-11-27T08:52:51Z
 app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
-appium-remote-debugger	13b175d33a	2026-12-15T14:07:04.814Z
+appium-remote-debugger	6dd3190c9d	2026-12-17T16:39:24.883Z
 appium-uiautomator2-server	ce5e5844d5	2026-12-17T11:07:59.135Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
