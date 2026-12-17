@@ -2862,7 +2862,7 @@
 @typescript/native-preview-win32-arm64	2d1e5441e0	2026-11-27T08:52:51Z
 @typescript/native-preview-win32-x64	2d1e5441e0	2026-11-29T01:35:38Z
 @typescript/typescript-aix-ppc64	5a720c6e95	2026-12-04T18:23:15Z
-@typescript/typescript-darwin-arm64	9c5aa332e6	2026-12-17T10:51:49.405Z
+@typescript/typescript-darwin-arm64	5e7fbccaf6	2026-12-17T21:04:34.796Z
 @typescript/typescript-darwin-x64	9c5aa332e6	2026-12-17T10:51:52.028Z
 @typescript/typescript-freebsd-arm64	5a720c6e95	2026-12-04T18:17:00Z
 @typescript/typescript-freebsd-x64	5a720c6e95	2026-12-04T18:17:36Z
@@ -2880,7 +2880,7 @@
 @typescript/typescript-openbsd-x64	5a720c6e95	2026-12-04T18:19:06Z
 @typescript/typescript-sunos-x64	5a720c6e95	2026-12-04T18:28:45Z
 @typescript/typescript-win32-arm64	9c5aa332e6	2026-12-17T10:52:11.786Z
-@typescript/typescript-win32-x64	9c5aa332e6	2026-12-17T10:52:17.712Z
+@typescript/typescript-win32-x64	5e7fbccaf6	2026-12-17T21:01:46.106Z
 @typescript/typescript6	ef45ba3635	2026-11-27T08:52:51Z
 @typescript/vfs	aea83dea0b	2026-11-27T08:52:51Z
 @typespec/http	22f1feb82d	2026-12-09T14:26:20.529Z
@@ -5804,7 +5804,7 @@ react-beforeunload	cdfa6954e3	2026-11-28T01:43:37Z
 react-best-gradient-color-picker	cc1de54d50	2026-11-28T01:43:37Z
 react-bootstrap	8f23128fe2	2026-11-28T01:43:37Z
 react-calendar	d0318a8cab	2026-11-28T01:43:37Z
-react-chartjs-2	d36d1dd956	2026-11-30T22:47:07Z
+react-chartjs-2	d0318a8cab	2026-12-17T20:45:09.297Z
 react-color	3632d04a22	2026-11-28T01:43:37Z
 react-color-palette	909616bf3c	2026-11-28T01:43:37Z
 react-compiler-runtime	598bf82845	2026-11-29T01:35:38Z
@@ -6303,7 +6303,7 @@ sitemap	ac96a18dcd	2026-11-28T01:43:37Z
 size-limit	c8ab3b7f8d	2026-11-28T01:43:37Z
 sjcl	886b91b3b2	2026-11-28T01:43:37Z
 slackify-markdown	db20a940e3	2026-11-29T01:35:38Z
-slate-react	27f0b63ee1	2026-12-17T20:02:14.871Z
+slate-react	29dbee82e3	2026-12-17T21:13:42.511Z
 slate-react-placeholder	439094ab5d	2026-11-29T01:35:38Z
 sleep-promise	797e5869a2	2026-11-28T01:43:37Z
 slice-ansi	a829943a45	2026-11-28T01:43:37Z

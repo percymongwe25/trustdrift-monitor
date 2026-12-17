@@ -19395,3 +19395,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T21:23:06Z,2026-12-17T21:01:21Z,21.8,@typescript/typescript-linux-arm64,7.1.2,OK,line,0,0,,microsoft1es,False,False,20.1
 2026-12-17T21:23:07Z,2026-12-17T21:15:39Z,7.5,@trpc/server,11.37.0,OK,line,0,0,,GitHub Actions,True,True,20.1
 2026-12-17T21:23:08Z,2026-12-17T21:15:43Z,7.4,@trpc/client,11.37.0,OK,line,0,0,,GitHub Actions,True,True,20.1
+2026-12-17T21:35:26Z,2026-12-17T20:45:09Z,50.3,react-chartjs-2,6.0.1,OK,overall,0,0,,GitHub Actions,True,True,12.5
+2026-12-17T21:35:27Z,2026-12-17T20:45:33Z,49.9,slate-react,0.148.0-20261217204347,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-17T21:35:27Z,2026-12-17T20:52:02Z,43.4,slate-react,0.148.0-20261217204544,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-17T21:35:27Z,2026-12-17T20:55:35Z,39.9,slate-react,0.148.0-20261217205351,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-17T21:35:27Z,2026-12-17T20:55:41Z,39.8,slate-react,0.148.0-20261217205356,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-17T21:35:27Z,2026-12-17T21:00:47Z,34.7,slate-react,0.148.0-20261217205801,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-17T21:35:27Z,2026-12-17T21:09:10Z,26.3,slate-react,0.148.0-20261217210724,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-17T21:35:27Z,2026-12-17T21:11:24Z,24.0,slate-react,0.148.0-20261217211001,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-17T21:35:27Z,2026-12-17T21:13:42Z,21.7,slate-react,0.148.0-20261217211218,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-17T21:35:29Z,2026-12-17T21:04:34Z,30.9,@typescript/typescript-darwin-arm64,7.1.2,OK,line,0,0,,microsoft1es,False,False,12.5
+2026-12-17T21:35:29Z,2026-12-17T21:01:46Z,33.7,@typescript/typescript-win32-x64,7.1.2,OK,line,0,0,,microsoft1es,False,False,12.5
