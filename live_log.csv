@@ -18451,3 +18451,37 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T00:02:51Z,2026-12-16T23:30:56Z,31.9,mint,4.3.181,OK,line,0,0,,GitHub Actions,True,False,22.8
 2026-12-17T00:02:51Z,2026-12-17T00:01:42Z,1.1,mint,4.3.182,OK,line,0,0,,GitHub Actions,True,False,22.8
 2026-12-17T00:02:51Z,2026-12-16T23:32:23Z,30.5,@astryxdesign/cli,0.7.28-canary.gbb730fa,OK,line,0,0,,GitHub Actions,True,True,22.8
+2026-12-17T00:22:47Z,2026-12-16T23:29:31Z,53.3,@prismicio/client,7.23.2-pr.514.5fc5edc,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:22:47Z,2026-12-16T23:36:21Z,46.4,@prismicio/client,7.23.2-pr.514.6805771,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:22:47Z,2026-12-16T23:42:50Z,40.0,@prismicio/client,7.23.2-pr.514.2c7bf99,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:22:50Z,2026-12-17T00:07:01Z,15.8,@google-cloud/bigquery-storage-api,0.7.1,OK,overall,0,0,,google-wombot,False,False,29.9
+2026-12-17T00:22:50Z,2026-12-17T00:12:04Z,10.8,@google-cloud/spanner-api,0.7.1,OK,overall,0,0,,google-wombot,False,False,29.9
+2026-12-17T00:22:51Z,2026-12-16T23:44:09Z,38.7,@clerk/react-router,3.7.23-canary.v20261216233725,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:22:52Z,2026-12-17T00:13:43Z,9.1,@google-cloud/cloudbuild,6.7.1,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T00:22:52Z,2026-12-17T00:05:30Z,17.4,@materializeinc/sql-pretty,26.56.0-dev.0.26034,OK,line,0,0,,def-,False,False,29.9
+2026-12-17T00:22:52Z,2026-12-17T00:06:36Z,16.3,@materializeinc/sql-pretty,26.56.0-dev.0.26033,OK,line,0,0,,def-,False,False,29.9
+2026-12-17T00:22:54Z,2026-12-16T23:35:03Z,47.8,bson,8.0.0-alpha,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:22:54Z,2026-12-17T00:09:14Z,13.7,eslint-plugin-jest,29.18.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:22:57Z,2026-12-16T23:33:15Z,49.7,react-native-screens,4.32.0-nightly-20261216-0854cd97a,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:22:57Z,2026-12-16T23:36:38Z,46.3,react-native-reanimated,4.9.0-nightly-20261216-726ddce52,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:22:59Z,2026-12-16T23:40:12Z,42.8,react-native-worklets,0.15.0-nightly-20261216-726ddce52,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:23:00Z,2026-12-16T23:44:29Z,38.5,fast-json-patch,3.1.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:23:01Z,2026-12-17T00:10:57Z,12.1,@google-cloud/secret-manager,8.1.1,OK,overall,0,0,,google-wombot,False,False,29.9
+2026-12-17T00:23:01Z,2026-12-16T23:42:37Z,40.4,@clerk/react,6.22.3-canary.v20261216233725,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:23:03Z,2026-12-17T00:12:09Z,10.9,@google-cloud/sql,0.35.1,OK,overall,0,0,,google-wombot,False,False,29.9
+2026-12-17T00:23:03Z,2026-12-17T00:09:01Z,14.0,@google-cloud/firestore-api,0.8.1,OK,overall,0,0,,google-wombot,False,False,29.9
+2026-12-17T00:23:03Z,2026-12-17T00:11:49Z,11.2,@google-cloud/tasks,7.4.1,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T00:23:03Z,2026-12-17T00:07:32Z,15.5,@discordjs/formatters,1.0.0-dev.1797465733-23e5bba95,OK,line,0,0,,crawl,False,True,29.9
+2026-12-17T00:23:04Z,2026-12-16T23:41:24Z,41.7,ts-json-schema-generator,2.10.1--canary.2599.930bf9f.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:23:04Z,2026-12-16T23:48:24Z,34.7,ts-json-schema-generator,2.11.0--canary.2599.a9c10af.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:23:04Z,2026-12-17T00:14:14Z,8.8,ts-json-schema-generator,2.10.1--canary.2599.61f8d08.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:23:04Z,2026-12-17T00:14:17Z,8.8,ts-json-schema-generator,3.0.0--canary.2599.b49d8a6.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:23:07Z,2026-12-17T00:10:52Z,12.2,@google-cloud/pubsub-api,0.10.1,OK,overall,0,0,,google-wombot,False,False,29.9
+2026-12-17T00:23:07Z,2026-12-17T00:11:15Z,11.9,@google-cloud/logging-api,0.6.1,OK,overall,0,0,,google-wombot,False,False,29.9
+2026-12-17T00:23:08Z,2026-12-17T00:13:22Z,9.8,@google-analytics/data,7.4.1,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T00:23:08Z,2026-12-17T00:07:33Z,15.6,@mintlify/cli,4.1.182,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T00:23:08Z,2026-12-17T00:13:29Z,9.7,@mintlify/cli,4.1.183,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T00:23:16Z,2026-12-17T00:12:00Z,11.3,mint,4.3.183,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T00:23:16Z,2026-12-17T00:20:15Z,3.0,mint,4.3.184,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-17T00:23:17Z,2026-12-17T00:19:04Z,4.2,json-server,2.0.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T00:23:21Z,2026-12-17T00:17:16Z,6.1,react-native-audio-api,1.1.0-nightly-757319b-20261217,OK,line,0,0,,GitHub Actions,True,True,29.9
