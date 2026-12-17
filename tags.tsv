@@ -493,7 +493,7 @@
 @capgo/cli	3eba51f2eb	2026-11-27T15:24:38Z
 @carbon/feature-flags	9dd5e3e72e	2026-12-11T17:30:47.110Z
 @casl/vue	82452de57d	2026-11-27T05:00:24Z
-@catladder/cli	6c3158cf00	2026-12-07T10:17:11Z
+@catladder/cli	baa12db90e	2026-12-17T06:13:14.604Z
 @cdxgen/safer-exec	d080c003fd	2026-12-09T23:24:55.447Z
 @cedarjs/api-server	bb9d4b1aca	2026-11-27T05:00:24Z
 @cedarjs/auth	37a480e97a	2026-11-27T05:00:24Z
@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	a7fdb9dfaa	2026-12-17T05:53:29.114Z
-@ckeditor/ckeditor5-format-painter	a7fdb9dfaa	2026-12-17T05:55:59.092Z
+@ckeditor/ckeditor5-format-painter	05378332a0	2026-12-17T05:55:59.092Z
 @ckeditor/ckeditor5-image	a7fdb9dfaa	2026-12-17T05:52:22.325Z
 @ckeditor/ckeditor5-markdown-gfm	a7fdb9dfaa	2026-12-17T05:53:41.582Z
 @ckeditor/ckeditor5-remove-format	a7fdb9dfaa	2026-12-17T05:51:57.398Z
@@ -3953,7 +3953,7 @@ detective-sass	8643b548f9	2026-11-29T01:35:38Z
 detective-scss	d0318a8cab	2026-11-27T18:37:23Z
 detective-typescript	195206cb04	2026-11-27T18:37:23Z
 devextreme-angular	194c29467e	2026-12-11T12:20:13.912Z
-devtools-protocol	39784c6e86	2026-12-16T04:29:52.860Z
+devtools-protocol	21219b649e	2026-12-17T04:29:36.132Z
 dezalgo	7b736f5fec	2026-11-27T18:37:23Z
 diagnostic-channel	62c215752a	2026-11-27T18:37:23Z
 diagnostics	76ebd7e8e1	2026-11-27T18:37:23Z
@@ -6962,7 +6962,7 @@ walk-sync	a2eab543d5	2026-11-28T01:43:37Z
 walk-up-path	1e2a2dc6ff	2026-11-28T01:43:37Z
 wasmbuilder	fc2aa203bc	2026-12-09T16:49:20.856Z
 watch	63498e83a9	2026-11-28T01:43:37Z
-watchpack	5c1ef8f078	2026-12-14T11:19:45.652Z
+watchpack	39a63a2179	2026-12-17T06:44:09.381Z
 wav-encoder	35fef34cb8	2026-11-28T01:43:37Z
 weak-lru-cache	d6dc4b8c41	2026-11-28T01:43:37Z
 weaviate-client	f62f5ca6e1	2026-12-08T12:29:05.289Z
