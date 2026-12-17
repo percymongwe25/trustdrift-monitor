@@ -1,3 +1,8 @@
+p-queue
+handlebars
+commondir
+bare-path
+@types/jest
 @aws-sdk/middleware-logger
 @babel/preset-env
 @babel/plugin-transform-block-scoped-functions
@@ -102,8 +107,7 @@ error-stack-parser-es
 rou3
 sass
 jest-pnp-resolver
-@jsonjoy.com/util
-tabbable
 mdurl
-@ioredis/commands
-redis-errors
+is-typedarray
+@oxc-parser/binding-linux-x64-musl
+@jsonjoy.com/json-pack

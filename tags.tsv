@@ -531,8 +531,8 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	ea8a166457	2026-12-17T01:50:50.467Z
-@clerk/react-router	2fcf7e8da3	2026-12-17T01:50:31.820Z
+@clerk/react	0eff73cb40	2026-12-17T03:19:58.645Z
+@clerk/react-router	e364f6b439	2026-12-17T03:20:30.793Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -1074,7 +1074,7 @@
 @google/gemini-cli	ac69609621	2026-12-17T01:23:12.493Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
-@grafana/e2e-selectors	a0fbb7c440	2026-12-16T02:01:42.377Z
+@grafana/e2e-selectors	986e77198b	2026-12-17T01:59:34.072Z
 @grafana/eslint-config	aabe361044	2026-11-27T05:00:24Z
 @grafana/faro-instrumentation-replay	eac40fa5f8	2026-11-27T05:00:24Z
 @grafana/tsconfig	d28319aac1	2026-11-27T05:00:24Z
@@ -1282,8 +1282,8 @@
 @launchdarkly/session-replay	f47ddea537	2026-11-27T05:00:24Z
 @ledgerhq/cryptoassets-evm-signatures	5be3363583	2026-11-27T05:00:24Z
 @lexical/file	69445a3aec	2026-11-27T05:00:24Z
-@lexical/markdown	882ea86bf1	2026-12-16T02:37:56.064Z
-@lexical/react	882ea86bf1	2026-12-16T02:38:19.600Z
+@lexical/markdown	6b79604a4a	2026-12-17T02:36:38.138Z
+@lexical/react	6b79604a4a	2026-12-17T02:37:24.011Z
 @lezer/common	a07c57332c	2026-11-27T05:00:24Z
 @lezer/css	25639a8cb1	2026-11-27T05:00:24Z
 @lezer/generator	2a6bcb38bf	2026-11-27T05:00:24Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	f9b5c9b26a	2026-12-16T08:42:51.264Z
+@openclaw/brave-plugin	2818b1da3a	2026-12-17T03:26:32.963Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -2157,7 +2157,7 @@
 @size-limit/file	c8ab3b7f8d	2026-11-27T08:52:51Z
 @size-limit/webpack	c8ab3b7f8d	2026-11-27T08:52:51Z
 @slack/web-api	2e5c9f9958	2026-12-16T07:18:33.150Z
-@slidev/parser	5f4a3c30b3	2026-12-16T03:26:14.889Z
+@slidev/parser	2cdd84633f	2026-12-17T01:56:44.364Z
 @slorber/static-site-generator-webpack-plugin	d10240b030	2026-11-27T08:52:51Z
 @smithy/config-resolver	8ef9104c19	2026-11-27T08:52:51Z
 @smithy/eventstream-serde-config-resolver	c6abcbec62	2026-11-29T01:35:38Z
@@ -4013,7 +4013,7 @@ ee-first	62c215752a	2026-11-29T01:35:38Z
 effect	918ee2c1e6	2026-12-06T19:50:15Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
-electron	9e1fa5e069	2026-12-16T20:59:20.963Z
+electron	f91dabbe73	2026-12-17T02:20:53.789Z
 electron-builder-squirrel-windows	b360588bc3	2026-12-06T16:26:21Z
 electron-updater-yaml	0fff78a841	2026-11-27T18:37:23Z
 electron-vite	027282e941	2026-11-27T18:37:23Z
@@ -6832,7 +6832,7 @@ verdaccio	58cc7a53e6	2026-12-12T08:44:26.303Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	cd7bf14ce1	2026-12-11T05:42:38.345Z
-viem	5daf126618	2026-12-17T02:12:44.603Z
+viem	1cc46c60fb	2026-12-17T03:21:13.769Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
