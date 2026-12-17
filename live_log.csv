@@ -18497,3 +18497,60 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T01:03:12Z,2026-12-17T00:56:05Z,7.1,sass-embedded,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.5
 2026-12-17T01:03:13Z,2026-12-17T00:28:47Z,34.4,viem,0.0.0-pr-5887-4442efe,OK,line,0,0,,GitHub Actions,True,True,30.5
 2026-12-17T01:03:15Z,2026-12-17T00:54:41Z,8.6,sass-embedded-linux-x64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.5
+2026-12-17T01:32:44Z,2026-12-17T00:55:32Z,37.2,@next/env,16.6.0-canary.24,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:32:45Z,2026-12-17T01:07:22Z,25.4,next,16.6.0-canary.24,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:32:59Z,2026-12-17T00:25:30Z,67.5,@upstash/redis,0.0.0-ci.4bd8793a6579154f6c441e034e4595928aa9d76f-20261217002227,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:00Z,2026-12-17T00:56:14Z,36.8,@next/bundle-analyzer,16.6.0-canary.24,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:00Z,2026-12-17T00:54:07Z,38.9,sass-embedded-linux-musl-x64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:00Z,2026-12-17T01:29:55Z,3.1,sass-embedded-linux-musl-x64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:00Z,2026-12-17T01:12:17Z,20.7,@clerk/react,6.22.3-canary.v20261217010753,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:00Z,2026-12-17T01:26:12Z,6.8,@clerk/react,6.22.3-canary.v20261217012209,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:01Z,2026-12-17T00:25:12Z,67.8,ts-json-schema-generator,2.10.1--canary.2599.f69b122.0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:01Z,2026-12-17T00:32:55Z,60.1,ts-json-schema-generator,3.0.0--canary.2599.c33f470.0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:02Z,2026-12-17T00:53:29Z,39.6,sass-embedded-linux-arm64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:02Z,2026-12-17T01:28:34Z,4.5,sass-embedded-linux-arm64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:03Z,2026-12-17T00:53:35Z,39.5,sass-embedded-unknown-all,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:03Z,2026-12-17T01:30:23Z,2.7,sass-embedded-unknown-all,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:03Z,2026-12-17T00:53:29Z,39.6,sass-embedded-all-unknown,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:03Z,2026-12-17T01:30:48Z,2.2,sass-embedded-all-unknown,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:03Z,2026-12-17T00:58:32Z,34.5,@electron-forge/maker-zip,8.1.2,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:03Z,2026-12-17T00:55:28Z,37.6,sass-embedded-linux-musl-arm64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:03Z,2026-12-17T01:30:08Z,2.9,sass-embedded-linux-musl-arm64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:03Z,2026-12-17T01:17:21Z,15.7,@ckeditor/ckeditor5-image,0.0.0-nightly-20261217.0,OK,line,0,0,,CircleCI,True,False,29.7
+2026-12-17T01:33:06Z,2026-12-17T01:14:24Z,18.7,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261217.0,OK,line,0,0,,CircleCI,True,False,29.7
+2026-12-17T01:33:06Z,2026-12-17T01:15:08Z,18.0,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261217.0,OK,line,0,0,,CircleCI,True,False,29.7
+2026-12-17T01:33:08Z,2026-12-17T01:17:59Z,15.1,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261217.0,OK,line,0,0,,CircleCI,True,False,29.7
+2026-12-17T01:33:09Z,2026-12-17T00:54:07Z,39.0,sass-embedded-win32-x64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:09Z,2026-12-17T01:30:04Z,3.1,sass-embedded-win32-x64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:09Z,2026-12-17T00:57:20Z,35.8,@electron-forge/template-webpack,8.1.2,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:09Z,2026-12-17T00:55:06Z,38.0,sass-embedded-darwin-arm64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:09Z,2026-12-17T01:30:15Z,2.9,sass-embedded-darwin-arm64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:09Z,2026-12-17T00:58:06Z,35.1,@electron-forge/template-base,8.1.2,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:10Z,2026-12-17T00:57:19Z,35.9,@electron-forge/template-vite,8.1.2,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:10Z,2026-12-17T00:55:23Z,37.8,sass-embedded-darwin-x64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:10Z,2026-12-17T01:30:32Z,2.6,sass-embedded-darwin-x64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:10Z,2026-12-17T00:24:07Z,69.0,@mintlify/cli,4.1.184,OK,line,0,0,,GitHub Actions,True,False,29.7
+2026-12-17T01:33:10Z,2026-12-17T00:41:25Z,51.7,@mintlify/cli,4.1.185,OK,line,0,0,,GitHub Actions,True,False,29.7
+2026-12-17T01:33:10Z,2026-12-17T00:58:15Z,34.9,@mintlify/cli,4.1.186,OK,line,0,0,,GitHub Actions,True,False,29.7
+2026-12-17T01:33:13Z,2026-12-17T01:23:12Z,10.0,@google/gemini-cli,0.76.0-nightly.20261217.g34a994f4e,OK,overall,0,0,,google-wombot,False,False,29.7
+2026-12-17T01:33:15Z,2026-12-17T00:54:51Z,38.4,sass-embedded-win32-arm64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:15Z,2026-12-17T01:30:18Z,3.0,sass-embedded-win32-arm64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:15Z,2026-12-17T00:53:45Z,39.5,sass-embedded-android-x64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:15Z,2026-12-17T01:30:43Z,2.5,sass-embedded-android-x64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T00:53:51Z,39.4,sass-embedded-android-riscv64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T01:29:18Z,4.0,sass-embedded-android-riscv64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T00:53:14Z,40.0,sass-embedded-linux-musl-riscv64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T01:28:18Z,5.0,sass-embedded-linux-musl-riscv64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T00:53:52Z,39.4,sass-embedded-linux-arm,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T01:30:11Z,3.1,sass-embedded-linux-arm,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T00:57:07Z,36.2,sass-embedded-linux-musl-arm,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T01:31:05Z,2.2,sass-embedded-linux-musl-arm,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T00:55:19Z,38.0,sass-embedded-android-arm,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T01:29:59Z,3.3,sass-embedded-android-arm,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T00:55:05Z,38.2,sass-embedded-android-arm64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T01:29:32Z,3.7,sass-embedded-android-arm64,2.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:16Z,2026-12-17T00:54:55Z,38.4,sass-embedded-linux-riscv64,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:17Z,2026-12-17T00:39:25Z,53.9,mint,4.3.185,OK,line,0,0,,GitHub Actions,True,False,29.7
+2026-12-17T01:33:17Z,2026-12-17T00:56:16Z,37.0,mint,4.3.186,OK,line,0,0,,GitHub Actions,True,False,29.7
+2026-12-17T01:33:17Z,2026-12-17T00:45:23Z,47.9,@astryxdesign/cli,0.7.28-canary.g89847d3,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-17T01:33:17Z,2026-12-17T01:31:11Z,2.1,@astryxdesign/cli,0.7.28-canary.gbb6d9a9,OK,line,0,0,,GitHub Actions,True,True,29.7
