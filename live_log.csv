@@ -19244,3 +19244,27 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T19:03:17Z,2026-12-17T18:13:11Z,50.1,@angular/forms,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,29.9
 2026-12-17T19:03:17Z,2026-12-17T18:43:10Z,20.1,@angular/forms,21.2.28,OK,line,0,0,,google-wombot,False,False,29.9
 2026-12-17T19:03:17Z,2026-12-17T18:11:03Z,52.2,@angular/cli,21.2.34,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:39Z,2026-12-17T18:51:28Z,41.2,@modelcontextprotocol/sdk,1.32.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:40Z,2026-12-17T18:55:56Z,36.7,@modelcontextprotocol/server,2.6.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:40Z,2026-12-17T18:09:20Z,83.3,@angular/router,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:40Z,2026-12-17T18:42:18Z,50.4,@angular/router,21.2.28,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:41Z,2026-12-17T18:12:02Z,80.6,@angular/build,21.2.34,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:43Z,2026-12-17T18:27:45Z,65.0,yaml-language-server,2.1.1-69647a8.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:43Z,2026-12-17T19:21:20Z,11.4,yaml-language-server,2.1.1-864f10a.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:44Z,2026-12-17T18:08:04Z,84.7,@angular/animations,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:44Z,2026-12-17T18:41:34Z,51.2,@angular/animations,21.2.28,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:44Z,2026-12-17T18:08:46Z,84.0,@angular/platform-browser-dynamic,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:44Z,2026-12-17T18:43:46Z,49.0,@angular/platform-browser-dynamic,21.2.28,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:45Z,2026-12-17T19:03:54Z,28.8,@redocly/cli,0.0.0-snapshot.1797533809,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:47Z,2026-12-17T18:26:46Z,66.0,@clerk/react,6.22.4-canary.v20261217181915,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:47Z,2026-12-17T18:44:00Z,48.8,@clerk/react,6.22.4-canary.v20261217183929,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:47Z,2026-12-17T18:55:40Z,37.1,@clerk/react,6.22.4-canary.v20261217185114,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:48Z,2026-12-17T18:11:02Z,81.8,@ngtools/webpack,21.2.34,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:49Z,2026-12-17T18:11:15Z,81.6,@angular-devkit/build-webpack,0.2102.34,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:49Z,2026-12-17T18:07:23Z,85.4,slate-react,0.148.0-20261217180559,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:49Z,2026-12-17T18:31:03Z,61.8,slate-react,0.148.0-20261217182938,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:51Z,2026-12-17T18:11:14Z,81.6,@angular-devkit/build-angular,21.2.34,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:56Z,2026-12-17T19:28:40Z,4.3,@launchdarkly/js-server-sdk-common,2.28.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:57Z,2026-12-17T19:30:14Z,2.7,@launchdarkly/node-server-sdk,9.18.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-17T19:32:57Z,2026-12-17T18:10:13Z,82.7,@angular/language-service,22.4.0-next.2,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-17T19:32:57Z,2026-12-17T18:43:12Z,49.8,@angular/language-service,21.2.28,OK,line,0,0,,google-wombot,False,False,29.9
