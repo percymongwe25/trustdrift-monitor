@@ -1,4 +1,3 @@
-http-cache-semantics
 fb-watchman
 @supabase/auth-js
 color
@@ -103,5 +102,17 @@ bare-path
 @babel/preset-env
 @babel/plugin-transform-block-scoped-functions
 terser-webpack-plugin
+cluster-key-slot
+@polka/url
+@babel/plugin-transform-react-jsx
+@smithy/node-config-provider
+memfs
+@octokit/endpoint
+hoist-non-react-statics
+@babel/plugin-transform-modules-umd
+node-gyp
 w3c-keyname
+util
 string-argv
+tunnel-agent
+@babel/plugin-transform-modules-systemjs

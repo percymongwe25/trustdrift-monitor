@@ -531,8 +531,8 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	1e35f4d674	2026-12-17T15:50:35.420Z
-@clerk/react-router	20fab1e7d3	2026-12-17T14:40:58.632Z
+@clerk/react	c2ff147d6b	2026-12-17T16:26:50.478Z
+@clerk/react-router	103e849c17	2026-12-17T16:23:58.903Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -941,7 +941,7 @@
 @event-driven-io/pongo	3f1ad907d8	2026-12-16T16:14:05.526Z
 @ewsjs/ntlm-client	246b46aea8	2026-11-27T05:00:24Z
 @excalidraw/markdown-to-text	c944e07909	2026-11-29T01:35:38Z
-@excalidraw/math	3c218c1e7e	2026-12-12T08:12:11.036Z
+@excalidraw/math	e9788569ce	2026-12-17T16:58:08.186Z
 @exodus/ethersproject-logger	d88253ab1e	2026-11-27T05:00:24Z
 @exodus/schemasafe	35fef34cb8	2026-11-27T05:00:24Z
 @expo/agent-cli	ebc4e9373a	2026-11-27T14:43:48Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	698fec7096	2026-12-17T15:20:13.750Z
+@materializeinc/sql-pretty	51de2326b4	2026-12-17T16:41:19.578Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1943,7 +1943,7 @@
 @redocly/cli	2938125655	2026-12-17T15:32:31.685Z
 @redocly/cli-otel	73e0add001	2026-12-10T12:01:33.272Z
 @redocly/mock-server	691b6e78c3	2026-12-17T11:52:46.094Z
-@redocly/openapi-core	7c3ced8be2	2026-12-17T12:31:02.436Z
+@redocly/openapi-core	2938125655	2026-12-17T15:32:29.923Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
 @redocly/respect-core	2938125655	2026-12-17T15:28:29.703Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
@@ -2049,7 +2049,7 @@
 @sanity/cli-core	0113c52399	2026-12-15T12:05:17.066Z
 @sanity/client	643a013508	2026-12-04T12:39:48Z
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
-@sanity/color-input	3c3d517aaa	2026-12-08T14:38:48.158Z
+@sanity/color-input	4996623a1b	2026-12-17T15:57:21.234Z
 @sanity/image-url	5cb3711759	2026-11-27T08:52:51Z
 @sanity/runtime-cli	ede0558a15	2026-12-16T20:44:04.244Z
 @sanity/template-validator	f80ef0ae9b	2026-11-27T08:52:51Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	e16e2d0072	2026-12-17T15:09:42.098Z
-@supabase/cli-linux-x64-musl	e16e2d0072	2026-12-17T15:12:18.115Z
+@supabase/cli-linux-x64	a1d573bfa7	2026-12-17T16:12:30.637Z
+@supabase/cli-linux-x64-musl	a1d573bfa7	2026-12-17T16:12:29.474Z
 @supabase/gotrue-js	4c24441bc5	2026-12-15T12:43:27.146Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	e644bc7b7e	2026-12-15T12:43:10.745Z
@@ -4177,7 +4177,7 @@ eslint-plugin-react	c4b93c62de	2026-11-27T18:37:23Z
 eslint-plugin-react-compiler	b23bb11707	2026-11-27T18:37:23Z
 eslint-plugin-react-debug	8f37d658f4	2026-12-12T03:57:27.978Z
 eslint-plugin-react-dom	8f37d658f4	2026-12-12T03:57:13.219Z
-eslint-plugin-react-hooks	ac68f08859	2026-12-17T16:21:40.745Z
+eslint-plugin-react-hooks	58bab5851b	2026-12-17T16:21:40.745Z
 eslint-plugin-react-hooks-extra	738da6c19b	2026-11-27T18:37:23Z
 eslint-plugin-react-jsx	9cc3b08dc4	2026-12-12T03:57:37.015Z
 eslint-plugin-react-naming-convention	8f37d658f4	2026-12-12T03:58:37.092Z
@@ -5512,7 +5512,7 @@ parse-conflict-json	d36d1dd956	2026-11-28T01:43:37Z
 parse-css-color	8bca479a80	2026-11-28T01:43:37Z
 parse-css-font	1e2a2dc6ff	2026-11-28T01:43:37Z
 parse-diff	4b1e9e9fcf	2026-11-29T01:35:38Z
-parse-duration	8bd5e8db11	2026-11-28T01:43:37Z
+parse-duration	4492737c0e	2026-12-17T16:45:42.431Z
 parse-git-config	ada7a57f4e	2026-11-28T01:43:37Z
 parse-gitignore	0ff4cd303a	2026-11-28T01:43:37Z
 parse-headers	836a706cf4	2026-11-28T01:43:37Z
@@ -5834,7 +5834,7 @@ react-docgen-typescript	fc71b2cf96	2026-11-28T01:43:37Z
 react-docgen-typescript-loader	b7452cf414	2026-11-28T01:43:37Z
 react-docgen-typescript-plugin	7c3af9a2f4	2026-11-28T01:43:37Z
 react-doctor	3a370e8ed4	2026-12-01T11:14:06Z
-react-dom	b60ed38286	2026-12-17T16:23:12.159Z
+react-dom	6793baa877	2026-12-17T16:23:12.159Z
 react-draggable	db20a940e3	2026-12-16T02:12:00.400Z
 react-easy-router	4492737c0e	2026-11-28T01:43:37Z
 react-element-to-jsx-string	75c4988749	2026-11-28T01:43:37Z
@@ -5862,7 +5862,7 @@ react-inlinesvg	9f09264ff1	2026-11-29T01:35:38Z
 react-innertext	5b4584953b	2026-11-28T01:43:37Z
 react-input-autosize	ada7a57f4e	2026-11-28T01:43:37Z
 react-intl	9de531847e	2026-12-01T16:44:45Z
-react-is	7b1d0baaf7	2026-12-16T16:20:01.647Z
+react-is	6793baa877	2026-12-17T16:22:57.089Z
 react-json-pretty	4492737c0e	2026-11-29T01:35:38Z
 react-json-tree	2ee1a8fe6f	2026-11-29T01:35:38Z
 react-json-view	286a86a2e7	2026-11-28T01:43:37Z
@@ -5934,9 +5934,9 @@ react-promise-suspense	fc7a33aa7b	2026-11-28T01:43:37Z
 react-property	3de527eb58	2026-11-29T01:35:38Z
 react-qr-code	4492737c0e	2026-11-28T01:43:37Z
 react-quill	541df6cc89	2026-11-28T01:43:37Z
-react-reconciler	e1dbf5bf44	2026-12-16T16:20:07.445Z
+react-reconciler	767e915474	2026-12-17T16:21:35.386Z
 react-redux	11b7ab5c6e	2026-11-28T01:43:37Z
-react-refresh	636a3fbbd1	2026-12-17T16:21:09.540Z
+react-refresh	4e849bbaa3	2026-12-17T16:21:09.540Z
 react-refresh-typescript	45af723e65	2026-11-29T01:35:38Z
 react-render-to-markdown	d129ba4521	2026-11-28T01:43:37Z
 react-resizable-panels	ef5304577f	2026-12-17T01:46:19.181Z
@@ -5957,7 +5957,7 @@ react-router-redux	8fbd228c3f	2026-11-28T01:43:37Z
 react-rx	195f7b8397	2026-11-28T01:43:37Z
 react-scan	146463a7d2	2026-11-28T01:43:37Z
 react-select-event	3b1d11a3fe	2026-11-28T01:43:37Z
-react-server-dom-webpack	7b1d0baaf7	2026-12-16T16:17:50.419Z
+react-server-dom-webpack	6793baa877	2026-12-17T16:22:12.821Z
 react-shallow-renderer	e7d1b2a09c	2026-11-28T01:43:37Z
 react-simple-animate	80e820d88c	2026-11-28T01:43:37Z
 react-slick	31f25f53b4	2026-11-28T01:43:37Z
@@ -5967,7 +5967,7 @@ react-spinners	144d86101b	2026-11-28T01:43:37Z
 react-stately	d8dd545b92	2026-12-02T17:20:31Z
 react-string-replace	5a18edcc81	2026-11-28T01:43:37Z
 react-swipeable	663717e2af	2026-11-28T01:43:37Z
-react-test-renderer	7b1d0baaf7	2026-12-16T16:18:47.237Z
+react-test-renderer	6793baa877	2026-12-17T16:21:13.588Z
 react-textarea-autosize	73654f1849	2026-11-29T01:35:38Z
 react-time-ago	162ef188fb	2026-11-29T01:35:38Z
 react-to-print	4b3291d985	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	dd46ac31e8	2026-11-28T01:43:37Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	8db2a59d7c	2026-12-17T15:14:46.853Z
+supabase	2e003f5f41	2026-12-17T16:21:50.414Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	205f70a90f	2026-12-17T15:32:31.359Z
+ts-json-schema-generator	20c83ed952	2026-12-17T16:52:59.039Z
 ts-loader	8dabd7fac1	2026-12-12T08:07:38.602Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
@@ -6937,7 +6937,7 @@ vue-quill-editor	68fe4db304	2026-11-28T01:43:37Z
 vue-recaptcha	b7e5d8a1c2	2026-11-28T01:43:37Z
 vue-recaptcha-v3	8ba95b50ef	2026-11-28T01:43:37Z
 vue-resizable	970a8897c5	2026-11-28T01:43:37Z
-vue-router	04923e6404	2026-12-16T15:55:20.652Z
+vue-router	a78823f674	2026-12-17T16:46:19.352Z
 vue-router-mock	3de527eb58	2026-11-28T01:43:37Z
 vue-runtime-helpers	0fff78a841	2026-11-28T01:43:37Z
 vue-server-renderer	a50b8d1e38	2026-11-28T01:43:37Z

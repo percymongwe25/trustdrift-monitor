@@ -19112,3 +19112,27 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T16:32:55Z,2026-12-17T15:59:42Z,33.2,sanity-plugin-internationalized-array,6.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-17T16:32:57Z,2026-12-17T15:18:53Z,74.1,reg-cli,0.19.0,OK,line,0,0,,bokuweb,False,False,30.0
 2026-12-17T16:32:58Z,2026-12-17T15:34:41Z,58.3,@mongodb-js/devtools-proxy-support,0.7.36,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:41Z,2026-12-17T16:20:57Z,41.7,react-is,0.0.0-experimental-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:41Z,2026-12-17T16:22:57Z,39.7,react-is,19.3.0-canary-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:43Z,2026-12-17T16:58:08Z,4.6,@excalidraw/math,0.18.0-6917251,OK,line,0,0,,dwelle,False,False,30.0
+2026-12-17T17:02:43Z,2026-12-17T15:47:07Z,75.6,@clerk/react-router,3.7.24-canary.v20261217154228,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:43Z,2026-12-17T15:47:35Z,75.1,@clerk/react-router,3.7.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:43Z,2026-12-17T16:23:58Z,38.7,@clerk/react-router,3.7.24-canary.v20261217161949,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:45Z,2026-12-17T15:57:21Z,65.4,@sanity/color-input,7.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:46Z,2026-12-17T16:41:19Z,21.4,@materializeinc/sql-pretty,26.56.0-dev.0.26041,OK,line,0,0,,def-,False,False,30.0
+2026-12-17T17:02:47Z,2026-12-17T16:21:01Z,41.8,react-reconciler,0.34.0-canary-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:47Z,2026-12-17T16:21:35Z,41.2,react-reconciler,0.0.0-experimental-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:47Z,2026-12-17T15:32:29Z,90.3,@redocly/openapi-core,2.95.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:48Z,2026-12-17T16:46:19Z,16.5,vue-router,5.7.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:50Z,2026-12-17T16:18:41Z,44.1,react-test-renderer,19.3.0-canary-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:50Z,2026-12-17T16:21:13Z,41.6,react-test-renderer,0.0.0-experimental-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:50Z,2026-12-17T16:21:50Z,41.0,supabase,4.0.0-next.143,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:54Z,2026-12-17T16:12:30Z,50.4,@supabase/cli-linux-x64,4.0.0-next.143,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:54Z,2026-12-17T16:26:50Z,36.1,@clerk/react,6.22.4-canary.v20261217161949,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:55Z,2026-12-17T16:19:38Z,43.3,react-server-dom-webpack,19.3.0-canary-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:55Z,2026-12-17T16:22:12Z,40.7,react-server-dom-webpack,0.0.0-experimental-e1dc39a0-20261216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:55Z,2026-12-17T16:12:29Z,50.4,@supabase/cli-linux-x64-musl,4.0.0-next.143,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:56Z,2026-12-17T16:05:25Z,57.5,ts-json-schema-generator,2.10.1--canary.2607.3409459.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:56Z,2026-12-17T16:34:37Z,28.3,ts-json-schema-generator,2.10.1--canary.2607.b7b09d0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:56Z,2026-12-17T16:52:59Z,10.0,ts-json-schema-generator,2.10.1--canary.2607.8396be9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-17T17:02:59Z,2026-12-17T16:45:42Z,17.3,parse-duration,2.2.0,OK,line,0,0,,dy,False,False,30.0
