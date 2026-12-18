@@ -19643,3 +19643,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T06:32:45Z,2026-12-18T06:15:15Z,17.5,@ionic/angular,9.1.2-nightly.20261218,OK,line,0,0,,GitHub Actions,True,True,17.2
 2026-12-18T06:32:46Z,2026-12-18T06:06:44Z,26.0,@prisma/orm-family-sql,8.0.1-dev.108,OK,line,0,0,,GitHub Actions,True,True,17.2
 2026-12-18T06:32:46Z,2026-12-18T06:20:01Z,12.8,@prisma/orm-family-sql,8.0.1-dev.109,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T07:02:46Z,2026-12-18T06:46:04Z,16.7,@vue/compiler-core,3.5.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T07:02:46Z,2026-12-18T06:47:01Z,15.8,@vue/compiler-dom,3.5.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T07:02:46Z,2026-12-18T06:45:35Z,17.2,@vue/compiler-sfc,3.5.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T07:02:47Z,2026-12-18T06:48:09Z,14.6,@vue/compiler-ssr,3.5.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T07:02:47Z,2026-12-18T06:45:21Z,17.4,@vue/reactivity,3.5.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T07:02:47Z,2026-12-18T06:47:08Z,15.7,vue,3.5.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T07:02:48Z,2026-12-18T06:45:51Z,17.0,@vue/runtime-dom,3.5.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T07:02:48Z,2026-12-18T06:46:47Z,16.0,@vue/runtime-core,3.5.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T07:02:48Z,2026-12-18T06:45:33Z,17.2,@vue/server-renderer,3.5.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T07:02:48Z,2026-12-18T06:57:58Z,4.8,@openclaw/brave-plugin,2026.12.18-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
