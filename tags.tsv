@@ -825,7 +825,7 @@
 @discoveryjs/json-ext	f24908651f	2026-11-27T05:00:24Z
 @docusaurus/babel	46e793ccec	2026-12-16T03:31:14.000Z
 @docusaurus/bundler	46e793ccec	2026-12-16T03:32:43.874Z
-@docusaurus/logger	7dd110d5e3	2026-12-16T03:30:40.425Z
+@docusaurus/logger	366bccfc8d	2026-12-18T03:31:38.258Z
 @docusaurus/plugin-client-redirects	7dd110d5e3	2026-12-16T03:34:30.919Z
 @docusaurus/plugin-content-blog	7dd110d5e3	2026-12-16T03:32:28.743Z
 @docusaurus/plugin-content-docs	7dd110d5e3	2026-12-16T03:33:23.650Z
@@ -1074,7 +1074,7 @@
 @google/gemini-cli	95517c848b	2026-12-18T01:17:16.983Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
-@grafana/e2e-selectors	986e77198b	2026-12-17T01:59:34.072Z
+@grafana/e2e-selectors	5df2ee2308	2026-12-18T02:00:31.418Z
 @grafana/eslint-config	aabe361044	2026-11-27T05:00:24Z
 @grafana/faro-instrumentation-replay	eac40fa5f8	2026-11-27T05:00:24Z
 @grafana/tsconfig	d28319aac1	2026-11-27T05:00:24Z
@@ -1177,7 +1177,7 @@
 @iconify/vue	0ee23d26a9	2026-12-05T06:55:13Z
 @img/colour	4339f966b9	2026-11-29T01:35:38Z
 @indoorequal/vue-maplibre-gl	2118dc9761	2026-11-27T05:00:24Z
-@infisical/cli	1a3af2590f	2026-12-16T01:04:24.461Z
+@infisical/cli	58c921be84	2026-12-18T02:45:35.129Z
 @influxdata/influxdb-client	4c8d420643	2026-12-01T11:44:24Z
 @inlang/plugin-message-format	2812f59326	2026-11-27T05:00:24Z
 @inquirer/core	6d8cb9a4ac	2026-12-17T15:47:29.464Z
@@ -1282,8 +1282,8 @@
 @launchdarkly/session-replay	f47ddea537	2026-11-27T05:00:24Z
 @ledgerhq/cryptoassets-evm-signatures	5be3363583	2026-11-27T05:00:24Z
 @lexical/file	69445a3aec	2026-11-27T05:00:24Z
-@lexical/markdown	6b79604a4a	2026-12-17T02:36:38.138Z
-@lexical/react	6b79604a4a	2026-12-17T02:37:24.011Z
+@lexical/markdown	d3f2b89a08	2026-12-18T02:38:38.937Z
+@lexical/react	d3f2b89a08	2026-12-18T02:37:32.390Z
 @lezer/common	a07c57332c	2026-11-27T05:00:24Z
 @lezer/css	25639a8cb1	2026-11-27T05:00:24Z
 @lezer/generator	2a6bcb38bf	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	fe6750d761	2026-12-18T00:06:29.474Z
+@materializeinc/sql-pretty	49c415891a	2026-12-18T02:43:30.411Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	f5ced7a1f0	2026-12-05T23:04:45Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	caa79a226c	2026-12-18T00:12:37.703Z
+@oh-my-pi/pi-coding-agent	2bf87a9607	2026-12-18T03:15:36.474Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
@@ -2156,7 +2156,7 @@
 @sindresorhus/slugify	292975deb0	2026-11-29T01:35:38Z
 @size-limit/file	c8ab3b7f8d	2026-11-27T08:52:51Z
 @size-limit/webpack	c8ab3b7f8d	2026-11-27T08:52:51Z
-@slack/web-api	2e5c9f9958	2026-12-16T07:18:33.150Z
+@slack/web-api	eddfd963e4	2026-12-18T03:28:33.178Z
 @slidev/parser	2cdd84633f	2026-12-17T01:56:44.364Z
 @slorber/static-site-generator-webpack-plugin	d10240b030	2026-11-27T08:52:51Z
 @smithy/config-resolver	8ef9104c19	2026-11-27T08:52:51Z
@@ -2999,8 +2999,8 @@
 @vitejs/plugin-basic-ssl	25e75b9266	2026-11-27T08:52:51Z
 @vitejs/plugin-react	cc2994247f	2026-12-02T07:43:16Z
 @vitejs/plugin-rsc	aa04470604	2026-12-01T03:48:43Z
-@vitejs/plugin-vue	5e252ac8f3	2026-12-02T04:33:45Z
-@vitejs/plugin-vue-jsx	11993ede0e	2026-12-01T13:06:14Z
+@vitejs/plugin-vue	349e7fcb7a	2026-12-18T03:06:42.408Z
+@vitejs/plugin-vue-jsx	c330ab31b8	2026-12-18T03:07:58.558Z
 @vitest/eslint-plugin	bbdcb1f1ce	2026-11-27T08:52:51Z
 @vitest/pretty-format	b72e0a5bf8	2026-12-16T10:29:51.357Z
 @vitest/runner	cba40fe2e5	2026-11-27T08:52:51Z
@@ -3968,7 +3968,7 @@ dmd	c77fe0b58f	2026-11-27T18:37:23Z
 dmg-builder	b360588bc3	2026-12-06T16:25:24Z
 dns-over-http-resolver	66e12d5943	2026-11-27T18:37:23Z
 do-not-zip	b642f7bd9c	2026-11-27T18:37:23Z
-doc-path	938da82b65	2026-12-16T00:06:04.163Z
+doc-path	d683f15023	2026-12-18T03:27:01.818Z
 docker-modem	15d3afc1fc	2026-11-27T18:37:23Z
 dockerode	9a34bce565	2026-11-27T18:37:23Z
 doctrine	ada7a57f4e	2026-11-27T18:37:23Z
@@ -4458,7 +4458,7 @@ glob-parent	5fe2261681	2026-11-27T18:37:23Z
 glob-promise	4403554d60	2026-11-27T18:37:23Z
 glob-to-regex.js	551f503d8e	2026-11-27T18:37:23Z
 glob2base	94483708e4	2026-11-27T18:37:23Z
-global-agent	9fe92b471d	2026-12-12T14:49:34.590Z
+global-agent	44206b331b	2026-12-18T02:15:48.934Z
 global-cache-dir	d0318a8cab	2026-11-27T18:37:23Z
 global-modules-path	ada7a57f4e	2026-11-27T18:37:23Z
 global-prefix	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -5454,7 +5454,7 @@ openai	306723efa8	2026-12-16T22:42:25.973Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
-openapi-jsonschema-parameters	bdd23f3554	2026-11-28T01:43:37Z
+openapi-jsonschema-parameters	6226d253c8	2026-12-18T03:05:17.191Z
 openapi-merge-cli	ed4de2be20	2026-12-16T10:07:05.475Z
 openapi-path-templating	25e75b9266	2026-11-28T01:43:37Z
 openapi-server-url-templating	35fef34cb8	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	1496dfe2e3	2026-12-18T02:01:36.275Z
+viem	470a082b59	2026-12-18T03:07:49.732Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -7018,7 +7018,7 @@ which	5fe2261681	2026-11-28T01:43:37Z
 which-command	32e66ce198	2026-11-28T01:43:37Z
 which-typed-array	b51410bae2	2026-11-28T01:43:37Z
 wif	db20a940e3	2026-11-28T01:43:37Z
-windmill-client	54d0415af3	2026-12-17T18:23:11.816Z
+windmill-client	f16a148527	2026-12-18T01:46:07.392Z
 wink-tokenizer	f862809e8c	2026-11-29T01:35:38Z
 winston	a0163a256d	2026-11-28T01:43:37Z
 winston-daily-rotate-file	ad8eb9bfa2	2026-11-28T01:43:37Z

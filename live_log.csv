@@ -19581,3 +19581,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T03:02:55Z,2026-12-18T01:48:04Z,74.8,@generaltranslation/api,12.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-18T03:02:55Z,2026-12-18T01:32:46Z,90.2,@astryxdesign/cli,0.7.29-canary.gf929d07,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-18T03:02:55Z,2026-12-18T02:31:41Z,31.2,@astryxdesign/cli,0.7.29-canary.g6c4a6e2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-18T03:32:43Z,2026-12-18T03:15:36Z,17.1,@oh-my-pi/pi-coding-agent,19.8.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:51Z,2026-12-18T02:00:31Z,92.3,@grafana/e2e-selectors,13.4.0-50190757842,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:52Z,2026-12-18T02:45:35Z,47.3,@infisical/cli,0.46.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:52Z,2026-12-18T01:46:07Z,106.8,windmill-client,1.913.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:53Z,2026-12-18T03:05:17Z,27.6,openapi-jsonschema-parameters,13.0.0,OK,overall,0,0,,jsdevel,False,False,30.0
+2026-12-18T03:32:53Z,2026-12-18T02:32:44Z,60.1,@materializeinc/sql-pretty,26.57.0-dev.0.26054,OK,line,0,0,,def-,False,False,30.0
+2026-12-18T03:32:53Z,2026-12-18T02:43:30Z,49.4,@materializeinc/sql-pretty,26.56.0-rc.1.26055,OK,line,0,0,,def-,False,False,30.0
+2026-12-18T03:32:54Z,2026-12-18T03:28:33Z,4.4,@slack/web-api,8.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:54Z,2026-12-18T02:15:48Z,77.1,global-agent,4.1.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:55Z,2026-12-18T03:06:42Z,26.2,@vitejs/plugin-vue,6.1.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:55Z,2026-12-18T02:11:41Z,81.2,viem,0.0.0-pr-5900-64f296f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:55Z,2026-12-18T02:29:47Z,63.1,viem,0.0.0-3f8d75ae6b1d74f87114eaa9313067bf613acbed,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:55Z,2026-12-18T02:55:37Z,37.3,viem,0.0.0-pr-5903-c83f584,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:55Z,2026-12-18T03:07:49Z,25.1,viem,0.0.0-pr-5903-d2c1bd7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:58Z,2026-12-18T02:38:38Z,54.3,@lexical/markdown,0.54.1-nightly.20261218.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:32:59Z,2026-12-18T02:37:32Z,55.4,@lexical/react,0.54.1-nightly.20261218.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:33:02Z,2026-12-18T03:07:58Z,25.1,@vitejs/plugin-vue-jsx,5.1.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T03:33:02Z,2026-12-18T03:27:01Z,6.0,doc-path,4.3.0,OK,line,0,0,,mrodrig,False,False,30.0
+2026-12-18T03:33:02Z,2026-12-18T03:31:38Z,1.4,@docusaurus/logger,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
