@@ -19825,3 +19825,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T13:32:56Z,2026-12-18T13:05:46Z,27.2,@scalar/api-client,3.33.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-18T13:32:58Z,2026-12-18T13:04:11Z,28.8,@scalar/blocks,0.14.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-18T13:32:58Z,2026-12-18T13:02:41Z,30.3,@scalar/hono-api-reference,0.12.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T14:02:44Z,2026-12-18T13:35:45Z,27.0,@asamuzakjp/dom-selector,10.0.10,OK,line,0,0,,asamuzakjp,False,False,30.0
+2026-12-18T14:02:45Z,2026-12-18T13:02:19Z,60.4,@scalar/openapi-to-markdown,1.9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T14:02:46Z,2026-12-18T13:04:13Z,58.5,@scalar/api-reference-react,0.9.107,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T14:02:46Z,2026-12-18T13:22:20Z,40.4,@redocly/respect-core,0.0.0-snapshot.1797599991,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T14:02:48Z,2026-12-18T13:28:27Z,34.4,appium-uiautomator2-server,11.7.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T14:02:48Z,2026-12-18T13:38:33Z,24.3,appium-uiautomator2-server,11.7.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T14:02:49Z,2026-12-18T13:03:36Z,59.2,@scalar/asyncapi-to-markdown,0.2.25,OK,line,0,0,,GitHub Actions,True,True,30.0

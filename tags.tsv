@@ -210,7 +210,7 @@
 @ariakit/react-utils	439094ab5d	2026-11-27T05:00:24Z
 @arizeai/phoenix-client	b3e983dd01	2026-11-27T05:00:24Z
 @asamuzakjp/css-color	97d146d49b	2026-12-13T14:52:16.986Z
-@asamuzakjp/dom-selector	995277856b	2026-12-05T03:10:08Z
+@asamuzakjp/dom-selector	e5b7eec348	2026-12-18T13:35:45.911Z
 @asamuzakjp/generational-cache	06203882e6	2026-11-27T05:00:24Z
 @asamuzakjp/nwsapi	eff5d0d0cc	2026-11-27T05:00:24Z
 @assistant-ui/react-markdown	366fe20407	2026-12-18T08:52:50.769Z
@@ -1945,7 +1945,7 @@
 @redocly/mock-server	a174343307	2026-12-17T17:33:27.876Z
 @redocly/openapi-core	bea86b6eaf	2026-12-18T13:22:06.299Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
-@redocly/respect-core	41ba3e64e5	2026-12-18T12:13:28.800Z
+@redocly/respect-core	bea86b6eaf	2026-12-18T13:22:20.364Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
 @reductoai/portable-fonts	2d5d5e8113	2026-11-27T08:52:51Z
 @refinedev/nextjs-router	88a3ef782f	2026-11-27T08:52:51Z
@@ -2062,8 +2062,8 @@
 @scalar/analytics-client	62c215752a	2026-11-27T08:52:51Z
 @scalar/api-client	882d2e59a1	2026-12-18T13:05:46.073Z
 @scalar/api-reference	577db8b1ac	2026-12-18T13:11:04.992Z
-@scalar/api-reference-react	30e9e0518c	2026-12-16T12:55:38.935Z
-@scalar/asyncapi-to-markdown	58564c94e8	2026-12-16T12:52:29.167Z
+@scalar/api-reference-react	3437c15526	2026-12-18T13:04:13.786Z
+@scalar/asyncapi-to-markdown	0f738aae96	2026-12-18T13:03:36.020Z
 @scalar/blocks	c31cc92d2a	2026-12-18T13:04:11.566Z
 @scalar/cli	e5db91e298	2026-11-27T08:52:51Z
 @scalar/client-side-rendering	3300dbdb99	2026-12-18T13:01:26.500Z
@@ -2076,7 +2076,7 @@
 @scalar/nextjs-api-reference	bc20c92a2b	2026-12-16T12:51:17.927Z
 @scalar/oas-utils	343493cf00	2026-12-18T13:05:08.013Z
 @scalar/openapi-parser	f0a190f76f	2026-12-18T13:01:58.812Z
-@scalar/openapi-to-markdown	a2cc83fc84	2026-12-16T12:51:42.850Z
+@scalar/openapi-to-markdown	f61e6327be	2026-12-18T13:02:19.835Z
 @scalar/use-codemirror	dab7e970a1	2026-12-08T14:00:12.274Z
 @scalar/use-toasts	8dfdcf3a4e	2026-12-18T13:00:39.927Z
 @scaleleap/pg-format	b642f7bd9c	2026-11-27T08:52:51Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	e49192c930	2026-12-17T19:39:10.572Z
-appium-uiautomator2-server	ce5e5844d5	2026-12-17T11:07:59.135Z
+appium-uiautomator2-server	dd85972633	2026-12-18T13:38:33.329Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	409eea1063	2026-12-17T10:17:59.046Z
