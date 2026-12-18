@@ -20048,3 +20048,32 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T19:33:05Z,2026-12-18T18:50:21Z,42.7,@rushstack/rush-azure-storage-build-cache-plugin,5.183.0,OK,line,0,0,,microsoft1es,False,False,30.0
 2026-12-18T19:33:06Z,2026-12-18T19:19:05Z,14.0,@mintlify/cli,4.1.192,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-18T19:33:09Z,2026-12-18T18:51:08Z,42.0,@rushstack/rush-amazon-s3-build-cache-plugin,5.183.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-18T20:32:43Z,2026-12-18T19:29:05Z,63.6,lru-cache,11.6.2,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:32:44Z,2026-12-18T19:54:38Z,38.1,@aws-sdk/token-providers,3.1194.0,OK,line,0,0,,aws-sdk-bot,False,False,60.0
+2026-12-18T20:32:49Z,2026-12-18T19:55:25Z,37.4,@aws-sdk/client-s3,3.1194.0,OK,line,0,0,,aws-sdk-bot,False,False,60.0
+2026-12-18T20:32:58Z,2026-12-18T19:55:36Z,37.4,@aws-sdk/client-bedrock-runtime,3.1194.0,OK,line,0,0,,aws-sdk-bot,False,False,60.0
+2026-12-18T20:32:59Z,2026-12-18T18:50:52Z,102.1,@rushstack/rush-http-build-cache-plugin,5.183.0,OK,line,0,0,,microsoft1es,False,False,60.0
+2026-12-18T20:32:59Z,2026-12-18T19:58:14Z,34.7,@aws-sdk/client-config-service,3.1194.0,OK,line,0,0,,aws-sdk-bot,False,False,60.0
+2026-12-18T20:33:00Z,2026-12-18T19:14:52Z,78.1,mint,4.3.192,OK,line,0,0,,GitHub Actions,True,False,60.0
+2026-12-18T20:33:00Z,2026-12-18T19:42:36Z,50.4,@launchdarkly/openfeature-node-server,2.1.16,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:01Z,2026-12-18T19:31:41Z,61.3,@datadog/vite-plugin,3.5.7,OK,line,0,0,,GitHub Actions,True,False,60.0
+2026-12-18T20:33:04Z,2026-12-18T19:08:43Z,84.4,@better-auth/stripe,1.7.31,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:05Z,2026-12-18T18:31:48Z,121.3,@renovatebot/base-image,14.16.4,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:05Z,2026-12-18T18:55:06Z,98.0,@muse-code/sdk,1.5.1,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:05Z,2026-12-18T20:01:28Z,31.6,json-server,2.0.0-rc.3,OK,overall,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:10Z,2026-12-18T19:54:47Z,38.4,@aws-sdk/dsql-signer,3.1194.0,OK,line,0,0,,aws-sdk-bot,False,False,60.0
+2026-12-18T20:33:11Z,2026-12-18T19:08:38Z,84.6,@better-auth/electron,1.7.31,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:11Z,2026-12-18T19:26:26Z,66.8,@privy-io/expo,0.81.3,OK,line,0,0,,GitHub Actions,True,False,60.0
+2026-12-18T20:33:13Z,2026-12-18T19:41:25Z,51.8,@launchdarkly/node-server-sdk-redis,4.5.5,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:14Z,2026-12-18T19:19:19Z,73.9,@clerk/react-router,3.7.25-canary.v20261218191433,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:14Z,2026-12-18T19:32:24Z,60.8,@clerk/react-router,3.7.25-canary.v20261218192828,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:14Z,2026-12-18T20:06:29Z,26.7,@clerk/react-router,3.7.25-canary.v20261218200107,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:14Z,2026-12-18T20:17:37Z,15.6,@clerk/react-router,3.7.25-canary.v20261218201233,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:15Z,2026-12-18T19:10:58Z,82.3,@github/copilot-language-server-darwin-arm64,1.580.7,OK,line,0,0,,GitHub Actions,True,False,60.0
+2026-12-18T20:33:16Z,2026-12-18T20:00:46Z,32.5,@aws-sdk/client-secrets-manager,3.1194.0,OK,line,0,0,,aws-sdk-bot,False,False,60.0
+2026-12-18T20:33:16Z,2026-12-18T19:54:27Z,38.8,@aws-sdk/client-sqs,3.1194.0,OK,line,0,0,,aws-sdk-bot,False,False,60.0
+2026-12-18T20:33:17Z,2026-12-18T19:08:38Z,84.7,@better-auth/core,1.7.31,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:17Z,2026-12-18T19:08:40Z,84.6,better-auth,1.7.31,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:25Z,2026-12-18T19:08:15Z,85.2,@better-auth/telemetry,1.7.31,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:25Z,2026-12-18T19:07:47Z,85.6,@better-auth/drizzle-adapter,1.7.31,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-18T20:33:25Z,2026-12-18T19:07:51Z,85.6,@better-auth/memory-adapter,1.7.31,OK,line,0,0,,GitHub Actions,True,True,60.0
