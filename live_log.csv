@@ -19560,3 +19560,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T02:03:04Z,2026-12-18T01:45:38Z,17.4,expo-image,59.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-18T02:03:04Z,2026-12-18T01:10:00Z,53.1,@supabase/cli-linux-x64,3.8.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-18T02:03:04Z,2026-12-18T01:13:51Z,49.2,@supabase/cli-linux-x64,4.0.0-next.145,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:32:38Z,2026-12-18T00:55:59Z,96.6,slate-react,0.148.0-20261218005432,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:32:38Z,2026-12-18T01:04:04Z,88.6,slate-react,0.148.0-20261218010216,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:32:38Z,2026-12-18T01:18:57Z,73.7,slate-react,0.148.0-20261218011610,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:32:38Z,2026-12-18T01:36:05Z,56.6,slate-react,0.148.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:32:39Z,2026-12-18T00:57:59Z,94.7,@apollo/server,5.5.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:32:41Z,2026-12-18T01:04:52Z,87.8,eslint-plugin-jest-dom,5.12.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:32:42Z,2026-12-18T01:10:36Z,82.1,@supabase/cli-linux-x64-musl,3.8.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:32:42Z,2026-12-18T01:22:23Z,70.3,@supabase/cli-linux-x64-musl,4.0.0-next.145,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:32:42Z,2026-12-18T00:47:45Z,104.9,mastra,1.44.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:32:50Z,2026-12-18T01:13:49Z,79.0,@ckeditor/ckeditor5-image,0.0.0-nightly-20261218.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-18T02:32:52Z,2026-12-18T01:13:24Z,79.5,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261218.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-18T02:32:52Z,2026-12-18T01:13:38Z,79.2,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261218.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-18T02:32:54Z,2026-12-18T01:16:17Z,76.6,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261218.0,OK,line,0,0,,CircleCI,True,False,30.0

@@ -181,7 +181,7 @@
 @apollo/client-integration-nextjs	6a0a90c51d	2026-11-27T05:00:24Z
 @apollo/client-react-streaming	e3e6e7d156	2026-11-27T05:00:24Z
 @apollo/protobufjs	a32b878191	2026-11-27T05:00:24Z
-@apollo/server	7d09428284	2026-12-17T23:23:22.263Z
+@apollo/server	d790e127bc	2026-12-18T00:57:59.708Z
 @apollo/server-gateway-interface	6bf118c45a	2026-11-27T05:00:24Z
 @apollo/server-plugin-response-cache	9b97e74c13	2026-12-10T20:53:25.127Z
 @apollo/usage-reporting-protobuf	a2f819750e	2026-11-27T05:00:24Z
@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	05378332a0	2026-12-17T05:53:29.114Z
+@ckeditor/ckeditor5-easy-image	5409ca6d16	2026-12-18T01:16:17.026Z
 @ckeditor/ckeditor5-format-painter	5409ca6d16	2026-12-18T01:16:43.751Z
-@ckeditor/ckeditor5-image	05378332a0	2026-12-17T05:52:22.325Z
-@ckeditor/ckeditor5-markdown-gfm	05378332a0	2026-12-17T05:53:41.582Z
-@ckeditor/ckeditor5-remove-format	05378332a0	2026-12-17T05:51:57.398Z
+@ckeditor/ckeditor5-image	5409ca6d16	2026-12-18T01:13:49.621Z
+@ckeditor/ckeditor5-markdown-gfm	5409ca6d16	2026-12-18T01:13:38.316Z
+@ckeditor/ckeditor5-remove-format	5409ca6d16	2026-12-18T01:13:24.788Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -1365,7 +1365,7 @@
 @mastra/client-js	4753264803	2026-12-18T00:41:43.201Z
 @mastra/libsql	167dc21494	2026-12-18T00:40:40.694Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	c61e1b6d18	2026-12-18T00:40:41.642Z
+@mastra/pg	2a01107b1a	2026-12-18T00:40:41.642Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -2360,7 +2360,7 @@
 @supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
 @supabase/cli-linux-x64	5958472a8b	2026-12-18T01:13:51.246Z
-@supabase/cli-linux-x64-musl	4e377fae13	2026-12-17T22:11:31.754Z
+@supabase/cli-linux-x64-musl	5958472a8b	2026-12-18T01:22:23.807Z
 @supabase/gotrue-js	4c24441bc5	2026-12-15T12:43:27.146Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	e644bc7b7e	2026-12-15T12:43:10.745Z
@@ -4148,7 +4148,7 @@ eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
 eslint-plugin-jest	18bf0ad184	2026-12-18T01:03:05.683Z
-eslint-plugin-jest-dom	582f2bf6d3	2026-12-16T18:00:04.570Z
+eslint-plugin-jest-dom	545764b763	2026-12-18T01:04:52.865Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
 eslint-plugin-jsdoc	21b66a5f7d	2026-12-17T11:59:33.704Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	5da5f9b078	2026-12-10T19:21:19.338Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	25c2299e86	2026-12-17T23:59:07.379Z
+mastra	1d7dcf4997	2026-12-18T00:47:45.712Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -6303,7 +6303,7 @@ sitemap	ac96a18dcd	2026-11-28T01:43:37Z
 size-limit	c8ab3b7f8d	2026-11-28T01:43:37Z
 sjcl	886b91b3b2	2026-11-28T01:43:37Z
 slackify-markdown	db20a940e3	2026-11-29T01:35:38Z
-slate-react	e3a3af50ed	2026-12-18T00:37:43.926Z
+slate-react	a5c78f24fe	2026-12-18T01:36:05.147Z
 slate-react-placeholder	439094ab5d	2026-11-29T01:35:38Z
 sleep-promise	797e5869a2	2026-11-28T01:43:37Z
 slice-ansi	a829943a45	2026-11-28T01:43:37Z
