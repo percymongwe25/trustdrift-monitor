@@ -19894,3 +19894,26 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T16:03:15Z,2026-12-18T15:23:14Z,40.0,@supabase/cli-linux-x64,3.8.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-18T16:03:15Z,2026-12-18T15:10:24Z,52.9,@redocly/cli,2.97.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-18T16:03:17Z,2026-12-18T15:22:10Z,41.1,@supabase/cli-linux-x64-musl,3.8.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-18T16:32:45Z,2026-12-18T16:18:45Z,14.0,react-is,19.3.0-canary-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:45Z,2026-12-18T16:19:39Z,13.1,react-is,0.0.0-experimental-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:46Z,2026-12-18T16:18:16Z,14.5,react,19.3.0-canary-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:46Z,2026-12-18T16:21:13Z,11.6,react,0.0.0-experimental-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:47Z,2026-12-18T16:19:59Z,12.8,react-dom,19.3.0-canary-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:47Z,2026-12-18T16:21:25Z,11.4,react-dom,0.0.0-experimental-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:47Z,2026-12-18T16:16:43Z,16.1,eslint-plugin-react-hooks,7.1.1-canary-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:47Z,2026-12-18T16:18:07Z,14.7,eslint-plugin-react-hooks,0.0.0-experimental-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:48Z,2026-12-18T16:19:24Z,13.4,react-refresh,0.19.0-canary-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:48Z,2026-12-18T16:20:17Z,12.5,react-refresh,0.0.0-experimental-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:48Z,2026-12-18T16:23:53Z,8.9,@apidevtools/json-schema-ref-parser,16.1.8,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:48Z,2026-12-18T16:05:12Z,27.6,@dynamic-labs/sdk-api-core,0.247.0,OK,overall,0,0,,GitHub Actions,True,False,29.7
+2026-12-18T16:32:49Z,2026-12-18T15:54:36Z,38.2,@ts-safeql/sql-tag,6.0.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,29.7
+2026-12-18T16:32:49Z,2026-12-18T15:36:44Z,56.1,@astryxdesign/cli,0.7.29-canary.g48426b1,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:49Z,2026-12-18T16:32:39Z,0.2,@astryxdesign/cli,0.7.29-canary.gc85d362,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:51Z,2026-12-18T16:03:20Z,29.5,fastpriorityqueue,0.8.1,OK,overall,0,0,,lemire,False,False,29.7
+2026-12-18T16:32:53Z,2026-12-18T16:14:33Z,18.3,@notionhq/notion-mcp-server,2.7.0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:53Z,2026-12-18T16:02:23Z,30.5,@strapi/logger,0.0.0-experimental.cae987df4d319dc04197c1a3dc0c29850b45a4cb,OK,line,0,0,,bassel17,False,False,29.7
+2026-12-18T16:32:53Z,2026-12-18T16:15:22Z,17.5,@strapi/logger,0.0.0-experimental.9e323385afb930966909f78be316713440af68da,OK,line,0,0,,bassel17,False,False,29.7
+2026-12-18T16:32:53Z,2026-12-18T16:03:14Z,29.7,@strapi/typescript-utils,0.0.0-experimental.cae987df4d319dc04197c1a3dc0c29850b45a4cb,OK,line,0,0,,bassel17,False,False,29.7
+2026-12-18T16:32:53Z,2026-12-18T16:15:21Z,17.5,@strapi/typescript-utils,0.0.0-experimental.9e323385afb930966909f78be316713440af68da,OK,line,0,0,,bassel17,False,False,29.7
+2026-12-18T16:32:54Z,2026-12-18T16:27:27Z,5.4,@11ty/eleventy-dev-server,3.0.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T16:32:55Z,2026-12-18T16:29:22Z,3.5,turborepo-remote-cache,3.0.6,OK,line,0,0,,GitHub Actions,True,True,29.7
