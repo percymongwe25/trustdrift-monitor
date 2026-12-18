@@ -1048,7 +1048,7 @@
 @gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
-@github/copilot-language-server-darwin-arm64	eaefdbf6ce	2026-12-17T21:13:27.274Z
+@github/copilot-language-server-darwin-arm64	be2b4cf58e	2026-12-17T23:58:43.844Z
 @github/copilot-language-server-win32-x64	6a95053fa0	2026-11-27T05:00:24Z
 @github/markdown-toolbar-element	e1763e8a44	2026-11-27T05:00:24Z
 @glimmer/runtime	c7ca526cb9	2026-11-27T05:00:24Z
@@ -1205,7 +1205,7 @@
 @ioredis/as-callback	ada7a57f4e	2026-11-27T05:00:24Z
 @ioredis/commands	8faa8c5798	2026-11-27T05:00:24Z
 @ipld/dag-json	0810228540	2026-11-29T01:35:38Z
-@isaacs/nonrecursive-glob-match	15173f23f4	2026-12-17T22:53:10.926Z
+@isaacs/nonrecursive-glob-match	f94b0db227	2026-12-18T00:17:01.053Z
 @isaacs/ttlcache	ed4151df4f	2026-11-29T01:35:38Z
 @isomorphic-pgp/parser	32e66ce198	2026-11-27T05:00:24Z
 @istanbuljs/nyc-config-typescript	63498e83a9	2026-11-29T01:35:38Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	533fa9810a	2026-12-17T21:13:30.251Z
+@materializeinc/sql-pretty	fe6750d761	2026-12-18T00:06:29.474Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	25cd8dd73e	2026-12-16T12:12:08.244Z
 @platejs/math	149b9c1e42	2026-11-27T05:00:24Z
 @playwright/cli	abbe575b67	2026-12-17T23:35:03.346Z
-@playwright/test	8f2d6240e0	2026-12-17T23:42:38.333Z
+@playwright/test	e7812aef4a	2026-12-17T23:42:38.333Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	ef2d7e3ec5	2026-12-17T05:48:56.883Z
+next	475d1cb10f	2026-12-18T00:11:42.117Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	3cdcbceeaf	2026-12-17T23:43:04.519Z
+playwright	15beb8ff0f	2026-12-17T23:43:04.519Z
 playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
@@ -6974,7 +6974,7 @@ webcrypto-core	e9a6bc0206	2026-11-28T01:43:37Z
 webdriverio	3a9296719b	2026-11-28T01:43:37Z
 webextension-polyfill	f303d6216c	2026-11-28T01:43:37Z
 webflow-api	6f8b903d6d	2026-11-28T01:43:37Z
-webpack	f43545e98d	2026-11-28T01:43:37Z
+webpack	1b645229e1	2026-12-18T00:15:58.148Z
 webpack-assets-manifest	f2d1cc2913	2026-12-16T20:03:47.383Z
 webpack-bugsnag-plugins	6eaa7609eb	2026-11-28T01:43:37Z
 webpack-bundle-analyzer	f64875d8a4	2026-11-28T01:43:37Z

@@ -19515,3 +19515,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T00:03:08Z,2026-12-17T23:06:34Z,56.6,@vercel/cli-support,69.5.0-snapshot-0ca810f325d5,OK,line,0,0,,GitHub Actions,True,False,29.6
 2026-12-18T00:03:08Z,2026-12-17T23:35:45Z,27.4,@vercel/cli-support,69.5.0,OK,line,0,0,,GitHub Actions,True,False,29.6
 2026-12-18T00:03:08Z,2026-12-17T23:31:02Z,32.1,@astryxdesign/cli,0.7.29-canary.g101128b,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:32:51Z,2026-12-18T00:11:42Z,21.2,next,16.6.0-canary.25,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-18T00:33:13Z,2026-12-18T00:15:58Z,17.3,webpack,5.114.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-18T00:33:17Z,2026-12-18T00:17:01Z,16.3,@isaacs/nonrecursive-glob-match,1.1.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-18T00:33:17Z,2026-12-17T23:35:31Z,57.8,@materializeinc/sql-pretty,26.56.0-dev.0.26051,OK,line,0,0,,def-,False,False,30.1
+2026-12-18T00:33:17Z,2026-12-18T00:04:33Z,28.7,@materializeinc/sql-pretty,26.56.0-dev.0.26052,OK,line,0,0,,def-,False,False,30.1
+2026-12-18T00:33:17Z,2026-12-18T00:06:29Z,26.8,@materializeinc/sql-pretty,26.56.0-dev.0.26053,OK,line,0,0,,def-,False,False,30.1
+2026-12-18T00:33:18Z,2026-12-17T23:58:43Z,34.6,@github/copilot-language-server-darwin-arm64,1.580.6,OK,line,0,0,,GitHub Actions,True,False,30.1
