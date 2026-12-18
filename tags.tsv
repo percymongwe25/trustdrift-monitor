@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	f582914d6c	2026-12-18T07:46:50.001Z
-@clerk/react-router	1d8ce3142a	2026-12-18T07:31:38.489Z
+@clerk/react-router	2b7635f5fa	2026-12-18T07:47:11.544Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -549,7 +549,7 @@
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
 @cloudflare/vite-plugin	e53b1b8bee	2026-12-17T21:11:44.190Z
-@cloudflare/workers-types	b23785caf8	2026-12-17T05:06:25.367Z
+@cloudflare/workers-types	441c46245d	2026-12-18T08:48:17.029Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
 @codecov/vite-plugin	caea906e85	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	49c415891a	2026-12-18T02:43:30.411Z
+@materializeinc/sql-pretty	259cbf8689	2026-12-18T08:27:12.603Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -3045,10 +3045,10 @@
 @vue/cli-service	4534a9eb99	2026-11-27T08:52:51Z
 @vue/cli-shared-utils	4534a9eb99	2026-11-27T08:52:51Z
 @vue/compat	5b18479f93	2026-12-18T06:47:03.212Z
-@vue/compiler-core	5b18479f93	2026-12-18T06:46:04.660Z
-@vue/compiler-dom	5b18479f93	2026-12-18T06:47:01.197Z
-@vue/compiler-sfc	ab0e1cb4e6	2026-12-18T06:45:35.436Z
-@vue/compiler-ssr	5b18479f93	2026-12-18T06:48:09.961Z
+@vue/compiler-core	a5f79fdb7d	2026-12-18T08:34:59.117Z
+@vue/compiler-dom	a5f79fdb7d	2026-12-18T08:36:04.282Z
+@vue/compiler-sfc	d364117246	2026-12-18T08:36:10.986Z
+@vue/compiler-ssr	a5f79fdb7d	2026-12-18T08:35:45.706Z
 @vue/compiler-vapor	6c264ccc0a	2026-11-27T09:09:35Z
 @vue/compiler-vue2	9a2fcfb513	2026-11-29T01:35:38Z
 @vue/component-compiler	e1a34bd377	2026-11-29T01:35:38Z
@@ -3063,13 +3063,13 @@
 @vue/eslint-config-typescript	18c81e3533	2026-11-29T01:35:38Z
 @vue/language-core	757be9e11a	2026-12-17T08:50:00.992Z
 @vue/preload-webpack-plugin	0ff4cd303a	2026-11-29T01:35:38Z
-@vue/reactivity	5b18479f93	2026-12-18T06:45:21.824Z
+@vue/reactivity	a5f79fdb7d	2026-12-18T08:36:24.675Z
 @vue/reactivity-transform	470047c5b4	2026-11-27T08:52:51Z
-@vue/runtime-core	5b18479f93	2026-12-18T06:46:47.220Z
-@vue/runtime-dom	5b18479f93	2026-12-18T06:45:51.229Z
+@vue/runtime-core	a5f79fdb7d	2026-12-18T08:35:28.239Z
+@vue/runtime-dom	a5f79fdb7d	2026-12-18T08:36:34.160Z
 @vue/runtime-vapor	6c264ccc0a	2026-11-27T09:10:59Z
-@vue/server-renderer	5b18479f93	2026-12-18T06:45:33.869Z
-@vue/shared	fce8754fab	2026-12-18T06:46:29.654Z
+@vue/server-renderer	a5f79fdb7d	2026-12-18T08:35:40.854Z
+@vue/shared	2c6439513c	2026-12-18T08:38:16.903Z
 @vue/test-utils	6afe0389e6	2026-11-27T08:52:51Z
 @vue/vue3-jest	c5385fad61	2026-11-27T08:52:51Z
 @vue/web-component-wrapper	35fef34cb8	2026-11-27T08:52:51Z
@@ -3591,7 +3591,7 @@ builder-util	07cfdaff75	2026-12-06T16:25:07Z
 buildkite-test-collector	471c921508	2026-12-18T01:29:54.438Z
 builtin-status-codes	ada7a57f4e	2026-11-27T18:37:23Z
 bull-arena	b69d78c627	2026-11-27T18:37:23Z
-bullmq	39b1b12e3d	2026-12-16T05:19:01.618Z
+bullmq	6514250af6	2026-12-18T08:56:22.821Z
 bundle-require	3939af18b8	2026-11-29T01:35:38Z
 bunyamin	6c1513a85d	2026-11-29T01:35:38Z
 byline	db20a940e3	2026-11-29T01:35:38Z
@@ -4013,7 +4013,7 @@ ee-first	62c215752a	2026-11-29T01:35:38Z
 effect	918ee2c1e6	2026-12-06T19:50:15Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
-electron	37e8258d38	2026-12-18T04:13:53.593Z
+electron	e80d750f2d	2026-12-18T07:54:44.841Z
 electron-builder-squirrel-windows	b360588bc3	2026-12-06T16:26:21Z
 electron-updater-yaml	0fff78a841	2026-11-27T18:37:23Z
 electron-vite	027282e941	2026-11-27T18:37:23Z
@@ -6894,7 +6894,7 @@ vscode-languageserver-types	f720d0f20b	2026-11-28T01:43:37Z
 vscode-markdown-languageservice	73e0add001	2026-11-28T01:43:37Z
 vscode-tmgrammar-test	43b379714c	2026-11-28T01:43:37Z
 vsts-npm-auth	6b93f8c25b	2026-11-28T01:43:37Z
-vue	fb2f5dadb6	2026-12-18T06:47:08.562Z
+vue	ad1b684ac1	2026-12-18T08:39:27.114Z
 vue-bundle-renderer	b5ae3114a2	2026-11-28T01:43:37Z
 vue-class-component	61bd9a5341	2026-11-28T01:43:37Z
 vue-cli-plugin-vuetify	c465dc9c89	2026-11-28T01:43:37Z

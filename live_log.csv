@@ -19684,3 +19684,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T08:32:44Z,2026-12-18T07:42:11Z,50.6,@iconify/json,2.2.571,OK,line,0,0,,cyberalien,False,False,30.0
 2026-12-18T08:32:45Z,2026-12-18T07:49:13Z,43.5,@angular/fire,22.0.1-canary.20261218073951.sha-357d00f,OK,line,0,0,,google-wombot,False,False,30.0
 2026-12-18T08:32:46Z,2026-12-18T07:39:45Z,53.0,@prisma/orm-family-sql,8.0.1-dev.112,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T09:02:58Z,2026-12-18T08:38:16Z,24.7,@vue/shared,3.6.0-rc.20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:02:58Z,2026-12-18T08:34:59Z,28.0,@vue/compiler-core,3.6.0-rc.20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:02:59Z,2026-12-18T08:36:04Z,26.9,@vue/compiler-dom,3.6.0-rc.20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:02:59Z,2026-12-18T08:36:10Z,26.8,@vue/compiler-sfc,3.6.0-rc.20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:03:00Z,2026-12-18T08:35:45Z,27.2,@vue/compiler-ssr,3.6.0-rc.20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:03:00Z,2026-12-18T08:36:24Z,26.6,@vue/reactivity,3.6.0-rc.20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:03:00Z,2026-12-18T08:39:27Z,23.6,vue,3.6.0-rc.20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:03:00Z,2026-12-18T08:36:34Z,26.4,@vue/runtime-dom,3.6.0-rc.20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:03:00Z,2026-12-18T08:35:28Z,27.5,@vue/runtime-core,3.6.0-rc.20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:03:01Z,2026-12-18T08:35:40Z,27.3,@vue/server-renderer,3.6.0-rc.20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:03:01Z,2026-12-18T07:47:11Z,75.8,@clerk/react-router,3.7.24-canary.v20261218074219,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:03:01Z,2026-12-18T08:27:12Z,35.8,@materializeinc/sql-pretty,26.57.0-dev.0.26056,OK,line,0,0,,def-,False,False,30.3
+2026-12-18T09:03:02Z,2026-12-18T08:48:17Z,14.8,@cloudflare/workers-types,5.20261217.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:03:02Z,2026-12-18T08:56:22Z,6.7,bullmq,6.7.16,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T09:03:03Z,2026-12-18T07:54:44Z,68.3,electron,44.13.3,OK,line,0,0,,electron-nightly,False,False,30.3
