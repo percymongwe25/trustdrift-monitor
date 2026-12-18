@@ -19989,3 +19989,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T18:32:51Z,2026-12-18T16:37:56Z,114.9,@web/dev-server-rollup,1.0.2,OK,overall,0,0,,GitHub Actions,True,True,17.2
 2026-12-18T18:32:52Z,2026-12-18T16:58:33Z,94.3,turborepo-remote-cache,3.0.7,OK,line,0,0,,GitHub Actions,True,True,17.2
 2026-12-18T18:32:53Z,2026-12-18T17:29:24Z,63.5,@argos-ci/cli,7.4.0,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T19:02:43Z,2026-12-18T18:39:26Z,23.3,@babel/parser,7.29.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:43Z,2026-12-18T18:39:46Z,23.0,@babel/parser,8.1.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:44Z,2026-12-18T18:25:43Z,37.0,argparse,3.0.5,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-18T19:02:44Z,2026-12-18T18:39:24Z,23.3,@babel/core,7.29.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:44Z,2026-12-18T18:39:44Z,23.0,@babel/core,8.1.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:45Z,2026-12-18T18:47:23Z,15.4,@tanstack/react-query,5.108.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:46Z,2026-12-18T17:21:13Z,101.6,@clerk/react-router,3.7.25-canary.v20261218171619,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:46Z,2026-12-18T17:21:24Z,101.4,@clerk/react-router,3.7.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:46Z,2026-12-18T18:50:08Z,12.6,@clerk/react-router,3.7.25-canary.v20261218184549,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:47Z,2026-12-18T17:06:58Z,115.8,uuid-mongodb,3.0.0,OK,overall,0,0,,cdimascio,False,False,30.0
+2026-12-18T19:02:47Z,2026-12-18T18:46:07Z,16.7,@tanstack/react-query-devtools,5.108.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:48Z,2026-12-18T18:47:25Z,15.4,@tanstack/query-devtools,5.108.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:49Z,2026-12-18T18:05:47Z,57.0,@tiptap/extension-image,3.35.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:49Z,2026-12-18T17:42:54Z,79.9,vue-router,5.7.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:51Z,2026-12-18T18:07:13Z,55.6,builder-util,27.0.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:52Z,2026-12-18T17:36:53Z,86.0,@solid-primitives/event-listener,3.0.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:52Z,2026-12-18T18:07:28Z,55.4,dmg-builder,27.0.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:54Z,2026-12-18T18:26:45Z,36.1,@apollo/client,4.3.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:56Z,2026-12-18T18:21:00Z,41.9,supabase,3.8.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:02:56Z,2026-12-18T18:29:42Z,33.2,supabase,4.0.0-next.150,OK,line,0,0,,GitHub Actions,True,True,30.0

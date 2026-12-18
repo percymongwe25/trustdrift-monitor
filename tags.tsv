@@ -177,7 +177,7 @@
 @apimatic/proxy	82a107aca2	2026-11-27T05:00:24Z
 @apm-js-collab/code-transformer	6eb4b00c64	2026-11-27T05:00:24Z
 @apollo/cache-control-types	f24908651f	2026-11-27T05:00:24Z
-@apollo/client	38a792f715	2026-12-17T04:07:40.698Z
+@apollo/client	39b572c89f	2026-12-18T18:26:45.714Z
 @apollo/client-integration-nextjs	6a0a90c51d	2026-11-27T05:00:24Z
 @apollo/client-react-streaming	e3e6e7d156	2026-11-27T05:00:24Z
 @apollo/protobufjs	a32b878191	2026-11-27T05:00:24Z
@@ -339,7 +339,7 @@
 @azure/web-pubsub-client	db037c2a1c	2026-11-27T05:00:24Z
 @babel/cli	0a6f7e2fe3	2026-12-15T15:11:49.742Z
 @babel/compat-data	13ce8d921e	2026-12-11T15:04:35.565Z
-@babel/core	69f27edd5f	2026-12-15T15:11:16.076Z
+@babel/core	f87971fc5b	2026-12-18T18:39:44.876Z
 @babel/eslint-parser	c79aed6fc9	2026-12-15T15:11:50.353Z
 @babel/eslint-plugin	1de27711cb	2026-12-02T17:27:05Z
 @babel/helper-builder-binary-assignment-operator-visitor	d59e997348	2026-11-27T05:00:24Z
@@ -355,7 +355,7 @@
 @babel/helper-validator-option	8ff274bf7e	2026-12-02T17:26:49Z
 @babel/helpers	53bce7b291	2026-12-15T15:27:55.885Z
 @babel/node	8ff274bf7e	2026-12-02T17:26:40Z
-@babel/parser	e10910aba8	2026-12-15T15:11:33.116Z
+@babel/parser	51279f24a9	2026-12-18T18:39:46.072Z
 @babel/plugin-bugfix-safari-rest-destructuring-rhs-array	564d054af4	2026-12-02T17:14:54Z
 @babel/plugin-syntax-async-generators	f67fc55c31	2026-11-27T05:00:24Z
 @babel/plugin-syntax-typescript	8ff274bf7e	2026-12-02T17:20:49Z
@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	844fb84d98	2026-12-18T17:22:02.685Z
-@clerk/react-router	3df94c556d	2026-12-18T17:01:16.380Z
+@clerk/react-router	996c4af1cc	2026-12-18T18:50:08.836Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -2197,7 +2197,7 @@
 @solana/subscribable	eeb6da7567	2026-12-18T17:43:28.419Z
 @solana/web3.js	9237664d18	2026-11-27T08:52:51Z
 @solid-primitives/event-bus	9c15b37ca5	2026-12-01T03:23:39Z
-@solid-primitives/event-listener	d02dd6bf63	2026-12-01T03:23:38Z
+@solid-primitives/event-listener	1351bb0907	2026-12-18T17:36:53.516Z
 @solid-primitives/static-store	8a8de24601	2026-12-12T12:12:13.191Z
 @solidity-parser/parser	23ffbeeb57	2026-11-27T08:52:51Z
 @solidjs/babel-plugin	92c71e14d1	2026-12-06T10:15:49Z
@@ -2452,11 +2452,11 @@
 @tanstack/nitro-v2-vite-plugin	4a785bd963	2026-11-27T08:52:51Z
 @tanstack/offline-transactions	3da1a629af	2026-11-27T08:52:51Z
 @tanstack/query-db-collection	04a578ba2e	2026-12-16T16:31:33.525Z
-@tanstack/query-devtools	324d821801	2026-12-17T14:57:04.017Z
+@tanstack/query-devtools	bd15edf696	2026-12-18T18:47:25.731Z
 @tanstack/react-db	d629ff4127	2026-12-16T16:30:22.517Z
 @tanstack/react-form	70fc854ea9	2026-12-13T21:06:40.152Z
-@tanstack/react-query	a5782b5053	2026-12-17T14:59:06.332Z
-@tanstack/react-query-devtools	37d9b32441	2026-12-17T14:55:18.529Z
+@tanstack/react-query	18a3663d44	2026-12-18T18:47:23.942Z
+@tanstack/react-query-devtools	8c07751a20	2026-12-18T18:46:07.450Z
 @tanstack/react-router	fc718e4ff5	2026-12-05T18:59:55Z
 @tanstack/react-router-devtools	1c22ff1e5a	2026-12-05T18:58:31Z
 @tanstack/react-router-ssr-query	47cd0215ef	2026-11-27T08:52:51Z
@@ -2543,7 +2543,7 @@
 @tippyjs/react	328e6a18a6	2026-11-27T08:52:51Z
 @tiptap/extension-color	92416a4640	2026-12-07T07:58:04Z
 @tiptap/extension-file-handler	09bb2c8dd4	2026-12-18T18:06:56.400Z
-@tiptap/extension-image	92416a4640	2026-12-07T07:58:35Z
+@tiptap/extension-image	0361b38817	2026-12-18T18:05:47.266Z
 @tiptap/extension-mathematics	09bb2c8dd4	2026-12-18T18:05:45.719Z
 @tiptap/html	92416a4640	2026-12-07T07:58:14Z
 @tiptap/markdown	f144b22343	2026-12-07T07:58:45Z
@@ -3282,7 +3282,7 @@ apps	409eea1063	2026-12-17T10:17:59.046Z
 archiver-zip-encrypted	0ff4cd303a	2026-11-29T01:35:38Z
 archy	b642f7bd9c	2026-11-27T08:52:51Z
 arg	d1e793fb35	2026-11-29T01:35:38Z
-argparse	91c4974e2d	2026-11-27T08:52:51Z
+argparse	91bde58963	2026-12-18T18:25:43.426Z
 args-tokenizer	b3a51962bf	2026-11-27T08:52:51Z
 argue-cli	9237664d18	2026-11-27T08:52:51Z
 arr-diff	1e2a2dc6ff	2026-11-27T08:52:51Z
@@ -3587,7 +3587,7 @@ buffer-builder	86216e164a	2026-11-27T18:37:23Z
 buffer-image-size	180b334e1a	2026-11-27T18:37:23Z
 buildcheck	05cb237f7b	2026-11-27T18:37:23Z
 builder-pattern	4492737c0e	2026-11-27T18:37:23Z
-builder-util	07cfdaff75	2026-12-06T16:25:07Z
+builder-util	1430b92a96	2026-12-18T18:07:13.631Z
 buildkite-test-collector	471c921508	2026-12-18T01:29:54.438Z
 builtin-status-codes	ada7a57f4e	2026-11-27T18:37:23Z
 bull-arena	b69d78c627	2026-11-27T18:37:23Z
@@ -3965,7 +3965,7 @@ director	a32b878191	2026-11-27T18:37:23Z
 dirty-chai	7bd9245c23	2026-11-27T18:37:23Z
 discord-api-types	76bf34a384	2026-12-18T11:53:13.875Z
 dmd	c77fe0b58f	2026-11-27T18:37:23Z
-dmg-builder	b360588bc3	2026-12-06T16:25:24Z
+dmg-builder	e42e757e2d	2026-12-18T18:07:28.830Z
 dns-over-http-resolver	66e12d5943	2026-11-27T18:37:23Z
 do-not-zip	b642f7bd9c	2026-11-27T18:37:23Z
 doc-path	d683f15023	2026-12-18T03:27:01.818Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	7ddcafdfaf	2026-12-18T07:37:46.433Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	9cb0af6d87	2026-12-18T16:46:45.903Z
+supabase	cc0c352b23	2026-12-18T18:29:42.133Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6797,7 +6797,7 @@ utility-types	464e519480	2026-11-29T01:35:38Z
 utilium	3826af8bd2	2026-12-14T20:08:04.346Z
 uuid	1954530fb9	2026-11-29T01:35:38Z
 uuid-by-string	90147a7ff5	2026-12-04T22:04:17Z
-uuid-mongodb	b1f6642275	2026-11-29T01:35:38Z
+uuid-mongodb	ada7a57f4e	2026-12-18T17:06:58.367Z
 uuid-parse	f24908651f	2026-11-29T01:35:38Z
 uuid-random	e4fafcf5f3	2026-11-29T01:35:38Z
 uuid-validate	5bab216e70	2026-11-29T01:35:38Z
@@ -6937,7 +6937,7 @@ vue-quill-editor	68fe4db304	2026-11-28T01:43:37Z
 vue-recaptcha	b7e5d8a1c2	2026-11-28T01:43:37Z
 vue-recaptcha-v3	8ba95b50ef	2026-11-28T01:43:37Z
 vue-resizable	970a8897c5	2026-11-28T01:43:37Z
-vue-router	146c29f49f	2026-12-17T21:09:10.201Z
+vue-router	9e2b3edaea	2026-12-18T17:42:54.230Z
 vue-router-mock	3de527eb58	2026-11-28T01:43:37Z
 vue-runtime-helpers	0fff78a841	2026-11-28T01:43:37Z
 vue-server-renderer	a50b8d1e38	2026-11-28T01:43:37Z
