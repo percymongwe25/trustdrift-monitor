@@ -19600,3 +19600,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T03:33:02Z,2026-12-18T03:07:58Z,25.1,@vitejs/plugin-vue-jsx,5.1.8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-18T03:33:02Z,2026-12-18T03:27:01Z,6.0,doc-path,4.3.0,OK,line,0,0,,mrodrig,False,False,30.0
 2026-12-18T03:33:02Z,2026-12-18T03:31:38Z,1.4,@docusaurus/logger,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:43Z,2026-12-18T03:36:00Z,26.7,sax,2.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:43Z,2026-12-18T03:33:35Z,29.1,@docusaurus/plugin-content-pages,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:45Z,2026-12-18T03:33:32Z,29.2,@docusaurus/plugin-content-blog,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:46Z,2026-12-18T03:34:05Z,28.7,@docusaurus/plugin-sitemap,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:47Z,2026-12-18T03:32:56Z,29.9,@docusaurus/plugin-google-gtag,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:47Z,2026-12-18T03:34:44Z,28.1,@docusaurus/plugin-debug,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:48Z,2026-12-18T03:32:22Z,30.4,@docusaurus/bundler,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:49Z,2026-12-18T03:32:13Z,30.6,@docusaurus/babel,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:49Z,2026-12-18T03:33:39Z,29.2,@docusaurus/plugin-svgr,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:49Z,2026-12-18T03:32:47Z,30.0,@docusaurus/plugin-css-cascade-layers,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:50Z,2026-12-18T03:17:09Z,45.7,@prisma/cli-engine,0.12.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:50Z,2026-12-18T03:54:09Z,8.7,@prisma/cli-engine,0.12.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:50Z,2026-12-18T03:32:41Z,30.2,@astryxdesign/cli,0.7.29-canary.g22d1d7c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:02:51Z,2026-12-18T03:41:31Z,21.3,react-native-css,0.0.0-nightly.f4c68a5,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-18T04:02:52Z,2026-12-18T03:32:39Z,30.2,@docusaurus/plugin-client-redirects,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
