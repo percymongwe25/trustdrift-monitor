@@ -19799,3 +19799,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T12:32:58Z,2026-12-18T12:12:14Z,20.7,@materializeinc/sql-pretty,26.57.0-dev.0.26060,OK,line,0,0,,def-,False,False,30.2
 2026-12-18T12:32:59Z,2026-12-18T12:13:14Z,19.8,@redocly/openapi-core,0.0.0-snapshot.1797595858,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-18T12:33:00Z,2026-12-18T12:18:03Z,14.9,@redocly/cli,0.0.0-snapshot.1797595858,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-18T12:45:28Z,2026-12-18T12:37:55Z,7.6,@supabase/cli-linux-x64-musl,3.8.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-18T12:45:28Z,2026-12-18T12:42:29Z,3.0,@supabase/cli-linux-x64-musl,4.0.0-next.147,OK,line,0,0,,GitHub Actions,True,True,12.5
