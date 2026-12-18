@@ -19967,3 +19967,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T18:02:55Z,2026-12-18T16:56:54Z,66.0,@zag-js/image-cropper,1.49.5,OK,line,0,0,,segunadebayo,False,False,29.9
 2026-12-18T18:15:50Z,2026-12-18T18:06:09Z,9.7,@tiptap/react,3.35.3,OK,line,0,0,,GitHub Actions,True,True,12.9
 2026-12-18T18:15:51Z,2026-12-18T16:56:03Z,79.8,@zag-js/date-input,1.49.5,OK,line,0,0,,segunadebayo,False,False,12.9
+2026-12-18T18:32:42Z,2026-12-18T17:44:37Z,48.1,openai,7.79.0,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:43Z,2026-12-18T17:11:36Z,81.1,@stryker-mutator/typescript-checker,10.2.0,OK,overall,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:43Z,2026-12-18T16:28:41Z,124.0,@redocly/respect-core,0.0.0-snapshot.1797611221,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:45Z,2026-12-18T18:06:56Z,25.8,@tiptap/extension-file-handler,3.35.3,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:45Z,2026-12-18T18:05:45Z,27.0,@tiptap/extension-mathematics,3.35.3,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:45Z,2026-12-18T16:48:40Z,104.1,@neon/config,1.17.0,OK,line,0,0,,GitHub Actions,True,False,17.2
+2026-12-18T18:32:45Z,2026-12-18T18:07:45Z,25.0,@tiptap/static-renderer,3.35.3,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:46Z,2026-12-18T17:45:16Z,47.5,@openai/codex-responses-api-proxy,0.180.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:46Z,2026-12-18T17:43:04Z,49.7,@netlify/cache,4.2.5,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:46Z,2026-12-18T17:29:44Z,63.0,@argos-ci/api-client,0.43.0,OK,overall,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:47Z,2026-12-18T17:44:40Z,48.1,@vercel/cli-support,69.5.1-snapshot-d9a543d85910,OK,line,0,1,maint_added,GitHub Actions,True,False,17.2
+2026-12-18T18:32:47Z,2026-12-18T18:06:52Z,25.9,@vercel/cli-support,69.5.1,OK,line,0,0,,GitHub Actions,True,False,17.2
+2026-12-18T18:32:47Z,2026-12-18T17:55:12Z,37.6,re-reselect,6.1.0,OK,overall,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:47Z,2026-12-18T17:43:46Z,49.0,@netlify/server-dev,0.1.14,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:47Z,2026-12-18T17:37:01Z,55.8,@astryxdesign/cli,0.7.29-canary.gf869ba6,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:47Z,2026-12-18T17:48:39Z,44.1,@astryxdesign/cli,0.7.29,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:49Z,2026-12-18T17:59:14Z,33.6,@stripe/formspec-build,0.1.0-alpha.77,OK,line,0,1,maint_added,GitHub Actions,True,False,17.2
+2026-12-18T18:32:49Z,2026-12-18T17:14:42Z,78.1,@prismicio/client,7.24.0-pr.516.4b0d9a9,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:49Z,2026-12-18T17:18:22Z,74.5,@prismicio/client,7.24.0-canary.3d10968,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:51Z,2026-12-18T16:37:56Z,114.9,@web/dev-server-rollup,1.0.2,OK,overall,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:52Z,2026-12-18T16:58:33Z,94.3,turborepo-remote-cache,3.0.7,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-18T18:32:53Z,2026-12-18T17:29:24Z,63.5,@argos-ci/cli,7.4.0,OK,line,0,0,,GitHub Actions,True,True,17.2
