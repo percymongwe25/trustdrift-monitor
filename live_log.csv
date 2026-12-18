@@ -19917,3 +19917,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T16:32:53Z,2026-12-18T16:15:21Z,17.5,@strapi/typescript-utils,0.0.0-experimental.9e323385afb930966909f78be316713440af68da,OK,line,0,0,,bassel17,False,False,29.7
 2026-12-18T16:32:54Z,2026-12-18T16:27:27Z,5.4,@11ty/eleventy-dev-server,3.0.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-18T16:32:55Z,2026-12-18T16:29:22Z,3.5,turborepo-remote-cache,3.0.6,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T17:02:47Z,2026-12-18T16:53:48Z,9.0,@prisma/orm-family-sql,8.0.1-dev.123,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-18T17:02:47Z,2026-12-18T16:55:21Z,7.4,@duffel/api,4.33.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-18T17:02:47Z,2026-12-18T16:21:00Z,41.8,@clerk/react-router,3.7.24-canary.v20261218161537,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-18T17:02:47Z,2026-12-18T16:39:31Z,23.3,@clerk/react-router,3.7.24-canary.v20261218163231,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-18T17:02:47Z,2026-12-18T17:01:16Z,1.5,@clerk/react-router,3.7.24-canary.v20261218165555,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-18T17:02:48Z,2026-12-18T16:56:28Z,6.3,@materializeinc/sql-pretty,26.57.0-dev.0.26070,OK,line,0,0,,def-,False,False,29.9
+2026-12-18T17:02:49Z,2026-12-18T16:19:19Z,43.5,react-reconciler,0.34.0-canary-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-18T17:02:49Z,2026-12-18T16:20:43Z,42.1,react-reconciler,0.0.0-experimental-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-18T17:02:49Z,2026-12-18T16:48:59Z,13.8,ssh2,2.0.0,OK,overall,0,0,,mscdex,False,False,29.9
+2026-12-18T17:02:49Z,2026-12-18T16:29:47Z,33.0,@redocly/openapi-core,0.0.0-snapshot.1797611221,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-18T17:02:50Z,2026-12-18T16:20:25Z,42.4,react-test-renderer,0.0.0-experimental-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-18T17:02:50Z,2026-12-18T16:22:31Z,40.3,react-test-renderer,19.3.0-canary-ad68f00c-20261219,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-18T17:02:50Z,2026-12-18T16:46:45Z,16.1,supabase,4.0.0-next.149,OK,line,0,0,,GitHub Actions,True,True,29.9
