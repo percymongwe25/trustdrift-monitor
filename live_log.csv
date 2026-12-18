@@ -19615,3 +19615,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T04:02:50Z,2026-12-18T03:32:41Z,30.2,@astryxdesign/cli,0.7.29-canary.g22d1d7c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-18T04:02:51Z,2026-12-18T03:41:31Z,21.3,react-native-css,0.0.0-nightly.f4c68a5,OK,line,0,0,,onlydans,False,False,30.0
 2026-12-18T04:02:52Z,2026-12-18T03:32:39Z,30.2,@docusaurus/plugin-client-redirects,4.0.0-canary-7253-6ad49f5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T04:33:03Z,2026-12-18T04:28:59Z,4.1,openapi-jsonschema-parameters,13.0.1,OK,overall,0,0,,jsdevel,False,False,30.3
+2026-12-18T04:33:03Z,2026-12-18T03:36:45Z,56.3,electron,43.10.1,OK,line,0,0,,electron-nightly,False,False,30.3
+2026-12-18T04:33:03Z,2026-12-18T04:13:53Z,19.2,electron,45.8.2,OK,line,0,0,,electron-nightly,False,False,30.3
+2026-12-18T04:33:04Z,2026-12-18T04:01:57Z,31.1,@module-federation/webpack-bundler-runtime,0.0.0-feat-enhanced-runtime-unification-20261218035725,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T04:33:04Z,2026-12-18T04:14:58Z,18.1,viem,0.0.0-pr-5905-946c59e,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T04:33:06Z,2026-12-18T04:03:16Z,29.8,@module-federation/manifest,0.0.0-feat-enhanced-runtime-unification-20261218035725,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T04:33:07Z,2026-12-18T04:02:06Z,31.0,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261218035725,OK,line,0,0,,GitHub Actions,True,True,30.3
