@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	5cc2dc46c3	2026-12-17T18:55:40.356Z
+@clerk/react	f582914d6c	2026-12-18T07:46:50.001Z
 @clerk/react-router	1d8ce3142a	2026-12-18T07:31:38.489Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1161,7 +1161,7 @@
 @iconify-json/heroicons	d6dc4b8c41	2026-11-27T05:00:24Z
 @iconify-json/ic	60d52f5ef1	2026-11-27T05:00:24Z
 @iconify-json/logos	19d58bba50	2026-11-27T05:00:24Z
-@iconify-json/lucide	70ef822ece	2026-12-16T07:29:18.851Z
+@iconify-json/lucide	0fae42d792	2026-12-18T07:15:41.002Z
 @iconify-json/material-symbols	ccb951e99b	2026-12-13T07:04:35.352Z
 @iconify-json/mdi	861396b7e7	2026-11-27T05:00:24Z
 @iconify-json/mingcute	e7485b1968	2026-11-27T05:00:24Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	b50fe9cea4	2026-12-18T06:57:58.390Z
+@openclaw/brave-plugin	b9dc0d8a9b	2026-12-18T07:53:24.374Z
 @openclaw/proxyline	71a683c6a7	2026-11-29T01:35:38Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	9c00bc7889	2026-12-07T09:32:53Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	ba9b5f6e97	2026-12-17T14:10:28.430Z
+groq	a6a784a25b	2026-12-18T07:10:20.906Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -4645,7 +4645,7 @@ hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
 hyperframes	3ffab50996	2026-12-15T11:23:53.160Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
-i18next-cli	4d7aeed1d5	2026-12-11T08:20:10.872Z
+i18next-cli	4e8bd505a7	2026-12-18T07:19:03.225Z
 i18next-http-backend	4a094a52de	2026-12-11T08:20:03.371Z
 i18next-http-middleware	f35a22df9b	2026-12-04T12:19:53Z
 i18next-icu	d9bfb8a513	2026-11-27T18:37:23Z
