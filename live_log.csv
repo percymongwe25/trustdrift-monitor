@@ -19793,3 +19793,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T12:03:09Z,2026-12-18T11:46:56Z,16.2,@mastra/client-js,1.66.2-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-18T12:03:09Z,2026-12-18T11:38:24Z,24.7,@vercel/cli-support,69.5.1-snapshot-dc973e2d6b64,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-18T12:03:10Z,2026-12-18T11:34:13Z,28.9,@astryxdesign/cli,0.7.29-canary.g63f041f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T12:32:58Z,2026-12-18T12:01:57Z,31.0,@prisma/orm-family-sql,8.0.1-dev.118,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-18T12:32:58Z,2026-12-18T12:12:41Z,20.3,@progress/kendo-react-dateinputs,18.2.0-develop.2,OK,line,0,0,,GitHub Actions,True,False,30.2
+2026-12-18T12:32:58Z,2026-12-18T12:10:16Z,22.7,@materializeinc/sql-pretty,26.57.0-dev.0.26061,OK,line,0,0,,def-,False,False,30.2
+2026-12-18T12:32:58Z,2026-12-18T12:12:14Z,20.7,@materializeinc/sql-pretty,26.57.0-dev.0.26060,OK,line,0,0,,def-,False,False,30.2
+2026-12-18T12:32:59Z,2026-12-18T12:13:14Z,19.8,@redocly/openapi-core,0.0.0-snapshot.1797595858,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-18T12:33:00Z,2026-12-18T12:18:03Z,14.9,@redocly/cli,0.0.0-snapshot.1797595858,OK,line,0,0,,GitHub Actions,True,True,30.2
