@@ -19486,3 +19486,32 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-17T23:33:07Z,2026-12-17T23:25:22Z,7.8,oxlint-tsgolint,7.1.2000,OK,line,0,0,,GitHub Actions,True,True,30.4
 2026-12-17T23:33:07Z,2026-12-17T22:32:17Z,60.8,electron,46.0.0-beta.6,OK,line,0,0,,electron-nightly,False,False,30.4
 2026-12-17T23:33:07Z,2026-12-17T23:22:31Z,10.6,@trpc/server,11.37.1,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-18T00:02:40Z,2026-12-17T23:43:04Z,19.6,playwright,1.66.1,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:41Z,2026-12-17T23:42:38Z,20.1,@playwright/test,1.66.1,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:43Z,2026-12-17T23:47:42Z,15.0,@next/env,16.6.0-canary.25,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:43Z,2026-12-17T23:47:00Z,15.7,@next/eslint-plugin-next,16.6.0-canary.25,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:44Z,2026-12-17T23:47:27Z,15.3,eslint-config-next,16.6.0-canary.25,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:45Z,2026-12-17T23:22:00Z,40.8,@trpc/client,11.37.1,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:46Z,2026-12-17T23:46:44Z,16.0,@next/bundle-analyzer,16.6.0-canary.25,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:47Z,2026-12-17T22:58:31Z,64.3,@vercel/gatsby-plugin-vercel-builder,2.2.102-snapshot-0ca810f325d5,OK,line,0,0,,GitHub Actions,True,False,29.6
+2026-12-18T00:02:47Z,2026-12-17T23:29:42Z,33.1,@vercel/gatsby-plugin-vercel-builder,2.2.102,OK,line,0,0,,GitHub Actions,True,False,29.6
+2026-12-18T00:02:47Z,2026-12-17T23:23:22Z,39.4,@apollo/server,6.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:48Z,2026-12-17T23:41:03Z,21.8,@readme/openapi-parser,12.0.1,OK,overall,0,0,,jonursenbach,False,False,29.6
+2026-12-18T00:02:49Z,2026-12-17T23:35:03Z,27.8,@playwright/cli,0.1.27,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:49Z,2026-12-17T23:52:33Z,10.3,@mastra/pg,1.41.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:50Z,2026-12-17T23:10:26Z,52.4,@pulumi/docker-build,0.1.0-alpha.1797547534,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:50Z,2026-12-17T23:33:41Z,29.1,@pulumi/docker-build,0.1.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:50Z,2026-12-17T23:49:48Z,13.0,@pulumi/docker-build,0.1.0-alpha.1797549788,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:50Z,2026-12-17T23:59:07Z,3.7,mastra,1.44.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:58Z,2026-12-17T23:42:53Z,20.1,react-native-enriched-markdown,1.3.0-nightly-20261217-fdb884efb,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:02:58Z,2026-12-17T23:47:18Z,15.7,verdaccio,6.11.5,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:03:02Z,2026-12-17T23:02:02Z,61.0,@verdaccio/logger,8.1.10,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:03:02Z,2026-12-17T23:05:06Z,57.9,@openai/codex-responses-api-proxy,0.179.0,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:03:03Z,2026-12-17T23:50:58Z,12.1,@mintlify/cli,4.1.191,OK,line,0,0,,GitHub Actions,True,False,29.6
+2026-12-18T00:03:06Z,2026-12-17T23:52:31Z,10.6,@mastra/libsql,1.35.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:03:06Z,2026-12-17T23:46:06Z,17.0,mint,4.3.191,OK,line,0,0,,GitHub Actions,True,False,29.6
+2026-12-18T00:03:07Z,2026-12-17T23:42:33Z,20.6,@renovatebot/base-image,14.16.0,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:03:07Z,2026-12-17T23:52:02Z,11.1,@mastra/client-js,1.66.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-18T00:03:08Z,2026-12-17T23:06:34Z,56.6,@vercel/cli-support,69.5.0-snapshot-0ca810f325d5,OK,line,0,0,,GitHub Actions,True,False,29.6
+2026-12-18T00:03:08Z,2026-12-17T23:35:45Z,27.4,@vercel/cli-support,69.5.0,OK,line,0,0,,GitHub Actions,True,False,29.6
+2026-12-18T00:03:08Z,2026-12-17T23:31:02Z,32.1,@astryxdesign/cli,0.7.29-canary.g101128b,OK,line,0,0,,GitHub Actions,True,True,29.6
