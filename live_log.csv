@@ -19533,3 +19533,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T01:02:39Z,2026-12-18T00:41:43Z,20.9,@mastra/client-js,1.66.1,OK,line,0,0,,GitHub Actions,True,True,15.7
 2026-12-18T01:02:41Z,2026-12-18T00:16:26Z,46.2,react-native-audio-api,1.1.0-nightly-c08f66b-20261218,OK,line,0,0,,GitHub Actions,True,True,15.7
 2026-12-18T01:02:41Z,2026-12-18T00:47:39Z,15.0,@astryxdesign/cli,0.7.29-canary.g130f05c,OK,line,0,0,,GitHub Actions,True,True,15.7
+2026-12-18T01:32:38Z,2026-12-18T00:28:04Z,64.6,@strapi/logger,0.0.0-next.466726f5ce1a19d7d3c9f2dc81c3597cf5552ea9,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-18T01:32:38Z,2026-12-18T00:28:03Z,64.6,@strapi/typescript-utils,0.0.0-next.466726f5ce1a19d7d3c9f2dc81c3597cf5552ea9,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-18T01:32:39Z,2026-12-18T00:12:37Z,80.0,@oh-my-pi/pi-coding-agent,19.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
