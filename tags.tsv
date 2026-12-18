@@ -2547,7 +2547,7 @@
 @tiptap/extension-mathematics	66b735c2ba	2026-12-07T07:58:05Z
 @tiptap/html	92416a4640	2026-12-07T07:58:14Z
 @tiptap/markdown	f144b22343	2026-12-07T07:58:45Z
-@tiptap/react	92416a4640	2026-12-07T07:58:09Z
+@tiptap/react	0361b38817	2026-12-18T18:06:09.413Z
 @tiptap/static-renderer	98792db043	2026-12-07T07:58:14Z
 @tiptap/vue-2	a85ee7de0e	2026-11-27T08:52:51Z
 @tiptap/vue-3	92416a4640	2026-12-07T07:58:30Z
@@ -3163,7 +3163,7 @@
 @zag-js/async-list	15671a5315	2026-12-18T16:56:02.277Z
 @zag-js/color-picker	2afda8fbbb	2026-12-18T16:56:29.560Z
 @zag-js/color-utils	ab8f81af69	2026-12-18T16:55:57.027Z
-@zag-js/date-input	5956ad70f4	2026-12-17T14:40:57.203Z
+@zag-js/date-input	15671a5315	2026-12-18T16:56:03.566Z
 @zag-js/date-picker	2afda8fbbb	2026-12-18T16:59:01.571Z
 @zag-js/date-utils	ab8f81af69	2026-12-18T16:56:46.825Z
 @zag-js/file-upload	2afda8fbbb	2026-12-18T16:58:01.070Z
