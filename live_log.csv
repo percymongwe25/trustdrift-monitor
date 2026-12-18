@@ -20009,3 +20009,42 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T19:02:54Z,2026-12-18T18:26:45Z,36.1,@apollo/client,4.3.12,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-18T19:02:56Z,2026-12-18T18:21:00Z,41.9,supabase,3.8.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-18T19:02:56Z,2026-12-18T18:29:42Z,33.2,supabase,4.0.0-next.150,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:44Z,2026-12-18T18:51:36Z,41.1,@anthropic-ai/sdk,1.23.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:45Z,2026-12-18T19:29:14Z,3.5,table,6.10.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:47Z,2026-12-18T19:06:23Z,26.4,@trpc/server,11.37.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:48Z,2026-12-18T18:08:37Z,84.2,electron-builder-squirrel-windows,27.0.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:48Z,2026-12-18T18:07:46Z,85.0,@tiptap/markdown,3.35.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:49Z,2026-12-18T18:15:04Z,77.8,@supabase/cli-linux-x64,3.8.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:49Z,2026-12-18T18:17:58Z,74.8,@supabase/cli-linux-x64,4.0.0-next.150,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:49Z,2026-12-18T19:06:07Z,26.7,@trpc/client,11.37.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:50Z,2026-12-18T18:46:19Z,46.5,@tanstack/eslint-plugin-query,5.108.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:50Z,2026-12-18T19:09:42Z,23.1,@better-auth/oauth-provider,1.7.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:50Z,2026-12-18T18:06:06Z,86.7,@tiptap/extension-color,3.35.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:50Z,2026-12-18T17:55:52Z,97.0,juice,12.2.9,OK,line,0,0,,cossssmin,False,False,30.0
+2026-12-18T19:32:51Z,2026-12-18T18:49:48Z,43.0,@clerk/react,6.22.5-canary.v20261218184549,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:51Z,2026-12-18T19:19:20Z,13.5,@clerk/react,6.22.5-canary.v20261218191433,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:51Z,2026-12-18T19:32:24Z,0.5,@clerk/react,6.22.5-canary.v20261218192828,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:52Z,2026-12-18T19:09:43Z,23.2,@better-auth/passkey,1.7.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:52Z,2026-12-18T18:51:30Z,41.4,@solana/subscribable,8.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:53Z,2026-12-18T18:52:40Z,40.2,@solana/rpc-transport-http,8.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:53Z,2026-12-18T19:07:47Z,25.1,@better-auth/api-key,1.7.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:54Z,2026-12-18T18:07:00Z,85.9,@tiptap/vue-3,3.35.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:54Z,2026-12-18T18:09:45Z,83.1,@tiptap/html,3.35.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:54Z,2026-12-18T19:08:12Z,24.7,@better-auth/sso,1.7.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:55Z,2026-12-18T18:16:34Z,76.3,@supabase/cli-linux-x64-musl,3.8.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:55Z,2026-12-18T18:17:26Z,75.5,@supabase/cli-linux-x64-musl,4.0.0-next.150,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:55Z,2026-12-18T19:09:08Z,23.8,@better-auth/expo,1.7.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:56Z,2026-12-18T19:07:46Z,25.2,@better-auth/cimd,1.7.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:56Z,2026-12-18T19:08:41Z,24.2,@better-auth/mcp,1.7.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:56Z,2026-12-18T18:23:18Z,69.6,hyperframes,0.10.49,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:57Z,2026-12-18T18:39:25Z,53.5,@babel/standalone,7.29.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:57Z,2026-12-18T18:39:44Z,53.2,@babel/standalone,8.1.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:57Z,2026-12-18T18:46:23Z,46.6,@tanstack/vue-query,5.108.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:58Z,2026-12-18T19:09:12Z,23.8,@better-auth/scim,1.7.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:32:58Z,2026-12-18T19:25:53Z,7.1,@privy-io/js-sdk-core,0.83.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-18T19:32:59Z,2026-12-18T19:08:07Z,24.9,auth,1.7.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T19:33:02Z,2026-12-18T18:46:33Z,46.5,@neon/config,1.18.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-18T19:33:02Z,2026-12-18T19:28:31Z,4.5,@privy-io/react-auth,3.54.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-18T19:33:05Z,2026-12-18T18:50:21Z,42.7,@rushstack/rush-azure-storage-build-cache-plugin,5.183.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-18T19:33:06Z,2026-12-18T19:19:05Z,14.0,@mintlify/cli,4.1.192,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-18T19:33:09Z,2026-12-18T18:51:08Z,42.0,@rushstack/rush-amazon-s3-build-cache-plugin,5.183.0,OK,line,0,0,,microsoft1es,False,False,30.0
