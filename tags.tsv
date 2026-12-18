@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	986c0a0e3b	2026-12-18T14:11:40.313Z
+@clerk/react	844fb84d98	2026-12-18T17:22:02.685Z
 @clerk/react-router	3df94c556d	2026-12-18T17:01:16.380Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -1940,7 +1940,7 @@
 @redis/time-series	a684504361	2026-12-03T11:11:48Z
 @redocly/ajv	a6e650ecee	2026-11-27T08:52:51Z
 @redocly/api-docs	7094ab10e8	2026-11-27T14:30:35Z
-@redocly/cli	cbb5165672	2026-12-18T15:10:24.325Z
+@redocly/cli	e529aeed59	2026-12-18T16:35:06.988Z
 @redocly/cli-otel	73e0add001	2026-12-10T12:01:33.272Z
 @redocly/mock-server	a174343307	2026-12-17T17:33:27.876Z
 @redocly/openapi-core	e529aeed59	2026-12-18T16:29:47.546Z
@@ -2345,7 +2345,7 @@
 @stripe/crypto	788e9cc368	2026-11-29T01:35:38Z
 @stripe/formspec-build	dcd48346f4	2026-11-27T08:52:51Z
 @stripe/react-stripe-js	2d11b336e6	2026-12-15T19:51:07.610Z
-@stryker-mutator/api	51def1f1e8	2026-11-27T08:52:51Z
+@stryker-mutator/api	ebdf504c69	2026-12-18T17:10:53.192Z
 @stryker-mutator/typescript-checker	51def1f1e8	2026-11-27T08:52:51Z
 @styled-system/css	0614e4863c	2026-11-27T08:52:51Z
 @stylexjs/babel-plugin	1936dfe0ba	2026-11-27T08:52:51Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	5aad30a1a4	2026-12-18T15:23:14.968Z
+@supabase/cli-linux-x64	b920edad90	2026-12-18T16:43:50.101Z
 @supabase/cli-linux-x64-musl	5aad30a1a4	2026-12-18T15:22:10.167Z
 @supabase/gotrue-js	4c24441bc5	2026-12-15T12:43:27.146Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
@@ -2497,7 +2497,7 @@
 @tanstack/vue-start-client	31ed5cea8f	2026-12-05T18:58:41Z
 @tanstack/vue-start-server	9e4e179853	2026-12-05T18:59:01Z
 @tanstack/vue-table	a68ef8f4c8	2026-11-27T08:52:51Z
-@tanstack/vue-virtual	3f369a5cfa	2026-12-17T05:03:18.211Z
+@tanstack/vue-virtual	73ddce9860	2026-12-18T17:11:34.830Z
 @tanstack/zod-adapter	637f9b7710	2026-11-27T08:52:51Z
 @tapjs/node-serialize	23991d6657	2026-12-15T04:26:27.713Z
 @tapjs/reporter	9f9dc95baa	2026-12-15T04:27:26.465Z
