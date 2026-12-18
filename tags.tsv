@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	4fb60d4682	2026-12-18T11:34:13.959Z
+@astryxdesign/cli	7b64059ed0	2026-12-18T12:39:46.272Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -680,7 +680,7 @@
 @ctrl/tinycolor	9ebec2dc19	2026-11-29T01:35:38Z
 @cubejs-backend/api-gateway	ba1994e54c	2026-11-27T17:12:53Z
 @cubejs-backend/server	ba1994e54c	2026-11-27T17:13:12Z
-@cubejs-client/core	9a062b607b	2026-12-16T23:48:29.788Z
+@cubejs-client/core	ce541067dc	2026-12-18T12:49:14.188Z
 @cucumber/gherkin	37a1b57ba0	2026-12-14T01:01:02.802Z
 @currents/mcp	c3651a1299	2026-11-27T05:00:24Z
 @cush/relative	b642f7bd9c	2026-11-27T05:00:24Z
@@ -920,7 +920,7 @@
 @eslint-react/eslint-plugin	8f37d658f4	2026-12-12T03:59:33.240Z
 @eslint-react/kit	8f37d658f4	2026-12-12T03:57:38.984Z
 @eslint-react/shared	8f37d658f4	2026-12-12T03:56:46.843Z
-@eslint-zod/utils	2118dc9761	2026-12-17T12:51:55.635Z
+@eslint-zod/utils	667cb5b861	2026-12-18T12:52:08.685Z
 @eslint/compat	2872c2eec4	2026-11-27T05:00:24Z
 @eslint/config-helpers	3e0ecdd3a7	2026-11-27T05:00:24Z
 @eslint/config-inspector	e5c8f2d5da	2026-11-27T05:00:24Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	f82b7694ef	2026-12-17T15:09:04.933Z
+@graphql-hive/cli	8f18fdb9eb	2026-12-18T12:47:50.404Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	d3225a8daf	2026-12-16T17:13:18.187Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
@@ -1945,7 +1945,7 @@
 @redocly/mock-server	a174343307	2026-12-17T17:33:27.876Z
 @redocly/openapi-core	41ba3e64e5	2026-12-18T12:13:14.194Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
-@redocly/respect-core	d6647ece36	2026-12-18T11:11:53.003Z
+@redocly/respect-core	41ba3e64e5	2026-12-18T12:13:28.800Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
 @reductoai/portable-fonts	2d5d5e8113	2026-11-27T08:52:51Z
 @refinedev/nextjs-router	88a3ef782f	2026-11-27T08:52:51Z
@@ -3634,7 +3634,7 @@ ccount	8ba95b50ef	2026-11-29T01:35:38Z
 ccusage	0e3fd1085d	2026-12-09T12:10:48.364Z
 cdktf-cli	550196780d	2026-11-27T18:37:23Z
 centra	cdfa6954e3	2026-11-27T18:37:23Z
-cf	f24908651f	2026-12-10T16:50:29.999Z
+cf	845d7d0f5a	2026-12-18T12:05:31.855Z
 cfb	f3e45a7060	2026-11-27T18:37:23Z
 chai	9f8511863f	2026-11-27T18:37:23Z
 chai-datetime	2a6bcb38bf	2026-11-29T01:35:38Z
