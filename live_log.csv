@@ -19699,3 +19699,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T09:03:02Z,2026-12-18T08:48:17Z,14.8,@cloudflare/workers-types,5.20261217.1,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-18T09:03:02Z,2026-12-18T08:56:22Z,6.7,bullmq,6.7.16,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-18T09:03:03Z,2026-12-18T07:54:44Z,68.3,electron,44.13.3,OK,line,0,0,,electron-nightly,False,False,30.3
+2026-12-18T09:32:42Z,2026-12-18T08:52:50Z,39.9,@assistant-ui/react-markdown,0.14.28,OK,line,0,0,,GitHub Actions,True,True,29.7
