@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	34ac7faca2	2026-12-18T21:46:12.515Z
-@clerk/react-router	45eab22ef9	2026-12-18T21:25:17.813Z
+@clerk/react-router	0107251888	2026-12-18T22:44:10.216Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	e3364f4775	2026-12-18T21:31:47.753Z
+@materializeinc/sql-pretty	a0d656b946	2026-12-18T22:11:34.805Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -2098,7 +2098,7 @@
 @sentry/angular	aae46bb985	2026-12-17T13:49:23.356Z
 @sentry/babel-plugin-component-annotate	06003d4cb9	2026-11-29T01:35:38Z
 @sentry/bundler-plugin-core	06003d4cb9	2026-11-27T08:52:51Z
-@sentry/cli	ead0cb011b	2026-12-10T01:59:27.760Z
+@sentry/cli	873e500893	2026-12-18T22:54:58.799Z
 @sentry/cli-darwin	80b96d1c62	2026-12-07T21:56:35Z
 @sentry/cli-linux-arm	80b96d1c62	2026-12-07T21:56:38Z
 @sentry/cli-linux-arm64	80b96d1c62	2026-12-07T21:59:42Z

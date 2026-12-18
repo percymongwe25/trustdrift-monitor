@@ -20183,3 +20183,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T22:32:51Z,2026-12-18T21:58:19Z,34.5,@hyperdx/otel-web-session-recorder,0.0.0-next-20261218215654,OK,line,0,0,,GitHub Actions,True,True,17.4
 2026-12-18T22:32:51Z,2026-12-18T22:13:56Z,18.9,@hyperdx/otel-web-session-recorder,0.0.0-next-20261218221139,OK,line,0,0,,GitHub Actions,True,True,17.4
 2026-12-18T22:32:51Z,2026-12-18T22:04:33Z,28.3,@cornerstonejs/dicom-image-loader,6.0.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,17.4
+2026-12-18T23:03:00Z,2026-12-18T22:54:58Z,8.0,@sentry/cli,4.9.0,OK,line,0,0,,sentry-bot,False,True,30.0
+2026-12-18T23:03:01Z,2026-12-18T21:46:34Z,76.5,@clerk/react-router,3.7.25-canary.v20261218214120,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T23:03:01Z,2026-12-18T22:44:10Z,18.9,@clerk/react-router,3.7.25-canary.v20261218223857,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T23:03:02Z,2026-12-18T21:41:51Z,81.2,@materializeinc/sql-pretty,26.57.0-dev.0.26073,OK,line,0,0,,def-,False,False,30.0
+2026-12-18T23:03:02Z,2026-12-18T22:11:34Z,51.5,@materializeinc/sql-pretty,26.57.0-dev.0.26074,OK,line,0,0,,def-,False,False,30.0
