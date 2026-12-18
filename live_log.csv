@@ -20165,3 +20165,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T22:02:44Z,2026-12-18T21:22:33Z,40.2,cacheable,2.6.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-18T22:02:44Z,2026-12-18T21:25:17Z,37.5,@clerk/react,6.22.5-canary.v20261218212114,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-18T22:02:44Z,2026-12-18T21:46:12Z,16.5,@clerk/react,6.22.5-canary.v20261218214120,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T22:15:22Z,2026-12-18T21:07:57Z,67.4,@netlify/serverless-functions-api,2.33.0,OK,line,0,0,,GitHub Actions,True,False,12.7
+2026-12-18T22:15:23Z,2026-12-18T22:11:05Z,4.3,@apple/app-store-server-library,4.0.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,12.7
+2026-12-18T22:15:24Z,2026-12-18T21:56:35Z,18.8,@mintlify/cli,4.1.193,OK,line,0,0,,GitHub Actions,True,False,12.7
+2026-12-18T22:15:29Z,2026-12-18T21:21:04Z,54.4,@dynamic-labs/sdk-api-core,0.248.0,OK,overall,0,0,,GitHub Actions,True,False,12.7
+2026-12-18T22:15:29Z,2026-12-18T22:08:25Z,7.1,@dynamic-labs/sdk-api-core,0.249.0,OK,overall,0,0,,GitHub Actions,True,False,12.7
+2026-12-18T22:15:30Z,2026-12-18T21:53:07Z,22.4,mint,4.3.193,OK,line,0,0,,GitHub Actions,True,False,12.7
+2026-12-18T22:15:30Z,2026-12-18T22:14:25Z,1.1,mint,4.3.194,OK,line,0,0,,GitHub Actions,True,False,12.7
+2026-12-18T22:15:30Z,2026-12-18T21:10:53Z,64.6,@graphql-hive/cli,0.70.3-alpha-20261218210725-6321b7dcb8572a755cfc3d990362ad007a1fed74,OK,line,0,0,,GitHub Actions,True,True,12.7
+2026-12-18T22:15:30Z,2026-12-18T21:19:13Z,56.3,@graphql-hive/cli,0.70.3-alpha-20261218211317-3e69ac4d07db45a4118db67870272ab2c07b3e54,OK,line,0,0,,GitHub Actions,True,True,12.7
+2026-12-18T22:15:30Z,2026-12-18T21:55:28Z,20.0,@graphql-hive/cli,0.70.3-alpha-20261218215227-c337a9b60c606dd6dcdb94930ff2e920b7ce318d,OK,line,0,0,,GitHub Actions,True,True,12.7
+2026-12-18T22:15:34Z,2026-12-18T22:02:19Z,13.2,@unovis/vue,1.9.0,OK,line,0,0,,lee00678,False,False,12.7
