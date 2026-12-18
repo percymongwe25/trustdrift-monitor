@@ -19522,3 +19522,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T00:33:17Z,2026-12-18T00:04:33Z,28.7,@materializeinc/sql-pretty,26.56.0-dev.0.26052,OK,line,0,0,,def-,False,False,30.1
 2026-12-18T00:33:17Z,2026-12-18T00:06:29Z,26.8,@materializeinc/sql-pretty,26.56.0-dev.0.26053,OK,line,0,0,,def-,False,False,30.1
 2026-12-18T00:33:18Z,2026-12-17T23:58:43Z,34.6,@github/copilot-language-server-darwin-arm64,1.580.6,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-18T00:46:55Z,2026-12-18T00:35:46Z,11.1,slate-react,0.148.0-20261218003327,OK,line,0,0,,GitHub Actions,True,True,14.1
+2026-12-18T00:46:55Z,2026-12-18T00:37:43Z,9.2,slate-react,0.148.0-20261218003325,OK,line,0,0,,GitHub Actions,True,True,14.1
+2026-12-18T00:46:56Z,2026-12-18T00:08:43Z,38.2,ts-json-schema-generator,3.0.0--canary.2617.08fc4a5.0,OK,line,0,0,,GitHub Actions,True,True,14.1
+2026-12-18T00:46:56Z,2026-12-18T00:11:57Z,35.0,ts-json-schema-generator,2.10.1--canary.2617.8c72d50.0,OK,line,0,0,,GitHub Actions,True,True,14.1
+2026-12-18T00:46:59Z,2026-12-18T00:40:41Z,6.3,@mastra/pg,1.41.1,OK,line,0,0,,GitHub Actions,True,True,14.1

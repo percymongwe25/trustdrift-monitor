@@ -1365,7 +1365,7 @@
 @mastra/client-js	19e0bc1abc	2026-12-17T23:52:02.257Z
 @mastra/libsql	35fde6a5c7	2026-12-17T23:52:31.843Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	ba0dd78656	2026-12-17T23:52:33.440Z
+@mastra/pg	c61e1b6d18	2026-12-18T00:40:41.642Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -6303,7 +6303,7 @@ sitemap	ac96a18dcd	2026-11-28T01:43:37Z
 size-limit	c8ab3b7f8d	2026-11-28T01:43:37Z
 sjcl	886b91b3b2	2026-11-28T01:43:37Z
 slackify-markdown	db20a940e3	2026-11-29T01:35:38Z
-slate-react	29dbee82e3	2026-12-17T21:13:42.511Z
+slate-react	e3a3af50ed	2026-12-18T00:37:43.926Z
 slate-react-placeholder	439094ab5d	2026-11-29T01:35:38Z
 sleep-promise	797e5869a2	2026-11-28T01:43:37Z
 slice-ansi	a829943a45	2026-11-28T01:43:37Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	d12c10283e	2026-12-17T21:07:17.241Z
+ts-json-schema-generator	5dabf663eb	2026-12-18T00:11:57.718Z
 ts-loader	8dabd7fac1	2026-12-12T08:07:38.602Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
