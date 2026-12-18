@@ -20148,3 +20148,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T21:03:39Z,2026-12-18T20:36:44Z,26.9,@graphql-hive/cli,0.70.3-alpha-20261218203433-b2cae9ae348e180a39d5a1ce1bd1bbadc78e7b63,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-18T21:03:41Z,2026-12-18T20:33:22Z,30.3,@astryxdesign/cli,0.7.30-canary.g0e88fb0,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-18T21:03:42Z,2026-12-18T20:39:36Z,24.1,@deck.gl/json,10.0.0-rc.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-18T21:32:43Z,2026-12-18T21:20:27Z,12.3,cacheable-request,14.0.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,29.7
+2026-12-18T21:32:44Z,2026-12-18T21:19:59Z,12.7,flat-cache,6.1.25,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T21:32:45Z,2026-12-18T20:58:35Z,34.2,mediasoup-client,3.27.2,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T21:32:47Z,2026-12-18T20:39:15Z,53.5,@clerk/react-router,3.7.25-canary.v20261218203510,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T21:32:47Z,2026-12-18T20:53:10Z,39.6,@clerk/react-router,3.7.25-canary.v20261218204730,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T21:32:47Z,2026-12-18T21:03:45Z,29.0,@clerk/react-router,3.7.25-canary.v20261218205840,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T21:32:47Z,2026-12-18T21:25:17Z,7.5,@clerk/react-router,3.7.25-canary.v20261218212114,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-18T21:32:48Z,2026-12-18T21:30:24Z,2.4,@materializeinc/sql-pretty,26.57.0-dev.0.26071,OK,line,0,0,,def-,False,False,29.7
+2026-12-18T21:32:48Z,2026-12-18T21:31:47Z,1.0,@materializeinc/sql-pretty,26.57.0-dev.0.26072,OK,line,0,0,,def-,False,False,29.7

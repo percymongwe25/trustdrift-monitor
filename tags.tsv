@@ -532,7 +532,7 @@
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	6440d2d9f8	2026-12-18T21:03:14.303Z
-@clerk/react-router	e34585027c	2026-12-18T20:17:37.125Z
+@clerk/react-router	45eab22ef9	2026-12-18T21:25:17.813Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
 @clickhouse/client	385e829679	2026-12-10T10:33:29.297Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	ddae2d7e56	2026-12-18T16:56:28.598Z
+@materializeinc/sql-pretty	e3364f4775	2026-12-18T21:31:47.753Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -3611,7 +3611,7 @@ cache-manager-redis-store	246b46aea8	2026-11-27T18:37:23Z
 cache-parser	6abaa09dce	2026-11-27T18:37:23Z
 cache-point	246b46aea8	2026-11-27T18:37:23Z
 cacheable	bdd38d5aac	2026-11-27T18:37:23Z
-cacheable-request	7af0896500	2026-11-27T18:37:23Z
+cacheable-request	8136eb91f2	2026-12-18T21:20:27.584Z
 caf	195206cb04	2026-11-27T18:37:23Z
 calculate-cache-key-for-tree	f656d1d4ba	2026-11-27T18:37:23Z
 caldate	9d0c5d5761	2026-11-27T18:37:23Z
@@ -4368,7 +4368,7 @@ find-webpack	5ad5df61e6	2026-11-28T17:52:36Z
 find-with-regex	2b95b3e664	2026-11-28T17:52:36Z
 first-chunk-stream	d36d1dd956	2026-11-28T17:52:36Z
 fix-path	db20a940e3	2026-11-28T17:52:36Z
-flat-cache	c6691f4464	2026-11-29T01:35:38Z
+flat-cache	813605f118	2026-12-18T21:19:59.098Z
 flat-util	f1517d24ee	2026-11-29T01:35:38Z
 flatqueue	2cf98bf3cc	2026-11-29T01:35:38Z
 flatted	8e7b3939b0	2026-12-04T19:07:31Z
@@ -5153,7 +5153,7 @@ mdast-util-to-string	1e2a2dc6ff	2026-11-27T18:37:23Z
 mdsvex	6ef7b0bc74	2026-12-01T16:03:48Z
 mdurl	1acd5deb30	2026-11-27T18:37:23Z
 media-typer	0961b82c3e	2026-11-27T18:37:23Z
-mediasoup-client	7c70068131	2026-12-14T10:25:31.122Z
+mediasoup-client	2313db11ff	2026-12-18T20:58:35.713Z
 memfs	a897946042	2026-11-27T18:37:23Z
 memoirist	636e6c023c	2026-11-27T18:37:23Z
 memoizee	b35fdbb8af	2026-11-27T18:37:23Z
