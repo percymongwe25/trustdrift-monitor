@@ -20176,3 +20176,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T22:15:30Z,2026-12-18T21:19:13Z,56.3,@graphql-hive/cli,0.70.3-alpha-20261218211317-3e69ac4d07db45a4118db67870272ab2c07b3e54,OK,line,0,0,,GitHub Actions,True,True,12.7
 2026-12-18T22:15:30Z,2026-12-18T21:55:28Z,20.0,@graphql-hive/cli,0.70.3-alpha-20261218215227-c337a9b60c606dd6dcdb94930ff2e920b7ce318d,OK,line,0,0,,GitHub Actions,True,True,12.7
 2026-12-18T22:15:34Z,2026-12-18T22:02:19Z,13.2,@unovis/vue,1.9.0,OK,line,0,0,,lee00678,False,False,12.7
+2026-12-18T22:32:44Z,2026-12-18T22:17:11Z,15.5,file-entry-cache,11.1.7,OK,line,0,0,,GitHub Actions,True,True,17.4
+2026-12-18T22:32:44Z,2026-12-18T21:15:58Z,76.8,nitro-nightly,3.0.1-20261218-211311-76fdf854,OK,line,0,0,,GitHub Actions,True,True,17.4
+2026-12-18T22:32:44Z,2026-12-18T21:26:21Z,66.4,nitro-nightly,3.0.1-20261218-212332-1bc2d201,OK,line,0,0,,GitHub Actions,True,True,17.4
+2026-12-18T22:32:44Z,2026-12-18T21:40:56Z,51.8,nitro-nightly,3.0.1-20261218-213638-bc293a73,OK,line,0,0,,GitHub Actions,True,True,17.4
+2026-12-18T22:32:51Z,2026-12-18T21:58:19Z,34.5,@hyperdx/otel-web-session-recorder,0.0.0-next-20261218215654,OK,line,0,0,,GitHub Actions,True,True,17.4
+2026-12-18T22:32:51Z,2026-12-18T22:13:56Z,18.9,@hyperdx/otel-web-session-recorder,0.0.0-next-20261218221139,OK,line,0,0,,GitHub Actions,True,True,17.4
+2026-12-18T22:32:51Z,2026-12-18T22:04:33Z,28.3,@cornerstonejs/dicom-image-loader,6.0.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,17.4

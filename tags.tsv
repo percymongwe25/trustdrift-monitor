@@ -624,7 +624,7 @@
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	2c76294df0	2026-12-16T15:07:34.120Z
-@cornerstonejs/dicom-image-loader	bacaf2b6f7	2026-12-18T15:44:40.791Z
+@cornerstonejs/dicom-image-loader	6d0581a49c	2026-12-18T22:04:33.887Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -1150,7 +1150,7 @@
 @hughescr/stryker-bun-runner	9298a3fac3	2026-12-01T18:18:40Z
 @humanwhocodes/momoa	37f9716d98	2026-11-27T05:00:24Z
 @humanwhocodes/retry	7a24385a7a	2026-11-27T05:00:24Z
-@hyperdx/otel-web-session-recorder	e152249c31	2026-12-15T17:55:20.744Z
+@hyperdx/otel-web-session-recorder	f03d520849	2026-12-18T22:13:56.382Z
 @hyperjump/json	2945ae7976	2026-11-27T05:00:24Z
 @hyperjump/json-pointer	385a8b8071	2026-11-27T05:00:24Z
 @hyperjump/json-schema	9c626f1dc8	2026-12-08T21:47:16.494Z
@@ -4328,7 +4328,7 @@ fetch-mock-cache	1e2a2dc6ff	2026-11-27T18:37:23Z
 ff3	05a4b223f2	2026-11-27T18:37:23Z
 figma-api	8faa8c5798	2026-11-27T18:37:23Z
 file	7752b9f2a2	2026-11-27T18:37:23Z
-file-entry-cache	cdbb5a9e4d	2026-11-27T18:37:23Z
+file-entry-cache	fd91b42021	2026-12-18T22:17:11.883Z
 file-loader	59307cdda1	2026-11-29T01:35:38Z
 file-selector	31819117e5	2026-11-27T18:37:23Z
 file-set	f1bd8ccd3b	2026-11-29T01:35:38Z
@@ -5354,7 +5354,7 @@ ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
 nitro	fe52073843	2026-12-11T14:24:43.950Z
-nitro-nightly	c03f33032a	2026-12-16T23:04:26.643Z
+nitro-nightly	19ef4fd15f	2026-12-18T21:40:56.646Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
 nock	f321708ea8	2026-11-28T14:16:18Z
