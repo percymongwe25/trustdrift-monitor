@@ -19536,3 +19536,27 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-18T01:32:38Z,2026-12-18T00:28:04Z,64.6,@strapi/logger,0.0.0-next.466726f5ce1a19d7d3c9f2dc81c3597cf5552ea9,OK,line,0,0,,bassel17,False,False,30.0
 2026-12-18T01:32:38Z,2026-12-18T00:28:03Z,64.6,@strapi/typescript-utils,0.0.0-next.466726f5ce1a19d7d3c9f2dc81c3597cf5552ea9,OK,line,0,0,,bassel17,False,False,30.0
 2026-12-18T01:32:39Z,2026-12-18T00:12:37Z,80.0,@oh-my-pi/pi-coding-agent,19.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:38Z,2026-12-18T01:29:51Z,32.8,get-tsconfig,4.14.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:39Z,2026-12-18T01:21:55Z,40.7,postgres-date,2.1.1,OK,line,0,0,,bendrucker,False,False,30.0
+2026-12-18T02:02:39Z,2026-12-18T01:23:25Z,39.2,postgres-bytea,3.0.1,OK,overall,0,0,,bendrucker,False,False,30.0
+2026-12-18T02:02:39Z,2026-12-18T01:43:20Z,19.3,@expo/config-plugins,59.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:40Z,2026-12-18T01:16:43Z,45.9,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261218.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-18T02:02:41Z,2026-12-18T01:41:08Z,21.5,@expo/image-utils,0.13.1,OK,overall,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-18T02:02:42Z,2026-12-18T01:43:52Z,18.8,@expo/prebuild-config,59.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:42Z,2026-12-18T01:43:25Z,19.3,babel-preset-expo,59.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:46Z,2026-12-18T01:44:48Z,18.0,@expo/metro-config,59.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:49Z,2026-12-18T01:46:30Z,16.3,expo-file-system,59.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:49Z,2026-12-18T01:45:54Z,16.9,@expo/cli,59.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:53Z,2026-12-18T01:03:05Z,59.8,eslint-plugin-jest,29.18.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:54Z,2026-12-18T01:44:54Z,18.0,@expo/router-server,59.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:54Z,2026-12-18T01:43:51Z,19.1,@expo/local-build-cache-provider,59.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:54Z,2026-12-18T01:45:32Z,17.4,expo-router,59.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:58Z,2026-12-18T01:35:08Z,27.8,viem,0.0.0-pr-5900-83c2625,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:58Z,2026-12-18T01:54:09Z,8.8,viem,0.0.0-pr-5901-d9b1869,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:58Z,2026-12-18T01:59:12Z,3.8,viem,0.0.0-6110d961f5b699ec68dd3fd48e3107bb235bcf64,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:02:58Z,2026-12-18T02:01:36Z,1.4,viem,0.0.0-pr-5900-7967270,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:03:01Z,2026-12-18T01:13:10Z,49.8,supabase,3.8.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:03:01Z,2026-12-18T01:23:58Z,39.0,supabase,4.0.0-next.145,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:03:04Z,2026-12-18T01:45:38Z,17.4,expo-image,59.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:03:04Z,2026-12-18T01:10:00Z,53.1,@supabase/cli-linux-x64,3.8.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-18T02:03:04Z,2026-12-18T01:13:51Z,49.2,@supabase/cli-linux-x64,4.0.0-next.145,OK,line,0,0,,GitHub Actions,True,True,30.0
