@@ -531,7 +531,7 @@
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	34ac7faca2	2026-12-18T21:46:12.515Z
+@clerk/react	75377b2b23	2026-12-18T22:43:48.866Z
 @clerk/react-router	0107251888	2026-12-18T22:44:10.216Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	935d73231f	2026-12-16T19:59:56.691Z
 @vercel/cli-support	ffbffb39b8	2026-12-18T18:06:52.780Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	1de47d2685	2026-12-17T23:29:42.229Z
+@vercel/gatsby-plugin-vercel-builder	61c1340adf	2026-12-18T22:52:52.431Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	fdfd28d2d9	2026-12-17T20:09:54.225Z
 @vercel/react-router	5b267569b8	2026-12-16T20:00:17.629Z
@@ -5848,7 +5848,7 @@ react-google-charts	c36f65e990	2026-11-28T01:43:37Z
 react-google-recaptcha	6ca8fc8178	2026-11-28T01:43:37Z
 react-helmet	28fbd8c31f	2026-11-28T01:43:37Z
 react-helmet-async	c6f0c7ce65	2026-11-28T01:43:37Z
-react-hook-form	6c7809fe39	2026-12-05T23:51:51Z
+react-hook-form	d160b31a49	2026-12-18T23:00:04.799Z
 react-hotkeys-hook	05d8ca8199	2026-11-28T01:43:37Z
 react-i18next	1c4d29d510	2026-11-28T01:43:37Z
 react-icons	ea560cb9b0	2026-11-28T01:43:37Z
@@ -6141,7 +6141,7 @@ request-promise-core	d2359bb670	2026-11-28T01:43:37Z
 require-from-string	3de527eb58	2026-11-29T01:35:38Z
 require-resolve	5c98550de0	2026-11-28T01:43:37Z
 requirejs-config-file	1e2a2dc6ff	2026-11-28T01:43:37Z
-resend	66b8d0fe07	2026-12-18T11:46:42.017Z
+resend	6cc8eed0d9	2026-12-18T22:06:09.061Z
 reset-css	d1e793fb35	2026-11-28T01:43:37Z
 resize-image-data	acb6110978	2026-11-28T01:43:37Z
 resolve-cwd	ada7a57f4e	2026-11-28T01:43:37Z
@@ -6363,7 +6363,7 @@ sqs-producer	ff594ce773	2026-11-28T01:43:37Z
 squeak	35fef34cb8	2026-11-28T01:43:37Z
 squirrelly	62ccbc88dc	2026-11-28T01:43:37Z
 srt-parser-2	d6dc4b8c41	2026-11-28T01:43:37Z
-srvx	8c9ed1dfeb	2026-12-11T10:55:05.603Z
+srvx	cf2cea38c3	2026-12-18T23:00:52.243Z
 ssf	1cf47c83c7	2026-11-28T01:43:37Z
 ssh-config	e0e5249613	2026-12-04T13:20:48Z
 ssh2	0ff4cd303a	2026-12-18T16:48:59.179Z
