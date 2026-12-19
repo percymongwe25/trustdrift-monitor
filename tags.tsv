@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	fd22c8187a	2026-12-19T01:14:29.371Z
-@ckeditor/ckeditor5-format-painter	06b94d8562	2026-12-19T00:15:19.267Z
+@ckeditor/ckeditor5-format-painter	fd22c8187a	2026-12-19T01:15:30.655Z
 @ckeditor/ckeditor5-image	fd22c8187a	2026-12-19T01:13:55.058Z
 @ckeditor/ckeditor5-markdown-gfm	fd22c8187a	2026-12-19T01:14:46.082Z
 @ckeditor/ckeditor5-remove-format	fd22c8187a	2026-12-19T01:13:31.274Z
@@ -4828,7 +4828,7 @@ js-priority-queue	0ff471f5e2	2026-11-27T18:37:23Z
 js-queue	97aac7ab45	2026-11-27T18:37:23Z
 js-sql-parser	c5f119dcf9	2026-11-27T18:37:23Z
 js-string-escape	05a4b223f2	2026-11-27T18:37:23Z
-js-yaml	83ea92cd4d	2026-12-09T16:32:04.475Z
+js-yaml	bc24d0db06	2026-12-19T01:41:39.102Z
 js-yaml-cloudformation-schema	b642f7bd9c	2026-11-27T18:37:23Z
 js-yaml-js-types	05a4b223f2	2026-11-27T18:37:23Z
 jsbn	f24908651f	2026-11-29T01:35:38Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	4cf0721478	2026-12-19T01:22:56.129Z
+ts-json-schema-generator	6a4301f835	2026-12-19T01:33:23.209Z
 ts-loader	14dfeaaea4	2026-12-18T14:39:01.119Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z

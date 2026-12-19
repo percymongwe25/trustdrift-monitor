@@ -20284,3 +20284,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T01:38:56Z,2026-12-19T00:38:24Z,60.5,mint,4.3.200,OK,line,0,0,,GitHub Actions,True,False,12.6
 2026-12-19T01:38:56Z,2026-12-19T00:38:24Z,60.5,@renovatebot/base-image,14.16.5,OK,line,0,0,,GitHub Actions,True,True,12.6
 2026-12-19T01:38:56Z,2026-12-19T00:47:03Z,51.9,@astryxdesign/cli,0.7.30-canary.gefab133,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-19T02:02:57Z,2026-12-19T01:41:39Z,21.3,js-yaml,5.6.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,24.0
+2026-12-19T02:02:57Z,2026-12-19T01:15:30Z,47.4,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261219.0,OK,line,0,0,,CircleCI,True,False,24.0
+2026-12-19T02:02:58Z,2026-12-19T01:27:01Z,36.0,ts-json-schema-generator,2.10.1--canary.2623.e1365e7.0,OK,line,0,0,,GitHub Actions,True,True,24.0
+2026-12-19T02:02:58Z,2026-12-19T01:33:23Z,29.6,ts-json-schema-generator,2.10.1--canary.2604.7643df5.0,OK,line,0,0,,GitHub Actions,True,True,24.0
