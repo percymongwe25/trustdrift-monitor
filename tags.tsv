@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	fc9542c966	2026-12-19T06:37:16.259Z
+@astryxdesign/cli	e7df7f958a	2026-12-19T07:36:01.582Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	f5ced7a1f0	2026-12-05T23:04:45Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	8af5ce7716	2026-12-19T05:13:45.166Z
+@oh-my-pi/pi-coding-agent	31eb1f17f9	2026-12-19T07:36:08.885Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
@@ -1713,9 +1713,9 @@
 @panva/hkdf	3da1a629af	2026-11-27T05:00:24Z
 @parcel/transformer-babel	2723663dba	2026-11-29T18:41:26Z
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
-@payloadcms/plugin-redirects	228302f96c	2026-12-19T03:15:05.911Z
-@payloadcms/plugin-search	228302f96c	2026-12-19T03:15:08.003Z
-@payloadcms/plugin-seo	228302f96c	2026-12-19T03:15:13.286Z
+@payloadcms/plugin-redirects	6b6a2eaf15	2026-12-19T07:18:29.053Z
+@payloadcms/plugin-search	6b6a2eaf15	2026-12-19T07:18:34.435Z
+@payloadcms/plugin-seo	6b6a2eaf15	2026-12-19T07:18:45.400Z
 @peculiar/json-schema	ada7a57f4e	2026-11-27T05:00:24Z
 @percy/cli	9e2df2e989	2026-12-09T08:45:18.247Z
 @percy/cli-app	9e2df2e989	2026-12-09T08:45:38.092Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	d30b75e330	2026-12-19T05:24:07.435Z
+viem	8eef423536	2026-12-19T07:29:10.039Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -7018,7 +7018,7 @@ which	5fe2261681	2026-11-28T01:43:37Z
 which-command	32e66ce198	2026-11-28T01:43:37Z
 which-typed-array	b51410bae2	2026-11-28T01:43:37Z
 wif	db20a940e3	2026-11-28T01:43:37Z
-windmill-client	705b9c09ec	2026-12-19T06:29:46.467Z
+windmill-client	d86f84b5d9	2026-12-19T07:21:07.296Z
 wink-tokenizer	f862809e8c	2026-11-29T01:35:38Z
 winston	a0163a256d	2026-11-28T01:43:37Z
 winston-daily-rotate-file	ad8eb9bfa2	2026-11-28T01:43:37Z

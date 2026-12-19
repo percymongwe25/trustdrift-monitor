@@ -20394,3 +20394,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T07:15:20Z,2026-12-19T06:56:27Z,18.9,@fallow-cli/linux-x64-musl,3.59.1,OK,line,0,0,,GitHub Actions,True,True,12.6
 2026-12-19T07:32:45Z,2026-12-19T07:03:42Z,29.1,babel-plugin-relay,0.0.0-main-97741425,OK,line,0,0,,GitHub Actions,True,True,17.4
 2026-12-19T07:32:45Z,2026-12-19T07:16:48Z,15.9,babel-plugin-relay,0.0.0-main-3f2329e6,OK,line,0,0,,GitHub Actions,True,True,17.4
+2026-12-19T08:02:44Z,2026-12-19T07:36:01Z,26.7,@astryxdesign/cli,0.7.30-canary.gb637ec9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T08:02:45Z,2026-12-19T07:18:45Z,44.0,@payloadcms/plugin-seo,4.0.0-canary.20261219,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T08:02:46Z,2026-12-19T07:36:08Z,26.6,@oh-my-pi/pi-coding-agent,19.8.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T08:02:51Z,2026-12-19T07:18:29Z,44.4,@payloadcms/plugin-redirects,4.0.0-canary.20261219,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T08:02:52Z,2026-12-19T07:21:07Z,41.7,windmill-client,1.916.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T08:02:52Z,2026-12-19T07:18:34Z,44.3,@payloadcms/plugin-search,4.0.0-canary.20261219,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T08:02:53Z,2026-12-19T07:29:10Z,33.7,viem,0.0.0-pr-5923-fbc9142,OK,line,0,0,,GitHub Actions,True,True,30.0
