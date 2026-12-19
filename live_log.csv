@@ -20447,3 +20447,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T12:32:48Z,2026-12-19T11:43:39Z,49.2,@materializeinc/sql-pretty,26.57.0-dev.0.26096,OK,line,0,0,,def-,False,False,29.9
 2026-12-19T12:32:48Z,2026-12-19T11:51:28Z,41.3,@materializeinc/sql-pretty,26.57.0-dev.0.26097,OK,line,0,0,,def-,False,False,29.9
 2026-12-19T12:32:48Z,2026-12-19T11:56:32Z,36.3,@materializeinc/sql-pretty,26.57.0-dev.0.26098,OK,line,0,0,,def-,False,False,29.9
+2026-12-19T13:02:42Z,2026-12-19T11:03:26Z,119.3,eslint-plugin-jsdoc,65.8.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T13:02:44Z,2026-12-19T12:06:07Z,56.6,@discordjs/formatters,1.0.0-dev.1797681710-c792602b4,OK,line,0,0,,crawl,False,True,30.0
+2026-12-19T13:02:45Z,2026-12-19T12:11:56Z,50.8,ts-json-schema-generator,2.10.1--canary.2603.c982875.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T13:02:45Z,2026-12-19T12:52:07Z,10.6,ts-json-schema-generator,2.10.1--canary.2621.39d493b.0,OK,line,0,0,,GitHub Actions,True,True,30.0
