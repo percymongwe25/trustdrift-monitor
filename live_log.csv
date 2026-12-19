@@ -20473,3 +20473,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T16:02:45Z,2026-12-19T15:06:27Z,56.3,short-uuid,7.0.0,OK,overall,0,0,,oculus42,False,False,30.0
 2026-12-19T16:02:45Z,2026-12-19T15:13:11Z,49.6,short-uuid,7.0.1,OK,overall,0,0,,oculus42,False,False,30.0
 2026-12-19T16:02:45Z,2026-12-19T15:40:34Z,22.2,appium-uiautomator2-server,11.7.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:41Z,2026-12-19T16:04:15Z,28.4,@typescript-eslint/types,8.76.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:41Z,2026-12-19T16:23:45Z,8.9,@typescript-eslint/types,8.76.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:42Z,2026-12-19T16:04:46Z,27.9,@typescript-eslint/typescript-estree,8.76.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:42Z,2026-12-19T16:24:16Z,8.4,@typescript-eslint/typescript-estree,8.76.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:44Z,2026-12-19T16:04:19Z,28.4,@typescript-eslint/visitor-keys,8.76.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:44Z,2026-12-19T16:23:50Z,8.9,@typescript-eslint/visitor-keys,8.76.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:44Z,2026-12-19T16:05:22Z,27.4,@typescript-eslint/scope-manager,8.76.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:44Z,2026-12-19T16:24:51Z,7.9,@typescript-eslint/scope-manager,8.76.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:45Z,2026-12-19T16:08:29Z,24.3,@typescript-eslint/utils,8.76.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:45Z,2026-12-19T16:24:57Z,7.8,@typescript-eslint/utils,8.76.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:45Z,2026-12-19T16:05:26Z,27.3,@typescript-eslint/parser,8.76.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:45Z,2026-12-19T16:24:58Z,7.8,@typescript-eslint/parser,8.76.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:47Z,2026-12-19T16:04:43Z,28.1,@typescript-eslint/type-utils,8.76.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:47Z,2026-12-19T16:24:33Z,8.2,@typescript-eslint/type-utils,8.76.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:48Z,2026-12-19T16:04:20Z,28.5,@typescript-eslint/project-service,8.76.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:48Z,2026-12-19T16:23:49Z,9.0,@typescript-eslint/project-service,8.76.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:48Z,2026-12-19T16:05:44Z,27.1,@typescript-eslint/eslint-plugin,8.76.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:48Z,2026-12-19T16:25:44Z,7.1,@typescript-eslint/eslint-plugin,8.76.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:49Z,2026-12-19T16:04:58Z,27.9,typescript-eslint,8.76.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:49Z,2026-12-19T16:25:19Z,7.5,typescript-eslint,8.76.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:50Z,2026-12-19T15:48:32Z,44.3,@renovatebot/base-image,14.16.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:50Z,2026-12-19T15:33:20Z,59.5,@astryxdesign/cli,0.7.30-canary.g9328aca,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:52Z,2026-12-19T16:05:50Z,27.0,@libp2p/crypto,5.2.1-71ec8b156,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:52Z,2026-12-19T16:32:43Z,0.1,@libp2p/crypto,5.2.1-9ed85d5fc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:32:54Z,2026-12-19T15:34:40Z,58.2,@cornerstonejs/dicom-image-loader,6.0.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
