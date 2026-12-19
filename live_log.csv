@@ -20401,3 +20401,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T08:02:52Z,2026-12-19T07:21:07Z,41.7,windmill-client,1.916.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T08:02:52Z,2026-12-19T07:18:34Z,44.3,@payloadcms/plugin-search,4.0.0-canary.20261219,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T08:02:53Z,2026-12-19T07:29:10Z,33.7,viem,0.0.0-pr-5923-fbc9142,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T09:02:57Z,2026-12-19T07:38:40Z,84.3,@openclaw/brave-plugin,2026.12.18-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-19T09:02:57Z,2026-12-19T07:44:34Z,78.4,@openclaw/brave-plugin,2026.12.16,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-19T09:02:58Z,2026-12-19T08:20:53Z,42.1,@oclif/plugin-plugins,7.0.22,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-19T09:02:59Z,2026-12-19T08:31:54Z,31.1,@astryxdesign/cli,0.7.30-canary.gc25ea47,OK,line,0,0,,GitHub Actions,True,True,30.2
