@@ -20429,3 +20429,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T11:02:47Z,2026-12-19T10:24:10Z,38.6,viem,0.0.0-pr-5926-4eb4fdc,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-19T12:02:45Z,2026-12-19T11:55:53Z,6.9,ts-json-schema-generator,3.0.0-next.6,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T12:02:47Z,2026-12-19T11:42:03Z,20.7,hyperframes,0.10.51,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T12:32:40Z,2026-12-19T12:03:02Z,29.6,@asamuzakjp/css-color,8.1.0,OK,overall,0,0,,asamuzakjp,False,False,29.9
+2026-12-19T12:32:40Z,2026-12-19T11:45:12Z,47.5,@renovatebot/base-image,14.16.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-19T12:32:40Z,2026-12-19T12:00:26Z,32.2,@renovatebot/base-image,14.16.7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-19T12:32:40Z,2026-12-19T11:23:16Z,69.4,@graphql-hive/cli,0.70.3-alpha-20261219112017-7e6fffd286a2f01be9362a94eafd7e356dd43fe4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-19T12:32:40Z,2026-12-19T11:28:40Z,64.0,@graphql-hive/cli,0.70.3-alpha-20261219112617-df17f3a799baebed77287aad5fce6edae14311be,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-19T12:32:42Z,2026-12-19T11:37:29Z,55.2,@astryxdesign/cli,0.7.30-canary.g6c2e086,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-19T12:32:43Z,2026-12-19T11:58:52Z,33.8,@file-type/xml,1.2.1,OK,line,3,1,publisher_new;maint_added,GitHub Actions,True,True,29.9
+2026-12-19T12:32:43Z,2026-12-19T12:09:18Z,23.4,@infisical/cli,0.46.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-19T12:32:44Z,2026-12-19T11:50:39Z,42.1,@angular/fire,22.0.1-canary.20261219113907.sha-676c28b,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-19T12:32:44Z,2026-12-19T12:01:48Z,30.9,@angular/fire,22.0.1-canary.20261219115236.sha-c81f737,OK,line,0,0,,google-wombot,False,False,29.9
+2026-12-19T12:32:45Z,2026-12-19T12:22:31Z,10.2,mediasoup-client,3.28.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-19T12:32:47Z,2026-12-19T11:53:32Z,39.2,@comunica/bus-http,5.6.1,OK,line,0,0,,rubensworks,False,False,29.9
+2026-12-19T12:32:47Z,2026-12-19T11:55:41Z,37.1,@comunica/actor-http-proxy,5.6.1,OK,line,0,0,,rubensworks,False,False,29.9
+2026-12-19T12:32:48Z,2026-12-19T11:06:47Z,86.0,@materializeinc/sql-pretty,26.57.0-dev.0.26094,OK,line,0,0,,def-,False,False,29.9
+2026-12-19T12:32:48Z,2026-12-19T11:42:09Z,50.6,@materializeinc/sql-pretty,26.57.0-dev.0.26095,OK,line,0,0,,def-,False,False,29.9
+2026-12-19T12:32:48Z,2026-12-19T11:43:39Z,49.2,@materializeinc/sql-pretty,26.57.0-dev.0.26096,OK,line,0,0,,def-,False,False,29.9
+2026-12-19T12:32:48Z,2026-12-19T11:51:28Z,41.3,@materializeinc/sql-pretty,26.57.0-dev.0.26097,OK,line,0,0,,def-,False,False,29.9
+2026-12-19T12:32:48Z,2026-12-19T11:56:32Z,36.3,@materializeinc/sql-pretty,26.57.0-dev.0.26098,OK,line,0,0,,def-,False,False,29.9

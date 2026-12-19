@@ -127,7 +127,7 @@
 @angular/compiler-cli	4dcf4035e1	2026-12-17T18:43:33.800Z
 @angular/core	4dcf4035e1	2026-12-17T18:42:36.318Z
 @angular/elements	933532543a	2026-12-17T18:42:06.216Z
-@angular/fire	030cf21ea9	2026-12-18T07:49:13.252Z
+@angular/fire	2bca5a6a45	2026-12-19T12:01:48.689Z
 @angular/forms	4dcf4035e1	2026-12-17T18:43:10.149Z
 @angular/google-maps	d358f3894f	2026-12-16T08:43:51.607Z
 @angular/language-service	4dcf4035e1	2026-12-17T18:43:12.217Z
@@ -209,7 +209,7 @@
 @ariakit/react-store	5fcb6ceace	2026-11-27T05:00:24Z
 @ariakit/react-utils	439094ab5d	2026-11-27T05:00:24Z
 @arizeai/phoenix-client	b3e983dd01	2026-11-27T05:00:24Z
-@asamuzakjp/css-color	97d146d49b	2026-12-13T14:52:16.986Z
+@asamuzakjp/css-color	fc8c9bd0ae	2026-12-19T12:03:02.462Z
 @asamuzakjp/dom-selector	e5b7eec348	2026-12-18T13:35:45.911Z
 @asamuzakjp/generational-cache	06203882e6	2026-11-27T05:00:24Z
 @asamuzakjp/nwsapi	eff5d0d0cc	2026-11-27T05:00:24Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	3f38c115ac	2026-12-19T10:33:17.962Z
+@astryxdesign/cli	c0dfbe365f	2026-12-19T11:37:29.460Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -596,7 +596,7 @@
 @comunica/actor-function-factory-term-str-uuid	c1e52fa9d2	2026-11-27T13:19:54Z
 @comunica/actor-function-factory-term-uuid	c1e52fa9d2	2026-11-27T13:07:23Z
 @comunica/actor-http-fetch	c1e52fa9d2	2026-11-27T13:09:06Z
-@comunica/actor-http-proxy	9e31d76ef9	2026-12-11T12:27:57.803Z
+@comunica/actor-http-proxy	93c6c4ad4e	2026-12-19T11:55:41.022Z
 @comunica/actor-query-operation-path-alt	c1e52fa9d2	2026-11-27T13:07:11Z
 @comunica/actor-query-operation-path-inv	c1e52fa9d2	2026-11-27T13:07:12Z
 @comunica/actor-query-operation-path-link	c1e52fa9d2	2026-11-27T13:07:10Z
@@ -604,7 +604,7 @@
 @comunica/actor-query-operation-path-one-or-more	c1e52fa9d2	2026-11-27T13:07:08Z
 @comunica/actor-query-operation-path-seq	c1e52fa9d2	2026-11-27T13:07:08Z
 @comunica/actor-query-operation-path-zero-or-more	c1e52fa9d2	2026-11-27T13:07:07Z
-@comunica/bus-http	9e31d76ef9	2026-12-11T12:25:57.408Z
+@comunica/bus-http	93c6c4ad4e	2026-12-19T11:53:32.989Z
 @comunica/logger-pretty	c1e52fa9d2	2026-11-27T13:18:51Z
 @comunica/utils-iterator	c1e52fa9d2	2026-11-27T13:18:53Z
 @config-plugins/detox	dcf940c42e	2026-11-27T05:00:24Z
@@ -991,7 +991,7 @@
 @figma/plugin-typings	e366c4049d	2026-11-27T05:00:24Z
 @figma/rest-api-spec	289f55d7ab	2026-11-27T05:00:24Z
 @figspec/react	6f3294c13d	2026-11-27T05:00:24Z
-@file-type/xml	845d7d0f5a	2026-11-27T05:00:24Z
+@file-type/xml	3da1a629af	2026-12-19T11:58:52.723Z
 @firebase/auth-interop-types	75e599b97d	2026-12-10T17:31:54.914Z
 @firebase/auth-types	9a36c31219	2026-12-10T17:33:58.235Z
 @firebase/data-connect	691f65e732	2026-12-10T17:33:31.788Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	9e73d38e4e	2026-12-18T23:55:43.397Z
+@graphql-hive/cli	a4bb5d222b	2026-12-19T11:28:40.625Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	d3225a8daf	2026-12-16T17:13:18.187Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
@@ -1177,7 +1177,7 @@
 @iconify/vue	0ee23d26a9	2026-12-05T06:55:13Z
 @img/colour	4339f966b9	2026-11-29T01:35:38Z
 @indoorequal/vue-maplibre-gl	2118dc9761	2026-11-27T05:00:24Z
-@infisical/cli	58c921be84	2026-12-18T02:45:35.129Z
+@infisical/cli	addc7566aa	2026-12-19T12:09:18.076Z
 @influxdata/influxdb-client	4c8d420643	2026-12-01T11:44:24Z
 @inlang/plugin-message-format	2812f59326	2026-11-27T05:00:24Z
 @inquirer/core	6d8cb9a4ac	2026-12-17T15:47:29.464Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	3bd4d7bf51	2026-12-19T10:55:43.986Z
+@materializeinc/sql-pretty	75d15a6513	2026-12-19T11:56:32.459Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	361bb74e76	2026-12-14T13:40:45.659Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	0d3c3e6822	2026-12-19T00:38:24.503Z
+@renovatebot/base-image	e98a930443	2026-12-19T12:00:26.406Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -5153,7 +5153,7 @@ mdast-util-to-string	1e2a2dc6ff	2026-11-27T18:37:23Z
 mdsvex	6ef7b0bc74	2026-12-01T16:03:48Z
 mdurl	1acd5deb30	2026-11-27T18:37:23Z
 media-typer	0961b82c3e	2026-11-27T18:37:23Z
-mediasoup-client	2313db11ff	2026-12-18T20:58:35.713Z
+mediasoup-client	d2d00e3976	2026-12-19T12:22:31.613Z
 memfs	a897946042	2026-11-27T18:37:23Z
 memoirist	636e6c023c	2026-11-27T18:37:23Z
 memoizee	b35fdbb8af	2026-11-27T18:37:23Z
