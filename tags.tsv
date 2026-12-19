@@ -617,14 +617,14 @@
 @contentful/rich-text-from-markdown	7d0e31686a	2026-12-10T10:53:12.050Z
 @contract-case/case-core-plugin-http	2d179e18c1	2026-11-27T05:00:24Z
 @contract-case/case-core-plugin-http-dsl	2d179e18c1	2026-11-29T01:35:38Z
-@conventional-changelog/git-client	234ed9807b	2026-11-27T05:00:24Z
+@conventional-changelog/git-client	9237664d18	2026-12-19T21:40:46.405Z
 @conventional-changelog/template	d080c003fd	2026-11-27T05:00:24Z
 @convex-dev/better-auth	1ddf888123	2026-11-27T05:00:24Z
 @copilotkit/a2ui-renderer	508aeaa0ae	2026-12-16T00:51:55.340Z
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	2c76294df0	2026-12-16T15:07:34.120Z
-@cornerstonejs/dicom-image-loader	9ab22a884e	2026-12-19T18:39:10.539Z
+@cornerstonejs/dicom-image-loader	71cd287091	2026-12-19T21:55:58.003Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -3777,7 +3777,7 @@ contains-path	b642f7bd9c	2026-11-27T18:37:23Z
 content-security-policy-builder	25e75b9266	2026-11-27T18:37:23Z
 content-type	97aac7ab45	2026-11-29T01:35:38Z
 continuable-cache	acb6110978	2026-11-27T18:37:23Z
-conventional-changelog-angular	7fd023b9dc	2026-12-08T16:16:12.060Z
+conventional-changelog-angular	66d9fd0c11	2026-12-19T21:40:49.647Z
 conventional-changelog-config-spec	1acd5deb30	2026-11-27T18:37:23Z
 convert-csv-to-json	eb335da6e4	2026-11-27T18:37:23Z
 convert-to-spaces	8ba95b50ef	2026-11-27T18:37:23Z
