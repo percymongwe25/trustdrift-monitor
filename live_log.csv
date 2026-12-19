@@ -20509,3 +20509,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T17:32:46Z,2026-12-19T17:22:16Z,10.5,@astryxdesign/cli,0.7.30-canary.g3ddd675,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T17:32:48Z,2026-12-19T17:13:10Z,19.6,@cornerstonejs/dicom-image-loader,6.0.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T17:50:15Z,2026-12-19T17:45:27Z,4.8,react-chartjs-2,6.0.2,OK,overall,0,0,,GitHub Actions,True,True,17.6
+2026-12-19T18:02:50Z,2026-12-19T17:05:01Z,57.8,@mdxeditor/editor,4.6.5,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-19T18:02:51Z,2026-12-19T17:51:00Z,11.9,@astryxdesign/cli,0.7.30,OK,line,0,0,,GitHub Actions,True,True,12.6
