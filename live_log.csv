@@ -20383,3 +20383,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T06:32:48Z,2026-12-19T05:51:30Z,41.3,@milkdown/plugin-indent,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T06:32:48Z,2026-12-19T05:51:19Z,41.5,@milkdown/plugin-cursor,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T06:32:48Z,2026-12-19T05:53:04Z,39.7,@milkdown/plugin-upload,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T07:02:42Z,2026-12-19T06:18:42Z,44.0,@shopify/cli,0.0.0-nightly-20261219060939,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T07:02:53Z,2026-12-19T06:55:05Z,7.8,babel-plugin-relay,0.0.0-main-b6469ff6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T07:02:54Z,2026-12-19T05:38:27Z,84.4,date-and-time,4.9.1,OK,line,0,0,,knowledgecode,False,False,30.0
+2026-12-19T07:02:54Z,2026-12-19T06:30:06Z,32.8,@generaltranslation/api,12.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T07:02:54Z,2026-12-19T06:37:16Z,25.6,@astryxdesign/cli,0.7.30-canary.g9d555c2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T07:02:55Z,2026-12-19T06:29:46Z,33.2,windmill-client,1.915.1,OK,line,0,0,,GitHub Actions,True,True,30.0
