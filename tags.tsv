@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	753bce773e	2026-12-19T02:34:45.063Z
+@astryxdesign/cli	f8c0b90826	2026-12-19T04:33:50.019Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -624,7 +624,7 @@
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	2c76294df0	2026-12-16T15:07:34.120Z
-@cornerstonejs/dicom-image-loader	50318733ce	2026-12-19T03:56:19.115Z
+@cornerstonejs/dicom-image-loader	d87acfc2f6	2026-12-19T04:54:12.821Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -826,7 +826,7 @@
 @docusaurus/babel	ab57129b4f	2026-12-19T03:31:45.101Z
 @docusaurus/bundler	ab57129b4f	2026-12-19T03:31:33.235Z
 @docusaurus/logger	06efdddac9	2026-12-19T03:30:52.356Z
-@docusaurus/plugin-client-redirects	366bccfc8d	2026-12-18T03:32:39.732Z
+@docusaurus/plugin-client-redirects	06efdddac9	2026-12-19T03:32:39.061Z
 @docusaurus/plugin-content-blog	06efdddac9	2026-12-19T03:32:58.210Z
 @docusaurus/plugin-content-docs	06efdddac9	2026-12-19T03:33:01.112Z
 @docusaurus/plugin-content-pages	06efdddac9	2026-12-19T03:31:51.806Z
