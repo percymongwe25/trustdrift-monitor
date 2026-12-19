@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	fa17a2ef08	2026-12-19T19:30:01.579Z
+@astryxdesign/cli	c1e2544b3c	2026-12-19T20:32:50.892Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -643,10 +643,10 @@
 @cspell/dict-vue	68fe4db304	2026-12-15T05:54:02.512Z
 @cspell/eslint-plugin	873a1b137d	2026-12-02T07:47:55Z
 @cspell/filetypes	72138cef34	2026-12-02T07:47:20Z
-@css-inline/css-inline	bcb99574a2	2026-12-14T13:02:06.792Z
+@css-inline/css-inline	8246cdd3d5	2026-12-19T20:24:43.435Z
 @css-inline/css-inline-linux-arm64-gnu	561ea1a78c	2026-11-27T05:00:24Z
-@css-inline/css-inline-linux-x64-gnu	bcb99574a2	2026-12-14T13:05:06.841Z
-@css-inline/css-inline-linux-x64-musl	bcb99574a2	2026-12-14T13:02:08.929Z
+@css-inline/css-inline-linux-x64-gnu	8246cdd3d5	2026-12-19T20:24:02.276Z
+@css-inline/css-inline-linux-x64-musl	8246cdd3d5	2026-12-19T20:24:58.797Z
 @css-render/plugin-bem	730f6f425b	2026-11-27T05:00:24Z
 @csstools/cascade-layer-name-parser	69d6b79081	2026-11-29T01:35:38Z
 @csstools/color-helpers	e2fd1a2ce5	2026-11-27T05:00:24Z
@@ -1018,7 +1018,7 @@
 @forge/api	b380e2f81f	2026-12-17T00:58:51.114Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
 @formatjs/cli	2898705148	2026-12-19T19:55:39.278Z
-@formatjs/cli-lib	188d3b119c	2026-12-19T16:32:44.770Z
+@formatjs/cli-lib	33601de9b0	2026-12-19T19:56:22.499Z
 @formatjs/icu-messageformat-parser	a4ad37e6a0	2026-11-29T01:35:38Z
 @formkit/vue	8ba2749a57	2026-11-29T01:35:38Z
 @fortaine/fetch-event-source	68fe4db304	2026-11-27T05:00:24Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	a4bb5d222b	2026-12-19T11:28:40.625Z
+@graphql-hive/cli	b356afc73d	2026-12-19T20:42:50.629Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	d3225a8daf	2026-12-16T17:13:18.187Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	9371f5f3cd	2026-12-14T08:48:30.015Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	9e329a1a79	2026-12-19T07:16:48.979Z
+babel-plugin-relay	a5d614c20b	2026-12-19T20:22:08.835Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -5153,7 +5153,7 @@ mdast-util-to-string	1e2a2dc6ff	2026-11-27T18:37:23Z
 mdsvex	6ef7b0bc74	2026-12-01T16:03:48Z
 mdurl	1acd5deb30	2026-11-27T18:37:23Z
 media-typer	0961b82c3e	2026-11-27T18:37:23Z
-mediasoup-client	d2d00e3976	2026-12-19T12:22:31.613Z
+mediasoup-client	0abee33708	2026-12-19T20:38:31.957Z
 memfs	a897946042	2026-11-27T18:37:23Z
 memoirist	636e6c023c	2026-11-27T18:37:23Z
 memoizee	b35fdbb8af	2026-11-27T18:37:23Z
@@ -5454,7 +5454,7 @@ openai	240eb71bf7	2026-12-19T20:06:51.717Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
-openapi-jsonschema-parameters	700ec1a18c	2026-12-18T04:28:59.429Z
+openapi-jsonschema-parameters	cc8e90bf22	2026-12-19T20:44:48.093Z
 openapi-merge-cli	ed4de2be20	2026-12-16T10:07:05.475Z
 openapi-path-templating	25e75b9266	2026-11-28T01:43:37Z
 openapi-server-url-templating	35fef34cb8	2026-11-28T01:43:37Z
