@@ -20261,3 +20261,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T01:02:52Z,2026-12-18T23:41:48Z,81.1,react-native-worklets,0.15.0-nightly-20261218-93ba8fda3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T01:02:53Z,2026-12-19T01:01:26Z,1.4,rolldown-plugin-dts,0.31.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T01:02:54Z,2026-12-18T23:41:50Z,81.1,@next/bundle-analyzer,16.6.0-canary.26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:26:17Z,2026-12-18T23:43:35Z,102.7,eslint-config-next,16.6.0-canary.26,OK,line,0,0,,GitHub Actions,True,True,23.6
+2026-12-19T01:26:19Z,2026-12-19T00:55:38Z,30.7,markdown-it,15.1.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,23.6
+2026-12-19T01:26:19Z,2026-12-19T01:13:42Z,12.6,msw,3.0.12,OK,line,0,0,,GitHub Actions,True,True,23.6
+2026-12-19T01:26:21Z,2026-12-19T00:31:58Z,54.4,@typescript-eslint/rule-tester,8.76.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,23.6
+2026-12-19T01:26:21Z,2026-12-19T00:35:18Z,51.1,ts-json-schema-generator,2.10.1--canary.2621.20fbfcd.0,OK,line,0,0,,GitHub Actions,True,True,23.6
+2026-12-19T01:26:21Z,2026-12-19T00:35:45Z,50.6,ts-json-schema-generator,2.11.0--canary.2622.d74dc8d.0,OK,line,0,0,,GitHub Actions,True,True,23.6
+2026-12-19T01:26:21Z,2026-12-19T00:41:14Z,45.1,ts-json-schema-generator,2.10.1--canary.2622.703f5bb.0,OK,line,0,0,,GitHub Actions,True,True,23.6
+2026-12-19T01:26:21Z,2026-12-19T01:11:43Z,14.6,ts-json-schema-generator,2.11.0--canary.2623.2b3816e.0,OK,line,0,0,,GitHub Actions,True,True,23.6
+2026-12-19T01:26:21Z,2026-12-19T01:15:14Z,11.1,ts-json-schema-generator,2.11.0--canary.2623.798d1bc.0,OK,line,0,0,,GitHub Actions,True,True,23.6
+2026-12-19T01:26:21Z,2026-12-19T01:20:39Z,5.7,ts-json-schema-generator,2.10.1--canary.2623.15e9ee0.0,OK,line,0,0,,GitHub Actions,True,True,23.6
+2026-12-19T01:26:21Z,2026-12-19T01:21:38Z,4.7,ts-json-schema-generator,2.10.1--canary.2623.5a24fbb.0,OK,line,0,0,,GitHub Actions,True,True,23.6
+2026-12-19T01:26:21Z,2026-12-19T01:22:56Z,3.4,ts-json-schema-generator,2.10.1--canary.2623.51907dc.0,OK,line,0,0,,GitHub Actions,True,True,23.6
+2026-12-19T01:26:23Z,2026-12-19T01:13:55Z,12.5,@ckeditor/ckeditor5-image,0.0.0-nightly-20261219.0,OK,line,0,0,,CircleCI,True,False,23.6
+2026-12-19T01:26:25Z,2026-12-19T01:13:31Z,12.9,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261219.0,OK,line,0,0,,CircleCI,True,False,23.6
+2026-12-19T01:26:25Z,2026-12-19T01:14:46Z,11.7,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261219.0,OK,line,0,0,,CircleCI,True,False,23.6
+2026-12-19T01:26:27Z,2026-12-19T01:14:29Z,12.0,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261219.0,OK,line,0,0,,CircleCI,True,False,23.6
+2026-12-19T01:26:28Z,2026-12-19T01:22:29Z,4.0,@neon/config,1.18.1,OK,line,0,0,,GitHub Actions,True,False,23.6
+2026-12-19T01:26:28Z,2026-12-19T00:40:55Z,45.5,@mintlify/cli,4.1.200,OK,line,0,0,,GitHub Actions,True,False,23.6

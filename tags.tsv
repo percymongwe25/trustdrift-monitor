@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	06b94d8562	2026-12-19T00:13:54.290Z
+@ckeditor/ckeditor5-easy-image	fd22c8187a	2026-12-19T01:14:29.371Z
 @ckeditor/ckeditor5-format-painter	06b94d8562	2026-12-19T00:15:19.267Z
-@ckeditor/ckeditor5-image	06b94d8562	2026-12-19T00:15:13.010Z
-@ckeditor/ckeditor5-markdown-gfm	06b94d8562	2026-12-19T00:13:07.433Z
-@ckeditor/ckeditor5-remove-format	06b94d8562	2026-12-19T00:12:55.836Z
+@ckeditor/ckeditor5-image	fd22c8187a	2026-12-19T01:13:55.058Z
+@ckeditor/ckeditor5-markdown-gfm	fd22c8187a	2026-12-19T01:14:46.082Z
+@ckeditor/ckeditor5-remove-format	fd22c8187a	2026-12-19T01:13:31.274Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	880088c7b1	2026-12-09T07:19:03.257Z
 @milkdown/plugin-trailing	880088c7b1	2026-12-09T07:19:07.439Z
 @milkdown/plugin-upload	880088c7b1	2026-12-09T07:19:10.928Z
-@mintlify/cli	2d496d563e	2026-12-19T00:17:30.539Z
+@mintlify/cli	c65195339d	2026-12-19T00:40:55.993Z
 @mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -1519,7 +1519,7 @@
 @native-html/transient-render-engine	dfd1adac99	2026-11-27T05:00:24Z
 @neoconfetti/react	b642f7bd9c	2026-11-29T01:35:38Z
 @neon/auth	f128bbf670	2026-11-27T05:00:24Z
-@neon/config	ff74f40966	2026-12-18T18:46:33.218Z
+@neon/config	3819b69441	2026-12-19T01:22:29.745Z
 @neondatabase/api-client	00477211de	2026-11-27T05:00:24Z
 @neondatabase/auth	5210ed2d61	2026-11-27T05:00:24Z
 @neondatabase/auth-ui	dfe3273f80	2026-11-27T05:00:24Z
@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	596dffd13e	2026-12-19T00:33:44.355Z
 @typescript-eslint/project-service	c430e8680d	2026-12-19T00:31:33.492Z
-@typescript-eslint/rule-tester	0f924c10bf	2026-12-17T15:19:41.876Z
+@typescript-eslint/rule-tester	8db02b29bf	2026-12-19T00:31:58.082Z
 @typescript-eslint/scope-manager	d6b733c7cb	2026-12-19T00:32:08.423Z
 @typescript-eslint/type-utils	52cb74b8d8	2026-12-19T00:31:58.486Z
 @typescript-eslint/types	d6b733c7cb	2026-12-19T00:31:28.514Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	475d1cb10f	2026-12-17T23:47:27.152Z
+eslint-config-next	aedc5ec1fd	2026-12-18T23:43:35.581Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -5064,7 +5064,7 @@ markdown-escape	0ff4cd303a	2026-11-27T18:37:23Z
 markdown-escapes	8ba95b50ef	2026-11-27T18:37:23Z
 markdown-exit	d1e44eca1d	2026-11-27T18:37:23Z
 markdown-extensions	0ff4cd303a	2026-11-27T18:37:23Z
-markdown-it	267177139d	2026-12-15T00:59:53.801Z
+markdown-it	e97d05ec11	2026-12-19T00:55:38.385Z
 markdown-it-abbr	0ff4cd303a	2026-11-27T18:37:23Z
 markdown-it-anchor	3ed7627c3f	2026-11-27T18:37:23Z
 markdown-it-async	4492737c0e	2026-11-27T18:37:23Z
@@ -5283,7 +5283,7 @@ mri	845d7d0f5a	2026-11-29T01:35:38Z
 msgpackr-extract	cd95d50997	2026-11-27T18:37:23Z
 msnodesqlv8	06acfcdb03	2026-11-27T18:37:23Z
 mssql	3c8674452c	2026-12-17T14:00:12.299Z
-msw	17cf72f721	2026-12-15T01:20:05.376Z
+msw	2c4b661971	2026-12-19T01:13:42.365Z
 msw-storybook-addon	b485926e62	2026-12-14T17:29:23.492Z
 mu2	74a09a758d	2026-11-27T18:37:23Z
 muggle-string	f9005effb7	2026-11-28T18:10:42Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	ff761f6294	2026-12-18T23:57:50.889Z
+ts-json-schema-generator	4cf0721478	2026-12-19T01:22:56.129Z
 ts-loader	14dfeaaea4	2026-12-18T14:39:01.119Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
