@@ -20303,3 +20303,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T03:02:50Z,2026-12-19T02:52:32Z,10.3,@salesforce/cli,2.164.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T03:03:01Z,2026-12-19T01:55:34Z,67.4,babel-plugin-relay,0.0.0-main-672ad799,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T03:03:01Z,2026-12-19T01:58:11Z,64.8,babel-plugin-relay,0.0.0-main-9f0ee54f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:32:43Z,2026-12-19T03:16:36Z,16.1,mint,4.3.201,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T03:32:43Z,2026-12-19T01:53:17Z,99.4,@tsdown/css,0.23.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:32:44Z,2026-12-19T02:34:45Z,58.0,@astryxdesign/cli,0.7.30-canary.gb101c34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:32:45Z,2026-12-19T03:15:13Z,17.5,@payloadcms/plugin-seo,4.0.0-internal.660afe2,OK,line,0,0,,elliotpayload,False,False,30.0
