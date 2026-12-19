@@ -20512,3 +20512,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T18:02:50Z,2026-12-19T17:05:01Z,57.8,@mdxeditor/editor,4.6.5,OK,line,0,0,,GitHub Actions,True,True,12.6
 2026-12-19T18:02:51Z,2026-12-19T17:51:00Z,11.9,@astryxdesign/cli,0.7.30,OK,line,0,0,,GitHub Actions,True,True,12.6
 2026-12-19T18:32:43Z,2026-12-19T18:11:14Z,21.5,@cucumber/gherkin,43.1.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-19T19:02:45Z,2026-12-19T18:36:22Z,26.4,@typescript-eslint/types,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T19:02:46Z,2026-12-19T18:36:34Z,26.2,@typescript-eslint/typescript-estree,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T19:02:48Z,2026-12-19T18:37:17Z,25.5,@typescript-eslint/visitor-keys,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T19:02:48Z,2026-12-19T18:36:39Z,26.2,@typescript-eslint/scope-manager,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T19:02:49Z,2026-12-19T18:36:43Z,26.1,@typescript-eslint/utils,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T19:02:49Z,2026-12-19T18:36:43Z,26.1,@typescript-eslint/parser,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T19:02:51Z,2026-12-19T18:37:09Z,25.7,@typescript-eslint/type-utils,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T19:02:51Z,2026-12-19T18:36:27Z,26.4,@typescript-eslint/project-service,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T19:02:52Z,2026-12-19T18:38:21Z,24.5,@typescript-eslint/eslint-plugin,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T19:02:53Z,2026-12-19T18:37:54Z,25.0,typescript-eslint,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
