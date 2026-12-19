@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	4453ac18f7	2026-12-19T22:30:51.085Z
+@astryxdesign/cli	e87baf0ba6	2026-12-19T23:33:23.432Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -643,9 +643,9 @@
 @cspell/dict-vue	68fe4db304	2026-12-15T05:54:02.512Z
 @cspell/eslint-plugin	873a1b137d	2026-12-02T07:47:55Z
 @cspell/filetypes	72138cef34	2026-12-02T07:47:20Z
-@css-inline/css-inline	8246cdd3d5	2026-12-19T20:24:43.435Z
+@css-inline/css-inline	ec0292c5fb	2026-12-19T23:11:10.284Z
 @css-inline/css-inline-linux-arm64-gnu	561ea1a78c	2026-11-27T05:00:24Z
-@css-inline/css-inline-linux-x64-gnu	8246cdd3d5	2026-12-19T20:24:02.276Z
+@css-inline/css-inline-linux-x64-gnu	ec0292c5fb	2026-12-19T23:10:31.148Z
 @css-inline/css-inline-linux-x64-musl	ec0292c5fb	2026-12-19T23:10:33.823Z
 @css-render/plugin-bem	730f6f425b	2026-11-27T05:00:24Z
 @csstools/cascade-layer-name-parser	69d6b79081	2026-11-29T01:35:38Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	b356afc73d	2026-12-19T20:42:50.629Z
+@graphql-hive/cli	574cae3d04	2026-12-19T23:26:46.575Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	d3225a8daf	2026-12-16T17:13:18.187Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
@@ -1362,10 +1362,10 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	58f7f8eb04	2026-12-18T22:59:05.767Z
-@mastra/libsql	9ae7b28759	2026-12-18T22:59:04.955Z
+@mastra/client-js	5a1ee6aba1	2026-12-19T23:25:20.418Z
+@mastra/libsql	da6b0cc4e0	2026-12-19T23:25:50.498Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	81a701baa4	2026-12-18T22:58:10.253Z
+@mastra/pg	b69da8af64	2026-12-19T23:26:51.448Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -1549,7 +1549,7 @@
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	aedc5ec1fd	2026-12-18T23:41:50.601Z
 @next/env	aedc5ec1fd	2026-12-18T23:41:37.354Z
-@next/eslint-plugin-next	aedc5ec1fd	2026-12-18T23:41:26.326Z
+@next/eslint-plugin-next	7576a84cde	2026-12-19T23:39:01.033Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	9371f5f3cd	2026-12-14T08:48:30.015Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	6d677fb0ab	2026-12-19T22:53:00.689Z
+babel-plugin-relay	b740d07ddc	2026-12-19T23:13:23.781Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	aedc5ec1fd	2026-12-18T23:43:35.581Z
+eslint-config-next	7576a84cde	2026-12-19T23:39:47.914Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	5da5f9b078	2026-12-10T19:21:19.338Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	b30608c422	2026-12-18T23:05:21.666Z
+mastra	7718d54dd4	2026-12-19T23:32:24.152Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -5894,7 +5894,7 @@ react-native-crypto	5ad5df61e6	2026-11-28T01:43:37Z
 react-native-css	cdb2e42ad5	2026-12-18T03:41:31.937Z
 react-native-css-interop	51636524d5	2026-11-28T01:43:37Z
 react-native-drawer-layout	3119e1f071	2026-12-15T22:30:50.598Z
-react-native-enriched-markdown	4528a3364a	2026-12-17T23:42:53.629Z
+react-native-enriched-markdown	a068b6f224	2026-12-19T23:44:14.258Z
 react-native-fast-image	e5af0649c9	2026-11-28T01:43:37Z
 react-native-file-logger	d580e0fd77	2026-11-28T01:43:37Z
 react-native-file-viewer	5bb453f600	2026-11-28T01:43:37Z
