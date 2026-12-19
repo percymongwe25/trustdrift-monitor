@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	c4ff60c1af	2026-12-19T17:51:00.845Z
+@astryxdesign/cli	fa17a2ef08	2026-12-19T19:30:01.579Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -624,7 +624,7 @@
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	2c76294df0	2026-12-16T15:07:34.120Z
-@cornerstonejs/dicom-image-loader	e96867daa3	2026-12-19T17:13:10.233Z
+@cornerstonejs/dicom-image-loader	9ab22a884e	2026-12-19T18:39:10.539Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -5850,7 +5850,7 @@ react-helmet	28fbd8c31f	2026-11-28T01:43:37Z
 react-helmet-async	c6f0c7ce65	2026-11-28T01:43:37Z
 react-hook-form	868389dc16	2026-12-19T00:06:17.518Z
 react-hotkeys-hook	05d8ca8199	2026-11-28T01:43:37Z
-react-i18next	1c4d29d510	2026-11-28T01:43:37Z
+react-i18next	3723a58111	2026-12-19T19:15:29.902Z
 react-icons	ea560cb9b0	2026-11-28T01:43:37Z
 react-if	93b5c562fc	2026-11-28T01:43:37Z
 react-image	d267f1bce9	2026-11-28T01:43:37Z

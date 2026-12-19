@@ -20522,3 +20522,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T19:02:51Z,2026-12-19T18:36:27Z,26.4,@typescript-eslint/project-service,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T19:02:52Z,2026-12-19T18:38:21Z,24.5,@typescript-eslint/eslint-plugin,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T19:02:53Z,2026-12-19T18:37:54Z,25.0,typescript-eslint,8.76.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T19:32:42Z,2026-12-19T19:15:29Z,17.2,react-i18next,18.0.4,OK,line,0,0,,adrai,False,False,30.0
+2026-12-19T19:32:44Z,2026-12-19T19:30:01Z,2.7,@astryxdesign/cli,0.7.31-canary.g7938bc1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T19:32:45Z,2026-12-19T18:39:10Z,53.6,@cornerstonejs/dicom-image-loader,6.0.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.0
