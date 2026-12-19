@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	3e683d55b6	2026-12-19T02:38:55.915Z
-appium-uiautomator2-server	dd85972633	2026-12-18T13:38:33.329Z
+appium-uiautomator2-server	1c394be805	2026-12-19T15:40:34.088Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	409eea1063	2026-12-17T10:17:59.046Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	b1df5a24f9	2026-12-16T21:29:19.073Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	a5730b2d04	2026-12-19T11:42:03.044Z
+hyperframes	4f7e00cbe8	2026-12-19T15:59:41.779Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	a9c19b30e3	2026-12-18T09:56:29.339Z
@@ -6279,7 +6279,7 @@ shell-path	2cf98bf3cc	2026-11-29T01:35:38Z
 shift-ast	5fe2261681	2026-11-28T01:43:37Z
 shopify-api-node	5e535d6188	2026-11-28T01:43:37Z
 short-unique-id	6442f59ac0	2026-11-28T01:43:37Z
-short-uuid	4970516c44	2026-11-28T01:43:37Z
+short-uuid	d1b4f2f339	2026-12-19T15:13:11.731Z
 should	5ff447c0de	2026-11-28T01:43:37Z
 should-util	05a4b223f2	2026-11-28T01:43:37Z
 showdown	1acd5deb30	2026-11-28T01:43:37Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	d5b29d89fa	2026-12-19T14:50:20.492Z
+ts-json-schema-generator	e581cbd90f	2026-12-19T15:03:21.539Z
 ts-loader	14dfeaaea4	2026-12-18T14:39:01.119Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z

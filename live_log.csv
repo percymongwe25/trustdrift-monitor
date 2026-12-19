@@ -20468,3 +20468,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T15:02:51Z,2026-12-19T14:49:58Z,12.9,ts-json-schema-generator,2.10.1--canary.2629.1f6122b.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-19T15:02:51Z,2026-12-19T14:50:20Z,12.5,ts-json-schema-generator,3.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-19T15:02:52Z,2026-12-19T14:30:48Z,32.1,@astryxdesign/cli,0.7.30-canary.g2ee0e18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-19T16:02:42Z,2026-12-19T15:03:21Z,59.3,ts-json-schema-generator,3.0.1--canary.2630.7cfdb1f.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:02:44Z,2026-12-19T15:59:41Z,3.0,hyperframes,0.10.52,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T16:02:45Z,2026-12-19T15:06:27Z,56.3,short-uuid,7.0.0,OK,overall,0,0,,oculus42,False,False,30.0
+2026-12-19T16:02:45Z,2026-12-19T15:13:11Z,49.6,short-uuid,7.0.1,OK,overall,0,0,,oculus42,False,False,30.0
+2026-12-19T16:02:45Z,2026-12-19T15:40:34Z,22.2,appium-uiautomator2-server,11.7.16,OK,line,0,0,,GitHub Actions,True,True,30.0
