@@ -1,4 +1,7 @@
+fb-watchman
 @supabase/auth-js
+color
+json-schema-to-ts
 fast-string-truncated-width
 fast-string-width
 reflect-metadata
@@ -105,5 +108,4 @@ cluster-key-slot
 @smithy/node-config-provider
 @octokit/endpoint
 strtok3
-node-gyp
-hast-util-parse-selector
+@bramus/specificity
