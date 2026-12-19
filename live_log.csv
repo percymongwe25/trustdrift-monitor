@@ -20357,3 +20357,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T05:02:45Z,2026-12-19T04:54:12Z,8.5,@cornerstonejs/dicom-image-loader,6.0.0-beta.12,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T05:32:42Z,2026-12-19T05:15:23Z,17.3,playwright,1.67.0-alpha-2026-12-19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T05:32:43Z,2026-12-19T05:15:06Z,17.6,@playwright/test,1.67.0-alpha-2026-12-19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:02:41Z,2026-12-19T05:23:09Z,39.5,lru-cache,11.6.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:02:41Z,2026-12-19T05:44:12Z,18.5,@vgpu/core,0.7.0-rc.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:02:42Z,2026-12-19T05:45:51Z,16.8,@vgpu/adapter-mock,0.7.0-rc.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:02:42Z,2026-12-19T05:13:45Z,49.0,@oh-my-pi/pi-coding-agent,19.8.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:02:49Z,2026-12-19T05:20:27Z,42.4,@materializeinc/sql-pretty,26.57.0-dev.0.26078,OK,line,0,0,,def-,False,False,30.0
+2026-12-19T06:02:49Z,2026-12-19T05:20:48Z,42.0,@materializeinc/sql-pretty,26.57.0-dev.0.26079,OK,line,0,0,,def-,False,False,30.0
+2026-12-19T06:02:49Z,2026-12-19T05:21:11Z,41.6,@materializeinc/sql-pretty,26.57.0-dev.0.26077,OK,line,0,0,,def-,False,False,30.0
+2026-12-19T06:02:49Z,2026-12-19T05:22:01Z,40.8,@materializeinc/sql-pretty,26.57.0-dev.0.26080,OK,line,0,0,,def-,False,False,30.0
+2026-12-19T06:02:49Z,2026-12-19T05:24:25Z,38.4,@materializeinc/sql-pretty,26.57.0-dev.0.26081,OK,line,0,0,,def-,False,False,30.0
+2026-12-19T06:02:49Z,2026-12-19T05:52:08Z,10.7,@materializeinc/sql-pretty,26.57.0-dev.0.26082,OK,line,0,0,,def-,False,False,30.0
+2026-12-19T06:02:49Z,2026-12-19T05:54:42Z,8.1,@materializeinc/sql-pretty,26.57.0-dev.0.26083,OK,line,0,0,,def-,False,False,30.0
+2026-12-19T06:02:50Z,2026-12-19T05:06:15Z,56.6,@zone-eu/mailsplit,5.4.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:02:50Z,2026-12-19T05:13:48Z,49.0,viem,0.0.0-pr-5921-1d2b0dc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:02:50Z,2026-12-19T05:24:07Z,38.7,viem,0.0.0-pr-5921-459b7f3,OK,line,0,0,,GitHub Actions,True,True,30.0

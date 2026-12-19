@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	8ea752347e	2026-12-19T00:07:17.410Z
+@materializeinc/sql-pretty	4a59793ee1	2026-12-19T05:54:42.506Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	f5ced7a1f0	2026-12-05T23:04:45Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	cf75246b3d	2026-12-18T06:58:01.013Z
+@oh-my-pi/pi-coding-agent	8af5ce7716	2026-12-19T05:13:45.166Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
@@ -2985,8 +2985,8 @@
 @verdaccio/logger-commons	244a3fce74	2026-12-17T23:01:36.564Z
 @verdaccio/logger-prettify	7869b1198e	2026-11-29T18:41:06Z
 @verdaccio/streams	1d90acad46	2026-11-29T18:41:07Z
-@vgpu/adapter-mock	5116d0533a	2026-11-27T08:52:51Z
-@vgpu/core	5116d0533a	2026-11-27T08:52:51Z
+@vgpu/adapter-mock	075dda8938	2026-12-19T05:45:51.819Z
+@vgpu/core	075dda8938	2026-12-19T05:44:12.324Z
 @vibrant/color	e173e1adac	2026-11-27T08:52:51Z
 @vinext/cloudflare	8957b9d64f	2026-12-07T16:43:05Z
 @visactor/vutils	07adecb98d	2026-11-27T08:52:51Z
@@ -3177,7 +3177,7 @@
 @zip.js/zip.js	e5c6ef926c	2026-12-14T02:57:47.007Z
 @zkochan/js-yaml	faccda8d0e	2026-11-27T08:52:51Z
 @zkochan/rimraf	8f45c62e9a	2026-11-27T08:52:51Z
-@zone-eu/mailsplit	617117ac67	2026-11-27T08:52:51Z
+@zone-eu/mailsplit	2a4b6582d7	2026-12-19T05:06:15.495Z
 @zxing/library	8051cc287d	2026-11-27T08:52:51Z
 a-sync-waterfall	05a4b223f2	2026-11-29T01:35:38Z
 abitype	35fef34cb8	2026-11-27T08:52:51Z
@@ -5034,7 +5034,7 @@ lottie-react-native	2121a88d64	2026-12-08T12:20:07.570Z
 loud-rejection	4492737c0e	2026-11-27T18:37:23Z
 lovely-mermaid	e1e99d59f9	2026-11-27T18:37:23Z
 lru	2cf98bf3cc	2026-11-27T18:37:23Z
-lru-cache	917ec9b070	2026-12-18T19:29:05.949Z
+lru-cache	44d9f44b40	2026-12-19T05:23:09.281Z
 lru-memoizer	ada7a57f4e	2026-11-29T01:35:38Z
 lru-queue	32e66ce198	2026-11-27T18:37:23Z
 lru.min	5b4584953b	2026-11-27T18:37:23Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	d765850640	2026-12-18T15:48:02.767Z
+viem	d30b75e330	2026-12-19T05:24:07.435Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
