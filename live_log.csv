@@ -20417,3 +20417,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T09:32:57Z,2026-12-19T09:19:42Z,13.3,bullmq,6.8.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-19T10:32:58Z,2026-12-19T09:06:14Z,86.7,hyperframes,0.10.50,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-19T10:32:59Z,2026-12-19T10:07:24Z,25.6,@iconify/json,2.2.572,OK,line,0,0,,cyberalien,False,False,30.2
+2026-12-19T11:02:41Z,2026-12-19T09:34:36Z,88.1,@astryxdesign/cli,0.7.30-canary.gc8f4514,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-19T11:02:41Z,2026-12-19T10:33:17Z,29.4,@astryxdesign/cli,0.7.30-canary.g6319853,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-19T11:02:44Z,2026-12-19T09:56:08Z,66.6,@iconify-json/tabler,1.2.53,OK,line,0,0,,cyberalien,False,False,29.7
+2026-12-19T11:02:44Z,2026-12-19T09:57:26Z,65.3,@iconify-json/vscode-icons,1.2.109,OK,line,0,0,,cyberalien,False,False,29.7
+2026-12-19T11:02:44Z,2026-12-19T09:44:22Z,78.4,@materializeinc/sql-pretty,26.57.0-dev.0.26091,OK,line,0,0,,def-,False,False,29.7
+2026-12-19T11:02:44Z,2026-12-19T10:40:27Z,22.3,@materializeinc/sql-pretty,26.57.0-dev.0.26092,OK,line,0,0,,def-,False,False,29.7
+2026-12-19T11:02:44Z,2026-12-19T10:55:43Z,7.0,@materializeinc/sql-pretty,26.57.0-dev.0.26093,OK,line,0,0,,def-,False,False,29.7
+2026-12-19T11:02:45Z,2026-12-19T09:51:04Z,71.7,@open-pencil/fig,0.19.0-nightly.20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-19T11:02:46Z,2026-12-19T10:30:54Z,31.9,bullmq,6.9.0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-19T11:02:47Z,2026-12-19T10:24:10Z,38.6,viem,0.0.0-pr-5926-4eb4fdc,OK,line,0,0,,GitHub Actions,True,True,29.7
