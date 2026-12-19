@@ -1017,7 +1017,7 @@
 @fontsource/stix-two-math	5b1b77c2d6	2026-12-06T13:19:51Z
 @forge/api	b380e2f81f	2026-12-17T00:58:51.114Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
-@formatjs/cli	954dd198ed	2026-12-19T16:31:59.897Z
+@formatjs/cli	2898705148	2026-12-19T19:55:39.278Z
 @formatjs/cli-lib	188d3b119c	2026-12-19T16:32:44.770Z
 @formatjs/icu-messageformat-parser	a4ad37e6a0	2026-11-29T01:35:38Z
 @formkit/vue	8ba2749a57	2026-11-29T01:35:38Z
@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	1b0c48082e	2026-12-19T18:36:43.971Z
 @typescript-eslint/project-service	75d5316594	2026-12-19T18:36:27.029Z
-@typescript-eslint/rule-tester	d36578a1a1	2026-12-19T16:26:03.832Z
+@typescript-eslint/rule-tester	258ac5d8a0	2026-12-19T18:37:39.884Z
 @typescript-eslint/scope-manager	f58be77368	2026-12-19T18:36:39.043Z
 @typescript-eslint/type-utils	3e8d09ba77	2026-12-19T18:37:09.594Z
 @typescript-eslint/types	f58be77368	2026-12-19T18:36:22.856Z
@@ -5450,7 +5450,7 @@ onecolor	90147a7ff5	2026-11-28T01:43:37Z
 oneline	8020a1a0ec	2026-11-28T01:43:37Z
 onnxruntime-common	77076a3afa	2026-11-28T01:43:37Z
 open-color	8d6dbc581c	2026-11-28T01:43:37Z
-openai	8d0f9bcade	2026-12-18T17:44:37.942Z
+openai	240eb71bf7	2026-12-19T20:06:51.717Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
 openapi-format	59553ff18c	2026-11-28T01:43:37Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	e581cbd90f	2026-12-19T15:03:21.539Z
+ts-json-schema-generator	10e6a7f986	2026-12-19T19:40:58.781Z
 ts-loader	14dfeaaea4	2026-12-18T14:39:01.119Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
