@@ -20389,3 +20389,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T07:02:54Z,2026-12-19T06:30:06Z,32.8,@generaltranslation/api,12.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T07:02:54Z,2026-12-19T06:37:16Z,25.6,@astryxdesign/cli,0.7.30-canary.g9d555c2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T07:02:55Z,2026-12-19T06:29:46Z,33.2,windmill-client,1.915.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T07:15:19Z,2026-12-19T07:09:38Z,5.7,groq,7.2.0-next.38,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-19T07:15:20Z,2026-12-19T06:56:09Z,19.2,@fallow-cli/linux-x64-gnu,3.59.1,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-19T07:15:20Z,2026-12-19T06:56:27Z,18.9,@fallow-cli/linux-x64-musl,3.59.1,OK,line,0,0,,GitHub Actions,True,True,12.6
