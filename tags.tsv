@@ -2973,9 +2973,9 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	935d73231f	2026-12-16T19:59:56.691Z
-@vercel/cli-support	fd5a7b2872	2026-12-18T23:10:14.365Z
+@vercel/cli-support	4eec49b3a4	2026-12-19T23:01:20.610Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	61c1340adf	2026-12-18T22:52:52.431Z
+@vercel/gatsby-plugin-vercel-builder	e467345a39	2026-12-19T22:55:17.514Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	fdfd28d2d9	2026-12-17T20:09:54.225Z
 @vercel/react-router	5b267569b8	2026-12-16T20:00:17.629Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	9371f5f3cd	2026-12-14T08:48:30.015Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	baf44f5540	2026-12-19T21:09:17.254Z
+babel-plugin-relay	6d677fb0ab	2026-12-19T22:53:00.689Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
