@@ -20288,3 +20288,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T02:02:57Z,2026-12-19T01:15:30Z,47.4,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261219.0,OK,line,0,0,,CircleCI,True,False,24.0
 2026-12-19T02:02:58Z,2026-12-19T01:27:01Z,36.0,ts-json-schema-generator,2.10.1--canary.2623.e1365e7.0,OK,line,0,0,,GitHub Actions,True,True,24.0
 2026-12-19T02:02:58Z,2026-12-19T01:33:23Z,29.6,ts-json-schema-generator,2.10.1--canary.2604.7643df5.0,OK,line,0,0,,GitHub Actions,True,True,24.0
+2026-12-19T03:02:41Z,2026-12-19T02:33:07Z,29.6,@typescript-eslint/types,8.76.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:42Z,2026-12-19T02:32:56Z,29.8,@typescript-eslint/typescript-estree,8.76.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:44Z,2026-12-19T02:33:42Z,29.0,@typescript-eslint/visitor-keys,8.76.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:44Z,2026-12-19T02:34:52Z,27.9,@typescript-eslint/scope-manager,8.76.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:44Z,2026-12-19T02:33:26Z,29.3,@typescript-eslint/utils,8.76.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:45Z,2026-12-19T02:33:07Z,29.6,@typescript-eslint/parser,8.76.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:46Z,2026-12-19T02:33:11Z,29.6,@typescript-eslint/type-utils,8.76.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:47Z,2026-12-19T02:33:10Z,29.6,@typescript-eslint/project-service,8.76.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:47Z,2026-12-19T02:36:15Z,26.5,@typescript-eslint/eslint-plugin,8.76.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:48Z,2026-12-19T02:33:25Z,29.4,typescript-eslint,8.76.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:49Z,2026-12-19T02:15:15Z,47.6,@pulumi/docker-build,0.1.0-alpha.1797643292,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:49Z,2026-12-19T02:38:55Z,23.9,appium-remote-debugger,19.1.50,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:02:50Z,2026-12-19T02:52:32Z,10.3,@salesforce/cli,2.164.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:03:01Z,2026-12-19T01:55:34Z,67.4,babel-plugin-relay,0.0.0-main-672ad799,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T03:03:01Z,2026-12-19T01:58:11Z,64.8,babel-plugin-relay,0.0.0-main-9f0ee54f,OK,line,0,0,,GitHub Actions,True,True,30.0
