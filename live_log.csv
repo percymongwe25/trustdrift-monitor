@@ -20508,3 +20508,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T17:32:45Z,2026-12-19T16:32:44Z,60.0,@formatjs/cli-lib,10.7.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T17:32:46Z,2026-12-19T17:22:16Z,10.5,@astryxdesign/cli,0.7.30-canary.g3ddd675,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T17:32:48Z,2026-12-19T17:13:10Z,19.6,@cornerstonejs/dicom-image-loader,6.0.0-beta.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T17:50:15Z,2026-12-19T17:45:27Z,4.8,react-chartjs-2,6.0.2,OK,overall,0,0,,GitHub Actions,True,True,17.6
