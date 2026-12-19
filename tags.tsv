@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	869e58553c	2026-12-19T13:34:51.924Z
+@astryxdesign/cli	072cff1562	2026-12-19T14:30:48.547Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	23b0daff84	2026-12-19T12:52:07.913Z
+ts-json-schema-generator	d5b29d89fa	2026-12-19T14:50:20.492Z
 ts-loader	14dfeaaea4	2026-12-18T14:39:01.119Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z

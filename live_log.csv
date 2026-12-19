@@ -20459,3 +20459,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T14:02:52Z,2026-12-19T13:28:54Z,34.0,vue-component-meta,4.0.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,27.4
 2026-12-19T14:02:52Z,2026-12-19T13:32:02Z,30.8,@renovatebot/base-image,14.16.8,OK,line,0,0,,GitHub Actions,True,True,27.4
 2026-12-19T14:32:41Z,2026-12-19T13:43:44Z,49.0,viem,0.0.0-pr-5928-94d2d36,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-19T15:02:51Z,2026-12-19T14:32:26Z,30.4,ts-json-schema-generator,2.10.1--canary.2617.81c14b5.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-19T15:02:51Z,2026-12-19T14:39:58Z,22.9,ts-json-schema-generator,2.10.1--canary.2627.18a66be.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-19T15:02:51Z,2026-12-19T14:40:05Z,22.8,ts-json-schema-generator,2.10.1--canary.2627.7da0444.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-19T15:02:51Z,2026-12-19T14:41:52Z,21.0,ts-json-schema-generator,2.10.1--canary.2627.40a83af.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-19T15:02:51Z,2026-12-19T14:43:14Z,19.6,ts-json-schema-generator,2.10.1--canary.2627.f982a76.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-19T15:02:51Z,2026-12-19T14:44:48Z,18.0,ts-json-schema-generator,3.0.0-next.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-19T15:02:51Z,2026-12-19T14:49:58Z,12.9,ts-json-schema-generator,2.10.1--canary.2629.1f6122b.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-19T15:02:51Z,2026-12-19T14:50:20Z,12.5,ts-json-schema-generator,3.0.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-19T15:02:52Z,2026-12-19T14:30:48Z,32.1,@astryxdesign/cli,0.7.30-canary.g2ee0e18,OK,line,0,0,,GitHub Actions,True,True,30.1
