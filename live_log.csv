@@ -20543,3 +20543,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T20:45:27Z,2026-12-19T20:24:58Z,20.5,@css-inline/css-inline-linux-x64-musl,0.29.0,OK,overall,0,0,,GitHub Actions,True,True,12.5
 2026-12-19T20:45:27Z,2026-12-19T20:38:31Z,6.9,mediasoup-client,3.29.0,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-19T20:45:29Z,2026-12-19T20:44:48Z,0.7,openapi-jsonschema-parameters,13.1.1,OK,overall,0,0,,jsdevel,False,False,12.5
+2026-12-19T21:02:44Z,2026-12-19T20:20:11Z,42.6,@lovable.dev/vite-tanstack-config,2.32.1,OK,line,0,0,,GitHub Actions,True,False,17.4
