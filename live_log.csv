@@ -20427,3 +20427,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T11:02:45Z,2026-12-19T09:51:04Z,71.7,@open-pencil/fig,0.19.0-nightly.20261219,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-19T11:02:46Z,2026-12-19T10:30:54Z,31.9,bullmq,6.9.0,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-19T11:02:47Z,2026-12-19T10:24:10Z,38.6,viem,0.0.0-pr-5926-4eb4fdc,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-19T12:02:45Z,2026-12-19T11:55:53Z,6.9,ts-json-schema-generator,3.0.0-next.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T12:02:47Z,2026-12-19T11:42:03Z,20.7,hyperframes,0.10.51,OK,line,0,0,,GitHub Actions,True,True,30.0
