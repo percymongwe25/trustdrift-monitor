@@ -20202,3 +20202,44 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T00:02:56Z,2026-12-18T23:57:50Z,5.1,ts-json-schema-generator,2.10.1--canary.2603.53d4314.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-19T00:02:59Z,2026-12-18T22:58:10Z,64.8,@mastra/pg,1.42.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-19T00:02:59Z,2026-12-18T23:05:21Z,57.6,mastra,1.44.2-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-19T00:32:44Z,2026-12-18T23:57:25Z,35.3,next,16.6.0-canary.26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:09Z,2026-12-19T00:06:17Z,26.9,react-hook-form,8.0.0-beta.6,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-19T00:33:11Z,2026-12-19T00:15:13Z,18.0,@ckeditor/ckeditor5-image,49.3.2-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-19T00:33:13Z,2026-12-19T00:12:55Z,20.3,@ckeditor/ckeditor5-remove-format,49.3.2-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-19T00:33:14Z,2026-12-19T00:13:07Z,20.1,@ckeditor/ckeditor5-markdown-gfm,49.3.2-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-19T00:33:16Z,2026-12-19T00:13:54Z,19.4,@ckeditor/ckeditor5-easy-image,49.3.2-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-19T00:33:17Z,2026-12-18T23:14:21Z,78.9,@microlink/react-json-view,1.31.61,OK,line,0,0,,kikobeats,False,False,30.0
+2026-12-19T00:33:17Z,2026-12-18T22:26:52Z,126.4,@openai/codex-responses-api-proxy,0.180.0-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:17Z,2026-12-18T22:17:55Z,135.4,@mintlify/cli,4.1.194,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:17Z,2026-12-18T23:02:43Z,90.6,@mintlify/cli,4.1.196,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:17Z,2026-12-18T23:09:34Z,83.7,@mintlify/cli,4.1.195,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:17Z,2026-12-18T23:24:57Z,68.3,@mintlify/cli,4.1.197,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:17Z,2026-12-18T23:53:41Z,39.6,@mintlify/cli,4.1.198,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:17Z,2026-12-19T00:17:30Z,15.8,@mintlify/cli,4.1.199,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:23Z,2026-12-18T22:59:04Z,94.3,@mastra/libsql,1.36.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:24Z,2026-12-18T23:06:46Z,86.6,@dynamic-labs/sdk-api-core,0.250.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:24Z,2026-12-18T23:26:31Z,66.9,babel-plugin-relay,0.0.0-main-a330435a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:25Z,2026-12-18T22:50:36Z,102.8,mint,4.3.195,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:25Z,2026-12-18T22:59:51Z,93.6,mint,4.3.196,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:25Z,2026-12-18T23:20:05Z,73.3,mint,4.3.197,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:25Z,2026-12-18T23:50:48Z,42.6,mint,4.3.198,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:25Z,2026-12-19T00:14:39Z,18.8,mint,4.3.199,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:26Z,2026-12-18T22:59:05Z,94.3,@mastra/client-js,1.66.2-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:27Z,2026-12-18T22:58:28Z,95.0,@graphql-hive/cli,0.70.3-alpha-20261218225632-422b8a23785590c74d112b380ee50659ca8cf327,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:27Z,2026-12-18T23:04:41Z,88.8,@graphql-hive/cli,0.70.3-alpha-20261218230244-5212b127a6381654c0ffff2f5ad43a346013ddd3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:27Z,2026-12-18T23:12:00Z,81.5,@graphql-hive/cli,0.70.3-alpha-20261218230939-c8a1a346f775ec326ad1a8b0d4bf794d663302be,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:27Z,2026-12-18T23:55:43Z,37.7,@graphql-hive/cli,0.70.3-alpha-20261218235343-f3269987e9b41069acd672d1b0b95adbb5085d85,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:31Z,2026-12-18T23:10:14Z,83.3,@vercel/cli-support,69.6.0-snapshot-39be861c5c6d,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-19T00:33:31Z,2026-12-19T00:15:25Z,18.1,react-native-audio-api,1.1.0-nightly-f1a6589-20261219,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:31Z,2026-12-18T22:34:28Z,119.1,@astryxdesign/cli,0.7.30-canary.gb3d7050,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:31Z,2026-12-18T23:30:33Z,63.0,@astryxdesign/cli,0.7.30-canary.g8739cd6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:33Z,2026-12-19T00:01:00Z,32.5,nitro-nightly,3.0.1-20261218-235743-d7c0b56f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:33Z,2026-12-19T00:26:12Z,7.3,nitro-nightly,3.0.1-20261219-002354-d7c0b56f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:39Z,2026-12-19T00:25:56Z,7.7,@strapi/logger,0.0.0-next.fcb9e0efa4a235ce8e4a1d5154e045c953791bc1,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-19T00:33:40Z,2026-12-19T00:26:46Z,6.9,@strapi/typescript-utils,0.0.0-next.fcb9e0efa4a235ce8e4a1d5154e045c953791bc1,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-19T00:33:40Z,2026-12-18T22:48:24Z,105.3,@11ty/eleventy-dev-server,3.0.0-alpha.20,OK,line,0,2,young_dep,GitHub Actions,True,True,30.0
+2026-12-19T00:33:42Z,2026-12-18T22:52:00Z,101.7,@sentry/mcp-server,4.9.0,OK,line,0,0,,sentry-bot,False,True,30.0
+2026-12-19T00:33:42Z,2026-12-18T23:09:58Z,83.7,windmill-client,1.915.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:43Z,2026-12-18T22:52:47Z,100.9,@cornerstonejs/dicom-image-loader,6.0.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:43Z,2026-12-18T23:09:35Z,84.1,@cornerstonejs/dicom-image-loader,6.0.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T00:33:44Z,2026-12-19T00:15:19Z,18.4,@ckeditor/ckeditor5-format-painter,49.3.2-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
