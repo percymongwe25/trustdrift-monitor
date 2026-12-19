@@ -20371,3 +20371,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T06:02:50Z,2026-12-19T05:06:15Z,56.6,@zone-eu/mailsplit,5.4.32,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T06:02:50Z,2026-12-19T05:13:48Z,49.0,viem,0.0.0-pr-5921-1d2b0dc,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T06:02:50Z,2026-12-19T05:24:07Z,38.7,viem,0.0.0-pr-5921-459b7f3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:44Z,2026-12-19T04:29:07Z,123.6,devtools-protocol,0.0.1778351,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:44Z,2026-12-19T05:59:28Z,33.3,@pulumi/docker-build,0.1.0-alpha.1797658797,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:44Z,2026-12-19T05:51:25Z,41.3,@milkdown/plugin-history,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:45Z,2026-12-19T05:50:56Z,41.8,@milkdown/plugin-listener,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:45Z,2026-12-19T05:51:15Z,41.5,@milkdown/plugin-clipboard,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:46Z,2026-12-19T05:51:36Z,41.2,@milkdown/plugin-tooltip,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:47Z,2026-12-19T05:51:12Z,41.6,@milkdown/plugin-block,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:47Z,2026-12-19T05:51:34Z,41.2,@milkdown/plugin-slash,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:48Z,2026-12-19T05:51:40Z,41.1,@milkdown/plugin-trailing,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:48Z,2026-12-19T05:51:30Z,41.3,@milkdown/plugin-indent,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:48Z,2026-12-19T05:51:19Z,41.5,@milkdown/plugin-cursor,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T06:32:48Z,2026-12-19T05:53:04Z,39.7,@milkdown/plugin-upload,7.26.0,OK,line,0,0,,GitHub Actions,True,True,30.0
