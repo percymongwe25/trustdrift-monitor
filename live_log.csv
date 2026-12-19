@@ -20243,3 +20243,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T00:33:43Z,2026-12-18T22:52:47Z,100.9,@cornerstonejs/dicom-image-loader,6.0.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T00:33:43Z,2026-12-18T23:09:35Z,84.1,@cornerstonejs/dicom-image-loader,6.0.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T00:33:44Z,2026-12-19T00:15:19Z,18.4,@ckeditor/ckeditor5-format-painter,49.3.2-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-19T01:02:42Z,2026-12-19T00:39:48Z,22.9,cache-manager,7.2.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:43Z,2026-12-19T00:31:28Z,31.2,@typescript-eslint/types,8.76.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:43Z,2026-12-19T00:33:02Z,29.7,@typescript-eslint/typescript-estree,8.76.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:45Z,2026-12-19T00:31:33Z,31.2,@typescript-eslint/visitor-keys,8.76.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:45Z,2026-12-19T00:32:08Z,30.6,@typescript-eslint/scope-manager,8.76.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:45Z,2026-12-19T00:31:53Z,30.9,@typescript-eslint/utils,8.76.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:46Z,2026-12-19T00:33:44Z,29.0,@typescript-eslint/parser,8.76.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:47Z,2026-12-19T00:31:58Z,30.8,@typescript-eslint/type-utils,8.76.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:48Z,2026-12-19T00:31:33Z,31.2,@typescript-eslint/project-service,8.76.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:48Z,2026-12-19T00:33:02Z,29.8,@typescript-eslint/eslint-plugin,8.76.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:49Z,2026-12-19T00:34:07Z,28.7,typescript-eslint,8.76.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:49Z,2026-12-18T23:41:26Z,81.4,@next/eslint-plugin-next,16.6.0-canary.26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:50Z,2026-12-19T00:03:50Z,59.0,@materializeinc/sql-pretty,26.57.0-dev.0.26075,OK,line,0,0,,def-,False,False,30.0
+2026-12-19T01:02:50Z,2026-12-19T00:07:17Z,55.5,@materializeinc/sql-pretty,26.57.0-dev.0.26076,OK,line,0,0,,def-,False,False,30.0
+2026-12-19T01:02:51Z,2026-12-18T23:39:02Z,83.8,react-native-reanimated,4.9.0-nightly-20261218-93ba8fda3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:52Z,2026-12-18T23:41:48Z,81.1,react-native-worklets,0.15.0-nightly-20261218-93ba8fda3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:53Z,2026-12-19T01:01:26Z,1.4,rolldown-plugin-dts,0.31.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T01:02:54Z,2026-12-18T23:41:50Z,81.1,@next/bundle-analyzer,16.6.0-canary.26,OK,line,0,0,,GitHub Actions,True,True,30.0
