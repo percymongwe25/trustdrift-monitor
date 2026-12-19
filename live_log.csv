@@ -20498,3 +20498,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T16:32:52Z,2026-12-19T16:05:50Z,27.0,@libp2p/crypto,5.2.1-71ec8b156,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T16:32:52Z,2026-12-19T16:32:43Z,0.1,@libp2p/crypto,5.2.1-9ed85d5fc,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-19T16:32:54Z,2026-12-19T15:34:40Z,58.2,@cornerstonejs/dicom-image-loader,6.0.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T17:02:49Z,2026-12-19T16:21:03Z,41.8,webpack-sources,3.8.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T17:02:49Z,2026-12-19T16:35:09Z,27.7,intl-messageformat,13.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T17:02:49Z,2026-12-19T16:38:16Z,24.6,react-intl,13.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T17:02:51Z,2026-12-19T16:05:33Z,57.3,@typescript-eslint/rule-tester,8.76.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-19T17:02:51Z,2026-12-19T16:26:03Z,36.8,@typescript-eslint/rule-tester,8.76.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
