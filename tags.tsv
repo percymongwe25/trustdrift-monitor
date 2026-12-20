@@ -2415,8 +2415,8 @@
 @swc/core-linux-s390x-gnu	5138c279fc	2026-12-15T09:33:43.650Z
 @swc/core-linux-x64-gnu	0c47e061e6	2026-12-20T11:53:46.664Z
 @swc/core-linux-x64-musl	0c47e061e6	2026-12-20T11:54:28.551Z
-@swc/core-win32-arm64-msvc	5138c279fc	2026-12-15T09:33:01.691Z
-@swc/core-win32-ia32-msvc	5138c279fc	2026-12-15T09:36:57.395Z
+@swc/core-win32-arm64-msvc	0c47e061e6	2026-12-20T11:53:41.976Z
+@swc/core-win32-ia32-msvc	0c47e061e6	2026-12-20T11:54:07.450Z
 @swc/core-win32-x64-msvc	0c47e061e6	2026-12-20T11:54:07.844Z
 @symfony/webpack-encore	b1b9f7da5d	2026-11-27T08:52:51Z
 @syncfusion/ej2-calendars	c86b839191	2026-12-17T11:20:53.258Z
