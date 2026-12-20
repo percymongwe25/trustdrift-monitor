@@ -106,5 +106,4 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-@aws-sdk/util-user-agent-browser
-token-types
+memfs
