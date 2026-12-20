@@ -1223,7 +1223,7 @@
 @jimp/plugin-normalize	30ea03d394	2026-11-29T01:35:38Z
 @jimp/plugin-scale	30ea03d394	2026-11-27T05:00:24Z
 @johngw/array	23f56efb90	2026-11-27T05:00:24Z
-@joplin/turndown-plugin-gfm	10818ca168	2026-11-27T05:00:24Z
+@joplin/turndown-plugin-gfm	b0f28ee7cd	2026-12-20T17:29:46.898Z
 @josephg/resolvable	05a4b223f2	2026-11-27T05:00:24Z
 @joshwooding/vite-plugin-react-docgen-typescript	28a8fda87c	2026-11-27T05:00:24Z
 @jridgewell/set-array	3da1a629af	2026-11-27T05:00:24Z
@@ -1365,7 +1365,7 @@
 @mastra/client-js	5a1ee6aba1	2026-12-19T23:25:20.418Z
 @mastra/libsql	da6b0cc4e0	2026-12-19T23:25:50.498Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	b69da8af64	2026-12-19T23:26:51.448Z
+@mastra/pg	084399ccb7	2026-12-20T17:35:09.396Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	5da5f9b078	2026-12-10T19:21:19.338Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	7718d54dd4	2026-12-19T23:32:24.152Z
+mastra	dec383a832	2026-12-20T17:39:15.578Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z

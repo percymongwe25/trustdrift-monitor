@@ -20799,3 +20799,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T17:52:56Z,2026-12-20T16:32:37Z,80.3,ccusage,20.1.4,OK,line,0,0,,GitHub Actions,True,True,50.1
 2026-12-20T17:52:56Z,2026-12-20T16:42:11Z,70.7,@cornerstonejs/dicom-image-loader,6.0.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,50.1
 2026-12-20T17:52:58Z,2026-12-20T16:23:03Z,89.9,@buoy-gg/highlight-updates,7.0.117,OK,line,0,0,,lovesworking,False,False,50.1
+2026-12-20T18:05:20Z,2026-12-20T17:35:09Z,30.2,@mastra/pg,1.42.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-20T18:05:20Z,2026-12-20T17:29:46Z,35.6,@joplin/turndown-plugin-gfm,1.0.72,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-20T18:05:20Z,2026-12-20T17:39:15Z,26.1,mastra,1.44.2-alpha.3,OK,line,0,0,,GitHub Actions,True,True,12.4
