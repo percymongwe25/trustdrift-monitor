@@ -1460,8 +1460,8 @@
 @milkdown/plugin-tooltip	28538b1203	2026-12-19T05:51:36.638Z
 @milkdown/plugin-trailing	28538b1203	2026-12-19T05:51:40.320Z
 @milkdown/plugin-upload	28538b1203	2026-12-19T05:53:04.980Z
-@mintlify/cli	025f6a98e7	2026-12-19T04:11:14.990Z
-@mintlify/mdx	14236769ef	2026-11-30T17:44:00Z
+@mintlify/cli	feb59165c7	2026-12-20T01:38:41.456Z
+@mintlify/mdx	ba12924c0f	2026-12-20T01:38:36.338Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
 @mistralai/mistralai	9ab5f01f3e	2026-12-16T07:38:41.034Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	935d73231f	2026-12-16T19:59:56.691Z
 @vercel/cli-support	a2a0ecacdb	2026-12-20T00:10:41.720Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	e467345a39	2026-12-19T22:55:17.514Z
+@vercel/gatsby-plugin-vercel-builder	e10f68a582	2026-12-20T00:03:26.819Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	fdfd28d2d9	2026-12-17T20:09:54.225Z
 @vercel/react-router	5b267569b8	2026-12-16T20:00:17.629Z
