@@ -20795,3 +20795,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T17:02:48Z,2026-12-20T16:42:45Z,20.1,@astryxdesign/cli,0.7.31-canary.g25f9810,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T17:02:50Z,2026-12-20T16:07:53Z,54.9,@libp2p/crypto,5.2.2-a8a050b75,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T17:02:50Z,2026-12-20T16:33:33Z,29.3,@libp2p/crypto,5.2.2-b3e1db330,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T17:52:55Z,2026-12-20T16:59:01Z,53.9,browserslist,4.30.0,OK,line,0,0,,GitHub Actions,True,True,50.1
+2026-12-20T17:52:56Z,2026-12-20T16:32:37Z,80.3,ccusage,20.1.4,OK,line,0,0,,GitHub Actions,True,True,50.1
+2026-12-20T17:52:56Z,2026-12-20T16:42:11Z,70.7,@cornerstonejs/dicom-image-loader,6.0.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,50.1
+2026-12-20T17:52:58Z,2026-12-20T16:23:03Z,89.9,@buoy-gg/highlight-updates,7.0.117,OK,line,0,0,,lovesworking,False,False,50.1

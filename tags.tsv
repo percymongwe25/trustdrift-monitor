@@ -471,7 +471,7 @@
 @bundle-stats/plugin-webpack-validate	6da32ada2e	2026-12-16T00:06:21.121Z
 @bundled-es-modules/cookie	8ba95b50ef	2026-11-27T05:00:24Z
 @bundled-es-modules/tough-cookie	54cb2f2d8b	2026-11-29T01:35:38Z
-@buoy-gg/highlight-updates	1de215206c	2026-12-16T23:07:23.494Z
+@buoy-gg/highlight-updates	23d2e7980c	2026-12-20T16:23:03.875Z
 @bytedance/doudian-open-cli	7367370aeb	2026-11-29T01:35:38Z
 @c15t/astro	e741a01051	2026-11-27T05:00:24Z
 @c15t/nextjs	ee83a650a4	2026-11-27T05:00:24Z
@@ -624,7 +624,7 @@
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	2c76294df0	2026-12-16T15:07:34.120Z
-@cornerstonejs/dicom-image-loader	71cd287091	2026-12-19T21:55:58.003Z
+@cornerstonejs/dicom-image-loader	a12c7159a3	2026-12-20T16:42:11.817Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -3574,7 +3574,7 @@ browser-split	16d68b32f5	2026-11-27T18:37:23Z
 browser-sync-client	911ec04e58	2026-11-29T01:35:38Z
 browser-sync-webpack-plugin	8faa8c5798	2026-11-27T18:37:23Z
 browserify-sign	328e6a18a6	2026-11-27T18:37:23Z
-browserslist	ededd8c857	2026-11-29T01:35:38Z
+browserslist	b4777bac9e	2026-12-20T16:59:01.360Z
 browserslist-config-baseline	73e0add001	2026-11-27T18:37:23Z
 browserslist-config-single-spa	05a4b223f2	2026-11-29T01:35:38Z
 browserslist-load-config	7b736f5fec	2026-11-27T18:37:23Z
@@ -3631,7 +3631,7 @@ case-sensitive-paths-webpack-plugin	8faa8c5798	2026-11-27T18:37:23Z
 cashaddrjs	6488e364fd	2026-11-27T18:37:23Z
 cbor-extract	e1763e8a44	2026-11-27T18:37:23Z
 ccount	8ba95b50ef	2026-11-29T01:35:38Z
-ccusage	0e3fd1085d	2026-12-09T12:10:48.364Z
+ccusage	85e3675b64	2026-12-20T16:32:37.756Z
 cdktf-cli	550196780d	2026-11-27T18:37:23Z
 centra	cdfa6954e3	2026-11-27T18:37:23Z
 cf	845d7d0f5a	2026-12-18T12:05:31.855Z
