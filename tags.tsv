@@ -2085,8 +2085,8 @@
 @schummar/icu-type-parser	2efbdc07b4	2026-11-29T01:35:38Z
 @secretlint/config-creator	20222031ea	2026-12-20T09:21:55.438Z
 @secretlint/config-loader	20222031ea	2026-12-20T09:22:21.403Z
-@secretlint/secretlint-formatter-sarif	43c0f0a07f	2026-11-27T08:52:51Z
-@secretlint/walker	18003cc272	2026-11-27T08:52:51Z
+@secretlint/secretlint-formatter-sarif	c7e27f0257	2026-12-20T09:21:38.399Z
+@secretlint/walker	fecabafb61	2026-12-20T09:21:22.401Z
 @segment/analytics.js-video-plugins	2945ae7976	2026-11-27T08:52:51Z
 @segment/isodate	8a9376301d	2026-11-27T08:52:51Z
 @segment/loosely-validate-event	0ff4cd303a	2026-11-27T08:52:51Z
@@ -3274,8 +3274,8 @@ apollo3-cache-persist	fe458c28da	2026-11-27T08:52:51Z
 app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
-appium-remote-debugger	3e683d55b6	2026-12-19T02:38:55.915Z
-appium-uiautomator2-server	1c394be805	2026-12-19T15:40:34.088Z
+appium-remote-debugger	b9614235fb	2026-12-20T09:55:34.127Z
+appium-uiautomator2-server	ea18516a27	2026-12-20T09:50:56.296Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	409eea1063	2026-12-17T10:17:59.046Z
@@ -3777,7 +3777,7 @@ contains-path	b642f7bd9c	2026-11-27T18:37:23Z
 content-security-policy-builder	25e75b9266	2026-11-27T18:37:23Z
 content-type	97aac7ab45	2026-11-29T01:35:38Z
 continuable-cache	acb6110978	2026-11-27T18:37:23Z
-conventional-changelog-angular	66d9fd0c11	2026-12-19T21:40:49.647Z
+conventional-changelog-angular	ae66c8eb59	2026-12-20T10:15:55.163Z
 conventional-changelog-config-spec	1acd5deb30	2026-11-27T18:37:23Z
 convert-csv-to-json	eb335da6e4	2026-11-27T18:37:23Z
 convert-to-spaces	8ba95b50ef	2026-11-27T18:37:23Z

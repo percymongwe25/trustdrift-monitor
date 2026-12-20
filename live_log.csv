@@ -20684,3 +20684,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T10:02:44Z,2026-12-20T09:22:21Z,40.4,@secretlint/config-loader,15.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
 2026-12-20T10:02:45Z,2026-12-20T09:21:55Z,40.8,@secretlint/config-creator,15.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
 2026-12-20T10:02:45Z,2026-12-20T10:01:36Z,1.2,@intlify/unplugin-vue-i18n,11.2.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-20T10:32:44Z,2026-12-20T10:15:55Z,16.8,conventional-changelog-angular,9.4.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T10:32:44Z,2026-12-20T09:21:38Z,71.1,@secretlint/secretlint-formatter-sarif,15.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T10:32:44Z,2026-12-20T09:50:56Z,41.8,appium-uiautomator2-server,11.7.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T10:32:44Z,2026-12-20T09:55:34Z,37.2,appium-remote-debugger,19.1.51,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T10:32:45Z,2026-12-20T09:21:22Z,71.4,@secretlint/walker,15.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
