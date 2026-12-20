@@ -1223,7 +1223,7 @@
 @jimp/plugin-normalize	30ea03d394	2026-11-29T01:35:38Z
 @jimp/plugin-scale	30ea03d394	2026-11-27T05:00:24Z
 @johngw/array	23f56efb90	2026-11-27T05:00:24Z
-@joplin/turndown-plugin-gfm	b0f28ee7cd	2026-12-20T17:29:46.898Z
+@joplin/turndown-plugin-gfm	cfb4a81aae	2026-12-20T21:55:11.366Z
 @josephg/resolvable	05a4b223f2	2026-11-27T05:00:24Z
 @joshwooding/vite-plugin-react-docgen-typescript	28a8fda87c	2026-11-27T05:00:24Z
 @jridgewell/set-array	3da1a629af	2026-11-27T05:00:24Z
@@ -1460,7 +1460,7 @@
 @milkdown/plugin-tooltip	b2ce4a3ced	2026-12-20T13:53:41.651Z
 @milkdown/plugin-trailing	b2ce4a3ced	2026-12-20T13:53:46.079Z
 @milkdown/plugin-upload	b2ce4a3ced	2026-12-20T13:53:48.333Z
-@mintlify/cli	feb59165c7	2026-12-20T01:38:41.456Z
+@mintlify/cli	dd05b7ddd1	2026-12-20T22:25:38.368Z
 @mintlify/mdx	ba12924c0f	2026-12-20T01:38:36.338Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	9371f5f3cd	2026-12-14T08:48:30.015Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	295300b23e	2026-12-20T18:59:31.193Z
+babel-plugin-relay	1c2eb1eb5e	2026-12-20T22:07:28.982Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	b1df5a24f9	2026-12-16T21:29:19.073Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	40e2bfe8a3	2026-12-20T14:22:46.136Z
+hyperframes	659d04225e	2026-12-20T21:29:57.237Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	dd4b9f6109	2026-12-20T15:11:27.108Z
@@ -5220,7 +5220,7 @@ minimizer-webpack-plugin	c332afe600	2026-12-15T01:57:40.936Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
-mint	581492fc5b	2026-12-20T01:35:50.085Z
+mint	297d56539e	2026-12-20T22:24:18.574Z
 mitt	22db5c53a8	2026-11-29T01:35:38Z
 mjml-image	def6b8fd12	2026-11-29T01:35:38Z
 mjml-migrate	bc6f1edb98	2026-11-27T18:37:23Z
