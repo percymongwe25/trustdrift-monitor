@@ -20594,3 +20594,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T01:32:56Z,2026-12-20T00:10:41Z,82.2,@vercel/cli-support,69.6.0,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-20T01:32:56Z,2026-12-20T00:14:53Z,78.1,angular-gridster2,22.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T01:32:57Z,2026-12-20T00:15:42Z,77.3,react-native-audio-api,1.1.0-nightly-f1a6589-20261220,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T02:03:01Z,2026-12-20T00:47:58Z,75.0,@astryxdesign/cli,0.7.31-canary.g6f97c2e,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-20T02:03:03Z,2026-12-20T00:16:03Z,107.0,@ckeditor/ckeditor5-format-painter,49.3.2-alpha.1,OK,line,0,0,,CircleCI,True,False,30.3
+2026-12-20T02:03:03Z,2026-12-20T01:16:29Z,46.6,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261220.0,OK,line,0,0,,CircleCI,True,False,30.3
+2026-12-20T02:03:04Z,2026-12-20T00:04:26Z,118.6,@materializeinc/sql-pretty,26.57.0-dev.0.26100,OK,line,0,0,,def-,False,False,30.3
+2026-12-20T02:03:04Z,2026-12-20T00:05:33Z,117.5,@materializeinc/sql-pretty,26.57.0-dev.0.26101,OK,line,0,0,,def-,False,False,30.3
+2026-12-20T02:03:05Z,2026-12-20T00:49:20Z,73.8,viem,0.0.0-pr-5931-4107321,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-20T02:03:05Z,2026-12-20T00:59:16Z,63.8,viem,0.0.0-pr-5931-4eb08ac,OK,line,0,0,,GitHub Actions,True,True,30.3
