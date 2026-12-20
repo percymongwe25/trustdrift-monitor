@@ -20736,3 +20736,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T13:32:45Z,2026-12-20T11:54:43Z,98.0,@swc/core-linux-arm-gnueabihf,1.16.32-nightly-20261220.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T13:32:45Z,2026-12-20T12:55:22Z,37.4,@swc/core-linux-arm-gnueabihf,1.16.32,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T13:32:45Z,2026-12-20T13:27:05Z,5.7,ts-json-schema-generator,3.1.0--canary.2638.e61ca2c.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T14:32:58Z,2026-12-20T14:13:52Z,19.1,lint-staged,17.7.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T14:33:00Z,2026-12-20T13:36:57Z,56.1,@astryxdesign/cli,0.7.31-canary.g2d1179d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T14:33:02Z,2026-12-20T13:59:47Z,33.3,@libp2p/crypto,5.2.2-18d5f1d2b,OK,line,0,0,,GitHub Actions,True,True,30.0
