@@ -20648,3 +20648,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T06:32:45Z,2026-12-20T04:12:26Z,140.3,json-2-csv,5.7.3,OK,line,0,0,,mrodrig,False,False,30.0
 2026-12-20T06:32:46Z,2026-12-20T04:41:33Z,111.2,@formatjs/cli,6.24.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T06:32:46Z,2026-12-20T06:29:23Z,3.4,@formatjs/cli,6.24.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T07:02:42Z,2026-12-20T06:36:41Z,26.0,yargs-parser,23.0.0-alpha.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T07:02:42Z,2026-12-20T04:41:28Z,141.2,@formatjs/cli-lib,10.7.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T07:02:42Z,2026-12-20T06:28:17Z,34.4,@formatjs/cli-lib,10.7.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T07:02:44Z,2026-12-20T05:30:41Z,92.0,babel-plugin-relay,0.0.0-main-db9e1042,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T07:02:45Z,2026-12-20T05:46:03Z,76.7,@renovatebot/base-image,14.16.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T07:02:45Z,2026-12-20T05:32:04Z,90.7,@astryxdesign/cli,0.7.31-canary.gc21de88,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T07:02:45Z,2026-12-20T06:41:06Z,21.7,@astryxdesign/cli,0.7.31-canary.g0e93c96,OK,line,0,0,,GitHub Actions,True,True,30.0

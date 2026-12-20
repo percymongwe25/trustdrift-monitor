@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	8e2ff8929a	2026-12-20T04:41:42.870Z
+@astryxdesign/cli	930e8fa786	2026-12-20T06:41:06.073Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1018,7 +1018,7 @@
 @forge/api	b380e2f81f	2026-12-17T00:58:51.114Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
 @formatjs/cli	5d8358de26	2026-12-20T06:29:23.297Z
-@formatjs/cli-lib	33601de9b0	2026-12-19T19:56:22.499Z
+@formatjs/cli-lib	4ffd270f2f	2026-12-20T06:28:17.220Z
 @formatjs/icu-messageformat-parser	a4ad37e6a0	2026-11-29T01:35:38Z
 @formkit/vue	8ba2749a57	2026-11-29T01:35:38Z
 @fortaine/fetch-event-source	68fe4db304	2026-11-27T05:00:24Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	361bb74e76	2026-12-14T13:40:45.659Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	6b9006d3f8	2026-12-20T03:00:40.817Z
+@renovatebot/base-image	768a52b427	2026-12-20T05:46:03.231Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	9371f5f3cd	2026-12-14T08:48:30.015Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	b740d07ddc	2026-12-19T23:13:23.781Z
+babel-plugin-relay	42f584b9aa	2026-12-20T05:30:41.368Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -7070,7 +7070,7 @@ yaml-to-momoa	32e66ce198	2026-11-28T09:41:03Z
 yaml-types	c2f7a112b8	2026-11-28T09:41:03Z
 yamljs	b3a51962bf	2026-11-29T01:35:38Z
 yamlparser	5c98550de0	2026-11-28T09:41:03Z
-yargs-parser	0dc10064cb	2026-12-15T20:26:00.603Z
+yargs-parser	f9edb7916c	2026-12-20T06:36:41.376Z
 yargs-unparser	74e23943bb	2026-11-28T09:41:03Z
 yazl	be57a6c21b	2026-11-29T01:35:38Z
 yeoman-test	a42312261c	2026-12-10T23:00:40.256Z
