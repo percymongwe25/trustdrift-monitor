@@ -20819,3 +20819,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T19:32:43Z,2026-12-20T19:29:55Z,2.8,@libp2p/crypto,5.2.2-04484f8c5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T19:46:34Z,2026-12-20T19:13:40Z,32.9,@tanstack/vue-table,9.3.3,OK,line,0,0,,GitHub Actions,True,True,13.9
 2026-12-20T20:02:46Z,2026-12-20T19:20:23Z,42.4,@prisma/management-api-sdk,1.126.0,OK,line,0,0,,GitHub Actions,True,False,16.2
+2026-12-20T20:32:57Z,2026-12-20T19:13:37Z,79.3,@tanstack/react-table,9.3.3,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-20T20:32:57Z,2026-12-20T20:22:32Z,10.4,react-native-builder-bob,0.44.2,OK,overall,0,0,,satya164,False,False,30.2
+2026-12-20T20:32:59Z,2026-12-20T19:35:36Z,57.4,@astryxdesign/cli,0.7.32-canary.ge23deb2,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-20T20:33:00Z,2026-12-20T20:02:17Z,30.7,@libp2p/crypto,5.2.2-462cffc57,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-20T20:33:00Z,2026-12-20T20:29:17Z,3.7,@libp2p/crypto,5.2.2-0d726c0c3,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-20T20:33:02Z,2026-12-20T20:07:44Z,25.3,@cornerstonejs/dicom-image-loader,6.0.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-20T20:33:03Z,2026-12-20T19:32:19Z,60.7,@graphql-tools/graphql-tag-pluck,9.0.12,OK,line,0,0,,GitHub Actions,True,True,30.2
