@@ -20,7 +20,7 @@
 @adobe/css-tools	db20a940e3	2026-11-27T05:00:24Z
 @adonisjs/config	a280d62b88	2026-11-27T05:00:24Z
 @adonisjs/hash	a32ff0ed31	2026-11-29T01:35:38Z
-@adonisjs/http-server	0ffea665eb	2026-12-04T10:40:48Z
+@adonisjs/http-server	9cce8ee15a	2026-12-20T15:56:01.292Z
 @adonisjs/logger	157b27cc59	2026-11-27T05:00:24Z
 @adonisjs/lucid	cb04924844	2026-11-27T09:47:16Z
 @adonisjs/prettier-config	bdb8d6c656	2026-11-27T05:00:24Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	cbba0a9fc1	2026-12-20T14:34:25.489Z
+@astryxdesign/cli	f7266b653d	2026-12-20T15:35:34.243Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1294,7 +1294,7 @@
 @lezer/yaml	f24908651f	2026-12-14T10:26:18.766Z
 @lg-tools/test-harnesses	951649e7ae	2026-11-27T05:00:24Z
 @liaoliaots/nestjs-redis	74808f5191	2026-11-27T05:00:24Z
-@libp2p/crypto	c032bd73ab	2026-12-20T15:00:55.956Z
+@libp2p/crypto	b0494ace0d	2026-12-20T15:25:54.230Z
 @libpg-query/parser	7f80253d7a	2026-11-29T01:35:38Z
 @libsql/hrana-client	3f7b053fba	2026-11-27T05:00:24Z
 @lifeomic/attempt	2cf98bf3cc	2026-11-27T05:00:24Z
