@@ -106,3 +106,16 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
+@babel/plugin-transform-modules-umd
+@google-analytics/data
+markdown-it-mark
+eslint-plugin-babel
+@eslint-react/kit
+markdown-it-ins
+swagger-typescript-api
+@deepseek-ai/dsh-api-remotes
+react-native-uuid
+@backstage/catalog-client
+stylelint-config-css-modules
+tar-mini
+postcss-css-variables
