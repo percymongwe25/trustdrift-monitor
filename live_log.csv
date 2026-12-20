@@ -20642,3 +20642,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T05:33:01Z,2026-12-20T05:09:40Z,23.3,@materializeinc/sql-pretty,26.57.0-dev.0.26102,OK,line,0,0,,def-,False,False,30.3
 2026-12-20T05:33:01Z,2026-12-20T05:24:13Z,8.8,@materializeinc/sql-pretty,26.57.0-dev.0.26103,OK,line,0,0,,def-,False,False,30.3
 2026-12-20T05:33:01Z,2026-12-20T05:25:16Z,7.8,@materializeinc/sql-pretty,26.57.0-dev.0.26104,OK,line,0,0,,def-,False,False,30.3
+2026-12-20T06:02:43Z,2026-12-20T03:07:07Z,175.6,viem,0.0.0-pr-5931-449ec10,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-20T06:02:43Z,2026-12-20T03:45:38Z,137.1,viem,0.0.0-pr-5933-167150e,OK,line,0,0,,GitHub Actions,True,True,29.8
