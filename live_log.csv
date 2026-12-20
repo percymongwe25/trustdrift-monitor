@@ -20791,3 +20791,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T16:02:46Z,2026-12-20T15:25:54Z,36.9,@libp2p/crypto,5.2.2-0f70084b1,OK,line,0,0,,GitHub Actions,True,True,24.6
 2026-12-20T16:32:51Z,2026-12-20T15:38:18Z,54.5,react-window,2.5.7,OK,line,0,0,,brianvaughn,False,False,30.2
 2026-12-20T16:32:51Z,2026-12-20T16:17:42Z,15.2,@eslint/markdown,9.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-12-20T17:02:48Z,2026-12-20T16:32:22Z,30.4,@ts-safeql/sql-tag,6.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T17:02:48Z,2026-12-20T16:42:45Z,20.1,@astryxdesign/cli,0.7.31-canary.g25f9810,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T17:02:50Z,2026-12-20T16:07:53Z,54.9,@libp2p/crypto,5.2.2-a8a050b75,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T17:02:50Z,2026-12-20T16:33:33Z,29.3,@libp2p/crypto,5.2.2-b3e1db330,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	f7266b653d	2026-12-20T15:35:34.243Z
+@astryxdesign/cli	cf0ad5a982	2026-12-20T16:42:45.575Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1294,7 +1294,7 @@
 @lezer/yaml	f24908651f	2026-12-14T10:26:18.766Z
 @lg-tools/test-harnesses	951649e7ae	2026-11-27T05:00:24Z
 @liaoliaots/nestjs-redis	74808f5191	2026-11-27T05:00:24Z
-@libp2p/crypto	b0494ace0d	2026-12-20T15:25:54.230Z
+@libp2p/crypto	562f4f7449	2026-12-20T16:33:33.231Z
 @libpg-query/parser	7f80253d7a	2026-11-29T01:35:38Z
 @libsql/hrana-client	3f7b053fba	2026-11-27T05:00:24Z
 @lifeomic/attempt	2cf98bf3cc	2026-11-27T05:00:24Z
@@ -2581,7 +2581,7 @@
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
 @tryvital/vital-core-react-native	5f29517976	2026-12-12T11:56:04.415Z
 @ts-jison/lexer	edecdc7962	2026-11-27T08:52:51Z
-@ts-safeql/sql-tag	d36d1dd956	2026-12-18T15:54:36.145Z
+@ts-safeql/sql-tag	8795968f77	2026-12-20T16:32:22.736Z
 @ts-stack/markdown	bdb8d6c656	2026-11-27T08:52:51Z
 @tscircuit/image-utils	c99e1c3469	2026-11-27T08:52:51Z
 @tsd/typescript	6b198ed66b	2026-11-27T08:52:51Z
