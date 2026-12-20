@@ -3219,7 +3219,7 @@ angular-draggable-droppable	ab5451b5d1	2026-11-27T08:52:51Z
 angular-eslint	b5956eef4b	2026-12-16T22:38:07.037Z
 angular-expressions	45e92f02fa	2026-11-27T08:52:51Z
 angular-fusioncharts	db20a940e3	2026-11-27T08:52:51Z
-angular-gridster2	f5e6752d73	2026-12-20T00:14:53.181Z
+angular-gridster2	a6182a4600	2026-12-20T19:00:20.437Z
 angular-html-parser	a3e4b88871	2026-11-27T08:52:51Z
 angular-http-server	0fc5e6edb5	2026-11-27T08:52:51Z
 angular-imask	57148bc2a8	2026-11-27T08:52:51Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	9371f5f3cd	2026-12-14T08:48:30.015Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	ea1c6eabae	2026-12-20T17:36:55.498Z
+babel-plugin-relay	295300b23e	2026-12-20T18:59:31.193Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
