@@ -20817,3 +20817,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T19:02:44Z,2026-12-20T19:00:20Z,2.4,angular-gridster2,22.2.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T19:32:43Z,2026-12-20T19:06:06Z,26.6,@libp2p/crypto,5.2.2-de13c26a4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T19:32:43Z,2026-12-20T19:29:55Z,2.8,@libp2p/crypto,5.2.2-04484f8c5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T19:46:34Z,2026-12-20T19:13:40Z,32.9,@tanstack/vue-table,9.3.3,OK,line,0,0,,GitHub Actions,True,True,13.9

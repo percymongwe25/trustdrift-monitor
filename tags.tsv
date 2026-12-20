@@ -2496,7 +2496,7 @@
 @tanstack/vue-start	cd549e99e7	2026-12-05T18:58:41Z
 @tanstack/vue-start-client	31ed5cea8f	2026-12-05T18:58:41Z
 @tanstack/vue-start-server	9e4e179853	2026-12-05T18:59:01Z
-@tanstack/vue-table	a68ef8f4c8	2026-11-27T08:52:51Z
+@tanstack/vue-table	20a7c8c504	2026-12-20T19:13:40.008Z
 @tanstack/vue-virtual	73ddce9860	2026-12-18T17:11:34.830Z
 @tanstack/zod-adapter	637f9b7710	2026-11-27T08:52:51Z
 @tapjs/node-serialize	23991d6657	2026-12-15T04:26:27.713Z
