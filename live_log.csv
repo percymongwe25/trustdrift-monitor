@@ -20802,3 +20802,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T18:05:20Z,2026-12-20T17:35:09Z,30.2,@mastra/pg,1.42.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,12.4
 2026-12-20T18:05:20Z,2026-12-20T17:29:46Z,35.6,@joplin/turndown-plugin-gfm,1.0.72,OK,line,0,0,,GitHub Actions,True,True,12.4
 2026-12-20T18:05:20Z,2026-12-20T17:39:15Z,26.1,mastra,1.44.2-alpha.3,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-20T18:32:43Z,2026-12-20T17:33:38Z,59.1,@mastra/libsql,1.36.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-20T18:32:44Z,2026-12-20T17:36:55Z,55.8,babel-plugin-relay,0.0.0-main-f6ded61a,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-20T18:32:45Z,2026-12-20T17:34:10Z,58.6,@mastra/client-js,1.67.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-20T18:32:47Z,2026-12-20T17:58:16Z,34.5,@vgpu/core,0.7.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,27.4
+2026-12-20T18:32:47Z,2026-12-20T17:57:03Z,35.7,@vgpu/adapter-mock,0.7.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,27.4
+2026-12-20T18:32:48Z,2026-12-20T17:36:04Z,56.7,@astryxdesign/cli,0.7.31-canary.gc40e1ae,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-20T18:32:48Z,2026-12-20T17:55:13Z,37.6,@astryxdesign/cli,0.7.31,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-20T18:32:50Z,2026-12-20T17:07:57Z,84.9,@libp2p/crypto,5.2.2-47d7e6473,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-20T18:32:50Z,2026-12-20T18:09:24Z,23.4,@libp2p/crypto,5.2.2-ae18f9734,OK,line,0,0,,GitHub Actions,True,True,27.4
+2026-12-20T18:32:52Z,2026-12-20T18:05:33Z,27.3,@boxyhq/saml20,4.3.0,OK,line,0,0,,GitHub Actions,True,True,27.4
