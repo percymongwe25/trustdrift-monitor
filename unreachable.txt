@@ -29,7 +29,6 @@ asap
 loader-utils
 eslint-import-resolver-typescript
 @flmngr/flmngr-react
-@babel/helper-remap-async-to-generator
 oxc-resolver
 ansis
 atomic-sleep
@@ -106,5 +105,5 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-w3c-keyname
 util
+@babel/plugin-transform-modules-amd

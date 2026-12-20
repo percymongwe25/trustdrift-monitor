@@ -20573,3 +20573,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-19T23:45:41Z,2026-12-19T23:25:20Z,20.3,@mastra/client-js,1.67.0-alpha.2,OK,line,0,0,,GitHub Actions,True,True,12.4
 2026-12-19T23:45:42Z,2026-12-19T23:26:46Z,18.9,@graphql-hive/cli,0.70.3-alpha-20261219232445-9c8f78d4f5fbe50ce24425a7a3c63441aff35292,OK,line,0,0,,GitHub Actions,True,True,12.4
 2026-12-19T23:45:44Z,2026-12-19T23:33:23Z,12.4,@astryxdesign/cli,0.7.31-canary.g3a413ef,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-20T00:02:41Z,2026-12-19T23:39:11Z,23.5,@next/env,16.6.0-canary.27,OK,line,0,0,,GitHub Actions,True,True,17.4
+2026-12-20T00:02:41Z,2026-12-19T23:39:24Z,23.3,@next/bundle-analyzer,16.6.0-canary.27,OK,line,0,0,,GitHub Actions,True,True,17.4
+2026-12-20T00:02:42Z,2026-12-19T23:52:51Z,9.8,@koa/router,16.0.0,OK,overall,0,0,,GitHub Actions,True,True,17.4
