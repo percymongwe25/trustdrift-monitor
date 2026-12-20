@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	fd22c8187a	2026-12-19T01:14:29.371Z
+@ckeditor/ckeditor5-easy-image	07397e8ede	2026-12-20T01:14:44.676Z
 @ckeditor/ckeditor5-format-painter	fd22c8187a	2026-12-19T01:15:30.655Z
-@ckeditor/ckeditor5-image	fd22c8187a	2026-12-19T01:13:55.058Z
-@ckeditor/ckeditor5-markdown-gfm	fd22c8187a	2026-12-19T01:14:46.082Z
-@ckeditor/ckeditor5-remove-format	fd22c8187a	2026-12-19T01:13:31.274Z
+@ckeditor/ckeditor5-image	07397e8ede	2026-12-20T01:14:10.737Z
+@ckeditor/ckeditor5-markdown-gfm	07397e8ede	2026-12-20T01:14:53.563Z
+@ckeditor/ckeditor5-remove-format	07397e8ede	2026-12-20T01:15:39.909Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -620,7 +620,7 @@
 @conventional-changelog/git-client	9237664d18	2026-12-19T21:40:46.405Z
 @conventional-changelog/template	1664e228ea	2026-12-19T21:40:42.426Z
 @convex-dev/better-auth	1ddf888123	2026-11-27T05:00:24Z
-@copilotkit/a2ui-renderer	508aeaa0ae	2026-12-16T00:51:55.340Z
+@copilotkit/a2ui-renderer	2801b3b71c	2026-12-20T00:25:15.475Z
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	2c76294df0	2026-12-16T15:07:34.120Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	574cae3d04	2026-12-19T23:26:46.575Z
+@graphql-hive/cli	c6407f7745	2026-12-19T23:53:08.650Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	d3225a8daf	2026-12-16T17:13:18.187Z
 @graphql-tools/graphql-tag-pluck	bb636246c4	2026-11-27T05:00:24Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	361bb74e76	2026-12-14T13:40:45.659Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	5a414c6087	2026-12-19T15:48:32.625Z
+@renovatebot/base-image	664b0a8714	2026-12-20T00:31:02.039Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	935d73231f	2026-12-16T19:59:56.691Z
-@vercel/cli-support	4eec49b3a4	2026-12-19T23:01:20.610Z
+@vercel/cli-support	a2a0ecacdb	2026-12-20T00:10:41.720Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	e467345a39	2026-12-19T22:55:17.514Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -3219,7 +3219,7 @@ angular-draggable-droppable	ab5451b5d1	2026-11-27T08:52:51Z
 angular-eslint	b5956eef4b	2026-12-16T22:38:07.037Z
 angular-expressions	45e92f02fa	2026-11-27T08:52:51Z
 angular-fusioncharts	db20a940e3	2026-11-27T08:52:51Z
-angular-gridster2	27c3229de3	2026-11-27T08:52:51Z
+angular-gridster2	f5e6752d73	2026-12-20T00:14:53.181Z
 angular-html-parser	a3e4b88871	2026-11-27T08:52:51Z
 angular-http-server	0fc5e6edb5	2026-11-27T08:52:51Z
 angular-imask	57148bc2a8	2026-11-27T08:52:51Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	b1df5a24f9	2026-12-16T21:29:19.073Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	4f7e00cbe8	2026-12-19T15:59:41.779Z
+hyperframes	f75b7e73e5	2026-12-20T01:05:49.852Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	a9c19b30e3	2026-12-18T09:56:29.339Z
@@ -5885,7 +5885,7 @@ react-native	43dc80a84e	2026-12-16T04:21:06.817Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
-react-native-audio-api	801f769e22	2026-12-19T00:15:25.008Z
+react-native-audio-api	4abf04aa19	2026-12-20T00:15:42.051Z
 react-native-base64	7752b9f2a2	2026-11-28T01:43:37Z
 react-native-builder-bob	837c287bed	2026-11-28T01:43:37Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z
