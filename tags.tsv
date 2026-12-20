@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	ab142e61f9	2026-12-20T07:37:11.688Z
+@astryxdesign/cli	54e3b3248a	2026-12-20T08:35:48.022Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -3213,7 +3213,7 @@ amplify-velocity-template	0d9804c981	2026-11-27T08:52:51Z
 an-array	b642f7bd9c	2026-11-27T08:52:51Z
 anchor-markdown-header	78f2a13ac4	2026-11-27T08:52:51Z
 android-string-resource	8faa8c5798	2026-11-27T08:52:51Z
-angular-auth-oidc-client	296e7806c1	2026-11-29T01:35:38Z
+angular-auth-oidc-client	5c4e8e453b	2026-12-20T08:56:58.801Z
 angular-calendar	3df811fdbe	2026-11-29T01:35:38Z
 angular-draggable-droppable	ab5451b5d1	2026-11-27T08:52:51Z
 angular-eslint	b5956eef4b	2026-12-16T22:38:07.037Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	9371f5f3cd	2026-12-14T08:48:30.015Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	42f584b9aa	2026-12-20T05:30:41.368Z
+babel-plugin-relay	9fcb6bda95	2026-12-20T08:57:16.481Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
