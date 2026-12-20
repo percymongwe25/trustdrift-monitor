@@ -106,3 +106,17 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
+hoist-non-react-statics
+util
+jss-plugin-nested
+jss-plugin-camel-case
+simple-xml-to-json
+@ag-ui/encoder
+assertion-error-formatter
+good-listener
+lovely-mermaid
+@scalar/api-reference
+@supabase/cli-linux-x64-musl
+@fallow-cli/linux-x64-gnu
+@google-cloud/tasks
+@scalar/use-toasts
