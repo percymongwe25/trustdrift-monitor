@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	3ad9d2617a	2026-12-20T02:35:13.174Z
+@astryxdesign/cli	8e2ff8929a	2026-12-20T04:41:42.870Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	f5ced7a1f0	2026-12-05T23:04:45Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	31eb1f17f9	2026-12-19T07:36:08.885Z
+@oh-my-pi/pi-coding-agent	1de0eee74c	2026-12-20T04:02:39.528Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	361bb74e76	2026-12-14T13:40:45.659Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	664b0a8714	2026-12-20T00:31:02.039Z
+@renovatebot/base-image	6b9006d3f8	2026-12-20T03:00:40.817Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -6365,7 +6365,7 @@ squirrelly	62ccbc88dc	2026-11-28T01:43:37Z
 srt-parser-2	d6dc4b8c41	2026-11-28T01:43:37Z
 srvx	cf2cea38c3	2026-12-18T23:00:52.243Z
 ssf	1cf47c83c7	2026-11-28T01:43:37Z
-ssh-config	e0e5249613	2026-12-04T13:20:48Z
+ssh-config	8994ccba4e	2026-12-20T03:32:54.772Z
 ssh2	0ff4cd303a	2026-12-18T16:48:59.179Z
 ssh2-sftp-client	700ec1a18c	2026-12-01T00:24:51Z
 stack-trace	b642f7bd9c	2026-11-28T01:43:37Z

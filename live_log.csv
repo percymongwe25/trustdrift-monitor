@@ -20631,3 +20631,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T02:45:54Z,2026-12-20T02:35:16Z,10.6,@uiw/react-color-name,2.10.11,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-20T03:33:01Z,2026-12-20T03:01:23Z,31.6,flow-parser,0.349.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T04:32:41Z,2026-12-20T02:47:40Z,105.0,@oclif/plugin-update,5.0.20,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-20T05:02:41Z,2026-12-20T02:44:41Z,138.0,@renovatebot/base-image,14.16.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T05:02:41Z,2026-12-20T03:00:40Z,122.0,@renovatebot/base-image,14.16.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T05:02:42Z,2026-12-20T03:34:38Z,88.1,@astryxdesign/cli,0.7.31-canary.g1ef0c42,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T05:02:42Z,2026-12-20T04:41:42Z,21.0,@astryxdesign/cli,0.7.31-canary.g9f01bd4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T05:02:44Z,2026-12-20T03:32:54Z,89.8,ssh-config,5.3.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T05:02:44Z,2026-12-20T04:02:39Z,60.1,@oh-my-pi/pi-coding-agent,19.8.6,OK,line,0,0,,GitHub Actions,True,True,30.0
