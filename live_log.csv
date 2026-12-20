@@ -20657,3 +20657,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T07:02:45Z,2026-12-20T06:41:06Z,21.7,@astryxdesign/cli,0.7.31-canary.g0e93c96,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T07:32:43Z,2026-12-20T06:49:52Z,42.8,hyperframes,0.10.56,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T08:02:44Z,2026-12-20T07:37:11Z,25.5,@astryxdesign/cli,0.7.31-canary.gb55f62b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T08:56:15Z,2026-12-20T08:36:22Z,19.9,@typescript-eslint/types,8.76.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,23.5
+2026-12-20T08:56:15Z,2026-12-20T08:37:26Z,18.8,@typescript-eslint/typescript-estree,8.76.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,23.5
+2026-12-20T08:56:16Z,2026-12-20T08:37:21Z,18.9,@typescript-eslint/visitor-keys,8.76.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,23.5
+2026-12-20T08:56:16Z,2026-12-20T08:36:40Z,19.6,@typescript-eslint/scope-manager,8.76.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,23.5
+2026-12-20T08:56:17Z,2026-12-20T08:36:44Z,19.5,@typescript-eslint/utils,8.76.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,23.5
+2026-12-20T08:56:17Z,2026-12-20T08:36:46Z,19.5,@typescript-eslint/parser,8.76.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,23.5
+2026-12-20T08:56:18Z,2026-12-20T08:36:50Z,19.5,@typescript-eslint/type-utils,8.76.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,23.5
+2026-12-20T08:56:19Z,2026-12-20T08:36:26Z,19.9,@typescript-eslint/project-service,8.76.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,23.5
+2026-12-20T08:56:19Z,2026-12-20T08:37:22Z,19.0,@typescript-eslint/eslint-plugin,8.76.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,23.5
+2026-12-20T08:56:20Z,2026-12-20T08:37:05Z,19.2,typescript-eslint,8.76.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,23.5
+2026-12-20T08:56:20Z,2026-12-20T08:40:37Z,15.7,fast-json-stringify,8.0.1,OK,overall,0,0,,GitHub Actions,True,True,23.5
+2026-12-20T08:56:21Z,2026-12-20T07:33:30Z,82.8,@materializeinc/sql-pretty,26.57.0-dev.0.26105,OK,line,0,0,,def-,False,False,23.5
+2026-12-20T08:56:21Z,2026-12-20T08:05:13Z,51.1,@materializeinc/sql-pretty,26.57.0-dev.0.26106,OK,line,0,0,,def-,False,False,23.5
+2026-12-20T08:56:21Z,2026-12-20T08:16:49Z,39.5,@materializeinc/sql-pretty,26.57.0-dev.0.26107,OK,line,0,0,,def-,False,False,23.5
+2026-12-20T08:56:21Z,2026-12-20T08:19:23Z,37.0,@materializeinc/sql-pretty,26.57.0-dev.0.26108,OK,line,0,0,,def-,False,False,23.5
+2026-12-20T08:56:21Z,2026-12-20T08:19:52Z,36.5,@materializeinc/sql-pretty,26.57.0-dev.0.26109,OK,line,0,0,,def-,False,False,23.5
+2026-12-20T08:56:21Z,2026-12-20T08:21:29Z,34.9,@materializeinc/sql-pretty,26.57.0-dev.0.26110,OK,line,0,0,,def-,False,False,23.5
