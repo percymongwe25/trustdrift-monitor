@@ -20630,3 +20630,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T02:45:54Z,2026-12-20T02:34:44Z,11.2,@uiw/react-color-slider,2.10.11,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-20T02:45:54Z,2026-12-20T02:35:16Z,10.6,@uiw/react-color-name,2.10.11,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-20T03:33:01Z,2026-12-20T03:01:23Z,31.6,flow-parser,0.349.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T04:32:41Z,2026-12-20T02:47:40Z,105.0,@oclif/plugin-update,5.0.20,OK,line,0,0,,GitHub Actions,True,True,29.8

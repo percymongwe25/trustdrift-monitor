@@ -1608,7 +1608,7 @@
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
 @oclif/plugin-plugins	1d92225247	2026-12-19T08:20:53.100Z
-@oclif/plugin-update	e09fdd51b4	2026-12-16T02:49:10.069Z
+@oclif/plugin-update	e43e210302	2026-12-20T02:47:40.296Z
 @oclif/test	aa16173b23	2026-11-27T05:00:24Z
 @octokit/auth-action	470ddfb862	2026-11-29T01:35:38Z
 @octokit/auth-token	d116c77fe0	2026-11-27T05:00:24Z
