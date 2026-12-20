@@ -20637,3 +20637,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T05:02:42Z,2026-12-20T04:41:42Z,21.0,@astryxdesign/cli,0.7.31-canary.g9f01bd4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T05:02:44Z,2026-12-20T03:32:54Z,89.8,ssh-config,5.3.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T05:02:44Z,2026-12-20T04:02:39Z,60.1,@oh-my-pi/pi-coding-agent,19.8.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T05:32:58Z,2026-12-20T05:16:19Z,16.7,playwright,1.67.0-alpha-2026-12-20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-20T05:32:59Z,2026-12-20T05:15:32Z,17.5,@playwright/test,1.67.0-alpha-2026-12-20,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-20T05:33:01Z,2026-12-20T05:09:40Z,23.3,@materializeinc/sql-pretty,26.57.0-dev.0.26102,OK,line,0,0,,def-,False,False,30.3
+2026-12-20T05:33:01Z,2026-12-20T05:24:13Z,8.8,@materializeinc/sql-pretty,26.57.0-dev.0.26103,OK,line,0,0,,def-,False,False,30.3
+2026-12-20T05:33:01Z,2026-12-20T05:25:16Z,7.8,@materializeinc/sql-pretty,26.57.0-dev.0.26104,OK,line,0,0,,def-,False,False,30.3
