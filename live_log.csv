@@ -20655,3 +20655,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T07:02:45Z,2026-12-20T05:46:03Z,76.7,@renovatebot/base-image,14.16.13,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T07:02:45Z,2026-12-20T05:32:04Z,90.7,@astryxdesign/cli,0.7.31-canary.gc21de88,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T07:02:45Z,2026-12-20T06:41:06Z,21.7,@astryxdesign/cli,0.7.31-canary.g0e93c96,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T07:32:43Z,2026-12-20T06:49:52Z,42.8,hyperframes,0.10.56,OK,line,0,0,,GitHub Actions,True,True,30.0

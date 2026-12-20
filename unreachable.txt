@@ -106,7 +106,7 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-memfs
-node-gyp
-@bramus/specificity
-got
+@babel/plugin-transform-modules-umd
+util
+@babel/plugin-transform-modules-amd
+cssom
