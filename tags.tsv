@@ -1788,7 +1788,7 @@
 @prisma/client	598c2429cf	2026-12-10T17:46:57.656Z
 @prisma/client-runtime-utils	ec11f1d80d	2026-12-10T17:29:04.268Z
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
-@prisma/management-api-sdk	159ed66741	2026-12-18T11:15:53.118Z
+@prisma/management-api-sdk	647d4c98c2	2026-12-20T19:20:23.250Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
 @prisma/orm-family-sql	a75377df3f	2026-12-18T16:53:48.844Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
