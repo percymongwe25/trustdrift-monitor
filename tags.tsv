@@ -1017,7 +1017,7 @@
 @fontsource/stix-two-math	5b1b77c2d6	2026-12-06T13:19:51Z
 @forge/api	b380e2f81f	2026-12-17T00:58:51.114Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
-@formatjs/cli	2898705148	2026-12-19T19:55:39.278Z
+@formatjs/cli	5d8358de26	2026-12-20T06:29:23.297Z
 @formatjs/cli-lib	33601de9b0	2026-12-19T19:56:22.499Z
 @formatjs/icu-messageformat-parser	a4ad37e6a0	2026-11-29T01:35:38Z
 @formkit/vue	8ba2749a57	2026-11-29T01:35:38Z
@@ -3953,7 +3953,7 @@ detective-sass	8643b548f9	2026-11-29T01:35:38Z
 detective-scss	d0318a8cab	2026-11-27T18:37:23Z
 detective-typescript	195206cb04	2026-11-27T18:37:23Z
 devextreme-angular	f1dd6951d0	2026-12-17T12:06:01.124Z
-devtools-protocol	846db5de3d	2026-12-19T04:29:07.398Z
+devtools-protocol	ddec7c6e4c	2026-12-20T04:28:30.051Z
 dezalgo	7b736f5fec	2026-11-27T18:37:23Z
 diagnostic-channel	62c215752a	2026-11-27T18:37:23Z
 diagnostics	76ebd7e8e1	2026-11-27T18:37:23Z
@@ -4839,7 +4839,7 @@ jsdoc-to-markdown	c2a8037eef	2026-11-27T18:37:23Z
 jsdoc-type-pratt-parser	c3b35c766b	2026-12-06T00:47:46Z
 jsep	7929ed16dc	2026-11-27T18:37:23Z
 json	dcf940c42e	2026-11-27T18:37:23Z
-json-2-csv	c215831774	2026-12-18T04:49:47.877Z
+json-2-csv	cc152f0f19	2026-12-20T04:12:26.890Z
 json-api-serializer	cdfa6954e3	2026-11-27T18:37:23Z
 json-bignum	5bab216e70	2026-11-27T18:37:23Z
 json-buffer	246b46aea8	2026-11-29T01:35:38Z

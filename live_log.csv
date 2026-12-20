@@ -20644,3 +20644,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T05:33:01Z,2026-12-20T05:25:16Z,7.8,@materializeinc/sql-pretty,26.57.0-dev.0.26104,OK,line,0,0,,def-,False,False,30.3
 2026-12-20T06:02:43Z,2026-12-20T03:07:07Z,175.6,viem,0.0.0-pr-5931-449ec10,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-20T06:02:43Z,2026-12-20T03:45:38Z,137.1,viem,0.0.0-pr-5933-167150e,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-20T06:32:45Z,2026-12-20T04:28:30Z,124.3,devtools-protocol,0.0.1778591,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T06:32:45Z,2026-12-20T04:12:26Z,140.3,json-2-csv,5.7.3,OK,line,0,0,,mrodrig,False,False,30.0
+2026-12-20T06:32:46Z,2026-12-20T04:41:33Z,111.2,@formatjs/cli,6.24.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T06:32:46Z,2026-12-20T06:29:23Z,3.4,@formatjs/cli,6.24.4,OK,line,0,0,,GitHub Actions,True,True,30.0
