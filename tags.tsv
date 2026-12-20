@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	b45e41d2a3	2026-12-20T19:35:36.050Z
+@astryxdesign/cli	1d75fcea40	2026-12-20T20:33:50.623Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1294,7 +1294,7 @@
 @lezer/yaml	f24908651f	2026-12-14T10:26:18.766Z
 @lg-tools/test-harnesses	951649e7ae	2026-11-27T05:00:24Z
 @liaoliaots/nestjs-redis	74808f5191	2026-11-27T05:00:24Z
-@libp2p/crypto	86f42cf7fa	2026-12-20T20:29:17.396Z
+@libp2p/crypto	92591be9b8	2026-12-20T20:56:23.494Z
 @libpg-query/parser	7f80253d7a	2026-11-29T01:35:38Z
 @libsql/hrana-client	3f7b053fba	2026-11-27T05:00:24Z
 @lifeomic/attempt	2cf98bf3cc	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	bb4fb9b6b9	2026-12-20T11:39:58.663Z
+@materializeinc/sql-pretty	2f141f1936	2026-12-20T21:27:22.117Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -5380,7 +5380,7 @@ node-opcua-alarm-condition	b769fa27ae	2026-12-14T10:00:32.020Z
 node-opcua-binary-stream	31b722faf5	2026-12-04T16:53:30Z
 node-opcua-client	5b8e4ff835	2026-12-14T10:08:40.959Z
 node-opcua-client-proxy	769a7efb01	2026-12-14T10:06:42.711Z
-node-opcua-crypto	30115b3d3b	2026-12-03T21:08:28Z
+node-opcua-crypto	34bc0b6d85	2026-12-20T21:19:56.626Z
 node-opcua-date-time	043ea09fdf	2026-12-11T12:39:24.856Z
 node-opcua-pseudo-session	fc73307025	2026-12-14T10:02:23.337Z
 node-opcua-server	e0b18ae968	2026-12-14T10:05:17.964Z
