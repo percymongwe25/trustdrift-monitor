@@ -1633,7 +1633,7 @@
 @open-draft/deferred-promise	ada7a57f4e	2026-11-28T09:41:03Z
 @open-draft/logger	b3a51962bf	2026-11-28T09:41:03Z
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
-@open-pencil/fig	d99db42a87	2026-12-20T09:57:57.795Z
+@open-pencil/fig	dbae8b43de	2026-12-20T15:17:25.272Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
 @openai/codex-responses-api-proxy	abb8637904	2026-12-18T22:26:52.086Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
@@ -5939,7 +5939,7 @@ react-redux	fccb9bf302	2026-12-19T21:31:54.713Z
 react-refresh	e8de4a221d	2026-12-18T16:20:17.699Z
 react-refresh-typescript	45af723e65	2026-11-29T01:35:38Z
 react-render-to-markdown	d129ba4521	2026-11-28T01:43:37Z
-react-resizable-panels	ef5304577f	2026-12-17T01:46:19.181Z
+react-resizable-panels	2e0e096b90	2026-12-20T15:29:38.707Z
 react-resize-detector	a5e08a6763	2026-12-17T07:40:15.562Z
 react-responsive	db4f061181	2026-11-29T01:35:38Z
 react-responsive-carousel	2999df319e	2026-11-28T01:43:37Z

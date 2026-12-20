@@ -20784,3 +20784,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T15:25:31Z,2026-12-20T14:51:52Z,33.7,@css-inline/css-inline-linux-x64-musl,1.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.6
 2026-12-20T15:25:32Z,2026-12-20T14:35:17Z,50.2,@libp2p/crypto,5.2.2-df5d33655,OK,line,0,0,,GitHub Actions,True,True,12.6
 2026-12-20T15:25:32Z,2026-12-20T15:00:55Z,24.6,@libp2p/crypto,5.2.2-8ca4e75fa,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-20T15:38:09Z,2026-12-20T15:29:38Z,8.5,react-resizable-panels,4.27.6,OK,line,0,0,,brianvaughn,False,False,12.8
+2026-12-20T15:38:09Z,2026-12-20T15:17:25Z,20.7,@open-pencil/fig,0.19.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,12.8
