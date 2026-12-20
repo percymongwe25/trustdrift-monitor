@@ -1186,7 +1186,7 @@
 @internationalized/date	6f697b876d	2026-11-27T05:00:24Z
 @internationalized/string	8948ca8eb0	2026-11-27T05:00:24Z
 @intlify/eslint-plugin-vue-i18n	08a8fa8463	2026-11-27T05:00:24Z
-@intlify/unplugin-vue-i18n	bbce869544	2026-12-01T09:17:44Z
+@intlify/unplugin-vue-i18n	e47396f1d9	2026-12-20T10:01:36.093Z
 @intlify/vue-devtools	df487f63d8	2026-11-27T05:00:24Z
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
@@ -2083,8 +2083,8 @@
 @schedule-x/event-modal	42925b22a4	2026-11-27T08:52:51Z
 @schematics/angular	0b31efb045	2026-12-17T18:11:26.761Z
 @schummar/icu-type-parser	2efbdc07b4	2026-11-29T01:35:38Z
-@secretlint/config-creator	f71a79016f	2026-11-27T08:52:51Z
-@secretlint/config-loader	f71a79016f	2026-11-27T08:52:51Z
+@secretlint/config-creator	20222031ea	2026-12-20T09:21:55.438Z
+@secretlint/config-loader	20222031ea	2026-12-20T09:22:21.403Z
 @secretlint/secretlint-formatter-sarif	43c0f0a07f	2026-11-27T08:52:51Z
 @secretlint/walker	18003cc272	2026-11-27T08:52:51Z
 @segment/analytics.js-video-plugins	2945ae7976	2026-11-27T08:52:51Z
