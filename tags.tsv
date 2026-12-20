@@ -1633,7 +1633,7 @@
 @open-draft/deferred-promise	ada7a57f4e	2026-11-28T09:41:03Z
 @open-draft/logger	b3a51962bf	2026-11-28T09:41:03Z
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
-@open-pencil/fig	8d87fbb086	2026-12-19T09:51:04.411Z
+@open-pencil/fig	d99db42a87	2026-12-20T09:57:57.795Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
 @openai/codex-responses-api-proxy	abb8637904	2026-12-18T22:26:52.086Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
@@ -2200,7 +2200,7 @@
 @solid-primitives/event-listener	1351bb0907	2026-12-18T17:36:53.516Z
 @solid-primitives/static-store	8a8de24601	2026-12-12T12:12:13.191Z
 @solidity-parser/parser	23ffbeeb57	2026-11-27T08:52:51Z
-@solidjs/babel-plugin	92c71e14d1	2026-12-06T10:15:49Z
+@solidjs/babel-plugin	fae8687477	2026-12-20T10:18:42.218Z
 @solidjs/router	41f96556a3	2026-11-27T08:52:51Z
 @solidjs/vite-plugin	d2e67a6c35	2026-11-29T01:35:38Z
 @solomon-tech/webanalytics-sdk	c15d0194dc	2026-11-27T08:52:51Z
@@ -3174,7 +3174,7 @@
 @zencoderai/slack-mcp-server	16d68b32f5	2026-11-27T08:52:51Z
 @zenstackhq/server	927e077325	2026-11-27T08:52:51Z
 @ziloen/remark-math	5a1e02faea	2026-11-27T08:52:51Z
-@zip.js/zip.js	e5c6ef926c	2026-12-14T02:57:47.007Z
+@zip.js/zip.js	59793fa703	2026-12-20T09:35:28.604Z
 @zkochan/js-yaml	faccda8d0e	2026-11-27T08:52:51Z
 @zkochan/rimraf	8f45c62e9a	2026-11-27T08:52:51Z
 @zone-eu/mailsplit	2a4b6582d7	2026-12-19T05:06:15.495Z
@@ -3853,7 +3853,7 @@ css-rule-stream	f24908651f	2026-11-29T01:35:38Z
 css-rules	2caff7f77a	2026-11-27T18:37:23Z
 css-select	5fe2261681	2026-11-27T18:37:23Z
 css-select-base-adapter	045f1e29ca	2026-11-27T18:37:23Z
-css-selector-parser	4b3291d985	2026-11-27T18:37:23Z
+css-selector-parser	1e2a2dc6ff	2026-12-20T09:35:16.992Z
 css-selector-tokenizer	69ec026f6f	2026-11-27T18:37:23Z
 css-shorthand-properties	0fff78a841	2026-11-27T18:37:23Z
 css-stringify	0ff4cd303a	2026-11-27T18:37:23Z
@@ -4151,7 +4151,7 @@ eslint-plugin-jest	18bf0ad184	2026-12-18T01:03:05.683Z
 eslint-plugin-jest-dom	1337291267	2026-12-19T03:36:12.161Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
-eslint-plugin-jsdoc	a6da3c4282	2026-12-19T11:03:26.984Z
+eslint-plugin-jsdoc	2fd466a7da	2026-12-20T11:14:28.347Z
 eslint-plugin-json	d2cf622039	2026-11-29T01:35:38Z
 eslint-plugin-json-format	8ba95b50ef	2026-11-27T18:37:23Z
 eslint-plugin-jsonc	b53eb5fff1	2026-11-27T18:37:23Z
