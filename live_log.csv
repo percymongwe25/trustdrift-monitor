@@ -20700,3 +20700,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T12:03:00Z,2026-12-20T11:53:59Z,9.0,@swc/core-darwin-x64,1.16.32-nightly-20261220.1,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-20T12:33:00Z,2026-12-20T11:53:41Z,39.3,@swc/core-win32-arm64-msvc,1.16.32-nightly-20261220.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-20T12:33:00Z,2026-12-20T11:54:07Z,38.9,@swc/core-win32-ia32-msvc,1.16.32-nightly-20261220.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:42Z,2026-12-20T12:54:35Z,8.1,@swc/core-linux-x64-gnu,1.16.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:43Z,2026-12-20T12:54:35Z,8.1,@swc/core-linux-x64-musl,1.16.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:43Z,2026-12-20T10:40:58Z,141.8,@secretlint/config-loader,15.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:43Z,2026-12-20T12:31:13Z,31.5,@secretlint/config-loader,15.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:44Z,2026-12-20T10:38:01Z,144.7,@secretlint/config-creator,15.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:44Z,2026-12-20T12:30:37Z,32.1,@secretlint/config-creator,15.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:44Z,2026-12-20T10:58:34Z,124.2,ts-json-schema-generator,3.0.1--canary.2603.fa88204.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:46Z,2026-12-20T11:54:53Z,67.9,@swc/core-linux-s390x-gnu,1.16.32-nightly-20261220.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:46Z,2026-12-20T12:55:34Z,7.2,@swc/core-linux-s390x-gnu,1.16.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:46Z,2026-12-20T11:54:17Z,68.5,@swc/core-linux-ppc64-gnu,1.16.32-nightly-20261220.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:46Z,2026-12-20T12:55:27Z,7.3,@swc/core-linux-ppc64-gnu,1.16.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:46Z,2026-12-20T10:38:05Z,144.7,@secretlint/secretlint-formatter-sarif,15.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:46Z,2026-12-20T12:30:20Z,32.4,@secretlint/secretlint-formatter-sarif,15.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:47Z,2026-12-20T10:38:21Z,144.4,@secretlint/walker,15.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:47Z,2026-12-20T12:30:34Z,32.2,@secretlint/walker,15.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:47Z,2026-12-20T09:36:00Z,206.8,@astryxdesign/cli,0.7.31-canary.gbe61d5f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:47Z,2026-12-20T10:32:28Z,150.3,@astryxdesign/cli,0.7.31-canary.g290bfc6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:47Z,2026-12-20T11:33:05Z,89.7,@astryxdesign/cli,0.7.31-canary.gd24739d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:47Z,2026-12-20T12:41:37Z,21.2,@astryxdesign/cli,0.7.31-canary.g68f449c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-20T13:02:49Z,2026-12-20T12:44:37Z,18.2,socketcluster-client,21.0.1,OK,overall,0,0,,topcloudsystems,False,False,30.0
+2026-12-20T13:02:51Z,2026-12-20T11:39:28Z,83.4,@materializeinc/sql-pretty,26.57.0-dev.0.26111,OK,line,0,0,,def-,False,False,30.0
+2026-12-20T13:02:51Z,2026-12-20T11:39:58Z,82.9,@materializeinc/sql-pretty,26.57.0-dev.0.26112,OK,line,0,0,,def-,False,False,30.0
