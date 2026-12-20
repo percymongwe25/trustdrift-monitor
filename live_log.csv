@@ -20674,3 +20674,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T08:56:21Z,2026-12-20T08:19:23Z,37.0,@materializeinc/sql-pretty,26.57.0-dev.0.26108,OK,line,0,0,,def-,False,False,23.5
 2026-12-20T08:56:21Z,2026-12-20T08:19:52Z,36.5,@materializeinc/sql-pretty,26.57.0-dev.0.26109,OK,line,0,0,,def-,False,False,23.5
 2026-12-20T08:56:21Z,2026-12-20T08:21:29Z,34.9,@materializeinc/sql-pretty,26.57.0-dev.0.26110,OK,line,0,0,,def-,False,False,23.5
+2026-12-20T09:08:50Z,2026-12-20T07:59:33Z,69.3,viem,0.0.0-pr-5935-157eea3,OK,line,0,0,,GitHub Actions,True,True,12.7
+2026-12-20T09:08:52Z,2026-12-20T08:36:49Z,32.1,@typescript-eslint/rule-tester,8.76.1-alpha.23,OK,line,0,0,,GitHub Actions,True,True,12.7
+2026-12-20T09:08:53Z,2026-12-20T09:02:29Z,6.4,@bull-board/api,9.15.0,OK,line,0,0,,GitHub Actions,True,True,12.7
+2026-12-20T09:08:54Z,2026-12-20T08:29:54Z,39.0,rc-config-loader,5.0.1,OK,overall,0,0,,GitHub Actions,True,True,12.7
