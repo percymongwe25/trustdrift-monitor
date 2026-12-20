@@ -20775,3 +20775,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T15:12:59Z,2026-12-20T13:53:46Z,79.2,@milkdown/plugin-trailing,7.26.1,OK,line,0,0,,GitHub Actions,True,True,39.8
 2026-12-20T15:12:59Z,2026-12-20T13:54:25Z,78.6,@milkdown/plugin-indent,7.26.1,OK,line,0,0,,GitHub Actions,True,True,39.8
 2026-12-20T15:12:59Z,2026-12-20T13:53:24Z,79.6,@milkdown/plugin-cursor,7.26.1,OK,line,0,0,,GitHub Actions,True,True,39.8
+2026-12-20T15:25:22Z,2026-12-20T11:55:26Z,209.9,@swc/core,1.16.32-nightly-20261220.1,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-20T15:25:22Z,2026-12-20T12:54:45Z,150.6,@swc/core,1.16.32,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-20T15:25:27Z,2026-12-20T13:53:48Z,91.6,@milkdown/plugin-upload,7.26.1,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-20T15:25:27Z,2026-12-20T14:50:34Z,34.9,@css-inline/css-inline,1.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.6
+2026-12-20T15:25:28Z,2026-12-20T14:49:55Z,35.6,@css-inline/css-inline-linux-x64-gnu,1.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.6
+2026-12-20T15:25:29Z,2026-12-20T14:34:25Z,51.1,@astryxdesign/cli,0.7.31-canary.ge5f6d7e,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-20T15:25:31Z,2026-12-20T14:51:52Z,33.7,@css-inline/css-inline-linux-x64-musl,1.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.6
+2026-12-20T15:25:32Z,2026-12-20T14:35:17Z,50.2,@libp2p/crypto,5.2.2-df5d33655,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-20T15:25:32Z,2026-12-20T15:00:55Z,24.6,@libp2p/crypto,5.2.2-8ca4e75fa,OK,line,0,0,,GitHub Actions,True,True,12.6
