@@ -21151,3 +21151,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T14:32:49Z,2026-12-21T14:14:48Z,18.0,ts-json-schema-generator,3.0.1--canary.2649.6c0a816.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T14:32:49Z,2026-12-21T14:18:35Z,14.2,ts-json-schema-generator,3.0.1--canary.2643.492d454.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T14:32:55Z,2026-12-21T14:23:07Z,9.8,@gql.tada/cli-utils,1.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T15:02:42Z,2026-12-21T14:46:43Z,16.0,mastra,1.44.2-alpha.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:02:57Z,2026-12-21T13:45:14Z,77.7,@redocly/respect-core,2.98.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:02:58Z,2026-12-21T13:22:24Z,100.6,@textlint/markdown-to-ast,16.2.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:02:59Z,2026-12-21T13:46:59Z,76.0,@sentry/esbuild-plugin,11.29.0,OK,line,0,0,,sentry-bot,False,False,29.9
+2026-12-21T15:03:00Z,2026-12-21T13:46:09Z,76.9,@sentry/angular,11.29.0,OK,line,0,0,,sentry-bot,False,False,29.9
+2026-12-21T15:03:00Z,2026-12-21T13:47:12Z,75.8,@sentry/react-router,11.29.0,OK,line,0,0,,sentry-bot,False,False,29.9
+2026-12-21T15:03:01Z,2026-12-21T14:41:00Z,22.0,@mastra/libsql,1.36.0-alpha.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:01Z,2026-12-21T14:57:26Z,5.6,@shopify/shopify-app-session-storage,7.0.8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:02Z,2026-12-21T13:42:25Z,80.6,@renovatebot/base-image,14.17.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:02Z,2026-12-21T14:38:58Z,24.1,@mastra/client-js,1.67.0-alpha.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:04Z,2026-12-21T13:38:59Z,84.1,@graphql-hive/cli,0.70.3-alpha-20261221133414-3cbb4bca23befa8b84e25eec1e10e339e7d66194,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:04Z,2026-12-21T13:55:19Z,67.8,@graphql-hive/cli,0.70.3-alpha-20261221135327-e32721e055072ff291c9d1b7a4243d2d55898040,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:04Z,2026-12-21T14:40:44Z,22.3,@graphql-hive/cli,0.70.3-alpha-20261221143651-1ce8781f909958f06d8b1ab4d3e7799a739c472c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:08Z,2026-12-21T13:38:20Z,84.8,@astryxdesign/cli,0.7.32-canary.gb1e01e6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:08Z,2026-12-21T14:36:56Z,26.2,@astryxdesign/cli,0.7.32-canary.ga934e92,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:11Z,2026-12-21T14:58:35Z,4.6,@shopify/shopify-app-react-router,4.0.8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:11Z,2026-12-21T14:16:21Z,46.8,@progress/kendo-angular-schematics,27.1.0-develop.5,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-21T15:03:12Z,2026-12-21T14:57:55Z,5.3,@shopify/shopify-app-session-storage-prisma,11.0.8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:12Z,2026-12-21T14:47:06Z,16.1,@sanity-labs/groq-wasm,1.3.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-21T15:03:12Z,2026-12-21T14:36:54Z,26.3,@mongodb-js/devtools-proxy-support,0.7.37,OK,line,0,0,,GitHub Actions,True,True,29.9
