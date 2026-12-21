@@ -1073,7 +1073,7 @@
 @google-cloud/tasks	c9a5f3171f	2026-12-17T00:11:49.582Z
 @google/gemini-cli	95517c848b	2026-12-18T01:17:16.983Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
-@gql.tada/cli-utils	28092ff7cb	2026-11-28T08:21:38Z
+@gql.tada/cli-utils	52806bc8a5	2026-12-21T14:23:07.110Z
 @grafana/e2e-selectors	5df2ee2308	2026-12-18T02:00:31.418Z
 @grafana/eslint-config	aabe361044	2026-11-27T05:00:24Z
 @grafana/faro-instrumentation-replay	eac40fa5f8	2026-11-27T05:00:24Z
@@ -1113,7 +1113,7 @@
 @hapi/shot	059fc81a1e	2026-11-27T05:00:24Z
 @hapi/somever	37749f3688	2026-11-27T05:00:24Z
 @hapi/statehood	6cb8288845	2026-11-27T05:00:24Z
-@hapi/subtext	ca6956c1bc	2026-11-27T05:00:24Z
+@hapi/subtext	a9424eff97	2026-12-21T13:20:54.422Z
 @hapi/wreck	964b20d934	2026-12-21T12:52:00.236Z
 @hcaptcha/react-hcaptcha	4492737c0e	2026-11-27T05:00:24Z
 @headlessui/vue	38c4458b31	2026-11-27T05:00:24Z
@@ -2111,9 +2111,9 @@
 @sentry/mcp-server	ae72a51aa7	2026-12-18T22:52:00.280Z
 @sentry/react-native	178a02df3e	2026-12-21T08:14:17.414Z
 @sentry/react-router	1d891e4f1b	2026-12-17T13:43:24.079Z
-@sentry/rollup-plugin	d6e18923b8	2026-12-17T13:43:05.926Z
+@sentry/rollup-plugin	2ab36042d2	2026-12-21T13:47:52.831Z
 @sentry/server-runtime-injection	328c6c06d9	2026-12-21T13:46:44.916Z
-@sentry/server-utils	01654e4a85	2026-12-17T13:45:55.153Z
+@sentry/server-utils	3639b50e80	2026-12-21T13:49:14.604Z
 @sentry/vite-plugin	2ab36042d2	2026-12-21T13:48:25.026Z
 @sentry/webpack-plugin	2ab36042d2	2026-12-21T13:47:26.269Z
 @serialport/binding-mock	2514035230	2026-11-27T08:52:51Z
@@ -2360,7 +2360,7 @@
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
 @supabase/cli-linux-x64	6b00c7127f	2026-12-20T14:50:15.892Z
-@supabase/cli-linux-x64-musl	6b00c7127f	2026-12-20T14:50:12.437Z
+@supabase/cli-linux-x64-musl	0328b9d5f8	2026-12-21T14:24:14.462Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	d56398f550	2026-12-21T13:10:24.158Z
@@ -4508,7 +4508,7 @@ graphql-type-json	35a3e69dd0	2026-11-27T18:37:23Z
 graphql-ws	9c00bc7889	2026-12-07T09:32:53Z
 gray-matter	67b5029d59	2026-11-27T18:37:23Z
 grok-mermaid	195efb7492	2026-11-29T01:35:38Z
-groq	b379fca4a9	2026-12-19T07:09:38.524Z
+groq	c07e77af5c	2026-12-21T14:11:59.672Z
 group-array	b642f7bd9c	2026-11-27T18:37:23Z
 grouped-queue	5c10e8e037	2026-11-27T18:37:23Z
 grunt-contrib-cssmin	db20a940e3	2026-11-27T18:37:23Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	618a9807fd	2026-12-21T12:51:44.519Z
+ts-json-schema-generator	e3e4620f11	2026-12-21T14:18:35.484Z
 ts-loader	14dfeaaea4	2026-12-18T14:39:01.119Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
@@ -6655,7 +6655,7 @@ ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
 ts-morph	c5b2866dc0	2026-11-28T01:43:37Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
-ts-proto	9928b38c01	2026-12-13T18:42:05.173Z
+ts-proto	9ffa74a53b	2026-12-21T14:16:47.783Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
 tsconfig-paths-webpack-plugin	c366a58e90	2026-11-29T01:35:38Z
 tsconfig-to-swcconfig	8fa006f410	2026-11-28T01:43:37Z

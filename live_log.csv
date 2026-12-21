@@ -21117,3 +21117,37 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T14:03:02Z,2026-12-21T13:48:25Z,14.6,@sentry/vite-plugin,11.29.0,OK,line,0,0,,sentry-bot,False,False,30.0
 2026-12-21T14:03:03Z,2026-12-21T13:36:42Z,26.3,eslint-plugin-jsdoc,65.9.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T14:03:05Z,2026-12-21T13:50:51Z,12.2,@redocly/cli,2.98.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:46Z,2026-12-21T13:49:14Z,43.5,@sentry/server-utils,11.29.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-21T14:32:46Z,2026-12-21T14:11:59Z,20.8,groq,7.2.0-next.50,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:47Z,2026-12-21T13:47:52Z,44.9,@sentry/rollup-plugin,11.29.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-21T14:32:48Z,2026-12-21T14:08:48Z,24.0,ts-proto,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:48Z,2026-12-21T14:16:47Z,16.0,ts-proto,2.25.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T14:23:54Z,8.9,@supabase/cli-linux-x64-musl,3.8.0-beta.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T14:24:14Z,8.6,@supabase/cli-linux-x64-musl,4.0.0-next.153,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:20:54Z,71.9,@hapi/subtext,8.1.7,OK,line,0,0,,marsup,False,False,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:06:39Z,86.2,ts-json-schema-generator,3.0.1--canary.2643.42f7b92.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:11:09Z,81.7,ts-json-schema-generator,3.0.1--canary.2641.420937d.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:17:56Z,74.9,ts-json-schema-generator,3.0.1--canary.2649.07789a5.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:18:19Z,74.5,ts-json-schema-generator,3.0.1--canary.2647.82e10e2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:19:58Z,72.9,ts-json-schema-generator,3.0.1--canary.2650.3eb3b84.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:26:33Z,66.3,ts-json-schema-generator,3.0.1--canary.2651.328b954.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:29:11Z,63.6,ts-json-schema-generator,3.1.0-next.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:29:19Z,63.5,ts-json-schema-generator,3.0.1--canary.2641.87c2052.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:35:11Z,57.6,ts-json-schema-generator,3.0.1--canary.2651.6e00ad0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:37:57Z,54.9,ts-json-schema-generator,3.0.1--canary.2651.12b3f49.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:42:21Z,50.5,ts-json-schema-generator,3.0.1--canary.2647.339ceef.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:46:22Z,46.5,ts-json-schema-generator,3.0.1--canary.2649.b6dcc10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:51:37Z,41.2,ts-json-schema-generator,3.0.1--canary.2649.b8288b9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:52:13Z,40.6,ts-json-schema-generator,3.0.1--canary.2652.15f59b0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:54:50Z,38.0,ts-json-schema-generator,3.0.1--canary.2650.b26cc34.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T13:56:18Z,36.5,ts-json-schema-generator,3.0.1--canary.2654.821a905.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T14:03:20Z,29.5,ts-json-schema-generator,3.0.1--canary.2655.32cefb2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T14:12:30Z,20.3,ts-json-schema-generator,3.0.1--canary.2650.1e3d0b3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T14:12:53Z,19.9,ts-json-schema-generator,3.0.1--canary.2643.ff123a9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T14:12:57Z,19.9,ts-json-schema-generator,3.0.1--canary.2647.800a0af.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T14:13:40Z,19.2,ts-json-schema-generator,3.0.1--canary.2647.f70db52.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T14:14:25Z,18.4,ts-json-schema-generator,3.0.1--canary.2650.6c60df1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T14:14:33Z,18.3,ts-json-schema-generator,3.0.1--canary.2649.d7f0dc8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T14:14:48Z,18.0,ts-json-schema-generator,3.0.1--canary.2649.6c0a816.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:49Z,2026-12-21T14:18:35Z,14.2,ts-json-schema-generator,3.0.1--canary.2643.492d454.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:32:55Z,2026-12-21T14:23:07Z,9.8,@gql.tada/cli-utils,1.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
