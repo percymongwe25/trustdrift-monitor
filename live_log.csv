@@ -21412,3 +21412,38 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T20:32:56Z,2026-12-21T19:40:17Z,52.7,@aws-sdk/client-athena,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-21T20:32:57Z,2026-12-21T19:40:20Z,52.6,@aws-sdk/client-api-gateway,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-21T20:32:57Z,2026-12-21T19:45:34Z,47.4,@aws-sdk/client-textract,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T21:02:45Z,2026-12-21T19:43:08Z,79.6,@elevenlabs/client,1.44.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:02:45Z,2026-12-21T19:27:20Z,95.4,ts-json-schema-generator,3.0.1--canary.2674.968a7eb.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:02:45Z,2026-12-21T19:46:01Z,76.7,ts-json-schema-generator,3.0.1--canary.2674.b1c100b.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:02:45Z,2026-12-21T20:26:37Z,36.1,ts-json-schema-generator,3.1.0-next.12,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:02:48Z,2026-12-21T19:11:42Z,111.1,oxlint-plugin-eslint,1.99.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:02:48Z,2026-12-21T19:40:12Z,82.6,@aws-sdk/client-acm,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-21T21:02:53Z,2026-12-21T19:43:50Z,79.0,@aws-sdk/client-eks,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-21T21:02:53Z,2026-12-21T20:33:43Z,29.2,@sanity/runtime-cli,17.30.0-next.gf22890a,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-21T21:02:57Z,2026-12-21T19:46:46Z,76.2,@aws-sdk/client-kendra,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-21T21:02:57Z,2026-12-21T19:42:24Z,80.6,@aws-sdk/client-codebuild,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-21T21:02:57Z,2026-12-21T20:51:01Z,11.9,@pulumi/docker-build,0.1.0-alpha.1797884955,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:02:57Z,2026-12-21T19:41:15Z,81.7,@aws-sdk/client-cloudtrail,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-21T21:02:58Z,2026-12-21T19:48:27Z,74.5,mastra,1.44.2-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:08Z,2026-12-21T19:43:08Z,80.0,@elevenlabs/react,1.26.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:08Z,2026-12-21T20:04:38Z,58.5,@neon/config,1.18.2,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-21T21:03:08Z,2026-12-21T19:42:36Z,80.5,@aws-sdk/client-config-service,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-21T21:03:09Z,2026-12-21T19:15:26Z,107.7,babel-plugin-relay,0.0.0-main-13e058fa,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:09Z,2026-12-21T19:59:50Z,63.3,babel-plugin-relay,0.0.0-main-d17cc683,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:10Z,2026-12-21T19:41:47Z,81.4,@mastra/client-js,1.67.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:11Z,2026-12-21T20:51:30Z,11.7,@graphql-hive/cli,0.70.3-rc-20261221204900-2c791e49bdaf9a283e18a34cc6742b571fcdbdeb,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:13Z,2026-12-21T20:06:54Z,56.3,@vercel/cli-support,69.7.0-snapshot-06e4c0b11005,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-21T21:03:13Z,2026-12-21T20:51:17Z,11.9,mongodb-client-encryption,8.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:14Z,2026-12-21T19:30:17Z,93.0,@medusajs/cache-redis,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:14Z,2026-12-21T19:40:56Z,82.3,@aws-sdk/dsql-signer,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-21T21:03:15Z,2026-12-21T19:30:20Z,92.9,@medusajs/event-bus-redis,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:15Z,2026-12-21T19:30:15Z,93.0,@medusajs/cache-inmemory,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:15Z,2026-12-21T19:29:49Z,93.4,@medusajs/event-bus-local,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:16Z,2026-12-21T19:29:39Z,93.6,@medusajs/file-s3,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:17Z,2026-12-21T19:29:44Z,93.5,@medusajs/api-key,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:17Z,2026-12-21T19:32:17Z,91.0,@medusajs/auth,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:18Z,2026-12-21T19:29:47Z,93.5,@medusajs/workflow-engine-redis,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:18Z,2026-12-21T19:30:02Z,93.3,@medusajs/locking-redis,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:18Z,2026-12-21T19:29:39Z,93.7,@medusajs/file-local,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:19Z,2026-12-21T19:32:22Z,90.9,@medusajs/file,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T21:03:19Z,2026-12-21T19:29:59Z,93.3,@medusajs/caching-redis,2.25.2-preview-20261221191920,OK,line,0,0,,GitHub Actions,True,True,30.1
