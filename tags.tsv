@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	31764bae29	2026-12-21T07:39:12.397Z
+@astryxdesign/cli	d890dd2480	2026-12-21T08:39:38.852Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	d00d13c796	2026-12-21T00:59:13.450Z
+@graphql-hive/cli	94a2e065cc	2026-12-21T09:30:58.904Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	d3225a8daf	2026-12-16T17:13:18.187Z
 @graphql-tools/graphql-tag-pluck	13193d44e8	2026-12-20T19:32:19.114Z
@@ -1254,7 +1254,7 @@
 @juicesharp/rpiv-config	f74d0af9e5	2026-11-27T05:00:24Z
 @jumpn/utils-array	fc7a33aa7b	2026-11-27T05:00:24Z
 @jupyterlab/nbformat	843c8255db	2026-12-14T15:37:53.754Z
-@keycloak/keycloak-admin-client	3fc8968f7b	2026-12-15T16:09:36.593Z
+@keycloak/keycloak-admin-client	057ae5d948	2026-12-21T08:34:08.504Z
 @keyv/redis	1729e44e70	2026-12-07T18:51:31Z
 @khanacademy/simple-markdown	c4584c3e2c	2026-11-27T05:00:24Z
 @kintone/rest-api-client	8643b548f9	2026-11-27T05:00:24Z
