@@ -20913,3 +20913,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T03:32:55Z,2026-12-21T02:39:05Z,53.8,@lexical/react,0.54.1-nightly.20261221.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T03:32:59Z,2026-12-21T03:04:49Z,28.2,@microsoft/api-extractor-model,7.33.20,OK,line,0,0,,microsoft1es,False,False,30.0
 2026-12-21T03:33:00Z,2026-12-21T03:05:07Z,27.9,@microsoft/api-extractor,7.61.2,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-21T04:02:46Z,2026-12-21T02:04:35Z,118.2,@vercel/gatsby-plugin-vercel-builder,2.2.104,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-21T04:02:46Z,2026-12-21T03:02:55Z,59.9,@module-federation/manifest,0.0.0-feat-enhanced-runtime-unification-20261221025743,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T04:02:47Z,2026-12-21T02:17:54Z,104.9,@duckdb/node-api,2.0.1-r.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T04:02:48Z,2026-12-21T03:01:48Z,61.0,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261221025743,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T04:02:48Z,2026-12-21T02:36:41Z,86.1,@mastra/pg,1.42.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T04:02:48Z,2026-12-21T02:41:30Z,81.3,mastra,1.44.2-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -842,7 +842,7 @@
 @dprint/markdown	1bdb8ba460	2026-12-09T04:44:07.684Z
 @dprint/typescript	4a3b346bf6	2026-12-13T01:31:51.813Z
 @dsnp/parquetjs	aca83c8577	2026-11-29T01:35:38Z
-@duckdb/node-api	e1cb4af65b	2026-11-27T05:00:24Z
+@duckdb/node-api	27cc58f9fc	2026-12-21T02:17:54.827Z
 @duffel/api	40b6c144ff	2026-12-18T16:55:21.767Z
 @durable-streams/client	58fc342d15	2026-11-27T05:00:24Z
 @durable-streams/server	c0c10bca57	2026-11-27T05:00:24Z
@@ -1365,7 +1365,7 @@
 @mastra/client-js	44f7a5909c	2026-12-20T17:34:10.688Z
 @mastra/libsql	71ac144f3d	2026-12-20T17:33:38.014Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
-@mastra/pg	084399ccb7	2026-12-20T17:35:09.396Z
+@mastra/pg	61a77565a1	2026-12-21T02:36:41.800Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
@@ -1481,8 +1481,8 @@
 @modelcontextprotocol/server-memory	3a798c0221	2026-12-18T07:21:35.732Z
 @modelcontextprotocol/server-pdf	4492737c0e	2026-12-16T20:12:05.069Z
 @modelcontextprotocol/server-sequential-thinking	f7af49a963	2026-12-18T07:22:01.258Z
-@module-federation/cli	d5e6bfa1d8	2026-12-18T04:02:06.570Z
-@module-federation/manifest	d5e6bfa1d8	2026-12-18T04:03:16.511Z
+@module-federation/cli	6a0d94f020	2026-12-21T03:01:48.177Z
+@module-federation/manifest	6a0d94f020	2026-12-21T03:02:55.318Z
 @module-federation/webpack-bundler-runtime	a472059c30	2026-12-21T03:01:59.470Z
 @modyfi/vite-plugin-yaml	62c215752a	2026-11-27T05:00:24Z
 @mollie/api-client	c80b675fad	2026-11-27T09:49:41Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	ae9a8aa457	2026-12-21T02:03:32.211Z
 @vercel/cli-support	fc6784c438	2026-12-21T02:11:04.095Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	4f71bf091f	2026-12-21T00:26:03.196Z
+@vercel/gatsby-plugin-vercel-builder	129b6dabc0	2026-12-21T02:04:35.594Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	fdfd28d2d9	2026-12-17T20:09:54.225Z
 @vercel/react-router	bf4d2947d6	2026-12-21T02:04:14.712Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	5da5f9b078	2026-12-10T19:21:19.338Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	dec383a832	2026-12-20T17:39:15.578Z
+mastra	e27652db8d	2026-12-21T02:41:30.971Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
