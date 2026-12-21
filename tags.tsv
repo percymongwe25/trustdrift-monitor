@@ -548,7 +548,7 @@
 @cloudflare/util-logger	ed9994d4ac	2026-11-27T05:00:24Z
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
-@cloudflare/vite-plugin	e53b1b8bee	2026-12-17T21:11:44.190Z
+@cloudflare/vite-plugin	48bb9dcab5	2026-12-21T11:57:56.016Z
 @cloudflare/workers-types	441c46245d	2026-12-18T08:48:17.029Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	7b0335680c	2026-12-21T09:56:46.941Z
+viem	94f6baf86c	2026-12-21T12:15:45.192Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
