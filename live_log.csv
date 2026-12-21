@@ -21228,3 +21228,29 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T16:03:13Z,2026-12-21T15:03:58Z,59.2,@shopify/shopify-api,15.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T16:03:15Z,2026-12-21T15:23:54Z,39.3,@pandacss/config,2.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T16:03:16Z,2026-12-21T15:53:48Z,9.5,@base44/sdk,0.8.70,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:45Z,2026-12-21T16:04:37Z,28.1,react-resizable-panels,4.27.7,OK,line,0,0,,brianvaughn,False,False,30.0
+2026-12-21T16:32:46Z,2026-12-21T15:16:29Z,76.3,@dynamic-labs/sdk-api-core,0.251.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-21T16:32:46Z,2026-12-21T16:30:05Z,2.7,babel-plugin-relay,0.0.0-main-764f70a8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:46Z,2026-12-21T16:01:38Z,31.1,@netlify/build,37.11.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:52Z,2026-12-21T15:57:29Z,35.4,@netlify/functions-utils,7.1.26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:52Z,2026-12-21T15:49:47Z,43.1,@graphql-hive/cli,0.70.3-rc-20261221154754-2e0979c77c13510a262086ccb94a3dc1b4430f17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:54Z,2026-12-21T15:34:44Z,58.2,@astryxdesign/cli,0.7.32-canary.g30d94f2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:56Z,2026-12-21T15:15:15Z,77.7,@medusajs/cache-redis,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:56Z,2026-12-21T15:15:19Z,77.6,@medusajs/event-bus-redis,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:56Z,2026-12-21T15:16:16Z,76.7,@medusajs/cache-inmemory,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:56Z,2026-12-21T15:14:19Z,78.6,@medusajs/event-bus-local,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:57Z,2026-12-21T15:14:58Z,78.0,@medusajs/file-s3,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:57Z,2026-12-21T15:14:44Z,78.2,@medusajs/api-key,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:57Z,2026-12-21T15:14:14Z,78.7,@medusajs/auth,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:57Z,2026-12-21T15:14:36Z,78.4,@medusajs/workflow-engine-redis,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:58Z,2026-12-21T15:13:57Z,79.0,@medusajs/locking-redis,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:58Z,2026-12-21T15:14:27Z,78.5,@medusajs/file-local,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:58Z,2026-12-21T15:14:18Z,78.7,@medusajs/file,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:58Z,2026-12-21T15:14:57Z,78.0,@medusajs/caching-redis,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:59Z,2026-12-21T15:21:26Z,71.5,@pandacss/cli,2.8.0,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-21T16:32:59Z,2026-12-21T15:37:17Z,55.7,nitro-nightly,3.0.1-20261221-153531-4474ea77,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:59Z,2026-12-21T15:43:27Z,49.5,nitro-nightly,3.0.1-20261221-154141-3ff1f955,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:59Z,2026-12-21T15:46:57Z,46.0,nitro-nightly,3.0.1-20261221-154339-3ff1f955,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:59Z,2026-12-21T15:50:19Z,42.7,nitro-nightly,3.0.1-20261221-154702-22ddd754,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:32:59Z,2026-12-21T15:51:50Z,41.2,nitro-nightly,3.0.261221-rc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T16:33:04Z,2026-12-21T15:13:22Z,79.7,@medusajs/test-utils,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
