@@ -20919,3 +20919,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T04:02:48Z,2026-12-21T03:01:48Z,61.0,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261221025743,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T04:02:48Z,2026-12-21T02:36:41Z,86.1,@mastra/pg,1.42.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T04:02:48Z,2026-12-21T02:41:30Z,81.3,mastra,1.44.2-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T04:42:18Z,2026-12-21T03:49:50Z,52.5,react-spinners,0.18.0,OK,overall,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:18Z,2026-12-21T03:06:15Z,96.1,@rushstack/lookup-by-path,0.10.25,OK,line,0,0,,microsoft1es,False,False,39.5
+2026-12-21T04:42:18Z,2026-12-21T03:05:18Z,97.0,@rushstack/heft-config-file,0.20.22,OK,line,0,0,,microsoft1es,False,False,39.5
+2026-12-21T04:42:19Z,2026-12-21T02:35:41Z,126.6,@mastra/libsql,1.36.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:19Z,2026-12-21T04:07:43Z,34.6,@mastra/libsql,1.36.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:19Z,2026-12-21T02:45:10Z,117.1,@salesforce/cli,2.164.4,OK,line,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:27Z,2026-12-21T04:36:26Z,6.0,@hyperjump/json-pointer,2.0.2,OK,overall,0,0,,jason.desrosiers,False,False,39.5
+2026-12-21T04:42:27Z,2026-12-21T03:45:14Z,57.2,@renovatebot/base-image,14.16.15,OK,line,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:27Z,2026-12-21T04:40:38Z,1.8,@renovatebot/base-image,14.16.16,OK,line,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:28Z,2026-12-21T04:01:52Z,40.6,@hyperjump/pact,2.0.2,OK,overall,0,0,,jason.desrosiers,False,False,39.5
+2026-12-21T04:42:28Z,2026-12-21T02:35:41Z,126.8,@mastra/client-js,1.67.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:28Z,2026-12-21T04:06:42Z,35.8,@mastra/client-js,1.67.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:29Z,2026-12-21T02:36:41Z,125.8,@astryxdesign/cli,0.7.32-canary.g594fcde,OK,line,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:29Z,2026-12-21T03:38:57Z,63.5,@astryxdesign/cli,0.7.32-canary.g0ab4891,OK,line,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:29Z,2026-12-21T04:37:18Z,5.2,@astryxdesign/cli,0.7.32-canary.g5bcc08b,OK,line,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:31Z,2026-12-21T02:33:13Z,129.3,twoslash-vue,0.3.10,OK,line,0,0,,GitHub Actions,True,True,39.5
+2026-12-21T04:42:31Z,2026-12-21T03:04:43Z,97.8,@microsoft/api-documenter,7.30.24,OK,line,0,0,,microsoft1es,False,False,39.5
