@@ -20954,3 +20954,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T07:02:44Z,2026-12-21T06:09:12Z,53.5,@deck.gl/json,10.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T07:02:44Z,2026-12-21T06:19:26Z,43.3,@ionic/angular,9.1.2-nightly.20261221,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T07:02:46Z,2026-12-21T06:44:13Z,18.5,@ckeditor/ckeditor5-format-painter,49.3.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-21T07:32:43Z,2026-12-21T06:58:46Z,33.9,html-to-image,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T07:32:43Z,2026-12-21T07:02:09Z,30.6,@volar/kit,2.4.36,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T07:32:43Z,2026-12-21T07:07:05Z,25.6,@openclaw/brave-plugin,2026.12.18-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T07:32:43Z,2026-12-21T06:40:52Z,51.9,@ckeditor/ckeditor5-image,49.3.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-21T07:32:45Z,2026-12-21T06:40:28Z,52.3,@ckeditor/ckeditor5-remove-format,49.3.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-21T07:32:45Z,2026-12-21T06:41:32Z,51.2,@ckeditor/ckeditor5-markdown-gfm,49.3.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-21T07:32:46Z,2026-12-21T06:42:17Z,50.5,@ckeditor/ckeditor5-easy-image,49.3.2,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-21T07:32:47Z,2026-12-21T06:43:13Z,49.6,@openai/codex-responses-api-proxy,0.180.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
