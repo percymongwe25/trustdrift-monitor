@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	7871505009	2026-12-20T23:32:28.806Z
+@astryxdesign/cli	55baa47111	2026-12-21T00:57:56.061Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	07397e8ede	2026-12-20T01:14:44.676Z
+@ckeditor/ckeditor5-easy-image	0075372ad8	2026-12-21T01:14:26.001Z
 @ckeditor/ckeditor5-format-painter	07397e8ede	2026-12-20T01:16:29.749Z
-@ckeditor/ckeditor5-image	07397e8ede	2026-12-20T01:14:10.737Z
-@ckeditor/ckeditor5-markdown-gfm	07397e8ede	2026-12-20T01:14:53.563Z
-@ckeditor/ckeditor5-remove-format	07397e8ede	2026-12-20T01:15:39.909Z
+@ckeditor/ckeditor5-image	c5db4c55f5	2026-12-21T01:13:50.908Z
+@ckeditor/ckeditor5-markdown-gfm	0075372ad8	2026-12-21T01:14:30.685Z
+@ckeditor/ckeditor5-remove-format	c5db4c55f5	2026-12-21T01:13:27.231Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -1018,7 +1018,7 @@
 @forge/api	b380e2f81f	2026-12-17T00:58:51.114Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
 @formatjs/cli	f607082ec0	2026-12-21T00:06:05.578Z
-@formatjs/cli-lib	4ffd270f2f	2026-12-20T06:28:17.220Z
+@formatjs/cli-lib	0155762351	2026-12-21T00:05:58.440Z
 @formatjs/icu-messageformat-parser	a4ad37e6a0	2026-11-29T01:35:38Z
 @formkit/vue	8ba2749a57	2026-11-29T01:35:38Z
 @fortaine/fetch-event-source	68fe4db304	2026-11-27T05:00:24Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	b71dac6205	2026-12-20T22:55:29.196Z
+@graphql-hive/cli	d00d13c796	2026-12-21T00:59:13.450Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	d3225a8daf	2026-12-16T17:13:18.187Z
 @graphql-tools/graphql-tag-pluck	13193d44e8	2026-12-20T19:32:19.114Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	dbae8b43de	2026-12-20T15:17:25.272Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	b190a3b922	2026-12-20T22:42:43.911Z
+@openai/codex-responses-api-proxy	f6c7fe84cb	2026-12-21T00:47:26.052Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	361bb74e76	2026-12-14T13:40:45.659Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	768a52b427	2026-12-20T05:46:03.231Z
+@renovatebot/base-image	264017cebd	2026-12-21T00:31:48.387Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	bef1a172e1	2026-12-20T23:48:45.341Z
-@vercel/cli-support	a2a0ecacdb	2026-12-20T00:10:41.720Z
+@vercel/cli-support	8afd7bdf4c	2026-12-21T00:51:39.840Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	4f71bf091f	2026-12-21T00:26:03.196Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -5885,7 +5885,7 @@ react-native	43dc80a84e	2026-12-16T04:21:06.817Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
-react-native-audio-api	4abf04aa19	2026-12-20T00:15:42.051Z
+react-native-audio-api	74ba33a41b	2026-12-21T00:17:15.215Z
 react-native-base64	7752b9f2a2	2026-11-28T01:43:37Z
 react-native-builder-bob	3299f1800a	2026-12-20T20:22:32.448Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z

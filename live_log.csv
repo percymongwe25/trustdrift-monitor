@@ -20856,3 +20856,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T01:03:07Z,2026-12-21T00:44:42Z,18.4,ts-json-schema-generator,3.0.1--canary.2638.4b9d08b.0,OK,line,0,0,,GitHub Actions,True,True,60.0
 2026-12-21T01:03:07Z,2026-12-21T00:53:16Z,9.9,ts-json-schema-generator,4.0.0--canary.2640.bff4d0b.0,OK,overall,0,0,,GitHub Actions,True,True,60.0
 2026-12-21T01:03:10Z,2026-12-21T00:06:05Z,57.1,@formatjs/cli,6.24.5,OK,line,0,0,,GitHub Actions,True,True,60.0
+2026-12-21T01:15:33Z,2026-12-21T00:15:13Z,60.3,@ckeditor/ckeditor5-image,49.3.2-alpha.2,OK,line,0,0,,CircleCI,True,False,12.9
+2026-12-21T01:15:33Z,2026-12-21T01:13:50Z,1.7,@ckeditor/ckeditor5-image,0.0.0-nightly-20261221.0,OK,line,0,0,,CircleCI,True,False,12.9
+2026-12-21T01:15:35Z,2026-12-21T00:14:49Z,60.8,@ckeditor/ckeditor5-remove-format,49.3.2-alpha.2,OK,line,0,0,,CircleCI,True,False,12.9
+2026-12-21T01:15:35Z,2026-12-21T01:13:27Z,2.1,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261221.0,OK,line,0,0,,CircleCI,True,False,12.9
+2026-12-21T01:15:35Z,2026-12-21T00:15:03Z,60.5,@ckeditor/ckeditor5-markdown-gfm,49.3.2-alpha.2,OK,line,0,0,,CircleCI,True,False,12.9
+2026-12-21T01:15:35Z,2026-12-21T01:14:30Z,1.1,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261221.0,OK,line,0,0,,CircleCI,True,False,12.9
+2026-12-21T01:15:37Z,2026-12-21T00:13:55Z,61.7,@ckeditor/ckeditor5-easy-image,49.3.2-alpha.2,OK,line,0,0,,CircleCI,True,False,12.9
+2026-12-21T01:15:37Z,2026-12-21T01:14:26Z,1.2,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261221.0,OK,line,0,0,,CircleCI,True,False,12.9
+2026-12-21T01:15:38Z,2026-12-21T00:47:26Z,28.2,@openai/codex-responses-api-proxy,0.180.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-21T01:15:38Z,2026-12-21T00:05:58Z,69.7,@formatjs/cli-lib,10.7.5,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-21T01:15:39Z,2026-12-21T00:31:48Z,43.9,@renovatebot/base-image,14.16.14,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-21T01:15:39Z,2026-12-21T00:59:13Z,16.4,@graphql-hive/cli,0.70.3-alpha-20261221005707-4f9b400589368fdd8a1b9209431f7ad62bb38514,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-21T01:15:41Z,2026-12-21T00:51:39Z,24.0,@vercel/cli-support,69.6.1-snapshot-f6d85dc21fd9,OK,line,0,0,,GitHub Actions,True,False,12.9
+2026-12-21T01:15:41Z,2026-12-21T00:17:15Z,58.4,react-native-audio-api,1.1.0-nightly-f1a6589-20261221,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-21T01:15:42Z,2026-12-21T00:57:56Z,17.8,@astryxdesign/cli,0.7.32-canary.g3a8e741,OK,line,0,0,,GitHub Actions,True,True,12.9
