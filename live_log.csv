@@ -21369,3 +21369,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T19:03:00Z,2026-12-21T18:01:17Z,61.7,hyperframes,0.10.59,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-21T19:03:01Z,2026-12-21T17:54:24Z,68.6,@posthog/webpack-plugin,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
 2026-12-21T19:03:02Z,2026-12-21T18:13:54Z,49.1,@openai/codex-responses-api-proxy,0.180.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:15:45Z,2026-12-21T19:00:12Z,15.6,@cornerstonejs/dicom-image-loader,6.0.0-beta.22,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-21T19:15:46Z,2026-12-21T18:52:09Z,23.6,@materializeinc/sql-pretty,26.57.0-dev.0.26122,OK,line,0,0,,def-,False,False,12.9
+2026-12-21T19:15:46Z,2026-12-21T18:48:27Z,27.3,less,5.0.0-alpha.21,OK,line,0,0,,GitHub Actions,True,True,12.9

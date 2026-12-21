@@ -624,7 +624,7 @@
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	2c76294df0	2026-12-16T15:07:34.120Z
-@cornerstonejs/dicom-image-loader	db3bac8c7a	2026-12-21T13:41:36.946Z
+@cornerstonejs/dicom-image-loader	ca0145ed69	2026-12-21T19:00:12.135Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	f22fb1461d	2026-12-21T18:16:53.255Z
+@materializeinc/sql-pretty	3d7e69e1b2	2026-12-21T18:52:09.128Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -4964,7 +4964,7 @@ launchdarkly-node-client-sdk	7486347fb1	2026-11-27T18:37:23Z
 launchdarkly-react-client-sdk	e01a0ded59	2026-11-27T18:37:23Z
 lazy-cache	3de527eb58	2026-11-27T18:37:23Z
 ldapts	67341f26b7	2026-11-27T18:37:23Z
-less	90b36e60e2	2026-12-14T23:53:33.071Z
+less	463b78ad49	2026-12-21T18:48:27.949Z
 less-loader	df1e23b836	2026-12-18T06:13:40.944Z
 less-openui5	599a9432bd	2026-11-27T18:37:23Z
 level-iterator-stream	db20a940e3	2026-11-27T18:37:23Z
