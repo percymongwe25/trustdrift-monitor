@@ -624,7 +624,7 @@
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	2c76294df0	2026-12-16T15:07:34.120Z
-@cornerstonejs/dicom-image-loader	ca0145ed69	2026-12-21T19:00:12.135Z
+@cornerstonejs/dicom-image-loader	04bfe52b26	2026-12-21T21:48:55.799Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -851,7 +851,7 @@
 @e18e/eslint-plugin	a0606cdb43	2026-11-29T01:35:38Z
 @e2b/cli	4d06537dbb	2026-11-28T09:41:03Z
 @earendil-works/pi-client	f24908651f	2026-11-29T01:35:38Z
-@earendil-works/pi-coding-agent	86ce527bac	2026-12-11T22:25:19.042Z
+@earendil-works/pi-coding-agent	63590656d7	2026-12-21T22:22:18.640Z
 @edge-runtime/cookies	3096ceadec	2026-11-28T09:41:03Z
 @edge-runtime/primitives	1546128c00	2026-11-28T09:41:03Z
 @editframe/api	4abdcfd053	2026-11-28T09:41:03Z
@@ -2978,7 +2978,7 @@
 @vercel/gatsby-plugin-vercel-builder	45a5547828	2026-12-21T21:53:24.123Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	fdfd28d2d9	2026-12-17T20:09:54.225Z
-@vercel/react-router	fd99e55229	2026-12-21T20:00:59.138Z
+@vercel/react-router	f8bc98c4f1	2026-12-21T21:55:28.510Z
 @vercel/remote-rush	2d8bfcca00	2026-11-27T08:52:51Z
 @verdaccio/file-locking	e4172ca463	2026-11-29T18:41:06Z
 @verdaccio/logger	931820e0b0	2026-12-17T23:02:02.321Z
@@ -6904,7 +6904,7 @@ vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	66756259ad	2026-12-08T04:26:49Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	3be79cdfb1	2026-12-20T14:36:15.979Z
-vue-component-type-helpers	3be79cdfb1	2026-12-20T14:36:09.516Z
+vue-component-type-helpers	5f0b7e24e8	2026-12-21T22:29:23.130Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z
