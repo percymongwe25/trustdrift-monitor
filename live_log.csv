@@ -21032,3 +21032,30 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T10:32:56Z,2026-12-21T10:18:03Z,14.9,@typescript-eslint/rule-tester,8.76.1-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T10:32:56Z,2026-12-21T10:05:51Z,27.1,@base44/sdk,0.8.69,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T10:32:57Z,2026-12-21T09:20:02Z,72.9,@portabletext/markdown,2.10.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:44Z,2026-12-21T09:52:03Z,70.7,@graphql-hive/cli,0.70.3-alpha-20261221094916-4571c93632d38663bab0f157ecdca5cd97c993a1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:44Z,2026-12-21T10:13:42Z,49.0,@graphql-hive/cli,0.70.3-alpha-20261221101133-03f3f08d5ac949c481cd24ccac4001ae96b62cca,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:44Z,2026-12-21T10:14:34Z,48.2,@graphql-hive/cli,0.70.3-alpha-20261221101134-6174f44029382e42fd55f7b5aaa30711a58c657e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:44Z,2026-12-21T10:14:51Z,47.9,@graphql-hive/cli,0.70.3-alpha-20261221101137-9f7e08a42973f582cb8eacac11095601514bbb96,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:44Z,2026-12-21T10:15:47Z,47.0,@graphql-hive/cli,0.70.3-rc-20261221101346-4b87089ec65a2a93e8b9238a0d3ba0a658c6fd48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:44Z,2026-12-21T10:23:59Z,38.8,@graphql-hive/cli,0.70.3-alpha-20261221102003-aae1bf7777da2a245f392cd70b16f309dc7f9c8f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:44Z,2026-12-21T10:25:44Z,37.0,@graphql-hive/cli,0.70.3-alpha-20261221102335-9bd0d636650fae7b9aefe2393b14f0c72e5b3af8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:44Z,2026-12-21T10:26:15Z,36.5,@graphql-hive/cli,0.70.3-rc-20261221102415-a22492f1733f307351d5853e76a259cb8d4d2dff,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:44Z,2026-12-21T10:34:26Z,28.3,@graphql-hive/cli,0.70.3-alpha-20261221103228-a7055cadc32ccedaedd4617810148b6e12bc881f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:44Z,2026-12-21T10:37:35Z,25.2,@graphql-hive/cli,0.70.3-alpha-20261221103540-3822e594ef280c61d620b4863337a47bf593e631,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:44Z,2026-12-21T11:01:46Z,1.0,@graphql-hive/cli,0.70.3-rc-20261221105919-2d9ae3c695e07cbd7a6bb3944e843dfdfb8d310f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:48Z,2026-12-21T10:21:37Z,41.2,@microsoft/teamsfx-api,0.24.6-alpha.df5bc3bbcb.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-21T11:02:48Z,2026-12-21T10:21:49Z,41.0,@microsoft/m365-spec-parser,0.3.6-alpha.df5bc3bbcb.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-21T11:02:49Z,2026-12-21T09:35:19Z,87.5,@astryxdesign/cli,0.7.32-canary.g4c41b31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:50Z,2026-12-21T10:51:40Z,11.2,@medusajs/cache-redis,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:51Z,2026-12-21T10:51:45Z,11.1,@medusajs/event-bus-redis,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:51Z,2026-12-21T10:49:38Z,13.2,@medusajs/cache-inmemory,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:51Z,2026-12-21T10:49:41Z,13.2,@medusajs/event-bus-local,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:51Z,2026-12-21T10:49:00Z,13.8,@medusajs/file-s3,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:51Z,2026-12-21T10:49:07Z,13.7,@medusajs/api-key,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:52Z,2026-12-21T10:50:08Z,12.7,@medusajs/auth,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:52Z,2026-12-21T10:50:31Z,12.3,@medusajs/workflow-engine-redis,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:52Z,2026-12-21T10:49:02Z,13.8,@medusajs/locking-redis,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:52Z,2026-12-21T10:49:00Z,13.9,@medusajs/file-local,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:53Z,2026-12-21T10:49:44Z,13.1,@medusajs/file,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:53Z,2026-12-21T10:49:51Z,13.0,@medusajs/caching-redis,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T11:02:54Z,2026-12-21T10:23:36Z,39.3,@microsoft/m365agentstoolkit-cli,1.1.21-alpha.df5bc3bbcb.0,OK,line,0,0,,microsoft1es,False,False,30.0
