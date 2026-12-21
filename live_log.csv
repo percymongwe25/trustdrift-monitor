@@ -20898,3 +20898,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T02:32:51Z,2026-12-21T01:22:18Z,70.6,@shikijs/markdown-it,4.6.2,OK,line,0,0,,GitHub Actions,True,True,17.0
 2026-12-21T02:32:51Z,2026-12-21T02:31:39Z,1.2,@shikijs/markdown-it,4.7.0,OK,line,0,0,,GitHub Actions,True,True,17.0
 2026-12-21T03:02:44Z,2026-12-21T02:04:14Z,58.5,@vercel/react-router,1.3.11,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-21T03:32:44Z,2026-12-21T02:03:32Z,89.2,@vercel/cli-exec,2.0.3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-21T03:32:44Z,2026-12-21T02:34:34Z,58.2,mocha,11.8.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:48Z,2026-12-21T03:01:59Z,30.8,@module-federation/webpack-bundler-runtime,0.0.0-feat-enhanced-runtime-unification-20261221025743,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:49Z,2026-12-21T01:39:52Z,113.0,viem,0.0.0-636fd5ee4aa18abceace257b8a1e76288887ca0a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:49Z,2026-12-21T01:50:49Z,102.0,viem,0.0.0-f4e7fee65a9b3e64f252276317d40539fe713294,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:49Z,2026-12-21T01:52:12Z,100.6,viem,0.0.0-pr-5921-1d4f3f3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:49Z,2026-12-21T02:02:25Z,90.4,viem,0.0.0-pr-5921-03d8442,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:49Z,2026-12-21T02:12:54Z,79.9,viem,0.0.0-8de0ed8ceaa683d3da8bf4fb3044b5bb91f27000,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:49Z,2026-12-21T02:25:57Z,66.9,viem,0.0.0-23b7d552ba5a895483af979366fc55e1e9d0bab1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:49Z,2026-12-21T03:22:27Z,10.4,viem,0.0.0-pr-5942-294b82a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:49Z,2026-12-21T03:32:24Z,0.4,viem,0.0.0-pr-5942-cb7dd67,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:54Z,2026-12-21T02:38:10Z,54.7,@lexical/markdown,0.54.1-nightly.20261221.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:55Z,2026-12-21T02:39:05Z,53.8,@lexical/react,0.54.1-nightly.20261221.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T03:32:59Z,2026-12-21T03:04:49Z,28.2,@microsoft/api-extractor-model,7.33.20,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-21T03:33:00Z,2026-12-21T03:05:07Z,27.9,@microsoft/api-extractor,7.61.2,OK,line,0,0,,microsoft1es,False,False,30.0

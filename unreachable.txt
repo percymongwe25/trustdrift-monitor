@@ -1,3 +1,11 @@
+image-size
+rc9
+standard-as-callback
+@jsonjoy.com/json-pointer
+@smithy/querystring-parser
+@angular-devkit/core
+stack-trace
+@react-native/normalize-colors
 @formatjs/icu-messageformat-parser
 @tanstack/react-table
 crypto-random-string
@@ -82,8 +90,4 @@ vscode-languageserver-protocol
 find-my-way
 proxy-agent
 basic-ftp
-kuler
-intl-messageformat
-@storybook/builder-vite
 chainsaw
-@selderee/plugin-htmlparser2
