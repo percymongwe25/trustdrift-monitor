@@ -89,7 +89,7 @@
 @amplitude/plugin-session-replay-react-native	49da99669c	2026-11-27T05:00:24Z
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
 @amplitude/session-replay-dom-privacy	d697f9a1a0	2026-12-21T17:22:04.890Z
-@amplitude/unified	faeda88238	2026-12-15T02:21:56.299Z
+@amplitude/unified	8197d2bf11	2026-12-21T17:19:56.717Z
 @analogjs/vite-plugin-angular	d4b984f52d	2026-12-21T17:01:22.423Z
 @analogjs/vitest-angular	d4b984f52d	2026-12-21T17:00:09.037Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
@@ -548,7 +548,7 @@
 @cloudflare/util-logger	ed9994d4ac	2026-11-27T05:00:24Z
 @cloudflare/util-markdown	edd702a0c3	2026-11-27T05:00:24Z
 @cloudflare/util-route-handler	f0abaf51a2	2026-11-27T05:00:24Z
-@cloudflare/vite-plugin	48bb9dcab5	2026-12-21T11:57:56.016Z
+@cloudflare/vite-plugin	01c0e55c89	2026-12-21T18:27:44.192Z
 @cloudflare/workers-types	441c46245d	2026-12-18T08:48:17.029Z
 @cnakazawa/watch	7b736f5fec	2026-11-27T05:00:24Z
 @codama/cli	d77dd3f2e9	2026-11-27T05:00:24Z
@@ -1177,10 +1177,10 @@
 @iconify/vue	0ee23d26a9	2026-12-05T06:55:13Z
 @img/colour	4339f966b9	2026-11-29T01:35:38Z
 @indoorequal/vue-maplibre-gl	2118dc9761	2026-11-27T05:00:24Z
-@infisical/cli	addc7566aa	2026-12-19T12:09:18.076Z
+@infisical/cli	72f2e55e07	2026-12-21T17:28:48.299Z
 @influxdata/influxdb-client	4c8d420643	2026-12-01T11:44:24Z
 @inlang/plugin-message-format	2812f59326	2026-11-27T05:00:24Z
-@inquirer/core	6d8cb9a4ac	2026-12-17T15:47:29.464Z
+@inquirer/core	49ab1d8053	2026-12-21T17:56:27.714Z
 @instantdb/react	f104e15603	2026-11-29T01:35:38Z
 @instantdb/react-common	61faed0367	2026-11-27T05:00:24Z
 @internationalized/date	6f697b876d	2026-11-27T05:00:24Z
@@ -1262,8 +1262,8 @@
 @koa/router	a93f2d592b	2026-12-19T23:52:51.975Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	20bbca8f60	2026-12-21T13:41:48.900Z
-@kubb/plugin-faker	def068646d	2026-12-21T13:42:18.272Z
+@kubb/plugin-client	2455798257	2026-12-21T17:20:12.801Z
+@kubb/plugin-faker	c83e7832c4	2026-12-21T17:20:20.371Z
 @kubernetes/client-node	b9661705b7	2026-12-15T16:57:08.993Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	ea21945842	2026-12-21T16:18:56.670Z
+@materializeinc/sql-pretty	f22fb1461d	2026-12-21T18:16:53.255Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1794,7 +1794,7 @@
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	923c35dc61	2026-12-18T17:18:22.062Z
+@prismicio/client	03ac379e5c	2026-12-21T17:18:14.137Z
 @privy-io/api-types	8246cdd3d5	2026-12-11T16:26:36.348Z
 @privy-io/expo	ac94a4f366	2026-12-18T19:26:26.635Z
 @privy-io/js-sdk-core	1d78bcdd73	2026-12-18T19:25:53.280Z
@@ -1827,7 +1827,7 @@
 @progress/kendo-file-saver	7cedfc212e	2026-11-27T08:52:51Z
 @progress/kendo-intl	1650cba04d	2026-11-27T08:52:51Z
 @progress/kendo-react-dateinputs	20e4fce009	2026-12-21T09:05:37.854Z
-@progress/kendo-theme-default	d8ea46f2c2	2026-12-21T09:57:40.949Z
+@progress/kendo-theme-default	38a7fe4f83	2026-12-21T17:23:58.391Z
 @progress/kendo-vue-common	172aa702be	2026-11-27T15:10:27Z
 @prometheus-io/client	441394ff20	2026-11-27T08:52:51Z
 @protobufjs/aspromise	0fff78a841	2026-11-27T08:52:51Z
@@ -3713,7 +3713,7 @@ color-id	0ff4cd303a	2026-11-27T18:37:23Z
 color-json	91bde58963	2026-11-27T18:37:23Z
 color-logger	84ecd06228	2026-11-27T18:37:23Z
 color-name	2872c2eec4	2026-11-27T18:37:23Z
-color-name-list	f46f44633d	2026-11-27T18:37:23Z
+color-name-list	cb443c2dc1	2026-12-21T18:22:32.415Z
 color-normalize	2872c2eec4	2026-11-27T18:37:23Z
 color-parse	4492737c0e	2026-11-29T01:35:38Z
 color-rgba	97aac7ab45	2026-11-27T18:37:23Z
@@ -4594,7 +4594,7 @@ html-dom-parser	e20a6a5ecf	2026-12-09T21:15:57.570Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	9423efcfa9	2026-12-16T20:23:29.179Z
-html-to-image	5a169d1af2	2026-12-21T16:08:02.290Z
+html-to-image	ed4de2be20	2026-12-21T17:58:56.095Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
