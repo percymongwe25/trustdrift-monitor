@@ -20962,3 +20962,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T07:32:45Z,2026-12-21T06:41:32Z,51.2,@ckeditor/ckeditor5-markdown-gfm,49.3.2,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-21T07:32:46Z,2026-12-21T06:42:17Z,50.5,@ckeditor/ckeditor5-easy-image,49.3.2,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-21T07:32:47Z,2026-12-21T06:43:13Z,49.6,@openai/codex-responses-api-proxy,0.180.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T08:32:48Z,2026-12-21T07:20:22Z,72.4,@atlaskit/css,1.1.13,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-21T08:32:48Z,2026-12-21T08:16:31Z,16.3,proxy-chain,3.0.5-beta.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T08:32:49Z,2026-12-21T07:33:09Z,59.7,@netlify/build,37.11.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T08:32:56Z,2026-12-21T07:32:34Z,60.4,@netlify/functions-utils,7.1.25,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T08:32:57Z,2026-12-21T06:43:57Z,109.0,wgpu-matrix,3.4.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T08:32:57Z,2026-12-21T07:29:13Z,63.7,typescript-native-bridge,6.0.3-tsgo.7.1.2.bridge.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T08:32:57Z,2026-12-21T06:52:14Z,100.7,@astryxdesign/cli,0.7.32-canary.g38de8f1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T08:32:57Z,2026-12-21T07:39:12Z,53.8,@astryxdesign/cli,0.7.32-canary.g4b5adaf,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T08:32:59Z,2026-12-21T08:23:38Z,9.3,@progress/kendo-theme-default,14.11.2-dev.9,OK,line,0,0,,GitHub Actions,True,True,30.1
