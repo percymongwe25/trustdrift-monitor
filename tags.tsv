@@ -217,7 +217,7 @@
 @astrojs/language-server	fd0af30a88	2026-12-10T11:48:48.042Z
 @astrojs/react	7c81bd957e	2026-12-10T11:49:05.192Z
 @astrojs/runtime	82a107aca2	2026-12-10T11:50:41.495Z
-@astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
+@astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
 @astryxdesign/cli	8b2fd7c774	2026-12-21T17:51:03.652Z
@@ -1464,7 +1464,7 @@
 @mintlify/mdx	ba12924c0f	2026-12-20T01:38:36.338Z
 @mintlify/openapi-parser	c64aead384	2026-11-27T05:00:24Z
 @mischnic/json-sourcemap	045f1e29ca	2026-11-29T01:35:38Z
-@mistralai/mistralai	9ab5f01f3e	2026-12-16T07:38:41.034Z
+@mistralai/mistralai	afc397fc18	2026-12-21T18:45:44.245Z
 @mistralai/mistralai-azure	1acd5deb30	2026-11-27T05:00:24Z
 @mistralai/mistralai-gcp	1acd5deb30	2026-11-27T05:00:24Z
 @mixmark-io/domino	25e75b9266	2026-12-06T16:57:13Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	33124e6907	2026-12-21T11:12:31.887Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	619309cc55	2026-12-21T10:36:24.924Z
+@openai/codex-responses-api-proxy	6beee2b1d0	2026-12-21T18:13:54.583Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1774,7 +1774,7 @@
 @portabletext/to-html	d36d1dd956	2026-11-29T01:35:38Z
 @posthog/plugin-utils	ada7a57f4e	2026-12-17T15:53:45.576Z
 @posthog/rollup-plugin	7186b415da	2026-12-21T05:52:00.416Z
-@posthog/webpack-plugin	7d059c4137	2026-12-17T15:54:43.102Z
+@posthog/webpack-plugin	62b8a470bb	2026-12-21T17:54:24.920Z
 @postman/tough-cookie	9e203814d7	2026-11-27T05:00:24Z
 @postman/tunnel-agent	39520f77aa	2026-11-27T05:00:24Z
 @preeternal/react-native-cookie-manager	b53a999fad	2026-12-09T23:00:55.530Z
@@ -2496,7 +2496,7 @@
 @tanstack/vue-start	cd549e99e7	2026-12-05T18:58:41Z
 @tanstack/vue-start-client	31ed5cea8f	2026-12-05T18:58:41Z
 @tanstack/vue-start-server	9e4e179853	2026-12-05T18:59:01Z
-@tanstack/vue-table	20a7c8c504	2026-12-20T19:13:40.008Z
+@tanstack/vue-table	345869ba37	2026-12-21T17:55:31.190Z
 @tanstack/vue-virtual	73ddce9860	2026-12-18T17:11:34.830Z
 @tanstack/zod-adapter	637f9b7710	2026-11-27T08:52:51Z
 @tapjs/node-serialize	23991d6657	2026-12-15T04:26:27.713Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	e8e18de671	2026-12-21T08:12:34.338Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	659d04225e	2026-12-20T21:29:57.237Z
+hyperframes	e3f5c305e1	2026-12-21T18:01:17.198Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	dd4b9f6109	2026-12-20T15:11:27.108Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	59019c77cb	2026-12-21T17:29:21.797Z
+ts-json-schema-generator	7012a067e3	2026-12-21T18:26:04.485Z
 ts-loader	14dfeaaea4	2026-12-18T14:39:01.119Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
@@ -6974,7 +6974,7 @@ webcrypto-core	e9a6bc0206	2026-11-28T01:43:37Z
 webdriverio	3a9296719b	2026-11-28T01:43:37Z
 webextension-polyfill	f303d6216c	2026-11-28T01:43:37Z
 webflow-api	6f8b903d6d	2026-11-28T01:43:37Z
-webpack	5bd0fb38c7	2026-12-18T17:50:42.711Z
+webpack	e7e40eb59e	2026-12-21T18:41:04.989Z
 webpack-assets-manifest	f2d1cc2913	2026-12-16T20:03:47.383Z
 webpack-bugsnag-plugins	6eaa7609eb	2026-11-28T01:43:37Z
 webpack-bundle-analyzer	f64875d8a4	2026-11-28T01:43:37Z

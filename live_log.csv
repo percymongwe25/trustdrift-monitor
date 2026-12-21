@@ -21355,3 +21355,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T18:32:53Z,2026-12-21T18:16:53Z,16.0,@materializeinc/sql-pretty,26.57.0-dev.0.26121,OK,line,0,0,,def-,False,False,30.0
 2026-12-21T18:32:54Z,2026-12-21T17:58:56Z,34.0,html-to-image,2.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T18:32:54Z,2026-12-21T18:27:44Z,5.2,@cloudflare/vite-plugin,2.2.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T19:02:53Z,2026-12-21T18:45:44Z,17.2,@mistralai/mistralai,4.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:02:53Z,2026-12-21T18:41:04Z,21.8,webpack,5.114.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:02:57Z,2026-12-21T18:05:36Z,57.3,@astrojs/starlight,0.43.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:02:58Z,2026-12-21T17:55:31Z,67.5,@tanstack/vue-table,9.3.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:02:59Z,2026-12-21T17:34:41Z,88.3,ts-json-schema-generator,3.0.1--canary.2670.e6bca87.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:02:59Z,2026-12-21T17:34:44Z,88.2,ts-json-schema-generator,3.0.1--canary.2671.717756e.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:02:59Z,2026-12-21T17:35:32Z,87.4,ts-json-schema-generator,3.0.1--canary.2670.9a7d7fb.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:02:59Z,2026-12-21T17:53:46Z,69.2,ts-json-schema-generator,3.1.0-next.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:02:59Z,2026-12-21T17:53:52Z,69.1,ts-json-schema-generator,3.0.1--canary.2673.0894ec3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:02:59Z,2026-12-21T18:23:23Z,39.6,ts-json-schema-generator,3.1.0-next.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:02:59Z,2026-12-21T18:26:04Z,36.9,ts-json-schema-generator,3.0.1--canary.2673.580429a.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:03:00Z,2026-12-21T18:01:17Z,61.7,hyperframes,0.10.59,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:03:01Z,2026-12-21T17:54:24Z,68.6,@posthog/webpack-plugin,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T19:03:02Z,2026-12-21T18:13:54Z,49.1,@openai/codex-responses-api-proxy,0.180.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.1
