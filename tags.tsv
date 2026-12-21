@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	0877c2ce30	2026-12-21T04:37:18.118Z
+@astryxdesign/cli	c744ff96f7	2026-12-21T05:47:37.351Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	25cd8dd73e	2026-12-16T12:12:08.244Z
 @platejs/math	149b9c1e42	2026-11-27T05:00:24Z
 @playwright/cli	abbe575b67	2026-12-17T23:35:03.346Z
-@playwright/test	983bbf50a7	2026-12-21T05:18:35.406Z
+@playwright/test	799839372e	2026-12-21T05:18:35.406Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	4bafc82e5a	2026-12-21T05:18:31.243Z
+playwright	cb9850dbbd	2026-12-21T05:18:31.243Z
 playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
