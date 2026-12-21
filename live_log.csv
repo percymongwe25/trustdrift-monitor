@@ -21380,3 +21380,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T19:33:04Z,2026-12-21T19:05:50Z,27.2,viem,0.0.0-8edb7f4564cb585178db45bce948d33c088ff082,OK,line,0,0,,GitHub Actions,True,True,17.0
 2026-12-21T19:33:04Z,2026-12-21T19:23:48Z,9.3,viem,0.0.0-pr-5962-ae45fd3,OK,line,0,0,,GitHub Actions,True,True,17.0
 2026-12-21T19:33:04Z,2026-12-21T19:32:31Z,0.6,viem,0.0.0-pr-5963-2042751,OK,line,0,0,,GitHub Actions,True,True,17.0
+2026-12-21T20:03:00Z,2026-12-21T19:42:36Z,20.4,@aws-sdk/token-providers,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:03:03Z,2026-12-21T19:40:33Z,22.5,@aws-sdk/client-s3,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:03:06Z,2026-12-21T19:45:43Z,17.4,@anthropic-ai/sdk,1.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T20:03:07Z,2026-12-21T19:45:27Z,17.7,@aws-sdk/client-sts,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:03:09Z,2026-12-21T19:46:18Z,16.8,@aws-sdk/client-sso,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:03:09Z,2026-12-21T19:41:27Z,21.7,@aws-sdk/client-bedrock-runtime,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:03:09Z,2026-12-21T19:41:46Z,21.4,@aws-sdk/client-cloudwatch,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:03:10Z,2026-12-21T19:44:41Z,18.5,@aws-sdk/client-cloudfront,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:03:10Z,2026-12-21T19:46:13Z,16.9,@aws-sdk/client-sns,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:03:10Z,2026-12-21T19:45:53Z,17.3,@aws-sdk/client-ecs,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
