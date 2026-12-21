@@ -21390,3 +21390,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T20:03:10Z,2026-12-21T19:44:41Z,18.5,@aws-sdk/client-cloudfront,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-21T20:03:10Z,2026-12-21T19:46:13Z,16.9,@aws-sdk/client-sns,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-21T20:03:10Z,2026-12-21T19:45:53Z,17.3,@aws-sdk/client-ecs,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:43Z,2026-12-21T19:45:27Z,47.3,@aws-sdk/client-sso-oidc,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:48Z,2026-12-21T19:32:42Z,60.1,yaml-language-server,2.1.1-df85489.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T20:32:49Z,2026-12-21T19:41:59Z,50.8,@aws-sdk/client-cognito-identity-provider,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:50Z,2026-12-21T19:45:24Z,47.4,@aws-sdk/client-iam,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:51Z,2026-12-21T19:26:45Z,66.1,@sveltejs/vite-plugin-svelte,7.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T20:32:51Z,2026-12-21T19:44:45Z,48.1,@aws-sdk/client-ec2,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:52Z,2026-12-21T19:49:02Z,43.8,@aws-sdk/client-ses,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:52Z,2026-12-21T19:43:02Z,49.8,@aws-sdk/client-firehose,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:52Z,2026-12-21T19:39:40Z,53.2,@aws-sdk/rds-signer,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:53Z,2026-12-21T19:44:03Z,48.8,@aws-sdk/client-eventbridge,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:53Z,2026-12-21T19:43:41Z,49.2,@aws-sdk/client-ecr,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:54Z,2026-12-21T19:42:41Z,50.2,@aws-sdk/client-cloudformation,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:54Z,2026-12-21T19:45:36Z,47.3,@aws-sdk/client-sfn,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:54Z,2026-12-21T19:59:30Z,33.4,@vercel/gatsby-plugin-vercel-builder,2.2.105-snapshot-06e4c0b11005,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-21T20:32:55Z,2026-12-21T19:47:52Z,45.0,@aws-sdk/client-kinesis,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:55Z,2026-12-21T19:45:21Z,47.6,@aws-sdk/client-rds,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:56Z,2026-12-21T19:45:01Z,47.9,@aws-sdk/client-scheduler,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:56Z,2026-12-21T19:43:22Z,49.6,@aws-sdk/client-bedrock,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:56Z,2026-12-21T19:46:07Z,46.8,@aws-sdk/client-personalize-events,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:56Z,2026-12-21T19:40:17Z,52.7,@aws-sdk/client-athena,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:57Z,2026-12-21T19:40:20Z,52.6,@aws-sdk/client-api-gateway,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-21T20:32:57Z,2026-12-21T19:45:34Z,47.4,@aws-sdk/client-textract,3.1195.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
