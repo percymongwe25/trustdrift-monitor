@@ -21099,3 +21099,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T13:32:53Z,2026-12-21T12:37:32Z,55.3,@astryxdesign/cli,0.7.32-canary.g3c72e1c,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-21T13:32:55Z,2026-12-21T13:22:38Z,10.3,@textlint/config-loader,16.2.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-21T13:32:55Z,2026-12-21T12:50:18Z,42.6,nitro-nightly,3.0.1-20261221-124833-292512c2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T14:02:45Z,2026-12-21T12:24:29Z,98.3,@prisma/orm-family-sql,8.0.1-dev.126,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:02:45Z,2026-12-21T12:51:17Z,71.5,@prisma/orm-family-sql,8.0.1-dev.127,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:02:45Z,2026-12-21T13:47:43Z,15.0,@prisma/orm-family-sql,8.0.1-dev.128,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:02:46Z,2026-12-21T13:42:18Z,20.5,@kubb/plugin-faker,5.7.0-canary.20261221T133936,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:02:47Z,2026-12-21T13:41:48Z,21.0,@kubb/plugin-client,6.10.0-canary.20261221T133937,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:02:48Z,2026-12-21T11:45:19Z,137.5,node-opcua-alarm-condition,2.197.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:02:49Z,2026-12-21T13:41:36Z,21.2,@cornerstonejs/dicom-image-loader,6.0.0-beta.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:02:50Z,2026-12-21T11:45:16Z,137.6,node-opcua-pseudo-session,2.197.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:02:53Z,2026-12-21T11:45:16Z,137.6,node-opcua-client,2.197.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:02:56Z,2026-12-21T13:44:29Z,18.5,@genspark/cli,1.16.9,OK,line,0,0,,kira.mainfunc.ai,False,False,30.0
+2026-12-21T14:02:57Z,2026-12-21T11:46:54Z,136.0,node-opcua-server,2.197.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:02:59Z,2026-12-21T11:44:35Z,138.4,node-opcua-client-proxy,2.197.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:03:00Z,2026-12-21T13:45:16Z,17.7,@redocly/openapi-core,2.98.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:03:01Z,2026-12-21T13:47:26Z,15.6,@sentry/webpack-plugin,11.29.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-21T14:03:02Z,2026-12-21T13:46:44Z,16.3,@sentry/server-runtime-injection,11.29.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-21T14:03:02Z,2026-12-21T13:48:25Z,14.6,@sentry/vite-plugin,11.29.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-21T14:03:03Z,2026-12-21T13:36:42Z,26.3,eslint-plugin-jsdoc,65.9.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T14:03:05Z,2026-12-21T13:50:51Z,12.2,@redocly/cli,2.98.0,OK,line,0,0,,GitHub Actions,True,True,30.0
