@@ -2978,7 +2978,7 @@
 @vercel/gatsby-plugin-vercel-builder	4f71bf091f	2026-12-21T00:26:03.196Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	fdfd28d2d9	2026-12-17T20:09:54.225Z
-@vercel/react-router	f25a43ba08	2026-12-21T00:28:24.318Z
+@vercel/react-router	bf4d2947d6	2026-12-21T02:04:14.712Z
 @vercel/remote-rush	2d8bfcca00	2026-11-27T08:52:51Z
 @verdaccio/file-locking	e4172ca463	2026-11-29T18:41:06Z
 @verdaccio/logger	931820e0b0	2026-12-17T23:02:02.321Z
