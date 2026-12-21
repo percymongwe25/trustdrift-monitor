@@ -4594,7 +4594,7 @@ html-dom-parser	e20a6a5ecf	2026-12-09T21:15:57.570Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	9423efcfa9	2026-12-16T20:23:29.179Z
-html-to-image	4910c7d177	2026-11-27T18:37:23Z
+html-to-image	0ff4cd303a	2026-12-21T04:48:32.481Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -6564,7 +6564,7 @@ test-renderer	a573a96489	2026-12-07T08:12:22Z
 testcafe-hammerhead	43a92f63df	2026-11-29T01:35:38Z
 testcafe-legacy-api	ce464e8222	2026-11-28T01:43:37Z
 testcafe-reporter-json	4492737c0e	2026-11-28T01:43:37Z
-testdouble	02da7e6c93	2026-11-28T01:43:37Z
+testdouble	1032f0e2a6	2026-12-21T03:46:56.034Z
 text-extensions	2cf98bf3cc	2026-11-29T01:35:38Z
 text-hex	b642f7bd9c	2026-11-28T01:43:37Z
 the-new-css-reset	13cb58beb5	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	e846b828a8	2026-12-21T03:32:24.901Z
+viem	cf09d7701e	2026-12-21T03:32:24.901Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
