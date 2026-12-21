@@ -21330,3 +21330,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T17:32:57Z,2026-12-21T17:01:22Z,31.6,@analogjs/vite-plugin-angular,3.2.1-beta.11,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-21T17:32:58Z,2026-12-21T16:49:26Z,43.5,appium-remote-debugger,19.1.52,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-21T17:32:59Z,2026-12-21T16:19:45Z,73.2,@alwaysmeticulous/api,3.20.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-21T18:02:46Z,2026-12-21T17:52:37Z,10.2,@tanstack/react-table,9.3.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T18:02:47Z,2026-12-21T17:00:09Z,62.6,@analogjs/vitest-angular,3.2.1-beta.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T18:02:47Z,2026-12-21T17:22:04Z,40.7,@amplitude/session-replay-dom-privacy,0.3.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-21T18:02:47Z,2026-12-21T16:36:30Z,86.3,@cubejs-client/core,1.8.46,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T18:02:48Z,2026-12-21T17:36:05Z,26.7,@vercel/cli-support,69.6.2-snapshot-94ccfd8fd17a,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-21T18:02:49Z,2026-12-21T17:11:32Z,51.3,@vgpu/core,0.7.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T18:02:49Z,2026-12-21T17:12:29Z,50.3,@vgpu/adapter-mock,0.7.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T18:02:49Z,2026-12-21T17:31:11Z,31.6,@astryxdesign/cli,0.7.32-canary.g40ab462,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T18:02:49Z,2026-12-21T17:51:03Z,11.8,@astryxdesign/cli,0.7.32,OK,line,0,0,,GitHub Actions,True,True,30.0

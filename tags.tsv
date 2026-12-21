@@ -88,10 +88,10 @@
 @amplitude/experiment-node-server	694d48f5fe	2026-11-29T01:35:38Z
 @amplitude/plugin-session-replay-react-native	49da99669c	2026-11-27T05:00:24Z
 @amplitude/rrweb-packer	d0a396ad44	2026-11-29T01:35:38Z
-@amplitude/session-replay-dom-privacy	b5df090794	2026-12-15T02:22:04.639Z
+@amplitude/session-replay-dom-privacy	d697f9a1a0	2026-12-21T17:22:04.890Z
 @amplitude/unified	faeda88238	2026-12-15T02:21:56.299Z
 @analogjs/vite-plugin-angular	d4b984f52d	2026-12-21T17:01:22.423Z
-@analogjs/vitest-angular	85433f715c	2026-12-18T15:01:20.958Z
+@analogjs/vitest-angular	d4b984f52d	2026-12-21T17:00:09.037Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	6ce28d24c4	2026-12-21T15:34:44.909Z
+@astryxdesign/cli	8b2fd7c774	2026-12-21T17:51:03.652Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -680,7 +680,7 @@
 @ctrl/tinycolor	9ebec2dc19	2026-11-29T01:35:38Z
 @cubejs-backend/api-gateway	ba1994e54c	2026-11-27T17:12:53Z
 @cubejs-backend/server	ba1994e54c	2026-11-27T17:13:12Z
-@cubejs-client/core	48e5952aec	2026-12-18T13:22:59.695Z
+@cubejs-client/core	01f14384d1	2026-12-21T16:36:30.855Z
 @cucumber/gherkin	e297191238	2026-12-19T18:11:14.337Z
 @currents/mcp	c3651a1299	2026-11-27T05:00:24Z
 @cush/relative	b642f7bd9c	2026-11-27T05:00:24Z
@@ -2464,7 +2464,7 @@
 @tanstack/react-start-client	53acd5cc40	2026-12-05T18:59:23Z
 @tanstack/react-start-rsc	bbc9290351	2026-12-05T18:58:54Z
 @tanstack/react-start-server	bdd63f3324	2026-12-05T19:00:25Z
-@tanstack/react-table	20a7c8c504	2026-12-20T19:13:37.155Z
+@tanstack/react-table	345869ba37	2026-12-21T17:52:37.517Z
 @tanstack/router-cli	76a5cfc90e	2026-12-05T18:58:33Z
 @tanstack/router-core	05a77e494f	2026-12-05T18:59:25Z
 @tanstack/router-devtools	678885a32d	2026-12-05T18:58:32Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	ae9a8aa457	2026-12-21T02:03:32.211Z
-@vercel/cli-support	fc6784c438	2026-12-21T02:11:04.095Z
+@vercel/cli-support	8ab939dac9	2026-12-21T17:36:05.813Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	129b6dabc0	2026-12-21T02:04:35.594Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -2985,8 +2985,8 @@
 @verdaccio/logger-commons	244a3fce74	2026-12-17T23:01:36.564Z
 @verdaccio/logger-prettify	7869b1198e	2026-11-29T18:41:06Z
 @verdaccio/streams	1d90acad46	2026-11-29T18:41:07Z
-@vgpu/adapter-mock	67ee6bbbb8	2026-12-20T17:57:03.605Z
-@vgpu/core	67ee6bbbb8	2026-12-20T17:58:16.480Z
+@vgpu/adapter-mock	cde369358e	2026-12-21T17:12:29.998Z
+@vgpu/core	cde369358e	2026-12-21T17:11:32.042Z
 @vibrant/color	e173e1adac	2026-11-27T08:52:51Z
 @vinext/cloudflare	8957b9d64f	2026-12-07T16:43:05Z
 @visactor/vutils	07adecb98d	2026-11-27T08:52:51Z
