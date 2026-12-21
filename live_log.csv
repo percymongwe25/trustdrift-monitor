@@ -20840,3 +20840,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-20T23:32:45Z,2026-12-20T22:55:29Z,37.3,@graphql-hive/cli,0.70.3-alpha-20261220225246-986e19114b4a005619827ba2324778a29ded5a19,OK,line,0,0,,GitHub Actions,True,True,20.3
 2026-12-20T23:32:47Z,2026-12-20T22:34:15Z,58.5,@astryxdesign/cli,0.7.32-canary.gd39cefa,OK,line,0,0,,GitHub Actions,True,True,20.3
 2026-12-20T23:32:47Z,2026-12-20T23:32:28Z,0.3,@astryxdesign/cli,0.7.32-canary.g445233a,OK,line,0,0,,GitHub Actions,True,True,20.3
+2026-12-21T00:02:43Z,2026-12-20T23:41:06Z,21.6,@next/env,16.6.0-canary.28,OK,line,0,0,,GitHub Actions,True,True,30.0
