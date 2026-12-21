@@ -21070,3 +21070,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T11:32:53Z,2026-12-21T11:12:31Z,20.4,@open-pencil/fig,0.19.0-nightly.20261221,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T12:32:48Z,2026-12-21T11:57:56Z,34.9,@cloudflare/vite-plugin,2.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T12:32:49Z,2026-12-21T12:15:45Z,17.1,viem,0.0.0-pr-5953-2c15806,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:02:43Z,2026-12-21T11:54:33Z,68.2,@openclaw/brave-plugin,2026.11.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:02:43Z,2026-12-21T10:56:04Z,126.6,@solana/subscribable,8.7.0-experimental-20261221105106,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:02:43Z,2026-12-21T11:02:10Z,120.5,@solana/rpc-transport-http,8.7.0-experimental-20261221105106,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:02:44Z,2026-12-21T11:22:33Z,100.2,@remotion/renderer,4.0.551,OK,line,0,0,,jonny,False,False,30.0
+2026-12-21T13:02:46Z,2026-12-21T11:22:29Z,100.3,@remotion/bundler,4.0.551,OK,line,0,0,,jonny,False,False,30.0
+2026-12-21T13:02:47Z,2026-12-21T11:22:55Z,99.9,@remotion/web-renderer,4.0.551,OK,line,0,0,,jonny,False,False,30.0
+2026-12-21T13:02:48Z,2026-12-21T12:52:00Z,10.8,@hapi/wreck,18.1.4,OK,line,0,0,,marsup,False,False,30.0
+2026-12-21T13:02:48Z,2026-12-21T11:21:52Z,100.9,@remotion/studio-server,4.0.551,OK,line,0,0,,jonny,False,False,30.0
+2026-12-21T13:02:49Z,2026-12-21T09:52:33Z,190.3,workflow,5.13.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:02:50Z,2026-12-21T12:25:54Z,36.9,ts-json-schema-generator,3.0.1--canary.2640.d9e8df7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:02:50Z,2026-12-21T12:34:57Z,27.9,ts-json-schema-generator,3.0.1--canary.2640.c0f5f36.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:02:50Z,2026-12-21T12:49:53Z,12.9,ts-json-schema-generator,3.0.1--canary.2640.33252c2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:02:50Z,2026-12-21T12:51:44Z,11.1,ts-json-schema-generator,4.0.0-next.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:02:51Z,2026-12-21T11:51:41Z,71.2,@cloudflare/build-output-utils,1.0.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:02:51Z,2026-12-21T11:34:37Z,88.2,@shopify/cli,5.2.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:03:01Z,2026-12-21T12:11:44Z,51.3,appium-uiautomator2-server,11.7.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:03:01Z,2026-12-21T12:15:39Z,47.4,appium-uiautomator2-server,11.7.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:03:01Z,2026-12-21T10:36:24Z,146.6,@openai/codex-responses-api-proxy,0.180.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
