@@ -20951,3 +20951,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T06:32:47Z,2026-12-21T06:20:50Z,11.9,@pulumi/docker-build,0.1.0-alpha.1797832714,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T06:32:47Z,2026-12-21T06:23:05Z,9.7,@shopify/cli,0.0.0-nightly-20261221061536,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T06:32:58Z,2026-12-21T05:52:00Z,41.0,@posthog/rollup-plugin,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T07:02:44Z,2026-12-21T06:09:12Z,53.5,@deck.gl/json,10.0.0-rc.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T07:02:44Z,2026-12-21T06:19:26Z,43.3,@ionic/angular,9.1.2-nightly.20261221,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T07:02:46Z,2026-12-21T06:44:13Z,18.5,@ckeditor/ckeditor5-format-painter,49.3.2,OK,line,0,0,,CircleCI,True,False,30.0

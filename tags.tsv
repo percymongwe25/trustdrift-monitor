@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	c5db4c55f5	2026-12-21T01:14:26.001Z
-@ckeditor/ckeditor5-format-painter	c5db4c55f5	2026-12-21T01:15:52.161Z
+@ckeditor/ckeditor5-format-painter	b9ed4b2471	2026-12-21T06:44:13.948Z
 @ckeditor/ckeditor5-image	c5db4c55f5	2026-12-21T01:13:50.908Z
 @ckeditor/ckeditor5-markdown-gfm	c5db4c55f5	2026-12-21T01:14:30.685Z
 @ckeditor/ckeditor5-remove-format	c5db4c55f5	2026-12-21T01:13:27.231Z
@@ -729,7 +729,7 @@
 @daytona/toolbox-api-client	3571bf02f3	2026-12-17T09:26:49.057Z
 @daytonaio/api-client	f5829b6460	2026-12-17T09:27:55.216Z
 @daytonaio/toolbox-api-client	c41689dae0	2026-12-17T09:26:32.950Z
-@deck.gl/json	6cc8bb9421	2026-12-18T20:39:36.362Z
+@deck.gl/json	a9653a2a66	2026-12-21T06:09:12.410Z
 @deepseek-ai/cordis-plugin-loader	1feb7c862b	2026-12-15T16:12:45.212Z
 @deepseek-ai/dsh-agent-preset	6cb280daf0	2026-12-17T11:55:51.198Z
 @deepseek-ai/dsh-agent-presets	a3398f4874	2026-11-27T05:00:24Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	f0b9a72885	2026-12-18T15:02:49.461Z
+@ionic/angular	607c156a29	2026-12-21T06:19:26.837Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
