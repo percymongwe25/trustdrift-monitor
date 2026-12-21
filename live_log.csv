@@ -21254,3 +21254,33 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T16:32:59Z,2026-12-21T15:50:19Z,42.7,nitro-nightly,3.0.1-20261221-154702-22ddd754,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T16:32:59Z,2026-12-21T15:51:50Z,41.2,nitro-nightly,3.0.261221-rc,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T16:33:04Z,2026-12-21T15:13:22Z,79.7,@medusajs/test-utils,2.25.2-snapshot-20261221150521,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T17:02:55Z,2026-12-21T16:20:39Z,42.3,@electric-sql/pglite,0.6.4,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:02:55Z,2026-12-21T16:23:00Z,39.9,@alwaysmeticulous/cli,3.20.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:00Z,2026-12-21T15:48:34Z,74.4,windmill-client,1.918.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:00Z,2026-12-21T15:37:18Z,85.7,@prisma/orm-family-sql,8.0.1-dev.132,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:00Z,2026-12-21T16:16:16Z,46.7,@prisma/orm-family-sql,8.0.1-dev.133,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:00Z,2026-12-21T15:56:28Z,66.5,webpack-obfuscator,3.7.0,OK,line,0,0,,sanex3339,False,False,30.2
+2026-12-21T17:03:01Z,2026-12-21T16:21:53Z,41.1,@alwaysmeticulous/session-filters,3.20.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:01Z,2026-12-21T16:18:56Z,44.1,@materializeinc/sql-pretty,26.57.0-dev.0.26119,OK,line,0,0,,def-,False,False,30.2
+2026-12-21T17:03:02Z,2026-12-21T16:00:44Z,62.3,@canton-network/core-token-standard-service,2.9.0,OK,line,0,0,,alexmatson-da,False,False,30.2
+2026-12-21T17:03:03Z,2026-12-21T15:39:03Z,84.0,@react-native/dev-middleware,0.90.0-nightly-20261221-878bbccc6,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:03Z,2026-12-21T15:41:48Z,81.3,@react-native/debugger-frontend,0.90.0-nightly-20261221-878bbccc6,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:04Z,2026-12-21T15:41:31Z,81.5,@react-native/virtualized-lists,0.90.0-nightly-20261221-878bbccc6,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:04Z,2026-12-21T15:56:49Z,66.2,react-native,0.90.0-nightly-20261221-878bbccc6,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:12Z,2026-12-21T15:39:19Z,83.9,@react-native/gradle-plugin,0.90.0-nightly-20261221-878bbccc6,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:13Z,2026-12-21T15:39:39Z,83.6,@react-native/community-cli-plugin,0.90.0-nightly-20261221-878bbccc6,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:13Z,2026-12-21T15:40:20Z,82.9,@react-native/debugger-shell,0.90.0-nightly-20261221-878bbccc6,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:13Z,2026-12-21T15:41:05Z,82.1,@react-native/babel-preset,0.90.0-nightly-20261221-878bbccc6,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:14Z,2026-12-21T15:35:03Z,88.2,html-to-image,2.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:14Z,2026-12-21T16:08:02Z,55.2,html-to-image,2.0.3,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:14Z,2026-12-21T15:39:47Z,83.5,@react-native/metro-babel-transformer,0.90.0-nightly-20261221-878bbccc6,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:15Z,2026-12-21T15:40:49Z,82.4,@react-native/metro-config,0.90.0-nightly-20261221-878bbccc6,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:15Z,2026-12-21T16:39:36Z,23.6,satteri,0.12.0,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:16Z,2026-12-21T16:02:09Z,61.1,eslint-plugin-vue,10.14.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:16Z,2026-12-21T16:37:43Z,25.6,@bruits/satteri-linux-x64-gnu,0.12.0,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:16Z,2026-12-21T16:07:10Z,56.1,supabase,3.8.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:16Z,2026-12-21T16:17:36Z,45.7,supabase,4.0.0-next.155,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:16Z,2026-12-21T16:25:17Z,38.0,supabase,3.8.0-beta.16,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:18Z,2026-12-21T16:03:41Z,59.6,@supabase/cli-linux-x64,3.8.0-beta.15,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:18Z,2026-12-21T16:11:48Z,51.5,@supabase/cli-linux-x64,4.0.0-next.155,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-21T17:03:18Z,2026-12-21T16:23:20Z,40.0,@supabase/cli-linux-x64,3.8.0-beta.16,OK,line,0,0,,GitHub Actions,True,True,30.2
