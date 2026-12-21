@@ -21088,3 +21088,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-21T13:03:01Z,2026-12-21T12:11:44Z,51.3,appium-uiautomator2-server,11.7.20,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T13:03:01Z,2026-12-21T12:15:39Z,47.4,appium-uiautomator2-server,11.7.21,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-21T13:03:01Z,2026-12-21T10:36:24Z,146.6,@openai/codex-responses-api-proxy,0.180.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-21T13:32:46Z,2026-12-21T13:09:59Z,22.8,@supabase/auth-js,2.121.0,OK,line,0,1,maint_added,GitHub Actions,True,True,30.1
+2026-12-21T13:32:46Z,2026-12-21T13:10:24Z,22.4,@supabase/postgrest-js,2.121.0,OK,line,0,1,maint_added,GitHub Actions,True,True,30.1
+2026-12-21T13:32:47Z,2026-12-21T13:23:31Z,9.3,@textlint/source-code-fixer,16.2.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T13:32:47Z,2026-12-21T13:21:07Z,11.7,@textlint/textlint-plugin-markdown,16.2.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T13:32:47Z,2026-12-21T13:09:49Z,23.0,@supabase/gotrue-js,2.121.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T13:32:47Z,2026-12-21T11:35:35Z,117.2,@graphql-hive/cli,0.70.3-alpha-20261221113329-e7597300bc57685de31bdb484b9a5e39853db333,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T13:32:50Z,2026-12-21T11:24:24Z,128.4,@remotion/lambda,4.0.551,OK,line,0,0,,jonny,False,False,30.1
+2026-12-21T13:32:53Z,2026-12-21T11:33:26Z,119.4,@astryxdesign/cli,0.7.32-canary.gf17a9e6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T13:32:53Z,2026-12-21T12:37:32Z,55.3,@astryxdesign/cli,0.7.32-canary.g3c72e1c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T13:32:55Z,2026-12-21T13:22:38Z,10.3,@textlint/config-loader,16.2.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-21T13:32:55Z,2026-12-21T12:50:18Z,42.6,nitro-nightly,3.0.1-20261221-124833-292512c2,OK,line,0,0,,GitHub Actions,True,True,30.1

@@ -220,7 +220,7 @@
 @astrojs/starlight	b32f3500f5	2026-12-11T11:12:21.730Z
 @astrojs/vite-plugin-astro	54cb2f2d8b	2026-12-11T17:09:38.249Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	db28fe1b47	2026-12-21T09:35:19.236Z
+@astryxdesign/cli	59db39dcf3	2026-12-21T12:37:32.941Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	5245433027	2026-12-21T11:01:46.812Z
+@graphql-hive/cli	646d747746	2026-12-21T11:35:35.323Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	d3225a8daf	2026-12-16T17:13:18.187Z
 @graphql-tools/graphql-tag-pluck	13193d44e8	2026-12-20T19:32:19.114Z
@@ -1969,7 +1969,7 @@
 @remix-run/test	845d7d0f5a	2026-11-27T08:52:51Z
 @remix-run/web-file	8b306ab28e	2026-11-29T01:35:38Z
 @remotion/bundler	c7cbe527e9	2026-12-21T11:22:29.695Z
-@remotion/lambda	f801415b2f	2026-12-14T13:41:45.414Z
+@remotion/lambda	c7cbe527e9	2026-12-21T11:24:24.671Z
 @remotion/renderer	c7cbe527e9	2026-12-21T11:22:33.276Z
 @remotion/studio-server	2202b09262	2026-12-21T11:21:52.057Z
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
@@ -2357,13 +2357,13 @@
 @subsquid/cli	ed0c710a5a	2026-11-27T08:52:51Z
 @subsquid/util-internal-prometheus-server	e6e0adb49d	2026-11-29T01:35:38Z
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
-@supabase/auth-js	e644bc7b7e	2026-12-15T12:46:18.023Z
+@supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
 @supabase/cli-linux-x64	6b00c7127f	2026-12-20T14:50:15.892Z
 @supabase/cli-linux-x64-musl	6b00c7127f	2026-12-20T14:50:12.437Z
-@supabase/gotrue-js	4c24441bc5	2026-12-15T12:43:27.146Z
+@supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
-@supabase/postgrest-js	e644bc7b7e	2026-12-15T12:43:10.745Z
+@supabase/postgrest-js	d56398f550	2026-12-21T13:10:24.158Z
 @supabase/server	2ddfcc40f9	2026-12-01T11:20:02Z
 @supabase/ssr	3a10d744ab	2026-11-27T08:52:51Z
 @supercharge/promise-pool	4b3291d985	2026-11-27T08:52:51Z
@@ -2523,11 +2523,11 @@
 @testing-library/vue	1777814ea8	2026-11-27T08:52:51Z
 @testmo/testmo-api	6877d6b51d	2026-11-29T01:35:38Z
 @textea/json-viewer	26c03db57c	2026-11-27T08:52:51Z
-@textlint/config-loader	823cbd78a0	2026-11-30T02:24:56Z
+@textlint/config-loader	a8ad97e4fb	2026-12-21T13:22:38.121Z
 @textlint/markdown-to-ast	8d68711c88	2026-11-30T02:25:34Z
 @textlint/regexp-string-matcher	ed4de2be20	2026-11-29T01:35:38Z
-@textlint/source-code-fixer	bb340fa657	2026-11-30T02:27:42Z
-@textlint/textlint-plugin-markdown	34afd945f8	2026-11-30T02:24:57Z
+@textlint/source-code-fixer	72f5bae85e	2026-12-21T13:23:31.700Z
+@textlint/textlint-plugin-markdown	6ee2b86808	2026-12-21T13:21:07.877Z
 @thallesp/nestjs-better-auth	77859b561a	2026-12-13T20:22:22.671Z
 @thednp/event-listener	2872c2eec4	2026-12-07T18:42:22Z
 @theme-ui/color-modes	5ab52af91a	2026-11-27T08:52:51Z
@@ -5354,7 +5354,7 @@ ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
 nitro	fe52073843	2026-12-11T14:24:43.950Z
-nitro-nightly	022f0f2422	2026-12-19T00:26:12.934Z
+nitro-nightly	7f1fb49838	2026-12-21T12:50:18.978Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
 nock	f321708ea8	2026-11-28T14:16:18Z
