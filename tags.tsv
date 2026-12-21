@@ -27,8 +27,8 @@
 @adonisjs/redis	a9c88ed25c	2026-11-27T05:00:24Z
 @adonisjs/session	47aa526ece	2026-11-27T05:00:24Z
 @adyen/api-library	ab12e82100	2026-11-27T05:00:24Z
-@ag-ui/client	a3498bf4b9	2026-11-29T01:35:38Z
-@ag-ui/encoder	a3498bf4b9	2026-11-27T05:00:24Z
+@ag-ui/client	41a284d5c3	2026-12-20T23:41:08.886Z
+@ag-ui/encoder	41a284d5c3	2026-12-20T23:45:21.791Z
 @agent-browser-io/browser	b3a51962bf	2026-11-27T05:00:24Z
 @agora-js/report	abbcd12ee0	2026-12-09T10:23:49.878Z
 @ai-zen/node-fetch-event-source	25e75b9266	2026-12-10T13:34:23.268Z
@@ -1017,7 +1017,7 @@
 @fontsource/stix-two-math	5b1b77c2d6	2026-12-06T13:19:51Z
 @forge/api	b380e2f81f	2026-12-17T00:58:51.114Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
-@formatjs/cli	5d8358de26	2026-12-20T06:29:23.297Z
+@formatjs/cli	f607082ec0	2026-12-21T00:06:05.578Z
 @formatjs/cli-lib	4ffd270f2f	2026-12-20T06:28:17.220Z
 @formatjs/icu-messageformat-parser	a4ad37e6a0	2026-11-29T01:35:38Z
 @formkit/vue	8ba2749a57	2026-11-29T01:35:38Z
@@ -1547,9 +1547,9 @@
 @netlify/zip-it-and-ship-it	093cc9ee70	2026-12-10T23:42:08.825Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	7576a84cde	2026-12-19T23:39:24.607Z
+@next/bundle-analyzer	4c9d2649a0	2026-12-20T23:40:39.336Z
 @next/env	4c9d2649a0	2026-12-20T23:41:06.788Z
-@next/eslint-plugin-next	7576a84cde	2026-12-19T23:39:01.033Z
+@next/eslint-plugin-next	4c9d2649a0	2026-12-20T23:40:36.510Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -2972,10 +2972,10 @@
 @vaadin/date-time-picker	9d739e968f	2026-11-27T14:48:25Z
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
-@vercel/cli-exec	935d73231f	2026-12-16T19:59:56.691Z
+@vercel/cli-exec	bef1a172e1	2026-12-20T23:48:45.341Z
 @vercel/cli-support	a2a0ecacdb	2026-12-20T00:10:41.720Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	e10f68a582	2026-12-20T00:03:26.819Z
+@vercel/gatsby-plugin-vercel-builder	4f71bf091f	2026-12-21T00:26:03.196Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	fdfd28d2d9	2026-12-17T20:09:54.225Z
 @vercel/react-router	5b267569b8	2026-12-16T20:00:17.629Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	7576a84cde	2026-12-19T23:39:47.914Z
+eslint-config-next	4c9d2649a0	2026-12-20T23:41:18.940Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	7576a84cde	2026-12-19T23:52:58.952Z
+next	4c9d2649a0	2026-12-20T23:52:29.452Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	2c4e75116e	2026-11-28T01:43:37Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	30e0a78643	2026-12-20T14:19:54.498Z
+ts-json-schema-generator	085deebea7	2026-12-21T00:53:16.866Z
 ts-loader	14dfeaaea4	2026-12-18T14:39:01.119Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	9fe8f711fb	2026-12-20T14:05:44.902Z
+viem	43f713afef	2026-12-20T14:05:44.902Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
