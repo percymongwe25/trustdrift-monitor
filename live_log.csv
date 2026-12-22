@@ -21614,3 +21614,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T02:02:54Z,2026-12-22T01:10:42Z,52.2,@supabase/cli-linux-x64-musl,3.8.0-beta.17,OK,line,0,0,,GitHub Actions,True,True,17.2
 2026-12-22T02:02:54Z,2026-12-22T01:16:58Z,45.9,@supabase/cli-linux-x64-musl,4.0.0-next.156,OK,line,0,0,,GitHub Actions,True,True,17.2
 2026-12-22T02:02:55Z,2026-12-22T00:59:22Z,63.6,sass-embedded-linux-arm64,2.3.0,OK,line,0,0,,GitHub Actions,True,True,17.2
+2026-12-22T02:32:44Z,2026-12-22T01:53:46Z,39.0,hookified,3.3.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T02:32:45Z,2026-12-22T02:21:10Z,11.6,@expo/config-plugins,59.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T02:32:46Z,2026-12-22T01:39:14Z,53.5,@openai/codex-responses-api-proxy,0.180.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T02:32:46Z,2026-12-22T02:27:38Z,5.1,oclif,6.0.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T02:32:50Z,2026-12-22T02:28:01Z,4.8,@a2ui/markdown-it,0.2.7,OK,line,0,0,,a2ui-team,False,False,30.0
+2026-12-22T02:32:50Z,2026-12-22T01:39:08Z,53.7,@renovatebot/base-image,14.17.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T02:32:50Z,2026-12-22T02:11:13Z,21.6,@sveltejs/package,4.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T02:32:51Z,2026-12-22T01:35:38Z,57.2,@astryxdesign/cli,0.7.33-canary.gc8f6eff,OK,line,0,0,,GitHub Actions,True,True,30.0

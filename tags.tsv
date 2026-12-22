@@ -6,7 +6,7 @@
 @11ty/eleventy-dev-server	1ee7f70d66	2026-12-18T22:48:24.348Z
 @11ty/gray-matter	97aac7ab45	2026-12-16T16:46:18.140Z
 @a2a-js/sdk	310b662883	2026-11-29T01:35:38Z
-@a2ui/markdown-it	d82e107561	2026-12-12T00:21:44.340Z
+@a2ui/markdown-it	58fc342d15	2026-12-22T02:28:01.468Z
 @accio-ai/cli	8e7b491b09	2026-12-21T09:13:38.021Z
 @accounter/server	45c708bfcc	2026-11-28T07:07:57Z
 @acemir/cssom	d2d5f293eb	2026-11-27T05:00:24Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	44a2b667b0	2026-12-22T00:50:04.018Z
+@astryxdesign/cli	1dd8b54645	2026-12-22T01:35:38.785Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -947,7 +947,7 @@
 @expo/agent-cli	ebc4e9373a	2026-11-27T14:43:48Z
 @expo/build-tools	b9de08b1c9	2026-11-27T05:00:24Z
 @expo/cli	ee1ef3e21a	2026-12-18T19:56:55.599Z
-@expo/config-plugins	aca495ebd2	2026-12-18T01:43:20.393Z
+@expo/config-plugins	8cb53a8f4a	2026-12-22T02:21:10.891Z
 @expo/config-types	a2d3a35d06	2026-12-22T01:41:07.439Z
 @expo/eas-build-job	8e2bacead5	2026-12-16T14:20:34.252Z
 @expo/expo-modules-macros-plugin	57494bb9e5	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	33124e6907	2026-12-21T11:12:31.887Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	7caf080f30	2026-12-21T21:10:18.877Z
+@openai/codex-responses-api-proxy	f9a5d353a2	2026-12-22T01:39:14.701Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	028405ee35	2026-12-21T22:36:06.139Z
+@renovatebot/base-image	33c486b675	2026-12-22T01:39:08.691Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2373,7 +2373,7 @@
 @sveltejs/adapter-server	2945ae7976	2026-12-22T00:27:11.635Z
 @sveltejs/kit	6c9b3593bd	2026-12-22T00:29:11.576Z
 @sveltejs/load-config	cb34599f50	2026-12-11T20:31:35.209Z
-@sveltejs/package	b062d6bb9f	2026-12-22T00:28:33.696Z
+@sveltejs/package	7fe6281941	2026-12-22T02:11:13.800Z
 @sveltejs/vite-plugin-svelte	ae0c9015ff	2026-12-21T19:26:45.006Z
 @sveltejs/vite-plugin-svelte-inspector	b8f4428c3c	2026-11-27T08:52:51Z
 @svgr/babel-preset	b59c7b0dba	2026-11-27T08:52:51Z
@@ -4583,7 +4583,7 @@ holderjs	dcba6800bc	2026-11-27T18:37:23Z
 home-dir	b642f7bd9c	2026-11-27T18:37:23Z
 hono-pino	25d8b3d7b5	2026-11-27T18:37:23Z
 hookdeck-cli	bddd818cea	2026-11-27T18:37:23Z
-hookified	4b3291d985	2026-12-09T19:25:59.828Z
+hookified	be57a6c21b	2026-12-22T01:53:46.207Z
 hoopy	82a107aca2	2026-11-27T18:37:23Z
 hostinger-api-mcp	0765a9e1d8	2026-12-07T11:34:01Z
 hot-formula-parser	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -5436,7 +5436,7 @@ oc-client-browser	5045fd5a62	2026-11-28T01:43:37Z
 oci-queue	f47f721491	2026-12-15T17:50:39.561Z
 oci-redis	f47f721491	2026-12-15T17:49:43.516Z
 oci-servicemanagerproxy	f47f721491	2026-12-15T17:48:09.860Z
-oclif	99a8152975	2026-12-14T15:36:47.518Z
+oclif	efbc75682e	2026-12-22T02:27:38.389Z
 octokit-auth-probot	db406499e2	2026-11-28T01:43:37Z
 odata-v4-parser	f5f2a593d9	2026-11-28T01:43:37Z
 odiff-bin	c88009e404	2026-12-08T16:16:58.921Z
