@@ -22092,3 +22092,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T15:33:34Z,2026-12-22T15:09:00Z,24.6,@solana/rpc-transport-http,8.7.0-experimental-20261222145245,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T15:33:36Z,2026-12-22T15:07:31Z,26.1,@supabase/cli-linux-x64-musl,3.8.0-beta.20,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T15:33:36Z,2026-12-22T15:15:13Z,18.4,@supabase/cli-linux-x64-musl,4.0.0-next.159,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T16:02:11Z,2026-12-22T14:49:13Z,73.0,storybook,11.1.0,OK,line,0,0,,GitHub Actions,True,True,29.2
+2026-12-22T16:02:11Z,2026-12-22T15:09:37Z,52.6,storybook,11.2.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.2
+2026-12-22T16:02:15Z,2026-12-22T14:44:29Z,77.8,@storybook/react,11.1.0,OK,line,0,0,,GitHub Actions,True,True,29.2
+2026-12-22T16:02:15Z,2026-12-22T15:06:48Z,55.4,@storybook/react,11.2.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.2
+2026-12-22T16:02:21Z,2026-12-22T15:53:01Z,9.3,@mastra/pg,1.42.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,29.2
+2026-12-22T16:02:22Z,2026-12-22T14:44:43Z,77.6,@storybook/vue3,11.1.0,OK,line,0,0,,GitHub Actions,True,True,29.2
+2026-12-22T16:02:22Z,2026-12-22T15:07:03Z,55.3,@storybook/vue3,11.2.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.2
