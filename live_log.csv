@@ -22353,3 +22353,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T21:46:04Z,2026-12-22T21:20:46Z,25.3,ldapts,9.3.9,OK,line,0,0,,GitHub Actions,True,True,13.0
 2026-12-22T21:46:04Z,2026-12-22T21:39:03Z,7.0,ldapts,9.3.10,OK,line,0,0,,GitHub Actions,True,True,13.0
 2026-12-22T21:46:05Z,2026-12-22T21:37:40Z,8.4,@openai/codex-responses-api-proxy,0.180.0-alpha.5.1,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-22T22:02:45Z,2026-12-22T21:55:20Z,7.4,@storybook/builder-vite,11.2.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-22T22:02:50Z,2026-12-22T21:56:46Z,6.1,@storybook/react-vite,11.2.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-22T22:02:51Z,2026-12-22T21:43:19Z,19.5,babel-plugin-relay,0.0.0-main-7c45da57,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-22T22:02:52Z,2026-12-22T22:00:34Z,2.3,@mastra/client-js,1.67.0-alpha.11,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-22T22:02:53Z,2026-12-22T21:20:16Z,42.6,@vercel/cli-support,69.8.0,OK,line,0,0,,GitHub Actions,True,False,17.1
+2026-12-22T22:02:54Z,2026-12-22T21:37:48Z,25.1,@astryxdesign/cli,0.7.34-canary.g10a7487,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-22T22:02:55Z,2026-12-22T21:38:52Z,24.0,nitro-nightly,3.0.1-20261222-213534-72d2a45e,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-22T22:03:00Z,2026-12-22T21:56:53Z,6.1,@storybook/angular-vite,11.2.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-22T22:03:00Z,2026-12-22T21:50:48Z,12.2,raindrop-ai,3.0.8,OK,line,0,0,,GitHub Actions,True,False,17.1
+2026-12-22T22:03:01Z,2026-12-22T21:56:13Z,6.8,@storybook/addon-a11y,11.2.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-22T22:03:05Z,2026-12-22T21:55:38Z,7.4,eslint-plugin-storybook,11.2.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,17.1
