@@ -1282,8 +1282,8 @@
 @launchdarkly/session-replay	f47ddea537	2026-11-27T05:00:24Z
 @ledgerhq/cryptoassets-evm-signatures	5be3363583	2026-11-27T05:00:24Z
 @lexical/file	69445a3aec	2026-11-27T05:00:24Z
-@lexical/markdown	f49006adca	2026-12-21T02:38:10.780Z
-@lexical/react	f49006adca	2026-12-21T02:39:05.227Z
+@lexical/markdown	b993d4d937	2026-12-22T02:37:16.307Z
+@lexical/react	b993d4d937	2026-12-22T02:37:20.909Z
 @lezer/common	a07c57332c	2026-11-27T05:00:24Z
 @lezer/css	25639a8cb1	2026-11-27T05:00:24Z
 @lezer/generator	2a6bcb38bf	2026-11-27T05:00:24Z
@@ -3483,7 +3483,7 @@ babel-plugin-ttag	dcaa0452fb	2026-11-28T17:52:36Z
 babel-plugin-twin	f24908651f	2026-11-28T17:52:36Z
 babel-preset-current-node-syntax	7ecd679d9c	2026-11-28T17:52:36Z
 babel-preset-env	fbd91fc3ca	2026-11-29T01:35:38Z
-babel-preset-expo	be1a03aee1	2026-12-18T01:43:25.439Z
+babel-preset-expo	4ff1eb07cf	2026-12-22T02:30:59.683Z
 babel-preset-fbjs	fe4c9b9176	2026-11-28T17:52:36Z
 babel-preset-flow	9eeb617be4	2026-11-28T17:52:36Z
 babel-preset-gatsby	fd019171e3	2026-11-29T01:35:38Z
@@ -4268,7 +4268,7 @@ expo-file-system	e4c2b30604	2026-12-18T01:46:30.002Z
 expo-image	7d2591cdc1	2026-12-18T19:57:17.633Z
 expo-image-and-video-compressor	63498e83a9	2026-11-29T01:35:38Z
 expo-image-loader	df2241eb10	2026-12-09T22:15:43.553Z
-expo-router	1346e03a63	2026-12-18T19:57:21.599Z
+expo-router	5cd353a55b	2026-12-22T02:18:43.820Z
 expo-server	4bce7a1a3d	2026-12-16T19:36:13.504Z
 expo-server-sdk	36229c1a2b	2026-12-21T22:14:51.147Z
 expo-standard-web-crypto	17856370de	2026-11-27T21:58:46Z
