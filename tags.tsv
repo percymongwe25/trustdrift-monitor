@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	b55e8c26b7	2026-12-22T05:35:22.395Z
+@astryxdesign/cli	6bbc9deb38	2026-12-22T06:42:25.092Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1080,7 +1080,7 @@
 @grafana/tsconfig	d28319aac1	2026-11-27T05:00:24Z
 @grammyjs/types	be2b7606b6	2026-11-27T05:00:24Z
 @graphile/logger	b3a51962bf	2026-11-27T05:00:24Z
-@graphiql/toolkit	c9585dd23f	2026-12-14T15:58:58.156Z
+@graphiql/toolkit	95be8f55be	2026-12-22T06:32:58.090Z
 @graphql-codegen/client-preset	cc4847e1f6	2026-11-27T05:00:24Z
 @graphql-codegen/typescript	4816351703	2026-12-15T11:09:49.626Z
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
@@ -1161,7 +1161,7 @@
 @iconify-json/heroicons	d6dc4b8c41	2026-11-27T05:00:24Z
 @iconify-json/ic	60d52f5ef1	2026-11-27T05:00:24Z
 @iconify-json/logos	19d58bba50	2026-11-27T05:00:24Z
-@iconify-json/lucide	0fae42d792	2026-12-18T07:15:41.002Z
+@iconify-json/lucide	84c106a2f2	2026-12-22T07:01:46.936Z
 @iconify-json/material-symbols	ccb951e99b	2026-12-13T07:04:35.352Z
 @iconify-json/mdi	861396b7e7	2026-11-27T05:00:24Z
 @iconify-json/mingcute	e7485b1968	2026-11-27T05:00:24Z
@@ -1171,9 +1171,9 @@
 @iconify-json/simple-icons	01ff8368a8	2026-12-13T07:09:29.312Z
 @iconify-json/solar	f0abaf51a2	2026-11-30T07:20:45Z
 @iconify-json/svg-spinners	636e6c023c	2026-11-29T01:35:38Z
-@iconify-json/tabler	9a94c6b79e	2026-12-19T09:56:08.508Z
-@iconify-json/vscode-icons	e522290b34	2026-12-19T09:57:26.326Z
-@iconify/json	935599709c	2026-12-19T10:07:24.695Z
+@iconify-json/tabler	5044437822	2026-12-22T07:08:27.401Z
+@iconify-json/vscode-icons	a57542296e	2026-12-22T07:10:04.788Z
+@iconify/json	674add4818	2026-12-22T07:22:53.930Z
 @iconify/vue	0ee23d26a9	2026-12-05T06:55:13Z
 @img/colour	4339f966b9	2026-11-29T01:35:38Z
 @indoorequal/vue-maplibre-gl	2118dc9761	2026-11-27T05:00:24Z
@@ -1341,7 +1341,7 @@
 @lovable.dev/vite-plugin-dev-server-bridge	8054bcdb0d	2026-12-15T16:49:43.810Z
 @lovable.dev/vite-tanstack-config	c851f71499	2026-12-19T20:20:11.876Z
 @lucide/angular	5dc2bdcee0	2026-11-28T06:08:14Z
-@lucide/vue	5dc07ebbc7	2026-12-17T06:11:16.244Z
+@lucide/vue	29e218ab06	2026-12-22T06:10:58.623Z
 @lukeed/uuid	8ba95b50ef	2026-11-29T01:35:38Z
 @lwc/babel-plugin-component	b244cd2ef6	2026-12-17T12:25:12.347Z
 @lwc/engine-server	ccd22afd59	2026-12-17T12:24:26.222Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	647d4c98c2	2026-12-20T19:20:23.250Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	c0bfc235e4	2026-12-22T06:06:05.348Z
+@prisma/orm-family-sql	6ca873c1b9	2026-12-22T07:32:22.599Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -2134,9 +2134,9 @@
 @shadcn/react	acb6110978	2026-11-27T08:52:51Z
 @shaderfrog/glsl-parser	4fe9ffec3d	2026-11-27T08:52:51Z
 @shanghaikid/parquetjs	dac7ca7c61	2026-11-29T01:35:38Z
-@shikijs/markdown-it	843c8255db	2026-12-21T02:31:39.592Z
+@shikijs/markdown-it	b59f1d5dd5	2026-12-22T07:05:07.864Z
 @shopify/admin-api-client	8ba95b50ef	2026-11-27T08:52:51Z
-@shopify/cli	ac5395a8d9	2026-12-21T11:34:37.419Z
+@shopify/cli	c07ca6a2e4	2026-12-22T06:18:59.753Z
 @shopify/eslint-plugin	2c218eebda	2026-11-29T01:35:38Z
 @shopify/graphql-client	8ba95b50ef	2026-11-27T08:52:51Z
 @shopify/liquid-html-parser	6cea8f700e	2026-12-14T19:30:52.950Z
@@ -6715,7 +6715,7 @@ typescript-language-server	ce5a89a7d8	2026-11-28T01:43:37Z
 typescript-logic	7e6403f70c	2026-11-28T01:43:37Z
 typescript-lru-cache	0ff4cd303a	2026-11-28T01:43:37Z
 typescript-memoize	62c215752a	2026-11-28T01:43:37Z
-typescript-native-bridge	089f6b5581	2026-12-21T07:29:13.078Z
+typescript-native-bridge	4708d4c0dc	2026-12-22T06:56:27.034Z
 typescript-plugin-css-modules	0f61b5e7e7	2026-11-28T01:43:37Z
 typescript-retry-decorator	8779a2c26a	2026-11-29T01:35:38Z
 typescript-strict-plugin	9956b955fb	2026-11-28T01:43:37Z
