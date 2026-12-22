@@ -22099,3 +22099,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T16:02:21Z,2026-12-22T15:53:01Z,9.3,@mastra/pg,1.42.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,29.2
 2026-12-22T16:02:22Z,2026-12-22T14:44:43Z,77.6,@storybook/vue3,11.1.0,OK,line,0,0,,GitHub Actions,True,True,29.2
 2026-12-22T16:02:22Z,2026-12-22T15:07:03Z,55.3,@storybook/vue3,11.2.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.2
+2026-12-22T16:14:55Z,2026-12-22T14:49:49Z,85.1,hyperframes,0.10.62,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-22T16:14:57Z,2026-12-22T14:45:33Z,89.4,@napi-rs/cli,3.13.0,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-22T16:15:00Z,2026-12-22T14:45:53Z,89.1,@storybook/cli,11.1.0,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-22T16:15:00Z,2026-12-22T15:06:21Z,68.7,@storybook/cli,11.2.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-22T16:15:10Z,2026-12-22T16:00:53Z,14.3,mastra,1.45.0-alpha.10,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-22T16:15:26Z,2026-12-22T15:24:39Z,50.8,@analogjs/vite-plugin-angular,3.2.1,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-22T16:15:28Z,2026-12-22T15:07:14Z,68.2,@storybook/angular,11.2.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-22T16:15:36Z,2026-12-22T15:24:24Z,51.2,@openai/codex-responses-api-proxy,0.180.0-alpha.27,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-22T16:15:37Z,2026-12-22T15:30:15Z,45.4,@langchain/google-gauth,2.3.12,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-22T16:15:37Z,2026-12-22T15:24:27Z,51.2,@analogjs/vitest-angular,3.2.1,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-22T16:15:38Z,2026-12-22T15:47:00Z,28.6,@dynamic-labs/sdk-api-core,0.252.0,OK,overall,0,0,,GitHub Actions,True,False,13.0
+2026-12-22T16:15:38Z,2026-12-22T16:04:34Z,11.1,@dynamic-labs/sdk-api-core,0.253.0,OK,overall,0,0,,GitHub Actions,True,False,13.0
+2026-12-22T16:15:38Z,2026-12-22T15:52:21Z,23.3,@mastra/client-js,1.67.0-alpha.10,OK,line,0,0,,GitHub Actions,True,True,13.0
