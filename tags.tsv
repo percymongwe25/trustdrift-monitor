@@ -1017,8 +1017,8 @@
 @fontsource/stix-two-math	5b1b77c2d6	2026-12-06T13:19:51Z
 @forge/api	fde104b660	2026-12-22T01:06:05.212Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
-@formatjs/cli	158d123886	2026-12-21T23:18:16.530Z
-@formatjs/cli-lib	b2e6735adf	2026-12-21T23:19:32.345Z
+@formatjs/cli	2a18313459	2026-12-22T03:27:17.403Z
+@formatjs/cli-lib	47177f5a76	2026-12-22T03:26:40.583Z
 @formatjs/icu-messageformat-parser	a4ad37e6a0	2026-11-29T01:35:38Z
 @formkit/vue	8ba2749a57	2026-11-29T01:35:38Z
 @fortaine/fetch-event-source	68fe4db304	2026-11-27T05:00:24Z
@@ -2035,7 +2035,7 @@
 @rx-angular/template	2271cb7dea	2026-11-27T08:52:51Z
 @sagold/json-pointer	b1b9f7da5d	2026-11-27T08:52:51Z
 @sagold/json-query	e86d595027	2026-11-27T08:52:51Z
-@salesforce/cli	631c0612b7	2026-12-21T02:45:10.589Z
+@salesforce/cli	0b3e2c1810	2026-12-22T02:41:14.942Z
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	9371f5f3cd	2026-12-14T08:48:30.015Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	e8a7994ea3	2026-12-22T00:09:52.235Z
+babel-plugin-relay	38cd9abb15	2026-12-22T03:15:31.804Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	270937852e	2026-12-21T21:09:41.093Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	afea498115	2026-12-21T23:12:40.556Z
+mastra	7c9e428020	2026-12-22T03:10:44.255Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
