@@ -21908,3 +21908,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T11:32:57Z,2026-12-22T10:03:08Z,89.8,@supabase/cli-linux-x64-musl,3.8.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T11:32:57Z,2026-12-22T10:05:48Z,87.2,@supabase/cli-linux-x64-musl,4.0.0-next.158,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T11:32:58Z,2026-12-22T10:35:41Z,57.3,@storybook/vue3,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:02:45Z,2026-12-22T11:20:02Z,42.7,hyperframes,0.10.61,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:02:46Z,2026-12-22T10:33:49Z,88.9,@storybook/cli,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:02:52Z,2026-12-22T11:47:30Z,15.4,@redocly/respect-core,0.0.0-snapshot.1797939929,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:02:53Z,2026-12-22T11:22:05Z,40.8,stream-chat,10.8.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:02:57Z,2026-12-22T10:33:20Z,89.6,@storybook/angular,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:03:03Z,2026-12-22T10:48:39Z,74.4,@openai/codex-responses-api-proxy,0.180.0-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:03:03Z,2026-12-22T10:05:07Z,117.9,react-native-uuid,4.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:03:03Z,2026-12-22T11:39:18Z,23.7,react-native-uuid,4.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:03:03Z,2026-12-22T11:04:56Z,58.1,apps,0.0.1-beta.158,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-22T12:03:05Z,2026-12-22T10:43:37Z,79.5,@renovatebot/base-image,14.18.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:03:05Z,2026-12-22T11:58:36Z,4.5,@graphql-hive/cli,0.70.3-alpha-20261222115613-1ebd1d6122dcd5a2440b6667bcb5dbd544ffc612,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:03:09Z,2026-12-22T10:33:27Z,89.7,@astryxdesign/cli,0.7.33-canary.gc601397,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:03:10Z,2026-12-22T10:42:08Z,81.0,@strapi/logger,0.0.0-experimental.0b1b3ac5ea06e525dcb9a2ae96386ef6cb06f23f,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-22T12:03:10Z,2026-12-22T10:48:33Z,74.6,@strapi/logger,0.0.0-experimental.e69e01731214ea40ed110b0915bb5ba973381cf7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:03:13Z,2026-12-22T10:38:38Z,84.6,@strapi/typescript-utils,0.0.0-experimental.0b1b3ac5ea06e525dcb9a2ae96386ef6cb06f23f,OK,line,0,0,,bassel17,False,False,30.0
+2026-12-22T12:03:13Z,2026-12-22T10:47:43Z,75.5,@strapi/typescript-utils,0.0.0-experimental.e69e01731214ea40ed110b0915bb5ba973381cf7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:03:14Z,2026-12-22T10:36:07Z,87.1,@storybook/tanstack-react,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:03:14Z,2026-12-22T10:34:13Z,89.0,@storybook/angular-vite,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:03:14Z,2026-12-22T11:08:24Z,54.8,@adonisjs/lucid,22.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
