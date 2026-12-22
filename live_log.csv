@@ -21592,3 +21592,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T01:33:02Z,2026-12-22T00:48:04Z,45.0,nitro-nightly,3.0.1-20261222-004546-e133e44d,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-22T01:33:07Z,2026-12-22T00:30:23Z,62.7,@strapi/logger,0.0.0-next.15cf6daf166463b0b59692b249c02fde0bb02326,OK,line,0,0,,bassel17,False,False,30.1
 2026-12-22T01:33:07Z,2026-12-22T00:30:55Z,62.2,@strapi/typescript-utils,0.0.0-next.15cf6daf166463b0b59692b249c02fde0bb02326,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-22T01:45:33Z,2026-12-22T01:41:07Z,4.4,@expo/config-types,59.0.3,OK,line,0,0,,GitHub Actions,True,True,12.7
+2026-12-22T01:45:33Z,2026-12-22T00:03:53Z,101.7,raindrop-ai,3.0.6,OK,line,0,0,,GitHub Actions,True,False,12.7
+2026-12-22T01:45:36Z,2026-12-22T01:06:05Z,39.5,@forge/api,8.6.2-next.0-experimental-96cacea,OK,line,0,0,,GitHub Actions,True,False,12.7
+2026-12-22T01:45:39Z,2026-12-22T00:27:11Z,78.5,@sveltejs/adapter-server,0.2.1,OK,overall,0,0,,GitHub Actions,True,True,12.7
+2026-12-22T01:45:39Z,2026-12-22T01:16:48Z,28.8,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261222.0,OK,line,0,0,,CircleCI,True,False,12.7
+2026-12-22T01:45:42Z,2026-12-22T01:41:18Z,4.4,@materializeinc/sql-pretty,26.57.0-dev.0.26127,OK,line,0,0,,def-,False,False,12.7

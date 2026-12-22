@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	4f03cb3e2a	2026-12-22T01:14:54.277Z
-@ckeditor/ckeditor5-format-painter	b9ed4b2471	2026-12-21T06:44:13.948Z
+@ckeditor/ckeditor5-format-painter	4f03cb3e2a	2026-12-22T01:16:48.808Z
 @ckeditor/ckeditor5-image	4f03cb3e2a	2026-12-22T01:13:23.806Z
 @ckeditor/ckeditor5-markdown-gfm	4f03cb3e2a	2026-12-22T01:14:33.121Z
 @ckeditor/ckeditor5-remove-format	4f03cb3e2a	2026-12-22T01:12:59.273Z
@@ -948,7 +948,7 @@
 @expo/build-tools	b9de08b1c9	2026-11-27T05:00:24Z
 @expo/cli	ee1ef3e21a	2026-12-18T19:56:55.599Z
 @expo/config-plugins	aca495ebd2	2026-12-18T01:43:20.393Z
-@expo/config-types	5189fa7fc3	2026-12-16T22:15:38.007Z
+@expo/config-types	a2d3a35d06	2026-12-22T01:41:07.439Z
 @expo/eas-build-job	8e2bacead5	2026-12-16T14:20:34.252Z
 @expo/expo-modules-macros-plugin	57494bb9e5	2026-11-27T05:00:24Z
 @expo/image-utils	7db8a39584	2026-12-18T01:41:08.911Z
@@ -1015,7 +1015,7 @@
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
 @fluentui/react-image	febf5b6a48	2026-12-21T04:59:56.195Z
 @fontsource/stix-two-math	5b1b77c2d6	2026-12-06T13:19:51Z
-@forge/api	b380e2f81f	2026-12-17T00:58:51.114Z
+@forge/api	fde104b660	2026-12-22T01:06:05.212Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
 @formatjs/cli	158d123886	2026-12-21T23:18:16.530Z
 @formatjs/cli-lib	b2e6735adf	2026-12-21T23:19:32.345Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	10531a3187	2026-12-22T00:05:57.000Z
+@materializeinc/sql-pretty	39ed053d7c	2026-12-22T01:41:18.672Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -2370,7 +2370,7 @@
 @svar-ui/grid-data-provider	18ffb5adb9	2026-12-01T22:19:50Z
 @svar-ui/lib-state	3708ae22d3	2026-11-27T08:52:51Z
 @sveltejs/acorn-typescript	02554255f3	2026-11-27T08:52:51Z
-@sveltejs/adapter-server	86216e164a	2026-11-29T01:35:38Z
+@sveltejs/adapter-server	2945ae7976	2026-12-22T00:27:11.635Z
 @sveltejs/kit	6c9b3593bd	2026-12-22T00:29:11.576Z
 @sveltejs/load-config	cb34599f50	2026-12-11T20:31:35.209Z
 @sveltejs/package	b062d6bb9f	2026-12-22T00:28:33.696Z
@@ -5775,7 +5775,7 @@ race-event	0ec5d7b3df	2026-11-28T01:43:37Z
 race-signal	3de527eb58	2026-11-28T01:43:37Z
 radix-vue	440608fa8f	2026-11-29T01:35:38Z
 radix3	0fff78a841	2026-11-28T01:43:37Z
-raindrop-ai	ee7435cd3c	2026-12-09T02:44:45.777Z
+raindrop-ai	dd3a3ec8ce	2026-12-22T00:03:53.645Z
 random-bytes	b642f7bd9c	2026-11-28T01:43:37Z
 random-path	b642f7bd9c	2026-11-28T01:43:37Z
 range-parser	0ff4cd303a	2026-11-28T01:43:37Z
