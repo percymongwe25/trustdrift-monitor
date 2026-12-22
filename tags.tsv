@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	1c7e54826c	2026-12-21T16:23:20.661Z
-@supabase/cli-linux-x64-musl	1c7e54826c	2026-12-21T16:21:50.842Z
+@supabase/cli-linux-x64	977d338018	2026-12-22T01:17:01.247Z
+@supabase/cli-linux-x64-musl	977d338018	2026-12-22T01:16:58.600Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	d56398f550	2026-12-21T13:10:24.158Z
@@ -4594,7 +4594,7 @@ html-dom-parser	e20a6a5ecf	2026-12-09T21:15:57.570Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	9423efcfa9	2026-12-16T20:23:29.179Z
-html-to-image	4492737c0e	2026-12-22T00:25:51.641Z
+html-to-image	f7af49a963	2026-12-22T01:31:48.129Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -4790,7 +4790,7 @@ jest-ctrf-json-reporter	2afe429f17	2026-11-29T01:35:38Z
 jest-date-mock	8c9ed1dfeb	2026-11-27T18:37:23Z
 jest-dev-server	dcf940c42e	2026-11-27T18:37:23Z
 jest-environment-emit	2555c49019	2026-11-27T18:37:23Z
-jest-expo	3526ef3041	2026-12-16T19:34:59.416Z
+jest-expo	3b960890a4	2026-12-22T01:42:11.420Z
 jest-fetch-mock	93c1ea058e	2026-11-27T18:37:23Z
 jest-file-loader	8a9376301d	2026-11-27T18:37:23Z
 jest-file-snapshot	3e0ecdd3a7	2026-11-27T18:37:23Z
@@ -6212,7 +6212,7 @@ sanitize.css	2e5f0bd5a6	2026-11-29T01:35:38Z
 sanity-plugin-internationalized-array	6279a848ba	2026-12-17T15:59:42.287Z
 sanity-plugin-markdown	c61baa9923	2026-11-28T01:43:37Z
 sass	8a00f06669	2026-12-22T00:43:31.189Z
-sass-embedded	4492737c0e	2026-12-19T04:09:35.792Z
+sass-embedded	25e75b9266	2026-12-22T01:00:11.190Z
 sass-embedded-all-unknown	25e75b9266	2026-12-22T00:59:34.115Z
 sass-embedded-android-arm	25e75b9266	2026-12-22T00:59:09.869Z
 sass-embedded-android-arm64	25e75b9266	2026-12-22T01:02:15.399Z
@@ -6221,14 +6221,14 @@ sass-embedded-android-x64	25e75b9266	2026-12-22T00:59:46.181Z
 sass-embedded-darwin-arm64	25e75b9266	2026-12-22T00:59:55.193Z
 sass-embedded-darwin-x64	25e75b9266	2026-12-22T00:59:24.255Z
 sass-embedded-linux-arm	25e75b9266	2026-12-22T00:59:08.846Z
-sass-embedded-linux-arm64	4492737c0e	2026-12-19T04:07:44.342Z
+sass-embedded-linux-arm64	25e75b9266	2026-12-22T00:59:22.269Z
 sass-embedded-linux-ia32	1366fca622	2026-11-28T01:43:37Z
 sass-embedded-linux-musl-arm	25e75b9266	2026-12-22T00:58:12.826Z
 sass-embedded-linux-musl-arm64	25e75b9266	2026-12-22T01:00:21.409Z
 sass-embedded-linux-musl-riscv64	25e75b9266	2026-12-22T00:59:16.513Z
-sass-embedded-linux-musl-x64	4492737c0e	2026-12-19T04:08:06.839Z
+sass-embedded-linux-musl-x64	25e75b9266	2026-12-22T01:00:02.510Z
 sass-embedded-linux-riscv64	25e75b9266	2026-12-22T00:58:45.450Z
-sass-embedded-linux-x64	4492737c0e	2026-12-19T04:11:33.205Z
+sass-embedded-linux-x64	25e75b9266	2026-12-22T00:59:48.966Z
 sass-embedded-unknown-all	25e75b9266	2026-12-22T01:01:27.762Z
 sass-embedded-win32-arm64	25e75b9266	2026-12-22T01:01:41.798Z
 sass-embedded-win32-x64	25e75b9266	2026-12-22T01:00:01.992Z
@@ -6409,7 +6409,7 @@ stream-exhaust	63498e83a9	2026-11-28T01:43:37Z
 stream-head	ada7a57f4e	2026-11-28T01:43:37Z
 stream-http	234ed9807b	2026-11-28T01:43:37Z
 stream-iterate	845d7d0f5a	2026-11-28T01:43:37Z
-stream-json	37e32e06f3	2026-11-28T01:43:37Z
+stream-json	f80bd79749	2026-12-22T00:31:52.986Z
 stream-length	63498e83a9	2026-11-28T01:43:37Z
 stream-log-stats	d6a3a85be4	2026-11-28T01:43:37Z
 stream-meter	7b736f5fec	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	7ddcafdfaf	2026-12-18T07:37:46.433Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	6c12a43877	2026-12-21T16:25:17.888Z
+supabase	19cea1fbba	2026-12-22T01:22:02.281Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6655,7 +6655,7 @@ ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
 ts-morph	a35bb4c5ef	2026-12-22T00:50:24.516Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
-ts-proto	9ffa74a53b	2026-12-21T14:16:47.783Z
+ts-proto	1e7e03674f	2026-12-22T01:45:37.069Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
 tsconfig-paths-webpack-plugin	c366a58e90	2026-11-29T01:35:38Z
 tsconfig-to-swcconfig	8fa006f410	2026-11-28T01:43:37Z
