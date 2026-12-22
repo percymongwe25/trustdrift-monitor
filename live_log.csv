@@ -21772,3 +21772,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T07:33:02Z,2026-12-22T07:10:04Z,23.0,@iconify-json/vscode-icons,1.2.110,OK,line,0,0,,cyberalien,False,False,30.0
 2026-12-22T07:33:02Z,2026-12-22T07:02:52Z,30.2,@prisma/orm-family-sql,8.0.1-dev.139,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T07:33:02Z,2026-12-22T07:32:22Z,0.7,@prisma/orm-family-sql,8.0.1-dev.140,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:44Z,2026-12-22T07:42:00Z,20.7,marked,18.4.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:44Z,2026-12-22T07:59:42Z,3.0,marked,18.4.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:44Z,2026-12-22T07:51:23Z,11.4,@hughescr/stryker-bun-runner,1.9.0,OK,line,0,0,,hughescr,False,False,30.0
+2026-12-22T08:02:45Z,2026-12-22T07:23:11Z,39.6,html-to-image,2.2.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:45Z,2026-12-22T07:42:10Z,20.6,viem,0.0.0-pr-5967-6febce8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:45Z,2026-12-22T07:46:49Z,15.9,viem,0.0.0-pr-5970-56f897a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:45Z,2026-12-22T07:47:28Z,15.3,viem,0.0.0-pr-5971-e5ec61b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:47Z,2026-12-22T07:41:52Z,20.9,supabase,3.8.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:47Z,2026-12-22T07:59:40Z,3.1,supabase,4.0.0-next.157,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:49Z,2026-12-22T07:39:54Z,22.9,@supabase/cli-linux-x64,3.8.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:49Z,2026-12-22T07:42:03Z,20.8,@supabase/cli-linux-x64,4.0.0-next.157,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:49Z,2026-12-22T07:38:22Z,24.5,@supabase/cli-linux-x64-musl,3.8.0-beta.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:49Z,2026-12-22T07:50:42Z,12.1,@supabase/cli-linux-x64-musl,4.0.0-next.157,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:50Z,2026-12-22T07:31:33Z,31.3,@openai/codex-responses-api-proxy,0.180.0-alpha.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T08:02:50Z,2026-12-22T07:45:55Z,16.9,react-native-uuid,3.1.0,OK,overall,0,0,,eugenehp,False,False,30.0
+2026-12-22T08:02:50Z,2026-12-22T07:44:41Z,18.2,@renovatebot/base-image,14.18.1,OK,line,0,0,,GitHub Actions,True,True,30.0

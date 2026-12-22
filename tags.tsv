@@ -1147,7 +1147,7 @@
 @hubspot/api-client	41a4a529c7	2026-11-27T05:00:24Z
 @hubspot/mcp-server	c2f7a112b8	2026-11-27T05:00:24Z
 @hugeicons/react	16bb5dd2c6	2026-12-10T18:18:05.401Z
-@hughescr/stryker-bun-runner	584dff947d	2026-12-22T05:35:27.728Z
+@hughescr/stryker-bun-runner	f61e6327be	2026-12-22T07:51:23.707Z
 @humanwhocodes/momoa	37f9716d98	2026-11-27T05:00:24Z
 @humanwhocodes/retry	7a24385a7a	2026-11-27T05:00:24Z
 @hyperdx/otel-web-session-recorder	f03d520849	2026-12-18T22:13:56.382Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	33124e6907	2026-12-21T11:12:31.887Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	da71230977	2026-12-22T05:23:24.203Z
+@openai/codex-responses-api-proxy	d05596fec0	2026-12-22T07:31:33.592Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	4576ef880e	2026-12-22T05:41:54.334Z
+@renovatebot/base-image	0849a226a8	2026-12-22T07:44:41.104Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	977d338018	2026-12-22T01:17:01.247Z
-@supabase/cli-linux-x64-musl	977d338018	2026-12-22T01:16:58.600Z
+@supabase/cli-linux-x64	060149e408	2026-12-22T07:42:03.492Z
+@supabase/cli-linux-x64-musl	060149e408	2026-12-22T07:50:42.049Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	d56398f550	2026-12-21T13:10:24.158Z
@@ -4594,7 +4594,7 @@ html-dom-parser	e20a6a5ecf	2026-12-09T21:15:57.570Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	9423efcfa9	2026-12-16T20:23:29.179Z
-html-to-image	e1763e8a44	2026-12-22T05:59:30.859Z
+html-to-image	3a798c0221	2026-12-22T07:23:11.373Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -5103,7 +5103,7 @@ markdown-to-text	045f1e29ca	2026-11-27T18:37:23Z
 markdown-to-txt	8ba95b50ef	2026-11-27T18:37:23Z
 markdown-toc	845d7d0f5a	2026-11-27T18:37:23Z
 markdownlint	c9eb88a447	2026-11-27T18:37:23Z
-marked	3e894f8392	2026-12-15T03:30:52.131Z
+marked	f2828435c5	2026-12-22T07:59:42.137Z
 marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	270937852e	2026-12-21T21:09:41.093Z
@@ -5917,7 +5917,7 @@ react-native-streamdown	b3a51962bf	2026-11-28T01:43:37Z
 react-native-svg	cb597632f2	2026-11-30T17:17:57Z
 react-native-ui-datepicker	e5d30422d1	2026-11-28T01:43:37Z
 react-native-url-polyfill	67f8d112d8	2026-11-29T01:35:38Z
-react-native-uuid	ada7a57f4e	2026-11-28T01:43:37Z
+react-native-uuid	2cf98bf3cc	2026-12-22T07:45:55.196Z
 react-native-view-shot	bdddd53d63	2026-12-16T09:39:50.884Z
 react-native-web	a40e7a57e7	2026-12-14T08:48:32.462Z
 react-native-worklets	2a14108312	2026-12-21T19:50:26.892Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	7ddcafdfaf	2026-12-18T07:37:46.433Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	19cea1fbba	2026-12-22T01:22:02.281Z
+supabase	a9420c3b7a	2026-12-22T07:59:40.205Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	00a1460786	2026-12-22T00:25:54.898Z
+viem	df58219d50	2026-12-22T07:47:28.305Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
