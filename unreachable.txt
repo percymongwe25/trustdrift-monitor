@@ -106,9 +106,3 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-@octokit/endpoint
-hoist-non-react-statics
-@babel/plugin-transform-modules-umd
-w3c-keyname
-stream-shift
-@aws-sdk/util-user-agent-browser
