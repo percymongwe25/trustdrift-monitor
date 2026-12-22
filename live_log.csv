@@ -22135,3 +22135,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T16:33:01Z,2026-12-22T16:26:52Z,6.2,@prisma/orm-family-sql,8.0.0-rc.30,OK,line,0,0,,GitHub Actions,True,True,17.9
 2026-12-22T16:33:02Z,2026-12-22T15:19:10Z,73.9,@langchain/langgraph-api,1.10.3,OK,line,0,0,,GitHub Actions,True,True,17.9
 2026-12-22T16:33:03Z,2026-12-22T16:31:18Z,1.8,@cornerstonejs/dicom-image-loader,6.0.0-beta.27,OK,line,0,0,,GitHub Actions,True,True,17.9
+2026-12-22T17:02:45Z,2026-12-22T16:20:53Z,41.9,react-is,0.0.0-experimental-0572957b-20261221,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:45Z,2026-12-22T16:23:04Z,39.7,react-is,19.3.0-canary-0572957b-20261221,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:48Z,2026-12-22T16:41:19Z,21.5,flow-parser,0.351.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:48Z,2026-12-22T17:00:59Z,1.8,@materializeinc/sql-pretty,26.57.0-dev.0.26128,OK,line,0,0,,def-,False,False,30.0
+2026-12-22T17:02:49Z,2026-12-22T16:39:54Z,22.9,oci-queue,2.150.1,OK,line,0,0,,oci-dex-release-bot,False,False,30.0
+2026-12-22T17:02:49Z,2026-12-22T16:39:24Z,23.4,oci-servicemanagerproxy,2.150.1,OK,line,0,0,,oci-dex-release-bot,False,False,30.0
+2026-12-22T17:02:50Z,2026-12-22T16:39:57Z,22.9,oci-redis,2.150.1,OK,line,0,0,,oci-dex-release-bot,False,False,30.0
+2026-12-22T17:02:50Z,2026-12-22T16:18:37Z,44.2,react-reconciler,0.34.0-canary-0572957b-20261221,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:50Z,2026-12-22T16:20:28Z,42.4,react-reconciler,0.0.0-experimental-0572957b-20261221,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:50Z,2026-12-22T16:05:16Z,57.6,react-native-worklets,0.12.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:52Z,2026-12-22T16:20:18Z,42.6,react-test-renderer,19.3.0-canary-0572957b-20261221,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:52Z,2026-12-22T16:21:09Z,41.7,react-test-renderer,0.0.0-experimental-0572957b-20261221,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:52Z,2026-12-22T16:32:34Z,30.3,supabase,3.8.0-beta.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:52Z,2026-12-22T16:41:14Z,21.6,supabase,4.0.0-next.160,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:52Z,2026-12-22T16:58:38Z,4.2,supabase,3.8.0-beta.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:55Z,2026-12-22T16:28:45Z,34.2,@supabase/cli-linux-x64,3.8.0-beta.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:55Z,2026-12-22T16:33:51Z,29.1,@supabase/cli-linux-x64,4.0.0-next.160,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:55Z,2026-12-22T16:53:10Z,9.7,@supabase/cli-linux-x64,3.8.0-beta.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:56Z,2026-12-22T15:47:53Z,75.0,@openclaw/brave-plugin,2026.12.21-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:56Z,2026-12-22T16:06:05Z,56.8,@openclaw/brave-plugin,2026.12.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:56Z,2026-12-22T16:19:47Z,43.2,react-server-dom-webpack,19.3.0-canary-0572957b-20261221,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T17:02:56Z,2026-12-22T16:20:10Z,42.8,react-server-dom-webpack,0.0.0-experimental-0572957b-20261221,OK,line,0,0,,GitHub Actions,True,True,30.0
