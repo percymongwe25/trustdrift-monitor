@@ -1698,7 +1698,7 @@
 @oxc-parser/binding-linux-riscv64-musl	379e6570b1	2026-12-22T00:17:12.876Z
 @oxc-parser/binding-linux-s390x-gnu	379e6570b1	2026-12-22T00:16:49.345Z
 @oxc-parser/binding-linux-x64-gnu	379e6570b1	2026-12-22T00:17:52.806Z
-@oxc-parser/binding-linux-x64-musl	41962a679e	2026-12-14T14:30:51.361Z
+@oxc-parser/binding-linux-x64-musl	379e6570b1	2026-12-22T00:17:59.404Z
 @oxc-parser/binding-openharmony-arm64	379e6570b1	2026-12-22T00:16:40.640Z
 @oxc-parser/binding-wasm32-wasi	379e6570b1	2026-12-22T00:18:30.458Z
 @oxc-parser/binding-win32-arm64-msvc	379e6570b1	2026-12-22T00:15:57.399Z
@@ -5471,7 +5471,7 @@ os-filter-obj	0ff4cd303a	2026-11-28T01:43:37Z
 outdent	69ec026f6f	2026-11-28T01:43:37Z
 output-file-sync	8ba95b50ef	2026-11-28T01:43:37Z
 overlayscrollbars-react	a016eebe3d	2026-11-28T01:43:37Z
-oxc-parser	41962a679e	2026-12-14T14:41:59.237Z
+oxc-parser	379e6570b1	2026-12-22T00:22:59.829Z
 oxc-resolver	61a02cd925	2026-12-03T08:52:12Z
 oxc-transform-react	379e6570b1	2026-12-21T20:46:46.800Z
 oxlint-plugin-eslint	4e8bd505a7	2026-12-21T19:11:42.864Z
@@ -6211,7 +6211,7 @@ sanitize-filename	53d3557410	2026-11-28T01:43:37Z
 sanitize.css	2e5f0bd5a6	2026-11-29T01:35:38Z
 sanity-plugin-internationalized-array	6279a848ba	2026-12-17T15:59:42.287Z
 sanity-plugin-markdown	c61baa9923	2026-11-28T01:43:37Z
-sass	7d91110cc6	2026-12-19T03:41:05.087Z
+sass	8a00f06669	2026-12-22T00:43:31.189Z
 sass-embedded	4492737c0e	2026-12-19T04:09:35.792Z
 sass-embedded-all-unknown	4492737c0e	2026-12-19T04:07:57.385Z
 sass-embedded-android-arm	4492737c0e	2026-12-19T04:06:44.052Z
@@ -6653,7 +6653,7 @@ ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
 ts-markdown	dc4a233d97	2026-11-28T01:43:37Z
 ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
-ts-morph	c5b2866dc0	2026-11-28T01:43:37Z
+ts-morph	a35bb4c5ef	2026-12-22T00:50:24.516Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
 ts-proto	9ffa74a53b	2026-12-21T14:16:47.783Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
