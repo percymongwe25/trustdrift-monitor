@@ -21949,3 +21949,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T13:03:01Z,2026-12-22T12:54:50Z,8.2,@storybook/cli,11.1.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,29.6
 2026-12-22T13:03:04Z,2026-12-22T12:14:43Z,48.4,stream-chat,10.8.1,OK,line,0,0,,GitHub Actions,True,True,29.6
 2026-12-22T13:03:08Z,2026-12-22T12:55:10Z,8.0,@storybook/angular,11.1.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,29.6
+2026-12-22T13:32:44Z,2026-12-22T13:09:08Z,23.6,@next/env,16.6.0-canary.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:44Z,2026-12-22T13:10:15Z,22.5,@next/eslint-plugin-next,16.6.0-canary.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:45Z,2026-12-22T13:09:48Z,22.9,eslint-config-next,16.6.0-canary.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:46Z,2026-12-22T13:09:06Z,23.7,eslint-plugin-pnpm,1.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:47Z,2026-12-22T12:24:22Z,68.4,axios-cache-interceptor,1.13.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:47Z,2026-12-22T12:47:38Z,45.1,@renovatebot/base-image,14.18.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:47Z,2026-12-22T12:24:03Z,68.7,@graphql-hive/cli,0.70.3-alpha-20261222121920-aa142e02b3a91c7c58d7758b0b04a296828e4f44,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:47Z,2026-12-22T12:48:09Z,44.6,@graphql-hive/cli,0.70.3-alpha-20261222124311-786c8bf05d74753536a28fc2b43b2c109970371b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:47Z,2026-12-22T13:07:02Z,25.8,@graphql-hive/cli,0.70.3-rc-20261222130014-b7658db7911237683f22ca961c91faff7f7de882,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:47Z,2026-12-22T13:21:06Z,11.7,@graphql-hive/cli,0.70.3-alpha-20261222131856-cfe5342d7df8dc90b2cd10b985d18b229e7c01d2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:50Z,2026-12-22T12:54:56Z,37.9,@storybook/tanstack-react,11.1.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:50Z,2026-12-22T12:53:24Z,39.4,@storybook/angular-vite,11.1.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:51Z,2026-12-22T13:10:11Z,22.7,@nestjs/sequelize,12.0.2,OK,overall,0,0,,nestjscore,False,False,30.0
+2026-12-22T13:32:51Z,2026-12-22T12:34:01Z,58.8,@prisma/orm-family-sql,8.0.1-dev.151,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:51Z,2026-12-22T13:22:49Z,10.0,@prisma/orm-family-sql,8.0.1-dev.152,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:51Z,2026-12-22T13:15:58Z,16.9,@redocly/mock-server,0.16.0-next.1,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-22T13:32:52Z,2026-12-22T12:52:57Z,39.9,@storybook/addon-a11y,11.1.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:55Z,2026-12-22T13:11:28Z,21.5,@nestjs/cli,12.1.0,OK,line,0,0,,nestjscore,False,False,30.0
+2026-12-22T13:32:58Z,2026-12-22T12:54:14Z,38.7,eslint-plugin-storybook,11.1.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:32:59Z,2026-12-22T13:01:31Z,31.5,eslint-plugin-jsdoc,65.9.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:33:00Z,2026-12-22T13:08:58Z,24.0,@next/bundle-analyzer,16.6.0-canary.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T13:33:00Z,2026-12-22T12:53:41Z,39.3,@storybook/builder-webpack5,11.1.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
