@@ -21971,3 +21971,48 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T13:32:59Z,2026-12-22T13:01:31Z,31.5,eslint-plugin-jsdoc,65.9.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T13:33:00Z,2026-12-22T13:08:58Z,24.0,@next/bundle-analyzer,16.6.0-canary.30,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T13:33:00Z,2026-12-22T12:53:41Z,39.3,@storybook/builder-webpack5,11.1.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:02:48Z,2026-12-22T13:22:01Z,40.8,next,16.6.0-canary.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:06Z,2026-12-22T13:39:33Z,23.6,storybook,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:10Z,2026-12-22T13:36:13Z,27.0,@storybook/react,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:15Z,2026-12-22T13:36:01Z,27.2,@storybook/builder-vite,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:18Z,2026-12-22T13:35:56Z,27.4,@storybook/react-vite,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:19Z,2026-12-22T12:53:23Z,69.9,vite-plugin-storybook-nextjs,11.1.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:19Z,2026-12-22T13:41:31Z,21.8,vite-plugin-storybook-nextjs,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:19Z,2026-12-22T12:54:55Z,68.4,@storybook/preset-react-webpack,11.1.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:19Z,2026-12-22T13:38:49Z,24.5,@storybook/preset-react-webpack,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:20Z,2026-12-22T13:10:59Z,52.4,@nestjs/cache-manager,12.0.6,OK,line,0,0,,nestjscore,False,False,30.0
+2026-12-22T14:03:21Z,2026-12-22T13:37:56Z,25.4,@storybook/vue3,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:22Z,2026-12-22T13:37:46Z,25.6,@storybook/cli,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:24Z,2026-12-22T13:41:13Z,22.2,@backstage/cli-common,0.4.1-next.0,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:24Z,2026-12-22T13:37:33Z,25.9,@storybook/angular,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:26Z,2026-12-22T13:39:42Z,23.7,@openai/codex-responses-api-proxy,0.180.0-alpha.26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:26Z,2026-12-22T13:40:22Z,23.1,@backstage/backend-plugin-api,1.13.0-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:27Z,2026-12-22T13:47:14Z,16.2,@backstage/config-loader,1.11.7-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:28Z,2026-12-22T13:49:25Z,14.1,@graphql-hive/cli,0.70.3-alpha-20261222134722-6e3cb5f11d176dfc71af07765de8947c9a66a0ed,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:28Z,2026-12-22T14:01:23Z,2.1,@graphql-hive/cli,0.70.3-alpha-20261222135720-4c1dc9a601f910fb44fcf07450837c6717132d31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:30Z,2026-12-22T13:44:41Z,18.8,@shikijs/markdown-it,4.8.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:30Z,2026-12-22T13:40:13Z,23.3,@backstage/backend-app-api,1.9.2-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:32Z,2026-12-22T13:38:41Z,24.8,@storybook/tanstack-react,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:32Z,2026-12-22T13:36:11Z,27.3,@storybook/angular-vite,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:32Z,2026-12-22T13:40:06Z,23.4,@backstage/cli,0.37.1-next.0,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:39Z,2026-12-22T13:47:59Z,15.7,@backstage/eslint-plugin,0.4.1-next.0,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:39Z,2026-12-22T13:48:06Z,15.6,@svar-ui/grid-data-provider,2.7.8,OK,line,0,0,,marta-ko,False,False,30.0
+2026-12-22T14:03:39Z,2026-12-22T13:41:49Z,21.8,@backstage/core-app-api,1.20.10-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:40Z,2026-12-22T13:40:41Z,23.0,@backstage/cli-module-new,0.1.11-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:41Z,2026-12-22T13:42:48Z,20.9,@backstage/cli-defaults,0.1.10-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:41Z,2026-12-22T13:42:01Z,21.7,@backstage/cli-module-build,0.2.1-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:42Z,2026-12-22T13:41:37Z,22.1,@backstage/cli-module-config,0.1.11-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:42Z,2026-12-22T13:41:04Z,22.6,@backstage/cli-module-test-jest,0.1.10-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:42Z,2026-12-22T13:41:50Z,21.9,@backstage/cli-module-lint,0.2.1-next.0,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:42Z,2026-12-22T13:41:54Z,21.8,@backstage/cli-module-maintenance,0.1.9-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:42Z,2026-12-22T13:41:27Z,22.3,@backstage/cli-module-migrate,0.2.5-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:43Z,2026-12-22T13:41:44Z,22.0,@backstage/cli-module-github,0.1.8-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:43Z,2026-12-22T13:40:05Z,23.6,@backstage/cli-module-auth,0.1.8-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:43Z,2026-12-22T13:40:27Z,23.3,@backstage/cli-module-info,0.1.8-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:43Z,2026-12-22T13:43:59Z,19.7,@backstage/cli-module-translations,0.1.8-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:44Z,2026-12-22T13:45:18Z,18.4,@backstage/plugin-auth-backend-module-guest-provider,0.2.27-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:44Z,2026-12-22T13:46:45Z,17.0,@backstage/plugin-auth-backend-module-github-provider,0.5.11-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:44Z,2026-12-22T13:42:31Z,21.2,@backstage/backend-test-utils,1.14.0-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:46Z,2026-12-22T13:46:36Z,17.2,@backstage/plugin-auth-react,0.1.35-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-22T14:03:47Z,2026-12-22T13:37:35Z,26.2,@storybook/addon-a11y,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T14:03:48Z,2026-12-22T13:34:49Z,29.0,eslint-plugin-storybook,11.1.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
