@@ -21877,3 +21877,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T10:32:52Z,2026-12-22T09:27:59Z,64.9,@grafana/e2e-selectors,13.0.16,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T10:32:52Z,2026-12-22T09:40:14Z,52.6,@grafana/e2e-selectors,13.3.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T10:32:52Z,2026-12-22T09:45:58Z,46.9,@grafana/e2e-selectors,13.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:02:55Z,2026-12-22T10:20:50Z,42.1,@vitejs/plugin-react,6.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:02:55Z,2026-12-22T10:22:39Z,40.3,@tybys/wasm-util,0.11.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:02:55Z,2026-12-22T10:40:32Z,22.4,storybook,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:03:00Z,2026-12-22T10:34:49Z,28.2,@storybook/react,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:03:06Z,2026-12-22T10:33:44Z,29.4,@storybook/builder-vite,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:03:09Z,2026-12-22T10:34:01Z,29.1,@storybook/react-vite,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:03:09Z,2026-12-22T09:32:57Z,90.2,@prisma/orm-family-sql,8.0.1-dev.143,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:03:09Z,2026-12-22T10:01:23Z,61.8,@prisma/orm-family-sql,8.0.1-dev.144,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:03:09Z,2026-12-22T10:50:06Z,13.1,@prisma/orm-family-sql,8.0.1-dev.145,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:03:10Z,2026-12-22T10:33:05Z,30.1,@storybook/addon-a11y,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:03:11Z,2026-12-22T10:34:51Z,28.3,eslint-plugin-storybook,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:03:12Z,2026-12-22T10:08:17Z,54.9,supabase,3.8.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T11:03:12Z,2026-12-22T10:11:37Z,51.6,supabase,4.0.0-next.158,OK,line,0,0,,GitHub Actions,True,True,30.0
