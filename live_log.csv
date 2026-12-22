@@ -21927,3 +21927,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T12:03:14Z,2026-12-22T10:36:07Z,87.1,@storybook/tanstack-react,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T12:03:14Z,2026-12-22T10:34:13Z,89.0,@storybook/angular-vite,11.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T12:03:14Z,2026-12-22T11:08:24Z,54.8,@adonisjs/lucid,22.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T12:33:04Z,2026-12-22T11:26:54Z,66.2,@prisma/orm-family-sql,8.0.1-dev.146,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:04Z,2026-12-22T11:37:31Z,55.6,@prisma/orm-family-sql,8.0.1-dev.147,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:04Z,2026-12-22T12:09:42Z,23.4,@prisma/orm-family-sql,8.0.1-dev.148,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:04Z,2026-12-22T12:17:05Z,16.0,@prisma/orm-family-sql,8.0.1-dev.149,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:04Z,2026-12-22T12:25:06Z,8.0,@prisma/orm-family-sql,8.0.1-dev.150,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:05Z,2026-12-22T12:04:04Z,29.0,@cornerstonejs/dicom-image-loader,6.0.0-beta.24,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:05Z,2026-12-22T12:20:44Z,12.4,@cornerstonejs/dicom-image-loader,6.0.0-beta.25,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:06Z,2026-12-22T11:47:15Z,45.9,@redocly/openapi-core,0.0.0-snapshot.1797939929,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:07Z,2026-12-22T12:27:23Z,5.7,resend,6.50.2-preview-security-checks.0,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:07Z,2026-12-22T11:20:55Z,72.2,html-to-image,2.2.5,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:07Z,2026-12-22T11:46:45Z,46.4,electron,46.0.0-beta.7,OK,line,0,0,,electron-nightly,False,False,30.3
+2026-12-22T12:33:08Z,2026-12-22T10:04:48Z,148.3,@supabase/cli-linux-x64,3.8.0-beta.19,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:08Z,2026-12-22T10:05:18Z,147.8,@supabase/cli-linux-x64,4.0.0-next.158,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-22T12:33:08Z,2026-12-22T11:53:36Z,39.5,@redocly/cli,0.0.0-snapshot.1797939929,OK,line,0,0,,GitHub Actions,True,True,30.3

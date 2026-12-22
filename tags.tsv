@@ -624,7 +624,7 @@
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	2c76294df0	2026-12-16T15:07:34.120Z
-@cornerstonejs/dicom-image-loader	04bfe52b26	2026-12-21T21:48:55.799Z
+@cornerstonejs/dicom-image-loader	9f3c7bce90	2026-12-22T12:20:44.526Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	647d4c98c2	2026-12-20T19:20:23.250Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	ae8046d1e7	2026-12-22T10:50:06.075Z
+@prisma/orm-family-sql	16f83a7e8e	2026-12-22T12:25:06.952Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -1940,10 +1940,10 @@
 @redis/time-series	a684504361	2026-12-03T11:11:48Z
 @redocly/ajv	a6e650ecee	2026-11-27T08:52:51Z
 @redocly/api-docs	7094ab10e8	2026-11-27T14:30:35Z
-@redocly/cli	74cd20d77b	2026-12-21T13:50:51.027Z
+@redocly/cli	6ea6f52e60	2026-12-22T11:53:36.180Z
 @redocly/cli-otel	73e0add001	2026-12-10T12:01:33.272Z
 @redocly/mock-server	a174343307	2026-12-17T17:33:27.876Z
-@redocly/openapi-core	74cd20d77b	2026-12-21T13:45:16.540Z
+@redocly/openapi-core	6ea6f52e60	2026-12-22T11:47:15.200Z
 @redocly/portal-plugin-mock-server	4d248fb24d	2026-11-27T14:30:35Z
 @redocly/respect-core	6ea6f52e60	2026-12-22T11:47:30.454Z
 @redtea/format-axios-error	2872c2eec4	2026-11-27T08:52:51Z
@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	060149e408	2026-12-22T07:42:03.492Z
+@supabase/cli-linux-x64	ba1147b221	2026-12-22T10:05:18.921Z
 @supabase/cli-linux-x64-musl	ba1147b221	2026-12-22T10:05:48.515Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
@@ -4013,7 +4013,7 @@ ee-first	62c215752a	2026-11-29T01:35:38Z
 effect	918ee2c1e6	2026-12-06T19:50:15Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
-electron	e80d750f2d	2026-12-18T07:54:44.841Z
+electron	e3c80f214c	2026-12-22T11:46:45.675Z
 electron-builder-squirrel-windows	e42e757e2d	2026-12-18T18:08:37.194Z
 electron-updater-yaml	0fff78a841	2026-11-27T18:37:23Z
 electron-vite	027282e941	2026-11-27T18:37:23Z
@@ -4594,7 +4594,7 @@ html-dom-parser	e20a6a5ecf	2026-12-09T21:15:57.570Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	9423efcfa9	2026-12-16T20:23:29.179Z
-html-to-image	3a798c0221	2026-12-22T07:23:11.373Z
+html-to-image	abd44d7795	2026-12-22T11:20:55.944Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -6141,7 +6141,7 @@ request-promise-core	d2359bb670	2026-11-28T01:43:37Z
 require-from-string	3de527eb58	2026-11-29T01:35:38Z
 require-resolve	5c98550de0	2026-11-28T01:43:37Z
 requirejs-config-file	1e2a2dc6ff	2026-11-28T01:43:37Z
-resend	2cf7412bf1	2026-12-21T20:02:04.319Z
+resend	f4f321e2c1	2026-12-22T12:27:23.909Z
 reset-css	d1e793fb35	2026-11-28T01:43:37Z
 resize-image-data	acb6110978	2026-11-28T01:43:37Z
 resolve-cwd	ada7a57f4e	2026-11-28T01:43:37Z
