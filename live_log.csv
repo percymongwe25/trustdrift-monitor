@@ -22389,3 +22389,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T23:03:13Z,2026-12-22T22:05:43Z,57.5,to-json-schema,0.2.7,OK,line,0,0,,david-ruzicka,False,False,30.0
 2026-12-22T23:03:14Z,2026-12-22T22:03:03Z,60.2,@storybook/tanstack-react,11.2.0-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T23:03:14Z,2026-12-22T22:17:37Z,45.6,node-opcua-crypto,6.9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T23:32:47Z,2026-12-22T23:29:04Z,3.7,vue-component-type-helpers,4.0.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T23:32:47Z,2026-12-22T22:37:26Z,55.3,viem,0.0.0-pr-5835-183bd7d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T23:32:49Z,2026-12-22T23:24:05Z,8.7,@nx/eslint-plugin,24.2.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T23:32:50Z,2026-12-22T23:31:04Z,1.8,react-image-crop,12.0.1,OK,overall,0,0,,ferahl,False,False,30.0
+2026-12-22T23:32:50Z,2026-12-22T23:25:38Z,7.2,@nx/webpack,24.2.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T23:32:51Z,2026-12-22T23:29:12Z,3.6,vue-component-meta,4.0.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T23:32:52Z,2026-12-22T23:27:10Z,5.7,@nx/angular,24.2.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.0
