@@ -21742,3 +21742,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T06:32:54Z,2026-12-22T06:06:05Z,26.8,@prisma/orm-family-sql,8.0.1-dev.138,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T06:32:55Z,2026-12-22T05:35:27Z,57.5,@hughescr/stryker-bun-runner,1.8.4,OK,line,0,0,,hughescr,False,False,30.0
 2026-12-22T06:32:56Z,2026-12-22T05:59:30Z,33.4,html-to-image,2.2.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T07:02:46Z,2026-12-22T05:43:39Z,79.1,@turbo/linux-arm64,2.11.18-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:46Z,2026-12-22T05:45:18Z,77.5,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.39,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:46Z,2026-12-22T05:58:50Z,63.9,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.40,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:46Z,2026-12-22T05:43:32Z,79.2,@angular-eslint/eslint-plugin,22.8.1-alpha.39,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:46Z,2026-12-22T05:59:04Z,63.7,@angular-eslint/eslint-plugin,22.8.1-alpha.40,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:47Z,2026-12-22T05:44:04Z,78.7,@angular-eslint/eslint-plugin-template,22.8.1-alpha.39,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:47Z,2026-12-22T05:58:13Z,64.6,@angular-eslint/eslint-plugin-template,22.8.1-alpha.40,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:48Z,2026-12-22T05:42:31Z,80.3,@angular-eslint/utils,22.8.1-alpha.39,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:48Z,2026-12-22T05:58:24Z,64.4,@angular-eslint/utils,22.8.1-alpha.40,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:49Z,2026-12-22T05:43:53Z,78.9,@angular-eslint/template-parser,22.8.1-alpha.39,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:49Z,2026-12-22T05:58:04Z,64.7,@angular-eslint/template-parser,22.8.1-alpha.40,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:49Z,2026-12-22T05:44:20Z,78.5,eslint-plugin-turbo,2.11.18-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:49Z,2026-12-22T05:42:27Z,80.4,@angular-eslint/builder,22.8.1-alpha.39,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:49Z,2026-12-22T06:00:50Z,62.0,@angular-eslint/builder,22.8.1-alpha.40,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:51Z,2026-12-22T05:43:38Z,79.2,@angular-eslint/schematics,22.8.1-alpha.39,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:51Z,2026-12-22T06:02:10Z,60.7,@angular-eslint/schematics,22.8.1-alpha.40,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:52Z,2026-12-22T05:43:43Z,79.1,angular-eslint,22.8.1-alpha.39,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T07:02:52Z,2026-12-22T06:01:14Z,61.6,angular-eslint,22.8.1-alpha.40,OK,line,0,0,,GitHub Actions,True,True,30.1
