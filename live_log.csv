@@ -22216,3 +22216,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T18:32:54Z,2026-12-22T17:44:20Z,48.6,hyperframes,0.10.63,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-22T18:32:56Z,2026-12-22T17:58:49Z,34.1,@openai/codex-responses-api-proxy,0.180.0-alpha.28,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-22T18:32:56Z,2026-12-22T18:25:11Z,7.8,mqemitter,7.2.0,OK,overall,0,0,,matteo.collina,False,False,29.9
+2026-12-22T19:02:45Z,2026-12-22T18:49:33Z,13.2,axios,1.23.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:02:45Z,2026-12-22T18:40:05Z,22.7,@anthropic-ai/sdk,1.25.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:02:46Z,2026-12-22T18:38:19Z,24.4,babel-preset-gatsby,3.16.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-22T19:02:46Z,2026-12-22T17:32:35Z,90.2,@astryxdesign/cli,0.7.33-canary.g46cbcc7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:02:46Z,2026-12-22T18:11:51Z,50.9,@astryxdesign/cli,0.7.33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:02:48Z,2026-12-22T18:34:52Z,27.9,gatsby-react-router-scroll,6.16.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-22T19:02:48Z,2026-12-22T18:41:22Z,21.4,@graphql-mesh/string-interpolation,0.6.5-alpha-20261222183709-18ba3b7c4343be64be0d5dc8801a0ae58ffee90d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:02:49Z,2026-12-22T18:21:53Z,40.9,nitro-nightly,3.0.1-20261222-182007-72d2a45e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:02:52Z,2026-12-22T18:39:08Z,23.7,gatsby-plugin-typescript,5.16.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-22T19:02:53Z,2026-12-22T18:39:07Z,23.8,gatsby-parcel-config,1.16.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-22T19:02:53Z,2026-12-22T18:01:16Z,61.6,@libp2p/crypto,5.2.2-26ec84151,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:02:54Z,2026-12-22T18:15:08Z,47.8,@cornerstonejs/dicom-image-loader,6.0.0-beta.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:02:54Z,2026-12-22T18:35:10Z,27.7,@cornerstonejs/dicom-image-loader,6.0.0-beta.29,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:02:55Z,2026-12-22T18:43:35Z,19.3,html-to-image,2.3.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:02:56Z,2026-12-22T19:01:50Z,1.1,viem,0.0.0-pr-5835-b816d28,OK,line,0,0,,GitHub Actions,True,True,30.0
