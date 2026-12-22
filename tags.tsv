@@ -1548,8 +1548,8 @@
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	e616767984	2026-12-22T13:08:58.973Z
-@next/env	e616767984	2026-12-22T13:09:08.268Z
-@next/eslint-plugin-next	e616767984	2026-12-22T13:10:15.764Z
+@next/env	2f57b21e43	2026-12-22T21:10:53.719Z
+@next/eslint-plugin-next	2f57b21e43	2026-12-22T21:09:09.680Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	e616767984	2026-12-22T13:09:48.754Z
+eslint-config-next	2f57b21e43	2026-12-22T21:10:01.523Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -4964,7 +4964,7 @@ launchdarkly-node-client-sdk	7486347fb1	2026-11-27T18:37:23Z
 launchdarkly-react-client-sdk	e01a0ded59	2026-11-27T18:37:23Z
 lazy-cache	3de527eb58	2026-11-27T18:37:23Z
 ldapts	14ab363b8b	2026-12-22T18:45:55.321Z
-less	463b78ad49	2026-12-21T18:48:27.949Z
+less	aa9c142ce0	2026-12-22T20:39:44.826Z
 less-loader	df1e23b836	2026-12-18T06:13:40.944Z
 less-openui5	599a9432bd	2026-11-27T18:37:23Z
 level-iterator-stream	db20a940e3	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	e616767984	2026-12-22T13:22:01.365Z
+next	2f57b21e43	2026-12-22T21:19:48.715Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
