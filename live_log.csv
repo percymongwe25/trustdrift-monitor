@@ -21789,3 +21789,35 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T08:02:50Z,2026-12-22T07:45:55Z,16.9,react-native-uuid,3.1.0,OK,overall,0,0,,eugenehp,False,False,30.0
 2026-12-22T08:02:50Z,2026-12-22T07:44:41Z,18.2,@renovatebot/base-image,14.18.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T08:33:02Z,2026-12-22T08:08:11Z,24.8,@prisma/orm-family-sql,8.0.1-dev.141,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-22T09:02:47Z,2026-12-22T08:55:14Z,7.6,@angular-eslint/bundled-angular-compiler,22.8.1-alpha.41,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:48Z,2026-12-22T08:59:00Z,3.8,@angular-eslint/eslint-plugin,22.8.1-alpha.41,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:48Z,2026-12-22T08:57:00Z,5.8,@angular-eslint/eslint-plugin-template,22.8.1-alpha.41,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:49Z,2026-12-22T08:56:50Z,6.0,@angular-eslint/utils,22.8.1-alpha.41,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:49Z,2026-12-22T08:58:51Z,4.0,@angular-eslint/template-parser,22.8.1-alpha.41,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:49Z,2026-12-22T08:56:45Z,6.1,@angular-eslint/builder,22.8.1-alpha.41,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:50Z,2026-12-22T09:01:06Z,1.7,@angular-eslint/schematics,22.8.1-alpha.41,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:51Z,2026-12-22T08:58:08Z,4.7,angular-eslint,22.8.1-alpha.41,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:51Z,2026-12-22T08:44:37Z,18.2,posthtml-render,4.0.0-rc.1,OK,overall,0,0,,voischev,False,False,29.8
+2026-12-22T09:02:51Z,2026-12-22T08:08:42Z,54.1,@base44/sdk,0.8.71,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:51Z,2026-12-22T08:55:05Z,7.8,@openai/codex-responses-api-proxy,0.180.0-alpha.24,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:52Z,2026-12-22T08:16:07Z,46.8,react-native-uuid,3.1.1,OK,overall,0,0,,eugenehp,False,False,29.8
+2026-12-22T09:02:52Z,2026-12-22T08:53:30Z,9.4,react-native-uuid,3.1.2,OK,line,3,0,publisher_new,GitHub Actions,True,True,29.8
+2026-12-22T09:02:52Z,2026-12-22T08:47:00Z,15.9,@graphql-hive/cli,0.70.3-alpha-20261222084458-6b23e4fca9d92e92c49ee17669ea4987d3b3e139,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:54Z,2026-12-22T08:18:07Z,44.8,@shikijs/markdown-it,4.8.1,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:54Z,2026-12-22T08:37:08Z,25.8,@astryxdesign/cli,0.7.33-canary.gf59212c,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:55Z,2026-12-22T08:26:34Z,36.3,@medusajs/cache-redis,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:56Z,2026-12-22T08:28:08Z,34.8,@medusajs/event-bus-redis,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:56Z,2026-12-22T08:25:12Z,37.7,@medusajs/cache-inmemory,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:56Z,2026-12-22T08:26:05Z,36.8,@medusajs/event-bus-local,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:56Z,2026-12-22T08:26:13Z,36.7,@medusajs/file-s3,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:56Z,2026-12-22T08:26:02Z,36.9,@medusajs/api-key,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:57Z,2026-12-22T08:26:03Z,36.9,@medusajs/auth,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:57Z,2026-12-22T08:27:19Z,35.6,@medusajs/workflow-engine-redis,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:57Z,2026-12-22T08:26:43Z,36.2,@medusajs/locking-redis,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:58Z,2026-12-22T08:25:22Z,37.6,@medusajs/file-local,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:58Z,2026-12-22T08:27:07Z,35.8,@medusajs/file,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:58Z,2026-12-22T08:25:42Z,37.3,@medusajs/caching-redis,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:58Z,2026-12-22T08:25:11Z,37.8,@medusajs/test-utils,2.25.2-snapshot-20261222081439,REVIEW,line,6,0,tp_dropped;att_dropped,olijuhl,False,False,29.8
+2026-12-22T09:02:58Z,2026-12-22T08:36:55Z,26.1,@progress/kendo-theme-default,14.12.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:02:59Z,2026-12-22T09:00:08Z,2.9,@libp2p/crypto,5.2.2-00becc878,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-22T09:03:00Z,2026-12-22T08:54:50Z,8.2,@grafana/e2e-selectors,12.4.18,OK,line,0,1,maint_added,GitHub Actions,True,True,29.8

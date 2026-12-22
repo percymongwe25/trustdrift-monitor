@@ -239,3 +239,69 @@
 - published 2026-12-17T11:52:46Z, detected 2026-12-17T12:32:47Z (lag 40 min)
 - path score 6, content score 0; signals: tp_dropped, publisher_new; publisher: volodymyr-rutskyi
 - A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+# TrustDrift alert(s)
+
+### REVIEW: [@medusajs/cache-redis@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/cache-redis/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:26:34Z, detected 2026-12-22T09:02:55Z (lag 36 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/event-bus-redis@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/event-bus-redis/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:28:08Z, detected 2026-12-22T09:02:56Z (lag 35 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/cache-inmemory@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/cache-inmemory/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:25:12Z, detected 2026-12-22T09:02:56Z (lag 38 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/event-bus-local@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/event-bus-local/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:26:05Z, detected 2026-12-22T09:02:56Z (lag 37 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/file-s3@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/file-s3/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:26:13Z, detected 2026-12-22T09:02:56Z (lag 37 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/api-key@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/api-key/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:26:02Z, detected 2026-12-22T09:02:56Z (lag 37 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/auth@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/auth/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:26:03Z, detected 2026-12-22T09:02:57Z (lag 37 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/workflow-engine-redis@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/workflow-engine-redis/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:27:19Z, detected 2026-12-22T09:02:57Z (lag 36 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/locking-redis@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/locking-redis/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:26:43Z, detected 2026-12-22T09:02:57Z (lag 36 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/file-local@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/file-local/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:25:22Z, detected 2026-12-22T09:02:58Z (lag 38 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/file@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/file/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:27:07Z, detected 2026-12-22T09:02:58Z (lag 36 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/caching-redis@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/caching-redis/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:25:42Z, detected 2026-12-22T09:02:58Z (lag 37 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+
+### REVIEW: [@medusajs/test-utils@2.25.2-snapshot-20261222081439](https://www.npmjs.com/package/@medusajs/test-utils/v/2.25.2-snapshot-20261222081439)
+- published 2026-12-22T08:25:11Z, detected 2026-12-22T09:02:58Z (lag 38 min)
+- path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
