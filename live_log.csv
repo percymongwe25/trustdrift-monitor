@@ -21526,3 +21526,33 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T00:02:46Z,2026-12-21T22:35:48Z,87.0,@vercel/cli-support,69.7.0,OK,line,0,0,,GitHub Actions,True,False,29.9
 2026-12-22T00:02:47Z,2026-12-21T23:35:16Z,27.5,@astryxdesign/cli,0.7.33-canary.g8e858f2,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-22T00:02:48Z,2026-12-21T23:03:16Z,59.5,@graphql-mesh/string-interpolation,0.6.5-alpha-20261221225953-93035f9d43d7a41600fb1db346e023b5d50fedf8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T00:32:43Z,2026-12-22T00:17:52Z,14.8,@oxc-parser/binding-linux-x64-gnu,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:43Z,2026-12-21T23:30:50Z,61.9,@materializeinc/sql-pretty,26.57.0-dev.0.26124,OK,line,0,0,,def-,False,False,30.0
+2026-12-22T00:32:43Z,2026-12-22T00:04:34Z,28.2,@materializeinc/sql-pretty,26.57.0-dev.0.26125,OK,line,0,0,,def-,False,False,30.0
+2026-12-22T00:32:43Z,2026-12-22T00:05:57Z,26.8,@materializeinc/sql-pretty,26.57.0-dev.0.26126,OK,line,0,0,,def-,False,False,30.0
+2026-12-22T00:32:45Z,2026-12-21T23:25:32Z,67.2,eslint-plugin-jest,29.18.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:47Z,2026-12-21T23:33:21Z,59.4,react-native-screens,4.32.0-nightly-20261221-f9492b306,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:47Z,2026-12-22T00:17:02Z,15.8,@oxc-parser/binding-linux-arm64-gnu,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:47Z,2026-12-21T23:37:32Z,55.3,react-native-reanimated,4.9.0-nightly-20261221-8d9a8e1b0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:50Z,2026-12-21T23:55:11Z,37.6,html-to-image,2.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:50Z,2026-12-22T00:25:51Z,7.0,html-to-image,2.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:50Z,2026-12-22T00:23:19Z,9.5,viem,0.0.0-pr-5966-abe2f8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:50Z,2026-12-22T00:25:54Z,6.9,viem,0.0.0-pr-5967-956dd45,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:53Z,2026-12-22T00:17:06Z,15.8,@oxc-parser/binding-linux-arm64-musl,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:53Z,2026-12-22T00:15:26Z,17.5,@oxc-parser/binding-darwin-arm64,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:53Z,2026-12-22T00:29:11Z,3.7,@sveltejs/kit,3.6.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:56Z,2026-12-22T00:16:47Z,16.2,@oxc-parser/binding-darwin-x64,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:56Z,2026-12-22T00:18:13Z,14.7,@oxc-parser/binding-win32-x64-msvc,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:57Z,2026-12-22T00:18:30Z,14.4,@oxc-parser/binding-wasm32-wasi,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:57Z,2026-12-22T00:15:57Z,17.0,@oxc-parser/binding-win32-arm64-msvc,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:57Z,2026-12-22T00:18:50Z,14.1,@oxc-parser/binding-freebsd-x64,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:57Z,2026-12-22T00:16:04Z,16.9,@oxc-parser/binding-linux-arm-musleabihf,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:58Z,2026-12-22T00:15:54Z,17.1,@oxc-parser/binding-android-arm-eabi,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:58Z,2026-12-22T00:16:49Z,16.1,@oxc-parser/binding-linux-arm-gnueabihf,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:58Z,2026-12-22T00:16:40Z,16.3,@oxc-parser/binding-openharmony-arm64,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:58Z,2026-12-22T00:16:49Z,16.2,@oxc-parser/binding-linux-s390x-gnu,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:59Z,2026-12-22T00:15:50Z,17.1,@oxc-parser/binding-android-arm64,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:59Z,2026-12-22T00:15:58Z,17.0,@oxc-parser/binding-linux-riscv64-gnu,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:59Z,2026-12-22T00:19:01Z,14.0,@oxc-parser/binding-win32-ia32-msvc,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:32:59Z,2026-12-22T00:16:13Z,16.8,@oxc-parser/binding-linux-ppc64-gnu,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T00:33:00Z,2026-12-22T00:17:12Z,15.8,@oxc-parser/binding-linux-riscv64-musl,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
