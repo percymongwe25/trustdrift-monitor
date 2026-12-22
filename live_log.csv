@@ -22027,3 +22027,32 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T14:32:58Z,2026-12-22T14:15:08Z,17.8,groq,7.2.0-next.58,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-22T14:32:59Z,2026-12-22T13:57:19Z,35.7,@rspack/cli,2.4.0-rc.0,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-22T14:33:00Z,2026-12-22T14:02:10Z,30.8,@tanstack/vue-table,9.3.6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T15:02:44Z,2026-12-22T14:21:28Z,41.3,@typescript-eslint/visitor-keys,8.77.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:45Z,2026-12-22T14:21:10Z,41.6,@typescript-eslint/scope-manager,8.77.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:46Z,2026-12-22T14:23:16Z,39.5,@typescript-eslint/utils,8.77.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:46Z,2026-12-22T14:21:46Z,41.0,@typescript-eslint/parser,8.77.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:47Z,2026-12-22T14:21:22Z,41.4,@typescript-eslint/type-utils,8.77.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:48Z,2026-12-22T14:26:35Z,36.2,@typescript-eslint/eslint-plugin,8.77.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:49Z,2026-12-22T14:46:05Z,16.7,@storybook/react-vite,11.1.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:51Z,2026-12-22T14:47:10Z,15.7,@storybook/angular,11.1.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:57Z,2026-12-22T14:01:57Z,61.0,@prisma/management-api-sdk,1.127.0,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-22T15:02:57Z,2026-12-22T14:38:44Z,24.2,@deepseek-ai/cordis-plugin-loader,1.2.2-alpha.1,OK,line,0,0,,imccyu,False,False,29.9
+2026-12-22T15:02:57Z,2026-12-22T13:54:22Z,68.6,@backstage/plugin-events-node,0.5.2-next.0,OK,line,0,0,,patriko,False,False,29.9
+2026-12-22T15:02:58Z,2026-12-22T14:04:37Z,58.4,@graphql-hive/cli,0.70.3-alpha-20261222135745-28ea9806d563419aee4e3be1af720e08190b0e42,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:58Z,2026-12-22T14:05:29Z,57.5,@graphql-hive/cli,0.70.3-alpha-20261222140259-8a5b91fb34fbb90b46b03b83931cd1d325004ba7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:58Z,2026-12-22T14:13:14Z,49.7,@graphql-hive/cli,0.70.3-rc-20261222141112-f5d121e196b62cd5af9196c77d16306f9d737844,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:58Z,2026-12-22T14:23:54Z,39.1,@graphql-hive/cli,0.70.3-rc-20261222142058-9f61329acc86e56a0a537c9d040c8bc33d3daf65,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:58Z,2026-12-22T14:28:39Z,34.3,@graphql-hive/cli,0.70.3-alpha-20261222142626-ce65cb5151909de94ce3457e8b01b5835207e5ac,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:02:58Z,2026-12-22T14:43:22Z,19.6,@graphql-hive/cli,0.70.3-rc-20261222144119-6ed18e504bcc32fbc0f8ff811d5e73136f4c0f24,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:03:01Z,2026-12-22T13:52:42Z,70.3,@backstage/plugin-catalog-node,5.0.0-next.0,OK,overall,0,0,,patriko,False,False,29.9
+2026-12-22T15:03:02Z,2026-12-22T13:58:41Z,64.4,@strapi/logger,0.0.0-experimental.06f2b84f9f2027dc7bcfeef742536815ad5e3b30,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:03:02Z,2026-12-22T14:05:34Z,57.5,@strapi/typescript-utils,0.0.0-experimental.06f2b84f9f2027dc7bcfeef742536815ad5e3b30,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:03:03Z,2026-12-22T14:46:26Z,16.6,@storybook/tanstack-react,11.1.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:03:03Z,2026-12-22T14:46:53Z,16.2,@storybook/angular-vite,11.1.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:03:04Z,2026-12-22T14:32:42Z,30.4,@carbon/feature-flags,2.0.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:03:04Z,2026-12-22T14:05:16Z,57.8,@backstage/test-utils,1.8.2-next.0,OK,line,0,0,,patriko,False,False,29.9
+2026-12-22T15:03:07Z,2026-12-22T13:56:45Z,66.4,@backstage/plugin-proxy-backend,0.6.22-next.0,OK,line,0,0,,patriko,False,False,29.9
+2026-12-22T15:03:07Z,2026-12-22T13:58:34Z,64.6,@prisma/orm-family-sql,8.0.1-dev.153,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:03:07Z,2026-12-22T14:31:57Z,31.2,@prisma/orm-family-sql,8.0.1-dev.154,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T15:03:08Z,2026-12-22T13:57:52Z,65.3,@backstage/plugin-proxy-node,0.1.23-next.0,OK,line,0,0,,patriko,False,False,29.9
+2026-12-22T15:03:08Z,2026-12-22T14:12:23Z,50.7,@cornerstonejs/dicom-image-loader,6.0.0-beta.26,OK,line,0,0,,GitHub Actions,True,True,29.9
