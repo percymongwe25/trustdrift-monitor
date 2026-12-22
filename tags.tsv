@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	647d4c98c2	2026-12-20T19:20:23.250Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	6ca873c1b9	2026-12-22T07:32:22.599Z
+@prisma/orm-family-sql	c3cd85896d	2026-12-22T08:08:11.207Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
