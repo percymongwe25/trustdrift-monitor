@@ -22247,3 +22247,77 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T20:03:04Z,2026-12-22T19:22:05Z,41.0,@tanstack/markdown,1.2.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T20:03:04Z,2026-12-22T19:50:56Z,12.1,@aws-sdk/client-config-service,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-22T20:03:05Z,2026-12-22T19:58:41Z,4.4,@css-inline/css-inline,1.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T20:32:51Z,2026-12-22T19:52:26Z,40.4,@aws-sdk/token-providers,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:32:53Z,2026-12-22T19:59:59Z,32.9,@css-inline/css-inline-linux-x64-gnu,1.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:32:53Z,2026-12-22T18:36:51Z,116.0,@renovatebot/base-image,14.18.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:32:53Z,2026-12-22T18:37:45Z,115.1,@graphql-hive/cli,0.70.3-alpha-20261222183533-6c9f766816b1e01c160c2675823c90d50bb91bd0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:32:56Z,2026-12-22T19:02:08Z,90.8,@vercel/cli-support,69.8.0-snapshot-25c1906df08c,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-22T20:32:56Z,2026-12-22T19:57:11Z,35.8,@css-inline/css-inline-linux-x64-musl,1.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:32:56Z,2026-12-22T19:48:22Z,44.6,@aws-sdk/dsql-signer,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:32:56Z,2026-12-22T19:03:56Z,89.0,@graphql-mesh/string-interpolation,0.6.5-alpha-20261222185745-84ed18e26e91f696345a42008c622f2f53965a7f,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:32:56Z,2026-12-22T19:04:49Z,88.1,@graphql-mesh/string-interpolation,0.6.5-alpha-20261222185905-f74a85dc33716617c017e33e465d85ec71add96b,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:32:56Z,2026-12-22T19:06:21Z,86.6,@graphql-mesh/string-interpolation,0.6.5-alpha-20261222190254-bdd85cbe625a28fc50ca4a7fbe5135fcab70522e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:32:56Z,2026-12-22T19:08:03Z,84.9,@graphql-mesh/string-interpolation,0.6.5-alpha-20261222190404-d67c82b194dbf48e182bffed092b8dd38823c4e5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:32:56Z,2026-12-22T19:40:33Z,52.4,@graphql-mesh/string-interpolation,0.6.5-alpha-20261222193545-e74c5cffa004643216417beafcc78bfa45cf1e6c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:32:56Z,2026-12-22T19:40:43Z,52.2,@graphql-mesh/string-interpolation,0.6.5-alpha-20261222193557-1a689f08f7dda1b04d3a8f951ca61e93a20ca501,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:32:57Z,2026-12-22T19:16:46Z,76.2,to-json-schema,0.2.6,OK,line,0,0,,david-ruzicka,False,False,30.1
+2026-12-22T20:32:58Z,2026-12-22T19:41:51Z,51.1,@oh-my-pi/pi-coding-agent,19.8.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:03Z,2026-12-22T19:34:36Z,58.4,@atproto/oauth-client-node,0.7.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:03Z,2026-12-22T19:25:40Z,67.4,@prisma/orm-family-sql,8.0.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:03Z,2026-12-22T19:27:23Z,65.7,@prisma/orm-family-sql,8.1.0-dev.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:03Z,2026-12-22T19:55:29Z,37.6,@prisma/orm-family-sql,8.1.0-dev.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:03Z,2026-12-22T19:02:45Z,90.3,node-opcua-alarm-condition,2.198.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:04Z,2026-12-22T19:21:29Z,71.6,@cornerstonejs/dicom-image-loader,6.0.0-beta.30,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:05Z,2026-12-22T19:01:50Z,91.2,node-opcua-pseudo-session,2.198.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:06Z,2026-12-22T19:03:43Z,89.4,node-opcua-client,2.198.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:08Z,2026-12-22T19:05:54Z,87.2,node-opcua-server,2.198.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:09Z,2026-12-22T20:07:50Z,25.3,@materializeinc/sql-pretty,26.57.0-dev.0.26134,OK,line,0,0,,def-,False,False,30.1
+2026-12-22T20:33:10Z,2026-12-22T19:05:54Z,87.3,node-opcua-client-proxy,2.198.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:10Z,2026-12-22T19:54:42Z,38.5,@aws-sdk/client-secrets-manager,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:12Z,2026-12-22T19:48:43Z,44.5,@aws-sdk/client-sqs,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:13Z,2026-12-22T20:01:54Z,31.3,@expo/prebuild-config,58.0.22,OK,line,0,1,maint_added,GitHub Actions,True,True,30.1
+2026-12-22T20:33:13Z,2026-12-22T19:52:16Z,41.0,@aws-sdk/client-lambda,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:14Z,2026-12-22T19:51:15Z,42.0,@aws-sdk/client-dynamodb,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:15Z,2026-12-22T20:00:46Z,32.5,babel-preset-expo,58.0.32,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:17Z,2026-12-22T20:05:03Z,28.2,@expo/metro-config,58.0.29,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:19Z,2026-12-22T20:03:08Z,30.2,@expo/cli,58.1.27,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:21Z,2026-12-22T19:51:50Z,41.5,@aws-sdk/client-cognito-identity,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:22Z,2026-12-22T19:55:32Z,37.8,@aws-sdk/client-ssm,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:22Z,2026-12-22T20:01:03Z,32.3,@expo/local-build-cache-provider,58.0.14,OK,line,0,1,maint_added,GitHub Actions,True,True,30.1
+2026-12-22T20:33:22Z,2026-12-22T19:52:44Z,40.6,@aws-sdk/client-kms,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:22Z,2026-12-22T20:02:20Z,31.0,expo-router,58.1.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:24Z,2026-12-22T19:55:19Z,38.1,@aws-sdk/client-sesv2,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:25Z,2026-12-22T20:11:39Z,21.8,viem,0.0.0-pr-5975-3efd86c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:27Z,2026-12-22T19:51:09Z,42.3,@aws-sdk/client-cloudwatch-logs,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:27Z,2026-12-22T19:51:07Z,42.3,@aws-sdk/client-cloudwatch,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:27Z,2026-12-22T19:52:32Z,40.9,@aws-sdk/client-cloudfront,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:27Z,2026-12-22T19:55:32Z,37.9,@aws-sdk/client-sns,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:28Z,2026-12-22T19:55:42Z,37.8,@aws-sdk/client-ecs,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:28Z,2026-12-22T19:55:37Z,37.8,@aws-sdk/client-sso-oidc,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:28Z,2026-12-22T19:52:52Z,40.6,@aws-sdk/client-cognito-identity-provider,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:28Z,2026-12-22T19:54:14Z,39.2,@aws-sdk/client-iam,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:28Z,2026-12-22T19:56:37Z,36.9,@aws-sdk/client-ec2,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:29Z,2026-12-22T19:58:50Z,34.6,@aws-sdk/client-ses,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:29Z,2026-12-22T20:00:49Z,32.7,jest-expo,58.0.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:30Z,2026-12-22T19:52:22Z,41.1,@aws-sdk/client-firehose,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:30Z,2026-12-22T19:49:18Z,44.2,@aws-sdk/rds-signer,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:30Z,2026-12-22T19:51:22Z,42.1,@aws-sdk/client-eventbridge,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:31Z,2026-12-22T19:52:31Z,41.0,@aws-sdk/client-ecr,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:31Z,2026-12-22T19:45:18Z,48.2,@nx/eslint-plugin,24.2.0-canary.20261222-651444c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:32Z,2026-12-22T19:50:31Z,43.0,@aws-sdk/client-cloudformation,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:32Z,2026-12-22T19:54:25Z,39.1,@aws-sdk/client-sfn,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:32Z,2026-12-22T19:52:39Z,40.9,@aws-sdk/client-kinesis,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:32Z,2026-12-22T19:55:13Z,38.3,@aws-sdk/client-rds,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:33Z,2026-12-22T19:57:43Z,35.8,@aws-sdk/client-scheduler,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:33Z,2026-12-22T19:50:11Z,43.4,@aws-sdk/client-bedrock,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:33Z,2026-12-22T19:53:24Z,40.2,@aws-sdk/client-personalize-events,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:33Z,2026-12-22T19:45:39Z,47.9,@nx/webpack,24.2.0-canary.20261222-651444c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:34Z,2026-12-22T19:51:59Z,41.6,@aws-sdk/client-athena,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:34Z,2026-12-22T19:49:07Z,44.4,@aws-sdk/client-api-gateway,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:34Z,2026-12-22T19:55:13Z,38.3,@aws-sdk/client-textract,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:34Z,2026-12-22T19:40:23Z,53.2,ts-json-schema-generator,3.1.0-next.13,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T20:33:37Z,2026-12-22T19:51:32Z,42.1,@aws-sdk/client-acm,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:37Z,2026-12-22T19:55:42Z,37.9,@aws-sdk/client-eks,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:37Z,2026-12-22T19:53:34Z,40.1,@aws-sdk/client-kendra,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:37Z,2026-12-22T19:49:52Z,43.8,@aws-sdk/client-codebuild,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-22T20:33:37Z,2026-12-22T20:25:36Z,8.0,@pulumi/docker-build,0.1.0-alpha.1797969737,OK,line,0,0,,GitHub Actions,True,True,30.1
