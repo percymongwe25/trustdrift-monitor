@@ -22202,3 +22202,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T18:03:06Z,2026-12-22T17:51:16Z,11.8,@materializeinc/sql-pretty,26.57.0-dev.0.26132,OK,line,0,0,,def-,False,False,30.1
 2026-12-22T18:03:07Z,2026-12-22T17:03:13Z,59.9,remend,1.5.3,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-22T18:03:08Z,2026-12-22T17:24:52Z,38.3,html-to-image,2.3.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T18:32:46Z,2026-12-22T17:58:39Z,34.1,style-to-object,2.0.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T18:32:46Z,2026-12-22T18:27:29Z,5.3,react-resizable-panels,4.28.0,OK,line,0,0,,brianvaughn,False,False,29.9
+2026-12-22T18:32:47Z,2026-12-22T17:14:21Z,78.4,supabase,4.0.0-next.161,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T18:32:47Z,2026-12-22T17:23:10Z,69.6,supabase,3.8.0-beta.23,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T18:32:51Z,2026-12-22T17:10:53Z,82.0,@supabase/cli-linux-x64,4.0.0-next.161,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T18:32:51Z,2026-12-22T17:19:11Z,73.7,@supabase/cli-linux-x64,3.8.0-beta.23,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T18:32:51Z,2026-12-22T17:02:27Z,90.4,@nx/eslint-plugin,24.2.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T18:32:52Z,2026-12-22T17:49:16Z,43.6,groq,7.2.0-next.69,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T18:32:53Z,2026-12-22T17:46:12Z,46.7,@ag-ui/encoder,1.0.7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T18:32:53Z,2026-12-22T17:41:27Z,51.4,@ag-ui/client,1.0.7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T18:32:54Z,2026-12-22T18:21:19Z,11.6,@readme/openapi-parser,12.0.3,OK,line,0,0,,jonursenbach,False,False,29.9
+2026-12-22T18:32:54Z,2026-12-22T17:44:20Z,48.6,hyperframes,0.10.63,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T18:32:56Z,2026-12-22T17:58:49Z,34.1,@openai/codex-responses-api-proxy,0.180.0-alpha.28,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T18:32:56Z,2026-12-22T18:25:11Z,7.8,mqemitter,7.2.0,OK,overall,0,0,,matteo.collina,False,False,29.9
