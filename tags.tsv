@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	324dcd63cc	2026-12-21T21:54:34.504Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	e616767984	2026-12-22T13:08:58.973Z
+@next/bundle-analyzer	2f57b21e43	2026-12-22T21:08:43.651Z
 @next/env	2f57b21e43	2026-12-22T21:10:53.719Z
 @next/eslint-plugin-next	2f57b21e43	2026-12-22T21:09:09.680Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	33124e6907	2026-12-21T11:12:31.887Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	50482c3ec7	2026-12-22T21:00:56.019Z
+@openai/codex-responses-api-proxy	2d61f33551	2026-12-22T21:37:40.439Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2045,8 +2045,8 @@
 @sanity-labs/groq-wasm	a573a96489	2026-12-22T16:34:37.193Z
 @sanity/bifur-client	80145a1128	2026-11-29T01:35:38Z
 @sanity/blueprints-parser	d55890442d	2026-12-03T15:00:47Z
-@sanity/cli	86797f09f1	2026-12-15T12:04:35.513Z
-@sanity/cli-core	0113c52399	2026-12-15T12:05:17.066Z
+@sanity/cli	60b53841a9	2026-12-22T21:13:27.417Z
+@sanity/cli-core	f4d78508a7	2026-12-22T21:11:48.826Z
 @sanity/client	643a013508	2026-12-04T12:39:48Z
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
 @sanity/color-input	0b67053b84	2026-12-22T17:09:52.258Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	1b0b7a685b	2026-12-22T17:19:11.397Z
-@supabase/cli-linux-x64-musl	1b0b7a685b	2026-12-22T17:21:38.474Z
+@supabase/cli-linux-x64	fe38250f75	2026-12-22T21:44:14.137Z
+@supabase/cli-linux-x64-musl	fa5a41b1de	2026-12-22T21:43:15.026Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	d56398f550	2026-12-21T13:10:24.158Z
@@ -2496,7 +2496,7 @@
 @tanstack/vue-start	cd549e99e7	2026-12-05T18:58:41Z
 @tanstack/vue-start-client	31ed5cea8f	2026-12-05T18:58:41Z
 @tanstack/vue-start-server	9e4e179853	2026-12-05T18:59:01Z
-@tanstack/vue-table	9f340c32b5	2026-12-22T14:02:10.939Z
+@tanstack/vue-table	0650c605d0	2026-12-22T21:01:11.157Z
 @tanstack/vue-virtual	73ddce9860	2026-12-18T17:11:34.830Z
 @tanstack/zod-adapter	637f9b7710	2026-11-27T08:52:51Z
 @tapjs/node-serialize	23991d6657	2026-12-15T04:26:27.713Z
@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	de6b0de924	2026-12-21T21:47:21.279Z
 @vercel/cli-support	1b3c4920bc	2026-12-22T19:02:08.672Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	4c3cebecce	2026-12-22T18:55:42.793Z
+@vercel/gatsby-plugin-vercel-builder	4bd698513c	2026-12-22T20:55:38.640Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	fdfd28d2d9	2026-12-17T20:09:54.225Z
 @vercel/react-router	f8bc98c4f1	2026-12-21T21:55:28.510Z
@@ -4963,7 +4963,7 @@ launchdarkly-api-typescript	3279c15bab	2026-12-15T21:27:05.447Z
 launchdarkly-node-client-sdk	7486347fb1	2026-11-27T18:37:23Z
 launchdarkly-react-client-sdk	e01a0ded59	2026-11-27T18:37:23Z
 lazy-cache	3de527eb58	2026-11-27T18:37:23Z
-ldapts	14ab363b8b	2026-12-22T18:45:55.321Z
+ldapts	149ce7279c	2026-12-22T21:39:03.942Z
 less	aa9c142ce0	2026-12-22T20:39:44.826Z
 less-loader	df1e23b836	2026-12-18T06:13:40.944Z
 less-openui5	599a9432bd	2026-11-27T18:37:23Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	7ddcafdfaf	2026-12-18T07:37:46.433Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	ed4e0ad2e7	2026-12-22T17:23:10.343Z
+supabase	7a8fd5d6b4	2026-12-22T21:27:56.772Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	9ca1380705	2026-12-22T20:11:39.119Z
+viem	37fa5aed0e	2026-12-22T20:48:18.077Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
