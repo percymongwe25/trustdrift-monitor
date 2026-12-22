@@ -21633,3 +21633,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T03:33:04Z,2026-12-22T02:53:04Z,40.0,babel-plugin-relay,0.0.0-main-787a866d,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T03:33:04Z,2026-12-22T02:56:19Z,36.7,babel-plugin-relay,0.0.0-main-150b5d20,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T03:33:04Z,2026-12-22T03:15:31Z,17.5,babel-plugin-relay,0.0.0-main-58d5583e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T04:02:44Z,2026-12-22T02:37:28Z,85.3,@renovatebot/base-image,14.17.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T04:02:44Z,2026-12-22T03:04:31Z,58.2,@mastra/client-js,1.67.0-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T04:02:46Z,2026-12-22T02:37:28Z,85.3,@astryxdesign/cli,0.7.33-canary.g890383d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T04:02:46Z,2026-12-22T03:36:05Z,26.7,@astryxdesign/cli,0.7.33-canary.g1eb0bac,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T04:02:47Z,2026-12-22T03:33:35Z,29.2,@docusaurus/plugin-client-redirects,4.0.0-canary-7275-3f427e7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T04:02:48Z,2026-12-22T02:41:15Z,81.6,@oh-my-pi/pi-coding-agent,19.8.9,OK,line,0,0,,GitHub Actions,True,True,30.0
