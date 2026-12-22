@@ -2975,7 +2975,7 @@
 @vercel/cli-exec	de6b0de924	2026-12-21T21:47:21.279Z
 @vercel/cli-support	9ae88c3a19	2026-12-21T22:35:48.236Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
-@vercel/gatsby-plugin-vercel-builder	45a5547828	2026-12-21T21:53:24.123Z
+@vercel/gatsby-plugin-vercel-builder	4c3cebecce	2026-12-22T18:55:42.793Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
 @vercel/queue	fdfd28d2d9	2026-12-17T20:09:54.225Z
 @vercel/react-router	f8bc98c4f1	2026-12-21T21:55:28.510Z
@@ -4956,7 +4956,7 @@ langium	c937306218	2026-12-08T09:41:40.989Z
 langium-cli	15f227d27d	2026-11-27T18:37:23Z
 language-map	bdb8d6c656	2026-11-29T01:35:38Z
 language-subtag-registry	5e492b137d	2026-11-29T01:35:38Z
-laravel-vite-plugin	9237664d18	2026-11-27T18:37:23Z
+laravel-vite-plugin	477ead722e	2026-12-22T18:47:31.558Z
 last-call-webpack-plugin	ada7a57f4e	2026-11-27T18:37:23Z
 latex-math	5c98550de0	2026-11-27T18:37:23Z
 launchdarkly-api-typescript	3279c15bab	2026-12-15T21:27:05.447Z
@@ -6653,7 +6653,7 @@ ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
 ts-markdown	dc4a233d97	2026-11-28T01:43:37Z
 ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
-ts-morph	411b61520a	2026-12-22T04:32:44.608Z
+ts-morph	0f712eaacf	2026-12-22T19:15:58.724Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
 ts-proto	342a8a26de	2026-12-22T03:49:15.180Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z

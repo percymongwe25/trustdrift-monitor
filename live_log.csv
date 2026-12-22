@@ -22231,3 +22231,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T19:02:54Z,2026-12-22T18:35:10Z,27.7,@cornerstonejs/dicom-image-loader,6.0.0-beta.29,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T19:02:55Z,2026-12-22T18:43:35Z,19.3,html-to-image,2.3.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T19:02:56Z,2026-12-22T19:01:50Z,1.1,viem,0.0.0-pr-5835-b816d28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:32:44Z,2026-12-22T19:15:58Z,16.8,ts-morph,29.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T19:32:44Z,2026-12-22T18:55:42Z,37.0,@vercel/gatsby-plugin-vercel-builder,2.2.106-snapshot-25c1906df08c,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-22T19:32:45Z,2026-12-22T18:47:31Z,45.2,laravel-vite-plugin,3.2.2,OK,line,0,0,,GitHub Actions,True,True,30.0
