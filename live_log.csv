@@ -22234,3 +22234,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T19:32:44Z,2026-12-22T19:15:58Z,16.8,ts-morph,29.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T19:32:44Z,2026-12-22T18:55:42Z,37.0,@vercel/gatsby-plugin-vercel-builder,2.2.106-snapshot-25c1906df08c,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-22T19:32:45Z,2026-12-22T18:47:31Z,45.2,laravel-vite-plugin,3.2.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T20:02:46Z,2026-12-22T19:50:20Z,12.4,@aws-sdk/client-s3,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-22T20:02:56Z,2026-12-22T19:41:52Z,21.1,openai,7.81.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T20:02:57Z,2026-12-22T19:56:08Z,6.8,@aws-sdk/client-sts,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-22T20:02:59Z,2026-12-22T19:54:36Z,8.4,@aws-sdk/client-sso,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-22T20:02:59Z,2026-12-22T20:00:17Z,2.7,@expo/config-plugins,58.0.15,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-22T20:03:00Z,2026-12-22T19:53:18Z,9.7,@aws-sdk/client-bedrock-runtime,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-22T20:03:01Z,2026-12-22T19:46:41Z,16.3,@nx/angular,24.2.0-canary.20261222-651444c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T20:03:03Z,2026-12-22T19:51:37Z,11.4,@aws-sdk/client-cloudtrail,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-22T20:03:03Z,2026-12-22T18:45:55Z,77.1,ldapts,9.3.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T20:03:04Z,2026-12-22T19:43:26Z,19.6,@openai/codex-responses-api-proxy,0.180.0-alpha.29,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T20:03:04Z,2026-12-22T19:22:05Z,41.0,@tanstack/markdown,1.2.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T20:03:04Z,2026-12-22T19:50:56Z,12.1,@aws-sdk/client-config-service,3.1196.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-22T20:03:05Z,2026-12-22T19:58:41Z,4.4,@css-inline/css-inline,1.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
