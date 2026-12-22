@@ -21821,3 +21821,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T09:02:58Z,2026-12-22T08:36:55Z,26.1,@progress/kendo-theme-default,14.12.0,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-22T09:02:59Z,2026-12-22T09:00:08Z,2.9,@libp2p/crypto,5.2.2-00becc878,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-22T09:03:00Z,2026-12-22T08:54:50Z,8.2,@grafana/e2e-selectors,12.4.18,OK,line,0,1,maint_added,GitHub Actions,True,True,29.8
+2026-12-22T09:32:43Z,2026-12-22T09:03:30Z,29.2,@storybook/react-vite,11.1.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T09:32:45Z,2026-12-22T08:59:17Z,33.5,@prisma/orm-family-sql,8.0.1-dev.142,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T09:32:45Z,2026-12-22T09:08:02Z,24.7,@storybook/addon-a11y,11.1.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T09:32:48Z,2026-12-22T09:03:38Z,29.2,eslint-plugin-storybook,11.1.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,29.9

@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	647d4c98c2	2026-12-20T19:20:23.250Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	c3cd85896d	2026-12-22T08:08:11.207Z
+@prisma/orm-family-sql	fb8d2f4cbf	2026-12-22T08:59:17.463Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -2307,7 +2307,7 @@
 @stoplight/yaml	88355c9835	2026-11-27T08:52:51Z
 @stoplight/yaml-ast-parser	685d4faff6	2026-11-27T08:52:51Z
 @storyblok/management-api-client	962500798f	2026-11-27T08:52:51Z
-@storybook/addon-a11y	7aa67f9323	2026-12-17T13:00:45.286Z
+@storybook/addon-a11y	02025d0a0e	2026-12-22T09:08:02.471Z
 @storybook/addon-interactions	b764f10483	2026-12-17T12:59:00.876Z
 @storybook/addon-mdx-gfm	49ad94a9be	2026-12-17T12:57:26.418Z
 @storybook/addon-ondevice-actions	1b3a520e89	2026-12-01T23:40:14Z
@@ -2329,7 +2329,7 @@
 @storybook/preset-server-webpack	fdca1a6976	2026-11-27T08:52:51Z
 @storybook/react	8a290482cf	2026-12-17T13:00:39.336Z
 @storybook/react-docgen-typescript-plugin	020b3588d3	2026-11-27T08:52:51Z
-@storybook/react-vite	c195ef7904	2026-12-17T12:58:46.144Z
+@storybook/react-vite	549fdea2e7	2026-12-22T09:03:30.028Z
 @storybook/router	7a30380a45	2026-12-17T12:59:17.218Z
 @storybook/server	c56a68f8e4	2026-11-27T08:52:51Z
 @storybook/tanstack-react	dd8455bba1	2026-12-17T12:55:28.403Z
@@ -4198,7 +4198,7 @@ eslint-plugin-solid	2ee1a8fe6f	2026-11-27T18:37:23Z
 eslint-plugin-sonarjs	865b43f6d0	2026-11-27T18:37:23Z
 eslint-plugin-sort-class-members	bb09196c95	2026-11-29T01:35:38Z
 eslint-plugin-sql	d35d1fdbc5	2026-11-29T01:35:38Z
-eslint-plugin-storybook	bb581fa83f	2026-12-17T13:01:34.107Z
+eslint-plugin-storybook	fc24eee1a8	2026-12-22T09:03:38.924Z
 eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
