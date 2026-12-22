@@ -21726,3 +21726,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T06:02:52Z,2026-12-22T05:44:17Z,18.6,@turbo/darwin-64,2.11.18-canary.1,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-22T06:02:52Z,2026-12-22T05:43:54Z,19.0,@turbo/windows-arm64,2.11.18-canary.1,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-22T06:02:52Z,2026-12-22T05:23:24Z,39.5,@openai/codex-responses-api-proxy,0.180.0-alpha.22,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-22T06:32:42Z,2026-12-22T06:12:34Z,20.1,lru-cache,11.6.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T06:32:42Z,2026-12-22T06:12:02Z,20.7,lucide-react,1.95.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T06:32:42Z,2026-12-22T05:45:35Z,47.1,turbo,2.11.18-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T06:32:44Z,2026-12-22T05:10:16Z,82.5,@fluentui/react-image,0.0.0-nightly-20261222-0410.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-22T06:32:46Z,2026-12-22T05:27:01Z,65.8,oclif,6.0.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T06:32:49Z,2026-12-22T05:41:54Z,50.9,@renovatebot/base-image,14.18.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T06:32:49Z,2026-12-22T05:20:31Z,72.3,http-graceful-shutdown,4.1.0,OK,overall,0,0,,plusinnovations,False,False,30.0
+2026-12-22T06:32:50Z,2026-12-22T05:35:22Z,57.5,@astryxdesign/cli,0.7.33-canary.g7b8403a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T06:32:51Z,2026-12-22T05:13:57Z,78.9,react-native-css,0.0.0-nightly.9c28225,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-22T06:32:53Z,2026-12-22T06:16:54Z,16.0,@ionic/angular,9.1.2-nightly.20261222,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T06:32:54Z,2026-12-22T06:06:30Z,26.4,circuit-json,0.0.575,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T06:32:54Z,2026-12-22T05:12:03Z,80.9,@prisma/orm-family-sql,8.0.1-dev.136,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T06:32:54Z,2026-12-22T05:24:02Z,68.9,@prisma/orm-family-sql,8.0.1-dev.137,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T06:32:54Z,2026-12-22T06:06:05Z,26.8,@prisma/orm-family-sql,8.0.1-dev.138,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T06:32:55Z,2026-12-22T05:35:27Z,57.5,@hughescr/stryker-bun-runner,1.8.4,OK,line,0,0,,hughescr,False,False,30.0
+2026-12-22T06:32:56Z,2026-12-22T05:59:30Z,33.4,html-to-image,2.2.3,OK,line,0,0,,GitHub Actions,True,True,30.0
