@@ -21560,3 +21560,35 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T01:03:02Z,2026-12-22T00:50:24Z,12.6,ts-morph,29.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T01:03:02Z,2026-12-22T00:43:31Z,19.5,sass,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T01:03:02Z,2026-12-22T00:17:59Z,45.1,@oxc-parser/binding-linux-x64-musl,0.164.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-22T01:32:49Z,2026-12-22T01:01:27Z,31.4,sass-embedded-unknown-all,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:49Z,2026-12-22T00:59:34Z,33.3,sass-embedded-all-unknown,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:50Z,2026-12-21T23:41:57Z,110.9,react-native-enriched-markdown,1.3.0-nightly-20261221-637a5bc82,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:50Z,2026-12-22T01:00:21Z,32.5,sass-embedded-linux-musl-arm64,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:50Z,2026-12-22T01:13:23Z,19.4,@ckeditor/ckeditor5-image,0.0.0-nightly-20261222.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-22T01:32:52Z,2026-12-22T01:12:59Z,19.9,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261222.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-22T01:32:52Z,2026-12-22T01:14:33Z,18.3,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261222.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-22T01:32:54Z,2026-12-22T01:14:54Z,18.0,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261222.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-22T01:32:55Z,2026-12-22T01:00:01Z,32.9,sass-embedded-win32-x64,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:55Z,2026-12-22T00:59:55Z,33.0,sass-embedded-darwin-arm64,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:55Z,2026-12-22T00:59:24Z,33.5,sass-embedded-darwin-x64,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:55Z,2026-12-22T01:01:41Z,31.2,sass-embedded-win32-arm64,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:55Z,2026-12-22T00:59:46Z,33.2,sass-embedded-android-x64,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:55Z,2026-12-22T00:59:48Z,33.1,sass-embedded-android-riscv64,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:55Z,2026-12-22T00:59:16Z,33.7,sass-embedded-linux-musl-riscv64,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:56Z,2026-12-22T00:59:08Z,33.8,sass-embedded-linux-arm,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:56Z,2026-12-22T00:09:52Z,83.1,babel-plugin-relay,0.0.0-main-1b2a5720,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:56Z,2026-12-22T00:58:12Z,34.7,sass-embedded-linux-musl-arm,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:56Z,2026-12-22T00:59:09Z,33.8,sass-embedded-android-arm,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:57Z,2026-12-22T01:02:15Z,30.7,sass-embedded-android-arm64,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:57Z,2026-12-22T00:58:45Z,34.2,sass-embedded-linux-riscv64,2.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:57Z,2026-12-22T00:34:44Z,58.2,axios-cache-interceptor,1.13.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:32:57Z,2026-12-22T00:51:30Z,41.5,@graphql-hive/cli,0.70.3-alpha-20261222004830-0cbc0ef0c17051f0a7a4b713ac5a1acc46aefd59,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:33:00Z,2026-12-22T00:28:33Z,64.4,@sveltejs/package,4.0.0,OK,overall,0,2,young_dep,GitHub Actions,True,True,30.1
+2026-12-22T01:33:00Z,2026-12-22T00:18:56Z,74.1,react-native-audio-api,1.1.0-nightly-00a04f4-20261222,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:33:01Z,2026-12-22T00:54:47Z,38.2,http-vary,1.0.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:33:01Z,2026-12-22T00:50:04Z,43.0,@astryxdesign/cli,0.7.33-canary.g2f58192,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:33:02Z,2026-12-22T00:04:00Z,89.0,nitro-nightly,3.0.1-20261222-000212-1496fcbd,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:33:02Z,2026-12-22T00:04:23Z,88.7,nitro-nightly,3.0.1-20261222-000206-fadac5e0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:33:02Z,2026-12-22T00:48:04Z,45.0,nitro-nightly,3.0.1-20261222-004546-e133e44d,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-22T01:33:07Z,2026-12-22T00:30:23Z,62.7,@strapi/logger,0.0.0-next.15cf6daf166463b0b59692b249c02fde0bb02326,OK,line,0,0,,bassel17,False,False,30.1
+2026-12-22T01:33:07Z,2026-12-22T00:30:55Z,62.2,@strapi/typescript-utils,0.0.0-next.15cf6daf166463b0b59692b249c02fde0bb02326,OK,line,0,0,,bassel17,False,False,30.1
