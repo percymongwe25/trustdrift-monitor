@@ -22396,3 +22396,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-22T23:32:50Z,2026-12-22T23:25:38Z,7.2,@nx/webpack,24.2.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T23:32:51Z,2026-12-22T23:29:12Z,3.6,vue-component-meta,4.0.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-22T23:32:52Z,2026-12-22T23:27:10Z,5.7,@nx/angular,24.2.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:02:45Z,2026-12-22T22:55:04Z,67.7,@microlink/react-json-view,1.31.65,OK,line,0,0,,kikobeats,False,False,30.0
+2026-12-23T00:02:45Z,2026-12-22T22:42:43Z,80.0,@openai/codex-responses-api-proxy,0.181.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:02:46Z,2026-12-22T23:49:57Z,12.8,@mintlify/cli,4.1.205,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-23T00:02:53Z,2026-12-22T23:37:04Z,25.8,@salesforce/cli,2.163.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:03:06Z,2026-12-22T23:44:03Z,19.0,mint,4.3.205,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-23T00:03:06Z,2026-12-22T23:07:30Z,55.6,@datadog/vite-plugin,3.5.8,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-23T00:03:09Z,2026-12-22T23:31:44Z,31.4,@astryxdesign/cli,0.7.34-canary.gf272b18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:03:11Z,2026-12-22T23:24:42Z,38.5,node-opcua-alarm-condition,2.198.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:03:11Z,2026-12-22T23:24:41Z,38.5,node-opcua-pseudo-session,2.198.1,OK,line,0,0,,GitHub Actions,True,True,30.0
