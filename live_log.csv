@@ -23050,3 +23050,21 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T18:33:11Z,2026-12-23T18:20:13Z,13.0,@tanstack/vue-start,1.170.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T18:33:11Z,2026-12-23T18:20:13Z,13.0,@tanstack/vue-start-client,1.167.48,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T18:33:11Z,2026-12-23T18:15:29Z,17.7,@next/env,16.6.0-canary.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T19:02:42Z,2026-12-23T18:21:31Z,41.2,@tanstack/history,1.162.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:43Z,2026-12-23T18:21:32Z,41.2,@tanstack/react-router-ssr-query,1.167.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:43Z,2026-12-23T18:22:32Z,40.2,@tanstack/react-start-rsc,0.1.72,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:43Z,2026-12-23T18:21:37Z,41.1,@tanstack/router-generator,1.169.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:44Z,2026-12-23T18:23:36Z,39.1,@tanstack/router-ssr-query-core,1.169.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:44Z,2026-12-23T18:21:39Z,41.1,@tanstack/solid-router,1.171.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:45Z,2026-12-23T18:21:39Z,41.1,@tanstack/solid-router-devtools,1.167.7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:46Z,2026-12-23T18:21:39Z,41.1,@tanstack/solid-router-ssr-query,1.167.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:47Z,2026-12-23T18:21:40Z,41.1,@tanstack/start-fn-stubs,1.162.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:47Z,2026-12-23T18:22:44Z,40.1,@tanstack/vue-router-ssr-query,1.167.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:47Z,2026-12-23T18:25:46Z,37.0,@tanstack/vue-start-server,1.167.53,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:48Z,2026-12-23T18:22:46Z,40.0,@tanstack/zod-adapter,1.167.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:02:48Z,2026-12-23T18:25:20Z,37.5,next,16.6.0-canary.34,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:03:13Z,2026-12-23T18:16:17Z,46.9,@next/eslint-plugin-next,16.6.0-canary.34,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:03:14Z,2026-12-23T18:15:31Z,47.7,eslint-config-next,16.6.0-canary.34,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:03:15Z,2026-12-23T17:48:37Z,74.6,apps,0.0.1-beta.159,OK,line,0,0,,rhyssullivan,False,False,29.9
+2026-12-23T19:03:17Z,2026-12-23T17:42:59Z,80.3,@tsdown/css,0.23.12,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T19:03:18Z,2026-12-23T18:40:14Z,23.1,@vercel/cli-support,69.9.0-snapshot-fd07f5ae3333,OK,line,0,0,,GitHub Actions,True,False,29.9
