@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	33124e6907	2026-12-21T11:12:31.887Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	0b8d29f0e4	2026-12-23T00:14:35.916Z
+@openai/codex-responses-api-proxy	aca07b24b2	2026-12-23T01:54:25.380Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -4148,7 +4148,7 @@ eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
 eslint-plugin-jest	d43dc7b19f	2026-12-21T23:25:32.473Z
-eslint-plugin-jest-dom	1337291267	2026-12-19T03:36:12.161Z
+eslint-plugin-jest-dom	90ea992083	2026-12-23T01:54:57.935Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
 eslint-plugin-jsdoc	c70860dad8	2026-12-22T13:01:31.730Z
@@ -5894,7 +5894,7 @@ react-native-crypto	5ad5df61e6	2026-11-28T01:43:37Z
 react-native-css	a498453aa1	2026-12-22T05:13:57.829Z
 react-native-css-interop	51636524d5	2026-11-28T01:43:37Z
 react-native-drawer-layout	0c5602fc11	2026-12-21T21:15:28.570Z
-react-native-enriched-markdown	786bed4f99	2026-12-21T23:41:57.365Z
+react-native-enriched-markdown	cdb76bc6c4	2026-12-23T01:16:36.761Z
 react-native-fast-image	e5af0649c9	2026-11-28T01:43:37Z
 react-native-file-logger	d580e0fd77	2026-11-28T01:43:37Z
 react-native-file-viewer	5bb453f600	2026-11-28T01:43:37Z
@@ -6303,7 +6303,7 @@ sitemap	ac96a18dcd	2026-11-28T01:43:37Z
 size-limit	c8ab3b7f8d	2026-11-28T01:43:37Z
 sjcl	886b91b3b2	2026-11-28T01:43:37Z
 slackify-markdown	db20a940e3	2026-11-29T01:35:38Z
-slate-react	cd8f1e241b	2026-12-23T00:29:24.908Z
+slate-react	9d15f9c0ab	2026-12-23T00:41:00.083Z
 slate-react-placeholder	439094ab5d	2026-11-29T01:35:38Z
 sleep-promise	797e5869a2	2026-11-28T01:43:37Z
 slice-ansi	a829943a45	2026-11-28T01:43:37Z
