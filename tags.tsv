@@ -1705,7 +1705,7 @@
 @oxc-parser/binding-win32-ia32-msvc	379e6570b1	2026-12-22T00:19:01.163Z
 @oxc-parser/binding-win32-x64-msvc	379e6570b1	2026-12-22T00:18:13.513Z
 @oxc-resolver/binding-linux-x64-gnu	61a02cd925	2026-12-03T08:52:22Z
-@oxc-resolver/binding-linux-x64-musl	61a02cd925	2026-12-03T08:52:07Z
+@oxc-resolver/binding-linux-x64-musl	e071c57d27	2026-12-23T09:20:21.738Z
 @oxlint/plugins	4e8bd505a7	2026-12-21T19:12:07.389Z
 @pact-foundation/pact-cli	cb31de3f7e	2026-12-03T15:13:18Z
 @pandacss/cli	d38a1be4e1	2026-12-21T15:21:26.370Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	7ddcafdfaf	2026-12-18T07:37:46.433Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	e4a6bd2cbf	2026-12-22T21:48:37.564Z
+supabase	78aefcce27	2026-12-23T08:56:23.540Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z

@@ -22651,3 +22651,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T09:08:20Z,2026-12-23T08:42:25Z,25.9,@deepseek-ai/dsh-experimental-forge-session,0.3.0-rc.5,OK,line,0,0,,imccyu,False,False,12.8
 2026-12-23T09:08:20Z,2026-12-23T08:36:57Z,31.4,@prisma/orm-family-sql,8.1.0-dev.6,OK,line,0,0,,GitHub Actions,True,True,12.8
 2026-12-23T09:08:20Z,2026-12-23T08:59:47Z,8.6,@accio-ai/cli,0.1.74,OK,line,0,0,,dilei.lsy,False,False,12.8
+2026-12-23T09:33:20Z,2026-12-23T09:20:21Z,13.0,@oxc-resolver/binding-linux-x64-musl,11.25.1,OK,line,0,0,,GitHub Actions,True,True,24.9
+2026-12-23T09:33:20Z,2026-12-23T08:54:14Z,39.1,supabase,3.8.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,24.9
+2026-12-23T09:33:20Z,2026-12-23T08:56:23Z,36.9,supabase,4.0.0-next.163,OK,line,0,0,,GitHub Actions,True,True,24.9
