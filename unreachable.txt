@@ -1,5 +1,3 @@
-@tootallnate/once
-@babel/plugin-transform-literals
 duplexify
 react-router-dom
 @types/tough-cookie
@@ -112,3 +110,6 @@ interpret
 babel-plugin-macros
 camelcase-css
 postcss-js
+component-emitter
+@unrs/resolver-binding-linux-x64-musl
+@aws-sdk/util-locate-window

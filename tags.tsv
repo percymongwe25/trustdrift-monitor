@@ -205,9 +205,9 @@
 @arethetypeswrong/cli	fc456fb8e9	2026-12-12T17:21:47.685Z
 @argos-ci/api-client	0ded31e6ce	2026-12-18T17:29:44.492Z
 @argos-ci/cli	89ffc33042	2026-12-18T17:29:24.115Z
-@ariakit/react-components	d580e0fd77	2026-11-27T05:00:24Z
-@ariakit/react-store	5fcb6ceace	2026-11-27T05:00:24Z
-@ariakit/react-utils	439094ab5d	2026-11-27T05:00:24Z
+@ariakit/react-components	69ec026f6f	2026-12-23T13:29:22.095Z
+@ariakit/react-store	77036328a5	2026-12-23T13:26:26.597Z
+@ariakit/react-utils	51499be5f0	2026-12-23T13:27:11.774Z
 @arizeai/phoenix-client	b3e983dd01	2026-11-27T05:00:24Z
 @asamuzakjp/css-color	fc8c9bd0ae	2026-12-19T12:03:02.462Z
 @asamuzakjp/dom-selector	e5b7eec348	2026-12-18T13:35:45.911Z
@@ -917,7 +917,7 @@
 @eslint-react/ast	d096de8108	2026-12-23T12:30:52.975Z
 @eslint-react/core	d096de8108	2026-12-23T12:31:18.846Z
 @eslint-react/eslint	d096de8108	2026-12-23T12:31:48.025Z
-@eslint-react/eslint-plugin	8f37d658f4	2026-12-12T03:59:33.240Z
+@eslint-react/eslint-plugin	d096de8108	2026-12-23T12:33:29.917Z
 @eslint-react/kit	d096de8108	2026-12-23T12:33:22.240Z
 @eslint-react/shared	d096de8108	2026-12-23T12:31:07.714Z
 @eslint-zod/utils	667cb5b861	2026-12-18T12:52:08.685Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	a4470032fc	2026-12-22T16:06:05.900Z
+@openclaw/brave-plugin	b74504df83	2026-12-23T13:06:22.889Z
 @openclaw/proxyline	830ff5fb74	2026-12-22T22:10:29.985Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -4151,7 +4151,7 @@ eslint-plugin-jest	d43dc7b19f	2026-12-21T23:25:32.473Z
 eslint-plugin-jest-dom	90ea992083	2026-12-23T01:54:57.935Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
-eslint-plugin-jsdoc	c70860dad8	2026-12-22T13:01:31.730Z
+eslint-plugin-jsdoc	cfcb9e0a8c	2026-12-23T12:46:18.678Z
 eslint-plugin-json	d2cf622039	2026-11-29T01:35:38Z
 eslint-plugin-json-format	8ba95b50ef	2026-11-27T18:37:23Z
 eslint-plugin-jsonc	b53eb5fff1	2026-11-27T18:37:23Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	e8e18de671	2026-12-21T08:12:34.338Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	6f5203c571	2026-12-23T11:03:05.832Z
+hyperframes	4111e298a2	2026-12-23T13:18:35.006Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	dd4b9f6109	2026-12-20T15:11:27.108Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	d290adb77a	2026-12-23T08:52:33.599Z
+viem	399421af09	2026-12-23T12:51:05.913Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
