@@ -22654,3 +22654,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T09:33:20Z,2026-12-23T09:20:21Z,13.0,@oxc-resolver/binding-linux-x64-musl,11.25.1,OK,line,0,0,,GitHub Actions,True,True,24.9
 2026-12-23T09:33:20Z,2026-12-23T08:54:14Z,39.1,supabase,3.8.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,24.9
 2026-12-23T09:33:20Z,2026-12-23T08:56:23Z,36.9,supabase,4.0.0-next.163,OK,line,0,0,,GitHub Actions,True,True,24.9
+2026-12-23T09:52:43Z,2026-12-23T09:21:58Z,30.8,oxc-resolver,11.25.1,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T09:52:44Z,2026-12-23T09:19:56Z,32.8,@oxc-resolver/binding-linux-x64-gnu,11.25.1,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T09:52:44Z,2026-12-23T09:10:02Z,42.7,@whatwg-node/server,0.13.4-alpha-20261223090646-2f10c539b1d395582fdc9400b7420c219f9d6c1b,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T09:52:45Z,2026-12-23T09:29:42Z,23.0,@fallow-cli/linux-x64-gnu,4.0.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T09:52:45Z,2026-12-23T09:29:31Z,23.2,@fallow-cli/linux-x64-musl,4.0.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T09:52:46Z,2026-12-23T09:26:04Z,26.7,@openai/codex-responses-api-proxy,0.181.0-alpha.7,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T09:52:46Z,2026-12-23T09:41:01Z,11.8,@deepseek-ai/cordis-plugin-loader,1.2.2-alpha.2,OK,line,0,0,,imccyu,False,False,29.7
+2026-12-23T09:52:46Z,2026-12-23T08:56:15Z,56.5,@deepseek-ai/dsh-client-ui-settings-session-log,0.3.0-rc.5,OK,line,0,0,,imccyu,False,False,29.7
+2026-12-23T09:52:46Z,2026-12-23T09:12:52Z,39.9,@graphql-hive/cli,0.70.3-rc-20261223091037-e75d48d4b2087861b71198de5afcd80416404c2e,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T09:52:46Z,2026-12-23T09:50:54Z,1.9,@graphql-hive/cli,0.70.3-alpha-20261223094821-7c79013e6abc7849de18bba9f17d6885a878e827,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T09:52:49Z,2026-12-23T09:44:11Z,8.6,@astryxdesign/cli,0.7.34-canary.gd187e6f,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T09:52:51Z,2026-12-23T09:37:19Z,15.5,@cdxgen/safer-exec,1.4.2,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T09:52:51Z,2026-12-23T09:19:02Z,33.8,srt-parser-2,1.2.4,OK,line,0,0,,1c7,False,False,29.7
+2026-12-23T09:52:51Z,2026-12-23T09:11:17Z,41.6,@angular-architects/native-federation,22.3.3,OK,line,0,0,,GitHub Actions,True,True,29.7
