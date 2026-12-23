@@ -22405,3 +22405,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T00:03:09Z,2026-12-22T23:31:44Z,31.4,@astryxdesign/cli,0.7.34-canary.gf272b18,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T00:03:11Z,2026-12-22T23:24:42Z,38.5,node-opcua-alarm-condition,2.198.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T00:03:11Z,2026-12-22T23:24:41Z,38.5,node-opcua-pseudo-session,2.198.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:44Z,2026-12-22T23:25:21Z,67.4,node-opcua-client,2.198.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:46Z,2026-12-22T23:21:09Z,71.6,node-opcua-service-translate-browse-path,2.198.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:46Z,2026-12-22T23:22:53Z,69.9,node-opcua-service-session,2.198.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:47Z,2026-12-22T23:26:34Z,66.2,node-opcua-server,2.198.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:48Z,2026-12-22T23:19:41Z,73.1,@materializeinc/sql-pretty,26.57.0-dev.0.26135,OK,line,0,0,,def-,False,False,30.0
+2026-12-23T00:32:48Z,2026-12-23T00:06:25Z,26.4,@materializeinc/sql-pretty,26.57.0-dev.0.26136,OK,line,0,0,,def-,False,False,30.0
+2026-12-23T00:32:48Z,2026-12-23T00:07:16Z,25.5,@materializeinc/sql-pretty,26.57.0-dev.0.26138,OK,line,0,0,,def-,False,False,30.0
+2026-12-23T00:32:48Z,2026-12-23T00:08:58Z,23.8,@materializeinc/sql-pretty,26.57.0-dev.0.26137,OK,line,0,0,,def-,False,False,30.0
+2026-12-23T00:32:49Z,2026-12-22T23:24:00Z,68.8,node-opcua-client-proxy,2.198.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:49Z,2026-12-22T23:44:42Z,48.1,babel-preset-expo,59.0.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:52Z,2026-12-22T23:33:14Z,59.6,react-native-screens,4.32.0-nightly-20261222-44c6c2099,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:52Z,2026-12-22T23:36:10Z,56.7,react-native-reanimated,4.9.0-nightly-20261222-ec656a989,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:53Z,2026-12-22T23:45:05Z,47.8,react-native-worklets,0.16.0-nightly-20261222-ec656a989,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:54Z,2026-12-22T23:43:03Z,49.9,expo-router,59.0.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:56Z,2026-12-22T23:41:24Z,51.5,expo-dev-client,59.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:56Z,2026-12-23T00:12:20Z,20.6,slate-react,0.148.2-20261223000802,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:56Z,2026-12-23T00:29:24Z,3.5,slate-react,0.148.2-20261223002506,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:57Z,2026-12-23T00:05:29Z,27.5,rastermill,0.4.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:57Z,2026-12-23T00:30:19Z,2.6,lottie-react-native,7.5.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:58Z,2026-12-23T00:03:25Z,29.5,@discordjs/formatters,1.0.0-dev.1797984117-e5c4d1e0f,OK,line,0,0,,crawl,False,True,30.0
+2026-12-23T00:32:58Z,2026-12-23T00:16:16Z,16.7,@mastra/pg,1.42.0-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T00:32:58Z,2026-12-23T00:23:53Z,9.1,mastra,1.45.0-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
