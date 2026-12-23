@@ -23004,3 +23004,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T17:03:18Z,2026-12-23T15:34:51Z,88.5,viem,0.0.0-pr-5988-f262d23,OK,line,0,0,,GitHub Actions,True,True,16.9
 2026-12-23T17:03:18Z,2026-12-23T15:45:09Z,78.1,viem,0.0.0-pr-5988-78e7e8e,OK,line,0,0,,GitHub Actions,True,True,16.9
 2026-12-23T17:03:21Z,2026-12-23T16:10:49Z,52.5,supabase,4.0.0-next.166,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:33:04Z,2026-12-23T17:07:11Z,25.9,postgres-date,2.1.2,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.4
+2026-12-23T17:33:04Z,2026-12-23T17:28:22Z,4.7,@next/eslint-plugin-next,16.6.0-canary.33,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-23T17:33:04Z,2026-12-23T17:26:36Z,6.5,eslint-config-next,16.6.0-canary.33,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-23T17:33:06Z,2026-12-23T17:25:55Z,7.2,@next/bundle-analyzer,16.6.0-canary.33,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-23T17:33:06Z,2026-12-23T15:18:00Z,135.1,@angular/cdk,22.3.5,OK,line,0,0,,google-wombot,False,False,30.4
+2026-12-23T17:33:06Z,2026-12-23T15:22:03Z,131.1,@angular/cdk,22.4.0-next.4,OK,line,0,0,,google-wombot,False,False,30.4
+2026-12-23T17:33:07Z,2026-12-23T17:12:06Z,21.0,git-log-parser,1.2.2,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.4
+2026-12-23T17:33:07Z,2026-12-23T17:19:43Z,13.4,@solana/subscribable,8.8.0-canary-20261223171427,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-23T17:33:07Z,2026-12-23T17:21:11Z,11.9,@solana/rpc-transport-http,8.8.0-canary-20261223171427,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-23T17:33:08Z,2026-12-23T16:48:19Z,44.8,@typescript-eslint/rule-tester,8.77.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-23T17:33:09Z,2026-12-23T16:49:22Z,43.8,@dynamic-labs/sdk-api-core,0.256.0,OK,overall,0,0,,GitHub Actions,True,False,30.4
+2026-12-23T17:33:09Z,2026-12-23T17:16:39Z,16.5,nitro-nightly,3.0.1-20261223-171353-ae53b092,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-23T17:33:09Z,2026-12-23T17:29:32Z,3.6,nitro-nightly,3.0.1-20261223-172613-f4a210d8,OK,line,0,0,,GitHub Actions,True,True,30.4
