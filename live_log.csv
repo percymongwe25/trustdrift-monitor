@@ -22947,3 +22947,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T15:33:31Z,2026-12-23T13:54:41Z,98.8,supabase,3.9.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-23T15:33:31Z,2026-12-23T13:59:00Z,94.5,supabase,4.0.0-next.165,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-23T16:33:20Z,2026-12-23T16:03:49Z,29.5,@supabase/cli-linux-x64,4.0.0-next.166,OK,line,0,0,,GitHub Actions,True,True,60.2
+2026-12-23T16:45:47Z,2026-12-23T15:07:45Z,98.0,@typescript-eslint/rule-tester,8.77.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:45:47Z,2026-12-23T16:44:26Z,1.4,@typescript-eslint/rule-tester,8.77.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:45:48Z,2026-12-23T15:20:07Z,85.7,@angular/material,22.3.5,OK,line,0,0,,google-wombot,False,False,12.8
+2026-12-23T16:45:48Z,2026-12-23T15:25:10Z,80.6,@angular/material,22.4.0-next.4,OK,line,0,0,,google-wombot,False,False,12.8
+2026-12-23T16:46:06Z,2026-12-23T15:34:46Z,71.3,ts-proto,2.25.6,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:46:07Z,2026-12-23T16:03:46Z,42.3,@supabase/cli-linux-x64-musl,4.0.0-next.166,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:46:07Z,2026-12-23T15:25:40Z,80.5,@elevenlabs/client,1.45.0,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:46:08Z,2026-12-23T15:23:20Z,82.8,@daytona/toolbox-api-client,0.244.0,OK,overall,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:46:08Z,2026-12-23T15:23:41Z,82.4,@daytona/api-client,0.244.0,OK,overall,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:46:08Z,2026-12-23T15:21:45Z,84.4,@elevenlabs/react,1.26.8,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:46:08Z,2026-12-23T15:24:09Z,82.0,@daytona/analytics-api-client,0.244.0,OK,overall,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:46:09Z,2026-12-23T16:22:04Z,24.1,cf,1.4.0,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:46:10Z,2026-12-23T15:38:41Z,67.5,appium-remote-debugger,19.2.1,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:46:12Z,2026-12-23T15:17:14Z,89.0,@angular/material-moment-adapter,22.3.5,OK,line,0,0,,google-wombot,False,False,12.8
+2026-12-23T16:46:12Z,2026-12-23T15:20:15Z,85.9,@angular/material-moment-adapter,22.4.0-next.4,OK,line,0,0,,google-wombot,False,False,12.8
+2026-12-23T16:46:12Z,2026-12-23T16:30:48Z,15.4,@openai/codex-responses-api-proxy,0.181.0-alpha.10,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:46:13Z,2026-12-23T15:16:02Z,90.2,mockttp,4.8.0,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T16:46:20Z,2026-12-23T16:35:46Z,10.6,@dynamic-labs/sdk-api-core,0.255.0,OK,overall,0,0,,GitHub Actions,True,False,12.8
+2026-12-23T16:46:20Z,2026-12-23T15:45:27Z,60.9,@cubejs-client/core,1.8.47,OK,line,0,0,,GitHub Actions,True,True,12.8
