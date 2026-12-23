@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	f0ef5e0f4c	2026-12-23T08:52:53.856Z
-@supabase/cli-linux-x64-musl	f0ef5e0f4c	2026-12-23T08:52:55.091Z
+@supabase/cli-linux-x64	52d681232b	2026-12-23T11:09:44.845Z
+@supabase/cli-linux-x64-musl	52d681232b	2026-12-23T11:11:07.609Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	37b187faf3	2026-12-16T10:45:04.389Z
 @supabase/postgrest-js	d56398f550	2026-12-21T13:10:24.158Z
@@ -2934,7 +2934,7 @@
 @univerjs-pro/exchange-client	7664277ddc	2026-12-16T07:46:59.643Z
 @univerjs-pro/pivot-cache	6f4240397c	2026-11-27T08:52:51Z
 @univerjs-pro/sheets-exchange-client	7664277ddc	2026-12-16T07:46:57.346Z
-@univerjs/sheets-numfmt	7664277ddc	2026-12-16T07:33:22.710Z
+@univerjs/sheets-numfmt	fb2f180881	2026-12-23T11:08:12.318Z
 @univerjs/sheets-numfmt-ui	7664277ddc	2026-12-16T07:36:14.744Z
 @unkey/api	0a7ca8d589	2026-12-09T17:55:51.455Z
 @unlighthouse/cli	71fcc1c8c8	2026-11-27T08:52:51Z
@@ -3020,7 +3020,7 @@
 @vue-flow/background	e4fafcf5f3	2026-11-27T08:52:51Z
 @vue-flow/core	6c13ebfbff	2026-11-27T08:52:51Z
 @vue-leaflet/vue-leaflet	d2d5f293eb	2026-11-27T08:52:51Z
-@vue-macros/common	bfb0034461	2026-12-23T10:08:47.431Z
+@vue-macros/common	e936cbdfb2	2026-12-23T11:13:09.916Z
 @vue-macros/short-vmodel	b712dd6c9c	2026-11-27T08:52:51Z
 @vue/apollo-composable	3a12f18f07	2026-11-29T01:35:38Z
 @vue/babel-helper-vue-jsx-merge-props	315464c71e	2026-11-27T08:52:51Z
@@ -3120,7 +3120,7 @@
 @whatwg-node/cookie-store	7d1f3c88ed	2026-11-27T08:52:51Z
 @whatwg-node/events	d966508858	2026-11-27T08:52:51Z
 @whatwg-node/promise-helpers	f2ad907c4c	2026-11-27T08:52:51Z
-@whatwg-node/server	d9a2b7f881	2026-12-23T09:10:02.091Z
+@whatwg-node/server	509a2bfe64	2026-12-23T11:27:13.304Z
 @wmhilton/crypto-hash	63498e83a9	2026-11-27T08:52:51Z
 @wojtekmaj/date-utils	3de527eb58	2026-11-27T08:52:51Z
 @wojtekmaj/react-daterange-picker	856ec0bef2	2026-11-27T08:52:51Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	e8e18de671	2026-12-21T08:12:34.338Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	d3ed123f55	2026-12-22T17:44:20.097Z
+hyperframes	6f5203c571	2026-12-23T11:03:05.832Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	dd4b9f6109	2026-12-20T15:11:27.108Z
@@ -5373,7 +5373,7 @@ node-gyp-build	c54180f291	2026-11-28T01:43:37Z
 node-gyp-build-optional-packages	42d77b4843	2026-11-28T01:43:37Z
 node-html-better-parser	74033e9aee	2026-11-28T01:43:37Z
 node-html-markdown	0ff4cd303a	2026-11-28T01:43:37Z
-node-html-parser	c0b8690bc3	2026-12-14T00:56:56.615Z
+node-html-parser	7955736153	2026-12-23T10:23:08.616Z
 node-mock-http	0ae94227bd	2026-11-28T01:43:37Z
 node-mocks-http	3819b69441	2026-11-29T01:35:38Z
 node-opcua-alarm-condition	819ccaeb0d	2026-12-22T23:24:42.968Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	7ddcafdfaf	2026-12-18T07:37:46.433Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	78aefcce27	2026-12-23T08:56:23.540Z
+supabase	f316ce6282	2026-12-23T11:17:21.280Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
