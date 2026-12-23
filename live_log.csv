@@ -23193,3 +23193,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T21:32:56Z,2026-12-23T21:15:49Z,17.1,@sanity/runtime-cli,17.30.0-next.g5246c05,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-23T21:33:00Z,2026-12-23T21:14:36Z,18.4,@e18e/eslint-plugin,0.9.0-pre.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T21:33:00Z,2026-12-23T21:27:32Z,5.5,@openai/codex-responses-api-proxy,0.181.0-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T21:45:29Z,2026-12-23T21:31:58Z,13.5,update-browserslist-db,1.4.1,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T21:45:29Z,2026-12-23T20:44:26Z,61.1,@muse-code/sdk,1.5.5,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T21:45:30Z,2026-12-23T20:39:16Z,66.2,@vercel/cli-support,69.10.0-snapshot-bfa3f5de5581,OK,line,0,0,,GitHub Actions,True,False,12.8
+2026-12-23T21:45:30Z,2026-12-23T21:16:13Z,29.3,@vercel/cli-support,69.10.0,OK,line,0,0,,GitHub Actions,True,False,12.8
+2026-12-23T21:45:30Z,2026-12-23T20:45:26Z,60.1,@aparajita/capacitor-biometric-auth,11.0.0,OK,overall,0,0,,ckgaparajita,False,False,12.8
+2026-12-23T21:45:30Z,2026-12-23T20:53:29Z,52.0,@hyperjump/json-schema-formats,1.2.1,OK,line,0,0,,jason.desrosiers,False,False,12.8
+2026-12-23T21:45:31Z,2026-12-23T20:33:08Z,72.4,@astryxdesign/cli,0.7.34-canary.ge3bcce7,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T21:45:31Z,2026-12-23T21:38:10Z,7.3,@astryxdesign/cli,0.7.34-canary.g0a89921,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T21:45:32Z,2026-12-23T21:37:34Z,8.0,extract-css,4.0.0-rc.3,OK,overall,0,0,,jonkemp,False,False,12.8
+2026-12-23T21:45:32Z,2026-12-23T21:40:15Z,5.3,inline-css,5.0.0-rc.3,OK,overall,0,0,,jonkemp,False,False,12.8
+2026-12-23T21:45:33Z,2026-12-23T21:01:41Z,43.9,node-opcua-alarm-condition,2.198.4,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T21:45:33Z,2026-12-23T21:01:38Z,43.9,node-opcua-pseudo-session,2.198.4,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T21:45:35Z,2026-12-23T21:02:07Z,43.5,node-opcua-client,2.198.4,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T21:45:37Z,2026-12-23T21:03:39Z,42.0,node-opcua-server,2.198.4,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T21:45:38Z,2026-12-23T21:29:46Z,15.9,@materializeinc/sql-pretty,26.57.0-dev.0.26146,OK,line,0,0,,def-,False,False,12.8
+2026-12-23T21:45:39Z,2026-12-23T21:02:08Z,43.5,node-opcua-client-proxy,2.198.4,OK,line,0,0,,GitHub Actions,True,True,12.8
