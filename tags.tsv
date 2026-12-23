@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	2d4fb9fc27	2026-12-23T04:39:26.991Z
+@astryxdesign/cli	46248e9a61	2026-12-23T05:34:34.288Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1037,7 +1037,7 @@
 @gar/promise-retry	8a9376301d	2026-11-27T05:00:24Z
 @gatsbyjs/reach-router	dfccf26693	2026-11-27T05:00:24Z
 @gatsbyjs/webpack-hot-middleware	096fff135d	2026-11-27T05:00:24Z
-@generaltranslation/api	2c2989e19a	2026-12-19T06:30:06.033Z
+@generaltranslation/api	a9b429ac37	2026-12-23T05:40:10.704Z
 @genspark/cli	7729b3cceb	2026-12-21T13:44:29.087Z
 @getpaseo/client	f510b0fff5	2026-11-27T17:47:40Z
 @getpaseo/server	f510b0fff5	2026-11-27T18:02:06Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	e15e3b2efb	2026-12-22T06:16:54.760Z
+@ionic/angular	ebd3dae639	2026-12-23T06:15:29.548Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1341,7 +1341,7 @@
 @lovable.dev/vite-plugin-dev-server-bridge	8054bcdb0d	2026-12-15T16:49:43.810Z
 @lovable.dev/vite-tanstack-config	c851f71499	2026-12-19T20:20:11.876Z
 @lucide/angular	5dc2bdcee0	2026-11-28T06:08:14Z
-@lucide/vue	29e218ab06	2026-12-22T06:10:58.623Z
+@lucide/vue	020a06386e	2026-12-23T06:14:03.769Z
 @lukeed/uuid	8ba95b50ef	2026-11-29T01:35:38Z
 @lwc/babel-plugin-component	b244cd2ef6	2026-12-17T12:25:12.347Z
 @lwc/engine-server	ccd22afd59	2026-12-17T12:24:26.222Z
@@ -1608,7 +1608,7 @@
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
 @oclif/plugin-plugins	1d92225247	2026-12-19T08:20:53.100Z
-@oclif/plugin-update	e43e210302	2026-12-20T02:47:40.296Z
+@oclif/plugin-update	9c19557431	2026-12-23T05:47:45.818Z
 @oclif/test	aa16173b23	2026-11-27T05:00:24Z
 @octokit/auth-action	470ddfb862	2026-11-29T01:35:38Z
 @octokit/auth-token	d116c77fe0	2026-11-27T05:00:24Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	0d5a74064b	2026-12-22T14:01:57.548Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	92f8e3793e	2026-12-23T04:42:50.980Z
+@prisma/orm-family-sql	6b919d589d	2026-12-23T06:00:35.044Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -1834,7 +1834,7 @@
 @protobufjs/eventemitter	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/fetch	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/path	0fff78a841	2026-11-27T08:52:51Z
-@pulumi/docker-build	c72af5cacc	2026-12-22T20:25:36.747Z
+@pulumi/docker-build	85da4c145d	2026-12-23T06:19:00.553Z
 @pushforge/builder	049f1cb6f1	2026-11-27T08:52:51Z
 @qdrant/openapi-typescript-fetch	6abaa09dce	2026-11-27T08:52:51Z
 @quasar/vite-plugin	3de527eb58	2026-11-27T08:52:51Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	33b48a78a7	2026-12-23T02:48:34.439Z
+@renovatebot/base-image	e3eb565f60	2026-12-23T05:51:50.925Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2006,7 +2006,7 @@
 @rollup/plugin-typescript	bd1ad5a7f9	2026-12-10T12:20:53.718Z
 @rollup/plugin-yaml	3939af18b8	2026-12-04T12:38:10Z
 @ronradtke/react-native-markdown-display	e5283e6ea6	2026-11-27T08:52:51Z
-@rsbuild/core	9633d09c36	2026-12-17T03:34:05.563Z
+@rsbuild/core	4e95fe5f79	2026-12-23T05:55:49.159Z
 @rsbuild/plugin-babel	ec7d28a0ca	2026-11-27T08:52:51Z
 @rsbuild/plugin-react	d69268675b	2026-11-27T08:52:51Z
 @rsbuild/plugin-sass	f565c4cc4d	2026-12-01T10:36:44Z
@@ -2136,7 +2136,7 @@
 @shanghaikid/parquetjs	dac7ca7c61	2026-11-29T01:35:38Z
 @shikijs/markdown-it	092ec06322	2026-12-22T13:44:41.316Z
 @shopify/admin-api-client	8ba95b50ef	2026-11-27T08:52:51Z
-@shopify/cli	c07ca6a2e4	2026-12-22T06:18:59.753Z
+@shopify/cli	86c31729c7	2026-12-23T06:17:47.532Z
 @shopify/eslint-plugin	2c218eebda	2026-11-29T01:35:38Z
 @shopify/graphql-client	8ba95b50ef	2026-11-27T08:52:51Z
 @shopify/liquid-html-parser	6cea8f700e	2026-12-14T19:30:52.950Z
@@ -5038,7 +5038,7 @@ lru-cache	cde0711cba	2026-12-22T06:12:34.932Z
 lru-memoizer	ada7a57f4e	2026-11-29T01:35:38Z
 lru-queue	32e66ce198	2026-11-27T18:37:23Z
 lru.min	5b4584953b	2026-11-27T18:37:23Z
-lucide-react	e950b7a2dc	2026-12-22T06:12:02.856Z
+lucide-react	a923672e98	2026-12-23T06:14:59.177Z
 luxon	83c1cab065	2026-11-27T18:37:23Z
 lws-body-parser	246b46aea8	2026-11-27T18:37:23Z
 lws-compress	97aac7ab45	2026-11-27T18:37:23Z
@@ -5792,7 +5792,7 @@ rc-image	c2b3616e77	2026-11-29T01:35:38Z
 rc-picker	7fc17f54c0	2026-11-28T01:43:37Z
 rc-util	b22b934827	2026-11-28T01:43:37Z
 rc9	2d66efedb7	2026-11-28T01:43:37Z
-rdfxml-streaming-parser	4b3291d985	2026-11-28T01:43:37Z
+rdfxml-streaming-parser	be57a6c21b	2026-12-23T06:04:43.777Z
 re-reselect	8795968f77	2026-12-18T17:55:12.765Z
 reachdown	f24908651f	2026-11-28T01:43:37Z
 react	b2cde5bdaf	2026-12-22T16:21:54.837Z

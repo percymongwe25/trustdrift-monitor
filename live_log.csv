@@ -22529,3 +22529,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T06:03:15Z,2026-12-23T04:07:50Z,115.4,@react-native/asset-utils,0.90.0-nightly-20261223-c6d47f8c7,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-23T06:03:15Z,2026-12-23T04:08:35Z,114.7,@react-native/jest-preset,0.90.0-nightly-20261223-c6d47f8c7,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-23T06:03:15Z,2026-12-23T05:44:37Z,18.6,slate-react,0.148.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T06:33:06Z,2026-12-23T06:14:59Z,18.1,lucide-react,1.96.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T06:33:07Z,2026-12-23T05:55:49Z,37.3,@rsbuild/core,2.4.0-rc.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T06:33:08Z,2026-12-23T06:19:00Z,14.1,@pulumi/docker-build,0.1.0-alpha.1798005521,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T06:33:08Z,2026-12-23T06:14:03Z,19.1,@lucide/vue,1.96.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T06:33:09Z,2026-12-23T05:47:45Z,45.4,@oclif/plugin-update,5.0.21,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T06:33:10Z,2026-12-23T06:17:47Z,15.4,@shopify/cli,0.0.0-nightly-20261223061115,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T06:33:23Z,2026-12-23T05:51:50Z,41.5,@renovatebot/base-image,14.18.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T06:33:23Z,2026-12-23T05:40:10Z,53.2,@generaltranslation/api,12.2.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T06:33:23Z,2026-12-23T05:34:34Z,58.8,@astryxdesign/cli,0.7.34-canary.g8cbe409,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T06:33:25Z,2026-12-23T06:15:29Z,17.9,@ionic/angular,9.1.2-nightly.20261223,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T06:33:26Z,2026-12-23T06:04:43Z,28.7,rdfxml-streaming-parser,3.3.1,OK,line,0,0,,rubensworks,False,False,30.1
+2026-12-23T06:33:27Z,2026-12-23T06:00:35Z,32.9,@prisma/orm-family-sql,8.1.0-dev.4,OK,line,0,0,,GitHub Actions,True,True,30.1
