@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	fc20e501d4	2026-12-23T18:42:21.786Z
+@astryxdesign/cli	a8dcfa92af	2026-12-23T19:33:08.441Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -268,13 +268,13 @@
 @aws-sdk/client-bedrock-runtime	fdd41e6ce3	2026-12-23T19:50:11.088Z
 @aws-sdk/client-cloudformation	fe33329095	2026-12-22T19:50:31.890Z
 @aws-sdk/client-cloudfront	4da68c6339	2026-12-22T19:52:32.093Z
-@aws-sdk/client-cloudtrail	86d61857bc	2026-12-22T19:51:37.562Z
+@aws-sdk/client-cloudtrail	ed15230479	2026-12-23T19:49:32.618Z
 @aws-sdk/client-cloudwatch	8962144698	2026-12-22T19:51:07.888Z
 @aws-sdk/client-cloudwatch-logs	e4e499c69e	2026-12-22T19:51:09.174Z
 @aws-sdk/client-codebuild	ed15230479	2026-12-23T19:48:08.544Z
 @aws-sdk/client-cognito-identity	86d61857bc	2026-12-22T19:51:50.736Z
 @aws-sdk/client-cognito-identity-provider	86d61857bc	2026-12-22T19:52:52.177Z
-@aws-sdk/client-config-service	86d61857bc	2026-12-22T19:50:56.546Z
+@aws-sdk/client-config-service	ed15230479	2026-12-23T19:51:54.517Z
 @aws-sdk/client-dynamodb	86d61857bc	2026-12-22T19:51:15.223Z
 @aws-sdk/client-ec2	3ec58356a7	2026-12-22T19:56:37.305Z
 @aws-sdk/client-ecr	86d61857bc	2026-12-22T19:52:31.685Z
@@ -289,7 +289,7 @@
 @aws-sdk/client-lambda	e4e499c69e	2026-12-22T19:52:16.316Z
 @aws-sdk/client-personalize-events	882194d507	2026-12-23T19:54:07.820Z
 @aws-sdk/client-rds	64065514a7	2026-12-23T19:52:22.552Z
-@aws-sdk/client-s3	1df61ce7a6	2026-12-22T19:50:20.790Z
+@aws-sdk/client-s3	a1f4bc87b2	2026-12-23T19:52:07.136Z
 @aws-sdk/client-scheduler	fdd41e6ce3	2026-12-23T19:53:27.235Z
 @aws-sdk/client-secrets-manager	86d61857bc	2026-12-22T19:54:42.843Z
 @aws-sdk/client-ses	8962144698	2026-12-22T19:58:50.850Z
@@ -304,7 +304,7 @@
 @aws-sdk/client-textract	c5bf46ed72	2026-12-23T19:59:35.846Z
 @aws-sdk/credential-provider-http	2bbccd9e08	2026-12-17T19:49:16.396Z
 @aws-sdk/credential-provider-sso	d2a64501a2	2026-12-17T19:51:50.132Z
-@aws-sdk/dsql-signer	f2ecb124de	2026-12-22T19:48:22.680Z
+@aws-sdk/dsql-signer	fdd41e6ce3	2026-12-23T19:46:27.168Z
 @aws-sdk/endpoint-cache	f12b740005	2026-11-29T01:35:38Z
 @aws-sdk/middleware-logger	4a255ce015	2026-12-17T19:50:11.813Z
 @aws-sdk/middleware-sdk-api-gateway	ef36e69445	2026-12-17T19:50:57.077Z
@@ -1601,7 +1601,7 @@
 @nuxt/vite-server	ab9cfaad73	2026-12-15T23:47:27.508Z
 @nuxtjs/eslint-config	aa2e535413	2026-11-29T01:35:38Z
 @nuxtjs/eslint-module	f97c2cc858	2026-11-27T05:00:24Z
-@nx/angular	0476493307	2026-12-22T23:27:10.753Z
+@nx/angular	53ea027022	2026-12-23T20:03:38.743Z
 @nx/eslint-plugin	9c2718dc80	2026-12-23T19:11:04.567Z
 @nx/webpack	53ea027022	2026-12-23T19:59:10.689Z
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	33124e6907	2026-12-21T11:12:31.887Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	8ce3495141	2026-12-23T16:30:48.094Z
+@openai/codex-responses-api-proxy	32aa7e7ad2	2026-12-23T19:42:36.226Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	bfd4b99917	2026-12-23T11:37:32.565Z
+@renovatebot/base-image	932f27d120	2026-12-23T19:34:25.899Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2532,7 +2532,7 @@
 @thednp/event-listener	2872c2eec4	2026-12-07T18:42:22Z
 @theme-ui/color-modes	5ab52af91a	2026-11-27T08:52:51Z
 @theme-ui/css	5ab52af91a	2026-11-27T08:52:51Z
-@thi.ng/arrays	0221e0b4c7	2026-12-16T12:40:42.312Z
+@thi.ng/arrays	87fe6ecc28	2026-12-23T19:50:02.848Z
 @tinyhttp/cookie	8a479df19c	2026-11-29T11:52:03Z
 @tinyhttp/cookie-signature	8a479df19c	2026-11-27T08:52:51Z
 @tinyhttp/logger	5ce6d7513a	2026-11-27T08:52:51Z
@@ -2596,12 +2596,12 @@
 @tsparticles/plugin-rgb-color	af9fbb7139	2026-11-29T01:35:38Z
 @tsparticles/shape-image	2d6b40b5d9	2026-11-27T08:52:51Z
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
-@turbo/darwin-64	c8e07c7e78	2026-12-22T05:44:17.333Z
+@turbo/darwin-64	224b18772e	2026-12-23T19:35:17.823Z
 @turbo/darwin-arm64	224b18772e	2026-12-23T19:37:27.564Z
 @turbo/linux-64	224b18772e	2026-12-23T19:35:34.021Z
 @turbo/linux-arm64	c8e07c7e78	2026-12-22T05:43:39.826Z
-@turbo/windows-64	c8e07c7e78	2026-12-22T05:44:48.033Z
-@turbo/windows-arm64	c8e07c7e78	2026-12-22T05:43:54.613Z
+@turbo/windows-64	224b18772e	2026-12-23T19:39:53.529Z
+@turbo/windows-arm64	224b18772e	2026-12-23T19:36:31.649Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
 @turnkey/api-key-stamper	bce9265b4b	2026-12-04T21:11:09Z
 @turnkey/http	1478b84b1d	2026-12-04T21:09:16Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	de6b0de924	2026-12-21T21:47:21.279Z
-@vercel/cli-support	76f5ebb1a5	2026-12-23T18:40:14.763Z
+@vercel/cli-support	92bff6ed92	2026-12-23T19:36:08.455Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	4bd698513c	2026-12-22T20:55:38.640Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -3278,7 +3278,7 @@ appium-remote-debugger	6639612b09	2026-12-23T15:38:41.362Z
 appium-uiautomator2-server	301e700877	2026-12-23T13:34:35.552Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
-apps	2ef4501a81	2026-12-23T17:48:37.464Z
+apps	0e696998e4	2026-12-23T19:11:22.918Z
 archiver-zip-encrypted	0ff4cd303a	2026-11-29T01:35:38Z
 archy	b642f7bd9c	2026-11-27T08:52:51Z
 arg	d1e793fb35	2026-11-29T01:35:38Z
@@ -4091,7 +4091,7 @@ eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
 eslint-config-standard	ed8744433b	2026-11-27T18:37:23Z
 eslint-config-standard-jsx	2fac17364a	2026-11-27T18:37:23Z
-eslint-config-turbo	ef2c642c67	2026-12-22T05:46:26.529Z
+eslint-config-turbo	7e4706941c	2026-12-23T19:35:56.710Z
 eslint-config-universe	fb253037da	2026-12-09T22:11:37.221Z
 eslint-config-xo	6a5a71c0f3	2026-12-12T22:46:41.461Z
 eslint-config-xo-react	410c6d5e26	2026-11-27T18:37:23Z
@@ -4128,7 +4128,7 @@ eslint-plugin-cypress	0765a9e1d8	2026-12-15T02:56:17.387Z
 eslint-plugin-deprecation	b2ff36ba03	2026-11-29T01:35:38Z
 eslint-plugin-diff	7e3a8a65c2	2026-11-29T01:35:38Z
 eslint-plugin-drizzle	d2e998de91	2026-11-27T18:37:23Z
-eslint-plugin-ember	da3a4107fc	2026-12-23T16:49:25.355Z
+eslint-plugin-ember	872f1c306d	2026-12-23T19:48:06.924Z
 eslint-plugin-es	90147a7ff5	2026-11-27T18:37:23Z
 eslint-plugin-es-x	3ed7627c3f	2026-11-27T18:37:23Z
 eslint-plugin-eslint-comments	6b4da2a274	2026-11-29T01:35:38Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	e8e18de671	2026-12-21T08:12:34.338Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	4111e298a2	2026-12-23T13:18:35.006Z
+hyperframes	fee989e413	2026-12-23T18:42:31.934Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	dd4b9f6109	2026-12-20T15:11:27.108Z
@@ -6671,10 +6671,10 @@ ttest	1e2a2dc6ff	2026-11-28T01:43:37Z
 ttl	551f503d8e	2026-11-28T01:43:37Z
 tunnel	84ecd06228	2026-11-28T01:43:37Z
 tunnel-agent	cca4616641	2026-11-28T01:43:37Z
-turbo	403b013651	2026-12-22T05:45:35.770Z
+turbo	77ddf6ad46	2026-12-23T19:36:37.044Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
-turbo-ignore	ef2c642c67	2026-12-22T05:43:36.413Z
+turbo-ignore	7e4706941c	2026-12-23T19:36:10.722Z
 turbo-linux-64	365fe55447	2026-11-28T01:43:37Z
 turbo-linux-arm64	365fe55447	2026-11-29T01:35:38Z
 turbo-windows-64	365fe55447	2026-11-28T01:43:37Z

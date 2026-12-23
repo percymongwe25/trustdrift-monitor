@@ -23139,3 +23139,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T20:03:19Z,2026-12-23T19:37:27Z,25.9,@turbo/darwin-arm64,2.11.18-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-23T20:03:19Z,2026-12-23T19:50:36Z,12.7,@aws-sdk/client-kendra,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
 2026-12-23T20:03:20Z,2026-12-23T19:48:08Z,15.2,@aws-sdk/client-codebuild,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-23T20:32:43Z,2026-12-23T19:52:07Z,40.6,@aws-sdk/client-s3,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-23T20:32:52Z,2026-12-23T19:36:37Z,56.3,turbo,2.11.18-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:32:55Z,2026-12-23T18:42:31Z,110.4,hyperframes,0.10.66,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:32:56Z,2026-12-23T19:36:10Z,56.8,turbo-ignore,2.11.18-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:32:57Z,2026-12-23T19:12:20Z,80.6,@nx/angular,24.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:32:57Z,2026-12-23T19:45:47Z,47.2,@nx/angular,24.2.0-canary.20261223-e04e8bd,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:32:57Z,2026-12-23T20:03:38Z,29.3,@nx/angular,24.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:33:00Z,2026-12-23T19:49:32Z,43.5,@aws-sdk/client-cloudtrail,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-23T20:33:00Z,2026-12-23T19:35:56Z,57.1,eslint-config-turbo,2.11.18-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:33:00Z,2026-12-23T19:39:53Z,53.1,@turbo/windows-64,2.11.18-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:33:00Z,2026-12-23T19:35:17Z,57.7,@turbo/darwin-64,2.11.18-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:33:01Z,2026-12-23T19:36:31Z,56.5,@turbo/windows-arm64,2.11.18-canary.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:33:01Z,2026-12-23T19:42:36Z,50.4,@openai/codex-responses-api-proxy,0.181.0-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:33:01Z,2026-12-23T19:11:22Z,81.6,apps,0.0.1-beta.160,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-23T20:33:03Z,2026-12-23T19:50:02Z,43.0,@thi.ng/arrays,2.14.29,OK,line,0,0,,thi.ng,False,False,30.0
+2026-12-23T20:33:03Z,2026-12-23T19:51:54Z,41.2,@aws-sdk/client-config-service,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-23T20:33:04Z,2026-12-23T19:34:25Z,58.6,@renovatebot/base-image,14.18.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:33:04Z,2026-12-23T19:36:08Z,56.9,@vercel/cli-support,69.9.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-23T20:33:04Z,2026-12-23T19:33:08Z,59.9,@astryxdesign/cli,0.7.34-canary.g5a8b29e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T20:33:06Z,2026-12-23T19:46:27Z,46.7,@aws-sdk/dsql-signer,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-23T20:33:06Z,2026-12-23T19:48:06Z,45.0,eslint-plugin-ember,13.12.0,OK,line,0,0,,GitHub Actions,True,True,30.0
