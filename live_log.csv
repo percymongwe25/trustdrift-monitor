@@ -23224,3 +23224,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T22:33:13Z,2026-12-23T22:25:21Z,7.9,@limrun/api,0.106.0,OK,overall,0,0,,GitHub Actions,True,True,30.2
 2026-12-23T22:33:14Z,2026-12-23T21:46:53Z,46.4,node-opcua-client,2.198.5,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-23T22:33:16Z,2026-12-23T21:48:50Z,44.4,node-opcua-server,2.198.5,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-23T23:02:49Z,2026-12-23T22:55:48Z,7.0,@openclaw/brave-plugin,2026.12.19,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:02:49Z,2026-12-23T22:10:21Z,52.5,@nuxt/nitro-server,5.0.0-alpha.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:02:50Z,2026-12-23T22:10:18Z,52.5,@nuxt/vite-server,5.0.0-alpha.1,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:02:50Z,2026-12-23T22:42:23Z,20.4,@mastra/pg,1.42.0-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:02:50Z,2026-12-23T22:31:48Z,31.0,@pulumi/docker-build,0.1.0-alpha.1798063731,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:02:50Z,2026-12-23T22:47:42Z,15.1,mastra,1.45.0-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
