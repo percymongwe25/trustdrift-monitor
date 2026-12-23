@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	6e6c31e345	2026-12-23T09:44:11.391Z
+@astryxdesign/cli	dc7993c830	2026-12-23T10:37:43.582Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	36dcaf314e	2026-12-23T09:50:54.603Z
+@graphql-hive/cli	4c4eaadeb7	2026-12-23T10:07:57.816Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	e0a0326d22	2026-12-22T20:32:51.105Z
 @graphql-tools/graphql-tag-pluck	13193d44e8	2026-12-20T19:32:19.114Z
@@ -1431,12 +1431,12 @@
 @microsoft/fast-colors	5b1b77c2d6	2026-11-27T05:00:24Z
 @microsoft/fetch-event-source	144c6bd50b	2026-11-27T05:00:24Z
 @microsoft/kiota-serialization-json	fcbc166e19	2026-12-16T00:56:45.607Z
-@microsoft/m365-spec-parser	f34b934b23	2026-12-23T08:19:27.931Z
-@microsoft/m365agentstoolkit-cli	01725d97df	2026-12-23T08:22:12.683Z
+@microsoft/m365-spec-parser	0356bee3d9	2026-12-23T10:19:57.433Z
+@microsoft/m365agentstoolkit-cli	88da4b741e	2026-12-23T10:23:03.657Z
 @microsoft/microsoft-graph-client	4ecd46e1db	2026-11-27T05:00:24Z
 @microsoft/recognizers-text-date-time	65c8f5065e	2026-11-27T05:00:24Z
 @microsoft/sp-image-helper	88f62e0a3f	2026-11-27T05:00:24Z
-@microsoft/teamsfx-api	a183c6e517	2026-12-23T08:22:15.142Z
+@microsoft/teamsfx-api	77c14e839e	2026-12-23T10:21:31.265Z
 @microsoft/tsdoc	cab2782eb7	2026-11-27T05:00:24Z
 @microsoft/tsdoc-config	850d648b90	2026-11-27T05:00:24Z
 @microsoft/vally-cli	b2f66bbf69	2026-12-10T23:02:54.062Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	0d5a74064b	2026-12-22T14:01:57.548Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	95162984a2	2026-12-23T08:36:57.397Z
+@prisma/orm-family-sql	e46a4362bb	2026-12-23T10:19:04.293Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -2009,7 +2009,7 @@
 @rsbuild/core	4e95fe5f79	2026-12-23T05:55:49.159Z
 @rsbuild/plugin-babel	ec7d28a0ca	2026-11-27T08:52:51Z
 @rsbuild/plugin-react	d69268675b	2026-11-27T08:52:51Z
-@rsbuild/plugin-sass	f565c4cc4d	2026-12-01T10:36:44Z
+@rsbuild/plugin-sass	46f723c6a8	2026-12-23T10:31:14.356Z
 @rsbuild/plugin-svgr	86e9ec58a3	2026-12-11T06:37:33.532Z
 @rsbuild/plugin-vue	d5e815a27a	2026-11-27T08:52:51Z
 @rsdoctor/rspack-plugin	176e97fc45	2026-12-08T09:09:10Z
@@ -4607,7 +4607,7 @@ http-cookie-agent	7efb6a87af	2026-12-17T06:05:31.376Z
 http-deceiver	8d484fba7b	2026-11-27T18:37:23Z
 http-encoding	4492737c0e	2026-11-27T18:37:23Z
 http-errors	8ba95b50ef	2026-11-27T18:37:23Z
-http-graceful-shutdown	90147a7ff5	2026-12-22T05:20:31.076Z
+http-graceful-shutdown	37749f3688	2026-12-23T10:10:05.384Z
 http-headers	d6a3a85be4	2026-11-29T01:35:38Z
 http-https	b642f7bd9c	2026-11-27T18:37:23Z
 http-link-header	0ff4cd303a	2026-11-30T22:10:51Z
@@ -5354,7 +5354,7 @@ ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
 nitro	a6fffa87b6	2026-12-21T15:51:27.547Z
-nitro-nightly	59f9d25806	2026-12-22T22:29:05.433Z
+nitro-nightly	d3708ccc16	2026-12-23T10:06:55.222Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
 nock	f321708ea8	2026-11-28T14:16:18Z

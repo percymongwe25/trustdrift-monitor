@@ -22673,3 +22673,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T10:32:45Z,2026-12-23T10:10:49Z,21.9,@solana/subscribable,8.8.0-canary-20261223100355,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T10:32:45Z,2026-12-23T10:11:32Z,21.2,@solana/rpc-transport-http,8.8.0-canary-20261223100355,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T10:32:46Z,2026-12-23T09:54:36Z,38.2,@bull-board/api,9.15.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T11:02:45Z,2026-12-23T10:31:14Z,31.5,@rsbuild/plugin-sass,2.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T11:02:45Z,2026-12-23T10:10:05Z,52.7,http-graceful-shutdown,4.1.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-23T11:02:45Z,2026-12-23T10:07:57Z,54.8,@graphql-hive/cli,0.70.3-rc-20261223100354-eafeae4a0440d951150bbcd1301761b578f83baa,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T11:02:48Z,2026-12-23T10:21:31Z,41.3,@microsoft/teamsfx-api,0.24.6-alpha.28933a9d33.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-23T11:02:49Z,2026-12-23T10:19:57Z,42.9,@microsoft/m365-spec-parser,0.3.6-alpha.28933a9d33.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-23T11:02:49Z,2026-12-23T10:37:43Z,25.1,@astryxdesign/cli,0.7.34-canary.g61fd4a7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T11:02:50Z,2026-12-23T10:23:03Z,39.8,@microsoft/m365agentstoolkit-cli,1.1.21-alpha.28933a9d33.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-23T11:02:51Z,2026-12-23T10:06:55Z,55.9,nitro-nightly,3.0.1-20261223-100135-da91b3a4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T11:02:56Z,2026-12-23T10:19:04Z,43.9,@prisma/orm-family-sql,8.1.0-dev.7,OK,line,0,0,,GitHub Actions,True,True,30.0
