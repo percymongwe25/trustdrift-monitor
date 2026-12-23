@@ -22755,3 +22755,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T13:33:00Z,2026-12-23T13:29:22Z,3.6,@ariakit/react-components,0.8.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T13:33:00Z,2026-12-23T13:26:26Z,6.6,@ariakit/react-store,0.1.15,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T13:33:00Z,2026-12-23T13:27:11Z,5.8,@ariakit/react-utils,0.2.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T14:02:45Z,2026-12-23T13:05:37Z,57.1,@graphql-yoga/plugin-defer-stream,4.2.1-rc-20261223130132-728cb3fd506a27c190bac0a5607b5c5c4c9a4071,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T14:02:45Z,2026-12-23T13:11:08Z,51.6,@graphql-yoga/plugin-defer-stream,4.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T14:02:46Z,2026-12-23T13:21:58Z,40.8,appium-uiautomator2-server,11.9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T14:02:46Z,2026-12-23T13:34:35Z,28.2,appium-uiautomator2-server,11.9.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T14:02:47Z,2026-12-23T13:13:43Z,49.1,@openai/codex-responses-api-proxy,0.181.0-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T14:02:47Z,2026-12-23T13:27:03Z,35.7,@deepseek-ai/cordis-plugin-loader,1.2.2-alpha.3,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-23T14:02:48Z,2026-12-23T13:56:40Z,6.1,@cubejs-client/core,1.6.80,OK,line,0,0,,GitHub Actions,True,True,30.0

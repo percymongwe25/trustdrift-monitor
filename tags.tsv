@@ -680,7 +680,7 @@
 @ctrl/tinycolor	9ebec2dc19	2026-11-29T01:35:38Z
 @cubejs-backend/api-gateway	ba1994e54c	2026-11-27T17:12:53Z
 @cubejs-backend/server	ba1994e54c	2026-11-27T17:13:12Z
-@cubejs-client/core	01f14384d1	2026-12-21T16:36:30.855Z
+@cubejs-client/core	e756f958bb	2026-12-23T13:56:40.774Z
 @cucumber/gherkin	e297191238	2026-12-19T18:11:14.337Z
 @currents/mcp	c3651a1299	2026-11-27T05:00:24Z
 @cush/relative	b642f7bd9c	2026-11-27T05:00:24Z
@@ -730,7 +730,7 @@
 @daytonaio/api-client	f5829b6460	2026-12-17T09:27:55.216Z
 @daytonaio/toolbox-api-client	c41689dae0	2026-12-17T09:26:32.950Z
 @deck.gl/json	28595ab766	2026-12-22T04:46:18.577Z
-@deepseek-ai/cordis-plugin-loader	a507dc1d9b	2026-12-23T09:41:01.409Z
+@deepseek-ai/cordis-plugin-loader	2c1ce12702	2026-12-23T13:27:03.665Z
 @deepseek-ai/dsh-agent-preset	5eadd70e66	2026-12-23T08:32:55.738Z
 @deepseek-ai/dsh-agent-presets	a3398f4874	2026-11-27T05:00:24Z
 @deepseek-ai/dsh-api-gateway	22f227b685	2026-12-23T08:33:34.218Z
@@ -1092,7 +1092,7 @@
 @graphql-tools/graphql-tag-pluck	13193d44e8	2026-12-20T19:32:19.114Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
-@graphql-yoga/plugin-defer-stream	06e494bf58	2026-12-23T12:35:50.465Z
+@graphql-yoga/plugin-defer-stream	a155005864	2026-12-23T13:11:08.604Z
 @groundcover/browser	5ba8ec6d8a	2026-11-27T05:00:24Z
 @gtm-support/vue-gtm	221679f80f	2026-11-27T05:00:24Z
 @guanmingchiu/sqlparser-ts	0d4f5124ed	2026-11-29T01:35:38Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	33124e6907	2026-12-21T11:12:31.887Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	d8465ec43f	2026-12-23T11:22:55.324Z
+@openai/codex-responses-api-proxy	ecd3f1685e	2026-12-23T13:13:43.571Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	270ffb45e9	2026-12-22T09:28:23.004Z
-appium-uiautomator2-server	0f85d31ee0	2026-12-23T08:10:57.359Z
+appium-uiautomator2-server	301e700877	2026-12-23T13:34:35.552Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	816f4cf4eb	2026-12-22T11:04:56.002Z
