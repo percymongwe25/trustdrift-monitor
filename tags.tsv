@@ -2359,7 +2359,7 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	6c7a5ded91	2026-12-23T13:57:25.243Z
+@supabase/cli-linux-x64	3073c84acc	2026-12-23T16:03:49.828Z
 @supabase/cli-linux-x64-musl	6c7a5ded91	2026-12-23T13:56:23.606Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	60a02b4f2c	2026-12-23T13:20:51.188Z
