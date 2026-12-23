@@ -22547,3 +22547,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T08:02:45Z,2026-12-23T07:28:03Z,34.7,typescript-native-bridge,6.0.3-tsgo.7.1.2.bridge.2,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-23T08:02:46Z,2026-12-23T06:44:34Z,78.2,@astryxdesign/cli,0.7.34-canary.gf14bff9,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-23T08:02:46Z,2026-12-23T07:37:37Z,25.1,@astryxdesign/cli,0.7.34-canary.gbe3fbab,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T08:32:44Z,2026-12-23T08:10:25Z,22.3,@next/env,16.6.0-canary.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T08:32:44Z,2026-12-23T08:20:18Z,12.4,next,16.6.0-canary.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T08:33:05Z,2026-12-23T08:08:21Z,24.7,@next/eslint-plugin-next,16.6.0-canary.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T08:33:05Z,2026-12-23T08:22:12Z,10.9,@microsoft/m365agentstoolkit-cli,1.1.21-beta.2026122308.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-23T08:33:06Z,2026-12-23T07:28:42Z,64.4,@event-driven-io/emmett,1.0.0-rc.3,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T08:33:07Z,2026-12-23T07:29:27Z,63.7,@event-driven-io/emmett-postgresql,1.0.0-rc.3,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T08:33:08Z,2026-12-23T08:28:33Z,4.6,@prisma/orm-family-sql,8.1.0-dev.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T08:33:08Z,2026-12-23T07:53:32Z,39.6,@genspark/cli,1.16.10,OK,line,0,0,,kira.mainfunc.ai,False,False,30.0
+2026-12-23T08:33:08Z,2026-12-23T08:08:49Z,24.3,@channel.io/app-sdk-server,0.49.0,OK,overall,3,1,publisher_new;maint_added,GitHub Actions,True,True,30.0
