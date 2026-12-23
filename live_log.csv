@@ -22726,3 +22726,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T12:32:58Z,2026-12-23T12:32:24Z,0.6,eslint-plugin-react-web-api,5.30.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T12:32:58Z,2026-12-23T12:32:37Z,0.4,eslint-plugin-react-naming-convention,5.30.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T12:32:58Z,2026-12-23T12:06:57Z,26.0,react-tooltip,6.0.15,OK,line,0,0,,danielbarion,False,False,30.0
+2026-12-23T13:02:47Z,2026-12-23T12:57:03Z,5.7,c12,4.0.0-rc.5,OK,line,0,0,,pi0,False,False,30.0
+2026-12-23T13:02:47Z,2026-12-23T12:33:14Z,29.6,eslint-plugin-react-rsc,5.30.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:02:48Z,2026-12-23T12:31:48Z,31.0,@eslint-react/eslint,5.30.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:02:48Z,2026-12-23T12:32:01Z,30.8,eslint-plugin-react-jsx,5.30.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:02:48Z,2026-12-23T12:17:56Z,44.9,@lovable.dev/vite-plugin-dev-server-bridge,1.3.5,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-23T13:02:49Z,2026-12-23T12:34:22Z,28.4,@unocss/config,66.15.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:02:49Z,2026-12-23T12:35:50Z,27.0,@graphql-yoga/plugin-defer-stream,4.2.1-rc-20261223123353-890057ac5182167d8b08b65b2d3812555a0d4cbe,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:02:49Z,2026-12-23T12:33:17Z,29.5,@unocss/cli,66.15.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:02:50Z,2026-12-23T12:33:22Z,29.5,@eslint-react/kit,5.30.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:02:51Z,2026-12-23T12:41:01Z,21.8,@graphql-hive/cli,0.70.3-alpha-20261223123506-a962fb72b717cf9426fe71dd449b2cd6855ee7e3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:02:53Z,2026-12-23T12:42:26Z,20.5,@astryxdesign/cli,0.7.34-canary.g54be0bb,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:02:54Z,2026-12-23T12:50:50Z,12.1,@c15t/react,3.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:02:56Z,2026-12-23T12:51:51Z,11.1,c15t,3.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:02:57Z,2026-12-23T12:34:18Z,28.6,nitro-nightly,3.0.1-20261223-123100-f01cc057,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:03:00Z,2026-12-23T12:46:42Z,16.3,@progress/kendo-theme-default,14.12.1-dev.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:03:01Z,2026-12-23T12:31:37Z,31.4,eslint-plugin-react-debug,5.30.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:03:02Z,2026-12-23T12:50:30Z,12.5,@c15t/nextjs,3.4.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:03:02Z,2026-12-23T12:11:23Z,51.7,@prisma/orm-family-sql,8.1.0-dev.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:03:02Z,2026-12-23T12:59:37Z,3.4,@prisma/orm-family-sql,8.1.0-dev.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:03:02Z,2026-12-23T12:34:39Z,28.4,@unocss/eslint-plugin,66.15.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T13:03:03Z,2026-12-23T12:37:31Z,25.5,@unocss/webpack,66.15.0,OK,line,0,0,,GitHub Actions,True,True,30.0
