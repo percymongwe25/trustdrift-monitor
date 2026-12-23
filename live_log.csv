@@ -23160,3 +23160,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T20:33:04Z,2026-12-23T19:33:08Z,59.9,@astryxdesign/cli,0.7.34-canary.g5a8b29e,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-23T20:33:06Z,2026-12-23T19:46:27Z,46.7,@aws-sdk/dsql-signer,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-23T20:33:06Z,2026-12-23T19:48:06Z,45.0,eslint-plugin-ember,13.12.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T21:02:46Z,2026-12-23T20:34:09Z,28.6,ret,0.8.2,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T21:02:46Z,2026-12-23T20:41:25Z,21.4,@materializeinc/sql-pretty,26.57.0-dev.0.26145,OK,line,0,0,,def-,False,False,30.1
+2026-12-23T21:02:48Z,2026-12-23T19:52:58Z,69.8,@aws-sdk/client-secrets-manager,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-23T21:02:53Z,2026-12-23T19:46:13Z,76.7,@aws-sdk/client-sqs,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-23T21:02:54Z,2026-12-23T19:51:51Z,71.1,@aws-sdk/client-lambda,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-23T21:02:56Z,2026-12-23T19:46:57Z,76.0,@aws-sdk/client-dynamodb,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-23T21:02:57Z,2026-12-23T19:49:15Z,73.7,@aws-sdk/client-cognito-identity,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-23T21:02:58Z,2026-12-23T19:56:22Z,66.6,@aws-sdk/client-ssm,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-23T21:02:58Z,2026-12-23T19:50:48Z,72.2,@aws-sdk/client-kms,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-23T21:02:58Z,2026-12-23T20:00:08Z,62.8,@aws-sdk/client-sesv2,3.1197.0,OK,line,0,0,,aws-sdk-bot,False,False,30.1
+2026-12-23T21:02:59Z,2026-12-23T20:08:16Z,54.7,viem,0.0.0-pr-5992-2e15ee7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-23T21:02:59Z,2026-12-23T20:09:26Z,53.5,viem,0.0.0-pr-5994-36e74d4,OK,line,0,0,,GitHub Actions,True,True,30.1
