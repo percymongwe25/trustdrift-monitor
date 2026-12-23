@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	dc7993c830	2026-12-23T10:37:43.582Z
+@astryxdesign/cli	9202182b2d	2026-12-23T11:34:23.107Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -494,7 +494,7 @@
 @carbon/feature-flags	9bf8521864	2026-12-22T14:32:42.761Z
 @casl/vue	82452de57d	2026-11-27T05:00:24Z
 @catladder/cli	baa12db90e	2026-12-17T06:13:14.604Z
-@cdxgen/safer-exec	1664e228ea	2026-12-23T09:37:19.381Z
+@cdxgen/safer-exec	3c30ec98af	2026-12-23T11:58:03.321Z
 @cedarjs/api-server	bb9d4b1aca	2026-11-27T05:00:24Z
 @cedarjs/auth	37a480e97a	2026-11-27T05:00:24Z
 @cedarjs/auth-clerk-api	45603ea57c	2026-11-27T05:00:24Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	4c4eaadeb7	2026-12-23T10:07:57.816Z
+@graphql-hive/cli	176ba3f92e	2026-12-23T11:29:32.704Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	e0a0326d22	2026-12-22T20:32:51.105Z
 @graphql-tools/graphql-tag-pluck	13193d44e8	2026-12-20T19:32:19.114Z
@@ -1305,7 +1305,7 @@
 @liff/util	bfd5339e42	2026-12-08T02:49:05Z
 @liff/verify-id-token	bfd5339e42	2026-12-08T02:49:04Z
 @likashefqet/react-native-image-zoom	27787c6c11	2026-11-27T05:00:24Z
-@limrun/api	96f6cabe77	2026-12-22T09:11:21.638Z
+@limrun/api	adb36028b1	2026-12-23T11:19:54.357Z
 @lingui/babel-plugin-extract-messages	bcc30215dc	2026-12-11T15:19:35.825Z
 @lingui/babel-plugin-lingui-macro	bcc30215dc	2026-12-11T15:25:26.815Z
 @lingui/cli	bcc30215dc	2026-12-11T15:20:31.002Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	33124e6907	2026-12-21T11:12:31.887Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	3210807028	2026-12-23T09:26:04.947Z
+@openai/codex-responses-api-proxy	d8465ec43f	2026-12-23T11:22:55.324Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	0d5a74064b	2026-12-22T14:01:57.548Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	e46a4362bb	2026-12-23T10:19:04.293Z
+@prisma/orm-family-sql	910df45f37	2026-12-23T11:50:13.252Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	e3eb565f60	2026-12-23T05:51:50.925Z
+@renovatebot/base-image	bfd4b99917	2026-12-23T11:37:32.565Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2929,13 +2929,13 @@
 @uniswap/smart-order-router	569138db3d	2026-11-27T08:52:51Z
 @uniswap/universal-router	0fe1dbf8ec	2026-11-27T08:52:51Z
 @uniswap/universal-router-sdk	8d6525e9f2	2026-11-27T08:52:51Z
-@univerjs-pro/collaboration-client	7664277ddc	2026-12-16T07:46:23.749Z
-@univerjs-pro/docs-exchange-client	7664277ddc	2026-12-16T07:47:21.642Z
-@univerjs-pro/exchange-client	7664277ddc	2026-12-16T07:46:59.643Z
+@univerjs-pro/collaboration-client	fb2f180881	2026-12-23T11:27:10.473Z
+@univerjs-pro/docs-exchange-client	fb2f180881	2026-12-23T11:29:33.644Z
+@univerjs-pro/exchange-client	fb2f180881	2026-12-23T11:26:45.699Z
 @univerjs-pro/pivot-cache	6f4240397c	2026-11-27T08:52:51Z
-@univerjs-pro/sheets-exchange-client	7664277ddc	2026-12-16T07:46:57.346Z
+@univerjs-pro/sheets-exchange-client	fb2f180881	2026-12-23T11:26:46.280Z
 @univerjs/sheets-numfmt	fb2f180881	2026-12-23T11:08:12.318Z
-@univerjs/sheets-numfmt-ui	7664277ddc	2026-12-16T07:36:14.744Z
+@univerjs/sheets-numfmt-ui	fb2f180881	2026-12-23T11:11:30.936Z
 @unkey/api	0a7ca8d589	2026-12-09T17:55:51.455Z
 @unlighthouse/cli	71fcc1c8c8	2026-11-27T08:52:51Z
 @unlighthouse/client	71fcc1c8c8	2026-11-27T08:52:51Z
@@ -4010,7 +4010,7 @@ edgejs-parser	20269c9eaa	2026-11-27T18:37:23Z
 edit-json-file	9298a3fac3	2026-12-08T06:58:27Z
 editorconfig	565c546bfb	2026-12-02T22:41:06Z
 ee-first	62c215752a	2026-11-29T01:35:38Z
-effect	918ee2c1e6	2026-12-06T19:50:15Z
+effect	95af75c2d1	2026-12-23T11:41:33.504Z
 effect-oxlint	d55890442d	2026-11-27T18:37:23Z
 egg-logger	f80815100d	2026-11-27T18:37:23Z
 electron	e3c80f214c	2026-12-22T11:46:45.675Z
@@ -5354,7 +5354,7 @@ ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
 nitro	a6fffa87b6	2026-12-21T15:51:27.547Z
-nitro-nightly	d3708ccc16	2026-12-23T10:06:55.222Z
+nitro-nightly	77629c59d6	2026-12-23T11:46:09.980Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
 nock	f321708ea8	2026-11-28T14:16:18Z
