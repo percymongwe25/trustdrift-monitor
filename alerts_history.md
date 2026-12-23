@@ -305,3 +305,9 @@
 - published 2026-12-22T08:25:11Z, detected 2026-12-22T09:02:58Z (lag 38 min)
 - path score 6, content score 0; signals: tp_dropped, att_dropped; publisher: olijuhl
 - A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+# TrustDrift alert(s)
+
+### REVIEW: [marked-terminal@8.0.4](https://www.npmjs.com/package/marked-terminal/v/8.0.4)
+- published 2026-12-23T12:26:09Z, detected 2026-12-23T12:32:52Z (lag 7 min)
+- path score 9, content score 0; signals: tp_dropped, att_dropped, publisher_new; publisher: mikaelb
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
