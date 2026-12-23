@@ -23230,3 +23230,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T23:02:50Z,2026-12-23T22:42:23Z,20.4,@mastra/pg,1.42.0-alpha.11,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-23T23:02:50Z,2026-12-23T22:31:48Z,31.0,@pulumi/docker-build,0.1.0-alpha.1798063731,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-23T23:02:50Z,2026-12-23T22:47:42Z,15.1,mastra,1.45.0-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:32:45Z,2026-12-23T22:22:31Z,70.2,@depot/cli,0.0.1-cli.2.103.55,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:32:45Z,2026-12-23T23:25:38Z,7.1,auth,1.7.32,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:32:52Z,2026-12-23T22:33:37Z,59.3,string-collapse-leading-whitespace,8.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:32:53Z,2026-12-23T22:43:15Z,49.6,ranges-sort,7.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:32:53Z,2026-12-23T22:06:07Z,86.8,apps,0.0.1-beta.161,OK,line,0,0,,rhyssullivan,False,False,29.9
+2026-12-23T23:32:53Z,2026-12-23T22:12:32Z,80.3,apps,0.0.1-beta.162,OK,line,0,0,,rhyssullivan,False,False,29.9
+2026-12-23T23:32:53Z,2026-12-23T22:26:14Z,66.7,apps,0.0.1-beta.163,OK,line,0,0,,rhyssullivan,False,False,29.9
+2026-12-23T23:32:54Z,2026-12-23T22:47:49Z,45.1,ranges-push,8.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:32:54Z,2026-12-23T22:54:09Z,38.8,ranges-apply,8.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:32:54Z,2026-12-23T22:41:44Z,51.2,@mastra/libsql,1.36.0-alpha.10,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:32:55Z,2026-12-23T23:26:13Z,6.7,@better-auth/stripe,1.7.32,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-23T23:32:55Z,2026-12-23T22:41:44Z,51.2,@mastra/client-js,1.67.0-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9

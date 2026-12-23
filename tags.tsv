@@ -444,7 +444,7 @@
 @better-auth/redis-storage	4a8cc06dc3	2026-11-27T05:00:24Z
 @better-auth/scim	30365ed4a6	2026-12-18T19:09:12.556Z
 @better-auth/sso	30365ed4a6	2026-12-18T19:08:12.278Z
-@better-auth/stripe	30365ed4a6	2026-12-18T19:08:43.020Z
+@better-auth/stripe	f5f3ee890a	2026-12-23T23:26:13.721Z
 @better-auth/telemetry	30365ed4a6	2026-12-18T19:08:15.446Z
 @better-auth/utils	db878342a0	2026-12-07T20:03:27Z
 @betterer/cli	ac64bfa124	2026-11-27T05:00:24Z
@@ -809,7 +809,7 @@
 @deepseek-ai/libreoffice-kit	ac617cb6c6	2026-12-01T08:33:15Z
 @definitelytyped/typescript-versions	849e4d1b40	2026-11-27T05:00:24Z
 @depay/web3-mock-evm	9a0062167a	2026-11-27T05:00:24Z
-@depot/cli	7e70f69971	2026-12-16T22:44:54.792Z
+@depot/cli	413dbfcf41	2026-12-23T22:22:31.708Z
 @derekstride/tree-sitter-sql	0ea0821aac	2026-11-27T05:00:24Z
 @descope/escape-markdown	1ed38b6308	2026-12-07T14:30:41Z
 @devcontainers/cli	08a0964764	2026-12-16T19:34:35.349Z
@@ -1362,8 +1362,8 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	f644910c54	2026-12-23T04:03:01.987Z
-@mastra/libsql	6c9b461708	2026-12-23T04:03:32.353Z
+@mastra/client-js	4a4b39cc5b	2026-12-23T22:41:44.340Z
+@mastra/libsql	b8411859f2	2026-12-23T22:41:44.612Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	2eacccd798	2026-12-23T22:42:23.567Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
@@ -3278,7 +3278,7 @@ appium-remote-debugger	6639612b09	2026-12-23T15:38:41.362Z
 appium-uiautomator2-server	301e700877	2026-12-23T13:34:35.552Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
-apps	0e696998e4	2026-12-23T19:11:22.918Z
+apps	0b33e00dbf	2026-12-23T22:26:14.317Z
 archiver-zip-encrypted	0ff4cd303a	2026-11-29T01:35:38Z
 archy	b642f7bd9c	2026-11-27T08:52:51Z
 arg	d1e793fb35	2026-11-29T01:35:38Z
@@ -3378,7 +3378,7 @@ asyncemit	246b46aea8	2026-11-27T08:52:51Z
 asynckit	73e0add001	2026-11-29T01:35:38Z
 atomic-sleep	b642f7bd9c	2026-11-29T01:35:38Z
 attr-accept	d78d819bb9	2026-11-29T01:35:38Z
-auth	1e8052a9d6	2026-12-18T19:08:07.737Z
+auth	36f20ba8fb	2026-12-23T23:25:38.699Z
 autocannon	6a5a71c0f3	2026-11-27T08:52:51Z
 automation-events	a2c2bf4fb5	2026-11-27T11:00:48Z
 autoprefixer	188d3b119c	2026-11-27T23:09:50Z
@@ -5779,9 +5779,9 @@ raindrop-ai	9d3f55c291	2026-12-22T21:50:48.300Z
 random-bytes	b642f7bd9c	2026-11-28T01:43:37Z
 random-path	b642f7bd9c	2026-11-28T01:43:37Z
 range-parser	0ff4cd303a	2026-11-28T01:43:37Z
-ranges-apply	d4e5ead2de	2026-11-28T01:43:37Z
-ranges-push	11e9c5977f	2026-11-28T01:43:37Z
-ranges-sort	03f22624b0	2026-11-29T01:35:38Z
+ranges-apply	9d856d435e	2026-12-23T22:54:09.237Z
+ranges-push	9d856d435e	2026-12-23T22:47:49.239Z
+ranges-sort	5fe2261681	2026-12-23T22:43:15.823Z
 rastermill	00aa63ad51	2026-12-23T00:05:29.893Z
 rate-limit-redis	ef45ba3635	2026-11-28T01:43:37Z
 raw-body	1420b30192	2026-11-28T01:43:37Z
@@ -6427,7 +6427,7 @@ streamifier	045f1e29ca	2026-11-29T01:35:38Z
 streamify-array	0ff4cd303a	2026-11-28T01:43:37Z
 string-argv	c2f7a112b8	2026-11-28T01:43:37Z
 string-byte-length	246b46aea8	2026-11-28T01:43:37Z
-string-collapse-leading-whitespace	909616bf3c	2026-11-29T01:35:38Z
+string-collapse-leading-whitespace	9d856d435e	2026-12-23T22:33:37.691Z
 string-comparison	35fef34cb8	2026-11-29T01:35:38Z
 string-convert	2945ae7976	2026-11-29T01:35:38Z
 string-env-interpolation	05a4b223f2	2026-11-28T01:43:37Z
