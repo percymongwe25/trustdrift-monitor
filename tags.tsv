@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	b30a3e2633	2026-12-23T16:36:17.505Z
+@astryxdesign/cli	fc20e501d4	2026-12-23T18:42:21.786Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -964,7 +964,7 @@
 @expo/template-file	80beaadb9f	2026-11-27T05:00:24Z
 @expo/turtle-spawn	bf2390e93e	2026-12-16T14:19:59.657Z
 @expo/xcpretty	6e06eec5ac	2026-11-27T05:00:24Z
-@expressots/cli	d91adae11f	2026-12-13T06:40:47.542Z
+@expressots/cli	35d7a3ab29	2026-12-23T19:31:07.343Z
 @factorialco/specbandit	c5f119dcf9	2026-11-27T05:00:24Z
 @fal-ai/client	43e96273a9	2026-11-29T01:35:38Z
 @fallow-cli/linux-x64-gnu	f6a9122c9f	2026-12-23T09:29:42.907Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	bece253607	2026-12-23T16:52:54.100Z
+@ionic/angular	216b2481cc	2026-12-23T18:55:10.737Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	609363a309	2026-12-23T14:30:53.883Z
+@materializeinc/sql-pretty	cde65881c2	2026-12-23T19:23:13.609Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	324dcd63cc	2026-12-21T21:54:34.504Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	4ea753c036	2026-12-23T17:25:55.790Z
+@next/bundle-analyzer	262a884011	2026-12-23T18:14:30.323Z
 @next/env	262a884011	2026-12-23T18:15:29.376Z
 @next/eslint-plugin-next	262a884011	2026-12-23T18:16:17.945Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -1602,7 +1602,7 @@
 @nuxtjs/eslint-config	aa2e535413	2026-11-29T01:35:38Z
 @nuxtjs/eslint-module	f97c2cc858	2026-11-27T05:00:24Z
 @nx/angular	0476493307	2026-12-22T23:27:10.753Z
-@nx/eslint-plugin	0476493307	2026-12-22T23:24:05.603Z
+@nx/eslint-plugin	9c2718dc80	2026-12-23T19:11:04.567Z
 @nx/webpack	0476493307	2026-12-22T23:25:38.282Z
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
@@ -2842,17 +2842,17 @@
 @types/yargs	d70f9fe61a	2026-11-27T08:52:51Z
 @types/yargs-parser	b8560131a4	2026-11-27T08:52:51Z
 @types/yauzl-promise	f71baa124a	2026-11-27T08:52:51Z
-@typescript-eslint/eslint-plugin	b8f46b9efc	2026-12-23T16:48:51.679Z
+@typescript-eslint/eslint-plugin	bd05d2324b	2026-12-23T19:15:52.678Z
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
-@typescript-eslint/parser	b8f46b9efc	2026-12-23T16:48:34.340Z
-@typescript-eslint/project-service	43b307f423	2026-12-23T16:48:46.265Z
+@typescript-eslint/parser	bd05d2324b	2026-12-23T19:15:15.619Z
+@typescript-eslint/project-service	2aff7bfc11	2026-12-23T19:15:17.402Z
 @typescript-eslint/rule-tester	b823a0134d	2026-12-23T16:48:19.683Z
-@typescript-eslint/scope-manager	2037652054	2026-12-23T16:52:00.002Z
-@typescript-eslint/type-utils	64314c27d3	2026-12-23T16:48:40.036Z
-@typescript-eslint/types	2037652054	2026-12-23T16:48:09.431Z
-@typescript-eslint/typescript-estree	b8f46b9efc	2026-12-23T16:49:23.065Z
-@typescript-eslint/utils	64314c27d3	2026-12-23T16:48:33.408Z
-@typescript-eslint/visitor-keys	2037652054	2026-12-23T16:47:54.727Z
+@typescript-eslint/scope-manager	0a847b7352	2026-12-23T19:16:30.814Z
+@typescript-eslint/type-utils	05ef2930c7	2026-12-23T19:15:20.813Z
+@typescript-eslint/types	0a847b7352	2026-12-23T19:14:51.990Z
+@typescript-eslint/typescript-estree	bd05d2324b	2026-12-23T19:15:54.505Z
+@typescript-eslint/utils	05ef2930c7	2026-12-23T19:17:06.640Z
+@typescript-eslint/visitor-keys	0a847b7352	2026-12-23T19:16:20.114Z
 @typescript/native-preview	260fcafcd3	2026-11-27T08:52:51Z
 @typescript/native-preview-darwin-arm64	2d1e5441e0	2026-11-27T08:52:51Z
 @typescript/native-preview-darwin-x64	2d1e5441e0	2026-11-27T08:52:51Z
@@ -4410,7 +4410,7 @@ fs-writefile-promise	d6a3a85be4	2026-11-27T18:37:23Z
 fs2	9158f826bc	2026-11-27T18:37:23Z
 fsu	3de527eb58	2026-11-27T18:37:23Z
 ftp-response-parser	05a4b223f2	2026-11-27T18:37:23Z
-fumadocs-typescript	d0318a8cab	2026-12-18T06:35:47.754Z
+fumadocs-typescript	ef45ba3635	2026-12-23T19:03:47.416Z
 fwd-stream	7b736f5fec	2026-11-27T18:37:23Z
 gather-stream	b642f7bd9c	2026-11-27T18:37:23Z
 gatsby-parcel-config	2e4d6ea9ff	2026-12-22T18:39:07.519Z
@@ -5354,7 +5354,7 @@ ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
 nitro	4cc35eb31c	2026-12-23T17:56:03.564Z
-nitro-nightly	1b4115fbe4	2026-12-23T17:29:32.551Z
+nitro-nightly	4cc35eb31c	2026-12-23T17:57:22.500Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
 nock	f321708ea8	2026-11-28T14:16:18Z
@@ -6708,7 +6708,7 @@ typescript-collections	a573a96489	2026-11-28T01:43:37Z
 typescript-compare	5c98550de0	2026-11-29T01:35:38Z
 typescript-compiler	42f1289722	2026-11-28T01:43:37Z
 typescript-coverage-report	f2d9f5c2e5	2026-11-28T01:43:37Z
-typescript-eslint	0b1d54f10a	2026-12-23T16:49:56.666Z
+typescript-eslint	afa0531dba	2026-12-23T19:15:36.424Z
 typescript-event-target	0fff78a841	2026-11-28T01:43:37Z
 typescript-json-schema	77931bce1b	2026-11-28T01:43:37Z
 typescript-language-server	ce5a89a7d8	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	5439d0a122	2026-12-23T15:45:09.990Z
+viem	f47da5fd19	2026-12-23T19:11:51.640Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
