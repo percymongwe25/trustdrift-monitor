@@ -22446,3 +22446,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T01:32:56Z,2026-12-23T00:32:49Z,60.1,imagescript,3.20.7,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-23T01:32:56Z,2026-12-23T01:10:48Z,22.1,imagescript,4.5.0,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-23T01:32:57Z,2026-12-23T00:21:14Z,71.7,@forge/api,8.6.2-next.0-experimental-d2ae006,OK,line,0,0,,GitHub Actions,True,False,29.7
+2026-12-23T01:56:12Z,2026-12-23T01:18:05Z,38.1,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261223.0,OK,line,0,0,,CircleCI,True,False,23.5
