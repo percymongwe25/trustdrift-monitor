@@ -23017,3 +23017,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T17:33:09Z,2026-12-23T16:49:22Z,43.8,@dynamic-labs/sdk-api-core,0.256.0,OK,overall,0,0,,GitHub Actions,True,False,30.4
 2026-12-23T17:33:09Z,2026-12-23T17:16:39Z,16.5,nitro-nightly,3.0.1-20261223-171353-ae53b092,OK,line,0,0,,GitHub Actions,True,True,30.4
 2026-12-23T17:33:09Z,2026-12-23T17:29:32Z,3.6,nitro-nightly,3.0.1-20261223-172613-f4a210d8,OK,line,0,0,,GitHub Actions,True,True,30.4
+2026-12-23T18:02:46Z,2026-12-23T17:25:02Z,37.7,@next/env,16.6.0-canary.33,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T18:02:46Z,2026-12-23T17:37:28Z,25.3,next,16.6.0-canary.33,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T18:03:09Z,2026-12-23T17:56:03Z,7.1,nitro,3.0.26122300,OK,line,0,0,,GitHub Actions,True,True,29.7

@@ -1548,7 +1548,7 @@
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	4ea753c036	2026-12-23T17:25:55.790Z
-@next/env	16450d6ada	2026-12-23T08:10:25.256Z
+@next/env	4ea753c036	2026-12-23T17:25:02.864Z
 @next/eslint-plugin-next	4ea753c036	2026-12-23T17:28:22.392Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	16450d6ada	2026-12-23T08:20:18.968Z
+next	4ea753c036	2026-12-23T17:37:28.702Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -5353,7 +5353,7 @@ ngx-webstorage	cde0dff7d6	2026-11-28T01:43:37Z
 ngx-window-token	d5746f2939	2026-11-28T01:43:37Z
 nice-grpc-client-middleware-retry	54cad938c6	2026-11-29T01:35:38Z
 nise	4f5ea0e132	2026-11-28T01:43:37Z
-nitro	a6fffa87b6	2026-12-21T15:51:27.547Z
+nitro	4cc35eb31c	2026-12-23T17:56:03.564Z
 nitro-nightly	1b4115fbe4	2026-12-23T17:29:32.551Z
 nitropack	dfe4cade68	2026-11-28T01:43:37Z
 nlcst-to-string	1e2a2dc6ff	2026-11-28T01:43:37Z
