@@ -129,7 +129,7 @@
 @angular/elements	933532543a	2026-12-17T18:42:06.216Z
 @angular/fire	2bca5a6a45	2026-12-19T12:01:48.689Z
 @angular/forms	4dcf4035e1	2026-12-17T18:43:10.149Z
-@angular/google-maps	d358f3894f	2026-12-16T08:43:51.607Z
+@angular/google-maps	0bd90414f2	2026-12-23T15:23:06.530Z
 @angular/language-service	4dcf4035e1	2026-12-17T18:43:12.217Z
 @angular/localize	8cb921171c	2026-12-17T18:45:44.557Z
 @angular/material	0bd90414f2	2026-12-23T15:25:10.475Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	4a2e732377	2026-12-23T12:42:26.015Z
+@astryxdesign/cli	b30a3e2633	2026-12-23T16:36:17.505Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1086,7 +1086,7 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	f2d652929f	2026-12-23T15:00:59.626Z
+@graphql-hive/cli	fdf0445493	2026-12-23T15:31:01.881Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
 @graphql-mesh/string-interpolation	323f2caf86	2026-12-23T14:05:35.716Z
 @graphql-tools/graphql-tag-pluck	13193d44e8	2026-12-20T19:32:19.114Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	ebd3dae639	2026-12-23T06:15:29.548Z
+@ionic/angular	bece253607	2026-12-23T16:52:54.100Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	f5ced7a1f0	2026-12-05T23:04:45Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	9360afcb06	2026-12-23T02:13:36.286Z
+@oh-my-pi/pi-coding-agent	0e81d9660f	2026-12-23T16:52:54.696Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
@@ -1790,7 +1790,7 @@
 @prisma/dev	980033e58e	2026-12-02T16:41:32Z
 @prisma/management-api-sdk	0d5a74064b	2026-12-22T14:01:57.548Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	cc811f8726	2026-12-23T14:51:31.172Z
+@prisma/orm-family-sql	be2959f0c2	2026-12-23T16:35:09.551Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -2842,17 +2842,17 @@
 @types/yargs	d70f9fe61a	2026-11-27T08:52:51Z
 @types/yargs-parser	b8560131a4	2026-11-27T08:52:51Z
 @types/yauzl-promise	f71baa124a	2026-11-27T08:52:51Z
-@typescript-eslint/eslint-plugin	6672234c76	2026-12-23T15:08:56.912Z
+@typescript-eslint/eslint-plugin	b8f46b9efc	2026-12-23T16:48:51.679Z
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
-@typescript-eslint/parser	6672234c76	2026-12-23T15:12:12.710Z
-@typescript-eslint/project-service	a5e63ade56	2026-12-23T15:07:53.616Z
+@typescript-eslint/parser	b8f46b9efc	2026-12-23T16:48:34.340Z
+@typescript-eslint/project-service	43b307f423	2026-12-23T16:48:46.265Z
 @typescript-eslint/rule-tester	17216ec483	2026-12-23T16:44:26.283Z
-@typescript-eslint/scope-manager	781a2f7938	2026-12-23T15:08:05.123Z
-@typescript-eslint/type-utils	605f28f7ea	2026-12-23T15:07:24.220Z
-@typescript-eslint/types	781a2f7938	2026-12-23T15:07:18.774Z
-@typescript-eslint/typescript-estree	6672234c76	2026-12-23T15:08:30.329Z
-@typescript-eslint/utils	605f28f7ea	2026-12-23T15:08:40.614Z
-@typescript-eslint/visitor-keys	781a2f7938	2026-12-23T15:07:53.245Z
+@typescript-eslint/scope-manager	40cc1f0f12	2026-12-23T16:52:00.002Z
+@typescript-eslint/type-utils	64314c27d3	2026-12-23T16:48:40.036Z
+@typescript-eslint/types	2037652054	2026-12-23T16:48:09.431Z
+@typescript-eslint/typescript-estree	b8f46b9efc	2026-12-23T16:49:23.065Z
+@typescript-eslint/utils	64314c27d3	2026-12-23T16:48:33.408Z
+@typescript-eslint/visitor-keys	2037652054	2026-12-23T16:47:54.727Z
 @typescript/native-preview	260fcafcd3	2026-11-27T08:52:51Z
 @typescript/native-preview-darwin-arm64	2d1e5441e0	2026-11-27T08:52:51Z
 @typescript/native-preview-darwin-x64	2d1e5441e0	2026-11-27T08:52:51Z
@@ -3177,7 +3177,7 @@
 @zip.js/zip.js	5c241494f9	2026-12-23T14:52:57.506Z
 @zkochan/js-yaml	faccda8d0e	2026-11-27T08:52:51Z
 @zkochan/rimraf	8f45c62e9a	2026-11-27T08:52:51Z
-@zone-eu/mailsplit	2a4b6582d7	2026-12-19T05:06:15.495Z
+@zone-eu/mailsplit	f39fca7d27	2026-12-23T16:25:16.825Z
 @zxing/library	8051cc287d	2026-11-27T08:52:51Z
 a-sync-waterfall	05a4b223f2	2026-11-29T01:35:38Z
 abitype	35fef34cb8	2026-11-27T08:52:51Z
@@ -3219,7 +3219,7 @@ angular-draggable-droppable	ab5451b5d1	2026-11-27T08:52:51Z
 angular-eslint	30be825d59	2026-12-23T03:42:30.729Z
 angular-expressions	45e92f02fa	2026-11-27T08:52:51Z
 angular-fusioncharts	db20a940e3	2026-11-27T08:52:51Z
-angular-gridster2	04ad7bdd20	2026-12-22T22:35:42.940Z
+angular-gridster2	89955ee536	2026-12-23T15:09:32.172Z
 angular-html-parser	a3e4b88871	2026-11-27T08:52:51Z
 angular-http-server	0fc5e6edb5	2026-11-27T08:52:51Z
 angular-imask	57148bc2a8	2026-11-27T08:52:51Z
@@ -4128,7 +4128,7 @@ eslint-plugin-cypress	0765a9e1d8	2026-12-15T02:56:17.387Z
 eslint-plugin-deprecation	b2ff36ba03	2026-11-29T01:35:38Z
 eslint-plugin-diff	7e3a8a65c2	2026-11-29T01:35:38Z
 eslint-plugin-drizzle	d2e998de91	2026-11-27T18:37:23Z
-eslint-plugin-ember	42f2f5c142	2026-12-23T15:25:10.915Z
+eslint-plugin-ember	da3a4107fc	2026-12-23T16:49:25.355Z
 eslint-plugin-es	90147a7ff5	2026-11-27T18:37:23Z
 eslint-plugin-es-x	3ed7627c3f	2026-11-27T18:37:23Z
 eslint-plugin-eslint-comments	6b4da2a274	2026-11-29T01:35:38Z
@@ -4303,7 +4303,7 @@ fast-formula-parser	637799285c	2026-11-29T01:35:38Z
 fast-json-parse	8a9376301d	2026-11-27T18:37:23Z
 fast-json-patch	45258e4fa3	2026-12-17T17:57:51.294Z
 fast-json-stable-stringify	1acd5deb30	2026-11-27T18:37:23Z
-fast-json-stringify	39ba026c56	2026-12-20T08:40:37.722Z
+fast-json-stringify	f0f743d21f	2026-12-23T16:38:04.550Z
 fast-jwt	3a661c09cc	2026-12-10T11:24:53.094Z
 fast-png	9d856d435e	2026-11-27T18:37:23Z
 fast-stream-to-buffer	b642f7bd9c	2026-11-27T18:37:23Z
@@ -6012,7 +6012,7 @@ redis-errors	845d7d0f5a	2026-11-29T01:35:38Z
 redis-info	2cf98bf3cc	2026-11-28T01:43:37Z
 redis-lock	b642f7bd9c	2026-11-28T01:43:37Z
 redis-lru	cca4616641	2026-11-28T01:43:37Z
-redis-memory-server	39a78878e7	2026-12-03T16:35:48Z
+redis-memory-server	e69e0ff665	2026-12-23T16:05:06.281Z
 redis-mock	8ae36aa09e	2026-11-28T01:43:37Z
 redis-parser	ada7a57f4e	2026-11-29T01:35:38Z
 redis-semaphore	d36d1dd956	2026-11-29T01:35:38Z
@@ -6141,7 +6141,7 @@ request-promise-core	d2359bb670	2026-11-28T01:43:37Z
 require-from-string	3de527eb58	2026-11-29T01:35:38Z
 require-resolve	5c98550de0	2026-11-28T01:43:37Z
 requirejs-config-file	1e2a2dc6ff	2026-11-28T01:43:37Z
-resend	08de3731fa	2026-12-23T13:43:01.764Z
+resend	e2f8048869	2026-12-23T15:31:46.288Z
 reset-css	d1e793fb35	2026-11-28T01:43:37Z
 resize-image-data	acb6110978	2026-11-28T01:43:37Z
 resolve-cwd	ada7a57f4e	2026-11-28T01:43:37Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	7ddcafdfaf	2026-12-18T07:37:46.433Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	b591c8423b	2026-12-23T13:59:00.755Z
+supabase	d312006442	2026-12-23T16:10:49.245Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6540,7 +6540,7 @@ tap	08d0acaa3f	2026-12-15T04:26:47.958Z
 tap-parser	3dff27a4ed	2026-11-28T01:43:37Z
 tap-yaml	4ab3715386	2026-11-28T01:43:37Z
 tape	71e99b0b4d	2026-11-29T01:35:38.000Z
-tar-fs	1647577e30	2026-11-29T01:35:38Z
+tar-fs	797c0b46a0	2026-12-23T16:37:17.361Z
 tar-mini	86216e164a	2026-11-28T01:43:37Z
 tar-stream	4b3291d985	2026-11-28T01:43:37Z
 teex	05a4b223f2	2026-11-28T01:43:37Z
@@ -6708,7 +6708,7 @@ typescript-collections	a573a96489	2026-11-28T01:43:37Z
 typescript-compare	5c98550de0	2026-11-29T01:35:38Z
 typescript-compiler	42f1289722	2026-11-28T01:43:37Z
 typescript-coverage-report	f2d9f5c2e5	2026-11-28T01:43:37Z
-typescript-eslint	60c7dea016	2026-12-23T15:08:32.487Z
+typescript-eslint	0b1d54f10a	2026-12-23T16:49:56.666Z
 typescript-event-target	0fff78a841	2026-11-28T01:43:37Z
 typescript-json-schema	77931bce1b	2026-11-28T01:43:37Z
 typescript-language-server	ce5a89a7d8	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	399421af09	2026-12-23T12:51:05.913Z
+viem	5439d0a122	2026-12-23T15:45:09.990Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

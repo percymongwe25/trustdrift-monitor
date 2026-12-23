@@ -22966,3 +22966,41 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T16:46:13Z,2026-12-23T15:16:02Z,90.2,mockttp,4.8.0,OK,line,0,0,,GitHub Actions,True,True,12.8
 2026-12-23T16:46:20Z,2026-12-23T16:35:46Z,10.6,@dynamic-labs/sdk-api-core,0.255.0,OK,overall,0,0,,GitHub Actions,True,False,12.8
 2026-12-23T16:46:20Z,2026-12-23T15:45:27Z,60.9,@cubejs-client/core,1.8.47,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-23T17:02:43Z,2026-12-23T16:41:08Z,21.6,@typescript-eslint/types,8.77.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:43Z,2026-12-23T16:48:09Z,14.6,@typescript-eslint/types,8.77.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:44Z,2026-12-23T16:41:17Z,21.4,@typescript-eslint/typescript-estree,8.77.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:44Z,2026-12-23T16:49:23Z,13.4,@typescript-eslint/typescript-estree,8.77.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:47Z,2026-12-23T16:42:03Z,20.7,@typescript-eslint/visitor-keys,8.77.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:47Z,2026-12-23T16:47:54Z,14.9,@typescript-eslint/visitor-keys,8.77.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:47Z,2026-12-23T16:42:14Z,20.6,@typescript-eslint/scope-manager,8.77.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:47Z,2026-12-23T16:52:00Z,10.8,@typescript-eslint/scope-manager,8.77.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:48Z,2026-12-23T16:41:28Z,21.3,@typescript-eslint/utils,8.77.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:48Z,2026-12-23T16:48:33Z,14.2,@typescript-eslint/utils,8.77.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:49Z,2026-12-23T16:44:21Z,18.5,@typescript-eslint/parser,8.77.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:49Z,2026-12-23T16:48:34Z,14.2,@typescript-eslint/parser,8.77.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:50Z,2026-12-23T16:41:33Z,21.3,@typescript-eslint/type-utils,8.77.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:50Z,2026-12-23T16:48:40Z,14.2,@typescript-eslint/type-utils,8.77.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:51Z,2026-12-23T16:47:05Z,15.8,@typescript-eslint/project-service,8.77.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:51Z,2026-12-23T16:48:46Z,14.1,@typescript-eslint/project-service,8.77.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:51Z,2026-12-23T16:42:36Z,20.3,@typescript-eslint/eslint-plugin,8.77.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:51Z,2026-12-23T16:48:51Z,14.0,@typescript-eslint/eslint-plugin,8.77.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:53Z,2026-12-23T16:43:10Z,19.7,typescript-eslint,8.77.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:53Z,2026-12-23T16:49:56Z,12.9,typescript-eslint,8.77.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:54Z,2026-12-23T16:37:17Z,25.6,tar-fs,3.1.5,OK,line,0,0,,mafintosh,False,False,16.9
+2026-12-23T17:02:54Z,2026-12-23T16:38:04Z,24.8,fast-json-stringify,8.0.2,OK,overall,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:55Z,2026-12-23T15:31:01Z,91.9,@graphql-hive/cli,0.70.3,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:02:59Z,2026-12-23T15:15:11Z,107.8,@angular/google-maps,22.3.5,OK,line,0,0,,google-wombot,False,False,16.9
+2026-12-23T17:02:59Z,2026-12-23T15:23:06Z,99.9,@angular/google-maps,22.4.0-next.4,OK,line,0,0,,google-wombot,False,False,16.9
+2026-12-23T17:02:59Z,2026-12-23T15:09:32Z,113.5,angular-gridster2,22.3.1,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:03:02Z,2026-12-23T16:05:06Z,57.9,redis-memory-server,0.18.2,OK,overall,0,0,,mhassan1,False,False,16.9
+2026-12-23T17:03:02Z,2026-12-23T16:36:17Z,26.8,@astryxdesign/cli,0.7.34-canary.g451e6df,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:03:04Z,2026-12-23T16:52:54Z,10.2,@ionic/angular,9.1.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:03:06Z,2026-12-23T16:52:54Z,10.2,@oh-my-pi/pi-coding-agent,19.8.12,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:03:14Z,2026-12-23T16:49:25Z,13.8,eslint-plugin-ember,13.11.15,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:03:17Z,2026-12-23T16:06:02Z,57.2,@prisma/orm-family-sql,8.1.0-dev.13,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:03:17Z,2026-12-23T16:35:09Z,28.1,@prisma/orm-family-sql,8.1.0-dev.14,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:03:17Z,2026-12-23T15:31:46Z,91.5,resend,6.51.2,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:03:18Z,2026-12-23T16:25:16Z,38.0,@zone-eu/mailsplit,5.4.33,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:03:18Z,2026-12-23T15:34:51Z,88.5,viem,0.0.0-pr-5988-f262d23,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:03:18Z,2026-12-23T15:45:09Z,78.1,viem,0.0.0-pr-5988-78e7e8e,OK,line,0,0,,GitHub Actions,True,True,16.9
+2026-12-23T17:03:21Z,2026-12-23T16:10:49Z,52.5,supabase,4.0.0-next.166,OK,line,0,0,,GitHub Actions,True,True,16.9
