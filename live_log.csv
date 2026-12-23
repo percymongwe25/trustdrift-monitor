@@ -22496,3 +22496,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T04:33:07Z,2026-12-23T04:07:28Z,25.7,@react-native/eslint-config,0.90.0-nightly-20261223-c6d47f8c7,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-23T05:03:20Z,2026-12-23T04:54:04Z,9.3,markdown-it,14.4.0,OK,line,0,0,,vitaly,False,False,30.3
 2026-12-23T05:03:21Z,2026-12-23T04:10:23Z,53.0,mastra,1.45.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-23T05:32:42Z,2026-12-23T05:17:20Z,15.4,playwright,1.67.0-alpha-2026-12-23,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:32:43Z,2026-12-23T05:16:53Z,15.8,@playwright/test,1.67.0-alpha-2026-12-23,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:32:46Z,2026-12-23T03:21:05Z,131.7,@openai/codex-responses-api-proxy,0.181.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:32:46Z,2026-12-23T04:57:57Z,34.8,@openai/codex-responses-api-proxy,0.181.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:32:46Z,2026-12-23T04:03:32Z,89.2,@mastra/libsql,1.36.0-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:32:46Z,2026-12-23T02:51:25Z,161.4,@salesforce/cli,2.164.6,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:32:57Z,2026-12-23T04:40:27Z,52.5,@dynamic-labs/sdk-api-core,0.254.0,OK,overall,0,0,,GitHub Actions,True,False,29.7
+2026-12-23T05:32:57Z,2026-12-23T04:14:58Z,78.0,babel-plugin-relay,0.0.0-main-ae84dcb4,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:32:58Z,2026-12-23T02:48:34Z,164.4,@renovatebot/base-image,14.18.7,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:32:58Z,2026-12-23T04:03:01Z,89.9,@mastra/client-js,1.67.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:32:59Z,2026-12-23T03:34:47Z,118.2,@syncfusion/ej2-calendars,36.1.30,OK,overall,0,0,,essentialjs2,False,False,29.7
+2026-12-23T05:33:00Z,2026-12-23T02:39:40Z,173.3,@astryxdesign/cli,0.7.34-canary.g464a3c7,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:33:00Z,2026-12-23T03:37:32Z,115.5,@astryxdesign/cli,0.7.34-canary.g5b66417,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:33:00Z,2026-12-23T04:39:26Z,53.6,@astryxdesign/cli,0.7.34-canary.g1c5baee,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:33:02Z,2026-12-23T04:31:52Z,61.2,react-native-css,0.0.0-nightly.aef2fb4,OK,line,0,0,,onlydans,False,False,29.7
+2026-12-23T05:33:03Z,2026-12-23T03:34:12Z,118.9,@docusaurus/plugin-client-redirects,4.0.0-canary-7278-b16da5f,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T05:33:04Z,2026-12-23T04:42:50Z,50.2,@prisma/orm-family-sql,8.1.0-dev.3,OK,line,0,0,,GitHub Actions,True,True,29.7
