@@ -22668,3 +22668,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-23T09:52:51Z,2026-12-23T09:37:19Z,15.5,@cdxgen/safer-exec,1.4.2,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-23T09:52:51Z,2026-12-23T09:19:02Z,33.8,srt-parser-2,1.2.4,OK,line,0,0,,1c7,False,False,29.7
 2026-12-23T09:52:51Z,2026-12-23T09:11:17Z,41.6,@angular-architects/native-federation,22.3.3,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-23T10:32:44Z,2026-12-23T09:54:32Z,38.2,@vue-macros/common,4.0.0-beta.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T10:32:44Z,2026-12-23T10:08:47Z,24.0,@vue-macros/common,4.0.0-beta.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T10:32:45Z,2026-12-23T10:10:49Z,21.9,@solana/subscribable,8.8.0-canary-20261223100355,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T10:32:45Z,2026-12-23T10:11:32Z,21.2,@solana/rpc-transport-http,8.8.0-canary-20261223100355,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-23T10:32:46Z,2026-12-23T09:54:36Z,38.2,@bull-board/api,9.15.1,OK,line,0,0,,GitHub Actions,True,True,30.0

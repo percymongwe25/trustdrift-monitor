@@ -465,7 +465,7 @@
 @bugsnag/plugin-browser-session	5bafa76444	2026-11-27T05:00:24Z
 @bugsnag/plugin-react-native-event-sync	891de779aa	2026-11-27T05:00:24Z
 @bugsnag/plugin-react-native-session	891de779aa	2026-11-27T05:00:24Z
-@bull-board/api	3f5e3ebc3a	2026-12-20T09:02:29.238Z
+@bull-board/api	9ad75791c9	2026-12-23T09:54:36.831Z
 @bundle-stats/cli-utils	f5206cec33	2026-12-16T00:06:36.760Z
 @bundle-stats/plugin-webpack-filter	6da32ada2e	2026-12-16T00:06:23.425Z
 @bundle-stats/plugin-webpack-validate	6da32ada2e	2026-12-16T00:06:21.121Z
@@ -2189,12 +2189,12 @@
 @softr/lint	d21afef3cb	2026-11-27T08:52:51Z
 @solana-program/token	6eb4b00c64	2026-12-15T15:07:23.737Z
 @solana-program/token-2022	caa350670f	2026-12-14T16:39:48.641Z
-@solana/rpc-transport-http	8087139ae5	2026-12-22T15:09:00.402Z
+@solana/rpc-transport-http	83b95a2eaf	2026-12-23T10:11:32.721Z
 @solana/spl-token	b7c47c61ae	2026-11-27T08:52:51Z
 @solana/spl-token-group	05cb237f7b	2026-11-27T08:52:51Z
 @solana/spl-token-metadata	54cb2f2d8b	2026-11-29T01:35:38Z
 @solana/spl-token-registry	4ae05f9b98	2026-11-27T08:52:51Z
-@solana/subscribable	2bc86e8aba	2026-12-22T15:01:28.750Z
+@solana/subscribable	4bd7deb6ec	2026-12-23T10:10:49.585Z
 @solana/web3.js	8b740f8a9b	2026-12-18T22:40:49.669Z
 @solid-primitives/event-bus	9c15b37ca5	2026-12-01T03:23:39Z
 @solid-primitives/event-listener	1351bb0907	2026-12-18T17:36:53.516Z
@@ -3020,7 +3020,7 @@
 @vue-flow/background	e4fafcf5f3	2026-11-27T08:52:51Z
 @vue-flow/core	6c13ebfbff	2026-11-27T08:52:51Z
 @vue-leaflet/vue-leaflet	d2d5f293eb	2026-11-27T08:52:51Z
-@vue-macros/common	c136781c82	2026-11-27T08:52:51Z
+@vue-macros/common	bfb0034461	2026-12-23T10:08:47.431Z
 @vue-macros/short-vmodel	b712dd6c9c	2026-11-27T08:52:51Z
 @vue/apollo-composable	3a12f18f07	2026-11-29T01:35:38Z
 @vue/babel-helper-vue-jsx-merge-props	315464c71e	2026-11-27T08:52:51Z
