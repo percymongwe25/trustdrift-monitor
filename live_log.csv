@@ -23426,3 +23426,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T09:33:05Z,2026-12-24T08:38:47Z,54.3,@astryxdesign/cli,0.7.35-canary.g9f5316e,OK,line,0,0,,GitHub Actions,True,True,23.4
 2026-12-24T09:33:07Z,2026-12-24T09:25:43Z,7.4,@prisma/orm-family-sql,8.1.0-dev.15,OK,line,0,0,,GitHub Actions,True,True,23.4
 2026-12-24T09:33:07Z,2026-12-24T09:31:09Z,2.0,@prisma/orm-family-sql,8.1.0-dev.16,OK,line,0,0,,GitHub Actions,True,True,23.4
+2026-12-24T10:02:44Z,2026-12-24T09:40:04Z,22.7,@redocly/openapi-core,2.99.0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-24T10:02:46Z,2026-12-24T09:21:35Z,41.2,@fastify/cookie,12.0.0-rc.0,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-24T10:02:46Z,2026-12-24T09:43:05Z,19.7,@redocly/cli,2.99.0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-24T10:02:47Z,2026-12-24T09:52:25Z,10.4,@assistant-ui/react-markdown,0.14.31,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-24T10:02:48Z,2026-12-24T09:40:05Z,22.7,@redocly/respect-core,2.99.0,OK,line,0,0,,GitHub Actions,True,True,29.7
