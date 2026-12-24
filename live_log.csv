@@ -23423,3 +23423,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T09:09:49Z,2026-12-24T08:28:59Z,40.8,@milkdown/plugin-indent,7.27.0,OK,line,0,0,,GitHub Actions,True,True,12.4
 2026-12-24T09:09:49Z,2026-12-24T08:28:21Z,41.5,@milkdown/plugin-cursor,7.27.0,OK,line,0,0,,GitHub Actions,True,True,12.4
 2026-12-24T09:09:49Z,2026-12-24T08:29:45Z,40.1,@milkdown/plugin-upload,7.27.0,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-24T09:33:05Z,2026-12-24T08:38:47Z,54.3,@astryxdesign/cli,0.7.35-canary.g9f5316e,OK,line,0,0,,GitHub Actions,True,True,23.4
+2026-12-24T09:33:07Z,2026-12-24T09:25:43Z,7.4,@prisma/orm-family-sql,8.1.0-dev.15,OK,line,0,0,,GitHub Actions,True,True,23.4
+2026-12-24T09:33:07Z,2026-12-24T09:31:09Z,2.0,@prisma/orm-family-sql,8.1.0-dev.16,OK,line,0,0,,GitHub Actions,True,True,23.4
