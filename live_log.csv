@@ -23334,3 +23334,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T04:32:46Z,2026-12-24T03:25:36Z,67.2,@assistant-ui/react-markdown,0.14.30,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T04:32:46Z,2026-12-24T02:25:33Z,127.2,@oclif/plugin-plugins,7.0.23,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T04:32:47Z,2026-12-24T03:41:38Z,51.2,@openai/codex-responses-api-proxy,0.181.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:02:53Z,2026-12-24T03:15:33Z,107.3,@atlaskit/primitives,23.2.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-24T05:02:54Z,2026-12-24T03:34:52Z,88.0,@astryxdesign/cli,0.7.35-canary.g043c505,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:02:54Z,2026-12-24T04:35:23Z,27.5,@astryxdesign/cli,0.7.35-canary.g9ba592d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:02:56Z,2026-12-24T04:37:41Z,25.2,react-native-css,0.0.0-nightly.4bd2222,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-24T05:02:57Z,2026-12-24T03:09:53Z,113.1,@rstest/core,1.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:02:57Z,2026-12-24T04:40:32Z,22.4,@oh-my-pi/pi-coding-agent,19.8.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:03:02Z,2026-12-24T04:21:14Z,41.8,raindrop-ai,3.1.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-24T05:03:04Z,2026-12-24T04:18:59Z,44.1,@forge/api,8.7.0-next.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-24T05:03:05Z,2026-12-24T03:36:09Z,86.9,cldr-dates-full,49.1.0,OK,line,0,0,,srl295,False,False,30.0
