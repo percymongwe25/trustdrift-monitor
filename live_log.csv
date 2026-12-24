@@ -23625,3 +23625,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T19:32:53Z,2026-12-24T19:23:14Z,9.7,@libp2p/crypto,5.2.2-c827d3804,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T19:32:54Z,2026-12-24T19:22:23Z,10.5,html-to-image,2.3.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T19:32:54Z,2026-12-24T18:47:10Z,45.7,discord-api-types,0.38.65,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T20:02:44Z,2026-12-24T19:33:11Z,29.6,@typescript-eslint/scope-manager,8.77.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T20:02:48Z,2026-12-24T19:12:54Z,49.9,@typescript-eslint/rule-tester,8.77.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T20:02:48Z,2026-12-24T19:30:50Z,32.0,@typescript-eslint/rule-tester,8.77.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
