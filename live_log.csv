@@ -23432,3 +23432,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T10:02:47Z,2026-12-24T09:52:25Z,10.4,@assistant-ui/react-markdown,0.14.31,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-24T10:02:48Z,2026-12-24T09:40:05Z,22.7,@redocly/respect-core,2.99.0,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-24T10:32:42Z,2026-12-24T09:36:41Z,56.0,@renovatebot/base-image,14.19.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:43Z,2026-12-24T10:10:27Z,52.3,@medusajs/cache-redis,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:43Z,2026-12-24T10:10:31Z,52.2,@medusajs/event-bus-redis,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:43Z,2026-12-24T10:10:06Z,52.6,@medusajs/cache-inmemory,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:44Z,2026-12-24T10:11:01Z,51.7,@medusajs/event-bus-local,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:44Z,2026-12-24T10:10:19Z,52.4,@medusajs/file-s3,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:44Z,2026-12-24T10:10:57Z,51.8,@medusajs/api-key,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:45Z,2026-12-24T10:10:06Z,52.6,@medusajs/auth,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:45Z,2026-12-24T10:10:28Z,52.3,@medusajs/workflow-engine-redis,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:46Z,2026-12-24T10:10:23Z,52.4,@medusajs/locking-redis,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:46Z,2026-12-24T10:10:19Z,52.5,@medusajs/file-local,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:46Z,2026-12-24T10:10:11Z,52.6,@medusajs/file,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:46Z,2026-12-24T10:10:19Z,52.5,@medusajs/caching-redis,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:47Z,2026-12-24T10:10:56Z,51.8,@medusajs/test-utils,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:02:47Z,2026-12-24T10:03:02Z,59.7,turborepo-remote-cache,3.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
