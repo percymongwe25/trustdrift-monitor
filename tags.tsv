@@ -984,7 +984,7 @@
 @fastify/redis	af1db15a80	2026-11-27T05:00:24Z
 @fastify/secure-session	28f2e7269a	2026-11-27T05:00:24Z
 @fastify/session	6c52b8cb0e	2026-12-11T11:14:29.392Z
-@fastify/view	d7e11994e1	2026-11-27T05:00:24Z
+@fastify/view	e47ec808ed	2026-12-24T13:31:35.305Z
 @feathersjs/hooks	35c46b3ce8	2026-12-04T05:16:18Z
 @feathersjs/schema	d9f3daada7	2026-11-27T05:00:24Z
 @fetch-mock/vitest	af2b86adab	2026-11-27T05:00:24Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	e9f819c73a	2026-12-23T12:26:09.555Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	00306ecc84	2026-12-24T06:33:10.738Z
+mastra	8b0b397b5d	2026-12-24T13:25:37.395Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -5310,7 +5310,7 @@ ndarray-pack	3da1a629af	2026-11-28T01:43:37Z
 near-api-js	5255ff778c	2026-11-28T01:43:37Z
 nearest-color	00aa63ad51	2026-11-28T01:43:37Z
 nearley	5126bd1735	2026-11-28T01:43:37Z
-needle	e5c8f2d5da	2026-11-28T01:43:37Z
+needle	ee8504124b	2026-12-24T14:10:02.585Z
 negotiator	5e57109680	2026-12-07T18:34:24Z
 neo-async	ebbf427d1f	2026-11-28T01:43:37Z
 nestjs-pino	f53c1e624c	2026-11-28T01:43:37Z
