@@ -23329,3 +23329,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T03:32:52Z,2026-12-24T03:11:29Z,21.4,extract-css,4.0.0-rc.4,OK,line,0,0,,jonkemp,False,False,30.0
 2026-12-24T03:32:52Z,2026-12-24T03:13:09Z,19.7,inline-css,5.0.0-rc.4,OK,line,0,0,,jonkemp,False,False,30.0
 2026-12-24T03:32:53Z,2026-12-24T02:53:15Z,39.6,raindrop-ai,3.1.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-24T04:02:44Z,2026-12-24T02:37:13Z,85.5,@lexical/markdown,0.54.1-nightly.20261224.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T04:02:45Z,2026-12-24T02:37:36Z,85.1,@lexical/react,0.54.1-nightly.20261224.0,OK,line,0,0,,GitHub Actions,True,True,30.0
