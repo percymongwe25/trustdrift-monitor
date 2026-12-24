@@ -23515,3 +23515,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T16:02:45Z,2026-12-24T15:13:54Z,48.8,openapi-format,1.34.1,OK,line,0,0,,trinix,False,False,29.9
 2026-12-24T16:02:46Z,2026-12-24T15:03:59Z,58.8,windmill-client,1.919.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-24T16:02:46Z,2026-12-24T15:46:41Z,16.1,windmill-client,1.919.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T16:32:42Z,2026-12-24T16:31:17Z,1.4,@upstash/redis,0.0.0-ci.af8d98912bd56de79d3f6a2fd8ba19302831c640-20261224162808,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T16:32:42Z,2026-12-24T15:49:41Z,43.0,yaml-language-server,2.1.1-adef1b0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T16:32:44Z,2026-12-24T15:28:26Z,64.3,mdast-util-to-markdown-cjk-friendly,1.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T16:32:44Z,2026-12-24T15:25:34Z,67.2,mdast-util-to-markdown-cjk-friendly-gfm-strikethrough,1.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
