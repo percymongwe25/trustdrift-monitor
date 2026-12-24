@@ -23653,3 +23653,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T21:32:50Z,2026-12-24T20:48:14Z,44.6,@turbo/windows-64,2.11.18-canary.3,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-24T21:32:50Z,2026-12-24T20:47:39Z,45.2,@turbo/darwin-64,2.11.18-canary.3,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-24T21:32:50Z,2026-12-24T20:48:22Z,44.5,@turbo/windows-arm64,2.11.18-canary.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T21:45:14Z,2026-12-24T20:51:06Z,54.1,turbo,2.11.18-canary.3,OK,line,0,0,,GitHub Actions,True,True,12.5
