@@ -23659,3 +23659,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T22:02:44Z,2026-12-24T21:35:46Z,27.0,sql-escaper,1.10.6,OK,line,0,0,,GitHub Actions,True,True,17.5
 2026-12-24T22:32:45Z,2026-12-24T21:46:34Z,46.2,react-spinners,0.19.0-beta.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T22:32:46Z,2026-12-24T22:12:34Z,20.2,http-message-signatures,1.1.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:43Z,2026-12-24T22:41:09Z,21.6,@typescript-eslint/types,8.77.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:44Z,2026-12-24T22:40:29Z,22.2,@typescript-eslint/typescript-estree,8.77.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:45Z,2026-12-24T22:41:15Z,21.5,@typescript-eslint/visitor-keys,8.77.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:46Z,2026-12-24T22:40:34Z,22.2,@typescript-eslint/scope-manager,8.77.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:46Z,2026-12-24T22:40:39Z,22.1,@typescript-eslint/utils,8.77.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:47Z,2026-12-24T22:40:40Z,22.1,@typescript-eslint/parser,8.77.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:48Z,2026-12-24T22:40:45Z,22.0,@typescript-eslint/type-utils,8.77.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:48Z,2026-12-24T22:40:23Z,22.4,@typescript-eslint/project-service,8.77.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:49Z,2026-12-24T22:41:47Z,21.0,@typescript-eslint/eslint-plugin,8.77.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:50Z,2026-12-24T22:40:40Z,22.2,typescript-eslint,8.77.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:50Z,2026-12-24T22:40:44Z,22.1,@typescript-eslint/rule-tester,8.77.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:51Z,2026-12-24T22:28:38Z,34.2,@fallow-cli/linux-x64-gnu,4.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:51Z,2026-12-24T22:23:53Z,39.0,@fallow-cli/linux-x64-musl,4.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T23:02:51Z,2026-12-24T22:31:50Z,31.0,@openai/codex-responses-api-proxy,0.181.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
