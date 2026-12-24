@@ -23343,3 +23343,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T05:03:02Z,2026-12-24T04:21:14Z,41.8,raindrop-ai,3.1.1,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-24T05:03:04Z,2026-12-24T04:18:59Z,44.1,@forge/api,8.7.0-next.1,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-24T05:03:05Z,2026-12-24T03:36:09Z,86.9,cldr-dates-full,49.1.0,OK,line,0,0,,srl295,False,False,30.0
+2026-12-24T05:29:11Z,2026-12-24T05:15:29Z,13.7,vite,8.4.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:15Z,2026-12-24T05:18:40Z,10.6,playwright,1.67.0-alpha-2026-12-24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:16Z,2026-12-24T05:17:41Z,11.6,@playwright/test,1.67.0-alpha-2026-12-24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:18Z,2026-12-24T04:54:09Z,35.2,postgres-array,4.0.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-24T05:29:19Z,2026-12-24T04:31:05Z,58.2,devtools-protocol,0.0.1781925,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:19Z,2026-12-24T04:42:20Z,47.0,@angular-eslint/bundled-angular-compiler,22.9.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:19Z,2026-12-24T04:42:36Z,46.7,@angular-eslint/eslint-plugin,22.9.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:20Z,2026-12-24T04:42:58Z,46.4,@angular-eslint/eslint-plugin-template,22.9.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:20Z,2026-12-24T04:42:26Z,46.9,@angular-eslint/utils,22.9.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:21Z,2026-12-24T04:43:47Z,45.6,@angular-eslint/template-parser,22.9.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:21Z,2026-12-24T04:43:41Z,45.7,@angular-eslint/builder,22.9.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:22Z,2026-12-24T04:45:36Z,43.8,@angular-eslint/schematics,22.9.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:22Z,2026-12-24T04:43:39Z,45.7,angular-eslint,22.9.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:23Z,2026-12-24T05:20:02Z,9.3,@oclif/plugin-plugins,7.0.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T05:29:24Z,2026-12-24T05:11:06Z,18.3,@fluentui/react-image,0.0.0-nightly-20261224-0410.1,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-24T05:29:25Z,2026-12-24T05:14:43Z,14.7,@oh-my-pi/pi-coding-agent,19.8.14,OK,line,0,0,,GitHub Actions,True,True,30.0
