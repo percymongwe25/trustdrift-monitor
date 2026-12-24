@@ -23331,3 +23331,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T03:32:53Z,2026-12-24T02:53:15Z,39.6,raindrop-ai,3.1.0,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-24T04:02:44Z,2026-12-24T02:37:13Z,85.5,@lexical/markdown,0.54.1-nightly.20261224.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T04:02:45Z,2026-12-24T02:37:36Z,85.1,@lexical/react,0.54.1-nightly.20261224.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T04:32:46Z,2026-12-24T03:25:36Z,67.2,@assistant-ui/react-markdown,0.14.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T04:32:46Z,2026-12-24T02:25:33Z,127.2,@oclif/plugin-plugins,7.0.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T04:32:47Z,2026-12-24T03:41:38Z,51.2,@openai/codex-responses-api-proxy,0.181.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
