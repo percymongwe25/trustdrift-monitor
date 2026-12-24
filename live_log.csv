@@ -23588,3 +23588,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T18:03:02Z,2026-12-24T17:34:47Z,28.3,@limrun/api,0.106.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T18:03:03Z,2026-12-24T16:56:24Z,66.7,@cdxgen/safer-exec,1.4.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T18:03:04Z,2026-12-24T17:19:49Z,43.3,raindrop-ai,3.1.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-24T18:32:52Z,2026-12-24T17:27:52Z,65.0,synckit,0.12.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T18:32:53Z,2026-12-24T17:35:54Z,57.0,@typescript-eslint/rule-tester,8.77.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T18:32:53Z,2026-12-24T17:46:35Z,46.3,@typescript-eslint/rule-tester,8.77.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T18:32:53Z,2026-12-24T17:55:01Z,37.9,@typescript-eslint/rule-tester,8.77.1-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T18:32:53Z,2026-12-24T18:02:15Z,30.6,@typescript-eslint/rule-tester,8.77.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T18:32:53Z,2026-12-24T17:49:13Z,43.7,@ag-ui/encoder,1.0.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T18:32:54Z,2026-12-24T17:40:31Z,52.4,@ag-ui/client,1.0.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T18:32:54Z,2026-12-24T17:48:42Z,44.2,@squawk-cli/linux-x64,2.77.0,OK,line,0,0,,GitHub Actions,True,True,30.1
