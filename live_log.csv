@@ -23538,3 +23538,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T17:02:52Z,2026-12-24T16:35:49Z,27.0,@upstash/redis,0.0.0-ci.e08f0d4ddb148ccc1bb35c3bd4ce76201b215c0e-20261224163245,OK,line,0,0,,GitHub Actions,True,True,17.6
 2026-12-24T17:02:52Z,2026-12-24T16:36:21Z,26.5,@typescript-eslint/rule-tester,8.77.1-alpha.7,OK,line,0,0,,GitHub Actions,True,True,17.6
 2026-12-24T17:02:53Z,2026-12-24T16:59:00Z,3.9,@squawk-cli/linux-x64,2.76.0,OK,line,0,0,,GitHub Actions,True,True,17.6
+2026-12-24T17:32:45Z,2026-12-24T16:33:10Z,59.6,hyperframes,0.10.69,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T17:32:46Z,2026-12-24T16:43:35Z,49.2,@openai/codex-responses-api-proxy,0.181.0-alpha.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T17:32:46Z,2026-12-24T17:30:51Z,1.9,@dynamic-labs/sdk-api-core,0.258.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
