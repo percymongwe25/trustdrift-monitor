@@ -23281,3 +23281,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T01:02:59Z,2026-12-23T23:26:43Z,96.3,@better-auth/scim,1.7.32,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T01:03:00Z,2026-12-23T23:40:15Z,82.7,react-native-enriched-markdown,1.3.0-nightly-20261223-bae46c1a8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T01:03:00Z,2026-12-23T23:54:37Z,68.4,@openai/codex-responses-api-proxy,0.181.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T01:32:43Z,2026-12-24T01:12:05Z,20.6,@textlint/source-code-fixer,16.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T01:32:43Z,2026-12-24T01:11:21Z,21.4,@textlint/textlint-plugin-markdown,16.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T01:32:43Z,2026-12-24T00:39:15Z,53.5,@mastra/libsql,1.36.0-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T01:32:44Z,2026-12-23T23:54:57Z,97.8,babel-plugin-relay,0.0.0-main-0afc02f4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T01:32:44Z,2026-12-24T00:48:12Z,44.5,buildkite-test-collector,1.18.0-beta.1,OK,line,0,0,,dev_buildkite,False,False,30.0
+2026-12-24T01:32:44Z,2026-12-24T00:34:45Z,58.0,@renovatebot/base-image,14.19.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T01:32:45Z,2026-12-24T00:38:46Z,54.0,@mastra/client-js,1.67.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T01:32:46Z,2026-12-24T01:18:18Z,14.5,@atlaskit/primitives,23.2.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-24T01:32:47Z,2026-12-24T00:16:20Z,76.5,react-native-audio-api,1.1.0-nightly-b13f69c-20261224,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T01:32:47Z,2026-12-24T00:57:38Z,35.1,@astryxdesign/cli,0.7.35-canary.gafdbe59,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T01:32:49Z,2026-12-24T01:11:21Z,21.5,@textlint/config-loader,16.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T01:32:49Z,2026-12-24T00:29:35Z,63.2,@strapi/logger,0.0.0-next.856bfdf8ba2c2abca3113f3939e8b549bf53f650,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T01:32:49Z,2026-12-24T00:31:06Z,61.7,@strapi/typescript-utils,0.0.0-next.856bfdf8ba2c2abca3113f3939e8b549bf53f650,OK,line,0,0,,GitHub Actions,True,True,30.0
