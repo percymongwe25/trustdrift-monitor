@@ -23596,3 +23596,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T18:32:53Z,2026-12-24T17:49:13Z,43.7,@ag-ui/encoder,1.0.8,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-24T18:32:54Z,2026-12-24T17:40:31Z,52.4,@ag-ui/client,1.0.8,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-24T18:32:54Z,2026-12-24T17:48:42Z,44.2,@squawk-cli/linux-x64,2.77.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T19:02:43Z,2026-12-24T18:22:19Z,40.4,@openai/codex-responses-api-proxy,0.181.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T19:02:43Z,2026-12-24T18:54:59Z,7.7,@css-inline/css-inline,1.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
