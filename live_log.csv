@@ -23519,3 +23519,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T16:32:42Z,2026-12-24T15:49:41Z,43.0,yaml-language-server,2.1.1-adef1b0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T16:32:44Z,2026-12-24T15:28:26Z,64.3,mdast-util-to-markdown-cjk-friendly,1.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T16:32:44Z,2026-12-24T15:25:34Z,67.2,mdast-util-to-markdown-cjk-friendly-gfm-strikethrough,1.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T16:45:08Z,2026-12-24T16:03:28Z,41.7,aedes,2.2.1,OK,line,0,0,,roberts_lando,False,False,12.4
+2026-12-24T16:45:09Z,2026-12-24T16:18:55Z,26.2,@libp2p/crypto,5.2.2-fdaadea2d,OK,line,0,0,,GitHub Actions,True,True,12.4
