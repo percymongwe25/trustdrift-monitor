@@ -23294,3 +23294,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T01:32:49Z,2026-12-24T01:11:21Z,21.5,@textlint/config-loader,16.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T01:32:49Z,2026-12-24T00:29:35Z,63.2,@strapi/logger,0.0.0-next.856bfdf8ba2c2abca3113f3939e8b549bf53f650,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T01:32:49Z,2026-12-24T00:31:06Z,61.7,@strapi/typescript-utils,0.0.0-next.856bfdf8ba2c2abca3113f3939e8b549bf53f650,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T02:02:47Z,2026-12-24T02:00:57Z,1.8,@cdxgen/safer-exec,1.4.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:47Z,2026-12-24T00:26:53Z,95.9,@forge/api,8.6.2-next.0-experimental-6746812,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-24T02:02:49Z,2026-12-24T01:28:41Z,34.1,@cornerstonejs/dicom-image-loader,6.0.0-beta.32,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:49Z,2026-12-24T01:16:46Z,46.1,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261224.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-24T02:02:50Z,2026-12-24T00:39:13Z,83.6,@materializeinc/sql-pretty,26.56.0,OK,line,0,0,,def-,False,False,30.1
+2026-12-24T02:02:50Z,2026-12-24T00:59:42Z,63.1,@materializeinc/sql-pretty,26.57.0-dev.0.26150,OK,line,0,0,,def-,False,False,30.1
+2026-12-24T02:02:50Z,2026-12-24T01:11:56Z,50.9,@materializeinc/sql-pretty,26.57.0-dev.0.26151,OK,line,0,0,,def-,False,False,30.1
+2026-12-24T02:02:52Z,2026-12-24T01:03:49Z,59.0,@cfworker/json-schema,4.2.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T00:43:50Z,79.0,vue-component-type-helpers,4.0.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T00:40:15Z,82.6,viem,0.0.0-efce6a5cc8d1fee3faaf7f5288daa43be2cf2b63,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T00:43:45Z,79.1,viem,0.0.0-pr-5970-4a931ce,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T00:45:10Z,77.7,viem,0.0.0-pr-5992-ca3b9fb,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T00:49:34Z,73.3,viem,0.0.0-pr-5966-b3d146e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T00:56:06Z,66.8,viem,0.0.0-pr-5992-6db2873,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T00:56:59Z,65.9,viem,0.0.0-878a60edd97140e5a41bfcddb189b2f97317dda0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T00:58:37Z,64.3,viem,0.0.0-pr-5970-3437e89,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T01:00:33Z,62.3,viem,0.0.0-pr-5966-476e1ce,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T01:08:53Z,54.0,viem,0.0.0-7db132dcbf0cc12a3e36ecfc66df65ac7313a763,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T01:11:47Z,51.1,viem,0.0.0-pr-5966-d1f9651,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:02:52Z,2026-12-24T01:19:03Z,43.8,viem,0.0.0-a4acd633f00fe1985c4a362469029bb7feac20a9,OK,line,0,0,,GitHub Actions,True,True,30.1
