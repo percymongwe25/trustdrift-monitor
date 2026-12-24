@@ -1,3 +1,10 @@
+util
+hast-util-parse-selector
+stream-shift
+string-argv
+@aws-sdk/util-user-agent-browser
+tunnel-agent
+@babel/plugin-transform-modules-systemjs
 react-transition-group
 @babel/plugin-transform-modules-amd
 token-types
@@ -90,16 +97,3 @@ hast-util-from-parse5
 @oxc-parser/binding-linux-x64-musl
 jake
 lint-staged
-walk-up-path
-redis-errors
-http-parser-js
-@jsonjoy.com/json-pack
-toml
-@asamuzakjp/nwsapi
-joycon
-@vue/compiler-core
-stringify-object
-@vue/compiler-dom
-faye-websocket
-markdown-it
-socket.io-parser
