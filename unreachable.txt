@@ -1,4 +1,3 @@
-@tokenizer/token
 @babel/plugin-transform-react-jsx-development
 loader-runner
 @types/d3-time-format
@@ -72,3 +71,6 @@ stack-trace
 @tanstack/react-table
 crypto-random-string
 file-uri-to-path
+vscode-jsonrpc
+@szmarczak/http-timer
+multipasta
