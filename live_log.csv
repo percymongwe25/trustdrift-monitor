@@ -23446,3 +23446,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T11:02:46Z,2026-12-24T10:10:19Z,52.5,@medusajs/caching-redis,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T11:02:47Z,2026-12-24T10:10:56Z,51.8,@medusajs/test-utils,2.25.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T11:02:47Z,2026-12-24T10:03:02Z,59.7,turborepo-remote-cache,3.0.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:32:44Z,2026-12-24T11:09:44Z,23.0,vite,8.5.0-beta.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:32:47Z,2026-12-24T11:19:59Z,12.8,strtok3,10.11.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:32:47Z,2026-12-24T10:56:34Z,36.2,@bramus/specificity,2.4.7,OK,line,0,0,,bramus,False,False,30.0
+2026-12-24T11:32:48Z,2026-12-24T10:43:15Z,49.5,find-my-way,9.11.0,OK,line,0,0,,matteo.collina,False,False,30.0
+2026-12-24T11:32:48Z,2026-12-24T10:46:19Z,46.5,@prisma/orm-family-sql,8.1.0-dev.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T11:32:48Z,2026-12-24T10:06:15Z,86.6,@argos-ci/cli,7.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
