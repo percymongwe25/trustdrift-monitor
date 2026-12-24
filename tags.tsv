@@ -4309,7 +4309,7 @@ fast-png	9d856d435e	2026-11-27T18:37:23Z
 fast-stream-to-buffer	b642f7bd9c	2026-11-27T18:37:23Z
 fast-string-truncated-width	69d6b79081	2026-11-27T18:37:23Z
 fast-string-width	d6a3a85be4	2026-11-27T18:37:23Z
-fast-xml-builder	e4fafcf5f3	2026-11-27T18:37:23Z
+fast-xml-builder	a573a96489	2026-12-24T06:51:17.272Z
 fast-xml-parser	e6d458dc58	2026-11-27T18:37:23Z
 fastify-plugin	e8e653201d	2026-12-10T09:01:29.726Z
 fastpriorityqueue	a0606cdb43	2026-12-18T16:03:20.766Z
