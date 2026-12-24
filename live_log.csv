@@ -23463,3 +23463,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T13:02:46Z,2026-12-24T12:18:18Z,44.5,viem,0.0.0-pr-6003-8f22e4e,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T13:02:48Z,2026-12-24T12:51:38Z,11.2,eslint-plugin-jsdoc,65.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T13:02:50Z,2026-12-24T12:24:06Z,38.7,@upstash/redis,0.0.0-ci.a4a174a85ac5e1d6ab506f17e367bc5042ecee0e-20261224122132,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T14:02:42Z,2026-12-24T12:09:46Z,112.9,@openclaw/brave-plugin,2026.12.20,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T14:02:42Z,2026-12-24T13:30:59Z,31.7,@rspack/dev-server,2.2.5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T14:02:44Z,2026-12-24T13:31:28Z,31.3,@fastify/compress,10.0.0-rc.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T14:02:44Z,2026-12-24T13:31:37Z,31.1,@fastify/compress,9.4.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T14:02:44Z,2026-12-24T13:19:57Z,42.8,@mastra/pg,1.42.0-alpha.14,OK,line,0,0,,GitHub Actions,True,True,29.9
