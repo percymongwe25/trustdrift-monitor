@@ -23325,3 +23325,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T03:03:00Z,2026-12-24T02:46:23Z,16.6,@renovatebot/base-image,14.19.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T03:03:00Z,2026-12-24T01:36:27Z,86.6,@astryxdesign/cli,0.7.35-canary.g3de505e,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T03:03:00Z,2026-12-24T02:39:28Z,23.5,@astryxdesign/cli,0.7.35-canary.g4565594,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T03:32:46Z,2026-12-24T03:10:11Z,22.6,webpack,5.114.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T03:32:52Z,2026-12-24T03:11:29Z,21.4,extract-css,4.0.0-rc.4,OK,line,0,0,,jonkemp,False,False,30.0
+2026-12-24T03:32:52Z,2026-12-24T03:13:09Z,19.7,inline-css,5.0.0-rc.4,OK,line,0,0,,jonkemp,False,False,30.0
+2026-12-24T03:32:53Z,2026-12-24T02:53:15Z,39.6,raindrop-ai,3.1.0,OK,line,0,0,,GitHub Actions,True,False,30.0
