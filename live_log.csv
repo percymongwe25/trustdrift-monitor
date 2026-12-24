@@ -23370,3 +23370,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T06:02:54Z,2026-12-24T06:02:10Z,0.7,hyperframes,0.10.68,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-24T06:02:54Z,2026-12-24T05:25:06Z,37.8,@pulumi/docker-build,0.1.0-alpha.1798088518,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-24T06:02:54Z,2026-12-24T05:33:27Z,29.5,@pulumi/docker-build,0.1.0-alpha.1798088777,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T06:32:41Z,2026-12-24T05:46:53Z,45.8,@renovatebot/base-image,14.19.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T06:32:42Z,2026-12-24T06:26:53Z,5.8,@mastra/client-js,1.67.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T06:32:44Z,2026-12-24T05:35:59Z,56.7,@astryxdesign/cli,0.7.35-canary.g81299c8,OK,line,0,0,,GitHub Actions,True,True,29.9
