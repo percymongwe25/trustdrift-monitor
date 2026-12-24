@@ -23628,3 +23628,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T20:02:44Z,2026-12-24T19:33:11Z,29.6,@typescript-eslint/scope-manager,8.77.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T20:02:48Z,2026-12-24T19:12:54Z,49.9,@typescript-eslint/rule-tester,8.77.1-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T20:02:48Z,2026-12-24T19:30:50Z,32.0,@typescript-eslint/rule-tester,8.77.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T20:32:45Z,2026-12-24T19:42:34Z,50.2,@mintlify/cli,4.1.206,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-24T20:32:50Z,2026-12-24T20:16:01Z,16.8,babel-plugin-relay,0.0.0-main-c2e75b37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T20:32:51Z,2026-12-24T19:40:04Z,52.8,mint,4.3.206,OK,line,0,0,,GitHub Actions,True,False,30.0
