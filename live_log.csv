@@ -23631,3 +23631,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T20:32:45Z,2026-12-24T19:42:34Z,50.2,@mintlify/cli,4.1.206,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-24T20:32:50Z,2026-12-24T20:16:01Z,16.8,babel-plugin-relay,0.0.0-main-c2e75b37,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T20:32:51Z,2026-12-24T19:40:04Z,52.8,mint,4.3.206,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-24T21:02:47Z,2026-12-24T20:23:35Z,39.2,react-redux,9.3.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T21:02:50Z,2026-12-24T20:47:57Z,14.9,@turbo/linux-64,2.11.18-canary.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T21:02:50Z,2026-12-24T19:35:40Z,87.2,@astryxdesign/cli,0.7.36-canary.ga084b91,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T21:02:54Z,2026-12-24T20:14:15Z,48.7,@libp2p/crypto,5.2.2-29d9fded6,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T21:02:56Z,2026-12-24T20:06:28Z,56.5,@buoy-gg/highlight-updates,7.0.119,OK,line,0,0,,lovesworking,False,False,30.1
+2026-12-24T21:02:57Z,2026-12-24T19:37:46Z,85.2,@cloudflare/workers-types,5.20261223.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T21:02:57Z,2026-12-24T20:25:59Z,37.0,html-to-image,2.3.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T21:02:58Z,2026-12-24T19:43:03Z,79.9,viem,0.0.0-pr-6005-533dd53,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T21:03:01Z,2026-12-24T20:48:05Z,14.9,@turbo/linux-arm64,2.11.18-canary.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T21:03:01Z,2026-12-24T20:39:38Z,23.4,@nx/eslint-plugin,24.2.0-canary.20261224-89aa2d6,OK,line,0,0,,GitHub Actions,True,True,30.1
