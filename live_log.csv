@@ -23314,3 +23314,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T02:02:52Z,2026-12-24T01:08:53Z,54.0,viem,0.0.0-7db132dcbf0cc12a3e36ecfc66df65ac7313a763,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-24T02:02:52Z,2026-12-24T01:11:47Z,51.1,viem,0.0.0-pr-5966-d1f9651,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-24T02:02:52Z,2026-12-24T01:19:03Z,43.8,viem,0.0.0-a4acd633f00fe1985c4a362469029bb7feac20a9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T02:15:26Z,2026-12-24T01:15:06Z,60.3,@ckeditor/ckeditor5-image,0.0.0-nightly-20261224.0,OK,line,0,0,,CircleCI,True,False,12.7
+2026-12-24T02:15:28Z,2026-12-24T01:13:49Z,61.7,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261224.0,OK,line,0,0,,CircleCI,True,False,12.7
+2026-12-24T02:15:28Z,2026-12-24T01:11:07Z,64.4,@textlint/markdown-to-ast,16.2.1,OK,line,0,0,,GitHub Actions,True,True,12.7
+2026-12-24T02:15:29Z,2026-12-24T01:14:56Z,60.6,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261224.0,OK,line,0,0,,CircleCI,True,False,12.7
+2026-12-24T02:15:30Z,2026-12-24T01:15:46Z,59.7,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261224.0,OK,line,0,0,,CircleCI,True,False,12.7
+2026-12-24T02:15:31Z,2026-12-24T01:49:41Z,25.8,@openai/codex-responses-api-proxy,0.181.0-alpha.14,OK,line,0,0,,GitHub Actions,True,True,12.7
