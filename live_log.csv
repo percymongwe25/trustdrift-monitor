@@ -23384,3 +23384,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T07:32:49Z,2026-12-24T07:28:41Z,4.1,vega-loader,5.1.5,OK,line,0,0,,hydrosquall,False,False,30.0
 2026-12-24T07:32:49Z,2026-12-24T07:01:15Z,31.6,@fallow-cli/linux-x64-gnu,4.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T07:32:50Z,2026-12-24T07:28:37Z,4.2,vega-scale,8.1.5,OK,line,0,0,,hydrosquall,False,False,30.0
+2026-12-24T08:02:41Z,2026-12-24T07:31:08Z,31.6,vega-format,2.1.5,OK,line,0,0,,hydrosquall,False,False,29.9
+2026-12-24T08:02:42Z,2026-12-24T06:27:24Z,95.3,@mastra/pg,1.42.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T08:02:42Z,2026-12-24T07:01:36Z,61.1,@fallow-cli/linux-x64-musl,4.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T08:02:42Z,2026-12-24T06:25:49Z,96.9,@pulumi/docker-build,0.1.0-alpha.1798091946,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T08:02:42Z,2026-12-24T06:33:10Z,89.5,mastra,1.45.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-24T08:02:48Z,2026-12-24T06:18:03Z,104.8,@shopify/cli,0.0.0-nightly-20261224061116,OK,line,0,0,,GitHub Actions,True,True,29.9
