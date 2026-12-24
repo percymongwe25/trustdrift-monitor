@@ -23452,3 +23452,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T11:32:48Z,2026-12-24T10:43:15Z,49.5,find-my-way,9.11.0,OK,line,0,0,,matteo.collina,False,False,30.0
 2026-12-24T11:32:48Z,2026-12-24T10:46:19Z,46.5,@prisma/orm-family-sql,8.1.0-dev.17,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T11:32:48Z,2026-12-24T10:06:15Z,86.6,@argos-ci/cli,7.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T12:02:42Z,2026-12-24T11:07:04Z,55.6,@mantine/dates,9.9.2,OK,line,0,0,,GitHub Actions,True,True,30.0

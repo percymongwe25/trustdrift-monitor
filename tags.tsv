@@ -1349,7 +1349,7 @@
 @lwc/jest-jsdom-test-env	c45bba2f9c	2026-11-27T05:00:24Z
 @lwc/template-compiler	b244cd2ef6	2026-12-17T12:28:53.980Z
 @m2d/image	6f4240397c	2026-11-27T05:00:24Z
-@mantine/dates	8254b9931a	2026-12-18T10:00:56.859Z
+@mantine/dates	ceb57fda89	2026-12-24T11:07:04.916Z
 @mapbox/jsonlint-lines-primitives	5a169d1af2	2026-11-29T01:35:38Z
 @mapbox/parse-mapbox-token	86216e164a	2026-11-27T05:00:24Z
 @marijn/find-cluster-break	7b736f5fec	2026-11-27T05:00:24Z
