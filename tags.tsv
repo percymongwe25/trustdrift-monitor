@@ -1397,7 +1397,7 @@
 @medusajs/file-local	6558c4f04b	2026-12-24T08:27:05.332Z
 @medusajs/file-s3	bbb7730bb9	2026-12-24T08:27:05.687Z
 @medusajs/locking-redis	d32b2fb023	2026-12-24T08:27:37.337Z
-@medusajs/test-utils	46be8b44a5	2026-12-23T14:52:38.160Z
+@medusajs/test-utils	d32b2fb023	2026-12-24T08:25:57.807Z
 @medusajs/workflow-engine-redis	03b1f99bd6	2026-12-24T08:28:16.267Z
 @medv/finder	a2eab543d5	2026-11-29T01:35:38Z
 @memlab/api	86e918d289	2026-11-27T05:00:24Z

@@ -23407,3 +23407,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T08:32:50Z,2026-12-24T08:26:55Z,5.9,@medusajs/file,2.25.4-preview-20261224081537,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T08:32:50Z,2026-12-24T08:27:05Z,5.8,@medusajs/caching-redis,2.25.4-preview-20261224081537,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T08:32:51Z,2026-12-24T08:21:17Z,11.6,@graphql-mesh/string-interpolation,0.6.5-alpha-20261224081616-ec2b0677fb213da282e7833acf27368bc687283e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T08:57:18Z,2026-12-24T08:25:57Z,31.3,@medusajs/test-utils,2.25.4-preview-20261224081537,OK,line,0,0,,GitHub Actions,True,True,24.6
