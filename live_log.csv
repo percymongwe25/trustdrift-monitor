@@ -23453,3 +23453,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T11:32:48Z,2026-12-24T10:46:19Z,46.5,@prisma/orm-family-sql,8.1.0-dev.17,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T11:32:48Z,2026-12-24T10:06:15Z,86.6,@argos-ci/cli,7.4.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T12:02:42Z,2026-12-24T11:07:04Z,55.6,@mantine/dates,9.9.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-24T12:32:46Z,2026-12-24T12:30:58Z,1.8,@hono/trpc-server,0.4.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T12:32:46Z,2026-12-24T11:07:26Z,85.3,@atlaskit/primitives,23.2.3,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-24T12:32:48Z,2026-12-24T11:27:23Z,65.4,@graphql-mesh/string-interpolation,0.6.5-alpha-20261224112231-f55488309060b1633f8d0b3050a1aa8ade5948af,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-24T12:32:48Z,2026-12-24T12:21:39Z,11.2,@uppy/image-editor,5.0.3,OK,line,0,0,,GitHub Actions,True,False,30.1

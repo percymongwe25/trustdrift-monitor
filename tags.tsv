@@ -232,7 +232,7 @@
 @atlaskit/datetime-picker	8355c3e867	2026-11-27T07:34:58Z
 @atlaskit/editor-markdown-transformer	c9ebebf96e	2026-11-27T05:00:24Z
 @atlaskit/feature-gate-js-client	217ea10c0b	2026-12-16T07:41:34.266Z
-@atlaskit/primitives	c93ed69012	2026-12-24T03:15:33.505Z
+@atlaskit/primitives	4a555a7e38	2026-12-24T11:07:26.447Z
 @atlassian/atlassian-jwt	8d0946b083	2026-11-27T05:00:24Z
 @atproto/lex-json	df8ab27412	2026-12-17T13:31:18.576Z
 @atproto/oauth-client-node	626fdb4130	2026-12-22T19:34:36.207Z
@@ -1088,7 +1088,7 @@
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
 @graphql-hive/cli	fdf0445493	2026-12-23T15:31:01.881Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
-@graphql-mesh/string-interpolation	24445a549f	2026-12-24T08:21:17.053Z
+@graphql-mesh/string-interpolation	45231a8371	2026-12-24T11:27:23.430Z
 @graphql-tools/graphql-tag-pluck	13193d44e8	2026-12-20T19:32:19.114Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1133,7 +1133,7 @@
 @hocuspocus/extension-redis	3568a36e29	2026-12-16T07:43:38.676Z
 @hono/clerk-auth	97aac7ab45	2026-11-27T05:00:24Z
 @hono/structured-logger	b642f7bd9c	2026-11-27T05:00:24Z
-@hono/trpc-server	5e492b137d	2026-11-27T05:00:24Z
+@hono/trpc-server	7a24385a7a	2026-12-24T12:30:58.210Z
 @hono/vite-build	cdeaef8fd7	2026-12-08T00:22:10Z
 @hono/vite-dev-server	92be6a693a	2026-11-27T05:00:24Z
 @hotwired/stimulus-webpack-helpers	05a4b223f2	2026-11-27T05:00:24Z
@@ -2954,7 +2954,7 @@
 @uploadcare/upload-client	6333a264bc	2026-11-27T08:52:51Z
 @uppy/companion-client	6dc282938d	2026-11-29T01:35:38Z
 @uppy/file-input	d48229d8e3	2026-11-27T08:52:51Z
-@uppy/image-editor	648fb55abc	2026-12-15T04:17:37.449Z
+@uppy/image-editor	3d36edff53	2026-12-24T12:21:39.249Z
 @upstash/core-analytics	20d422dda4	2026-11-27T08:52:51Z
 @upstash/realtime	02c7e7c019	2026-11-27T08:52:51Z
 @upstash/redis	420846caf2	2026-12-17T00:25:30.563Z
