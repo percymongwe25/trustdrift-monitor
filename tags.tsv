@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	fe5e8c18c2	2026-12-24T19:35:40.562Z
+@astryxdesign/cli	6205494a44	2026-12-24T22:32:49.193Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1794,7 +1794,7 @@
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	2aa63de79c	2026-12-24T17:18:12.519Z
+@prismicio/client	720014bda4	2026-12-24T23:16:29.111Z
 @privy-io/api-types	8246cdd3d5	2026-12-11T16:26:36.348Z
 @privy-io/expo	ac94a4f366	2026-12-18T19:26:26.635Z
 @privy-io/js-sdk-core	1d78bcdd73	2026-12-18T19:25:53.280Z
@@ -3200,7 +3200,7 @@ ag-grid-angular	966ff4f084	2026-12-09T14:48:47.042Z
 ag-grid-react	966ff4f084	2026-12-09T14:53:07.825Z
 agent-cli-detector	8459eeb1a2	2026-11-29T01:35:38Z
 aigle	24589623e1	2026-11-27T08:52:51Z
-ajv	cee9fbfa5f	2026-11-27T08:52:51Z
+ajv	624ba1e99a	2026-12-24T22:58:23.535Z
 ajv-formats	484e2be478	2026-11-29T01:35:38Z
 ajv-keywords	8c5c01dc68	2026-11-27T08:52:51Z
 alce	845d7d0f5a	2026-11-27T08:52:51Z
@@ -4312,7 +4312,7 @@ fast-string-width	d6a3a85be4	2026-11-27T18:37:23Z
 fast-xml-builder	6524ffde2d	2026-12-24T06:51:17.272Z
 fast-xml-parser	f5803c7b21	2026-12-24T08:50:12.499Z
 fastify-plugin	e8e653201d	2026-12-10T09:01:29.726Z
-fastpriorityqueue	a0606cdb43	2026-12-18T16:03:20.766Z
+fastpriorityqueue	f128bbf670	2026-12-24T23:12:56.009Z
 fastq	08c97edcf9	2026-12-14T20:01:55.127Z
 fathom-typescript	94f777333a	2026-11-27T18:37:23Z
 favicons-webpack-plugin	5f180db26e	2026-11-27T18:37:23Z
