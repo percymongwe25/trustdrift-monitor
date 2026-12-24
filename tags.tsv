@@ -30,7 +30,7 @@
 @ag-ui/client	d14c3d9191	2026-12-22T17:41:27.523Z
 @ag-ui/encoder	d14c3d9191	2026-12-22T17:46:12.677Z
 @agent-browser-io/browser	b3a51962bf	2026-11-27T05:00:24Z
-@agora-js/report	475cbdaa71	2026-12-21T10:00:54.278Z
+@agora-js/report	f4b3812db4	2026-12-24T12:48:40.337Z
 @ai-zen/node-fetch-event-source	25e75b9266	2026-12-10T13:34:23.268Z
 @aikidosec/mcp	be2d0e558f	2026-11-27T15:11:46Z
 @aklinker1/rollup-plugin-visualizer	320dd57238	2026-11-27T05:00:24Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	a06d667a01	2026-12-24T08:38:47.345Z
+@astryxdesign/cli	a8f4eb5582	2026-12-24T14:33:50.789Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -471,7 +471,7 @@
 @bundle-stats/plugin-webpack-validate	6da32ada2e	2026-12-16T00:06:21.121Z
 @bundled-es-modules/cookie	8ba95b50ef	2026-11-27T05:00:24Z
 @bundled-es-modules/tough-cookie	54cb2f2d8b	2026-11-29T01:35:38Z
-@buoy-gg/highlight-updates	23d2e7980c	2026-12-20T16:23:03.875Z
+@buoy-gg/highlight-updates	5eac5023d2	2026-12-24T15:00:10.285Z
 @bytedance/doudian-open-cli	7367370aeb	2026-11-29T01:35:38Z
 @c15t/astro	e741a01051	2026-11-27T05:00:24Z
 @c15t/nextjs	4a256a8f07	2026-12-23T12:50:30.110Z
@@ -847,7 +847,7 @@
 @durable-streams/client	58fc342d15	2026-11-27T05:00:24Z
 @durable-streams/server	c0c10bca57	2026-11-27T05:00:24Z
 @dynamic-labs-wallet/forward-mpc-client	3de527eb58	2026-11-27T05:00:24Z
-@dynamic-labs/sdk-api-core	8c2dbe508f	2026-12-23T16:49:22.277Z
+@dynamic-labs/sdk-api-core	55acb56c81	2026-12-24T14:07:09.996Z
 @e18e/eslint-plugin	5e262ac7f0	2026-12-23T21:14:36.569Z
 @e2b/cli	4d06537dbb	2026-11-28T09:41:03Z
 @earendil-works/pi-client	f24908651f	2026-11-29T01:35:38Z
@@ -1086,9 +1086,9 @@
 @graphql-codegen/typescript-operations	8635922314	2026-12-15T11:09:49.987Z
 @graphql-codegen/typescript-resolvers	dc14e95442	2026-11-29T01:35:38Z
 @graphql-eslint/eslint-plugin	f7df9984e0	2026-11-27T05:00:24Z
-@graphql-hive/cli	fdf0445493	2026-12-23T15:31:01.881Z
+@graphql-hive/cli	ab1c661a46	2026-12-24T14:53:08.761Z
 @graphql-inspector/logger	96ad3a105b	2026-12-08T14:33:17.970Z
-@graphql-mesh/string-interpolation	45231a8371	2026-12-24T11:27:23.430Z
+@graphql-mesh/string-interpolation	340c2c5846	2026-12-24T13:44:36.833Z
 @graphql-tools/graphql-tag-pluck	13193d44e8	2026-12-20T19:32:19.114Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
@@ -1362,7 +1362,7 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	9d1abaa75b	2026-12-24T06:26:53.331Z
+@mastra/client-js	2e9103fe0e	2026-12-24T13:18:28.261Z
 @mastra/libsql	39acd8ced3	2026-12-24T00:39:15.780Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	dfb244b0b3	2026-12-24T13:19:57.396Z
@@ -1683,7 +1683,7 @@
 @otplib/plugin-crypto-noble	2c41aca7f5	2026-11-27T05:00:24Z
 @otplib/plugin-crypto-node	2c41aca7f5	2026-11-27T05:00:24Z
 @oxc-angular-testing/jest	6c9fbc7e60	2026-11-27T05:00:24Z
-@oxc-node/cli	f24908651f	2026-12-21T08:31:50.541Z
+@oxc-node/cli	a3fb1fe99d	2026-12-24T14:28:37.972Z
 @oxc-parser/binding-android-arm-eabi	379e6570b1	2026-12-22T00:15:54.358Z
 @oxc-parser/binding-android-arm64	379e6570b1	2026-12-22T00:15:50.962Z
 @oxc-parser/binding-darwin-arm64	379e6570b1	2026-12-22T00:15:26.208Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	d563272076	2026-12-24T09:36:41.896Z
+@renovatebot/base-image	7d8198b2ed	2026-12-24T12:39:13.600Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2608,7 +2608,7 @@
 @turnkey/sdk-server	7d3bd4380a	2026-12-04T21:09:13Z
 @turnkey/webauthn-stamper	6f0aec757c	2026-12-04T21:16:54Z
 @tursodatabase/api	119af19e88	2026-11-29T01:35:38Z
-@tus/file-store	f2d9f5c2e5	2026-11-27T08:52:51Z
+@tus/file-store	6c6df34b69	2026-12-24T14:04:26.725Z
 @tusbar/cache-control	246b46aea8	2026-11-27T08:52:51Z
 @twemoji/parser	d8561f5747	2026-11-27T08:52:51Z
 @twilio/mcs-client	0821701ddb	2026-12-18T15:07:07.856Z
@@ -2958,7 +2958,7 @@
 @upstash/core-analytics	20d422dda4	2026-11-27T08:52:51Z
 @upstash/realtime	02c7e7c019	2026-11-27T08:52:51Z
 @upstash/redis	4a06a92f29	2026-12-24T12:24:06.601Z
-@upstash/vector	3ab3750600	2026-11-27T08:52:51Z
+@upstash/vector	9383ba5da0	2026-12-24T12:50:24.173Z
 @urql/exchange-auth	7ac2d25a2d	2026-11-27T08:52:51Z
 @urql/exchange-graphcache	898614463c	2026-12-05T04:49:00Z
 @use-gesture/react	586e5e6265	2026-11-29T01:35:38Z
@@ -3713,7 +3713,7 @@ color-id	0ff4cd303a	2026-11-27T18:37:23Z
 color-json	91bde58963	2026-11-27T18:37:23Z
 color-logger	84ecd06228	2026-11-27T18:37:23Z
 color-name	2872c2eec4	2026-11-27T18:37:23Z
-color-name-list	c83738fb48	2026-12-23T12:29:11.909Z
+color-name-list	8cc3a75f05	2026-12-24T14:15:05.004Z
 color-normalize	2872c2eec4	2026-11-27T18:37:23Z
 color-parse	4492737c0e	2026-11-29T01:35:38Z
 color-rgba	97aac7ab45	2026-11-27T18:37:23Z
@@ -5153,7 +5153,7 @@ mdast-util-to-string	1e2a2dc6ff	2026-11-27T18:37:23Z
 mdsvex	6ef7b0bc74	2026-12-01T16:03:48Z
 mdurl	1acd5deb30	2026-11-27T18:37:23Z
 media-typer	0961b82c3e	2026-11-27T18:37:23Z
-mediasoup-client	0abee33708	2026-12-19T20:38:31.957Z
+mediasoup-client	6310ccfe9f	2026-12-24T14:39:20.347Z
 memfs	a897946042	2026-11-27T18:37:23Z
 memoirist	636e6c023c	2026-11-27T18:37:23Z
 memoizee	7c90f6095d	2026-12-22T09:48:57.671Z
@@ -5939,7 +5939,7 @@ react-redux	fccb9bf302	2026-12-19T21:31:54.713Z
 react-refresh	74c3b7a638	2026-12-22T16:20:34.382Z
 react-refresh-typescript	45af723e65	2026-11-29T01:35:38Z
 react-render-to-markdown	d129ba4521	2026-11-28T01:43:37Z
-react-resizable-panels	474a00a553	2026-12-22T18:27:29.573Z
+react-resizable-panels	1e6ddb79ae	2026-12-24T14:26:34.728Z
 react-resize-detector	a5e08a6763	2026-12-17T07:40:15.562Z
 react-responsive	db4f061181	2026-11-29T01:35:38Z
 react-responsive-carousel	2999df319e	2026-11-28T01:43:37Z
