@@ -23774,3 +23774,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T06:02:52Z,2026-12-25T03:45:25Z,137.4,@react-native/asset-utils,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T06:02:52Z,2026-12-25T03:35:24Z,147.5,html-react-parser,6.1.14,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T06:02:53Z,2026-12-25T03:46:07Z,136.8,@react-native/jest-preset,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:32:43Z,2026-12-25T04:59:20Z,93.4,@mastra/pg,1.42.0-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:32:44Z,2026-12-25T06:21:34Z,11.2,@pulumi/docker-build,0.1.0-alpha.1798178279,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:32:44Z,2026-12-25T05:06:29Z,86.2,mastra,1.45.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:32:54Z,2026-12-25T06:19:32Z,13.4,@shopify/cli,0.0.0-nightly-20261225061127,OK,line,0,0,,GitHub Actions,True,True,30.0
