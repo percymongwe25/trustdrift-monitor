@@ -23936,3 +23936,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T18:32:51Z,2026-12-25T17:20:05Z,72.8,vue-bundle-renderer,2.5.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T18:32:51Z,2026-12-25T18:07:46Z,25.1,@mdxeditor/editor,5.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T18:32:53Z,2026-12-25T18:21:31Z,11.4,@pulumi/docker-build,0.1.0-alpha.1798221406,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T19:02:43Z,2026-12-25T18:08:25Z,54.3,@kubb/plugin-faker,5.7.0-canary.20261225T180649,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T19:02:44Z,2026-12-25T18:09:14Z,53.5,@kubb/plugin-client,6.10.0-canary.20261225T180649,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T19:02:45Z,2026-12-25T18:57:19Z,5.4,@tanstack/react-query-devtools,5.108.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T19:02:46Z,2026-12-25T19:00:16Z,2.5,@tanstack/query-devtools,5.108.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T19:02:47Z,2026-12-25T18:57:08Z,5.7,viem,0.0.0-pr-6013-9ff41ee,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T19:02:49Z,2026-12-25T18:49:48Z,13.0,@earendil-works/pi-coding-agent,1.12.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T19:02:50Z,2026-12-25T18:56:19Z,6.5,@tanstack/eslint-plugin-query,5.108.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T19:02:51Z,2026-12-25T18:20:07Z,42.7,html-dom-parser,8.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T19:02:51Z,2026-12-25T18:56:24Z,6.5,@tanstack/vue-query,5.108.10,OK,line,0,0,,GitHub Actions,True,True,30.0
