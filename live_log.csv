@@ -23778,3 +23778,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T06:32:44Z,2026-12-25T06:21:34Z,11.2,@pulumi/docker-build,0.1.0-alpha.1798178279,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T06:32:44Z,2026-12-25T05:06:29Z,86.2,mastra,1.45.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T06:32:54Z,2026-12-25T06:19:32Z,13.4,@shopify/cli,0.0.0-nightly-20261225061127,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T07:02:42Z,2026-12-25T06:43:05Z,19.6,webpack,5.114.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T07:02:47Z,2026-12-25T04:44:47Z,138.0,@openai/codex-responses-api-proxy,0.181.0-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T07:02:47Z,2026-12-25T04:43:04Z,139.7,apps,0.0.1-beta.164,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-25T07:02:48Z,2026-12-25T04:59:50Z,123.0,@mastra/libsql,1.36.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T07:02:48Z,2026-12-25T04:59:50Z,123.0,@mastra/client-js,1.67.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0

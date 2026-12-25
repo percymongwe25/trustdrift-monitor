@@ -1362,8 +1362,8 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	e9d095567f	2026-12-25T00:55:23.727Z
-@mastra/libsql	acfaf09419	2026-12-25T00:55:24.259Z
+@mastra/client-js	f9d418cd57	2026-12-25T04:59:50.274Z
+@mastra/libsql	58115b6758	2026-12-25T04:59:50.082Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	7ecad94b6c	2026-12-25T04:59:20.423Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	054635127b	2026-12-24T08:53:55.409Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	6638e66429	2026-12-25T01:54:41.209Z
+@openai/codex-responses-api-proxy	b8d2c9df45	2026-12-25T04:44:47.348Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -3278,7 +3278,7 @@ appium-remote-debugger	6639612b09	2026-12-23T15:38:41.362Z
 appium-uiautomator2-server	301e700877	2026-12-23T13:34:35.552Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
-apps	0b33e00dbf	2026-12-23T22:26:14.317Z
+apps	639c47f15c	2026-12-25T04:43:04.014Z
 archiver-zip-encrypted	0ff4cd303a	2026-11-29T01:35:38Z
 archy	b642f7bd9c	2026-11-27T08:52:51Z
 arg	d1e793fb35	2026-11-29T01:35:38Z
@@ -6974,7 +6974,7 @@ webcrypto-core	e9a6bc0206	2026-11-28T01:43:37Z
 webdriverio	3a9296719b	2026-11-28T01:43:37Z
 webextension-polyfill	f303d6216c	2026-11-28T01:43:37Z
 webflow-api	6f8b903d6d	2026-11-28T01:43:37Z
-webpack	ffd13153ea	2026-12-24T03:10:11.664Z
+webpack	8ae81e84b9	2026-12-25T06:43:05.745Z
 webpack-assets-manifest	f2d1cc2913	2026-12-16T20:03:47.383Z
 webpack-bugsnag-plugins	6eaa7609eb	2026-11-28T01:43:37Z
 webpack-bundle-analyzer	f64875d8a4	2026-11-28T01:43:37Z
