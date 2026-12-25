@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	0f707e9079	2026-12-24T01:15:46.716Z
-@ckeditor/ckeditor5-format-painter	0f707e9079	2026-12-24T01:16:46.640Z
+@ckeditor/ckeditor5-format-painter	51dc8505b7	2026-12-25T01:17:05.444Z
 @ckeditor/ckeditor5-image	0f707e9079	2026-12-24T01:15:06.082Z
 @ckeditor/ckeditor5-markdown-gfm	0f707e9079	2026-12-24T01:14:56.335Z
 @ckeditor/ckeditor5-remove-format	0f707e9079	2026-12-24T01:13:49.107Z
@@ -3174,7 +3174,7 @@
 @zencoderai/slack-mcp-server	16d68b32f5	2026-11-27T08:52:51Z
 @zenstackhq/server	927e077325	2026-11-27T08:52:51Z
 @ziloen/remark-math	5a1e02faea	2026-11-27T08:52:51Z
-@zip.js/zip.js	5c241494f9	2026-12-23T14:52:57.506Z
+@zip.js/zip.js	12e2a66e2a	2026-12-25T01:04:19.707Z
 @zkochan/js-yaml	faccda8d0e	2026-11-27T08:52:51Z
 @zkochan/rimraf	8f45c62e9a	2026-11-27T08:52:51Z
 @zone-eu/mailsplit	f39fca7d27	2026-12-23T16:25:16.825Z
@@ -4612,7 +4612,7 @@ http-headers	d6a3a85be4	2026-11-29T01:35:38Z
 http-https	b642f7bd9c	2026-11-27T18:37:23Z
 http-link-header	0ff4cd303a	2026-11-30T22:10:51Z
 http-message-sig	c2f7a112b8	2026-12-09T14:47:55.164Z
-http-message-signatures	2769517600	2026-12-25T00:31:26.455Z
+http-message-signatures	206a1f7f61	2026-12-25T02:10:12.352Z
 http-parser-js	aab655fac3	2026-11-27T18:37:23Z
 http-post-message	b3a51962bf	2026-11-27T18:37:23Z
 http-proxy	3819b69441	2026-11-27T18:37:23Z
@@ -6551,7 +6551,7 @@ tempfile	d0318a8cab	2026-11-28T01:43:37Z
 temporal-polyfill	6671916d20	2026-11-29T17:42:35Z
 tempura	c7f08c4a02	2026-11-28T01:43:37Z
 tempy	234ed9807b	2026-11-28T01:43:37Z
-tensorlake	6919011d79	2026-12-24T21:08:47.206Z
+tensorlake	84f6d55bbd	2026-12-25T01:57:39.168Z
 terminal-columns	0ff4cd303a	2026-11-28T01:43:37Z
 ternary-stream	ada7a57f4e	2026-11-28T01:43:37Z
 terser-webpack-plugin	ca4106f8f5	2026-11-28T01:43:37Z
@@ -6904,7 +6904,7 @@ vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	66756259ad	2026-12-08T04:26:49Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	646ec4ca9c	2026-12-24T00:43:38.342Z
-vue-component-type-helpers	646ec4ca9c	2026-12-24T00:43:50.523Z
+vue-component-type-helpers	33684b1869	2026-12-25T01:29:46.717Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z

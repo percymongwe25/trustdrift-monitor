@@ -23709,3 +23709,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T01:32:52Z,2026-12-25T00:31:21Z,61.5,@strapi/typescript-utils,0.0.0-next.7e5b6ac8b3c1f835d63aec1e935b19ab56f21590,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T01:32:52Z,2026-12-25T01:00:30Z,32.4,raindrop-ai,3.1.4,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-25T01:32:55Z,2026-12-25T01:16:55Z,16.0,@sap-cloud-sdk/http-client,4.10.1-20261225011512.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T02:11:15Z,2026-12-25T01:57:39Z,13.6,tensorlake,0.6.6,OK,line,0,0,,GitHub Actions,True,False,12.5
+2026-12-25T02:11:17Z,2026-12-25T01:17:05Z,54.2,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261225.0,OK,line,0,0,,CircleCI,True,False,12.5
+2026-12-25T02:11:19Z,2026-12-25T00:45:37Z,85.7,http-message-signatures,1.1.6,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-25T02:11:19Z,2026-12-25T01:42:58Z,28.4,http-message-signatures,2.0.0-alpha.3,OK,overall,0,0,,GitHub Actions,True,True,12.5
+2026-12-25T02:11:19Z,2026-12-25T02:10:12Z,1.1,http-message-signatures,2.0.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-25T02:11:20Z,2026-12-25T01:29:46Z,41.6,vue-component-type-helpers,4.0.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-25T02:11:20Z,2026-12-25T01:04:19Z,67.0,@zip.js/zip.js,2.28.2,OK,line,0,0,,GitHub Actions,True,True,12.5
