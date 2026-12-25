@@ -23725,3 +23725,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T03:02:58Z,2026-12-25T01:15:33Z,107.4,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261225.0,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-25T03:02:59Z,2026-12-25T01:54:41Z,68.3,@openai/codex-responses-api-proxy,0.181.0-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T03:02:59Z,2026-12-25T02:43:41Z,19.3,@salesforce/cli,2.164.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T03:32:44Z,2026-12-25T01:33:55Z,118.8,@astryxdesign/cli,0.7.36-canary.g92803a5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T03:32:44Z,2026-12-25T02:37:33Z,55.2,@astryxdesign/cli,0.7.36-canary.g761a6c0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T03:32:47Z,2026-12-25T01:58:55Z,93.9,windmill-client,1.920.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T03:32:47Z,2026-12-25T03:30:10Z,2.6,@cornerstonejs/dicom-image-loader,6.0.0-beta.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T03:32:48Z,2026-12-25T02:50:37Z,42.2,vite-plugin-eslint2,6.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T03:32:49Z,2026-12-25T02:36:51Z,56.0,@lexical/markdown,0.54.1-nightly.20261225.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T03:32:49Z,2026-12-25T02:38:35Z,54.2,@lexical/react,0.54.1-nightly.20261225.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T03:32:52Z,2026-12-25T02:24:32Z,68.3,react-property,2.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
