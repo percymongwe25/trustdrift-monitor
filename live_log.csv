@@ -23902,3 +23902,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T16:32:49Z,2026-12-25T14:42:40Z,110.1,angular-eslint,22.9.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T16:32:49Z,2026-12-25T15:48:28Z,44.4,hyperframes,0.10.72,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T16:45:14Z,2026-12-25T15:41:11Z,64.0,@astryxdesign/cli,0.7.36-canary.g0be4555,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-25T17:02:43Z,2026-12-25T15:34:49Z,87.9,windmill-client,1.921.1,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-25T17:02:43Z,2026-12-25T16:30:37Z,32.1,@fontsource/stix-two-math,6.0.0,OK,overall,0,0,,lotusdevshack,False,True,17.5

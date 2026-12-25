@@ -1014,7 +1014,7 @@
 @fluentui/date-time-utilities	b3a2b6dcce	2026-11-27T05:00:24Z
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
 @fluentui/react-image	99aa0f3b1c	2026-12-24T05:11:06.842Z
-@fontsource/stix-two-math	5b1b77c2d6	2026-12-06T13:19:51Z
+@fontsource/stix-two-math	d36d1dd956	2026-12-25T16:30:37.416Z
 @forge/api	188aeaa5b1	2026-12-24T04:18:59.219Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
 @formatjs/cli	72f745a9fc	2026-12-22T16:24:00.711Z
@@ -7018,7 +7018,7 @@ which	5fe2261681	2026-11-28T01:43:37Z
 which-command	32e66ce198	2026-11-28T01:43:37Z
 which-typed-array	b51410bae2	2026-11-28T01:43:37Z
 wif	db20a940e3	2026-11-28T01:43:37Z
-windmill-client	5cd37aada8	2026-12-25T12:06:51.180Z
+windmill-client	54c92d164e	2026-12-25T15:34:49.645Z
 wink-tokenizer	f862809e8c	2026-11-29T01:35:38Z
 winston	a0163a256d	2026-11-28T01:43:37Z
 winston-daily-rotate-file	ad8eb9bfa2	2026-11-28T01:43:37Z
