@@ -23802,3 +23802,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T08:33:25Z,2026-12-25T08:06:54Z,26.5,@vue/runtime-core,3.6.0-rc.21,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-25T08:33:25Z,2026-12-25T08:08:07Z,25.3,@vue/server-renderer,3.6.0-rc.21,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-25T08:33:25Z,2026-12-25T08:26:36Z,6.8,eslint-plugin-turbo,2.11.18-canary.4,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-25T09:02:43Z,2026-12-25T07:41:08Z,81.6,@mdxeditor/editor,4.6.6,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-25T09:02:43Z,2026-12-25T07:55:12Z,67.5,@mdxeditor/editor,4.6.7,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-25T09:02:43Z,2026-12-25T08:09:36Z,53.1,@mdxeditor/editor,4.6.8,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-25T09:02:45Z,2026-12-25T08:21:28Z,41.3,i18next-cli,1.100.0,OK,line,0,0,,adrai,False,False,29.7
+2026-12-25T09:02:46Z,2026-12-25T08:25:35Z,37.2,@turbo/darwin-arm64,2.11.18-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-25T09:02:46Z,2026-12-25T08:27:22Z,35.4,turbo-ignore,2.11.18-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-25T09:02:46Z,2026-12-25T08:25:48Z,37.0,eslint-config-turbo,2.11.18-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-25T09:02:46Z,2026-12-25T08:01:49Z,61.0,keyv-file,5.3.6,OK,line,0,0,,zaaack,False,False,29.7
+2026-12-25T09:02:47Z,2026-12-25T08:36:06Z,26.7,@turbo/windows-64,2.11.18-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-25T09:02:47Z,2026-12-25T08:36:33Z,26.2,@turbo/darwin-64,2.11.18-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.7
