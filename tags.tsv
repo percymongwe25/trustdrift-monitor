@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	6205494a44	2026-12-24T22:32:49.193Z
+@astryxdesign/cli	cccf201369	2026-12-25T00:49:34.942Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1362,8 +1362,8 @@
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
-@mastra/client-js	2e9103fe0e	2026-12-24T13:18:28.261Z
-@mastra/libsql	39acd8ced3	2026-12-24T00:39:15.780Z
+@mastra/client-js	e9d095567f	2026-12-25T00:55:23.727Z
+@mastra/libsql	acfaf09419	2026-12-25T00:55:24.259Z
 @mastra/mcp-docs-server	ef31c45c49	2026-11-28T04:33:59Z
 @mastra/pg	7facf11867	2026-12-25T00:55:29.453Z
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
@@ -1431,12 +1431,12 @@
 @microsoft/fast-colors	5b1b77c2d6	2026-11-27T05:00:24Z
 @microsoft/fetch-event-source	144c6bd50b	2026-11-27T05:00:24Z
 @microsoft/kiota-serialization-json	fcbc166e19	2026-12-16T00:56:45.607Z
-@microsoft/m365-spec-parser	0356bee3d9	2026-12-23T10:19:57.433Z
-@microsoft/m365agentstoolkit-cli	88da4b741e	2026-12-23T10:23:03.657Z
+@microsoft/m365-spec-parser	e13e7b2966	2026-12-25T01:07:58.111Z
+@microsoft/m365agentstoolkit-cli	63d2906d05	2026-12-25T01:10:41.744Z
 @microsoft/microsoft-graph-client	4ecd46e1db	2026-11-27T05:00:24Z
 @microsoft/recognizers-text-date-time	65c8f5065e	2026-11-27T05:00:24Z
 @microsoft/sp-image-helper	88f62e0a3f	2026-11-27T05:00:24Z
-@microsoft/teamsfx-api	77c14e839e	2026-12-23T10:21:31.265Z
+@microsoft/teamsfx-api	51a8d45d5e	2026-12-25T01:08:43.047Z
 @microsoft/tsdoc	cab2782eb7	2026-11-27T05:00:24Z
 @microsoft/tsdoc-config	850d648b90	2026-11-27T05:00:24Z
 @microsoft/vally-cli	b2f66bbf69	2026-12-10T23:02:54.062Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	7d8198b2ed	2026-12-24T12:39:13.600Z
+@renovatebot/base-image	73e151c916	2026-12-24T23:31:55.776Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2054,7 +2054,7 @@
 @sanity/runtime-cli	18cfbfa010	2026-12-23T21:59:18.344Z
 @sanity/template-validator	f80ef0ae9b	2026-11-27T08:52:51Z
 @sanity/uuid	d8c756f1c7	2026-11-27T08:52:51Z
-@sap-cloud-sdk/http-client	9a6cdc9863	2026-12-16T01:17:00.006Z
+@sap-cloud-sdk/http-client	487646f587	2026-12-25T01:16:55.813Z
 @sap-ux/fiori-mcp-server	3819b69441	2026-11-27T08:52:51Z
 @sap-ux/yaml	8a9376301d	2026-11-27T08:52:51Z
 @sap/approuter	96c3acf9d4	2026-11-27T08:52:51Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	f2e4847b7c	2026-12-22T22:03:03.790Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	c5c6283030	2026-12-22T21:56:14.983Z
-@strapi/logger	6fb6c28b5f	2026-12-24T18:32:52.491Z
-@strapi/typescript-utils	6fb6c28b5f	2026-12-24T18:32:52.176Z
+@strapi/logger	432861d5eb	2026-12-25T00:29:49.200Z
+@strapi/typescript-utils	432861d5eb	2026-12-25T00:31:21.142Z
 @streamdown/math	f24908651f	2026-12-09T10:17:08.730Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
@@ -5775,7 +5775,7 @@ race-event	0ec5d7b3df	2026-11-28T01:43:37Z
 race-signal	3de527eb58	2026-11-28T01:43:37Z
 radix-vue	440608fa8f	2026-11-29T01:35:38Z
 radix3	0fff78a841	2026-11-28T01:43:37Z
-raindrop-ai	eea81be539	2026-12-24T23:05:34.180Z
+raindrop-ai	9dbb07bb15	2026-12-25T01:00:30.275Z
 random-bytes	b642f7bd9c	2026-11-28T01:43:37Z
 random-path	b642f7bd9c	2026-11-28T01:43:37Z
 range-parser	0ff4cd303a	2026-11-28T01:43:37Z
@@ -5885,7 +5885,7 @@ react-native	42934b414d	2026-12-23T04:19:22.669Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
-react-native-audio-api	e6a5925b62	2026-12-24T00:16:20.135Z
+react-native-audio-api	e62b9f2c2d	2026-12-25T00:15:44.881Z
 react-native-base64	7752b9f2a2	2026-11-28T01:43:37Z
 react-native-builder-bob	3299f1800a	2026-12-20T20:22:32.448Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z

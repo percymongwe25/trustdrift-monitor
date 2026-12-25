@@ -23696,3 +23696,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T01:02:45Z,2026-12-25T00:16:39Z,46.1,hyperframes,0.10.70,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T01:02:46Z,2026-12-24T23:29:17Z,93.5,derive-valtio,0.2.1,OK,overall,0,0,,daishi,False,False,30.0
 2026-12-25T01:02:46Z,2026-12-25T00:06:18Z,56.5,@openai/codex-responses-api-proxy,0.181.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:32:46Z,2026-12-25T00:55:24Z,37.4,@mastra/libsql,1.36.0-alpha.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:32:46Z,2026-12-24T23:31:55Z,120.9,@renovatebot/base-image,14.20.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:32:46Z,2026-12-25T00:55:23Z,37.4,@mastra/client-js,1.67.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:32:48Z,2026-12-25T01:08:43Z,24.1,@microsoft/teamsfx-api,0.24.6-beta.2026122500.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-25T01:32:49Z,2026-12-25T01:07:58Z,24.9,@microsoft/m365-spec-parser,0.3.6-beta.2026122500.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-25T01:32:49Z,2026-12-25T00:15:44Z,77.1,react-native-audio-api,1.1.0-nightly-b13f69c-20261225,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:32:49Z,2026-12-24T23:33:13Z,119.6,@astryxdesign/cli,0.7.36-canary.g5493a46,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:32:49Z,2026-12-25T00:49:34Z,43.2,@astryxdesign/cli,0.7.36-canary.g5704727,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:32:51Z,2026-12-25T01:10:41Z,22.2,@microsoft/m365agentstoolkit-cli,1.1.21-beta.2026122500.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-25T01:32:51Z,2026-12-25T00:29:49Z,63.0,@strapi/logger,0.0.0-next.7e5b6ac8b3c1f835d63aec1e935b19ab56f21590,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:32:52Z,2026-12-25T00:31:21Z,61.5,@strapi/typescript-utils,0.0.0-next.7e5b6ac8b3c1f835d63aec1e935b19ab56f21590,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:32:52Z,2026-12-25T01:00:30Z,32.4,raindrop-ai,3.1.4,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-25T01:32:55Z,2026-12-25T01:16:55Z,16.0,@sap-cloud-sdk/http-client,4.10.1-20261225011512.0,OK,line,0,0,,GitHub Actions,True,True,30.0
