@@ -23766,3 +23766,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T05:32:53Z,2026-12-25T03:59:31Z,93.4,react-native,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T05:33:05Z,2026-12-25T03:45:43Z,107.4,@react-native/gradle-plugin,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T05:33:06Z,2026-12-25T03:45:12Z,107.9,@react-native/community-cli-plugin,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:02:48Z,2026-12-25T03:49:14Z,133.6,@react-native/debugger-shell,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:02:48Z,2026-12-25T03:46:06Z,136.7,@react-native/babel-preset,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:02:49Z,2026-12-25T03:46:10Z,136.7,@react-native/metro-babel-transformer,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:02:49Z,2026-12-25T03:45:51Z,137.0,@react-native/metro-config,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:02:50Z,2026-12-25T05:19:04Z,43.8,viem,0.0.0-pr-6007-705d709,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:02:52Z,2026-12-25T03:45:25Z,137.4,@react-native/asset-utils,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:02:52Z,2026-12-25T03:35:24Z,147.5,html-react-parser,6.1.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T06:02:53Z,2026-12-25T03:46:07Z,136.8,@react-native/jest-preset,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
