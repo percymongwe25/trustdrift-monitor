@@ -23927,3 +23927,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T18:02:49Z,2026-12-25T17:38:22Z,24.4,@astryxdesign/cli,0.7.36,OK,line,0,0,,GitHub Actions,True,True,29.3
 2026-12-25T18:02:50Z,2026-12-25T17:14:05Z,48.8,@prismicio/client,7.24.0-pr.520.566a6a2,OK,line,0,0,,GitHub Actions,True,True,29.3
 2026-12-25T18:02:50Z,2026-12-25T17:18:00Z,44.8,@prismicio/client,7.24.0-canary.8091385,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:32:50Z,2026-12-25T17:51:40Z,41.2,typescript-eslint,8.77.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T18:32:50Z,2026-12-25T17:56:32Z,36.3,typescript-eslint,8.77.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T18:32:50Z,2026-12-25T17:58:56Z,33.9,@isaacs/nonrecursive-glob-match,1.1.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T18:32:50Z,2026-12-25T17:21:48Z,71.0,@openclaw/brave-plugin,2026.11.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T18:32:50Z,2026-12-25T17:48:31Z,44.3,@typescript-eslint/rule-tester,8.77.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T18:32:50Z,2026-12-25T17:56:17Z,36.6,@typescript-eslint/rule-tester,8.77.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T18:32:51Z,2026-12-25T17:20:05Z,72.8,vue-bundle-renderer,2.5.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T18:32:51Z,2026-12-25T18:07:46Z,25.1,@mdxeditor/editor,5.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T18:32:53Z,2026-12-25T18:21:31Z,11.4,@pulumi/docker-build,0.1.0-alpha.1798221406,OK,line,0,0,,GitHub Actions,True,True,30.0
