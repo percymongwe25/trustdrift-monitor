@@ -23783,3 +23783,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T07:02:47Z,2026-12-25T04:43:04Z,139.7,apps,0.0.1-beta.164,OK,line,0,0,,rhyssullivan,False,False,30.0
 2026-12-25T07:02:48Z,2026-12-25T04:59:50Z,123.0,@mastra/libsql,1.36.0-alpha.13,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T07:02:48Z,2026-12-25T04:59:50Z,123.0,@mastra/client-js,1.67.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T07:32:45Z,2026-12-25T04:35:50Z,176.9,@astryxdesign/cli,0.7.36-canary.g3742d74,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-25T07:32:45Z,2026-12-25T05:36:07Z,116.6,@astryxdesign/cli,0.7.36-canary.g57fac79,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-25T07:32:45Z,2026-12-25T06:45:43Z,47.0,@astryxdesign/cli,0.7.36-canary.g013d8cf,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-25T07:32:46Z,2026-12-25T06:37:36Z,55.2,react-native-css,4.0.0-rc.2,OK,overall,0,0,,onlydans,False,False,30.1
