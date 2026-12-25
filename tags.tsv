@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	2e58f3ef24	2026-12-25T08:36:25.306Z
+@astryxdesign/cli	cc629c55be	2026-12-25T10:33:58.169Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1271,7 +1271,7 @@
 @langchain/google-gauth	96542374c0	2026-12-22T15:30:15.747Z
 @langchain/langgraph-api	d3537e4ea0	2026-12-22T15:19:10.390Z
 @langfuse/client	8da3f76c3a	2026-12-02T09:32:35Z
-@larksuite/cli	829d6d8978	2026-12-14T04:29:16.433Z
+@larksuite/cli	6257c72f75	2026-12-25T10:04:55.042Z
 @launchdarkly/js-client-sdk-common	6a28f6669c	2026-12-17T19:30:52.962Z
 @launchdarkly/js-server-sdk-common	f2a5ab6589	2026-12-18T19:40:14.468Z
 @launchdarkly/node-server-sdk	04bce0cc46	2026-12-18T19:38:39.786Z
@@ -1431,12 +1431,12 @@
 @microsoft/fast-colors	5b1b77c2d6	2026-11-27T05:00:24Z
 @microsoft/fetch-event-source	144c6bd50b	2026-11-27T05:00:24Z
 @microsoft/kiota-serialization-json	fcbc166e19	2026-12-16T00:56:45.607Z
-@microsoft/m365-spec-parser	e13e7b2966	2026-12-25T01:07:58.111Z
-@microsoft/m365agentstoolkit-cli	63d2906d05	2026-12-25T01:10:41.744Z
+@microsoft/m365-spec-parser	88bbd77e61	2026-12-25T10:20:24.224Z
+@microsoft/m365agentstoolkit-cli	5fb12cf92f	2026-12-25T10:31:12.475Z
 @microsoft/microsoft-graph-client	4ecd46e1db	2026-11-27T05:00:24Z
 @microsoft/recognizers-text-date-time	65c8f5065e	2026-11-27T05:00:24Z
 @microsoft/sp-image-helper	88f62e0a3f	2026-11-27T05:00:24Z
-@microsoft/teamsfx-api	51a8d45d5e	2026-12-25T01:08:43.047Z
+@microsoft/teamsfx-api	6dfb949473	2026-12-25T10:20:17.955Z
 @microsoft/tsdoc	cab2782eb7	2026-11-27T05:00:24Z
 @microsoft/tsdoc-config	850d648b90	2026-11-27T05:00:24Z
 @microsoft/vally-cli	b2f66bbf69	2026-12-10T23:02:54.062Z
@@ -6572,7 +6572,7 @@ thingies	8779a2c26a	2026-11-28T01:43:37Z
 three-render-objects	fe97ea487f	2026-12-21T15:55:47.105Z
 throat	ef45ba3635	2026-11-28T01:43:37Z
 through	d973b38c9d	2026-11-28T01:43:37Z
-through2	6f0307d79a	2026-12-11T22:18:57.286Z
+through2	47c66a8023	2026-12-25T09:30:15.533Z
 thunky	f24908651f	2026-11-28T01:43:37Z
 tiff	bcdf3669da	2026-11-28T01:43:37Z
 tildify	ada7a57f4e	2026-11-28T01:43:37Z

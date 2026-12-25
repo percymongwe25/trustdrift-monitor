@@ -23841,3 +23841,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T10:33:00Z,2026-12-25T09:28:11Z,64.8,@mdxeditor/editor,5.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
 2026-12-25T10:33:01Z,2026-12-25T10:03:42Z,29.3,hyperframes,0.10.71,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-25T10:33:02Z,2026-12-25T10:04:48Z,28.2,appium-uiautomator2-server,11.10.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-25T11:02:45Z,2026-12-25T09:30:15Z,92.5,through2,5.0.15,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-25T11:02:45Z,2026-12-25T10:20:17Z,42.5,@microsoft/teamsfx-api,0.24.6-alpha.ad8ad2eaf9.0,OK,line,0,0,,microsoft1es,False,False,29.8
+2026-12-25T11:02:46Z,2026-12-25T10:20:24Z,42.4,@microsoft/m365-spec-parser,0.3.6-alpha.ad8ad2eaf9.0,OK,line,0,0,,microsoft1es,False,False,29.8
+2026-12-25T11:02:47Z,2026-12-25T10:33:58Z,28.8,@astryxdesign/cli,0.7.36-canary.g60526c9,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-25T11:02:49Z,2026-12-25T10:04:55Z,57.9,@larksuite/cli,1.0.102,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-25T11:02:49Z,2026-12-25T10:31:12Z,31.6,@microsoft/m365agentstoolkit-cli,1.1.21-alpha.ad8ad2eaf9.0,OK,line,0,0,,microsoft1es,False,False,29.8
