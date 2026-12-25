@@ -23833,3 +23833,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T09:33:03Z,2026-12-25T08:52:19Z,40.7,@tus/file-store,2.1.4,OK,line,0,0,,GitHub Actions,True,True,17.8
 2026-12-25T09:33:03Z,2026-12-25T08:54:36Z,38.5,html-to-image,2.3.6,OK,line,0,0,,GitHub Actions,True,True,17.8
 2026-12-25T09:33:03Z,2026-12-25T09:30:41Z,2.4,@module-federation/webpack-bundler-runtime,0.0.0-feat-enhanced-runtime-unification-20261225092554,OK,line,0,0,,GitHub Actions,True,True,17.8
+2026-12-25T10:32:58Z,2026-12-25T09:51:52Z,41.1,@vitest/eslint-plugin,1.6.29,OK,line,0,0,,veritemm,False,False,29.9
+2026-12-25T10:32:58Z,2026-12-25T08:25:53Z,127.1,@turbo/linux-arm64,2.11.18-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-25T10:32:58Z,2026-12-25T09:31:36Z,61.4,@module-federation/manifest,0.0.0-feat-enhanced-runtime-unification-20261225092554,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-25T10:32:59Z,2026-12-25T09:30:18Z,62.7,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261225092554,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-25T10:32:59Z,2026-12-25T10:10:45Z,22.2,reka-ui,2.13.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-25T10:33:00Z,2026-12-25T09:28:11Z,64.8,@mdxeditor/editor,5.0.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-25T10:33:01Z,2026-12-25T10:03:42Z,29.3,hyperframes,0.10.71,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-25T10:33:02Z,2026-12-25T10:04:48Z,28.2,appium-uiautomator2-server,11.10.0,OK,line,0,0,,GitHub Actions,True,True,29.9
