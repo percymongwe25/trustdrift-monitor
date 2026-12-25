@@ -23850,3 +23850,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T11:32:41Z,2026-12-25T10:19:49Z,72.9,devextreme-angular,26.1.8-build-26351-1936,OK,line,0,0,,GitHub Actions,True,False,29.9
 2026-12-25T11:32:41Z,2026-12-25T10:26:13Z,66.5,devextreme-angular,25.2.13-build-26352-1935,OK,line,0,0,,GitHub Actions,True,False,29.9
 2026-12-25T11:32:41Z,2026-12-25T10:16:34Z,76.1,html-to-image,2.3.7,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-25T12:02:44Z,2026-12-25T11:31:32Z,31.2,@renovatebot/base-image,14.21.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T12:02:44Z,2026-12-25T11:32:55Z,29.8,@astryxdesign/cli,0.7.36-canary.g56d9a45,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T12:02:45Z,2026-12-25T11:20:36Z,42.2,@deck.gl/json,10.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	cc629c55be	2026-12-25T10:33:58.169Z
+@astryxdesign/cli	fcd352330d	2026-12-25T11:32:55.494Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -729,7 +729,7 @@
 @daytona/toolbox-api-client	dee7c42722	2026-12-23T15:23:20.077Z
 @daytonaio/api-client	318d303b54	2026-12-23T15:24:18.970Z
 @daytonaio/toolbox-api-client	37fe6bb1d9	2026-12-23T15:23:46.365Z
-@deck.gl/json	12d83baa1e	2026-12-24T19:06:27.842Z
+@deck.gl/json	bbf00f6315	2026-12-25T11:20:36.288Z
 @deepseek-ai/cordis-plugin-loader	2c1ce12702	2026-12-23T13:27:03.665Z
 @deepseek-ai/dsh-agent-preset	48081df8aa	2026-12-23T14:18:47.614Z
 @deepseek-ai/dsh-agent-presets	a3398f4874	2026-11-27T05:00:24Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	300725a631	2026-12-25T07:44:50.874Z
+@renovatebot/base-image	ceefab0c1c	2026-12-25T11:31:32.499Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
