@@ -23879,3 +23879,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T13:32:50Z,2026-12-25T12:44:17Z,48.6,@medusajs/caching-redis,2.25.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T13:32:50Z,2026-12-25T12:45:22Z,47.5,@medusajs/test-utils,2.25.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T13:32:50Z,2026-12-25T12:06:51Z,86.0,windmill-client,1.921.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T14:02:42Z,2026-12-25T13:56:55Z,5.8,katex,0.19.2,OK,overall,0,0,,edemaine,False,False,30.0
