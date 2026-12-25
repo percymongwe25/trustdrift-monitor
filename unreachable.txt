@@ -106,3 +106,4 @@ jest-pnp-resolver
 tabbable
 mdurl
 @ioredis/commands
+hast-util-from-parse5
