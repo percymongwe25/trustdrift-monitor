@@ -2455,7 +2455,7 @@
 @tanstack/query-devtools	147c5a0bf3	2026-12-25T19:00:16.545Z
 @tanstack/react-db	d629ff4127	2026-12-16T16:30:22.517Z
 @tanstack/react-form	70fc854ea9	2026-12-13T21:06:40.152Z
-@tanstack/react-query	18a3663d44	2026-12-18T18:47:23.942Z
+@tanstack/react-query	0456c1563f	2026-12-25T18:57:14.236Z
 @tanstack/react-query-devtools	58f8d967fa	2026-12-25T18:57:19.558Z
 @tanstack/react-router	4969a18f71	2026-12-23T18:20:01.488Z
 @tanstack/react-router-devtools	6a91fa1388	2026-12-23T18:20:00.923Z
@@ -6617,7 +6617,7 @@ token-lifecycle-simulator	481a7c5369	2026-11-28T01:43:37Z
 token-market-simulator	e1f5b0ca88	2026-11-28T01:43:37Z
 token-simulator	b642f7bd9c	2026-11-28T01:43:37Z
 token-stream	b642f7bd9c	2026-11-28T01:43:37Z
-token-types	0ce9a55b22	2026-12-16T20:27:08.562Z
+token-types	0d3f6fdc4e	2026-12-25T19:21:29.068Z
 tokenx	8faa8c5798	2026-12-14T05:17:55.551Z
 toml	9a34bce565	2026-11-28T01:43:37Z
 toml-eslint-parser	8a9376301d	2026-11-29T01:35:38Z

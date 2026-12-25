@@ -23945,3 +23945,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T19:02:50Z,2026-12-25T18:56:19Z,6.5,@tanstack/eslint-plugin-query,5.108.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T19:02:51Z,2026-12-25T18:20:07Z,42.7,html-dom-parser,8.1.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T19:02:51Z,2026-12-25T18:56:24Z,6.5,@tanstack/vue-query,5.108.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T19:33:00Z,2026-12-25T18:57:14Z,35.8,@tanstack/react-query,5.108.10,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-25T19:33:01Z,2026-12-25T19:21:29Z,11.5,token-types,6.2.2,OK,line,0,0,,GitHub Actions,True,True,30.3
