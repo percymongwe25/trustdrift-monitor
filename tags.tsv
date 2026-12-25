@@ -107,14 +107,14 @@
 @angular-devkit/core	0b31efb045	2026-12-17T18:10:58.307Z
 @angular-devkit/schematics	0b31efb045	2026-12-17T18:11:19.047Z
 @angular-devkit/schematics-cli	50d46a4a85	2026-12-17T18:11:20.863Z
-@angular-eslint/builder	e07bb66222	2026-12-24T14:42:13.758Z
-@angular-eslint/bundled-angular-compiler	1e3ed1f6da	2026-12-24T14:41:22.093Z
-@angular-eslint/eslint-plugin	e07bb66222	2026-12-24T14:41:38.310Z
-@angular-eslint/eslint-plugin-template	e07bb66222	2026-12-24T14:41:40.680Z
-@angular-eslint/schematics	e07bb66222	2026-12-24T14:44:37.143Z
-@angular-eslint/template-parser	e07bb66222	2026-12-24T14:42:19.514Z
+@angular-eslint/builder	bded7a1cea	2026-12-25T14:42:50.275Z
+@angular-eslint/bundled-angular-compiler	5e56d9dec5	2026-12-25T14:41:26.754Z
+@angular-eslint/eslint-plugin	bded7a1cea	2026-12-25T14:43:02.834Z
+@angular-eslint/eslint-plugin-template	bded7a1cea	2026-12-25T14:42:31.784Z
+@angular-eslint/schematics	bded7a1cea	2026-12-25T14:42:06.496Z
+@angular-eslint/template-parser	bded7a1cea	2026-12-25T14:41:51.970Z
 @angular-eslint/test-utils	be74597f0c	2026-11-27T05:00:24Z
-@angular-eslint/utils	1e3ed1f6da	2026-12-24T14:42:18.070Z
+@angular-eslint/utils	5e56d9dec5	2026-12-25T14:41:53.684Z
 @angular-slider/ngx-slider	cde0dff7d6	2026-11-29T01:35:38Z
 @angular/animations	4dcf4035e1	2026-12-17T18:41:34.018Z
 @angular/aria	63eb25fb75	2026-12-23T15:19:59.457Z
@@ -2197,7 +2197,7 @@
 @solana/subscribable	693e31dc7a	2026-12-23T17:19:43.956Z
 @solana/web3.js	b9d3e5c16e	2026-12-23T18:41:37.750Z
 @solid-primitives/event-bus	9c15b37ca5	2026-12-01T03:23:39Z
-@solid-primitives/event-listener	1351bb0907	2026-12-18T17:36:53.516Z
+@solid-primitives/event-listener	8bbcbf6566	2026-12-25T14:45:28.632Z
 @solid-primitives/static-store	8a8de24601	2026-12-12T12:12:13.191Z
 @solidity-parser/parser	23ffbeeb57	2026-11-27T08:52:51Z
 @solidjs/babel-plugin	fae8687477	2026-12-20T10:18:42.218Z
@@ -3216,7 +3216,7 @@ android-string-resource	8faa8c5798	2026-11-27T08:52:51Z
 angular-auth-oidc-client	5c4e8e453b	2026-12-20T08:56:58.801Z
 angular-calendar	3df811fdbe	2026-11-29T01:35:38Z
 angular-draggable-droppable	ab5451b5d1	2026-11-27T08:52:51Z
-angular-eslint	fc237c11c7	2026-12-24T14:42:40.951Z
+angular-eslint	102a7f94e1	2026-12-25T14:42:40.451Z
 angular-expressions	45e92f02fa	2026-11-27T08:52:51Z
 angular-fusioncharts	db20a940e3	2026-11-27T08:52:51Z
 angular-gridster2	89955ee536	2026-12-23T15:09:32.172Z
@@ -4594,7 +4594,7 @@ html-dom-parser	e20a6a5ecf	2026-12-09T21:15:57.570Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	3981ed6d73	2026-12-25T03:35:24.493Z
-html-to-image	a6a77a6554	2026-12-25T10:16:34.694Z
+html-to-image	d973b38c9d	2026-12-25T14:57:58.373Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	e8e18de671	2026-12-21T08:12:34.338Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	4e0dc56188	2026-12-25T10:03:42.996Z
+hyperframes	6d5d46a9c9	2026-12-25T15:48:28.473Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	8b5e3f5cf2	2026-12-25T08:21:28.285Z

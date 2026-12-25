@@ -23890,3 +23890,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T15:02:43Z,2026-12-25T14:34:32Z,28.2,@mdxeditor/editor,5.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T15:32:42Z,2026-12-25T15:15:00Z,17.7,nitro-nightly,3.0.1-20261225-150843-f247103a,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T15:32:47Z,2026-12-25T15:01:49Z,31.0,@cornerstonejs/dicom-image-loader,6.0.0-beta.37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T16:32:44Z,2026-12-25T14:57:58Z,94.8,html-to-image,2.3.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T16:32:44Z,2026-12-25T14:45:28Z,107.3,@solid-primitives/event-listener,3.0.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T16:32:45Z,2026-12-25T14:41:26Z,111.3,@angular-eslint/bundled-angular-compiler,22.9.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T16:32:45Z,2026-12-25T14:43:02Z,109.7,@angular-eslint/eslint-plugin,22.9.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T16:32:45Z,2026-12-25T14:42:31Z,110.2,@angular-eslint/eslint-plugin-template,22.9.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T16:32:46Z,2026-12-25T14:41:53Z,110.9,@angular-eslint/utils,22.9.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T16:32:47Z,2026-12-25T14:41:51Z,110.9,@angular-eslint/template-parser,22.9.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T16:32:47Z,2026-12-25T14:42:50Z,110.0,@angular-eslint/builder,22.9.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T16:32:48Z,2026-12-25T14:42:06Z,110.7,@angular-eslint/schematics,22.9.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T16:32:49Z,2026-12-25T14:42:40Z,110.1,angular-eslint,22.9.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T16:32:49Z,2026-12-25T15:48:28Z,44.4,hyperframes,0.10.72,OK,line,0,0,,GitHub Actions,True,True,30.0
