@@ -24005,3 +24005,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T21:32:48Z,2026-12-25T20:11:20Z,81.5,@angular-builders/jest,22.0.2-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T21:32:49Z,2026-12-25T21:13:26Z,19.4,@zip.js/zip.js,2.29.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T21:32:49Z,2026-12-25T20:53:58Z,38.8,@turbo/linux-arm64,2.11.18-canary.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T21:47:19Z,2026-12-25T20:54:36Z,52.7,eslint-plugin-turbo,2.11.18-canary.5,OK,line,0,0,,GitHub Actions,True,True,14.6
+2026-12-25T21:47:19Z,2026-12-25T20:38:56Z,68.4,@typescript-eslint/rule-tester,8.77.1-alpha.17,OK,line,0,0,,GitHub Actions,True,True,14.6
+2026-12-25T21:47:19Z,2026-12-25T20:51:59Z,55.3,@typescript-eslint/rule-tester,8.77.1-alpha.18,OK,line,0,0,,GitHub Actions,True,True,14.6
+2026-12-25T21:47:19Z,2026-12-25T20:58:31Z,48.8,@typescript-eslint/rule-tester,8.77.1-alpha.19,OK,line,0,0,,GitHub Actions,True,True,14.6
+2026-12-25T21:47:19Z,2026-12-25T21:07:08Z,40.2,@typescript-eslint/rule-tester,8.77.1-alpha.20,OK,line,0,0,,GitHub Actions,True,True,14.6
+2026-12-25T21:47:19Z,2026-12-25T21:40:08Z,7.2,@typescript-eslint/rule-tester,8.77.1-alpha.21,OK,line,0,0,,GitHub Actions,True,True,14.6
+2026-12-25T21:47:19Z,2026-12-25T21:45:07Z,2.2,@typescript-eslint/rule-tester,8.77.1-alpha.22,OK,line,0,0,,GitHub Actions,True,True,14.6
+2026-12-25T21:47:20Z,2026-12-25T21:22:49Z,24.5,color-space,3.6.1,OK,line,0,0,,dy,False,False,14.6

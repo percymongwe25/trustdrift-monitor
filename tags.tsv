@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	9d87027a9d	2026-12-25T21:06:33.716Z
 @typescript-eslint/project-service	42bdde7e6c	2026-12-25T21:05:53.845Z
-@typescript-eslint/rule-tester	e88e9f5a61	2026-12-25T17:56:17.487Z
+@typescript-eslint/rule-tester	12f18f3a0e	2026-12-25T21:45:07.284Z
 @typescript-eslint/scope-manager	8d12683ede	2026-12-25T21:06:28.220Z
 @typescript-eslint/type-utils	791593488f	2026-12-25T21:06:17.912Z
 @typescript-eslint/types	8d12683ede	2026-12-25T21:05:49.709Z
@@ -3718,7 +3718,7 @@ color-normalize	2872c2eec4	2026-11-27T18:37:23Z
 color-parse	4492737c0e	2026-11-29T01:35:38Z
 color-rgba	97aac7ab45	2026-11-27T18:37:23Z
 color-shorthand-hex-to-six-digit	c665767547	2026-11-27T18:37:23Z
-color-space	4d202cf4e3	2026-11-27T18:37:23Z
+color-space	e615f4081d	2026-12-25T21:22:49.958Z
 color-string	481a7c5369	2026-11-27T18:37:23Z
 color-support	2b95b3e664	2026-11-29T01:35:38Z
 colord	e2982ceb13	2026-11-27T18:37:23Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	56b2aa4d37	2026-12-25T08:26:36.080Z
+eslint-plugin-turbo	27709fa789	2026-12-25T20:54:36.739Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	1501c9c42c	2026-12-13T15:50:14.762Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z
