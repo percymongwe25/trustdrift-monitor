@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	73e151c916	2026-12-24T23:31:55.776Z
+@renovatebot/base-image	300725a631	2026-12-25T07:44:50.874Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2601,7 +2601,7 @@
 @turbo/linux-64	1bcc273b5d	2026-12-25T08:25:45.387Z
 @turbo/linux-arm64	df9369c184	2026-12-24T20:48:05.134Z
 @turbo/windows-64	1bcc273b5d	2026-12-25T08:36:06.364Z
-@turbo/windows-arm64	df9369c184	2026-12-24T20:48:22.383Z
+@turbo/windows-arm64	1bcc273b5d	2026-12-25T08:26:11.909Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
 @turnkey/api-key-stamper	bce9265b4b	2026-12-04T21:11:09Z
 @turnkey/http	1478b84b1d	2026-12-04T21:09:16Z

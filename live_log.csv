@@ -23812,3 +23812,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T09:02:46Z,2026-12-25T08:01:49Z,61.0,keyv-file,5.3.6,OK,line,0,0,,zaaack,False,False,29.7
 2026-12-25T09:02:47Z,2026-12-25T08:36:06Z,26.7,@turbo/windows-64,2.11.18-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-25T09:02:47Z,2026-12-25T08:36:33Z,26.2,@turbo/darwin-64,2.11.18-canary.4,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-25T09:15:09Z,2026-12-25T08:26:11Z,49.0,@turbo/windows-arm64,2.11.18-canary.4,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-25T09:15:09Z,2026-12-25T07:44:50Z,90.3,@renovatebot/base-image,14.21.0,OK,line,0,0,,GitHub Actions,True,True,12.4
