@@ -23752,3 +23752,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T04:03:01Z,2026-12-25T03:46:25Z,16.6,@react-native/eslint-plugin,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T04:03:01Z,2026-12-25T03:46:30Z,16.5,@react-native/typescript-config,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T04:03:02Z,2026-12-25T03:46:21Z,16.7,@react-native/eslint-config,0.90.0-nightly-20261225-4c9d398ad,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T04:32:45Z,2026-12-25T03:38:05Z,54.7,@astryxdesign/cli,0.7.36-canary.gbcb3b85,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T04:32:48Z,2026-12-25T04:20:58Z,11.8,react-native-css,0.0.0-nightly.815b47d,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-25T04:32:50Z,2026-12-25T03:34:33Z,58.3,@docusaurus/plugin-client-redirects,4.0.0-canary-7285-a6c9d93,OK,line,0,0,,GitHub Actions,True,True,30.0
