@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	0f707e9079	2026-12-24T01:15:46.716Z
+@ckeditor/ckeditor5-easy-image	51dc8505b7	2026-12-25T01:15:33.687Z
 @ckeditor/ckeditor5-format-painter	51dc8505b7	2026-12-25T01:17:05.444Z
-@ckeditor/ckeditor5-image	0f707e9079	2026-12-24T01:15:06.082Z
-@ckeditor/ckeditor5-markdown-gfm	0f707e9079	2026-12-24T01:14:56.335Z
-@ckeditor/ckeditor5-remove-format	0f707e9079	2026-12-24T01:13:49.107Z
+@ckeditor/ckeditor5-image	51dc8505b7	2026-12-25T01:16:58.254Z
+@ckeditor/ckeditor5-markdown-gfm	51dc8505b7	2026-12-25T01:14:14.187Z
+@ckeditor/ckeditor5-remove-format	51dc8505b7	2026-12-25T01:14:31.810Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	054635127b	2026-12-24T08:53:55.409Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	4c437f6e25	2026-12-25T00:06:18.832Z
+@openai/codex-responses-api-proxy	6638e66429	2026-12-25T01:54:41.209Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2035,7 +2035,7 @@
 @rx-angular/template	2271cb7dea	2026-11-27T08:52:51Z
 @sagold/json-pointer	b1b9f7da5d	2026-11-27T08:52:51Z
 @sagold/json-query	e86d595027	2026-11-27T08:52:51Z
-@salesforce/cli	dd88dc534f	2026-12-24T02:40:17.779Z
+@salesforce/cli	7ccd296fd5	2026-12-25T02:43:41.730Z
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
@@ -5108,7 +5108,7 @@ marked-katex-extension	d2188b1b55	2026-11-29T01:35:38Z
 marked-react	292975deb0	2026-11-27T18:37:23Z
 marked-terminal	e9f819c73a	2026-12-23T12:26:09.555Z
 markerjs2	abbde810c8	2026-11-29T01:35:38Z
-mastra	8b0b397b5d	2026-12-24T13:25:37.395Z
+mastra	56e63e3ff1	2026-12-25T01:02:09.784Z
 match-json	506b58cccb	2026-11-27T18:37:23Z
 match-stream	5c98550de0	2026-11-27T18:37:23Z
 math-expression-evaluator	86e918d289	2026-11-29T01:35:38Z
@@ -5963,7 +5963,7 @@ react-simple-animate	80e820d88c	2026-11-28T01:43:37Z
 react-slick	31f25f53b4	2026-11-28T01:43:37Z
 react-slider	aea256836b	2026-11-28T01:43:37Z
 react-smooth	e173e1adac	2026-11-28T01:43:37Z
-react-spinners	f2c1fa2f9d	2026-12-24T21:46:34.986Z
+react-spinners	2af07892bc	2026-12-25T01:48:00.962Z
 react-stately	d8dd545b92	2026-12-02T17:20:31Z
 react-string-replace	5a18edcc81	2026-11-28T01:43:37Z
 react-swipeable	663717e2af	2026-11-28T01:43:37Z

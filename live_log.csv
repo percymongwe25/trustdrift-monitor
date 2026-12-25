@@ -23717,3 +23717,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T02:11:20Z,2026-12-25T01:29:46Z,41.6,vue-component-type-helpers,4.0.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-25T02:11:20Z,2026-12-25T01:04:19Z,67.0,@zip.js/zip.js,2.28.2,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-25T02:32:45Z,2026-12-25T01:29:02Z,63.7,vue-component-meta,4.0.0-alpha.19,OK,line,0,0,,GitHub Actions,True,True,21.5
+2026-12-25T03:02:43Z,2026-12-25T01:02:09Z,120.6,mastra,1.45.0-alpha.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T03:02:53Z,2026-12-25T01:48:00Z,74.9,react-spinners,0.19.0-beta.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T03:02:54Z,2026-12-25T01:16:58Z,105.9,@ckeditor/ckeditor5-image,0.0.0-nightly-20261225.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-25T03:02:55Z,2026-12-25T01:14:31Z,108.4,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261225.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-25T03:02:56Z,2026-12-25T01:14:14Z,108.7,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261225.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-25T03:02:58Z,2026-12-25T01:15:33Z,107.4,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261225.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-25T03:02:59Z,2026-12-25T01:54:41Z,68.3,@openai/codex-responses-api-proxy,0.181.0-alpha.21,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T03:02:59Z,2026-12-25T02:43:41Z,19.3,@salesforce/cli,2.164.8,OK,line,0,0,,GitHub Actions,True,True,30.0
