@@ -23905,3 +23905,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T17:02:43Z,2026-12-25T15:34:49Z,87.9,windmill-client,1.921.1,OK,line,0,0,,GitHub Actions,True,True,17.5
 2026-12-25T17:02:43Z,2026-12-25T16:30:37Z,32.1,@fontsource/stix-two-math,6.0.0,OK,overall,0,0,,lotusdevshack,False,True,17.5
 2026-12-25T17:33:23Z,2026-12-25T16:40:45Z,52.6,synckit,0.12.5,OK,line,0,0,,GitHub Actions,True,True,30.7
+2026-12-25T18:02:42Z,2026-12-25T17:48:52Z,13.8,@typescript-eslint/types,8.77.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:42Z,2026-12-25T17:57:42Z,5.0,@typescript-eslint/types,8.77.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:42Z,2026-12-25T17:48:13Z,14.5,@typescript-eslint/typescript-estree,8.77.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:42Z,2026-12-25T17:56:24Z,6.3,@typescript-eslint/typescript-estree,8.77.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:44Z,2026-12-25T17:48:58Z,13.8,@typescript-eslint/visitor-keys,8.77.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:44Z,2026-12-25T17:55:57Z,6.8,@typescript-eslint/visitor-keys,8.77.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:44Z,2026-12-25T17:48:19Z,14.4,@typescript-eslint/scope-manager,8.77.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:44Z,2026-12-25T17:56:07Z,6.6,@typescript-eslint/scope-manager,8.77.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:45Z,2026-12-25T17:49:46Z,13.0,@typescript-eslint/utils,8.77.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:45Z,2026-12-25T17:57:33Z,5.2,@typescript-eslint/utils,8.77.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:46Z,2026-12-25T17:49:16Z,13.5,@typescript-eslint/parser,8.77.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:46Z,2026-12-25T17:56:13Z,6.5,@typescript-eslint/parser,8.77.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:47Z,2026-12-25T17:49:22Z,13.4,@typescript-eslint/type-utils,8.77.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:47Z,2026-12-25T17:56:17Z,6.5,@typescript-eslint/type-utils,8.77.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:47Z,2026-12-25T17:49:27Z,13.3,@typescript-eslint/project-service,8.77.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:47Z,2026-12-25T17:55:56Z,6.8,@typescript-eslint/project-service,8.77.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:48Z,2026-12-25T17:49:34Z,13.2,@typescript-eslint/eslint-plugin,8.77.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:48Z,2026-12-25T17:58:20Z,4.5,@typescript-eslint/eslint-plugin,8.77.1-alpha.16,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:49Z,2026-12-25T17:10:57Z,51.9,ts-morph,29.1.1,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:49Z,2026-12-25T17:38:22Z,24.4,@astryxdesign/cli,0.7.36,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:50Z,2026-12-25T17:14:05Z,48.8,@prismicio/client,7.24.0-pr.520.566a6a2,OK,line,0,0,,GitHub Actions,True,True,29.3
+2026-12-25T18:02:50Z,2026-12-25T17:18:00Z,44.8,@prismicio/client,7.24.0-canary.8091385,OK,line,0,0,,GitHub Actions,True,True,29.3
