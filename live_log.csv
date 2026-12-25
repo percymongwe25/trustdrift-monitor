@@ -23691,3 +23691,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T00:33:15Z,2026-12-25T00:07:55Z,25.3,http-message-signatures,1.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T00:33:15Z,2026-12-25T00:31:26Z,1.8,http-message-signatures,2.0.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T00:33:16Z,2026-12-24T23:44:21Z,48.9,@next/bundle-analyzer,16.6.0-canary.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:02:44Z,2026-12-25T00:32:55Z,29.8,@isaacs/nonrecursive-glob-match,1.1.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:02:44Z,2026-12-25T00:55:29Z,7.3,@mastra/pg,1.42.0-alpha.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:02:45Z,2026-12-25T00:16:39Z,46.1,hyperframes,0.10.70,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T01:02:46Z,2026-12-24T23:29:17Z,93.5,derive-valtio,0.2.1,OK,overall,0,0,,daishi,False,False,30.0
+2026-12-25T01:02:46Z,2026-12-25T00:06:18Z,56.5,@openai/codex-responses-api-proxy,0.181.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
