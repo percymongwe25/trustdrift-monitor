@@ -23888,3 +23888,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T14:32:54Z,2026-12-25T13:47:01Z,45.9,@module-federation/manifest,0.0.0-feat-enhanced-runtime-unification-20261225134243,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-25T14:32:55Z,2026-12-25T13:47:34Z,45.3,@module-federation/cli,0.0.0-feat-enhanced-runtime-unification-20261225134243,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-25T15:02:43Z,2026-12-25T14:34:32Z,28.2,@mdxeditor/editor,5.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T15:32:42Z,2026-12-25T15:15:00Z,17.7,nitro-nightly,3.0.1-20261225-150843-f247103a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T15:32:47Z,2026-12-25T15:01:49Z,31.0,@cornerstonejs/dicom-image-loader,6.0.0-beta.37,OK,line,0,0,,GitHub Actions,True,True,30.0
