@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	38fa74b051	2026-12-25T22:09:39.276Z
 @typescript-eslint/project-service	6981d48c6e	2026-12-25T22:10:10.768Z
-@typescript-eslint/rule-tester	12f18f3a0e	2026-12-25T21:45:07.284Z
+@typescript-eslint/rule-tester	ffc5e5ef51	2026-12-25T22:09:44.189Z
 @typescript-eslint/scope-manager	7eccef02db	2026-12-25T22:09:33.538Z
 @typescript-eslint/type-utils	8e4fed6b87	2026-12-25T22:12:38.257Z
 @typescript-eslint/types	7eccef02db	2026-12-25T22:09:16.345Z
@@ -4882,7 +4882,7 @@ json-schema-migrate	db5dc263a3	2026-11-27T18:37:23Z
 json-schema-ref-resolver	1e2a2dc6ff	2026-12-06T22:19:27Z
 json-schema-spec-types	c944e07909	2026-11-27T18:37:23Z
 json-schema-to-ts	558d05707a	2026-11-27T18:37:23Z
-json-schema-to-typescript	a93f2d592b	2026-11-27T18:37:23Z
+json-schema-to-typescript	059267af77	2026-12-25T22:05:13.518Z
 json-schema-to-typescript-lite	fecabafb61	2026-11-27T18:37:23Z
 json-schema-to-zod	01b18166a9	2026-11-27T18:37:23Z
 json-schema-traverse	b642f7bd9c	2026-11-27T18:37:23Z
