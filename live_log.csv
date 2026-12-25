@@ -23678,3 +23678,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-24T23:32:45Z,2026-12-24T23:12:56Z,19.8,fastpriorityqueue,0.8.2,OK,overall,0,0,,lemire,False,False,30.0
 2026-12-24T23:32:47Z,2026-12-24T23:12:56Z,19.9,@prismicio/client,7.24.0-pr.519.a76debe,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-24T23:32:47Z,2026-12-24T23:16:29Z,16.3,@prismicio/client,7.24.0-canary.2273ef7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T00:03:00Z,2026-12-24T23:33:47Z,29.2,postgres-array,4.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T00:03:00Z,2026-12-24T23:45:31Z,17.5,@next/env,16.6.0-canary.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T00:03:00Z,2026-12-24T23:43:47Z,19.2,@next/eslint-plugin-next,16.6.0-canary.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-25T00:03:00Z,2026-12-24T23:44:35Z,18.4,eslint-config-next,16.6.0-canary.35,OK,line,0,0,,GitHub Actions,True,True,30.0
