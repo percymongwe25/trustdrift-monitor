@@ -5511,7 +5511,7 @@ parse-color	b642f7bd9c	2026-11-29T01:35:38Z
 parse-conflict-json	d36d1dd956	2026-11-28T01:43:37Z
 parse-css-color	8bca479a80	2026-11-28T01:43:37Z
 parse-css-font	1e2a2dc6ff	2026-11-28T01:43:37Z
-parse-diff	4b1e9e9fcf	2026-11-29T01:35:38Z
+parse-diff	fe458c28da	2026-12-26T01:42:14.374Z
 parse-duration	5ad5df61e6	2026-12-25T20:02:44.307Z
 parse-git-config	ada7a57f4e	2026-11-28T01:43:37Z
 parse-gitignore	0ff4cd303a	2026-11-28T01:43:37Z

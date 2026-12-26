@@ -24096,3 +24096,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T02:33:00Z,2026-12-26T01:30:15Z,62.7,vega-scale,8.1.6,OK,line,0,0,,hydrosquall,False,False,23.8
 2026-12-26T02:33:00Z,2026-12-26T01:31:34Z,61.4,vega-format,2.1.6,OK,line,0,0,,hydrosquall,False,False,23.8
 2026-12-26T02:33:00Z,2026-12-26T01:30:07Z,62.9,vega-canvas,2.0.1,OK,overall,3,1,publisher_new;maint_added,hydrosquall,False,False,23.8
+2026-12-26T03:02:59Z,2026-12-26T01:25:38Z,97.4,parse-diff,0.14.1,OK,overall,0,0,,sergeyt,False,False,30.0
+2026-12-26T03:02:59Z,2026-12-26T01:42:14Z,80.8,parse-diff,0.15.0,OK,overall,0,0,,sergeyt,False,False,30.0
