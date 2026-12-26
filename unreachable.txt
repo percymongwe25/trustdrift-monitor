@@ -1,3 +1,4 @@
+fb-watchman
 @supabase/auth-js
 color
 json-schema-to-ts
@@ -105,14 +106,3 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-strtok3
-eslint-plugin-react-web-api
-react-copy-to-clipboard
-@openclaw/proxyline
-@toon-format/toon
-@aws-amplify/auth
-@swc/core-win32-x64-msvc
-@fortawesome/react-fontawesome
-@graphql-yoga/logger
-@react-aria/selection
-@aws-lite/client
