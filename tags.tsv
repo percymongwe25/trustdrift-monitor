@@ -4147,7 +4147,7 @@ eslint-plugin-html	a92627931f	2026-11-27T18:37:23Z
 eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
-eslint-plugin-jest	d43dc7b19f	2026-12-21T23:25:32.473Z
+eslint-plugin-jest	629917ab9e	2026-12-26T19:38:11.467Z
 eslint-plugin-jest-dom	90ea992083	2026-12-23T01:54:57.935Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -4232,7 +4232,7 @@ esniff	8ba95b50ef	2026-11-29T01:35:38Z
 estree-to-babel	9386ed0dc8	2026-11-27T18:37:23Z
 estree-util-to-js	0ff4cd303a	2026-11-29T01:35:38Z
 estree-util-visit	0ff4cd303a	2026-11-27T18:37:23Z
-eta	a7ac063f51	2026-12-01T00:42:49Z
+eta	319941fde9	2026-12-26T18:48:19.248Z
 etag	0ff4cd303a	2026-11-27T18:37:23Z
 ethereum-bloom-filters	845d7d0f5a	2026-11-27T18:37:23Z
 ev-emitter	f2d9f5c2e5	2026-11-27T18:37:23Z
@@ -4594,7 +4594,7 @@ html-dom-parser	8c5e74d4fb	2026-12-25T18:20:07.200Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	3981ed6d73	2026-12-25T03:35:24.493Z
-html-to-image	064188c8f1	2026-12-26T18:08:43.212Z
+html-to-image	b28968cc0c	2026-12-26T19:41:40.363Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
