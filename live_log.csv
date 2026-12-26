@@ -24420,3 +24420,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T16:03:08Z,2026-12-26T15:40:43Z,22.4,@deepseek-ai/dsh-experimental-session-inspector,0.4.0-alpha.3,OK,overall,0,0,,imccyu,False,False,23.0
 2026-12-26T16:03:08Z,2026-12-26T15:39:30Z,23.6,@deepseek-ai/dsh-experimental-translator,0.4.0-alpha.3,OK,overall,0,0,,imccyu,False,False,23.0
 2026-12-26T16:03:08Z,2026-12-26T15:40:07Z,23.0,@deepseek-ai/dsh-experimental-forge-session,0.4.0-alpha.3,OK,overall,0,0,,imccyu,False,False,23.0
+2026-12-26T16:32:53Z,2026-12-26T15:39:04Z,53.8,ansis,4.6.1-node10,OK,line,0,0,,webdiscus,False,False,30.0
+2026-12-26T16:32:53Z,2026-12-26T15:42:49Z,50.1,ansis,4.6.1,OK,line,0,0,,webdiscus,False,False,30.0
+2026-12-26T16:32:54Z,2026-12-26T16:01:50Z,31.1,takumi-pdf,0.23.1,OK,overall,0,0,,GitHub Actions,True,True,30.0

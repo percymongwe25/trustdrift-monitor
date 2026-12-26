@@ -3252,7 +3252,7 @@ ansi-reset	045f1e29ca	2026-11-29T01:35:38Z
 ansi-sequence-parser	2b95b3e664	2026-11-27T08:52:51Z
 ansi-strikethrough	045f1e29ca	2026-11-29T01:35:38Z
 ansi-white	045f1e29ca	2026-11-29T01:35:38Z
-ansis	43d5f43f3b	2026-12-15T23:05:26.493Z
+ansis	fa67e82a71	2026-12-26T15:42:49.719Z
 ant-design-vue	3fa49ad6b6	2026-11-27T08:52:51Z
 antd-dayjs-webpack-plugin	e1f5b0ca88	2026-11-27T08:52:51Z
 antd-style	b5be26dbab	2026-11-27T08:52:51Z
@@ -6534,7 +6534,7 @@ tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
 tailwindcss	c56ed5e70a	2026-12-09T17:40:28.892Z
 takumi-js	75b18df68f	2026-12-26T16:01:57.346Z
-takumi-pdf	5bbef3f013	2026-12-26T10:26:10.578Z
+takumi-pdf	e9ff1e151d	2026-12-26T16:01:50.351Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
 tap	08d0acaa3f	2026-12-15T04:26:47.958Z
 tap-parser	3dff27a4ed	2026-11-28T01:43:37Z
