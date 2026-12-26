@@ -24278,3 +24278,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T10:32:42Z,2026-12-26T10:10:49Z,21.9,pac-proxy-agent,9.1.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T10:32:43Z,2026-12-26T10:11:44Z,21.0,proxy-agent,8.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T10:32:44Z,2026-12-26T09:48:02Z,44.7,html-to-image,2.3.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T11:02:44Z,2026-12-26T10:10:46Z,52.0,socks-proxy-agent,10.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-26T11:02:45Z,2026-12-26T10:33:51Z,28.9,wkt-parser,1.10.0,OK,line,0,0,,ahocevar,False,False,30.1
+2026-12-26T11:02:45Z,2026-12-26T09:03:50Z,118.9,vue-component-meta,3.4.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-26T11:02:45Z,2026-12-26T09:28:41Z,94.1,@mdxeditor/editor,5.0.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-26T11:02:46Z,2026-12-26T10:27:02Z,35.7,@takumi-rs/core,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-26T11:02:47Z,2026-12-26T10:16:18Z,46.5,@textlint/markdown-to-ast,16.2.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-26T11:02:47Z,2026-12-26T10:27:06Z,35.7,@takumi-rs/wasm,2.24.0,OK,line,0,0,,GitHub Actions,True,True,30.1
