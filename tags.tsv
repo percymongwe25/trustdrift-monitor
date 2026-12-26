@@ -1206,7 +1206,7 @@
 @ioredis/commands	8faa8c5798	2026-11-27T05:00:24Z
 @ipld/dag-json	0810228540	2026-11-29T01:35:38Z
 @isaacs/nonrecursive-glob-match	069050d147	2026-12-25T17:58:56.614Z
-@isaacs/ttlcache	246b46aea8	2026-12-21T19:19:08.466Z
+@isaacs/ttlcache	d6a3a85be4	2026-12-26T00:03:44.216Z
 @isomorphic-pgp/parser	32e66ce198	2026-11-27T05:00:24Z
 @istanbuljs/nyc-config-typescript	63498e83a9	2026-11-29T01:35:38Z
 @jackfranklin/test-data-bot	1acd5deb30	2026-11-27T05:00:24Z
@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	324dcd63cc	2026-12-21T21:54:34.504Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	86e9bbe9a4	2026-12-24T23:44:21.735Z
+@next/bundle-analyzer	fbf5621006	2026-12-25T23:43:36.113Z
 @next/env	fbf5621006	2026-12-25T23:43:23.984Z
 @next/eslint-plugin-next	fbf5621006	2026-12-25T23:44:02.035Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	86e9bbe9a4	2026-12-24T23:44:35.107Z
+eslint-config-next	fbf5621006	2026-12-25T23:43:56.909Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -4882,7 +4882,7 @@ json-schema-migrate	db5dc263a3	2026-11-27T18:37:23Z
 json-schema-ref-resolver	1e2a2dc6ff	2026-12-06T22:19:27Z
 json-schema-spec-types	c944e07909	2026-11-27T18:37:23Z
 json-schema-to-ts	558d05707a	2026-11-27T18:37:23Z
-json-schema-to-typescript	059267af77	2026-12-25T22:05:13.518Z
+json-schema-to-typescript	f4c6a6a1f8	2026-12-25T23:42:38.781Z
 json-schema-to-typescript-lite	fecabafb61	2026-11-27T18:37:23Z
 json-schema-to-zod	01b18166a9	2026-11-27T18:37:23Z
 json-schema-traverse	b642f7bd9c	2026-11-27T18:37:23Z
@@ -5034,7 +5034,7 @@ lottie-react-native	b9f69512ad	2026-12-23T00:30:19.512Z
 loud-rejection	4492737c0e	2026-11-27T18:37:23Z
 lovely-mermaid	e1e99d59f9	2026-11-27T18:37:23Z
 lru	2cf98bf3cc	2026-11-27T18:37:23Z
-lru-cache	cde0711cba	2026-12-22T06:12:34.932Z
+lru-cache	3385e47889	2026-12-26T00:02:29.198Z
 lru-memoizer	ada7a57f4e	2026-11-29T01:35:38Z
 lru-queue	32e66ce198	2026-11-27T18:37:23Z
 lru.min	5b4584953b	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	86e9bbe9a4	2026-12-25T00:00:27.305Z
+next	fbf5621006	2026-12-25T23:56:07.006Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z

@@ -24074,3 +24074,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T23:32:57Z,2026-12-25T23:06:08Z,26.8,apps,0.0.1-beta.165,OK,line,0,0,,rhyssullivan,False,False,30.2
 2026-12-26T00:02:56Z,2026-12-25T23:43:23Z,19.5,@next/env,16.6.0-canary.36,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T00:02:56Z,2026-12-25T23:44:02Z,18.9,@next/eslint-plugin-next,16.6.0-canary.36,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T00:32:43Z,2026-12-26T00:02:29Z,30.2,lru-cache,11.6.7,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-26T00:32:44Z,2026-12-25T23:56:07Z,36.6,next,16.6.0-canary.36,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-26T00:33:01Z,2026-12-25T23:43:56Z,49.1,eslint-config-next,16.6.0-canary.36,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-26T00:33:02Z,2026-12-26T00:03:44Z,29.3,@isaacs/ttlcache,3.0.2,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-26T00:33:02Z,2026-12-25T23:42:38Z,50.4,json-schema-to-typescript,17.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-26T00:33:04Z,2026-12-25T23:43:36Z,49.5,@next/bundle-analyzer,16.6.0-canary.36,OK,line,0,0,,GitHub Actions,True,True,29.8
