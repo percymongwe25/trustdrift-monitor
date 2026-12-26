@@ -24508,3 +24508,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T18:32:50Z,2026-12-26T18:05:46Z,27.1,memoizee,0.4.19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T18:32:50Z,2026-12-26T18:12:22Z,20.5,fetch-cookie,3.2.1,OK,line,0,0,,valeriangalliat,False,False,30.0
 2026-12-26T18:32:50Z,2026-12-26T17:47:02Z,45.8,markdown-it-anchor,10.1.1,OK,overall,0,0,,valeriangalliat,False,False,30.0
+2026-12-26T19:02:47Z,2026-12-26T18:29:05Z,33.7,vue-component-meta,4.0.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.1
