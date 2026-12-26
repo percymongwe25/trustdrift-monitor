@@ -24127,3 +24127,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T04:32:56Z,2026-12-26T04:16:20Z,16.6,@react-native/metro-babel-transformer,0.90.0-nightly-20261226-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T04:32:56Z,2026-12-26T04:15:40Z,17.3,@react-native/metro-config,0.90.0-nightly-20261226-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T04:32:56Z,2026-12-26T04:15:40Z,17.3,@react-native/asset-utils,0.90.0-nightly-20261226-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T05:02:44Z,2026-12-26T04:54:05Z,8.7,markdown-to-jsx,9.12.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T05:02:45Z,2026-12-26T04:40:56Z,21.8,json-schema-to-typescript,17.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T05:02:48Z,2026-12-26T04:15:34Z,47.2,@react-native/jest-preset,0.90.0-nightly-20261226-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T05:02:48Z,2026-12-26T04:16:13Z,46.6,@react-native/eslint-plugin,0.90.0-nightly-20261226-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T05:02:49Z,2026-12-26T04:16:20Z,46.5,@react-native/typescript-config,0.90.0-nightly-20261226-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T05:02:49Z,2026-12-26T04:17:09Z,45.7,@react-native/eslint-config,0.90.0-nightly-20261226-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T05:02:50Z,2026-12-26T04:50:31Z,12.3,@deepseek-ai/cordis-plugin-loader,1.2.2-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
