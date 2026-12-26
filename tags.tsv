@@ -169,7 +169,7 @@
 @antv/path-util	246b46aea8	2026-11-27T05:00:24Z
 @antv/util	5630c1716d	2026-12-14T06:34:17.907Z
 @aparajita/capacitor-biometric-auth	dcf940c42e	2026-12-23T20:45:26.939Z
-@apidevtools/json-schema-ref-parser	b4c777166f	2026-12-18T16:23:53.751Z
+@apidevtools/json-schema-ref-parser	120b647d46	2026-12-26T21:16:04.246Z
 @apidevtools/swagger-methods	d6a3a85be4	2026-11-27T05:00:24Z
 @apidevtools/swagger-parser	b190cfbfd6	2026-11-27T05:00:24Z
 @apimatic/convert-to-stream	fe96be53be	2026-11-27T05:00:24Z
@@ -1216,10 +1216,10 @@
 @jest/create-cache-key-function	eb378eb9d5	2026-11-27T05:00:24Z
 @jeswr/stream-to-string	0ff4cd303a	2026-11-27T05:00:24Z
 @jetstreamapp/soql-parser-js	2bdacf45be	2026-12-13T00:17:28.792Z
-@jimp/plugin-color	fc0cd7b135	2026-12-13T21:45:05.796Z
+@jimp/plugin-color	9608e065ec	2026-12-26T20:16:58.367Z
 @jimp/plugin-gaussian	30ea03d394	2026-11-27T05:00:24Z
 @jimp/plugin-invert	30ea03d394	2026-11-29T01:35:38Z
-@jimp/plugin-mask	fc0cd7b135	2026-12-13T21:45:04.569Z
+@jimp/plugin-mask	9608e065ec	2026-12-26T20:16:37.496Z
 @jimp/plugin-normalize	30ea03d394	2026-11-29T01:35:38Z
 @jimp/plugin-scale	30ea03d394	2026-11-27T05:00:24Z
 @johngw/array	23f56efb90	2026-11-27T05:00:24Z
@@ -4814,7 +4814,7 @@ jest-useragent-mock	045f1e29ca	2026-11-27T18:37:23Z
 jest-watch-typeahead	862a266c38	2026-11-27T18:37:23Z
 jest-websocket-mock	bdd38d5aac	2026-11-27T18:37:23Z
 jetifier	b60082ac9b	2026-11-27T18:37:23Z
-jimp	fc0cd7b135	2026-12-13T21:45:32.363Z
+jimp	9608e065ec	2026-12-26T20:18:05.155Z
 jira2md	246b46aea8	2026-11-27T18:37:23Z
 jiti	eb1f76d688	2026-11-27T18:37:23Z
 joi-to-json	df408bb560	2026-11-27T18:37:23Z
