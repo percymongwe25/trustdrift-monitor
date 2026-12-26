@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	afae967dbb	2026-12-26T05:44:39.091Z
+@renovatebot/base-image	3545966ef8	2026-12-26T12:44:13.301Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -4151,7 +4151,7 @@ eslint-plugin-jest	d43dc7b19f	2026-12-21T23:25:32.473Z
 eslint-plugin-jest-dom	90ea992083	2026-12-23T01:54:57.935Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
-eslint-plugin-jsdoc	2ad2430e0a	2026-12-25T12:40:56.586Z
+eslint-plugin-jsdoc	f3ca209895	2026-12-26T13:29:41.982Z
 eslint-plugin-json	d2cf622039	2026-11-29T01:35:38Z
 eslint-plugin-json-format	8ba95b50ef	2026-11-27T18:37:23Z
 eslint-plugin-jsonc	b53eb5fff1	2026-11-27T18:37:23Z
@@ -4594,7 +4594,7 @@ html-dom-parser	8c5e74d4fb	2026-12-25T18:20:07.200Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	3981ed6d73	2026-12-25T03:35:24.493Z
-html-to-image	eff5d0d0cc	2026-12-26T09:48:02.757Z
+html-to-image	3714ac4eaf	2026-12-26T13:28:40.776Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -4918,7 +4918,7 @@ jss-plugin-vendor-prefixer	7b14629865	2026-11-27T18:37:23Z
 jsx-email	0cd4ed481f	2026-11-27T18:37:23Z
 jszip	0e493d250d	2026-11-27T18:37:23Z
 juice	f402b3fd92	2026-12-18T17:55:52.258Z
-junit2json	5fd0ddb735	2026-11-27T18:37:23Z
+junit2json	47ecd3a38e	2026-12-26T12:56:27.246Z
 just-unique	c366a58e90	2026-11-27T18:37:23Z
 jws	292975deb0	2026-11-29T01:35:38Z
 kafkajs-snappy-typescript	8a9376301d	2026-11-27T18:37:23Z
@@ -6041,7 +6041,7 @@ rehype-katex	8643b548f9	2026-11-29T01:35:38Z
 rehype-mathjax	856ec0bef2	2026-11-29T01:35:38Z
 rehype-mermaid	ada7a57f4e	2026-11-29T01:35:38Z
 rehype-sanitize	d36d1dd956	2026-11-28T01:43:37Z
-reka-ui	d2a40780ed	2026-12-26T05:55:00.049Z
+reka-ui	1d65783dc3	2026-12-26T13:28:00.818Z
 relative	d6a3a85be4	2026-11-28T01:43:37Z
 relaxed-json	8a9376301d	2026-11-28T01:43:37Z
 relay-commit-mutation-promise	845d7d0f5a	2026-11-28T01:43:37Z
