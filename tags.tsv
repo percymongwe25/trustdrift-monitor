@@ -3061,7 +3061,7 @@
 @vue/eslint-config-prettier	821130f151	2026-11-27T08:52:51Z
 @vue/eslint-config-standard	da83a36e96	2026-11-27T08:52:51Z
 @vue/eslint-config-typescript	18c81e3533	2026-11-29T01:35:38Z
-@vue/language-core	f31be2bf51	2026-12-20T14:37:04.421Z
+@vue/language-core	b20ef2edde	2026-12-26T09:02:15.134Z
 @vue/preload-webpack-plugin	0ff4cd303a	2026-11-29T01:35:38Z
 @vue/reactivity	61f6e7f1ca	2026-12-25T08:07:19.736Z
 @vue/reactivity-transform	470047c5b4	2026-11-27T08:52:51Z
@@ -6832,7 +6832,7 @@ verdaccio	55021c3091	2026-12-17T23:47:18.864Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	26e3053df3	2026-12-26T06:31:40.083Z
+viem	f1f814c75c	2026-12-26T06:31:40.083Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -6903,8 +6903,8 @@ vue-clipboard3	0ff4cd303a	2026-11-28T01:43:37Z
 vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	1a5ea12694	2026-12-26T03:36:38.889Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
-vue-component-meta	33684b1869	2026-12-25T01:29:02.494Z
-vue-component-type-helpers	33684b1869	2026-12-25T01:29:46.717Z
+vue-component-meta	3ca644fa50	2026-12-26T08:46:57.908Z
+vue-component-type-helpers	3ca644fa50	2026-12-26T09:01:51.118Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z
@@ -6951,7 +6951,7 @@ vue-template-es2015-compiler	8d6dbc581c	2026-11-28T01:43:37Z
 vue-tippy	2a4f0cd11c	2026-11-28T01:43:37Z
 vue-toastification	a712d5e78d	2026-11-28T01:43:37Z
 vue-ts-types	845be22990	2026-11-28T01:43:37Z
-vue-tsc	b68b06afbf	2026-12-20T14:36:22.382Z
+vue-tsc	b439b4cbe6	2026-12-26T09:02:06.124Z
 vue-types	3a095fff7a	2026-11-28T01:43:37Z
 vuedraggable	7de0c9c8d0	2026-11-29T01:35:38Z
 vueuc	17183d9742	2026-11-28T01:43:37Z

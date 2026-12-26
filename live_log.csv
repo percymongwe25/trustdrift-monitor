@@ -24234,3 +24234,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T08:32:44Z,2026-12-26T07:32:48Z,59.9,@deepseek-ai/dsh-client-ui-sidebar,0.4.0-alpha.2,OK,overall,0,0,,imccyu,False,False,30.0
 2026-12-26T08:32:45Z,2026-12-26T07:33:40Z,59.1,@deepseek-ai/dsh-session-log-export,0.4.0-alpha.2,OK,overall,0,0,,imccyu,False,False,30.0
 2026-12-26T08:32:45Z,2026-12-26T07:32:51Z,59.9,@deepseek-ai/dsh-client-ui-approval,0.4.0-alpha.2,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-26T09:02:42Z,2026-12-26T08:47:44Z,15.0,@vue/language-core,3.4.5-alpha.0,OK,line,0,0,,GitHub Actions,True,True,15.6
+2026-12-26T09:02:42Z,2026-12-26T09:02:15Z,0.5,@vue/language-core,3.4.5,OK,line,0,0,,GitHub Actions,True,True,15.6
+2026-12-26T09:02:42Z,2026-12-26T08:46:49Z,15.9,vue-component-type-helpers,3.4.5-alpha.0,OK,line,0,0,,GitHub Actions,True,True,15.6
+2026-12-26T09:02:42Z,2026-12-26T09:01:51Z,0.9,vue-component-type-helpers,3.4.5,OK,line,0,0,,GitHub Actions,True,True,15.6
+2026-12-26T09:02:45Z,2026-12-26T08:47:54Z,14.8,vue-tsc,3.4.5-alpha.0,OK,line,0,0,,GitHub Actions,True,True,15.6
+2026-12-26T09:02:45Z,2026-12-26T09:02:06Z,0.6,vue-tsc,3.4.5,OK,line,0,0,,GitHub Actions,True,True,15.6
+2026-12-26T09:02:46Z,2026-12-26T08:46:57Z,15.8,vue-component-meta,3.4.5-alpha.0,OK,line,0,0,,GitHub Actions,True,True,15.6
