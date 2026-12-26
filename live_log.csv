@@ -24072,3 +24072,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-25T23:02:44Z,2026-12-25T22:09:44Z,53.0,@typescript-eslint/rule-tester,8.77.1-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-25T23:32:56Z,2026-12-25T22:33:59Z,59.0,@microlink/react-json-view,1.31.66,OK,line,0,0,,kikobeats,False,False,30.2
 2026-12-25T23:32:57Z,2026-12-25T23:06:08Z,26.8,apps,0.0.1-beta.165,OK,line,0,0,,rhyssullivan,False,False,30.2
+2026-12-26T00:02:56Z,2026-12-25T23:43:23Z,19.5,@next/env,16.6.0-canary.36,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T00:02:56Z,2026-12-25T23:44:02Z,18.9,@next/eslint-plugin-next,16.6.0-canary.36,OK,line,0,0,,GitHub Actions,True,True,30.0

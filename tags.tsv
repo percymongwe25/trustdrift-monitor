@@ -1548,8 +1548,8 @@
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	86e9bbe9a4	2026-12-24T23:44:21.735Z
-@next/env	86e9bbe9a4	2026-12-24T23:45:31.322Z
-@next/eslint-plugin-next	86e9bbe9a4	2026-12-24T23:43:47.337Z
+@next/env	fbf5621006	2026-12-25T23:43:23.984Z
+@next/eslint-plugin-next	fbf5621006	2026-12-25T23:44:02.035Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
