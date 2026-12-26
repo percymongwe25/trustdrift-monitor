@@ -24148,3 +24148,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T06:02:49Z,2026-12-26T05:39:13Z,23.6,@materializeinc/sql-pretty,26.57.0-dev.0.26166,OK,line,0,0,,def-,False,False,29.8
 2026-12-26T06:02:49Z,2026-12-26T05:43:59Z,18.8,@materializeinc/sql-pretty,26.57.0-dev.0.26168,OK,line,0,0,,def-,False,False,29.8
 2026-12-26T06:02:49Z,2026-12-26T05:45:17Z,17.5,@materializeinc/sql-pretty,26.57.0-dev.0.26167,OK,line,0,0,,def-,False,False,29.8
+2026-12-26T06:32:44Z,2026-12-26T05:55:00Z,37.7,reka-ui,3.0.0-alpha.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T06:32:44Z,2026-12-26T05:42:36Z,50.1,hyperframes,0.10.74,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T06:32:45Z,2026-12-26T06:23:10Z,9.6,@pulumi/docker-build,0.1.0-alpha.1798264723,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T06:32:45Z,2026-12-26T05:44:39Z,48.1,@renovatebot/base-image,14.23.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T06:32:45Z,2026-12-26T06:08:55Z,23.8,@materializeinc/sql-pretty,26.57.0-dev.0.26169,OK,line,0,0,,def-,False,False,30.0
