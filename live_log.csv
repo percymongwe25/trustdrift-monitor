@@ -24134,3 +24134,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T05:02:49Z,2026-12-26T04:16:20Z,46.5,@react-native/typescript-config,0.90.0-nightly-20261226-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T05:02:49Z,2026-12-26T04:17:09Z,45.7,@react-native/eslint-config,0.90.0-nightly-20261226-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T05:02:50Z,2026-12-26T04:50:31Z,12.3,@deepseek-ai/cordis-plugin-loader,1.2.2-alpha.4,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-26T05:32:56Z,2026-12-26T05:15:54Z,17.0,playwright,1.67.0-alpha-2026-12-26,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-26T05:32:57Z,2026-12-26T05:16:59Z,16.0,@playwright/test,1.67.0-alpha-2026-12-26,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-26T05:32:59Z,2026-12-26T04:16:00Z,77.0,react-native-css,0.0.0-nightly.c726042,OK,line,0,0,,onlydans,False,False,30.2
