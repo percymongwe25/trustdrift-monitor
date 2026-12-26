@@ -24531,3 +24531,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T21:32:45Z,2026-12-26T20:18:05Z,74.7,jimp,2.4.0,OK,line,0,0,,alisowski,False,False,30.0
 2026-12-26T21:32:51Z,2026-12-26T20:16:58Z,75.9,@jimp/plugin-color,2.4.0,OK,line,0,0,,alisowski,False,False,30.0
 2026-12-26T21:32:51Z,2026-12-26T20:16:37Z,76.2,@jimp/plugin-mask,2.4.0,OK,line,0,0,,alisowski,False,False,30.0
+2026-12-26T22:03:00Z,2026-12-26T21:54:36Z,8.4,katex,0.19.3,OK,line,0,0,,edemaine,False,False,30.0
+2026-12-26T22:03:00Z,2026-12-26T20:46:20Z,76.7,appium-uiautomator2-server,11.10.1,OK,line,0,0,,GitHub Actions,True,True,30.0
