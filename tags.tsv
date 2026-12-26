@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	054635127b	2026-12-24T08:53:55.409Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	b8d2c9df45	2026-12-25T04:44:47.348Z
+@openai/codex-responses-api-proxy	3e16882f84	2026-12-26T11:36:36.159Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2085,7 +2085,7 @@
 @schummar/icu-type-parser	2efbdc07b4	2026-11-29T01:35:38Z
 @secretlint/config-creator	945c99503b	2026-12-26T11:16:41.874Z
 @secretlint/config-loader	945c99503b	2026-12-26T11:18:38.036Z
-@secretlint/secretlint-formatter-sarif	082e584560	2026-12-25T12:54:40.777Z
+@secretlint/secretlint-formatter-sarif	3da84d165f	2026-12-26T11:16:24.884Z
 @secretlint/walker	9a0062167a	2026-12-26T11:16:14.469Z
 @segment/analytics.js-video-plugins	2945ae7976	2026-11-27T08:52:51Z
 @segment/isodate	8a9376301d	2026-11-27T08:52:51Z
@@ -3274,7 +3274,7 @@ apollo3-cache-persist	fe458c28da	2026-11-27T08:52:51Z
 app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
-appium-remote-debugger	4e8ec541d1	2026-12-26T08:58:05.581Z
+appium-remote-debugger	bf9ec02bf1	2026-12-26T12:37:35.205Z
 appium-uiautomator2-server	06d0373a5e	2026-12-25T10:04:48.761Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
