@@ -24098,3 +24098,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T02:33:00Z,2026-12-26T01:30:07Z,62.9,vega-canvas,2.0.1,OK,overall,3,1,publisher_new;maint_added,hydrosquall,False,False,23.8
 2026-12-26T03:02:59Z,2026-12-26T01:25:38Z,97.4,parse-diff,0.14.1,OK,overall,0,0,,sergeyt,False,False,30.0
 2026-12-26T03:02:59Z,2026-12-26T01:42:14Z,80.8,parse-diff,0.15.0,OK,overall,0,0,,sergeyt,False,False,30.0
+2026-12-26T03:32:42Z,2026-12-26T01:23:05Z,129.6,hyperframes,0.10.73,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T03:32:43Z,2026-12-26T02:24:06Z,68.6,@ariakit/react-components,0.8.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T03:32:43Z,2026-12-26T02:24:00Z,68.7,@ariakit/react-store,0.1.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T03:32:43Z,2026-12-26T02:24:27Z,68.3,@ariakit/react-utils,0.2.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T03:32:43Z,2026-12-26T01:13:51Z,138.9,@ckeditor/ckeditor5-image,0.0.0-nightly-20261226.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-26T03:32:46Z,2026-12-26T01:13:08Z,139.6,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261226.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-26T03:32:46Z,2026-12-26T01:14:42Z,138.1,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261226.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-26T03:32:48Z,2026-12-26T01:15:00Z,137.8,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261226.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-26T03:32:49Z,2026-12-26T02:15:01Z,77.8,@copilotkit/a2ui-renderer,1.93.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T03:32:50Z,2026-12-26T02:35:46Z,57.1,@salesforce/cli,2.164.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T03:33:03Z,2026-12-26T02:45:17Z,47.8,@renovatebot/base-image,14.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T03:33:03Z,2026-12-26T02:10:42Z,82.3,typescript-native-bridge,6.0.3-tsgo.7.1.2.bridge.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T03:33:03Z,2026-12-26T01:34:43Z,118.3,@astryxdesign/cli,0.7.37-canary.g244b9ed,OK,line,0,0,,GitHub Actions,True,True,30.0

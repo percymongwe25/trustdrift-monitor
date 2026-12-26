@@ -205,9 +205,9 @@
 @arethetypeswrong/cli	fc456fb8e9	2026-12-12T17:21:47.685Z
 @argos-ci/api-client	0ded31e6ce	2026-12-18T17:29:44.492Z
 @argos-ci/cli	223f4be677	2026-12-24T10:06:15.055Z
-@ariakit/react-components	69ec026f6f	2026-12-23T13:29:22.095Z
-@ariakit/react-store	77036328a5	2026-12-23T13:26:26.597Z
-@ariakit/react-utils	51499be5f0	2026-12-23T13:27:11.774Z
+@ariakit/react-components	a0606cdb43	2026-12-26T02:24:06.158Z
+@ariakit/react-store	59f64c1410	2026-12-26T02:24:00.438Z
+@ariakit/react-utils	6e08e30cfc	2026-12-26T02:24:27.052Z
 @arizeai/phoenix-client	b3e983dd01	2026-11-27T05:00:24Z
 @asamuzakjp/css-color	fc8c9bd0ae	2026-12-19T12:03:02.462Z
 @asamuzakjp/dom-selector	e5b7eec348	2026-12-18T13:35:45.911Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	102dd9117b	2026-12-26T00:49:55.983Z
+@astryxdesign/cli	a2fea09e10	2026-12-26T01:34:43.821Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	51dc8505b7	2026-12-25T01:15:33.687Z
+@ckeditor/ckeditor5-easy-image	46f341d7f5	2026-12-26T01:15:00.087Z
 @ckeditor/ckeditor5-format-painter	46f341d7f5	2026-12-26T01:15:59.085Z
-@ckeditor/ckeditor5-image	51dc8505b7	2026-12-25T01:16:58.254Z
-@ckeditor/ckeditor5-markdown-gfm	51dc8505b7	2026-12-25T01:14:14.187Z
-@ckeditor/ckeditor5-remove-format	51dc8505b7	2026-12-25T01:14:31.810Z
+@ckeditor/ckeditor5-image	46f341d7f5	2026-12-26T01:13:51.548Z
+@ckeditor/ckeditor5-markdown-gfm	46f341d7f5	2026-12-26T01:14:42.505Z
+@ckeditor/ckeditor5-remove-format	46f341d7f5	2026-12-26T01:13:08.306Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -620,7 +620,7 @@
 @conventional-changelog/git-client	9237664d18	2026-12-19T21:40:46.405Z
 @conventional-changelog/template	1664e228ea	2026-12-19T21:40:42.426Z
 @convex-dev/better-auth	1ddf888123	2026-11-27T05:00:24Z
-@copilotkit/a2ui-renderer	2801b3b71c	2026-12-20T00:25:15.475Z
+@copilotkit/a2ui-renderer	6d951f7c18	2026-12-26T02:15:01.689Z
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	8d484fba7b	2026-11-27T05:00:24Z
 @cornerstonejs/codec-openjph	2c76294df0	2026-12-16T15:07:34.120Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	83c078c262	2026-12-25T23:33:43.432Z
+@renovatebot/base-image	718a7b810d	2026-12-26T02:45:17.428Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2035,7 +2035,7 @@
 @rx-angular/template	2271cb7dea	2026-11-27T08:52:51Z
 @sagold/json-pointer	b1b9f7da5d	2026-11-27T08:52:51Z
 @sagold/json-query	e86d595027	2026-11-27T08:52:51Z
-@salesforce/cli	7ccd296fd5	2026-12-25T02:43:41.730Z
+@salesforce/cli	fca498efce	2026-12-26T02:35:46.824Z
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	e8e18de671	2026-12-21T08:12:34.338Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	6d5d46a9c9	2026-12-25T15:48:28.473Z
+hyperframes	15e914bdb4	2026-12-26T01:23:05.749Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	8b5e3f5cf2	2026-12-25T08:21:28.285Z
@@ -6715,7 +6715,7 @@ typescript-language-server	ce5a89a7d8	2026-11-28T01:43:37Z
 typescript-logic	7e6403f70c	2026-11-28T01:43:37Z
 typescript-lru-cache	0ff4cd303a	2026-11-28T01:43:37Z
 typescript-memoize	62c215752a	2026-11-28T01:43:37Z
-typescript-native-bridge	eadfba276c	2026-12-23T07:28:03.583Z
+typescript-native-bridge	cc517f09a9	2026-12-26T02:10:42.835Z
 typescript-plugin-css-modules	0f61b5e7e7	2026-11-28T01:43:37Z
 typescript-retry-decorator	8779a2c26a	2026-11-29T01:35:38Z
 typescript-strict-plugin	9956b955fb	2026-11-28T01:43:37Z
