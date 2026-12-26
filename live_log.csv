@@ -24153,3 +24153,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T06:32:45Z,2026-12-26T06:23:10Z,9.6,@pulumi/docker-build,0.1.0-alpha.1798264723,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T06:32:45Z,2026-12-26T05:44:39Z,48.1,@renovatebot/base-image,14.23.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T06:32:45Z,2026-12-26T06:08:55Z,23.8,@materializeinc/sql-pretty,26.57.0-dev.0.26169,OK,line,0,0,,def-,False,False,30.0
+2026-12-26T07:02:44Z,2026-12-26T06:31:40Z,31.1,viem,0.0.0-pr-6016-ed8336c,OK,line,0,0,,GitHub Actions,True,True,30.0
