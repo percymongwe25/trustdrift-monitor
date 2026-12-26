@@ -24269,3 +24269,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T10:02:59Z,2026-12-26T09:46:14Z,16.8,@uiw/react-color-name,2.10.12,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T10:02:59Z,2026-12-26T09:16:23Z,46.6,windmill-client,1.921.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T10:03:00Z,2026-12-26T10:01:51Z,1.1,@materializeinc/sql-pretty,26.57.0-dev.0.26175,OK,line,0,0,,def-,False,False,30.0
+2026-12-26T10:32:41Z,2026-12-26T10:14:31Z,18.2,https-proxy-agent,9.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T10:32:41Z,2026-12-26T10:11:25Z,21.3,http-proxy-agent,9.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T10:32:41Z,2026-12-26T10:11:35Z,21.1,data-uri-to-buffer,8.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T10:32:42Z,2026-12-26T10:10:30Z,22.2,get-uri,8.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T10:32:42Z,2026-12-26T10:10:41Z,22.0,pac-resolver,9.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T10:32:42Z,2026-12-26T10:11:09Z,21.6,degenerator,7.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T10:32:42Z,2026-12-26T10:10:49Z,21.9,pac-proxy-agent,9.1.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T10:32:43Z,2026-12-26T10:11:44Z,21.0,proxy-agent,8.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T10:32:44Z,2026-12-26T09:48:02Z,44.7,html-to-image,2.3.9,OK,line,0,0,,GitHub Actions,True,True,30.0
