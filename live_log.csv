@@ -24081,3 +24081,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T00:33:02Z,2026-12-25T23:42:38Z,50.4,json-schema-to-typescript,17.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
 2026-12-26T00:33:04Z,2026-12-25T23:43:36Z,49.5,@next/bundle-analyzer,16.6.0-canary.36,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-26T01:02:45Z,2026-12-25T23:46:43Z,76.0,@modelcontextprotocol/server-filesystem,2.6.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T01:32:43Z,2026-12-25T23:59:32Z,93.2,@dynamic-labs/sdk-api-core,0.261.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-26T01:32:43Z,2026-12-26T00:15:30Z,77.2,babel-plugin-relay,0.0.0-main-ffbc7061,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T01:32:44Z,2026-12-25T23:33:43Z,119.0,@renovatebot/base-image,14.23.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T01:32:44Z,2026-12-26T00:15:53Z,76.8,react-native-audio-api,1.1.0-nightly-b13f69c-20261226,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T01:32:44Z,2026-12-26T00:49:55Z,42.8,@astryxdesign/cli,0.7.37-canary.g91331cd,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T01:32:45Z,2026-12-25T23:47:34Z,105.2,@modelcontextprotocol/server-everything,2.5.1,OK,line,0,0,,GitHub Actions,True,True,30.0

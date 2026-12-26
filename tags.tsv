@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	bdf4e9e102	2026-12-25T21:34:38.927Z
+@astryxdesign/cli	102dd9117b	2026-12-26T00:49:55.983Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -847,7 +847,7 @@
 @durable-streams/client	58fc342d15	2026-11-27T05:00:24Z
 @durable-streams/server	c0c10bca57	2026-11-27T05:00:24Z
 @dynamic-labs-wallet/forward-mpc-client	3de527eb58	2026-11-27T05:00:24Z
-@dynamic-labs/sdk-api-core	bcc59ad8c5	2026-12-25T14:11:01.971Z
+@dynamic-labs/sdk-api-core	1ea378bc67	2026-12-25T23:59:32.301Z
 @e18e/eslint-plugin	5e262ac7f0	2026-12-23T21:14:36.569Z
 @e2b/cli	4d06537dbb	2026-11-28T09:41:03Z
 @earendil-works/pi-client	f24908651f	2026-11-29T01:35:38Z
@@ -1476,7 +1476,7 @@
 @modelcontextprotocol/client	b1f6642275	2026-12-17T18:55:57.356Z
 @modelcontextprotocol/sdk	b38a899ae7	2026-12-17T18:51:28.171Z
 @modelcontextprotocol/server	b1f6642275	2026-12-17T18:55:56.646Z
-@modelcontextprotocol/server-everything	bdd38d5aac	2026-12-18T07:25:11.829Z
+@modelcontextprotocol/server-everything	5b2129b066	2026-12-25T23:47:34.847Z
 @modelcontextprotocol/server-filesystem	b1f6642275	2026-12-25T23:46:43.479Z
 @modelcontextprotocol/server-memory	3a798c0221	2026-12-18T07:21:35.732Z
 @modelcontextprotocol/server-pdf	4492737c0e	2026-12-16T20:12:05.069Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	654c015260	2026-12-25T12:45:58.391Z
+@renovatebot/base-image	83c078c262	2026-12-25T23:33:43.432Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	9371f5f3cd	2026-12-14T08:48:30.015Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	6254b875b8	2026-12-24T20:16:01.120Z
+babel-plugin-relay	4613bed4b8	2026-12-26T00:15:30.279Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -5885,7 +5885,7 @@ react-native	bcdca2c292	2026-12-25T03:59:31.233Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
-react-native-audio-api	e62b9f2c2d	2026-12-25T00:15:44.881Z
+react-native-audio-api	4a18301944	2026-12-26T00:15:53.917Z
 react-native-base64	7752b9f2a2	2026-11-28T01:43:37Z
 react-native-builder-bob	3299f1800a	2026-12-20T20:22:32.448Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z
