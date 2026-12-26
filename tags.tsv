@@ -739,7 +739,7 @@
 @deepseek-ai/dsh-api-terminal-controller	b528b892f4	2026-12-26T07:23:35.952Z
 @deepseek-ai/dsh-client-file-upload	8848d775de	2026-12-26T07:25:23.313Z
 @deepseek-ai/dsh-client-product-analytics	7f4275bf54	2026-12-26T07:29:42.510Z
-@deepseek-ai/dsh-client-ui-approval	fe89ecdee3	2026-12-23T14:33:39.993Z
+@deepseek-ai/dsh-client-ui-approval	9ae4110a73	2026-12-26T07:32:51.139Z
 @deepseek-ai/dsh-client-ui-attachment	588eebb536	2026-12-26T07:28:59.843Z
 @deepseek-ai/dsh-client-ui-goal	5698e607eb	2026-12-26T07:30:00.368Z
 @deepseek-ai/dsh-client-ui-jobs	666ce0653f	2026-12-26T07:30:07.976Z
@@ -749,7 +749,7 @@
 @deepseek-ai/dsh-client-ui-schedule	9ae4110a73	2026-12-26T07:31:19.280Z
 @deepseek-ai/dsh-client-ui-session	9ae4110a73	2026-12-26T07:31:57.243Z
 @deepseek-ai/dsh-client-ui-settings-session-log	7f4275bf54	2026-12-26T07:31:37.965Z
-@deepseek-ai/dsh-client-ui-sidebar	5182f55813	2026-12-23T14:35:13.605Z
+@deepseek-ai/dsh-client-ui-sidebar	5698e607eb	2026-12-26T07:32:48.334Z
 @deepseek-ai/dsh-command-compact	5698e607eb	2026-12-26T07:16:25.070Z
 @deepseek-ai/dsh-command-feedback	5698e607eb	2026-12-26T07:14:41.293Z
 @deepseek-ai/dsh-command-goal	5698e607eb	2026-12-26T07:14:48.484Z
@@ -780,7 +780,7 @@
 @deepseek-ai/dsh-session-format-v1-to-v2	8848d775de	2026-12-26T07:16:15.188Z
 @deepseek-ai/dsh-session-format-v3-to-v4	4861da82d3	2026-12-26T07:13:52.068Z
 @deepseek-ai/dsh-session-log-deepseek	9ae4110a73	2026-12-26T07:17:43.960Z
-@deepseek-ai/dsh-session-log-export	167e3b1c52	2026-12-23T14:36:56.010Z
+@deepseek-ai/dsh-session-log-export	d0b5edbaa5	2026-12-26T07:33:40.848Z
 @deepseek-ai/dsh-session-persistence	5698e607eb	2026-12-26T07:11:00.635Z
 @deepseek-ai/dsh-session-persistence-jsonl	5698e607eb	2026-12-26T07:17:48.372Z
 @deepseek-ai/dsh-session-projection	5698e607eb	2026-12-26T07:11:23.340Z
@@ -1032,7 +1032,7 @@
 @fullcalendar/interaction	2dfdca3ca6	2026-11-27T05:00:24Z
 @fullcalendar/vue	2dfdca3ca6	2026-11-27T05:00:24Z
 @fullstory/babel-plugin-react-native	a2cc83fc84	2026-11-27T05:00:24Z
-@fumari/image-size	70669dc1af	2026-12-24T08:19:40.401Z
+@fumari/image-size	5a1457dcf9	2026-12-26T08:02:20.914Z
 @funkit/api-base	c0df97b429	2026-11-27T05:00:24Z
 @gar/promise-retry	8a9376301d	2026-11-27T05:00:24Z
 @gatsbyjs/reach-router	dfccf26693	2026-11-27T05:00:24Z
@@ -3202,7 +3202,7 @@ agent-cli-detector	8459eeb1a2	2026-11-29T01:35:38Z
 aigle	24589623e1	2026-11-27T08:52:51Z
 ajv	624ba1e99a	2026-12-24T22:58:23.535Z
 ajv-formats	484e2be478	2026-11-29T01:35:38Z
-ajv-keywords	8c5c01dc68	2026-11-27T08:52:51Z
+ajv-keywords	20d4cadf63	2026-12-26T08:04:30.962Z
 alce	845d7d0f5a	2026-11-27T08:52:51Z
 align-text	63498e83a9	2026-11-27T08:52:51Z
 already	1977e28620	2026-11-27T08:52:51Z
