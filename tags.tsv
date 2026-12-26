@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	a2fea09e10	2026-12-26T01:34:43.821Z
+@astryxdesign/cli	0fdb21602e	2026-12-26T06:40:27.562Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -756,7 +756,7 @@
 @deepseek-ai/dsh-compaction-basic	666ce0653f	2026-12-26T07:14:56.498Z
 @deepseek-ai/dsh-compaction-image-offload	b528b892f4	2026-12-26T07:11:21.917Z
 @deepseek-ai/dsh-experimental-client-ui-cot-translation	72324b6df8	2026-12-26T07:21:34.517Z
-@deepseek-ai/dsh-experimental-forge-session	ae6d375b83	2026-12-23T14:25:09.131Z
+@deepseek-ai/dsh-experimental-forge-session	f6f0f29937	2026-12-26T07:22:07.330Z
 @deepseek-ai/dsh-experimental-inspector-profile	ccfc4fb3e4	2026-12-26T07:23:36.607Z
 @deepseek-ai/dsh-experimental-session-inspector	ccfc4fb3e4	2026-12-26T07:24:33.663Z
 @deepseek-ai/dsh-experimental-session-titles-bundle	72324b6df8	2026-12-26T07:23:48.985Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	eb4c4a0b0c	2026-12-26T06:08:55.474Z
+@materializeinc/sql-pretty	fcafdee9dd	2026-12-26T07:25:01.719Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z

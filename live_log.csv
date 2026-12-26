@@ -24222,3 +24222,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T07:32:58Z,2026-12-26T07:21:34Z,11.4,@deepseek-ai/dsh-experimental-client-ui-cot-translation,0.4.0-alpha.2,OK,overall,0,0,,imccyu,False,False,30.0
 2026-12-26T07:32:58Z,2026-12-26T07:24:33Z,8.4,@deepseek-ai/dsh-experimental-session-inspector,0.4.0-alpha.2,OK,overall,0,0,,imccyu,False,False,30.0
 2026-12-26T07:32:58Z,2026-12-26T07:21:29Z,11.5,@deepseek-ai/dsh-experimental-translator,0.4.0-alpha.2,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-26T08:02:43Z,2026-12-26T06:40:27Z,82.3,@astryxdesign/cli,0.7.37-canary.g8aef579,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T08:02:44Z,2026-12-26T07:22:07Z,40.6,@deepseek-ai/dsh-experimental-forge-session,0.4.0-alpha.2,OK,overall,0,0,,imccyu,False,False,30.0
+2026-12-26T08:02:44Z,2026-12-26T06:43:33Z,79.2,@materializeinc/sql-pretty,26.57.0-dev.0.26170,OK,line,0,0,,def-,False,False,30.0
+2026-12-26T08:02:44Z,2026-12-26T06:46:42Z,76.0,@materializeinc/sql-pretty,26.57.0-dev.0.26171,OK,line,0,0,,def-,False,False,30.0
+2026-12-26T08:02:44Z,2026-12-26T07:20:37Z,42.1,@materializeinc/sql-pretty,26.57.0-dev.0.26172,OK,line,0,0,,def-,False,False,30.0
+2026-12-26T08:02:44Z,2026-12-26T07:24:40Z,38.1,@materializeinc/sql-pretty,26.57.0-dev.0.26174,OK,line,0,0,,def-,False,False,30.0
+2026-12-26T08:02:44Z,2026-12-26T07:25:01Z,37.7,@materializeinc/sql-pretty,26.57.0-dev.0.26173,OK,line,0,0,,def-,False,False,30.0
