@@ -24509,3 +24509,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T18:32:50Z,2026-12-26T18:12:22Z,20.5,fetch-cookie,3.2.1,OK,line,0,0,,valeriangalliat,False,False,30.0
 2026-12-26T18:32:50Z,2026-12-26T17:47:02Z,45.8,markdown-it-anchor,10.1.1,OK,overall,0,0,,valeriangalliat,False,False,30.0
 2026-12-26T19:02:47Z,2026-12-26T18:29:05Z,33.7,vue-component-meta,4.0.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-26T19:32:43Z,2026-12-26T16:19:13Z,193.5,@deepseek-ai/dsh-experimental-inspector-profile,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
+2026-12-26T19:32:43Z,2026-12-26T19:28:08Z,4.6,raindrop-ai,4.0.0,OK,overall,0,0,,GitHub Actions,True,False,29.9
+2026-12-26T19:32:45Z,2026-12-26T19:17:50Z,14.9,@materializeinc/sql-pretty,26.57.0-dev.0.26180,OK,line,0,0,,def-,False,False,29.9
