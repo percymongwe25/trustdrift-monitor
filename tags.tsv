@@ -1037,7 +1037,7 @@
 @gar/promise-retry	8a9376301d	2026-11-27T05:00:24Z
 @gatsbyjs/reach-router	dfccf26693	2026-11-27T05:00:24Z
 @gatsbyjs/webpack-hot-middleware	096fff135d	2026-11-27T05:00:24Z
-@generaltranslation/api	a9b429ac37	2026-12-23T05:40:10.704Z
+@generaltranslation/api	9907726ecb	2026-12-26T19:55:01.862Z
 @genspark/cli	d7cbfcbf3a	2026-12-23T07:53:32.780Z
 @getpaseo/client	f510b0fff5	2026-11-27T17:47:40Z
 @getpaseo/server	f510b0fff5	2026-11-27T18:02:06Z
@@ -4248,7 +4248,7 @@ events	4b3291d985	2026-11-27T18:37:23Z
 events-intercept	0ff4cd303a	2026-11-27T18:37:23Z
 events-to-array	5a169d1af2	2026-11-29T01:35:38Z
 eventsource-client	845d7d0f5a	2026-11-29T01:35:38Z
-eventsource-parser	ffb8ca8b91	2026-12-26T20:00:16.346Z
+eventsource-parser	e9341bbc09	2026-12-26T20:00:16.346Z
 evtd	eaa64fef66	2026-11-29T01:35:38Z
 ews-javascript-api	98d6c0e404	2026-11-27T18:37:23Z
 exec-async	4492737c0e	2026-11-27T18:37:23Z
