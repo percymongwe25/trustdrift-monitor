@@ -24331,3 +24331,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T13:32:47Z,2026-12-26T13:28:40Z,4.1,html-to-image,2.3.11,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-26T13:32:47Z,2026-12-26T13:29:41Z,3.1,eslint-plugin-jsdoc,65.10.2,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-26T13:32:49Z,2026-12-26T13:28:00Z,4.8,reka-ui,2.13.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-26T14:02:53Z,2026-12-26T13:49:18Z,13.6,@testcontainers/redis,12.2.4,OK,line,0,0,,cristianrgreco,False,False,30.1

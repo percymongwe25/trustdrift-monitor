@@ -2516,7 +2516,7 @@
 @temporalio/plugin	f2504ca76b	2026-12-09T06:49:39.131Z
 @teppeis/multimaps	c830447cc8	2026-11-27T08:52:51Z
 @terrazzo/token-tools	dec478e1a8	2026-11-27T19:37:51Z
-@testcontainers/redis	1bf28af925	2026-12-14T21:18:31.180Z
+@testcontainers/redis	79fd4994bc	2026-12-26T13:49:18.653Z
 @testing-library/angular	93f5cd00a3	2026-12-11T21:45:38.812Z
 @testing-library/jest-dom	03f1021056	2026-11-27T08:52:51Z
 @testing-library/react	beadb86d5e	2026-11-29T01:35:38Z
