@@ -24111,3 +24111,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T03:33:03Z,2026-12-26T02:45:17Z,47.8,@renovatebot/base-image,14.23.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T03:33:03Z,2026-12-26T02:10:42Z,82.3,typescript-native-bridge,6.0.3-tsgo.7.1.2.bridge.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T03:33:03Z,2026-12-26T01:34:43Z,118.3,@astryxdesign/cli,0.7.37-canary.g244b9ed,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T04:03:00Z,2026-12-26T03:36:38Z,26.4,vue-codemirror6,1.9.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.1

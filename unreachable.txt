@@ -1,5 +1,6 @@
 fb-watchman
 @supabase/auth-js
+color
 json-schema-to-ts
 fast-string-truncated-width
 fast-string-width
@@ -105,6 +106,15 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-memfs
-string-argv
-validate-npm-package-license
+remark-lint-no-shell-dollars
+node-opcua-service-translate-browse-path
+vue-no-ssr
+@node-redis/client
+istanbul-instrumenter-loader
+trino-client
+@atlassian/atlassian-jwt
+already
+@fontsource/stix-two-math
+sass-resources-loader
+@fluent-org/logger
+mock-aws-s3
