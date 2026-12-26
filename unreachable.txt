@@ -23,7 +23,6 @@ socks-proxy-agent
 cookie-es
 hast-util-to-jsx-runtime
 mdast-util-mdx-expression
-mdast-util-mdxjs-esm
 @webassemblyjs/wasm-gen
 asap
 loader-utils
@@ -106,6 +105,15 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-memfs
 @octokit/endpoint
+node-gyp
 w3c-keyname
+util
+string-argv
+@babel/plugin-transform-modules-amd
+validate-npm-package-license
+url-loader
+jsonrepair
+@tanstack/react-form
+@react-spring/web
+@a2a-js/sdk

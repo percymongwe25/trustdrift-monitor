@@ -24317,3 +24317,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T11:32:52Z,2026-12-26T10:09:06Z,83.8,@uiw/react-color-name,2.10.13,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T11:32:52Z,2026-12-26T10:26:10Z,66.7,takumi-pdf,0.23.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T11:32:52Z,2026-12-26T10:10:21Z,82.5,proxy-agent-negotiate,1.1.1,NO-BASELINE,none,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T12:02:45Z,2026-12-26T10:39:49Z,82.9,viem,0.0.0-pr-6018-67e1c4a,OK,line,0,0,,GitHub Actions,True,True,30.1
