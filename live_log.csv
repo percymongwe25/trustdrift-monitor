@@ -24091,3 +24091,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T01:56:30Z,2026-12-26T01:15:59Z,40.5,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261226.0,OK,line,0,0,,CircleCI,True,False,23.8
 2026-12-26T01:56:32Z,2026-12-26T00:06:04Z,110.5,@materializeinc/sql-pretty,26.57.0-dev.0.26154,OK,line,0,0,,def-,False,False,23.8
 2026-12-26T01:56:32Z,2026-12-26T00:08:19Z,108.2,@materializeinc/sql-pretty,26.57.0-dev.0.26155,OK,line,0,0,,def-,False,False,23.8
+2026-12-26T02:32:59Z,2026-12-26T01:30:12Z,62.8,vega-time,3.3.4,OK,line,0,0,,hydrosquall,False,False,23.8
+2026-12-26T02:32:59Z,2026-12-26T01:30:18Z,62.7,vega-loader,5.1.6,OK,line,0,0,,hydrosquall,False,False,23.8
+2026-12-26T02:33:00Z,2026-12-26T01:30:15Z,62.7,vega-scale,8.1.6,OK,line,0,0,,hydrosquall,False,False,23.8
+2026-12-26T02:33:00Z,2026-12-26T01:31:34Z,61.4,vega-format,2.1.6,OK,line,0,0,,hydrosquall,False,False,23.8
+2026-12-26T02:33:00Z,2026-12-26T01:30:07Z,62.9,vega-canvas,2.0.1,OK,overall,3,1,publisher_new;maint_added,hydrosquall,False,False,23.8
