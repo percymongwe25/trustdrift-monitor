@@ -2083,8 +2083,8 @@
 @schedule-x/event-modal	42925b22a4	2026-11-27T08:52:51Z
 @schematics/angular	0b31efb045	2026-12-17T18:11:26.761Z
 @schummar/icu-type-parser	2efbdc07b4	2026-11-29T01:35:38Z
-@secretlint/config-creator	bb667399bf	2026-12-25T12:54:59.010Z
-@secretlint/config-loader	bb667399bf	2026-12-25T12:56:26.586Z
+@secretlint/config-creator	945c99503b	2026-12-26T11:16:41.874Z
+@secretlint/config-loader	945c99503b	2026-12-26T11:18:38.036Z
 @secretlint/secretlint-formatter-sarif	082e584560	2026-12-25T12:54:40.777Z
 @secretlint/walker	9a0062167a	2026-12-26T11:16:14.469Z
 @segment/analytics.js-video-plugins	2945ae7976	2026-11-27T08:52:51Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	e8e18de671	2026-12-21T08:12:34.338Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	5e0110a006	2026-12-26T05:42:36.914Z
+hyperframes	3f7fbc9db9	2026-12-26T12:05:33.168Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	8b5e3f5cf2	2026-12-25T08:21:28.285Z
