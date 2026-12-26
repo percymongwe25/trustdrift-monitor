@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	eeb7f7f606	2026-12-26T00:08:19.240Z
+@materializeinc/sql-pretty	faeae50c2f	2026-12-26T05:45:17.310Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	25cd8dd73e	2026-12-16T12:12:08.244Z
 @platejs/math	3cd04985c9	2026-12-21T14:07:07.432Z
 @playwright/cli	abbe575b67	2026-12-17T23:35:03.346Z
-@playwright/test	fd4726b410	2026-12-26T05:16:59.950Z
+@playwright/test	c2b46790dd	2026-12-26T05:16:59.950Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	8ecf04aa84	2026-12-26T05:15:54.672Z
+playwright	c37717ac3c	2026-12-26T05:15:54.672Z
 playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z

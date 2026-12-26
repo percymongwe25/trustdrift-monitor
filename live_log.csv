@@ -24137,3 +24137,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T05:32:56Z,2026-12-26T05:15:54Z,17.0,playwright,1.67.0-alpha-2026-12-26,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-26T05:32:57Z,2026-12-26T05:16:59Z,16.0,@playwright/test,1.67.0-alpha-2026-12-26,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-26T05:32:59Z,2026-12-26T04:16:00Z,77.0,react-native-css,0.0.0-nightly.c726042,OK,line,0,0,,onlydans,False,False,30.2
+2026-12-26T06:02:49Z,2026-12-26T05:14:18Z,48.5,@materializeinc/sql-pretty,26.57.0-dev.0.26156,OK,line,0,0,,def-,False,False,29.8
+2026-12-26T06:02:49Z,2026-12-26T05:15:57Z,46.9,@materializeinc/sql-pretty,26.57.0-dev.0.26157,OK,line,0,0,,def-,False,False,29.8
+2026-12-26T06:02:49Z,2026-12-26T05:28:06Z,34.7,@materializeinc/sql-pretty,26.57.0-dev.0.26158,OK,line,0,0,,def-,False,False,29.8
+2026-12-26T06:02:49Z,2026-12-26T05:28:51Z,34.0,@materializeinc/sql-pretty,26.57.0-dev.0.26160,OK,line,0,0,,def-,False,False,29.8
+2026-12-26T06:02:49Z,2026-12-26T05:29:30Z,33.3,@materializeinc/sql-pretty,26.57.0-dev.0.26163,OK,line,0,0,,def-,False,False,29.8
+2026-12-26T06:02:49Z,2026-12-26T05:29:55Z,32.9,@materializeinc/sql-pretty,26.57.0-dev.0.26159,OK,line,0,0,,def-,False,False,29.8
+2026-12-26T06:02:49Z,2026-12-26T05:31:23Z,31.4,@materializeinc/sql-pretty,26.57.0-dev.0.26164,OK,line,0,0,,def-,False,False,29.8
+2026-12-26T06:02:49Z,2026-12-26T05:37:57Z,24.9,@materializeinc/sql-pretty,26.57.0-dev.0.26165,OK,line,0,0,,def-,False,False,29.8
+2026-12-26T06:02:49Z,2026-12-26T05:39:13Z,23.6,@materializeinc/sql-pretty,26.57.0-dev.0.26166,OK,line,0,0,,def-,False,False,29.8
+2026-12-26T06:02:49Z,2026-12-26T05:43:59Z,18.8,@materializeinc/sql-pretty,26.57.0-dev.0.26168,OK,line,0,0,,def-,False,False,29.8
+2026-12-26T06:02:49Z,2026-12-26T05:45:17Z,17.5,@materializeinc/sql-pretty,26.57.0-dev.0.26167,OK,line,0,0,,def-,False,False,29.8
