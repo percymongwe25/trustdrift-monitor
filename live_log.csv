@@ -24335,3 +24335,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T14:32:43Z,2026-12-26T13:48:14Z,44.5,@materializeinc/sql-pretty,26.57.0-dev.0.26178,OK,line,0,0,,def-,False,False,29.8
 2026-12-26T14:32:43Z,2026-12-26T13:52:32Z,40.2,@materializeinc/sql-pretty,26.57.0-dev.0.26179,OK,line,0,0,,def-,False,False,29.8
 2026-12-26T15:02:42Z,2026-12-26T14:36:42Z,26.0,@astryxdesign/cli,0.7.37-canary.g08b9ef2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T15:27:21Z,2026-12-26T15:25:33Z,1.8,@expressots/cli,4.6.2,OK,line,0,0,,rsaz,False,False,24.7
+2026-12-26T15:27:23Z,2026-12-26T15:18:01Z,9.4,@prisma/orm-family-sql,8.1.0-dev.20,OK,line,0,0,,GitHub Actions,True,True,24.7
+2026-12-26T15:27:23Z,2026-12-26T14:51:05Z,36.3,@cornerstonejs/codec-charls,1.2.8,OK,line,0,0,,GitHub Actions,True,True,24.7
+2026-12-26T15:27:23Z,2026-12-26T15:08:09Z,19.2,@kubb/plugin-faker,5.7.0-canary.20261226T150632,OK,line,0,0,,GitHub Actions,True,True,24.7
+2026-12-26T15:27:24Z,2026-12-26T14:50:30Z,36.9,@cornerstonejs/codec-openjph,2.4.13,OK,line,0,0,,GitHub Actions,True,True,24.7
+2026-12-26T15:27:24Z,2026-12-26T15:08:09Z,19.3,@kubb/plugin-client,6.10.0-canary.20261226T150633,OK,line,0,0,,GitHub Actions,True,True,24.7
+2026-12-26T15:27:25Z,2026-12-26T15:21:06Z,6.3,@cornerstonejs/dicom-image-loader,6.0.0-beta.38,OK,line,0,0,,GitHub Actions,True,True,24.7
+2026-12-26T15:27:26Z,2026-12-26T14:48:47Z,38.6,html-to-image,2.3.12,OK,line,0,0,,GitHub Actions,True,True,24.7
+2026-12-26T15:27:26Z,2026-12-26T14:39:38Z,47.8,eslint-plugin-jsdoc,65.10.3,OK,line,0,0,,GitHub Actions,True,True,24.7
