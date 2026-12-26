@@ -24087,3 +24087,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T01:32:44Z,2026-12-26T00:15:53Z,76.8,react-native-audio-api,1.1.0-nightly-b13f69c-20261226,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T01:32:44Z,2026-12-26T00:49:55Z,42.8,@astryxdesign/cli,0.7.37-canary.g91331cd,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-26T01:32:45Z,2026-12-25T23:47:34Z,105.2,@modelcontextprotocol/server-everything,2.5.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T01:56:30Z,2026-12-26T01:36:38Z,19.9,lru-cache,11.6.8,OK,line,0,0,,GitHub Actions,True,True,23.8
+2026-12-26T01:56:30Z,2026-12-26T01:15:59Z,40.5,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261226.0,OK,line,0,0,,CircleCI,True,False,23.8
+2026-12-26T01:56:32Z,2026-12-26T00:06:04Z,110.5,@materializeinc/sql-pretty,26.57.0-dev.0.26154,OK,line,0,0,,def-,False,False,23.8
+2026-12-26T01:56:32Z,2026-12-26T00:08:19Z,108.2,@materializeinc/sql-pretty,26.57.0-dev.0.26155,OK,line,0,0,,def-,False,False,23.8

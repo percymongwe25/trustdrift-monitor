@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	51dc8505b7	2026-12-25T01:15:33.687Z
-@ckeditor/ckeditor5-format-painter	51dc8505b7	2026-12-25T01:17:05.444Z
+@ckeditor/ckeditor5-format-painter	46f341d7f5	2026-12-26T01:15:59.085Z
 @ckeditor/ckeditor5-image	51dc8505b7	2026-12-25T01:16:58.254Z
 @ckeditor/ckeditor5-markdown-gfm	51dc8505b7	2026-12-25T01:14:14.187Z
 @ckeditor/ckeditor5-remove-format	51dc8505b7	2026-12-25T01:14:31.810Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	7c4da3ba9a	2026-12-25T00:07:52.978Z
+@materializeinc/sql-pretty	eeb7f7f606	2026-12-26T00:08:19.240Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -5034,7 +5034,7 @@ lottie-react-native	b9f69512ad	2026-12-23T00:30:19.512Z
 loud-rejection	4492737c0e	2026-11-27T18:37:23Z
 lovely-mermaid	e1e99d59f9	2026-11-27T18:37:23Z
 lru	2cf98bf3cc	2026-11-27T18:37:23Z
-lru-cache	3385e47889	2026-12-26T00:02:29.198Z
+lru-cache	696d5fb971	2026-12-26T01:36:38.656Z
 lru-memoizer	ada7a57f4e	2026-11-29T01:35:38Z
 lru-queue	32e66ce198	2026-11-27T18:37:23Z
 lru.min	5b4584953b	2026-11-27T18:37:23Z
