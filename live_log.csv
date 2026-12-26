@@ -24480,3 +24480,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T17:03:15Z,2026-12-26T16:21:39Z,41.6,@deepseek-ai/dsh-sdk-jsonrpc-server,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,30.1
 2026-12-26T17:03:15Z,2026-12-26T16:07:21Z,55.9,@deepseek-ai/dsh-http-proxy,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,30.1
 2026-12-26T17:03:15Z,2026-12-26T16:20:38Z,42.6,@deepseek-ai/dsh-client-file-upload,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,30.1
+2026-12-26T17:33:10Z,2026-12-26T17:12:41Z,20.5,formidable,3.5.6,OK,line,0,0,,grossacasacs,False,False,29.9
+2026-12-26T17:33:10Z,2026-12-26T16:26:02Z,67.1,@deepseek-ai/dsh-client-ui-open-in-app,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
+2026-12-26T17:33:10Z,2026-12-26T16:07:31Z,85.7,@deepseek-ai/dsh-working-directory,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
+2026-12-26T17:33:10Z,2026-12-26T16:09:05Z,84.1,@deepseek-ai/dsh-agent-preset,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
+2026-12-26T17:33:10Z,2026-12-26T16:20:00Z,73.2,@deepseek-ai/dsh-api-terminal-controller,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
+2026-12-26T17:33:11Z,2026-12-26T16:11:20Z,81.9,@deepseek-ai/dsh-llm-deepseek-api-key,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
+2026-12-26T17:33:11Z,2026-12-26T16:11:27Z,81.7,@deepseek-ai/dsh-otel,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
+2026-12-26T17:33:11Z,2026-12-26T16:23:55Z,69.3,@deepseek-ai/dsh-client-product-analytics,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
+2026-12-26T17:33:11Z,2026-12-26T16:27:41Z,65.5,@deepseek-ai/dsh-client-ui-settings-session-log,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
