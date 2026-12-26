@@ -1777,7 +1777,7 @@
 @posthog/webpack-plugin	62b8a470bb	2026-12-21T17:54:24.920Z
 @postman/tough-cookie	9e203814d7	2026-11-27T05:00:24Z
 @postman/tunnel-agent	39520f77aa	2026-11-27T05:00:24Z
-@preeternal/react-native-cookie-manager	b53a999fad	2026-12-09T23:00:55.530Z
+@preeternal/react-native-cookie-manager	36f6a2730b	2026-12-26T20:41:44.472Z
 @prefresh/babel-plugin	60a80b924d	2026-11-27T05:00:24Z
 @prettier/plugin-oxc	9ffbc82a6d	2026-12-14T03:10:50.336Z
 @prettier/plugin-php	0cae5c15c5	2026-11-27T05:00:24Z
@@ -4147,7 +4147,7 @@ eslint-plugin-html	a92627931f	2026-11-27T18:37:23Z
 eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
-eslint-plugin-jest	629917ab9e	2026-12-26T19:38:11.467Z
+eslint-plugin-jest	516b47e773	2026-12-26T19:58:37.644Z
 eslint-plugin-jest-dom	8f398a47e5	2026-12-26T19:17:54.488Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -5392,7 +5392,7 @@ node-res	4c79b9eff2	2026-11-28T01:43:37Z
 node-sass-tilde-importer	8fb1d9ee40	2026-11-28T01:43:37Z
 node-sql-parser	5cdb2e7e5b	2026-11-28T01:43:37Z
 node-stream-zip	0dab1ec6f2	2026-11-29T10:01:49Z
-node-telegram-bot-api	9ce56d6706	2026-11-28T01:43:37Z
+node-telegram-bot-api	d973314a49	2026-12-26T20:59:32.513Z
 node-web-audio-api	25e75b9266	2026-11-28T01:43:37Z
 node-yaml	292975deb0	2026-11-28T01:43:37Z
 node-zip	62c215752a	2026-11-28T01:43:37Z
