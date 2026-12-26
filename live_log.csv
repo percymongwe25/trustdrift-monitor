@@ -24489,3 +24489,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T17:33:11Z,2026-12-26T16:11:27Z,81.7,@deepseek-ai/dsh-otel,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
 2026-12-26T17:33:11Z,2026-12-26T16:23:55Z,69.3,@deepseek-ai/dsh-client-product-analytics,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
 2026-12-26T17:33:11Z,2026-12-26T16:27:41Z,65.5,@deepseek-ai/dsh-client-ui-settings-session-log,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.9
+2026-12-26T18:03:00Z,2026-12-26T17:40:46Z,22.2,ajv,8.21.0,OK,line,3,0,publisher_new,GitHub Actions,True,True,29.8
+2026-12-26T18:03:01Z,2026-12-26T16:23:54Z,99.1,@deepseek-ai/dsh-tool-schedule,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.8
+2026-12-26T18:03:01Z,2026-12-26T16:19:48Z,103.2,@deepseek-ai/dsh-session-title-all-prompts-llm,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.8
+2026-12-26T18:03:01Z,2026-12-26T16:18:42Z,104.3,@deepseek-ai/dsh-experimental-worktree,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.8
+2026-12-26T18:03:01Z,2026-12-26T16:19:40Z,103.3,@deepseek-ai/dsh-tool-session-query,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.8
+2026-12-26T18:03:01Z,2026-12-26T16:19:01Z,104.0,@deepseek-ai/dsh-experimental-session-titles-bundle,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.8
