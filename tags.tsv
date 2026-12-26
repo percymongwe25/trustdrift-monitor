@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	226271d20a	2026-12-26T14:36:42.829Z
+@astryxdesign/cli	4e6152b990	2026-12-26T17:33:36.079Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -755,12 +755,12 @@
 @deepseek-ai/dsh-command-goal	287a28a14e	2026-12-26T16:10:38.180Z
 @deepseek-ai/dsh-compaction-basic	11ccc70c3e	2026-12-26T16:10:25.763Z
 @deepseek-ai/dsh-compaction-image-offload	106b25d6a1	2026-12-26T16:07:40.677Z
-@deepseek-ai/dsh-experimental-client-ui-cot-translation	cb1e8c9f63	2026-12-26T15:40:24.897Z
-@deepseek-ai/dsh-experimental-forge-session	53506a82eb	2026-12-26T15:40:07.832Z
+@deepseek-ai/dsh-experimental-client-ui-cot-translation	1e0a29ba7e	2026-12-26T16:17:08.625Z
+@deepseek-ai/dsh-experimental-forge-session	1da2864366	2026-12-26T16:18:33.082Z
 @deepseek-ai/dsh-experimental-inspector-profile	0ba3dafa67	2026-12-26T15:41:08.629Z
-@deepseek-ai/dsh-experimental-session-inspector	0ba3dafa67	2026-12-26T15:40:43.358Z
+@deepseek-ai/dsh-experimental-session-inspector	b45e04ed1b	2026-12-26T16:19:39.279Z
 @deepseek-ai/dsh-experimental-session-titles-bundle	1e0a29ba7e	2026-12-26T16:19:01.700Z
-@deepseek-ai/dsh-experimental-translator	cb1e8c9f63	2026-12-26T15:39:30.535Z
+@deepseek-ai/dsh-experimental-translator	1e0a29ba7e	2026-12-26T16:18:55.948Z
 @deepseek-ai/dsh-experimental-worktree	1e0a29ba7e	2026-12-26T16:18:42.483Z
 @deepseek-ai/dsh-file-reference	45c1dcbb0f	2026-12-26T16:21:17.177Z
 @deepseek-ai/dsh-goal	287a28a14e	2026-12-26T16:14:06.873Z
@@ -4321,7 +4321,7 @@ fb-watchman	ed4de2be20	2026-11-27T18:37:23Z
 fd-package-json	8bae1eddd2	2026-11-29T01:35:38Z
 fecha	eb99baa5cb	2026-11-27T18:37:23Z
 fetch-blob	a653e0cd32	2026-11-29T01:35:38Z
-fetch-cookie	234ed9807b	2026-11-27T18:37:23Z
+fetch-cookie	9237664d18	2026-12-26T18:12:22.871Z
 fetch-event-stream	54cb2f2d8b	2026-11-29T01:35:38Z
 fetch-mock	c16ea836be	2026-11-27T18:37:23Z
 fetch-mock-cache	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -4594,7 +4594,7 @@ html-dom-parser	8c5e74d4fb	2026-12-25T18:20:07.200Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	3981ed6d73	2026-12-25T03:35:24.493Z
-html-to-image	4131dc779a	2026-12-26T16:16:40.615Z
+html-to-image	064188c8f1	2026-12-26T18:08:43.212Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -5066,7 +5066,7 @@ markdown-exit	d1e44eca1d	2026-11-27T18:37:23Z
 markdown-extensions	0ff4cd303a	2026-11-27T18:37:23Z
 markdown-it	18514055f0	2026-12-23T04:54:04.587Z
 markdown-it-abbr	0ff4cd303a	2026-11-27T18:37:23Z
-markdown-it-anchor	3ed7627c3f	2026-11-27T18:37:23Z
+markdown-it-anchor	09a98bca97	2026-12-26T17:47:02.649Z
 markdown-it-async	4492737c0e	2026-11-27T18:37:23Z
 markdown-it-attrs	9a34bce565	2026-11-29T01:35:38Z
 markdown-it-cjk-friendly	497185ebb5	2026-11-29T01:35:38Z
@@ -5156,7 +5156,7 @@ media-typer	0961b82c3e	2026-11-27T18:37:23Z
 mediasoup-client	6310ccfe9f	2026-12-24T14:39:20.347Z
 memfs	a897946042	2026-11-27T18:37:23Z
 memoirist	6386c43a5a	2026-12-24T20:24:31.153Z
-memoizee	7c90f6095d	2026-12-22T09:48:57.671Z
+memoizee	3782449e97	2026-12-26T18:05:46.847Z
 memory-cache	86216e164a	2026-11-27T18:37:23Z
 memorystore	885be53b0b	2026-12-18T11:03:13.446Z
 memorystream	acb6110978	2026-11-27T18:37:23Z
@@ -5775,7 +5775,7 @@ race-event	0ec5d7b3df	2026-11-28T01:43:37Z
 race-signal	3de527eb58	2026-11-28T01:43:37Z
 radix-vue	440608fa8f	2026-11-29T01:35:38Z
 radix3	0fff78a841	2026-11-28T01:43:37Z
-raindrop-ai	9dbb07bb15	2026-12-25T01:00:30.275Z
+raindrop-ai	3ff7b8e411	2026-12-26T17:58:18.346Z
 random-bytes	b642f7bd9c	2026-11-28T01:43:37Z
 random-path	b642f7bd9c	2026-11-28T01:43:37Z
 range-parser	0ff4cd303a	2026-11-28T01:43:37Z
@@ -6470,7 +6470,7 @@ strip-test-selectors	32e66ce198	2026-11-28T01:43:37Z
 stripe	d7bb4133eb	2026-12-17T22:15:30.031Z
 strnum	5b2129b066	2026-11-28T01:43:37Z
 strtok3	6fd13c7d80	2026-12-24T11:19:59.827Z
-structured-headers	12f1e28ed9	2026-11-28T01:43:37Z
+structured-headers	7875cab8b4	2026-12-26T17:22:10.053Z
 stx-router	f879b6b012	2026-11-28T01:43:37Z
 style-loader	1e2a2dc6ff	2026-11-28T01:43:37Z
 style-mod	390c70291b	2026-11-28T01:43:37Z
@@ -6904,7 +6904,7 @@ vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	1a5ea12694	2026-12-26T03:36:38.889Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	079f825aef	2026-12-26T09:03:50.556Z
-vue-component-type-helpers	079f825aef	2026-12-26T09:01:51.118Z
+vue-component-type-helpers	dcba58fb82	2026-12-26T18:30:19.076Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z

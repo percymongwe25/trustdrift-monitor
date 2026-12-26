@@ -311,3 +311,9 @@
 - published 2026-12-23T12:26:09Z, detected 2026-12-23T12:32:52Z (lag 7 min)
 - path score 9, content score 0; signals: tp_dropped, att_dropped, publisher_new; publisher: mikaelb
 - A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.
+# TrustDrift alert(s)
+
+### REVIEW: [raindrop-ai@4.0.0-next.0](https://www.npmjs.com/package/raindrop-ai/v/4.0.0-next.0)
+- published 2026-12-26T17:58:18Z, detected 2026-12-26T18:32:46Z (lag 34 min)
+- path score 6, content score 0; signals: tp_dropped, publisher_new; publisher: manavshahwastaken
+- A flag is a prompt to look, not proof of an attack. Review the release on npm and record the outcome in the incident log.

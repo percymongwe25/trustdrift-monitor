@@ -24495,3 +24495,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T18:03:01Z,2026-12-26T16:18:42Z,104.3,@deepseek-ai/dsh-experimental-worktree,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.8
 2026-12-26T18:03:01Z,2026-12-26T16:19:40Z,103.3,@deepseek-ai/dsh-tool-session-query,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.8
 2026-12-26T18:03:01Z,2026-12-26T16:19:01Z,104.0,@deepseek-ai/dsh-experimental-session-titles-bundle,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,29.8
+2026-12-26T18:32:43Z,2026-12-26T16:17:08Z,135.6,@deepseek-ai/dsh-experimental-client-ui-cot-translation,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-26T18:32:43Z,2026-12-26T16:19:39Z,133.1,@deepseek-ai/dsh-experimental-session-inspector,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-26T18:32:44Z,2026-12-26T16:18:55Z,133.8,@deepseek-ai/dsh-experimental-translator,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-26T18:32:44Z,2026-12-26T16:34:22Z,118.4,@astryxdesign/cli,0.7.37-canary.g3d150c6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T18:32:44Z,2026-12-26T17:33:36Z,59.1,@astryxdesign/cli,0.7.37-canary.gb3e0b18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T18:32:46Z,2026-12-26T16:18:33Z,134.2,@deepseek-ai/dsh-experimental-forge-session,0.4.0-rc.1,OK,line,0,0,,imccyu,False,False,30.0
+2026-12-26T18:32:46Z,2026-12-26T17:58:18Z,34.5,raindrop-ai,4.0.0-next.0,REVIEW,overall,6,0,tp_dropped;publisher_new,manavshahwastaken,False,False,30.0
+2026-12-26T18:32:49Z,2026-12-26T17:22:10Z,70.7,structured-headers,2.1.2,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-26T18:32:49Z,2026-12-26T18:08:43Z,24.1,html-to-image,2.3.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T18:32:50Z,2026-12-26T18:30:19Z,2.5,vue-component-type-helpers,4.0.0-alpha.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T18:32:50Z,2026-12-26T18:05:46Z,27.1,memoizee,0.4.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-26T18:32:50Z,2026-12-26T18:12:22Z,20.5,fetch-cookie,3.2.1,OK,line,0,0,,valeriangalliat,False,False,30.0
+2026-12-26T18:32:50Z,2026-12-26T17:47:02Z,45.8,markdown-it-anchor,10.1.1,OK,overall,0,0,,valeriangalliat,False,False,30.0
