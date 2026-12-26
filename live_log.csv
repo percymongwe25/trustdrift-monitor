@@ -24080,3 +24080,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-26T00:33:02Z,2026-12-26T00:03:44Z,29.3,@isaacs/ttlcache,3.0.2,OK,overall,0,0,,GitHub Actions,True,True,29.8
 2026-12-26T00:33:02Z,2026-12-25T23:42:38Z,50.4,json-schema-to-typescript,17.0.1,OK,overall,0,0,,GitHub Actions,True,True,29.8
 2026-12-26T00:33:04Z,2026-12-25T23:43:36Z,49.5,@next/bundle-analyzer,16.6.0-canary.36,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-26T01:02:45Z,2026-12-25T23:46:43Z,76.0,@modelcontextprotocol/server-filesystem,2.6.0,OK,line,0,0,,GitHub Actions,True,True,30.0
