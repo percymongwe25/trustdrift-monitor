@@ -24740,3 +24740,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T11:32:52Z,2026-12-27T11:08:59Z,23.9,@base44/sdk,0.8.72,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T11:32:52Z,2026-12-27T10:37:06Z,55.8,@css-inline/css-inline,1.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T11:32:53Z,2026-12-27T10:36:18Z,56.6,@css-inline/css-inline-linux-x64-gnu,1.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:02:46Z,2026-12-27T11:36:38Z,26.1,@prisma/orm-family-sql,8.1.0-dev.30,OK,line,0,0,,GitHub Actions,True,True,30.1
