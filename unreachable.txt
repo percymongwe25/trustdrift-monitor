@@ -106,5 +106,8 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-hoist-non-react-statics
-stream-shift
+memfs
+@bramus/specificity
+got
+util
+@aws-sdk/util-user-agent-browser

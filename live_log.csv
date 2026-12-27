@@ -24563,3 +24563,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T00:02:43Z,2026-12-26T22:46:03Z,76.7,fast-json-patch,3.2.1,OK,line,0,0,,GitHub Actions,True,True,12.8
 2026-12-27T00:02:43Z,2026-12-26T23:44:56Z,17.8,@next/bundle-analyzer,16.6.0-canary.37,OK,line,0,0,,GitHub Actions,True,True,12.8
 2026-12-27T00:02:44Z,2026-12-26T23:50:25Z,12.3,ts-proto,2.25.10,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-27T00:32:42Z,2026-12-26T23:56:00Z,36.7,next,16.6.0-canary.37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T00:33:07Z,2026-12-27T00:16:58Z,16.2,react-native-audio-api,1.1.0-nightly-b13f69c-20261227,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T00:33:08Z,2026-12-27T00:05:20Z,27.8,@materializeinc/sql-pretty,26.57.0-dev.0.26181,OK,line,0,0,,def-,False,False,30.0
+2026-12-27T00:33:08Z,2026-12-27T00:07:19Z,25.8,@materializeinc/sql-pretty,26.57.0-dev.0.26182,OK,line,0,0,,def-,False,False,30.0
+2026-12-27T00:33:08Z,2026-12-27T00:04:11Z,28.9,html-to-image,2.3.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T00:33:08Z,2026-12-27T00:28:50Z,4.3,html-to-image,2.3.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T00:33:09Z,2026-12-27T00:28:34Z,4.6,viem,0.0.0-pr-6027-18f3d36,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T00:33:09Z,2026-12-27T00:30:14Z,2.9,viem,0.0.0-pr-6028-693f15f,OK,line,0,0,,GitHub Actions,True,True,30.0
