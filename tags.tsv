@@ -421,7 +421,7 @@
 @bacons/xcode	687e75a99c	2026-11-29T01:35:38Z
 @balena/abstract-sql-compiler	c53a40870c	2026-11-28T07:56:02Z
 @balena/abstract-sql-to-typescript	2042165420	2026-11-28T01:01:20Z
-@base44/sdk	c17f69c9e0	2026-12-22T08:08:42.751Z
+@base44/sdk	fb0065c9d5	2026-12-27T11:08:59.525Z
 @base44/vite-plugin	036b309337	2026-12-27T09:50:57.603Z
 @bcherny/json-schema-ref-parser	92b3104e6f	2026-11-27T05:00:24Z
 @better-auth-ui/core	31ca1888f9	2026-11-27T05:00:24Z
@@ -643,9 +643,9 @@
 @cspell/dict-vue	68fe4db304	2026-12-15T05:54:02.512Z
 @cspell/eslint-plugin	873a1b137d	2026-12-02T07:47:55Z
 @cspell/filetypes	72138cef34	2026-12-02T07:47:20Z
-@css-inline/css-inline	63498e83a9	2026-12-24T18:54:59.916Z
+@css-inline/css-inline	8a9376301d	2026-12-27T10:37:06.343Z
 @css-inline/css-inline-linux-arm64-gnu	561ea1a78c	2026-11-27T05:00:24Z
-@css-inline/css-inline-linux-x64-gnu	63498e83a9	2026-12-24T18:54:18.482Z
+@css-inline/css-inline-linux-x64-gnu	8a9376301d	2026-12-27T10:36:18.898Z
 @css-inline/css-inline-linux-x64-musl	8a9376301d	2026-12-27T10:33:32.589Z
 @css-render/plugin-bem	730f6f425b	2026-11-27T05:00:24Z
 @csstools/cascade-layer-name-parser	69d6b79081	2026-11-29T01:35:38Z
@@ -2981,7 +2981,7 @@
 @vercel/react-router	f8bc98c4f1	2026-12-21T21:55:28.510Z
 @vercel/remote-rush	2d8bfcca00	2026-11-27T08:52:51Z
 @verdaccio/file-locking	e4172ca463	2026-11-29T18:41:06Z
-@verdaccio/logger	931820e0b0	2026-12-17T23:02:02.321Z
+@verdaccio/logger	ecf72d7056	2026-12-27T10:50:32.250Z
 @verdaccio/logger-commons	244a3fce74	2026-12-17T23:01:36.564Z
 @verdaccio/logger-prettify	7869b1198e	2026-11-29T18:41:06Z
 @verdaccio/streams	1d90acad46	2026-11-29T18:41:07Z
@@ -5074,7 +5074,7 @@ markdown-it-container	1e2a2dc6ff	2026-11-27T18:37:23Z
 markdown-it-deflist	1e2a2dc6ff	2026-11-27T18:37:23Z
 markdown-it-dollarmath	73e0add001	2026-11-27T18:37:23Z
 markdown-it-emoji	97aac7ab45	2026-12-27T06:58:39.706Z
-markdown-it-footnote	90147a7ff5	2026-12-17T03:41:45.813Z
+markdown-it-footnote	c366a58e90	2026-12-27T10:48:49.571Z
 markdown-it-for-inline	8ba95b50ef	2026-11-27T18:37:23Z
 markdown-it-front-matter	cb34599f50	2026-11-29T01:35:38Z
 markdown-it-github	73e0add001	2026-11-27T18:37:23Z
@@ -6524,7 +6524,7 @@ swc-plugin-coverage-instrument	71e3e3633d	2026-11-28T01:43:37Z
 sylvester	4483239a0b	2026-11-28T01:43:37Z
 sync-disk-cache	1acd5deb30	2026-11-28T01:43:37Z
 synchronous-promise	416cdb62de	2026-11-28T01:43:37Z
-synckit	5f0cdfebef	2026-12-25T16:40:45.036Z
+synckit	00e9b0ff66	2026-12-27T11:03:30.030Z
 systemjs-webpack-interop	a6a77a6554	2026-11-28T01:43:37Z
 tabbable	cfbf80f22d	2026-12-05T20:19:59Z
 table	f777849f91	2026-12-18T19:29:14.931Z
@@ -6709,7 +6709,7 @@ typescript-compare	5c98550de0	2026-11-29T01:35:38Z
 typescript-compiler	42f1289722	2026-11-28T01:43:37Z
 typescript-coverage-report	f2d9f5c2e5	2026-11-28T01:43:37Z
 typescript-eslint	f8c60599e1	2026-12-25T22:12:53.373Z
-typescript-event-target	0fff78a841	2026-11-28T01:43:37Z
+typescript-event-target	845d7d0f5a	2026-12-27T10:45:53.976Z
 typescript-json-schema	77931bce1b	2026-11-28T01:43:37Z
 typescript-language-server	ce5a89a7d8	2026-11-28T01:43:37Z
 typescript-logic	7e6403f70c	2026-11-28T01:43:37Z
@@ -6828,7 +6828,7 @@ vega-scale	abc7a09f56	2026-12-26T01:30:15.513Z
 vega-time	38d8394c98	2026-12-26T01:30:12.990Z
 velite	273db6c343	2026-11-28T01:43:37Z
 velocityjs	1f79afc252	2026-11-28T01:43:37Z
-verdaccio	55021c3091	2026-12-17T23:47:18.864Z
+verdaccio	ea26d70b18	2026-12-27T10:50:29.197Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z

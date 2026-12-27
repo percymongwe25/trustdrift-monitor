@@ -24732,3 +24732,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T11:02:51Z,2026-12-27T10:32:35Z,30.3,jsdoc-type-pratt-parser,9.5.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T11:02:51Z,2026-12-27T10:08:48Z,54.0,html-to-image,2.3.28,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T11:02:51Z,2026-12-27T10:43:26Z,19.4,html-to-image,2.3.29,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T11:32:43Z,2026-12-27T11:03:30Z,29.2,synckit,0.12.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T11:32:44Z,2026-12-27T10:45:53Z,46.8,typescript-event-target,1.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T11:32:44Z,2026-12-27T10:48:49Z,43.9,markdown-it-footnote,4.2.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T11:32:44Z,2026-12-27T10:50:29Z,42.3,verdaccio,9.0.0-next-9.51,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T11:32:51Z,2026-12-27T10:50:32Z,42.3,@verdaccio/logger,9.0.0-next-9.51,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T11:32:52Z,2026-12-27T11:08:59Z,23.9,@base44/sdk,0.8.72,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T11:32:52Z,2026-12-27T10:37:06Z,55.8,@css-inline/css-inline,1.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T11:32:53Z,2026-12-27T10:36:18Z,56.6,@css-inline/css-inline-linux-x64-gnu,1.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
