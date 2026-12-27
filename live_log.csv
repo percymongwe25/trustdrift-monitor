@@ -24662,3 +24662,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T07:02:51Z,2026-12-27T05:33:09Z,89.7,html-to-image,2.3.24,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T07:02:51Z,2026-12-27T06:44:33Z,18.3,html-to-image,2.3.25,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T07:02:51Z,2026-12-27T06:33:15Z,29.6,@prisma/client-runtime-utils,7.11.0-dev.19,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
+2026-12-27T07:32:42Z,2026-12-27T06:50:46Z,41.9,hyperframes,0.10.77,OK,line,0,0,,GitHub Actions,True,True,30.0
