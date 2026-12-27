@@ -24692,3 +24692,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T09:32:45Z,2026-12-27T08:39:29Z,53.3,@renovatebot/base-image,14.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T09:32:45Z,2026-12-27T08:58:29Z,34.3,markdown-it-abbr,2.0.1,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.0
 2026-12-27T09:32:45Z,2026-12-27T08:06:53Z,85.9,@prisma/orm-family-sql,8.1.0-dev.27,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T10:02:44Z,2026-12-27T08:52:21Z,70.4,html-to-image,2.3.27,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T10:02:44Z,2026-12-27T08:42:39Z,80.1,viem,0.0.0-pr-6034-6b1dedc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T10:02:46Z,2026-12-27T09:24:46Z,38.0,react-property,2.1.2,OK,line,0,0,,GitHub Actions,True,True,30.0
