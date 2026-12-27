@@ -24613,3 +24613,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T04:32:44Z,2026-12-27T03:56:08Z,36.6,@react-native/eslint-config,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T05:02:42Z,2026-12-27T04:11:35Z,51.1,@cubejs-client/core,1.8.48,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T05:02:43Z,2026-12-27T03:56:33Z,66.2,react-native-css,0.0.0-nightly.e6f1bfd,OK,line,0,0,,onlydans,False,False,30.0
+2026-12-27T05:32:45Z,2026-12-27T05:16:32Z,16.2,playwright,1.67.0-alpha-2026-12-27,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:32:47Z,2026-12-27T05:15:44Z,17.0,@playwright/test,1.67.0-alpha-2026-12-27,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:32:48Z,2026-12-27T04:05:31Z,87.3,@herb-tools/analysis,0.12.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:32:49Z,2026-12-27T05:29:18Z,3.5,@materializeinc/sql-pretty,26.57.0-dev.0.26184,OK,line,0,0,,def-,False,False,30.1
+2026-12-27T05:32:49Z,2026-12-27T05:29:35Z,3.2,@materializeinc/sql-pretty,26.57.0-dev.0.26183,OK,line,0,0,,def-,False,False,30.1
+2026-12-27T05:32:49Z,2026-12-27T05:31:25Z,1.4,@materializeinc/sql-pretty,26.57.0-dev.0.26185,OK,line,0,0,,def-,False,False,30.1
+2026-12-27T05:32:50Z,2026-12-27T03:56:04Z,96.8,@react-native/dev-middleware,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:32:50Z,2026-12-27T03:58:58Z,93.9,@react-native/debugger-frontend,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:32:50Z,2026-12-27T03:56:24Z,96.4,@react-native/virtualized-lists,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:32:50Z,2026-12-27T04:07:22Z,85.5,react-native,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:32:58Z,2026-12-27T03:55:51Z,97.1,@react-native/gradle-plugin,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:32:58Z,2026-12-27T03:54:58Z,98.0,@react-native/community-cli-plugin,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:32:58Z,2026-12-27T03:55:09Z,97.8,@react-native/debugger-shell,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:32:59Z,2026-12-27T03:55:56Z,97.0,@react-native/babel-preset,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:33:00Z,2026-12-27T05:06:26Z,26.6,html-to-image,2.3.23,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T05:33:00Z,2026-12-27T05:05:38Z,27.4,viem,0.0.0-pr-6032-8b5b8a0,OK,line,0,0,,GitHub Actions,True,True,30.1
