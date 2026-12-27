@@ -24952,3 +24952,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T23:02:52Z,2026-12-27T21:41:36Z,81.3,@angular-eslint/builder,22.9.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-27T23:02:53Z,2026-12-27T21:41:56Z,80.9,@angular-eslint/schematics,22.9.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-27T23:02:54Z,2026-12-27T21:42:21Z,80.5,angular-eslint,22.9.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:32:44Z,2026-12-27T23:18:59Z,13.7,@stryker-mutator/typescript-checker,10.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T23:32:44Z,2026-12-27T23:08:38Z,24.1,verdaccio,9.0.0-next-9.52,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T23:32:51Z,2026-12-27T23:07:46Z,25.1,@verdaccio/logger,9.0.0-next-9.52,OK,line,0,0,,GitHub Actions,True,True,30.0
