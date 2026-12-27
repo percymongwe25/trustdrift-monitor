@@ -24596,3 +24596,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T03:15:24Z,2026-12-27T03:14:30Z,0.9,@gitbeaker/core,44.2.1,OK,line,0,0,,CircleCI,True,False,12.7
 2026-12-27T03:15:25Z,2026-12-27T03:08:16Z,7.1,hyperframes,0.10.76,OK,line,0,0,,GitHub Actions,True,True,12.7
 2026-12-27T03:32:42Z,2026-12-27T03:05:52Z,26.8,@openai/codex-responses-api-proxy,0.181.0-alpha.25,OK,line,0,0,,GitHub Actions,True,True,17.3
+2026-12-27T04:02:43Z,2026-12-27T03:55:48Z,6.9,@react-native/normalize-colors,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:02:43Z,2026-12-27T03:56:57Z,5.8,@react-native/codegen,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:02:44Z,2026-12-27T03:55:52Z,6.9,@react-native/js-polyfills,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:02:44Z,2026-12-27T03:54:53Z,7.8,@react-native/babel-plugin-codegen,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:02:45Z,2026-12-27T03:11:15Z,51.5,html-to-image,2.3.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:02:45Z,2026-12-27T03:56:00Z,6.7,@react-native/metro-babel-transformer,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:02:45Z,2026-12-27T03:55:39Z,7.1,@react-native/metro-config,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:02:45Z,2026-12-27T03:54:49Z,7.9,@react-native/asset-utils,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:02:46Z,2026-12-27T03:55:34Z,7.2,@react-native/jest-preset,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
