@@ -422,7 +422,7 @@
 @balena/abstract-sql-compiler	c53a40870c	2026-11-28T07:56:02Z
 @balena/abstract-sql-to-typescript	2042165420	2026-11-28T01:01:20Z
 @base44/sdk	c17f69c9e0	2026-12-22T08:08:42.751Z
-@base44/vite-plugin	4f44de09f6	2026-11-30T10:21:05Z
+@base44/vite-plugin	036b309337	2026-12-27T09:50:57.603Z
 @bcherny/json-schema-ref-parser	92b3104e6f	2026-11-27T05:00:24Z
 @better-auth-ui/core	31ca1888f9	2026-11-27T05:00:24Z
 @better-auth-ui/react	31ca1888f9	2026-11-27T05:00:24Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	578feb8d5a	2026-12-25T17:21:48.081Z
+@openclaw/brave-plugin	f8e1a83d28	2026-12-27T09:55:10.417Z
 @openclaw/proxyline	830ff5fb74	2026-12-22T22:10:29.985Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -3803,7 +3803,7 @@ create-color	836a706cf4	2026-11-27T18:37:23Z
 create-point-cb	845d7d0f5a	2026-11-29T01:35:38Z
 create-react-class	b60384fbfa	2026-11-27T18:37:23Z
 create-server	63498e83a9	2026-11-27T18:37:23Z
-cropperjs	1a3cd4070d	2026-11-29T01:35:38Z
+cropperjs	6b865b49fe	2026-12-27T09:11:21.181Z
 croppie	40db86b282	2026-11-27T18:37:23Z
 cross-zip	90147a7ff5	2026-11-27T18:37:23Z
 crossvent	04a578ba2e	2026-11-27T18:37:23Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	e8e18de671	2026-12-21T08:12:34.338Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	5b9c79bde7	2026-12-27T06:50:46.266Z
+hyperframes	ff72bd765f	2026-12-27T09:45:30.888Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	8b5e3f5cf2	2026-12-25T08:21:28.285Z

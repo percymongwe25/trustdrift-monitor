@@ -24695,3 +24695,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T10:02:44Z,2026-12-27T08:52:21Z,70.4,html-to-image,2.3.27,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T10:02:44Z,2026-12-27T08:42:39Z,80.1,viem,0.0.0-pr-6034-6b1dedc,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T10:02:46Z,2026-12-27T09:24:46Z,38.0,react-property,2.1.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T10:20:03Z,2026-12-27T09:55:10Z,24.9,@openclaw/brave-plugin,2026.12.24-beta.2,OK,line,0,0,,GitHub Actions,True,True,17.3
+2026-12-27T10:20:03Z,2026-12-27T09:50:57Z,29.1,@base44/vite-plugin,1.0.57,OK,line,0,0,,GitHub Actions,True,False,17.3
+2026-12-27T10:20:04Z,2026-12-27T09:11:21Z,68.7,cropperjs,1.7.1,OK,line,0,0,,GitHub Actions,True,True,17.3
+2026-12-27T10:20:04Z,2026-12-27T09:45:30Z,34.6,hyperframes,0.10.78,OK,line,0,0,,GitHub Actions,True,True,17.3
