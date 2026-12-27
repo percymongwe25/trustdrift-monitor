@@ -24911,3 +24911,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T19:32:48Z,2026-12-27T18:35:07Z,57.7,@astryxdesign/cli,0.7.37-canary.g2008091,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-27T20:02:44Z,2026-12-27T19:53:50Z,8.9,extract-css,4.0.0-rc.5,OK,line,0,0,,jonkemp,False,False,30.0
 2026-12-27T20:02:45Z,2026-12-27T19:32:14Z,30.5,@expressots/cli,4.6.4,OK,line,0,0,,rsaz,False,False,30.0
+2026-12-27T20:32:44Z,2026-12-27T19:07:25Z,85.3,comment-parser,1.4.12,OK,line,0,0,,yavorskiys,False,False,30.0
+2026-12-27T20:32:45Z,2026-12-27T19:13:26Z,79.3,eslint-plugin-jest,29.18.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T20:32:45Z,2026-12-27T19:37:08Z,55.6,eslint-plugin-jest,29.18.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T20:32:45Z,2026-12-27T19:48:55Z,43.8,eslint-plugin-jest,29.18.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T20:32:45Z,2026-12-27T20:26:37Z,6.1,eslint-plugin-jest,29.18.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T20:32:46Z,2026-12-27T20:30:29Z,2.3,@tanstack/query-devtools,5.109.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T20:32:47Z,2026-12-27T19:03:10Z,89.6,html-to-image,2.3.43,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T20:32:47Z,2026-12-27T19:36:11Z,56.6,html-to-image,2.3.44,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T20:32:47Z,2026-12-27T19:12:28Z,80.3,@apidevtools/swagger-parser,13.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T20:32:47Z,2026-12-27T19:56:41Z,36.1,html-react-parser,6.1.15,OK,line,0,0,,GitHub Actions,True,True,30.0

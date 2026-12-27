@@ -171,7 +171,7 @@
 @aparajita/capacitor-biometric-auth	dcf940c42e	2026-12-23T20:45:26.939Z
 @apidevtools/json-schema-ref-parser	dfd3874bc0	2026-12-27T17:04:40.725Z
 @apidevtools/swagger-methods	d6a3a85be4	2026-11-27T05:00:24Z
-@apidevtools/swagger-parser	b190cfbfd6	2026-11-27T05:00:24Z
+@apidevtools/swagger-parser	cc8e90bf22	2026-12-27T19:12:28.216Z
 @apimatic/convert-to-stream	fe96be53be	2026-11-27T05:00:24Z
 @apimatic/http-headers	69f6a08894	2026-11-27T05:00:24Z
 @apimatic/proxy	82a107aca2	2026-11-27T05:00:24Z
@@ -2452,7 +2452,7 @@
 @tanstack/nitro-v2-vite-plugin	4a785bd963	2026-11-27T08:52:51Z
 @tanstack/offline-transactions	3da1a629af	2026-11-27T08:52:51Z
 @tanstack/query-db-collection	04a578ba2e	2026-12-16T16:31:33.525Z
-@tanstack/query-devtools	c9944b6276	2026-12-27T07:50:06.921Z
+@tanstack/query-devtools	e8f99591fb	2026-12-27T20:30:29.761Z
 @tanstack/react-db	d629ff4127	2026-12-16T16:30:22.517Z
 @tanstack/react-form	70fc854ea9	2026-12-13T21:06:40.152Z
 @tanstack/react-query	db16c83a18	2026-12-27T07:49:35.854Z
@@ -3731,7 +3731,7 @@ combinations	b642f7bd9c	2026-11-27T18:37:23Z
 combined-stream	1920b2c1d7	2026-11-27T18:37:23Z
 comma-number	1acd5deb30	2026-11-27T18:37:23Z
 comment-json	db20a940e3	2026-11-29T01:35:38Z
-comment-parser	958efab794	2026-11-27T18:37:23Z
+comment-parser	486e1282b2	2026-12-27T19:07:25.298Z
 commist	234ed9807b	2026-11-29T01:35:38Z
 commitlint	e3e035563e	2026-11-28T12:19:57Z
 commitlint-config-gitmoji	b55ccb8915	2026-11-27T18:37:23Z
@@ -4147,7 +4147,7 @@ eslint-plugin-html	a92627931f	2026-11-27T18:37:23Z
 eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
-eslint-plugin-jest	6a2664882b	2026-12-27T02:16:30.003Z
+eslint-plugin-jest	c5a6eb77dc	2026-12-27T20:26:37.002Z
 eslint-plugin-jest-dom	8f398a47e5	2026-12-26T19:17:54.488Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -4593,8 +4593,8 @@ htm	97aac7ab45	2026-11-27T18:37:23Z
 html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
-html-react-parser	3981ed6d73	2026-12-25T03:35:24.493Z
-html-to-image	712b1bb5bd	2026-12-27T18:28:18.506Z
+html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
+html-to-image	da3dc27bca	2026-12-27T19:36:11.025Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
