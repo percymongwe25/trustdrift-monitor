@@ -24800,3 +24800,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T14:32:47Z,2026-12-27T14:13:06Z,19.7,@zag-js/async-list,2.0.0-next.9,OK,line,0,0,,segunadebayo,False,False,30.0
 2026-12-27T14:32:47Z,2026-12-27T14:13:09Z,19.6,@zag-js/image-cropper,2.0.0-next.9,OK,line,0,0,,segunadebayo,False,False,30.0
 2026-12-27T14:32:48Z,2026-12-27T14:13:37Z,19.2,@zag-js/date-input,2.0.0-next.9,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-27T15:02:46Z,2026-12-27T14:28:28Z,34.3,@openai/codex-responses-api-proxy,0.181.0-alpha.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T15:02:47Z,2026-12-27T15:01:20Z,1.4,@deepseek-ai/dsh-api-gateway,0.0.0-stage.1,OK,line,3,1,publisher_new;maint_added,GitHub Actions,True,False,30.0
+2026-12-27T15:02:48Z,2026-12-27T14:11:36Z,51.2,@deepseek-ai/cordis-plugin-loader,0.0.0-stage.1,OK,overall,3,1,publisher_new;maint_added,GitHub Actions,True,False,30.0
+2026-12-27T15:02:49Z,2026-12-27T15:01:35Z,1.2,@deepseek-ai/dsh-api-remotes,0.0.0-stage.1,OK,line,3,1,publisher_new;maint_added,GitHub Actions,True,False,30.0
+2026-12-27T15:02:49Z,2026-12-27T15:01:42Z,1.1,@deepseek-ai/dsh-api-session-controller,0.0.0-stage.1,OK,overall,3,1,publisher_new;maint_added,GitHub Actions,True,False,30.0
+2026-12-27T15:02:55Z,2026-12-27T14:33:55Z,29.0,@astryxdesign/cli,0.7.37-canary.g5303f04,OK,line,0,0,,GitHub Actions,True,True,30.0
