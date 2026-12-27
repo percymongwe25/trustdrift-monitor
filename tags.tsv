@@ -2443,7 +2443,7 @@
 @tanstack/devtools-event-client	ff07071f9c	2026-12-17T13:46:17.855Z
 @tanstack/electric-db-collection	d629ff4127	2026-12-16T16:31:44.463Z
 @tanstack/eslint-config	73e0add001	2026-11-27T08:52:51Z
-@tanstack/eslint-plugin-query	c5baa0bd21	2026-12-25T18:56:19.186Z
+@tanstack/eslint-plugin-query	237f9021d8	2026-12-27T07:50:32.426Z
 @tanstack/eslint-plugin-router	62c88cb739	2026-12-23T18:18:40.258Z
 @tanstack/eslint-plugin-start	045f1e29ca	2026-12-23T18:19:30.581Z
 @tanstack/expo-db-sqlite-persistence	d629ff4127	2026-12-16T16:31:13.849Z
@@ -2599,7 +2599,7 @@
 @turbo/darwin-64	9de1dcf856	2026-12-27T07:42:13.654Z
 @turbo/darwin-arm64	7e1df90725	2026-12-27T05:50:40.912Z
 @turbo/linux-64	9de1dcf856	2026-12-27T07:42:29.592Z
-@turbo/linux-arm64	7e1df90725	2026-12-27T05:50:58.495Z
+@turbo/linux-arm64	9de1dcf856	2026-12-27T07:44:37.109Z
 @turbo/windows-64	9de1dcf856	2026-12-27T07:43:44.033Z
 @turbo/windows-arm64	9de1dcf856	2026-12-27T07:42:50.999Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	75401ead1b	2026-12-27T05:51:10.584Z
+eslint-plugin-turbo	b4882eed72	2026-12-27T07:43:16.896Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	1501c9c42c	2026-12-13T15:50:14.762Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z
