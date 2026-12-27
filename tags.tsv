@@ -1547,9 +1547,9 @@
 @netlify/zip-it-and-ship-it	324dcd63cc	2026-12-21T21:54:34.504Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	fbf5621006	2026-12-25T23:43:36.113Z
-@next/env	fbf5621006	2026-12-25T23:43:23.984Z
-@next/eslint-plugin-next	fbf5621006	2026-12-25T23:44:02.035Z
+@next/bundle-analyzer	5b9a556122	2026-12-26T23:44:56.649Z
+@next/env	5b9a556122	2026-12-26T23:45:03.857Z
+@next/eslint-plugin-next	5b9a556122	2026-12-26T23:45:53.521Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	fbf5621006	2026-12-25T23:43:56.909Z
+eslint-config-next	5b9a556122	2026-12-26T23:44:47.904Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -4301,7 +4301,7 @@ fast-content-type-parse	292975deb0	2026-11-27T18:37:23Z
 fast-csv	12a0546c3c	2026-12-17T22:21:56.011Z
 fast-formula-parser	637799285c	2026-11-29T01:35:38Z
 fast-json-parse	8a9376301d	2026-11-27T18:37:23Z
-fast-json-patch	45258e4fa3	2026-12-17T17:57:51.294Z
+fast-json-patch	10b0e1f922	2026-12-26T22:46:03.641Z
 fast-json-stable-stringify	1acd5deb30	2026-11-27T18:37:23Z
 fast-json-stringify	201d651eae	2026-12-25T22:05:27.786Z
 fast-jwt	3a661c09cc	2026-12-10T11:24:53.094Z
@@ -6655,7 +6655,7 @@ ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
 ts-morph	940e5d4215	2026-12-25T17:10:57.077Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
-ts-proto	480a494623	2026-12-26T22:55:38.743Z
+ts-proto	7a0f0f952a	2026-12-26T23:50:25.067Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
 tsconfig-paths-webpack-plugin	c366a58e90	2026-11-29T01:35:38Z
 tsconfig-to-swcconfig	8fa006f410	2026-11-28T01:43:37Z
