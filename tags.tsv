@@ -1045,7 +1045,7 @@
 @giphy/js-fetch-api	33e8128e64	2026-11-29T01:35:38Z
 @git-diff-view/file	8459eeb1a2	2026-11-27T05:00:24Z
 @git-diff-view/vue	85c5ca8dfb	2026-11-27T05:00:24Z
-@gitbeaker/core	beea0806f1	2026-11-27T05:00:24Z
+@gitbeaker/core	5475c2196f	2026-12-27T03:14:30.399Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
 @github/copilot-language-server-darwin-arm64	022787b76e	2026-12-23T05:46:04.593Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	e8e18de671	2026-12-21T08:12:34.338Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	3f7fbc9db9	2026-12-26T12:05:33.168Z
+hyperframes	8d75392ac5	2026-12-27T03:08:16.462Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	8b5e3f5cf2	2026-12-25T08:21:28.285Z

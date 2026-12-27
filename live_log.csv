@@ -24592,3 +24592,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T03:02:59Z,2026-12-27T02:13:46Z,49.2,eslint-plugin-jest,29.18.7,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-27T03:02:59Z,2026-12-27T02:16:30Z,46.5,eslint-plugin-jest,29.18.8,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-27T03:03:01Z,2026-12-27T02:44:47Z,18.2,html-to-image,2.3.21,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T03:15:24Z,2026-12-27T03:03:57Z,11.5,@gitbeaker/core,44.2.0,OK,line,0,0,,CircleCI,True,False,12.7
+2026-12-27T03:15:24Z,2026-12-27T03:14:30Z,0.9,@gitbeaker/core,44.2.1,OK,line,0,0,,CircleCI,True,False,12.7
+2026-12-27T03:15:25Z,2026-12-27T03:08:16Z,7.1,hyperframes,0.10.76,OK,line,0,0,,GitHub Actions,True,True,12.7
