@@ -24808,3 +24808,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T15:02:55Z,2026-12-27T14:33:55Z,29.0,@astryxdesign/cli,0.7.37-canary.g5303f04,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T15:32:44Z,2026-12-27T15:18:38Z,14.1,@deepseek-ai/dsh-experimental-forge-session,0.0.0-stage.1,OK,overall,3,1,publisher_new;maint_added,GitHub Actions,True,False,30.0
 2026-12-27T15:32:44Z,2026-12-27T14:38:26Z,54.3,@whatwg-node/cookie-store,0.3.1-alpha-20261227143704-eaa0f7d07ac8016056969ac2a2e776318d169a3e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T16:02:45Z,2026-12-27T14:54:42Z,68.0,html-to-image,2.3.36,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T16:02:45Z,2026-12-27T15:31:19Z,31.4,html-to-image,2.3.37,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T16:02:45Z,2026-12-27T15:58:32Z,4.2,html-to-image,2.3.38,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T16:02:45Z,2026-12-27T14:36:56Z,85.8,@whatwg-node/server,0.13.5-alpha-20261227143532-4a90d5e02e847da9665eb46def33095866a3c49b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T16:02:46Z,2026-12-27T14:48:55Z,73.8,mongodb-memory-server-core,12.1.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T16:02:48Z,2026-12-27T14:50:31Z,72.3,mongodb-memory-server,12.1.1-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T16:02:50Z,2026-12-27T15:26:54Z,35.9,@fallow-cli/linux-x64-gnu,4.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T16:02:50Z,2026-12-27T15:24:12Z,38.6,@fallow-cli/linux-x64-musl,4.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T16:02:50Z,2026-12-27T15:05:07Z,57.7,hyperframes,0.10.79,OK,line,0,0,,GitHub Actions,True,True,30.0
