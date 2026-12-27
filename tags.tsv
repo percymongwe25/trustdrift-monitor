@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	f8e1a83d28	2026-12-27T09:55:10.417Z
+@openclaw/brave-plugin	d8b970a4c5	2026-12-27T13:13:35.793Z
 @openclaw/proxyline	830ff5fb74	2026-12-22T22:10:29.985Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -4383,7 +4383,7 @@ focus-trap-react	e41b187492	2026-11-29T01:35:38Z
 follow-redirects	88094522d0	2026-11-29T01:35:38Z
 foreachasync	2cb92278a5	2026-11-29T01:35:38Z
 fork-stream	31f857e27b	2026-11-29T01:35:38Z
-fork-ts-checker-webpack-plugin	f436f21361	2026-12-06T09:25:44Z
+fork-ts-checker-webpack-plugin	25048eacaa	2026-12-27T13:17:06.831Z
 form-data-encoder	8f4770fd37	2026-11-29T01:35:38Z
 format	05a4b223f2	2026-11-29T01:35:38Z
 format-si-prefix	35a3e69dd0	2026-11-27T18:37:23Z
