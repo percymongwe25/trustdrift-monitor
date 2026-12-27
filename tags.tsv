@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	46f341d7f5	2026-12-26T01:15:00.087Z
+@ckeditor/ckeditor5-easy-image	0ea0ff21a8	2026-12-27T01:16:02.041Z
 @ckeditor/ckeditor5-format-painter	46f341d7f5	2026-12-26T01:15:59.085Z
 @ckeditor/ckeditor5-image	46f341d7f5	2026-12-26T01:13:51.548Z
-@ckeditor/ckeditor5-markdown-gfm	46f341d7f5	2026-12-26T01:14:42.505Z
-@ckeditor/ckeditor5-remove-format	46f341d7f5	2026-12-26T01:13:08.306Z
+@ckeditor/ckeditor5-markdown-gfm	0ea0ff21a8	2026-12-27T01:15:11.832Z
+@ckeditor/ckeditor5-remove-format	0ea0ff21a8	2026-12-27T01:16:58.552Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	054635127b	2026-12-24T08:53:55.409Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	3e16882f84	2026-12-26T11:36:36.159Z
+@openai/codex-responses-api-proxy	cddb783ece	2026-12-27T01:19:50.478Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -3905,7 +3905,7 @@ d3-time-format	37749f3688	2026-11-27T18:37:23Z
 d3-timer	d6a3a85be4	2026-11-27T18:37:23Z
 dangerously-set-html-content	62c215752a	2026-11-27T18:37:23Z
 data-uri-to-buffer	fee997cb3a	2026-12-26T10:11:35.161Z
-date-and-time	7d6ecf15dd	2026-12-19T05:38:27.562Z
+date-and-time	45ef66ada8	2026-12-27T00:53:56.146Z
 date-arithmetic	90147a7ff5	2026-11-29T01:35:38Z
 date-extended	84ecd06228	2026-11-27T18:37:23Z
 date-fns	848416a3a0	2026-11-27T18:37:23Z

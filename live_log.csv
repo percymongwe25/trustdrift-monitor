@@ -24572,3 +24572,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T00:33:09Z,2026-12-27T00:28:34Z,4.6,viem,0.0.0-pr-6027-18f3d36,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T00:33:09Z,2026-12-27T00:30:14Z,2.9,viem,0.0.0-pr-6028-693f15f,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T01:02:42Z,2026-12-27T00:17:19Z,45.4,react-spinners,0.20.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T01:32:44Z,2026-12-27T01:16:58Z,15.8,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261227.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-27T01:32:45Z,2026-12-27T01:15:11Z,17.6,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261227.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-27T01:32:48Z,2026-12-27T01:16:02Z,16.8,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261227.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-27T01:32:49Z,2026-12-27T01:19:50Z,13.0,@openai/codex-responses-api-proxy,0.181.0-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T01:32:50Z,2026-12-27T00:53:56Z,38.9,date-and-time,4.9.2,OK,line,0,0,,knowledgecode,False,False,30.0
