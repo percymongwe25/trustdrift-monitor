@@ -24932,3 +24932,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T21:45:15Z,2026-12-27T19:33:22Z,131.9,@astryxdesign/cli,0.7.37-canary.g1ffff6f,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-27T21:45:15Z,2026-12-27T20:45:20Z,59.9,@astryxdesign/cli,0.7.37-canary.g0438e50,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-27T21:45:15Z,2026-12-27T21:32:59Z,12.3,@astryxdesign/cli,0.7.37-canary.g47c6325,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-27T22:02:44Z,2026-12-27T20:42:54Z,79.8,extract-css,4.0.0-rc.6,OK,line,0,0,,jonkemp,False,False,17.5
+2026-12-27T22:02:45Z,2026-12-27T20:09:30Z,113.2,inline-css,5.0.0-rc.5,OK,line,0,0,,jonkemp,False,False,17.5
+2026-12-27T22:02:45Z,2026-12-27T20:43:49Z,78.9,inline-css,5.0.0-rc.6,OK,line,0,0,,jonkemp,False,False,17.5
