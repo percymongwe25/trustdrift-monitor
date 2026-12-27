@@ -24582,3 +24582,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T02:03:02Z,2026-12-27T00:43:28Z,79.6,@cornerstonejs/dicom-image-loader,6.0.0-beta.42,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T02:03:03Z,2026-12-27T01:16:44Z,46.3,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261227.0,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-27T02:03:04Z,2026-12-27T01:05:51Z,57.2,html-to-image,2.3.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T02:32:55Z,2026-12-27T02:06:49Z,26.1,json-schema-to-typescript,18.0.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-12-27T02:32:57Z,2026-12-27T01:14:31Z,78.4,@ckeditor/ckeditor5-image,0.0.0-nightly-20261227.0,OK,line,0,0,,CircleCI,True,False,30.2

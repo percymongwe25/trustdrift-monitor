@@ -521,7 +521,7 @@
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	0ea0ff21a8	2026-12-27T01:16:02.041Z
 @ckeditor/ckeditor5-format-painter	0ea0ff21a8	2026-12-27T01:16:44.108Z
-@ckeditor/ckeditor5-image	46f341d7f5	2026-12-26T01:13:51.548Z
+@ckeditor/ckeditor5-image	0ea0ff21a8	2026-12-27T01:14:31.515Z
 @ckeditor/ckeditor5-markdown-gfm	0ea0ff21a8	2026-12-27T01:15:11.832Z
 @ckeditor/ckeditor5-remove-format	0ea0ff21a8	2026-12-27T01:16:58.552Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
@@ -4882,7 +4882,7 @@ json-schema-migrate	db5dc263a3	2026-11-27T18:37:23Z
 json-schema-ref-resolver	1e2a2dc6ff	2026-12-06T22:19:27Z
 json-schema-spec-types	c944e07909	2026-11-27T18:37:23Z
 json-schema-to-ts	558d05707a	2026-11-27T18:37:23Z
-json-schema-to-typescript	d8561f5747	2026-12-26T04:40:56.706Z
+json-schema-to-typescript	4eb6c5749a	2026-12-27T02:06:49.606Z
 json-schema-to-typescript-lite	fecabafb61	2026-11-27T18:37:23Z
 json-schema-to-zod	01b18166a9	2026-11-27T18:37:23Z
 json-schema-traverse	b642f7bd9c	2026-11-27T18:37:23Z
