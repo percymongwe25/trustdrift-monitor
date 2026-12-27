@@ -24741,3 +24741,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T11:32:52Z,2026-12-27T10:37:06Z,55.8,@css-inline/css-inline,1.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T11:32:53Z,2026-12-27T10:36:18Z,56.6,@css-inline/css-inline-linux-x64-gnu,1.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T12:02:46Z,2026-12-27T11:36:38Z,26.1,@prisma/orm-family-sql,8.1.0-dev.30,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-27T12:32:44Z,2026-12-27T11:19:15Z,73.5,@open-pencil/fig,0.20.0-nightly.20261227,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:45Z,2026-12-27T11:17:11Z,75.6,html-to-image,2.3.30,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:45Z,2026-12-27T11:51:07Z,41.6,html-to-image,2.3.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:45Z,2026-12-27T12:17:18Z,15.4,html-to-image,2.3.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:45Z,2026-12-27T12:10:01Z,22.7,eslint-plugin-jsdoc,65.10.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:47Z,2026-12-27T11:37:28Z,55.3,@zag-js/file-upload,2.0.0-next.8,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-27T12:32:48Z,2026-12-27T11:36:36Z,56.2,@zag-js/date-picker,2.0.0-next.8,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-27T12:32:49Z,2026-12-27T11:36:36Z,56.2,@zag-js/color-picker,2.0.0-next.8,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-27T12:32:50Z,2026-12-27T11:36:34Z,56.3,@zag-js/async-list,2.0.0-next.8,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-27T12:32:50Z,2026-12-27T11:36:38Z,56.2,@zag-js/image-cropper,2.0.0-next.8,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-27T12:32:50Z,2026-12-27T11:53:56Z,38.9,@milkdown/plugin-history,7.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:51Z,2026-12-27T11:54:25Z,38.4,@milkdown/plugin-listener,7.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:51Z,2026-12-27T11:55:11Z,37.7,@milkdown/plugin-clipboard,7.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:51Z,2026-12-27T11:54:28Z,38.4,@milkdown/plugin-tooltip,7.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:53Z,2026-12-27T11:54:10Z,38.7,@milkdown/plugin-block,7.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:53Z,2026-12-27T11:54:03Z,38.8,@milkdown/plugin-slash,7.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:53Z,2026-12-27T11:54:12Z,38.7,@milkdown/plugin-trailing,7.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:53Z,2026-12-27T11:54:51Z,38.0,@milkdown/plugin-indent,7.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:53Z,2026-12-27T11:54:13Z,38.7,@milkdown/plugin-cursor,7.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:54Z,2026-12-27T11:54:39Z,38.3,@milkdown/plugin-upload,7.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T12:32:54Z,2026-12-27T11:36:56Z,56.0,@zag-js/date-input,2.0.0-next.8,OK,line,0,0,,segunadebayo,False,False,30.0
+2026-12-27T12:32:54Z,2026-12-27T11:49:05Z,43.8,json-diff-ts,5.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
