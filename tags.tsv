@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	054635127b	2026-12-24T08:53:55.409Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	f3792706a0	2026-12-27T03:05:52.674Z
+@openai/codex-responses-api-proxy	f1b8a7cd7e	2026-12-27T05:01:51.687Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -2085,8 +2085,8 @@
 @schummar/icu-type-parser	2efbdc07b4	2026-11-29T01:35:38Z
 @secretlint/config-creator	b5848a5a41	2026-12-27T05:21:16.273Z
 @secretlint/config-loader	b5848a5a41	2026-12-27T05:21:22.086Z
-@secretlint/secretlint-formatter-sarif	3da84d165f	2026-12-26T11:16:24.884Z
-@secretlint/walker	9a0062167a	2026-12-26T11:16:14.469Z
+@secretlint/secretlint-formatter-sarif	4670da4cd0	2026-12-27T05:21:46.143Z
+@secretlint/walker	5c11a45dbf	2026-12-27T05:22:36.073Z
 @segment/analytics.js-video-plugins	2945ae7976	2026-11-27T08:52:51Z
 @segment/isodate	8a9376301d	2026-11-27T08:52:51Z
 @segment/loosely-validate-event	0ff4cd303a	2026-11-27T08:52:51Z
@@ -2596,12 +2596,12 @@
 @tsparticles/plugin-rgb-color	af9fbb7139	2026-11-29T01:35:38Z
 @tsparticles/shape-image	2d6b40b5d9	2026-11-27T08:52:51Z
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
-@turbo/darwin-64	e74426ed88	2026-12-26T22:49:43.445Z
-@turbo/darwin-arm64	e74426ed88	2026-12-26T22:49:50.704Z
+@turbo/darwin-64	7e1df90725	2026-12-27T05:50:32.908Z
+@turbo/darwin-arm64	7e1df90725	2026-12-27T05:50:40.912Z
 @turbo/linux-64	7e1df90725	2026-12-27T05:50:49.524Z
 @turbo/linux-arm64	7e1df90725	2026-12-27T05:50:58.495Z
-@turbo/windows-64	e74426ed88	2026-12-26T22:50:45.693Z
-@turbo/windows-arm64	e74426ed88	2026-12-26T22:50:22.984Z
+@turbo/windows-64	7e1df90725	2026-12-27T05:51:07.264Z
+@turbo/windows-arm64	7e1df90725	2026-12-27T05:51:15.390Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
 @turnkey/api-key-stamper	bce9265b4b	2026-12-04T21:11:09Z
 @turnkey/http	1478b84b1d	2026-12-04T21:09:16Z
@@ -4091,7 +4091,7 @@ eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
 eslint-config-standard	ed8744433b	2026-11-27T18:37:23Z
 eslint-config-standard-jsx	2fac17364a	2026-11-27T18:37:23Z
-eslint-config-turbo	52893e5406	2026-12-26T22:52:50.633Z
+eslint-config-turbo	75401ead1b	2026-12-27T05:50:54.597Z
 eslint-config-universe	fb253037da	2026-12-09T22:11:37.221Z
 eslint-config-xo	6a5a71c0f3	2026-12-12T22:46:41.461Z
 eslint-config-xo-react	410c6d5e26	2026-11-27T18:37:23Z
@@ -6674,7 +6674,7 @@ tunnel-agent	cca4616641	2026-11-28T01:43:37Z
 turbo	104dc8bebd	2026-12-27T05:51:55.160Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
-turbo-ignore	52893e5406	2026-12-26T22:52:32.942Z
+turbo-ignore	75401ead1b	2026-12-27T05:50:56.487Z
 turbo-linux-64	365fe55447	2026-11-28T01:43:37Z
 turbo-linux-arm64	365fe55447	2026-11-29T01:35:38Z
 turbo-windows-64	365fe55447	2026-11-28T01:43:37Z

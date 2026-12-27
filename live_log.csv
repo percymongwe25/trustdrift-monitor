@@ -24637,3 +24637,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T06:03:05Z,2026-12-27T05:52:27Z,10.6,json-2-csv,5.7.5,OK,line,0,0,,mrodrig,False,False,30.2
 2026-12-27T06:03:05Z,2026-12-27T05:21:22Z,41.7,@secretlint/config-loader,15.4.0,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-27T06:03:06Z,2026-12-27T05:21:16Z,41.8,@secretlint/config-creator,15.4.0,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-27T06:32:43Z,2026-12-27T05:50:40Z,42.0,@turbo/darwin-arm64,2.11.18-canary.7,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-27T06:32:43Z,2026-12-27T05:50:56Z,41.8,turbo-ignore,2.11.18-canary.7,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-27T06:32:43Z,2026-12-27T05:50:54Z,41.8,eslint-config-turbo,2.11.18-canary.7,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-27T06:32:44Z,2026-12-27T05:51:07Z,41.6,@turbo/windows-64,2.11.18-canary.7,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-27T06:32:44Z,2026-12-27T05:50:32Z,42.2,@turbo/darwin-64,2.11.18-canary.7,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-27T06:32:44Z,2026-12-27T05:21:46Z,71.0,@secretlint/secretlint-formatter-sarif,15.4.0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-27T06:32:44Z,2026-12-27T05:51:15Z,41.5,@turbo/windows-arm64,2.11.18-canary.7,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-27T06:32:44Z,2026-12-27T05:01:51Z,90.9,@openai/codex-responses-api-proxy,0.181.0-alpha.26,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-27T06:32:45Z,2026-12-27T05:22:36Z,70.2,@secretlint/walker,15.4.0,OK,line,0,0,,GitHub Actions,True,True,29.7
