@@ -24678,3 +24678,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T08:02:47Z,2026-12-27T07:18:52Z,43.9,@prisma/orm-family-sql,8.1.0-dev.24,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T08:02:47Z,2026-12-27T07:24:06Z,38.7,@prisma/orm-family-sql,8.1.0-dev.25,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T08:02:47Z,2026-12-27T08:01:51Z,0.9,@prisma/orm-family-sql,8.1.0-dev.26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T08:32:44Z,2026-12-27T07:43:31Z,49.2,turbo,2.11.18-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T08:32:49Z,2026-12-27T07:51:45Z,41.1,katex,0.19.4,OK,line,0,0,,edemaine,False,False,30.0
+2026-12-27T08:32:49Z,2026-12-27T07:49:41Z,43.1,@tanstack/react-query-devtools,5.108.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T08:32:50Z,2026-12-27T07:50:06Z,42.7,@tanstack/query-devtools,5.108.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T08:32:52Z,2026-12-27T07:13:35Z,79.3,html-to-image,2.3.26,OK,line,0,0,,GitHub Actions,True,True,30.0
