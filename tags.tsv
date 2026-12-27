@@ -169,7 +169,7 @@
 @antv/path-util	246b46aea8	2026-11-27T05:00:24Z
 @antv/util	5630c1716d	2026-12-14T06:34:17.907Z
 @aparajita/capacitor-biometric-auth	dcf940c42e	2026-12-23T20:45:26.939Z
-@apidevtools/json-schema-ref-parser	120b647d46	2026-12-26T21:16:04.246Z
+@apidevtools/json-schema-ref-parser	dfd3874bc0	2026-12-27T17:04:40.725Z
 @apidevtools/swagger-methods	d6a3a85be4	2026-11-27T05:00:24Z
 @apidevtools/swagger-parser	b190cfbfd6	2026-11-27T05:00:24Z
 @apimatic/convert-to-stream	fe96be53be	2026-11-27T05:00:24Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	3981ed6d73	2026-12-25T03:35:24.493Z
-html-to-image	12cc76218b	2026-12-27T15:58:32.121Z
+html-to-image	7f1633bc6e	2026-12-27T17:08:38.070Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
