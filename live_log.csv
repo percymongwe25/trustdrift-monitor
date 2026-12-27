@@ -24686,3 +24686,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T09:02:44Z,2026-12-27T07:44:37Z,78.1,@turbo/linux-arm64,2.11.18-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T09:02:44Z,2026-12-27T07:50:32Z,72.2,@tanstack/eslint-plugin-query,5.108.11,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T09:02:44Z,2026-12-27T07:43:16Z,79.5,eslint-plugin-turbo,2.11.18-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T09:32:44Z,2026-12-27T07:41:49Z,110.9,@turbo/darwin-arm64,2.11.18-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T09:32:44Z,2026-12-27T07:42:33Z,110.2,turbo-ignore,2.11.18-canary.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T09:32:45Z,2026-12-27T08:30:48Z,62.0,@openai/codex-responses-api-proxy,0.181.0-alpha.28,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T09:32:45Z,2026-12-27T08:39:29Z,53.3,@renovatebot/base-image,14.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T09:32:45Z,2026-12-27T08:58:29Z,34.3,markdown-it-abbr,2.0.1,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-27T09:32:45Z,2026-12-27T08:06:53Z,85.9,@prisma/orm-family-sql,8.1.0-dev.27,OK,line,0,0,,GitHub Actions,True,True,30.0
