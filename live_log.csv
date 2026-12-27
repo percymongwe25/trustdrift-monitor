@@ -24922,3 +24922,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T20:32:47Z,2026-12-27T19:12:28Z,80.3,@apidevtools/swagger-parser,13.1.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T20:32:47Z,2026-12-27T19:56:41Z,36.1,html-react-parser,6.1.15,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T21:02:59Z,2026-12-27T20:30:29Z,32.5,@tanstack/react-query,5.109.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T21:32:42Z,2026-12-27T19:36:32Z,116.2,ts-proto,2.25.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T21:32:42Z,2026-12-27T19:50:14Z,102.5,ts-proto,2.25.14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T21:32:43Z,2026-12-27T20:25:06Z,67.6,@mdxeditor/editor,5.0.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T21:32:46Z,2026-12-27T20:29:59Z,62.8,@tanstack/vue-query,5.109.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T21:32:46Z,2026-12-27T20:30:48Z,62.0,timezone-mock,1.4.4,OK,line,0,0,,GitHub Actions,True,True,30.0

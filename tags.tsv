@@ -1383,7 +1383,7 @@
 @mdit/plugin-alert	6296925495	2026-11-27T05:00:24Z
 @mdx-js/loader	2d3aee24ff	2026-11-27T05:00:24Z
 @mdx-js/react	2d3aee24ff	2026-11-27T05:00:24Z
-@mdxeditor/editor	7328e10312	2026-12-27T19:21:29.900Z
+@mdxeditor/editor	b59a11a82e	2026-12-27T20:25:06.902Z
 @medplum/fhir-router	7a0b1a58ca	2026-11-27T05:00:24Z
 @medplum/mock	7a0b1a58ca	2026-11-27T05:00:24Z
 @medusajs/api-key	1bacca43f4	2026-12-25T12:44:03.750Z
@@ -2489,7 +2489,7 @@
 @tanstack/valibot-adapter	2ccaddccd0	2026-12-23T18:18:51.289Z
 @tanstack/virtual-file-routes	95be50c271	2026-12-23T18:19:42.290Z
 @tanstack/vue-form	70fc854ea9	2026-12-13T21:06:41.653Z
-@tanstack/vue-query	db16c83a18	2026-12-27T07:49:36.678Z
+@tanstack/vue-query	fccfff915d	2026-12-27T20:29:59.130Z
 @tanstack/vue-router	52100e2eef	2026-12-23T18:19:42.434Z
 @tanstack/vue-router-devtools	4163319ff5	2026-12-23T18:18:51.778Z
 @tanstack/vue-router-ssr-query	01edbed8c0	2026-12-23T18:22:44.183Z
@@ -6578,7 +6578,7 @@ tiff	bcdf3669da	2026-11-28T01:43:37Z
 tildify	ada7a57f4e	2026-11-28T01:43:37Z
 timed-out	5fe2261681	2026-11-28T01:43:37Z
 timethat	5bab216e70	2026-11-28T01:43:37Z
-timezone-mock	3c30ec98af	2026-11-29T01:35:38Z
+timezone-mock	32110322df	2026-12-27T20:30:48.617Z
 timezone-support	2cf98bf3cc	2026-11-29T01:35:38Z
 timezonecomplete	82e6918b80	2026-11-28T01:43:37Z
 timezoned-date	d6a3a85be4	2026-11-28T01:43:37Z
@@ -6655,7 +6655,7 @@ ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
 ts-morph	940e5d4215	2026-12-25T17:10:57.077Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
-ts-proto	c35d48dfe3	2026-12-27T18:58:33.965Z
+ts-proto	3ee9ca1cb8	2026-12-27T19:50:14.976Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
 tsconfig-paths-webpack-plugin	c366a58e90	2026-11-29T01:35:38Z
 tsconfig-to-swcconfig	8fa006f410	2026-11-28T01:43:37Z
