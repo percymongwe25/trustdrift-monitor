@@ -24900,3 +24900,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T19:02:58Z,2026-12-27T18:33:27Z,29.5,@clack/prompts,1.9.1,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-27T19:02:59Z,2026-12-27T18:28:18Z,34.7,html-to-image,2.3.42,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-27T19:02:59Z,2026-12-27T18:49:15Z,13.7,viem,0.0.0-pr-6036-f19f32d,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-27T19:32:44Z,2026-12-27T18:35:21Z,57.4,ts-proto,2.25.11,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T19:32:44Z,2026-12-27T18:58:33Z,34.2,ts-proto,2.25.12,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T19:32:44Z,2026-12-27T19:15:18Z,17.4,@mdxeditor/editor,5.0.5,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T19:32:44Z,2026-12-27T19:21:29Z,11.2,@mdxeditor/editor,5.0.6,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T19:32:46Z,2026-12-27T19:13:11Z,19.6,ftp-response-parser,2.0.0,NO-BASELINE,none,0,0,,sergi,False,False,29.8
+2026-12-27T19:32:46Z,2026-12-27T18:36:46Z,56.0,appium-remote-debugger,19.3.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T19:32:47Z,2026-12-27T18:53:00Z,39.8,@openai/codex-responses-api-proxy,0.181.0-alpha.31,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T19:32:48Z,2026-12-27T19:28:28Z,4.3,lockfile-lint-api,5.10.3,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T19:32:48Z,2026-12-27T18:35:07Z,57.7,@astryxdesign/cli,0.7.37-canary.g2008091,OK,line,0,0,,GitHub Actions,True,True,29.8
