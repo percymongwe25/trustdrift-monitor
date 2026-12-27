@@ -756,7 +756,7 @@
 @deepseek-ai/dsh-compaction-basic	cf1d0aa5ac	2026-12-26T16:10:25.763Z
 @deepseek-ai/dsh-compaction-image-offload	cf1d0aa5ac	2026-12-26T16:07:40.677Z
 @deepseek-ai/dsh-experimental-client-ui-cot-translation	cf1d0aa5ac	2026-12-26T16:17:08.625Z
-@deepseek-ai/dsh-experimental-forge-session	1da2864366	2026-12-26T16:18:33.082Z
+@deepseek-ai/dsh-experimental-forge-session	eae90fa959	2026-12-27T15:18:38.486Z
 @deepseek-ai/dsh-experimental-inspector-profile	cf1d0aa5ac	2026-12-26T16:19:13.650Z
 @deepseek-ai/dsh-experimental-session-inspector	cf1d0aa5ac	2026-12-26T16:19:39.279Z
 @deepseek-ai/dsh-experimental-session-titles-bundle	cf1d0aa5ac	2026-12-26T16:19:01.700Z
@@ -3117,7 +3117,7 @@
 @webpack-cli/info	dce049b919	2026-11-27T08:52:51Z
 @webpack-contrib/schema-utils	77523543f5	2026-11-29T01:35:38Z
 @webref/css	1ed5f2f2b1	2026-11-28T14:42:08Z
-@whatwg-node/cookie-store	7d1f3c88ed	2026-11-27T08:52:51Z
+@whatwg-node/cookie-store	05621fee7d	2026-12-27T14:38:26.262Z
 @whatwg-node/events	d966508858	2026-11-27T08:52:51Z
 @whatwg-node/promise-helpers	f2ad907c4c	2026-11-27T08:52:51Z
 @whatwg-node/server	509a2bfe64	2026-12-23T11:27:13.304Z

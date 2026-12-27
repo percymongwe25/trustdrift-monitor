@@ -24806,3 +24806,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T15:02:49Z,2026-12-27T15:01:35Z,1.2,@deepseek-ai/dsh-api-remotes,0.0.0-stage.1,OK,line,3,1,publisher_new;maint_added,GitHub Actions,True,False,30.0
 2026-12-27T15:02:49Z,2026-12-27T15:01:42Z,1.1,@deepseek-ai/dsh-api-session-controller,0.0.0-stage.1,OK,overall,3,1,publisher_new;maint_added,GitHub Actions,True,False,30.0
 2026-12-27T15:02:55Z,2026-12-27T14:33:55Z,29.0,@astryxdesign/cli,0.7.37-canary.g5303f04,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T15:32:44Z,2026-12-27T15:18:38Z,14.1,@deepseek-ai/dsh-experimental-forge-session,0.0.0-stage.1,OK,overall,3,1,publisher_new;maint_added,GitHub Actions,True,False,30.0
+2026-12-27T15:32:44Z,2026-12-27T14:38:26Z,54.3,@whatwg-node/cookie-store,0.3.1-alpha-20261227143704-eaa0f7d07ac8016056969ac2a2e776318d169a3e,OK,line,0,0,,GitHub Actions,True,True,30.0
