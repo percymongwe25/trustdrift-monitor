@@ -24577,3 +24577,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T01:32:48Z,2026-12-27T01:16:02Z,16.8,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261227.0,OK,line,0,0,,CircleCI,True,False,30.0
 2026-12-27T01:32:49Z,2026-12-27T01:19:50Z,13.0,@openai/codex-responses-api-proxy,0.181.0-alpha.24,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T01:32:50Z,2026-12-27T00:53:56Z,38.9,date-and-time,4.9.2,OK,line,0,0,,knowledgecode,False,False,30.0
+2026-12-27T02:03:01Z,2026-12-27T00:38:40Z,84.4,@limrun/api,0.107.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T02:03:02Z,2026-12-27T00:33:12Z,89.8,@cornerstonejs/dicom-image-loader,6.0.0-beta.41,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T02:03:02Z,2026-12-27T00:43:28Z,79.6,@cornerstonejs/dicom-image-loader,6.0.0-beta.42,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T02:03:03Z,2026-12-27T01:16:44Z,46.3,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261227.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-27T02:03:04Z,2026-12-27T01:05:51Z,57.2,html-to-image,2.3.20,OK,line,0,0,,GitHub Actions,True,True,30.0

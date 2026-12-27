@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	0ea0ff21a8	2026-12-27T01:16:02.041Z
-@ckeditor/ckeditor5-format-painter	46f341d7f5	2026-12-26T01:15:59.085Z
+@ckeditor/ckeditor5-format-painter	0ea0ff21a8	2026-12-27T01:16:44.108Z
 @ckeditor/ckeditor5-image	46f341d7f5	2026-12-26T01:13:51.548Z
 @ckeditor/ckeditor5-markdown-gfm	0ea0ff21a8	2026-12-27T01:15:11.832Z
 @ckeditor/ckeditor5-remove-format	0ea0ff21a8	2026-12-27T01:16:58.552Z
@@ -624,7 +624,7 @@
 @coral-xyz/anchor	cc59a2396a	2026-11-27T05:00:24Z
 @cornerstonejs/codec-charls	a32b878191	2026-12-26T14:51:05.333Z
 @cornerstonejs/codec-openjph	683a35611e	2026-12-26T14:50:30.358Z
-@cornerstonejs/dicom-image-loader	85dfaa8b7d	2026-12-26T21:31:45.235Z
+@cornerstonejs/dicom-image-loader	c4d7739532	2026-12-27T00:43:28.132Z
 @cosmjs/json-rpc	b4572bd03c	2026-11-29T01:35:38Z
 @cosmjs/math	b4572bd03c	2026-11-29T01:35:38Z
 @coveo/relay	bc686c3fee	2026-11-27T05:00:24Z
@@ -1305,7 +1305,7 @@
 @liff/util	bfd5339e42	2026-12-08T02:49:05Z
 @liff/verify-id-token	bfd5339e42	2026-12-08T02:49:04Z
 @likashefqet/react-native-image-zoom	27787c6c11	2026-11-27T05:00:24Z
-@limrun/api	57cf86987b	2026-12-24T17:34:47.210Z
+@limrun/api	0722e23e1d	2026-12-27T00:38:40.036Z
 @lingui/babel-plugin-extract-messages	bcc30215dc	2026-12-11T15:19:35.825Z
 @lingui/babel-plugin-lingui-macro	bcc30215dc	2026-12-11T15:25:26.815Z
 @lingui/cli	bcc30215dc	2026-12-11T15:20:31.002Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	3981ed6d73	2026-12-25T03:35:24.493Z
-html-to-image	ac1598390e	2026-12-27T00:28:50.095Z
+html-to-image	19f6054387	2026-12-27T01:05:51.126Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
