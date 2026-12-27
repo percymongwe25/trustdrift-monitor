@@ -24897,3 +24897,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T18:02:44Z,2026-12-27T17:46:22Z,16.4,html-to-image,2.3.41,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T18:32:43Z,2026-12-27T18:24:44Z,8.0,chroma-js,3.3.1,OK,line,0,0,,gka,False,False,30.0
 2026-12-27T18:32:43Z,2026-12-27T17:34:12Z,58.5,@astryxdesign/cli,0.7.37-canary.gfed0251,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T19:02:58Z,2026-12-27T18:33:27Z,29.5,@clack/prompts,1.9.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-27T19:02:59Z,2026-12-27T18:28:18Z,34.7,html-to-image,2.3.42,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-27T19:02:59Z,2026-12-27T18:49:15Z,13.7,viem,0.0.0-pr-6036-f19f32d,OK,line,0,0,,GitHub Actions,True,True,30.3

@@ -526,7 +526,7 @@
 @ckeditor/ckeditor5-remove-format	0ea0ff21a8	2026-12-27T01:16:58.552Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
-@clack/prompts	69f6a0b9ca	2026-11-27T05:00:24Z
+@clack/prompts	9b47a0ff21	2026-12-27T18:33:27.689Z
 @clerc/parser	551f503d8e	2026-11-27T05:00:24Z
 @clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	3981ed6d73	2026-12-25T03:35:24.493Z
-html-to-image	bcd82ec2ab	2026-12-27T17:46:22.385Z
+html-to-image	712b1bb5bd	2026-12-27T18:28:18.506Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -6832,7 +6832,7 @@ verdaccio	ea26d70b18	2026-12-27T10:50:29.197Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	a96dfe866c	2026-12-27T08:42:39.882Z
+viem	f40f573f95	2026-12-27T18:49:15.442Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
