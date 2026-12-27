@@ -24763,3 +24763,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T12:32:54Z,2026-12-27T11:54:39Z,38.3,@milkdown/plugin-upload,7.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T12:32:54Z,2026-12-27T11:36:56Z,56.0,@zag-js/date-input,2.0.0-next.8,OK,line,0,0,,segunadebayo,False,False,30.0
 2026-12-27T12:32:54Z,2026-12-27T11:49:05Z,43.8,json-diff-ts,5.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T13:02:44Z,2026-12-27T12:51:54Z,10.8,html-to-image,2.3.33,OK,line,0,0,,GitHub Actions,True,True,30.0

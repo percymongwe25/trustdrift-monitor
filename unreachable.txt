@@ -1,7 +1,3 @@
-@oxc-resolver/binding-linux-x64-gnu
-@tailwindcss/postcss
-co
-@tootallnate/once
 @babel/plugin-transform-literals
 duplexify
 react-router-dom
@@ -114,5 +110,7 @@ ioredis
 interpret
 babel-plugin-macros
 camelcase-css
+postcss-js
+component-emitter
 @unrs/resolver-binding-linux-x64-musl
 @aws-sdk/util-locate-window
