@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	96b8e49c00	2026-12-27T16:33:36.149Z
+@astryxdesign/cli	86ab51b298	2026-12-27T17:34:12.719Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -3655,7 +3655,7 @@ cheerio-select	1acd5deb30	2026-11-27T18:37:23Z
 chelaile-mcp-server	f24908651f	2026-11-27T18:37:23Z
 chmodrp	63498e83a9	2026-11-27T18:37:23Z
 chokidar	d0318a8cab	2026-12-10T13:08:33.434Z
-chroma-js	4b3291d985	2026-11-27T18:37:23Z
+chroma-js	be57a6c21b	2026-12-27T18:24:44.347Z
 chrome-devtools-mcp	0dab1ec6f2	2026-12-17T15:58:41.904Z
 chrome-trace-event	7b736f5fec	2026-11-27T18:37:23Z
 chrono-node	4d779ab8d6	2026-11-27T18:37:23Z
