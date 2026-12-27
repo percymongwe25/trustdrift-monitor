@@ -24571,3 +24571,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T00:33:08Z,2026-12-27T00:28:50Z,4.3,html-to-image,2.3.19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T00:33:09Z,2026-12-27T00:28:34Z,4.6,viem,0.0.0-pr-6027-18f3d36,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T00:33:09Z,2026-12-27T00:30:14Z,2.9,viem,0.0.0-pr-6028-693f15f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T01:02:42Z,2026-12-27T00:17:19Z,45.4,react-spinners,0.20.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
