@@ -24646,3 +24646,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T06:32:44Z,2026-12-27T05:51:15Z,41.5,@turbo/windows-arm64,2.11.18-canary.7,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-27T06:32:44Z,2026-12-27T05:01:51Z,90.9,@openai/codex-responses-api-proxy,0.181.0-alpha.26,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-27T06:32:45Z,2026-12-27T05:22:36Z,70.2,@secretlint/walker,15.4.0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-27T07:02:41Z,2026-12-27T06:46:08Z,16.6,@prisma/client,7.11.0-dev.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T07:02:43Z,2026-12-27T05:46:22Z,76.4,@renovatebot/base-image,14.23.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T07:02:43Z,2026-12-27T05:34:25Z,88.3,@astryxdesign/cli,0.7.37-canary.gddd22dc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T07:02:43Z,2026-12-27T06:38:59Z,23.7,@astryxdesign/cli,0.7.37-canary.gee049cf,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T07:02:45Z,2026-12-27T05:31:55Z,90.8,raindrop-ai,5.0.0,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-27T07:02:45Z,2026-12-27T05:32:17Z,90.5,raindrop-ai,5.0.0-otelv2,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-27T07:02:47Z,2026-12-27T06:45:13Z,17.6,@expressots/cli,4.6.3,OK,line,0,0,,rsaz,False,False,30.0
+2026-12-27T07:02:49Z,2026-12-27T06:57:36Z,5.2,@prisma/orm-family-sql,8.1.0-dev.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T07:02:50Z,2026-12-27T05:36:35Z,86.2,@materializeinc/sql-pretty,26.57.0-dev.0.26186,OK,line,0,0,,def-,False,False,30.0
+2026-12-27T07:02:50Z,2026-12-27T05:37:26Z,85.4,@materializeinc/sql-pretty,26.57.0-dev.0.26188,OK,line,0,0,,def-,False,False,30.0
+2026-12-27T07:02:50Z,2026-12-27T05:38:50Z,84.0,@materializeinc/sql-pretty,26.57.0-dev.0.26187,OK,line,0,0,,def-,False,False,30.0
+2026-12-27T07:02:50Z,2026-12-27T05:40:43Z,82.1,@materializeinc/sql-pretty,26.57.0-dev.0.26189,OK,line,0,0,,def-,False,False,30.0
+2026-12-27T07:02:50Z,2026-12-27T06:16:10Z,46.7,@materializeinc/sql-pretty,26.57.0-dev.0.26190,OK,line,0,0,,def-,False,False,30.0
+2026-12-27T07:02:51Z,2026-12-27T05:33:09Z,89.7,html-to-image,2.3.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T07:02:51Z,2026-12-27T06:44:33Z,18.3,html-to-image,2.3.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T07:02:51Z,2026-12-27T06:33:15Z,29.6,@prisma/client-runtime-utils,7.11.0-dev.19,OK,line,0,1,maint_added,GitHub Actions,True,True,30.0
