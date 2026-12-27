@@ -24611,3 +24611,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T04:32:44Z,2026-12-27T03:55:22Z,37.4,@react-native/eslint-plugin,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T04:32:44Z,2026-12-27T03:57:10Z,35.6,@react-native/typescript-config,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T04:32:44Z,2026-12-27T03:56:08Z,36.6,@react-native/eslint-config,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T05:02:42Z,2026-12-27T04:11:35Z,51.1,@cubejs-client/core,1.8.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T05:02:43Z,2026-12-27T03:56:33Z,66.2,react-native-css,0.0.0-nightly.e6f1bfd,OK,line,0,0,,onlydans,False,False,30.0
