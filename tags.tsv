@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	6b16d54a57	2026-12-27T14:33:55.009Z
+@astryxdesign/cli	96b8e49c00	2026-12-27T16:33:36.149Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	f5ced7a1f0	2026-12-05T23:04:45Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	7feb309628	2026-12-24T05:14:43.092Z
+@oh-my-pi/pi-coding-agent	9ba4eda18a	2026-12-27T16:36:48.430Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	cffe40e283	2026-12-27T13:30:58.373Z
+@renovatebot/base-image	380e3930c3	2026-12-27T16:41:03.176Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -5065,7 +5065,7 @@ markdown-escapes	8ba95b50ef	2026-11-27T18:37:23Z
 markdown-exit	d1e44eca1d	2026-11-27T18:37:23Z
 markdown-extensions	0ff4cd303a	2026-11-27T18:37:23Z
 markdown-it	6c5ef30c28	2026-12-27T03:59:10.309Z
-markdown-it-abbr	8ba95b50ef	2026-12-27T08:58:29.834Z
+markdown-it-abbr	3de527eb58	2026-12-27T15:23:44.348Z
 markdown-it-anchor	09a98bca97	2026-12-26T17:47:02.649Z
 markdown-it-async	4492737c0e	2026-11-27T18:37:23Z
 markdown-it-attrs	9a34bce565	2026-11-29T01:35:38Z
