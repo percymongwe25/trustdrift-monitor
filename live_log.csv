@@ -24935,3 +24935,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T22:02:44Z,2026-12-27T20:42:54Z,79.8,extract-css,4.0.0-rc.6,OK,line,0,0,,jonkemp,False,False,17.5
 2026-12-27T22:02:45Z,2026-12-27T20:09:30Z,113.2,inline-css,5.0.0-rc.5,OK,line,0,0,,jonkemp,False,False,17.5
 2026-12-27T22:02:45Z,2026-12-27T20:43:49Z,78.9,inline-css,5.0.0-rc.6,OK,line,0,0,,jonkemp,False,False,17.5
+2026-12-27T23:02:44Z,2026-12-27T20:40:37Z,142.1,comment-parser,1.5.0,OK,line,0,0,,yavorskiys,False,False,29.9
+2026-12-27T23:02:44Z,2026-12-27T20:31:35Z,151.2,@tanstack/react-query-devtools,5.109.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:45Z,2026-12-27T20:58:08Z,124.6,eslint-plugin-jest,29.18.13,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:45Z,2026-12-27T21:31:13Z,91.5,eslint-plugin-jest,29.18.14,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:46Z,2026-12-27T20:53:41Z,129.1,html-to-image,2.3.45,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:46Z,2026-12-27T21:25:36Z,97.2,html-to-image,2.3.46,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:46Z,2026-12-27T22:56:01Z,6.8,html-to-image,2.3.47,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:47Z,2026-12-27T22:28:04Z,34.7,json-schema-to-typescript,18.0.0-rc.3,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:49Z,2026-12-27T20:32:25Z,150.4,@tanstack/eslint-plugin-query,5.109.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:49Z,2026-12-27T21:43:31Z,79.3,@angular-eslint/bundled-angular-compiler,22.9.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:49Z,2026-12-27T21:46:44Z,76.1,@angular-eslint/eslint-plugin,22.9.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:50Z,2026-12-27T21:42:12Z,80.6,@angular-eslint/eslint-plugin-template,22.9.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:51Z,2026-12-27T21:41:41Z,81.2,@angular-eslint/utils,22.9.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:51Z,2026-12-27T21:43:02Z,79.8,@angular-eslint/template-parser,22.9.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:52Z,2026-12-27T21:41:36Z,81.3,@angular-eslint/builder,22.9.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:53Z,2026-12-27T21:41:56Z,80.9,@angular-eslint/schematics,22.9.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-27T23:02:54Z,2026-12-27T21:42:21Z,80.5,angular-eslint,22.9.1-alpha.9,OK,line,0,0,,GitHub Actions,True,True,29.9

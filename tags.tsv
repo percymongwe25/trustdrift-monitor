@@ -107,14 +107,14 @@
 @angular-devkit/core	0b31efb045	2026-12-17T18:10:58.307Z
 @angular-devkit/schematics	0b31efb045	2026-12-17T18:11:19.047Z
 @angular-devkit/schematics-cli	50d46a4a85	2026-12-17T18:11:20.863Z
-@angular-eslint/builder	bded7a1cea	2026-12-25T14:42:50.275Z
-@angular-eslint/bundled-angular-compiler	5e56d9dec5	2026-12-25T14:41:26.754Z
-@angular-eslint/eslint-plugin	bded7a1cea	2026-12-25T14:43:02.834Z
-@angular-eslint/eslint-plugin-template	bded7a1cea	2026-12-25T14:42:31.784Z
-@angular-eslint/schematics	bded7a1cea	2026-12-25T14:42:06.496Z
-@angular-eslint/template-parser	bded7a1cea	2026-12-25T14:41:51.970Z
+@angular-eslint/builder	8f5ee8014a	2026-12-27T21:41:36.604Z
+@angular-eslint/bundled-angular-compiler	85b9066b0c	2026-12-27T21:43:31.318Z
+@angular-eslint/eslint-plugin	8f5ee8014a	2026-12-27T21:46:44.749Z
+@angular-eslint/eslint-plugin-template	8f5ee8014a	2026-12-27T21:42:12.742Z
+@angular-eslint/schematics	8f5ee8014a	2026-12-27T21:41:56.913Z
+@angular-eslint/template-parser	8f5ee8014a	2026-12-27T21:43:02.732Z
 @angular-eslint/test-utils	be74597f0c	2026-11-27T05:00:24Z
-@angular-eslint/utils	5e56d9dec5	2026-12-25T14:41:53.684Z
+@angular-eslint/utils	85b9066b0c	2026-12-27T21:41:41.571Z
 @angular-slider/ngx-slider	cde0dff7d6	2026-11-29T01:35:38Z
 @angular/animations	4dcf4035e1	2026-12-17T18:41:34.018Z
 @angular/aria	63eb25fb75	2026-12-23T15:19:59.457Z
@@ -2443,7 +2443,7 @@
 @tanstack/devtools-event-client	ff07071f9c	2026-12-17T13:46:17.855Z
 @tanstack/electric-db-collection	d629ff4127	2026-12-16T16:31:44.463Z
 @tanstack/eslint-config	73e0add001	2026-11-27T08:52:51Z
-@tanstack/eslint-plugin-query	237f9021d8	2026-12-27T07:50:32.426Z
+@tanstack/eslint-plugin-query	79c20ce5b8	2026-12-27T20:32:25.603Z
 @tanstack/eslint-plugin-router	62c88cb739	2026-12-23T18:18:40.258Z
 @tanstack/eslint-plugin-start	045f1e29ca	2026-12-23T18:19:30.581Z
 @tanstack/expo-db-sqlite-persistence	d629ff4127	2026-12-16T16:31:13.849Z
@@ -2456,7 +2456,7 @@
 @tanstack/react-db	d629ff4127	2026-12-16T16:30:22.517Z
 @tanstack/react-form	70fc854ea9	2026-12-13T21:06:40.152Z
 @tanstack/react-query	fccfff915d	2026-12-27T20:30:29.657Z
-@tanstack/react-query-devtools	fd24f78cfa	2026-12-27T07:49:41.225Z
+@tanstack/react-query-devtools	ab89667ebf	2026-12-27T20:31:35.196Z
 @tanstack/react-router	4969a18f71	2026-12-23T18:20:01.488Z
 @tanstack/react-router-devtools	6a91fa1388	2026-12-23T18:20:00.923Z
 @tanstack/react-router-ssr-query	12b74c9ece	2026-12-23T18:21:32.054Z
@@ -3216,7 +3216,7 @@ android-string-resource	8faa8c5798	2026-11-27T08:52:51Z
 angular-auth-oidc-client	5c4e8e453b	2026-12-20T08:56:58.801Z
 angular-calendar	3df811fdbe	2026-11-29T01:35:38Z
 angular-draggable-droppable	ab5451b5d1	2026-11-27T08:52:51Z
-angular-eslint	102a7f94e1	2026-12-25T14:42:40.451Z
+angular-eslint	626584c5b5	2026-12-27T21:42:21.393Z
 angular-expressions	45e92f02fa	2026-11-27T08:52:51Z
 angular-fusioncharts	db20a940e3	2026-11-27T08:52:51Z
 angular-gridster2	65e3c9bf6a	2026-12-26T23:10:32.835Z
@@ -3731,7 +3731,7 @@ combinations	b642f7bd9c	2026-11-27T18:37:23Z
 combined-stream	1920b2c1d7	2026-11-27T18:37:23Z
 comma-number	1acd5deb30	2026-11-27T18:37:23Z
 comment-json	db20a940e3	2026-11-29T01:35:38Z
-comment-parser	486e1282b2	2026-12-27T19:07:25.298Z
+comment-parser	bdb8d6c656	2026-12-27T20:40:37.510Z
 commist	234ed9807b	2026-11-29T01:35:38Z
 commitlint	e3e035563e	2026-11-28T12:19:57Z
 commitlint-config-gitmoji	b55ccb8915	2026-11-27T18:37:23Z
@@ -4147,7 +4147,7 @@ eslint-plugin-html	a92627931f	2026-11-27T18:37:23Z
 eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
-eslint-plugin-jest	c5a6eb77dc	2026-12-27T20:26:37.002Z
+eslint-plugin-jest	40584db071	2026-12-27T21:31:13.615Z
 eslint-plugin-jest-dom	8f398a47e5	2026-12-26T19:17:54.488Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	da3dc27bca	2026-12-27T19:36:11.025Z
+html-to-image	931d862a0e	2026-12-27T22:56:01.402Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -4882,7 +4882,7 @@ json-schema-migrate	db5dc263a3	2026-11-27T18:37:23Z
 json-schema-ref-resolver	1e2a2dc6ff	2026-12-06T22:19:27Z
 json-schema-spec-types	c944e07909	2026-11-27T18:37:23Z
 json-schema-to-ts	558d05707a	2026-11-27T18:37:23Z
-json-schema-to-typescript	a4a02dafd5	2026-12-27T05:40:06.307Z
+json-schema-to-typescript	34fd597098	2026-12-27T22:28:04.520Z
 json-schema-to-typescript-lite	fecabafb61	2026-11-27T18:37:23Z
 json-schema-to-zod	01b18166a9	2026-11-27T18:37:23Z
 json-schema-traverse	b642f7bd9c	2026-11-27T18:37:23Z
