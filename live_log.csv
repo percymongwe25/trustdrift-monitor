@@ -24584,3 +24584,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T02:03:04Z,2026-12-27T01:05:51Z,57.2,html-to-image,2.3.20,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T02:32:55Z,2026-12-27T02:06:49Z,26.1,json-schema-to-typescript,18.0.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,30.2
 2026-12-27T02:32:57Z,2026-12-27T01:14:31Z,78.4,@ckeditor/ckeditor5-image,0.0.0-nightly-20261227.0,OK,line,0,0,,CircleCI,True,False,30.2
+2026-12-27T03:02:45Z,2026-12-27T02:43:46Z,19.0,@salesforce/cli,2.164.10,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T03:02:56Z,2026-12-27T02:01:27Z,61.5,babel-plugin-relay,0.0.0-main-deeee0cf,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T03:02:56Z,2026-12-27T02:40:52Z,22.1,babel-plugin-relay,0.0.0-main-110a5224,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T03:02:57Z,2026-12-27T02:45:37Z,17.3,@renovatebot/base-image,14.23.5,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T03:02:57Z,2026-12-27T01:33:21Z,89.6,@astryxdesign/cli,0.7.37-canary.g4b448df,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T03:02:59Z,2026-12-27T02:13:46Z,49.2,eslint-plugin-jest,29.18.7,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T03:02:59Z,2026-12-27T02:16:30Z,46.5,eslint-plugin-jest,29.18.8,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-27T03:03:01Z,2026-12-27T02:44:47Z,18.2,html-to-image,2.3.21,OK,line,0,0,,GitHub Actions,True,True,29.8
