@@ -1878,8 +1878,8 @@
 @react-native/debugger-frontend	49c157fa3f	2026-12-26T04:17:58.770Z
 @react-native/debugger-shell	0a7bf18fba	2026-12-26T04:16:30.307Z
 @react-native/dev-middleware	49c157fa3f	2026-12-26T04:15:13.988Z
-@react-native/eslint-config	49c157fa3f	2026-12-26T04:17:09.567Z
-@react-native/eslint-plugin	49c157fa3f	2026-12-26T04:16:13.325Z
+@react-native/eslint-config	a0426981ef	2026-12-27T03:56:08.615Z
+@react-native/eslint-plugin	a0426981ef	2026-12-27T03:55:22.385Z
 @react-native/gradle-plugin	49c157fa3f	2026-12-26T04:15:31.220Z
 @react-native/jest-preset	4a4861038c	2026-12-27T03:55:34.635Z
 @react-native/js-polyfills	a0426981ef	2026-12-27T03:55:52.191Z
@@ -1887,7 +1887,7 @@
 @react-native/metro-config	a0426981ef	2026-12-27T03:55:39.450Z
 @react-native/normalize-color	1acd5deb30	2026-11-27T08:52:51Z
 @react-native/normalize-colors	a0426981ef	2026-12-27T03:55:48.342Z
-@react-native/typescript-config	49c157fa3f	2026-12-26T04:16:20.750Z
+@react-native/typescript-config	a0426981ef	2026-12-27T03:57:10.980Z
 @react-native/virtualized-lists	49c157fa3f	2026-12-26T04:17:46.237Z
 @react-navigation/elements	561e073983	2026-12-21T21:15:16.798Z
 @react-navigation/native	9d1217f383	2026-12-21T21:15:35.190Z
@@ -5064,7 +5064,7 @@ markdown-escape	0ff4cd303a	2026-11-27T18:37:23Z
 markdown-escapes	8ba95b50ef	2026-11-27T18:37:23Z
 markdown-exit	d1e44eca1d	2026-11-27T18:37:23Z
 markdown-extensions	0ff4cd303a	2026-11-27T18:37:23Z
-markdown-it	18514055f0	2026-12-23T04:54:04.587Z
+markdown-it	6c5ef30c28	2026-12-27T03:59:10.309Z
 markdown-it-abbr	0ff4cd303a	2026-11-27T18:37:23Z
 markdown-it-anchor	09a98bca97	2026-12-26T17:47:02.649Z
 markdown-it-async	4492737c0e	2026-11-27T18:37:23Z
@@ -6241,7 +6241,7 @@ sass-migrator	4eb7d64158	2026-11-28T01:43:37Z
 sass-mq	7c24129c5a	2026-11-28T01:43:37Z
 sass-resources-loader	abd44d7795	2026-11-28T01:43:37Z
 satteri	f303d6216c	2026-12-21T16:39:36.477Z
-sax	389526cbd8	2026-12-18T03:36:00.286Z
+sax	4f55d5cec5	2026-12-27T04:05:42.803Z
 saxes	d9295e36e8	2026-11-28T01:43:37Z
 sb-promise-queue	2872c2eec4	2026-11-28T01:43:37Z
 schema-utils	968f17ae71	2026-12-09T16:47:03.891Z

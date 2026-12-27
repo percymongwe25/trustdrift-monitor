@@ -24605,3 +24605,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T04:02:45Z,2026-12-27T03:55:39Z,7.1,@react-native/metro-config,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T04:02:45Z,2026-12-27T03:54:49Z,7.9,@react-native/asset-utils,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T04:02:46Z,2026-12-27T03:55:34Z,7.2,@react-native/jest-preset,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:32:43Z,2026-12-27T04:05:42Z,27.0,sax,2.0.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:32:43Z,2026-12-27T03:36:50Z,55.9,markdown-it,15.2.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:32:43Z,2026-12-27T03:59:10Z,33.6,markdown-it,14.4.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-27T04:32:44Z,2026-12-27T03:55:22Z,37.4,@react-native/eslint-plugin,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:32:44Z,2026-12-27T03:57:10Z,35.6,@react-native/typescript-config,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T04:32:44Z,2026-12-27T03:56:08Z,36.6,@react-native/eslint-config,0.90.0-nightly-20261227-487484e8c,OK,line,0,0,,GitHub Actions,True,True,30.0
