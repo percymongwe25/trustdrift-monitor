@@ -24927,3 +24927,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T21:32:43Z,2026-12-27T20:25:06Z,67.6,@mdxeditor/editor,5.0.7,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T21:32:46Z,2026-12-27T20:29:59Z,62.8,@tanstack/vue-query,5.109.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T21:32:46Z,2026-12-27T20:30:48Z,62.0,timezone-mock,1.4.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-27T21:45:14Z,2026-12-27T20:34:14Z,71.0,@openai/codex-responses-api-proxy,0.181.0-alpha.32,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-27T21:45:15Z,2026-12-27T20:00:22Z,104.9,lockfile-lint,5.1.2,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-27T21:45:15Z,2026-12-27T19:33:22Z,131.9,@astryxdesign/cli,0.7.37-canary.g1ffff6f,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-27T21:45:15Z,2026-12-27T20:45:20Z,59.9,@astryxdesign/cli,0.7.37-canary.g0438e50,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-27T21:45:15Z,2026-12-27T21:32:59Z,12.3,@astryxdesign/cli,0.7.37-canary.g47c6325,OK,line,0,0,,GitHub Actions,True,True,12.5

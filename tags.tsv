@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	0eb750010b	2026-12-27T18:35:07.259Z
+@astryxdesign/cli	3056156ba8	2026-12-27T21:32:59.182Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1635,7 +1635,7 @@
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
 @open-pencil/fig	d521c48d08	2026-12-27T11:19:15.335Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
-@openai/codex-responses-api-proxy	55e6b050dd	2026-12-27T18:53:00.085Z
+@openai/codex-responses-api-proxy	06d96cec62	2026-12-27T20:34:14.128Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
 @openapi-codegen/typescript	ed77a722cd	2026-11-28T09:41:03Z
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
@@ -5001,7 +5001,7 @@ local-ssl-proxy	b0b165340c	2026-11-27T18:37:23Z
 local-web-server	626f4bd4c7	2026-11-27T18:37:23Z
 locate-path	9d856d435e	2026-11-27T18:37:23Z
 locize-cli	cd30501b93	2026-11-27T18:37:23Z
-lockfile-lint	64796b076e	2026-11-27T18:37:23Z
+lockfile-lint	76832a0cfa	2026-12-27T20:00:22.795Z
 lockfile-lint-api	3d15c44a4c	2026-12-27T19:28:28.713Z
 lodash._baseassign	234ed9807b	2026-11-27T18:37:23Z
 lodash._basecopy	246b46aea8	2026-11-27T18:37:23Z
