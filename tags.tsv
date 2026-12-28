@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	8459eeb1a2	2026-12-21T21:27:08.960Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	635b8bd68e	2026-12-28T08:37:50.090Z
+@astryxdesign/cli	cd75f12e24	2026-12-28T09:40:03.947Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1431,12 +1431,12 @@
 @microsoft/fast-colors	5b1b77c2d6	2026-11-27T05:00:24Z
 @microsoft/fetch-event-source	144c6bd50b	2026-11-27T05:00:24Z
 @microsoft/kiota-serialization-json	fcbc166e19	2026-12-16T00:56:45.607Z
-@microsoft/m365-spec-parser	88bbd77e61	2026-12-25T10:20:24.224Z
+@microsoft/m365-spec-parser	753847d236	2026-12-28T10:21:25.912Z
 @microsoft/m365agentstoolkit-cli	5fb12cf92f	2026-12-25T10:31:12.475Z
 @microsoft/microsoft-graph-client	4ecd46e1db	2026-11-27T05:00:24Z
 @microsoft/recognizers-text-date-time	65c8f5065e	2026-11-27T05:00:24Z
 @microsoft/sp-image-helper	88f62e0a3f	2026-11-27T05:00:24Z
-@microsoft/teamsfx-api	6dfb949473	2026-12-25T10:20:17.955Z
+@microsoft/teamsfx-api	6f925a5daf	2026-12-28T10:25:13.969Z
 @microsoft/tsdoc	cab2782eb7	2026-11-27T05:00:24Z
 @microsoft/tsdoc-config	850d648b90	2026-11-27T05:00:24Z
 @microsoft/vally-cli	b2f66bbf69	2026-12-10T23:02:54.062Z
@@ -1730,8 +1730,8 @@
 @phc/format	b642f7bd9c	2026-11-27T05:00:24Z
 @phosphor-icons/react	fb4421b565	2026-11-29T01:35:38Z
 @phosphor-icons/vue	d9d991159f	2026-11-27T05:00:24Z
-@php-wasm/logger	138aaafa39	2026-12-21T09:44:39.868Z
-@php-wasm/stream-compression	fe8ef4a9c3	2026-12-21T09:48:30.764Z
+@php-wasm/logger	35051ce3f3	2026-12-28T09:38:58.492Z
+@php-wasm/stream-compression	91a6089c07	2026-12-28T09:44:25.310Z
 @pixi/color	e5984a6af7	2026-11-29T01:35:38Z
 @pixi/math	cde24740a6	2026-11-27T05:00:24Z
 @pixi/particle-container	073333884c	2026-11-27T05:00:24Z
@@ -1969,7 +1969,7 @@
 @remix-run/test	845d7d0f5a	2026-11-27T08:52:51Z
 @remix-run/web-file	8b306ab28e	2026-11-29T01:35:38Z
 @remotion/bundler	c86fab990b	2026-12-28T09:30:43.901Z
-@remotion/lambda	c7cbe527e9	2026-12-21T11:24:24.671Z
+@remotion/lambda	faa2b7a917	2026-12-28T09:30:10.649Z
 @remotion/renderer	c86fab990b	2026-12-28T09:29:47.788Z
 @remotion/studio-server	d60bfe057e	2026-12-28T09:29:23.861Z
 @remotion/web-renderer	d60bfe057e	2026-12-28T09:29:08.387Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	a60e90bf85	2026-12-28T08:16:22.801Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	2d17dc256e	2026-12-28T08:14:46.401Z
-@strapi/logger	432861d5eb	2026-12-25T00:29:49.200Z
-@strapi/typescript-utils	432861d5eb	2026-12-25T00:31:21.142Z
+@strapi/logger	c911be8cbd	2026-12-28T09:44:35.671Z
+@strapi/typescript-utils	c911be8cbd	2026-12-28T09:48:39.100Z
 @streamdown/math	f24908651f	2026-12-09T10:17:08.730Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z

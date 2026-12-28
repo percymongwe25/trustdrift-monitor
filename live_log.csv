@@ -25145,3 +25145,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T09:32:58Z,2026-12-28T09:04:59Z,28.0,vega-canvas,2.0.2,OK,overall,0,0,,hydrosquall,False,False,17.0
 2026-12-28T10:02:46Z,2026-12-28T09:31:44Z,31.0,verdaccio,7.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T10:02:53Z,2026-12-28T10:01:31Z,1.4,stream-chat,9.56.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T10:32:43Z,2026-12-28T10:25:13Z,7.5,@microsoft/teamsfx-api,0.24.6-alpha.b77d77de19.0,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-28T10:32:43Z,2026-12-28T09:30:10Z,62.6,@remotion/lambda,4.0.552,OK,line,0,0,,jonny,False,False,29.9
+2026-12-28T10:32:46Z,2026-12-28T10:21:25Z,11.3,@microsoft/m365-spec-parser,0.3.6-alpha.b77d77de19.0,OK,line,0,0,,microsoft1es,False,False,29.9
+2026-12-28T10:32:46Z,2026-12-28T09:40:03Z,52.7,@astryxdesign/cli,0.7.37-canary.g7974268,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T10:32:48Z,2026-12-28T09:24:43Z,68.1,@strapi/logger,0.0.0-experimental.7930eaaf9069e6bb0d999bb134688a8443169e1a,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T10:32:48Z,2026-12-28T09:28:27Z,64.3,@strapi/logger,0.0.0-experimental.d82cc2e2a1fcdb35aaa6b762d48ca2410a96a8f5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T10:32:48Z,2026-12-28T09:44:35Z,48.2,@strapi/logger,0.0.0-experimental.3961179c3fbd025426b1bc81852cc5b413fafe11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T10:32:49Z,2026-12-28T09:26:16Z,66.5,@strapi/typescript-utils,0.0.0-experimental.7930eaaf9069e6bb0d999bb134688a8443169e1a,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T10:32:49Z,2026-12-28T09:29:29Z,63.3,@strapi/typescript-utils,0.0.0-experimental.d82cc2e2a1fcdb35aaa6b762d48ca2410a96a8f5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T10:32:49Z,2026-12-28T09:48:39Z,44.2,@strapi/typescript-utils,0.0.0-experimental.3961179c3fbd025426b1bc81852cc5b413fafe11,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T10:32:50Z,2026-12-28T09:44:25Z,48.4,@php-wasm/stream-compression,3.1.73,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T10:32:50Z,2026-12-28T09:38:58Z,53.9,@php-wasm/logger,3.1.73,OK,line,0,0,,GitHub Actions,True,True,29.9
