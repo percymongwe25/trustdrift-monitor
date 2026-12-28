@@ -1262,8 +1262,8 @@
 @koa/router	a93f2d592b	2026-12-19T23:52:51.975Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	8661d7298c	2026-12-28T10:36:41.056Z
-@kubb/plugin-faker	e1cc9d2bf0	2026-12-28T10:36:19.189Z
+@kubb/plugin-client	e9445b4ba2	2026-12-28T12:10:08.442Z
+@kubb/plugin-faker	e79b600507	2026-12-28T12:10:09.336Z
 @kubernetes/client-node	b9661705b7	2026-12-15T16:57:08.993Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1633,7 +1633,7 @@
 @open-draft/deferred-promise	ada7a57f4e	2026-11-28T09:41:03Z
 @open-draft/logger	b3a51962bf	2026-11-28T09:41:03Z
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
-@open-pencil/fig	d521c48d08	2026-12-27T11:19:15.335Z
+@open-pencil/fig	a334bf3efe	2026-12-28T12:24:29.156Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
 @openai/codex-responses-api-proxy	e776782dfe	2026-12-28T07:06:35.113Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	3630eb0d08	2026-12-28T09:29:08.387Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	e1ee2decd7	2026-12-28T08:43:58.687Z
+@renovatebot/base-image	e7feaea576	2026-12-28T12:37:48.788Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2958,7 +2958,7 @@
 @upstash/core-analytics	20d422dda4	2026-11-27T08:52:51Z
 @upstash/realtime	02c7e7c019	2026-11-27T08:52:51Z
 @upstash/redis	72902b13ff	2026-12-24T16:35:49.695Z
-@upstash/vector	9383ba5da0	2026-12-24T12:50:24.173Z
+@upstash/vector	25ca88646a	2026-12-28T12:12:12.202Z
 @urql/exchange-auth	7ac2d25a2d	2026-11-27T08:52:51Z
 @urql/exchange-graphcache	898614463c	2026-12-05T04:49:00Z
 @use-gesture/react	586e5e6265	2026-11-29T01:35:38Z
@@ -3193,7 +3193,7 @@ add-dom-event-listener	f24908651f	2026-11-27T08:52:51Z
 add-stream	b642f7bd9c	2026-11-29T01:35:38Z
 addons-scanner-utils	1ac909f4a4	2026-12-16T13:55:19.091Z
 adjust-sourcemap-loader	1f1564d4b2	2026-11-29T01:35:38Z
-adm-zip	6dac38526d	2026-12-28T11:40:23.385Z
+adm-zip	0b60b8e7df	2026-12-28T12:40:04.270Z
 aedes	5ad5df61e6	2026-12-24T16:03:28.751Z
 ag-auth	2872c2eec4	2026-11-27T08:52:51Z
 ag-grid-angular	966ff4f084	2026-12-09T14:48:47.042Z
@@ -3631,7 +3631,7 @@ case-sensitive-paths-webpack-plugin	8faa8c5798	2026-11-27T18:37:23Z
 cashaddrjs	6488e364fd	2026-11-27T18:37:23Z
 cbor-extract	e1763e8a44	2026-11-27T18:37:23Z
 ccount	8ba95b50ef	2026-11-29T01:35:38Z
-ccusage	85e3675b64	2026-12-20T16:32:37.756Z
+ccusage	a7e75f235c	2026-12-28T12:55:55.972Z
 cdktf-cli	550196780d	2026-11-27T18:37:23Z
 centra	cdfa6954e3	2026-11-27T18:37:23Z
 cf	315464c71e	2026-12-23T16:22:04.480Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	0756b2beba	2026-12-28T11:38:51.837Z
+html-to-image	084ff51f4f	2026-12-28T12:45:04.524Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z

@@ -25218,3 +25218,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T12:32:42Z,2026-12-28T12:03:20Z,29.4,@oxc-parser/binding-linux-x64-gnu,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T12:32:42Z,2026-12-28T11:32:37Z,60.1,@react-three/postprocessing,3.2.3,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T12:32:43Z,2026-12-28T11:38:26Z,54.3,hyperframes,0.10.80,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T13:02:43Z,2026-12-28T12:37:59Z,24.7,adm-zip,0.7.1,OK,overall,0,0,,cthackers,False,False,30.0
+2026-12-28T13:02:43Z,2026-12-28T12:40:04Z,22.7,adm-zip,0.6.3,OK,line,0,0,,cthackers,False,False,30.0
+2026-12-28T13:02:44Z,2026-12-28T12:37:48Z,24.9,@renovatebot/base-image,14.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T13:02:44Z,2026-12-28T12:55:55Z,6.8,ccusage,20.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T13:02:45Z,2026-12-28T12:12:12Z,50.6,@upstash/vector,0.0.0-ci.040ce8c8247ffcbd362db053e55c2377fb3ab434-20261228120850,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T13:02:46Z,2026-12-28T11:50:53Z,71.9,@kubb/plugin-faker,5.7.0-canary.20261228T114913,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T13:02:46Z,2026-12-28T12:10:09Z,52.6,@kubb/plugin-faker,5.7.0-canary.20261228T120707,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T13:02:47Z,2026-12-28T11:51:43Z,71.1,@kubb/plugin-client,6.10.0-canary.20261228T114914,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T13:02:47Z,2026-12-28T12:10:08Z,52.7,@kubb/plugin-client,6.10.0-canary.20261228T120708,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T13:02:48Z,2026-12-28T12:24:29Z,38.3,@open-pencil/fig,0.20.0-nightly.20261228,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T13:02:48Z,2026-12-28T12:45:04Z,17.7,html-to-image,2.3.59,OK,line,0,0,,GitHub Actions,True,True,30.0
