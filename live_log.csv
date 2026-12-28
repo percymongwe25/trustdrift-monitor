@@ -24983,3 +24983,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T01:32:49Z,2026-12-28T01:04:49Z,28.0,@turbo/darwin-arm64,2.11.18-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T01:32:50Z,2026-12-28T01:05:05Z,27.7,turbo-ignore,2.11.18-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T01:32:50Z,2026-12-28T01:05:03Z,27.8,eslint-config-turbo,2.11.18-canary.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T01:53:09Z,2026-12-28T01:04:59Z,48.2,@turbo/linux-64,2.11.18-canary.9,OK,line,0,0,,GitHub Actions,True,True,20.4
+2026-12-28T01:53:09Z,2026-12-28T01:05:16Z,47.9,@turbo/windows-64,2.11.18-canary.9,OK,line,0,0,,GitHub Actions,True,True,20.4
+2026-12-28T01:53:09Z,2026-12-28T01:06:43Z,46.4,@turbo/darwin-64,2.11.18-canary.9,OK,line,0,0,,GitHub Actions,True,True,20.4
+2026-12-28T01:53:09Z,2026-12-28T01:14:12Z,39.0,@ckeditor/ckeditor5-image,0.0.0-nightly-20261228.0,OK,line,0,0,,CircleCI,True,False,20.4
+2026-12-28T01:53:11Z,2026-12-28T01:16:18Z,36.9,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261228.0,OK,line,0,0,,CircleCI,True,False,20.4
+2026-12-28T01:53:11Z,2026-12-28T01:14:02Z,39.2,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261228.0,OK,line,0,0,,CircleCI,True,False,20.4
+2026-12-28T01:53:12Z,2026-12-28T01:14:32Z,38.7,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261228.0,OK,line,0,0,,CircleCI,True,False,20.4
+2026-12-28T01:53:13Z,2026-12-28T01:05:26Z,47.8,@turbo/windows-arm64,2.11.18-canary.9,OK,line,0,0,,GitHub Actions,True,True,20.4
