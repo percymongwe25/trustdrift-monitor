@@ -25446,3 +25446,34 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T17:02:54Z,2026-12-28T16:39:35Z,23.3,@kubb/plugin-faker,5.7.0-canary.20261228T163701,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-28T17:02:55Z,2026-12-28T16:39:34Z,23.3,@kubb/plugin-client,6.10.0-canary.20261228T163702,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-28T17:02:55Z,2026-12-28T16:07:02Z,55.9,simli-client,3.2.1,OK,line,0,0,,polarpenguin,False,False,30.1
+2026-12-28T17:32:46Z,2026-12-28T17:12:56Z,19.8,js-yaml,5.6.2,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:47Z,2026-12-28T17:06:34Z,26.2,@typescript-eslint/types,8.78.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:47Z,2026-12-28T17:12:30Z,20.3,@typescript-eslint/types,8.78.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:47Z,2026-12-28T17:06:27Z,26.3,@typescript-eslint/typescript-estree,8.78.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:47Z,2026-12-28T17:13:02Z,19.8,@typescript-eslint/typescript-estree,8.78.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:49Z,2026-12-28T17:06:20Z,26.5,@typescript-eslint/visitor-keys,8.78.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:49Z,2026-12-28T17:13:56Z,18.9,@typescript-eslint/visitor-keys,8.78.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:49Z,2026-12-28T17:08:23Z,24.4,@typescript-eslint/scope-manager,8.78.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:49Z,2026-12-28T17:13:37Z,19.2,@typescript-eslint/scope-manager,8.78.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:50Z,2026-12-28T17:06:38Z,26.2,@typescript-eslint/utils,8.78.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:50Z,2026-12-28T17:14:15Z,18.6,@typescript-eslint/utils,8.78.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:50Z,2026-12-28T17:06:39Z,26.2,@typescript-eslint/parser,8.78.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:50Z,2026-12-28T17:13:44Z,19.1,@typescript-eslint/parser,8.78.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:51Z,2026-12-28T17:06:45Z,26.1,@typescript-eslint/type-utils,8.78.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:51Z,2026-12-28T17:13:53Z,19.0,@typescript-eslint/type-utils,8.78.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:52Z,2026-12-28T17:07:40Z,25.2,@typescript-eslint/project-service,8.78.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:52Z,2026-12-28T17:14:25Z,18.4,@typescript-eslint/project-service,8.78.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:52Z,2026-12-28T17:07:49Z,25.1,@typescript-eslint/eslint-plugin,8.78.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:52Z,2026-12-28T17:14:35Z,18.3,@typescript-eslint/eslint-plugin,8.78.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:54Z,2026-12-28T17:07:53Z,25.0,typescript-eslint,8.78.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:54Z,2026-12-28T17:14:08Z,18.8,typescript-eslint,8.78.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:54Z,2026-12-28T17:28:20Z,4.6,@apidevtools/json-schema-ref-parser,16.1.12,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:54Z,2026-12-28T16:21:59Z,70.9,html-to-image,2.3.63,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:54Z,2026-12-28T17:02:22Z,30.5,html-to-image,2.3.64,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:55Z,2026-12-28T16:44:48Z,48.1,viem,0.0.0-pr-6048-63a8c33,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:55Z,2026-12-28T17:02:11Z,30.7,viem,0.0.0-pr-6050-27a9c03,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:57Z,2026-12-28T17:02:58Z,30.0,@ctrl/tinycolor,4.3.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:57Z,2026-12-28T16:57:20Z,35.6,@tanstack/vue-virtual,3.14.5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:57Z,2026-12-28T16:44:34Z,48.4,@nx/eslint-plugin,24.2.0-canary.20261228-1678f26,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:32:58Z,2026-12-28T17:24:57Z,8.0,juice,12.3.1,OK,line,0,0,,cossssmin,False,False,29.9
+2026-12-28T17:32:58Z,2026-12-28T16:03:52Z,89.1,@whatwg-node/server,0.13.5-alpha-20261228160227-2ad12f306c688af8603f9b9fcec3d637642043aa,OK,line,0,0,,GitHub Actions,True,True,29.9
