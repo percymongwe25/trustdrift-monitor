@@ -2317,7 +2317,7 @@
 @storybook/angular	f51bbe5037	2026-12-22T21:57:50.007Z
 @storybook/angular-vite	f2e4847b7c	2026-12-22T21:56:53.409Z
 @storybook/api	c2bc5b20bd	2026-11-27T08:52:51Z
-@storybook/builder-vite	103ec6b87f	2026-12-22T21:55:20.475Z
+@storybook/builder-vite	d261b04f1f	2026-12-28T08:13:25.202Z
 @storybook/builder-webpack5	c5c6283030	2026-12-22T21:56:29.037Z
 @storybook/cli	f51bbe5037	2026-12-22T21:58:59.938Z
 @storybook/client-api	c2bc5b20bd	2026-11-29T01:35:38Z
@@ -2327,9 +2327,9 @@
 @storybook/manager-api	08241418a3	2026-12-17T13:01:41.773Z
 @storybook/preset-react-webpack	103ec6b87f	2026-12-22T21:57:36.102Z
 @storybook/preset-server-webpack	fdca1a6976	2026-11-27T08:52:51Z
-@storybook/react	f51bbe5037	2026-12-22T21:56:51.710Z
+@storybook/react	f0face277a	2026-12-28T08:13:03.387Z
 @storybook/react-docgen-typescript-plugin	020b3588d3	2026-11-27T08:52:51Z
-@storybook/react-vite	103ec6b87f	2026-12-22T21:56:46.916Z
+@storybook/react-vite	d261b04f1f	2026-12-28T08:15:17.874Z
 @storybook/router	7a30380a45	2026-12-17T12:59:17.218Z
 @storybook/server	c56a68f8e4	2026-11-27T08:52:51Z
 @storybook/tanstack-react	f2e4847b7c	2026-12-22T22:03:03.790Z
@@ -6383,7 +6383,7 @@ stealthy-require	62c215752a	2026-11-29T01:35:38Z
 steno	a2eab543d5	2026-11-28T01:43:37Z
 stopcock	f24908651f	2026-11-28T01:43:37Z
 storyblok	0947aceffc	2026-11-28T01:43:37Z
-storybook	f9eba9261d	2026-12-22T21:59:43.011Z
+storybook	3aebee5b8a	2026-12-28T08:16:27.400Z
 storybook-addon-mock	50f26e8aa3	2026-11-28T01:43:37Z
 storybook-addon-mock-date	397e042821	2026-12-02T02:37:39Z
 storybook-addon-module-mock	6c1513a85d	2026-11-28T01:43:37Z

@@ -25069,3 +25069,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T07:32:48Z,2026-12-28T06:22:05Z,70.7,eslint-plugin-turbo,2.11.18-canary.10,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T07:32:48Z,2026-12-28T07:16:27Z,16.3,eslint-plugin-turbo,2.11.18-canary.11,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T08:02:59Z,2026-12-28T07:16:42Z,46.3,turbo,2.11.18-canary.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T08:33:19Z,2026-12-28T08:16:27Z,16.9,storybook,11.1.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T08:33:24Z,2026-12-28T08:13:03Z,20.3,@storybook/react,11.1.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T08:33:29Z,2026-12-28T08:13:25Z,20.1,@storybook/builder-vite,11.1.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T08:33:33Z,2026-12-28T08:15:17Z,18.3,@storybook/react-vite,11.1.1,OK,line,0,0,,GitHub Actions,True,True,30.3
