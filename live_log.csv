@@ -25044,3 +25044,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T05:03:05Z,2026-12-28T04:18:33Z,44.5,@whatwg-node/server,0.13.5-alpha-20261228041621-f9564f87f95043b299aebb1c94825396a0e23fea,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T05:03:05Z,2026-12-28T04:19:07Z,44.0,@whatwg-node/server,0.13.5-alpha-20261228041724-31d61c84ee51007e954cdd3a78c307aa79d6f325,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T05:03:05Z,2026-12-28T04:35:33Z,27.5,@whatwg-node/server,0.13.5-alpha-20261228043409-043ae60f9451ec01aaee0fd9d1403c1b496db274,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:32:46Z,2026-12-28T05:19:36Z,13.2,playwright,1.67.0-alpha-2026-12-28,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T05:32:47Z,2026-12-28T05:19:10Z,13.6,@playwright/test,1.67.0-alpha-2026-12-28,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T05:32:49Z,2026-12-28T04:34:05Z,58.7,ng-mocks,14.19.0,OK,line,0,0,,satantime,False,False,30.1
