@@ -528,7 +528,7 @@
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	9b47a0ff21	2026-12-27T18:33:27.689Z
 @clerc/parser	551f503d8e	2026-11-27T05:00:24Z
-@clerc/plugin-completions	ff0c748aff	2026-12-08T07:48:04Z
+@clerc/plugin-completions	202f4136e3	2026-12-28T11:29:52.264Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
 @clerk/react	75377b2b23	2026-12-18T22:43:48.866Z
@@ -806,7 +806,7 @@
 @deepseek-ai/dsh-web-fetch-http	eae90fa959	2026-12-27T15:38:42.165Z
 @deepseek-ai/dsh-working-directory	eae90fa959	2026-12-27T15:32:15.439Z
 @deepseek-ai/dsh-workspace	eae90fa959	2026-12-27T15:39:49.022Z
-@deepseek-ai/libreoffice-kit	ac617cb6c6	2026-12-01T08:33:15Z
+@deepseek-ai/libreoffice-kit	55c69562c6	2026-12-28T11:02:19.139Z
 @definitelytyped/typescript-versions	849e4d1b40	2026-11-27T05:00:24Z
 @depay/web3-mock-evm	9a0062167a	2026-11-27T05:00:24Z
 @depot/cli	413dbfcf41	2026-12-23T22:22:31.708Z
@@ -1135,7 +1135,7 @@
 @hono/structured-logger	b642f7bd9c	2026-11-27T05:00:24Z
 @hono/trpc-server	00aa63ad51	2026-12-27T06:41:53.930Z
 @hono/vite-build	cdeaef8fd7	2026-12-08T00:22:10Z
-@hono/vite-dev-server	92be6a693a	2026-11-27T05:00:24Z
+@hono/vite-dev-server	5aa2d924fa	2026-12-28T11:02:27.460Z
 @hotwired/stimulus-webpack-helpers	05a4b223f2	2026-11-27T05:00:24Z
 @html-eslint/core	ff8013b7d4	2026-12-13T09:25:57.016Z
 @html-eslint/eslint-plugin	ff8013b7d4	2026-12-13T09:27:23.824Z
@@ -1432,7 +1432,7 @@
 @microsoft/fetch-event-source	144c6bd50b	2026-11-27T05:00:24Z
 @microsoft/kiota-serialization-json	fcbc166e19	2026-12-16T00:56:45.607Z
 @microsoft/m365-spec-parser	753847d236	2026-12-28T10:21:25.912Z
-@microsoft/m365agentstoolkit-cli	5fb12cf92f	2026-12-25T10:31:12.475Z
+@microsoft/m365agentstoolkit-cli	3555857662	2026-12-28T11:15:20.328Z
 @microsoft/microsoft-graph-client	4ecd46e1db	2026-11-27T05:00:24Z
 @microsoft/recognizers-text-date-time	65c8f5065e	2026-11-27T05:00:24Z
 @microsoft/sp-image-helper	88f62e0a3f	2026-11-27T05:00:24Z
@@ -2360,7 +2360,7 @@
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
 @supabase/cli-linux-x64	4554d84c7b	2026-12-28T10:41:51.695Z
-@supabase/cli-linux-x64-musl	3073c84acc	2026-12-23T16:03:46.865Z
+@supabase/cli-linux-x64-musl	4554d84c7b	2026-12-28T10:41:17.351Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	60a02b4f2c	2026-12-23T13:20:51.188Z
 @supabase/postgrest-js	d56398f550	2026-12-21T13:10:24.158Z
@@ -2523,11 +2523,11 @@
 @testing-library/vue	1777814ea8	2026-11-27T08:52:51Z
 @testmo/testmo-api	6877d6b51d	2026-11-29T01:35:38Z
 @textea/json-viewer	26c03db57c	2026-11-27T08:52:51Z
-@textlint/config-loader	275f85c599	2026-12-28T02:43:47.602Z
-@textlint/markdown-to-ast	03b0c54ec4	2026-12-28T02:43:31.852Z
+@textlint/config-loader	8f1678b84d	2026-12-28T11:10:48.552Z
+@textlint/markdown-to-ast	8c2e424b9d	2026-12-28T11:10:15.677Z
 @textlint/regexp-string-matcher	ed4de2be20	2026-11-29T01:35:38Z
-@textlint/source-code-fixer	dc3ad62a09	2026-12-28T02:42:47.436Z
-@textlint/textlint-plugin-markdown	59fe044ac3	2026-12-28T02:42:54.525Z
+@textlint/source-code-fixer	49ae9dc642	2026-12-28T11:10:21.826Z
+@textlint/textlint-plugin-markdown	c03b8f05cc	2026-12-28T11:10:29.053Z
 @thallesp/nestjs-better-auth	77859b561a	2026-12-13T20:22:22.671Z
 @thednp/event-listener	2872c2eec4	2026-12-07T18:42:22Z
 @theme-ui/color-modes	5ab52af91a	2026-11-27T08:52:51Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	ea29874a57	2026-12-27T18:36:46.498Z
-appium-uiautomator2-server	1f0284fd5c	2026-12-26T20:46:20.755Z
+appium-uiautomator2-server	a0ca058f62	2026-12-28T10:22:00.760Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	98a0e7d622	2026-12-25T23:06:08.362Z
@@ -5474,7 +5474,7 @@ overlayscrollbars-react	a016eebe3d	2026-11-28T01:43:37Z
 oxc-parser	379e6570b1	2026-12-22T00:22:59.829Z
 oxc-resolver	e071c57d27	2026-12-23T09:21:58.650Z
 oxc-transform-react	379e6570b1	2026-12-21T20:46:46.800Z
-oxlint-plugin-eslint	4e8bd505a7	2026-12-21T19:11:42.864Z
+oxlint-plugin-eslint	8b5e3f5cf2	2026-12-28T10:09:27.247Z
 oxlint-plugin-react-doctor	c274c456a9	2026-12-01T11:14:26Z
 oxlint-tsgolint	e28f2f9989	2026-12-17T23:25:22.243Z
 p-all	9a34bce565	2026-11-28T01:43:37Z
@@ -6393,7 +6393,7 @@ stream	5bab216e70	2026-11-28T01:43:37Z
 stream-array	0fff78a841	2026-11-28T01:43:37Z
 stream-browserify	ada7a57f4e	2026-11-28T01:43:37Z
 stream-cache	5c98550de0	2026-11-28T01:43:37Z
-stream-chat	97b1f3f5bb	2026-12-28T10:01:31.221Z
+stream-chat	64f1fb8183	2026-12-28T10:22:12.384Z
 stream-chat-expo	8420939f87	2026-11-28T01:43:37Z
 stream-chopper	246b46aea8	2026-11-28T01:43:37Z
 stream-collector	05a4b223f2	2026-11-28T01:43:37Z
@@ -6534,7 +6534,7 @@ tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
 tailwindcss	c56ed5e70a	2026-12-09T17:40:28.892Z
 takumi-js	a94e19f495	2026-12-28T06:26:27.038Z
-takumi-pdf	0e733c5a70	2026-12-28T06:22:23.089Z
+takumi-pdf	9ab6da05d4	2026-12-28T11:11:19.315Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
 tap	08d0acaa3f	2026-12-15T04:26:47.958Z
 tap-parser	3dff27a4ed	2026-11-28T01:43:37Z

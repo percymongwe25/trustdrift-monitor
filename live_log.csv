@@ -25171,3 +25171,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T11:02:51Z,2026-12-28T10:03:01Z,59.8,@supabase/cli-linux-x64,4.0.0-next.167,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-28T11:02:51Z,2026-12-28T10:20:43Z,42.1,@supabase/cli-linux-x64,3.9.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-28T11:02:51Z,2026-12-28T10:41:51Z,21.0,@supabase/cli-linux-x64,4.0.0-next.168,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T11:32:46Z,2026-12-28T09:56:30Z,96.3,@supabase/cli-linux-x64-musl,3.9.0-beta.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:46Z,2026-12-28T09:59:56Z,92.8,@supabase/cli-linux-x64-musl,4.0.0-next.167,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:46Z,2026-12-28T10:21:13Z,71.5,@supabase/cli-linux-x64-musl,3.9.0-beta.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:46Z,2026-12-28T10:41:17Z,51.5,@supabase/cli-linux-x64-musl,4.0.0-next.168,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:47Z,2026-12-28T10:09:27Z,83.3,oxlint-plugin-eslint,1.100.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:47Z,2026-12-28T10:22:00Z,70.8,appium-uiautomator2-server,11.10.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:47Z,2026-12-28T11:10:15Z,22.5,@textlint/markdown-to-ast,16.2.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:47Z,2026-12-28T10:22:12Z,70.6,stream-chat,8.61.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:51Z,2026-12-28T11:02:19Z,30.5,@deepseek-ai/libreoffice-kit,0.3.0,OK,overall,0,1,maint_added,GitHub Actions,True,False,30.0
+2026-12-28T11:32:52Z,2026-12-28T11:10:21Z,22.5,@textlint/source-code-fixer,16.2.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:52Z,2026-12-28T11:10:29Z,22.4,@textlint/textlint-plugin-markdown,16.2.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:52Z,2026-12-28T11:10:48Z,22.1,@textlint/config-loader,16.2.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:52Z,2026-12-28T11:15:20Z,17.5,@microsoft/m365agentstoolkit-cli,1.1.21-alpha.b77d77de19.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-28T11:32:53Z,2026-12-28T11:02:27Z,30.4,@hono/vite-dev-server,0.27.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:53Z,2026-12-28T11:29:52Z,3.0,@clerc/plugin-completions,2.0.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T11:32:54Z,2026-12-28T11:11:19Z,21.6,takumi-pdf,0.23.3,OK,line,0,0,,GitHub Actions,True,True,30.0
