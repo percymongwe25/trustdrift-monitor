@@ -25187,3 +25187,30 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T11:32:53Z,2026-12-28T11:02:27Z,30.4,@hono/vite-dev-server,0.27.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T11:32:53Z,2026-12-28T11:29:52Z,3.0,@clerc/plugin-completions,2.0.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T11:32:54Z,2026-12-28T11:11:19Z,21.6,takumi-pdf,0.23.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:46Z,2026-12-28T11:59:31Z,3.3,@oxc-parser/binding-linux-x64-musl,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:46Z,2026-12-28T11:35:32Z,27.2,adm-zip,0.7.0,OK,overall,0,0,,cthackers,False,False,30.0
+2026-12-28T12:02:46Z,2026-12-28T11:40:23Z,22.4,adm-zip,0.6.2,OK,overall,0,0,,cthackers,False,False,30.0
+2026-12-28T12:02:46Z,2026-12-28T11:58:17Z,4.5,@oxc-parser/binding-linux-arm64-gnu,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:46Z,2026-12-28T11:38:51Z,23.9,html-to-image,2.3.58,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:47Z,2026-12-28T11:45:16Z,17.5,viem,0.0.0-pr-6040-a641297,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:47Z,2026-12-28T11:55:23Z,7.4,viem,0.0.0-pr-6040-e45ab1c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:48Z,2026-12-28T11:14:25Z,48.4,@zip.js/zip.js,2.30.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:48Z,2026-12-28T11:58:43Z,4.1,@oxc-parser/binding-linux-arm64-musl,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:49Z,2026-12-28T11:38:08Z,24.7,@whatwg-node/server,0.13.5-alpha-20261228113517-3bdc72e668585c4b36035b0981b0cb6081cb08d8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:49Z,2026-12-28T11:38:19Z,24.5,@whatwg-node/server,0.13.5-alpha-20261228113629-6554f2e9d4f8a6e9da9e79b5b5dffa95cc6f5748,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:49Z,2026-12-28T11:58:04Z,4.8,@oxc-parser/binding-darwin-arm64,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:50Z,2026-12-28T11:59:34Z,3.3,@oxc-parser/binding-darwin-x64,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:50Z,2026-12-28T12:00:10Z,2.7,@oxc-parser/binding-win32-x64-msvc,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:50Z,2026-12-28T12:02:01Z,0.8,@oxc-parser/binding-wasm32-wasi,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:50Z,2026-12-28T11:59:34Z,3.3,@oxc-parser/binding-win32-arm64-msvc,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:50Z,2026-12-28T11:59:44Z,3.1,@oxc-parser/binding-freebsd-x64,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:50Z,2026-12-28T12:00:03Z,2.8,@oxc-parser/binding-linux-arm-musleabihf,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:51Z,2026-12-28T11:59:23Z,3.5,@oxc-parser/binding-android-arm-eabi,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:51Z,2026-12-28T12:01:27Z,1.4,@oxc-parser/binding-linux-arm-gnueabihf,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:51Z,2026-12-28T11:59:17Z,3.6,@oxc-parser/binding-openharmony-arm64,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:51Z,2026-12-28T11:59:00Z,3.8,@oxc-parser/binding-linux-s390x-gnu,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:51Z,2026-12-28T11:59:29Z,3.4,@oxc-parser/binding-android-arm64,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:51Z,2026-12-28T11:59:43Z,3.1,@oxc-parser/binding-linux-riscv64-gnu,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:51Z,2026-12-28T11:59:35Z,3.3,@oxc-parser/binding-win32-ia32-msvc,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:51Z,2026-12-28T12:00:39Z,2.2,@oxc-parser/binding-linux-ppc64-gnu,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:02:52Z,2026-12-28T12:00:18Z,2.6,@oxc-parser/binding-linux-riscv64-musl,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
