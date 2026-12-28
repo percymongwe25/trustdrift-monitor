@@ -25536,3 +25536,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T18:33:07Z,2026-12-28T17:08:21Z,84.8,@uiw/react-color-slider,2.10.16,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T18:33:07Z,2026-12-28T17:07:38Z,85.5,@uiw/react-color-name,2.10.16,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T18:33:07Z,2026-12-28T17:15:36Z,77.5,@neondatabase/auth-ui,0.5.0-beta,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-28T19:02:52Z,2026-12-28T17:33:14Z,89.6,viem,0.0.0-pr-6052-0d01da6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T19:02:52Z,2026-12-28T17:43:19Z,79.6,viem,0.0.0-pr-6052-1849188,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T19:02:52Z,2026-12-28T17:54:23Z,68.5,viem,0.0.0-pr-6052-148254d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T19:02:55Z,2026-12-28T18:46:21Z,16.6,@nx/eslint-plugin,24.3.0-beta.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T19:02:55Z,2026-12-28T18:11:10Z,51.8,@whatwg-node/server,0.13.5-alpha-20261228180855-306efc3fd17e6221c98b41df8743711d41b28022,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T19:02:56Z,2026-12-28T18:05:09Z,57.8,@typescript-eslint/rule-tester,8.78.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T19:02:56Z,2026-12-28T18:22:02Z,40.9,@typescript-eslint/rule-tester,8.78.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T19:02:57Z,2026-12-28T18:45:50Z,17.1,@nx/webpack,24.3.0-beta.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T19:02:58Z,2026-12-28T19:00:43Z,2.2,@ag-ui/client,1.0.9,OK,line,0,0,,GitHub Actions,True,True,30.0
