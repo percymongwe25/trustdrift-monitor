@@ -25333,3 +25333,19 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T15:02:52Z,2026-12-28T14:43:58Z,18.9,@strapi/typescript-utils,0.0.0-experimental.f305c0cf2c496da9102ba937e8324ff3d1e436c5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T15:02:52Z,2026-12-28T14:10:34Z,52.3,@storybook/tanstack-react,11.1.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T15:02:53Z,2026-12-28T14:09:07Z,53.8,@storybook/angular-vite,11.1.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T15:32:46Z,2026-12-28T15:19:20Z,13.4,@typescript-eslint/typescript-estree,8.77.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T15:32:48Z,2026-12-28T15:19:14Z,13.6,@typescript-eslint/visitor-keys,8.77.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T15:32:49Z,2026-12-28T15:18:56Z,13.9,@typescript-eslint/scope-manager,8.77.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T15:32:49Z,2026-12-28T15:18:40Z,14.1,@typescript-eslint/utils,8.77.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T15:32:50Z,2026-12-28T15:19:02Z,13.8,@typescript-eslint/parser,8.77.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T15:32:51Z,2026-12-28T15:18:47Z,14.1,@typescript-eslint/type-utils,8.77.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T15:32:52Z,2026-12-28T15:19:13Z,13.6,@typescript-eslint/project-service,8.77.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T15:32:52Z,2026-12-28T15:19:49Z,13.0,@typescript-eslint/eslint-plugin,8.77.1-alpha.32,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T15:32:54Z,2026-12-28T14:54:45Z,38.2,oxc-parser,0.165.1,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T15:32:55Z,2026-12-28T15:02:15Z,30.7,needle,4.1.0,OK,line,0,0,,tomas,False,False,30.1
+2026-12-28T15:32:56Z,2026-12-28T14:14:55Z,78.0,react-image,5.0.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.1
+2026-12-28T15:32:56Z,2026-12-28T14:02:35Z,90.4,@kubb/plugin-faker,5.7.0-canary.20261228T140053,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T15:32:58Z,2026-12-28T14:02:34Z,90.4,@kubb/plugin-client,6.10.0-canary.20261228T140053,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T15:32:58Z,2026-12-28T13:51:39Z,101.3,@materializeinc/sql-pretty,26.57.0-dev.0.26193,OK,line,0,0,,def-,False,False,30.1
+2026-12-28T15:32:58Z,2026-12-28T13:52:54Z,100.1,@materializeinc/sql-pretty,26.57.0-dev.0.26194,OK,line,0,0,,def-,False,False,30.1
+2026-12-28T15:33:00Z,2026-12-28T13:34:57Z,118.0,@redocly/mock-server,0.16.0-next.2,OK,overall,0,0,,GitHub Actions,True,False,30.1
