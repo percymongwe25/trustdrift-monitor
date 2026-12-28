@@ -25024,3 +25024,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T04:32:51Z,2026-12-28T04:21:40Z,11.2,@react-native/typescript-config,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-28T04:32:51Z,2026-12-28T04:16:41Z,16.2,@react-native/eslint-config,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-28T04:32:52Z,2026-12-28T04:24:40Z,8.2,react-native-css,0.0.0-nightly.077aebe,OK,line,0,0,,onlydans,False,False,29.8
+2026-12-28T05:02:44Z,2026-12-28T04:16:38Z,46.1,@react-native/dev-middleware,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:02:44Z,2026-12-28T04:19:21Z,43.4,@react-native/debugger-frontend,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:02:45Z,2026-12-28T04:18:41Z,44.1,@react-native/virtualized-lists,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:02:45Z,2026-12-28T04:30:03Z,32.7,react-native,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:00Z,2026-12-28T04:17:46Z,45.2,@react-native/gradle-plugin,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:01Z,2026-12-28T04:17:12Z,45.8,@react-native/community-cli-plugin,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:01Z,2026-12-28T04:17:24Z,45.6,@react-native/debugger-shell,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:01Z,2026-12-28T04:18:43Z,44.3,@react-native/babel-preset,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:03Z,2026-12-28T04:08:44Z,54.3,html-to-image,2.3.52,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:03Z,2026-12-28T04:40:10Z,22.9,html-to-image,2.3.53,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:04Z,2026-12-28T04:19:17Z,43.8,@react-native/metro-babel-transformer,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:04Z,2026-12-28T04:17:04Z,46.0,@react-native/metro-config,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:04Z,2026-12-28T04:17:34Z,45.5,@react-native/asset-utils,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:05Z,2026-12-28T04:17:20Z,45.7,@react-native/jest-preset,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:05Z,2026-12-28T04:05:30Z,57.6,@whatwg-node/server,0.13.5-alpha-20261228040407-f17bf274e75c8a8936261fcb26d5427aa7eb49da,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:05Z,2026-12-28T04:08:49Z,54.3,@whatwg-node/server,0.13.5-alpha-20261228040635-d0232302a069afca29a93a200884ba775a0c3f72,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:05Z,2026-12-28T04:16:39Z,46.4,@whatwg-node/server,0.13.5-alpha-20261228041354-a0b9dd221d50010cceeca657ed68ca3b595eea01,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:05Z,2026-12-28T04:18:33Z,44.5,@whatwg-node/server,0.13.5-alpha-20261228041621-f9564f87f95043b299aebb1c94825396a0e23fea,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:05Z,2026-12-28T04:19:07Z,44.0,@whatwg-node/server,0.13.5-alpha-20261228041724-31d61c84ee51007e954cdd3a78c307aa79d6f325,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T05:03:05Z,2026-12-28T04:35:33Z,27.5,@whatwg-node/server,0.13.5-alpha-20261228043409-043ae60f9451ec01aaee0fd9d1403c1b496db274,OK,line,0,0,,GitHub Actions,True,True,29.9
