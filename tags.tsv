@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	0ea0ff21a8	2026-12-27T01:16:02.041Z
-@ckeditor/ckeditor5-format-painter	0ea0ff21a8	2026-12-27T01:16:44.108Z
+@ckeditor/ckeditor5-format-painter	910b0b4de5	2026-12-28T01:16:03.477Z
 @ckeditor/ckeditor5-image	0ea0ff21a8	2026-12-27T01:14:31.515Z
 @ckeditor/ckeditor5-markdown-gfm	0ea0ff21a8	2026-12-27T01:15:11.832Z
 @ckeditor/ckeditor5-remove-format	0ea0ff21a8	2026-12-27T01:16:58.552Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	5e8c10514b	2026-12-27T06:16:10.454Z
+@materializeinc/sql-pretty	c377c4198e	2026-12-28T00:05:35.135Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -2597,9 +2597,9 @@
 @tsparticles/shape-image	2d6b40b5d9	2026-11-27T08:52:51Z
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
 @turbo/darwin-64	9de1dcf856	2026-12-27T07:42:13.654Z
-@turbo/darwin-arm64	9de1dcf856	2026-12-27T07:41:49.634Z
+@turbo/darwin-arm64	27f035d007	2026-12-28T01:04:49.147Z
 @turbo/linux-64	9de1dcf856	2026-12-27T07:42:29.592Z
-@turbo/linux-arm64	9de1dcf856	2026-12-27T07:44:37.109Z
+@turbo/linux-arm64	27f035d007	2026-12-28T01:04:36.817Z
 @turbo/windows-64	9de1dcf856	2026-12-27T07:43:44.033Z
 @turbo/windows-arm64	9de1dcf856	2026-12-27T07:42:50.999Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
@@ -4091,7 +4091,7 @@ eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
 eslint-config-standard	ed8744433b	2026-11-27T18:37:23Z
 eslint-config-standard-jsx	2fac17364a	2026-11-27T18:37:23Z
-eslint-config-turbo	b4882eed72	2026-12-27T07:44:22.157Z
+eslint-config-turbo	f59ed86f77	2026-12-28T01:05:03.665Z
 eslint-config-universe	fb253037da	2026-12-09T22:11:37.221Z
 eslint-config-xo	6a5a71c0f3	2026-12-12T22:46:41.461Z
 eslint-config-xo-react	410c6d5e26	2026-11-27T18:37:23Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	ca5cc9137a	2026-11-27T18:37:23Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	b4882eed72	2026-12-27T07:43:16.896Z
+eslint-plugin-turbo	f59ed86f77	2026-12-28T01:05:49.990Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	1501c9c42c	2026-12-13T15:50:14.762Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z
@@ -6671,10 +6671,10 @@ ttest	1e2a2dc6ff	2026-11-28T01:43:37Z
 ttl	551f503d8e	2026-11-28T01:43:37Z
 tunnel	84ecd06228	2026-11-28T01:43:37Z
 tunnel-agent	cca4616641	2026-11-28T01:43:37Z
-turbo	bc2753962d	2026-12-27T07:43:31.925Z
+turbo	a1bb68e691	2026-12-28T01:05:13.175Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
-turbo-ignore	b4882eed72	2026-12-27T07:42:33.226Z
+turbo-ignore	f59ed86f77	2026-12-28T01:05:05.645Z
 turbo-linux-64	365fe55447	2026-11-28T01:43:37Z
 turbo-linux-arm64	365fe55447	2026-11-29T01:35:38Z
 turbo-windows-64	365fe55447	2026-11-28T01:43:37Z
@@ -6700,7 +6700,7 @@ typedarray-to-buffer	1e2a2dc6ff	2026-11-29T01:35:38Z
 typedoc	c7b974e517	2026-11-28T01:43:37Z
 typedoc-plugin-coverage	67b5029d59	2026-11-28T01:43:37Z
 typedoc-plugin-frontmatter	8f2c3a0da1	2026-11-28T01:43:37Z
-typedoc-plugin-markdown	751b30e1cd	2026-11-28T01:43:37Z
+typedoc-plugin-markdown	6c58823fff	2026-12-28T00:51:50.472Z
 typesafe-path	7752b9f2a2	2026-11-28T01:43:37Z
 typescript	465fea4f5b	2026-12-17T21:07:07.951Z
 typescript-auto-import-cache	3e74d16c8d	2026-11-28T01:43:37Z
