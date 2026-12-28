@@ -25738,3 +25738,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T23:02:58Z,2026-12-28T22:21:55Z,41.0,@turbo/windows-64,2.11.18,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-28T23:02:58Z,2026-12-28T22:22:23Z,40.6,@turbo/darwin-64,2.11.18,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-28T23:02:58Z,2026-12-28T22:22:03Z,40.9,@turbo/windows-arm64,2.11.18,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T23:33:01Z,2026-12-28T23:20:37Z,12.4,ast-types,0.17.0-rc.0,OK,overall,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T23:33:01Z,2026-12-28T21:41:00Z,112.0,@angular/fire,22.0.1-canary.20261228212720.sha-26db816,OK,line,0,0,,google-wombot,False,False,30.3
+2026-12-28T23:33:03Z,2026-12-28T21:38:53Z,114.2,@whatwg-node/cookie-store,0.3.1-alpha-20261228213640-5905df98cf81787a1129fbb4312ce7a9de530bd7,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T23:33:04Z,2026-12-28T22:00:08Z,92.9,@kubb/plugin-faker,5.7.0-canary.20261228T215737,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T23:33:05Z,2026-12-28T22:00:39Z,92.4,@kubb/plugin-client,6.10.0-canary.20261228T215738,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T23:33:06Z,2026-12-28T23:32:04Z,1.0,react-native-screens,4.32.0-nightly-20261228-668e37b01,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T23:33:07Z,2026-12-28T22:55:42Z,37.4,html-to-image,2.3.68,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T23:33:07Z,2026-12-28T23:27:07Z,6.0,viem,0.0.0-720f92ffdfc6d319944932fad74be1b1a65feb73,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T23:33:08Z,2026-12-28T22:21:49Z,71.3,@turbo/linux-arm64,2.11.18,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T23:33:09Z,2026-12-28T22:21:37Z,71.5,eslint-plugin-turbo,2.11.18,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T23:33:09Z,2026-12-28T22:15:48Z,77.3,@astrojs/runtime,0.1.6,OK,line,0,0,,GitHub Actions,True,True,30.3
