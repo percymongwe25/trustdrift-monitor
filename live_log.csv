@@ -25130,3 +25130,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T09:15:56Z,2026-12-28T08:12:58Z,63.0,@storybook/addon-a11y,11.1.1,OK,line,0,0,,GitHub Actions,True,True,13.0
 2026-12-28T09:16:01Z,2026-12-28T08:57:34Z,18.4,html-to-image,2.3.56,OK,line,0,0,,GitHub Actions,True,True,13.0
 2026-12-28T09:16:01Z,2026-12-28T08:14:12Z,61.8,eslint-plugin-storybook,11.1.1,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-28T09:32:44Z,2026-12-28T08:13:27Z,79.3,@storybook/builder-webpack5,11.1.1,OK,line,0,0,,GitHub Actions,True,True,17.0
+2026-12-28T09:32:49Z,2026-12-28T08:12:48Z,80.0,vite-plugin-storybook-nextjs,11.1.1,OK,line,0,0,,GitHub Actions,True,True,17.0
+2026-12-28T09:32:49Z,2026-12-28T08:14:37Z,78.2,@storybook/preset-react-webpack,11.1.1,OK,line,0,0,,GitHub Actions,True,True,17.0
+2026-12-28T09:32:51Z,2026-12-28T09:29:47Z,3.1,@remotion/renderer,4.0.552,OK,line,0,0,,jonny,False,False,17.0
+2026-12-28T09:32:53Z,2026-12-28T09:30:43Z,2.2,@remotion/bundler,4.0.552,OK,line,0,0,,jonny,False,False,17.0
+2026-12-28T09:32:55Z,2026-12-28T09:29:08Z,3.8,@remotion/web-renderer,4.0.552,OK,line,0,0,,jonny,False,False,17.0
+2026-12-28T09:32:55Z,2026-12-28T09:29:23Z,3.5,@remotion/studio-server,4.0.552,OK,line,0,0,,jonny,False,False,17.0
+2026-12-28T09:32:56Z,2026-12-28T08:10:17Z,82.7,@iconify-json/simple-icons,1.2.108,OK,line,0,0,,cyberalien,False,False,17.0
+2026-12-28T09:32:57Z,2026-12-28T09:04:33Z,28.4,vega-time,3.3.5,OK,line,0,0,,hydrosquall,False,False,17.0
+2026-12-28T09:32:57Z,2026-12-28T09:04:40Z,28.3,vega-loader,5.1.7,OK,line,0,0,,hydrosquall,False,False,17.0
+2026-12-28T09:32:57Z,2026-12-28T09:05:06Z,27.9,vega-scale,8.1.7,OK,line,0,0,,hydrosquall,False,False,17.0
+2026-12-28T09:32:58Z,2026-12-28T09:05:36Z,27.4,vega-format,2.1.7,OK,line,0,0,,hydrosquall,False,False,17.0
+2026-12-28T09:32:58Z,2026-12-28T09:04:59Z,28.0,vega-canvas,2.0.2,OK,overall,0,0,,hydrosquall,False,False,17.0
