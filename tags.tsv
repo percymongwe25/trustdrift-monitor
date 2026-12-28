@@ -471,7 +471,7 @@
 @bundle-stats/plugin-webpack-validate	6da32ada2e	2026-12-16T00:06:21.121Z
 @bundled-es-modules/cookie	8ba95b50ef	2026-11-27T05:00:24Z
 @bundled-es-modules/tough-cookie	54cb2f2d8b	2026-11-29T01:35:38Z
-@buoy-gg/highlight-updates	2334bc2a18	2026-12-24T20:06:28.578Z
+@buoy-gg/highlight-updates	5e63a5d9d6	2026-12-28T02:04:27.061Z
 @bytedance/doudian-open-cli	7367370aeb	2026-11-29T01:35:38Z
 @c15t/astro	e741a01051	2026-11-27T05:00:24Z
 @c15t/nextjs	4a256a8f07	2026-12-23T12:50:30.110Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	72af3635f2	2026-12-28T00:00:54.178Z
+html-to-image	c88c0bfe88	2026-12-28T02:18:58.330Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z

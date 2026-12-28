@@ -24991,3 +24991,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T01:53:11Z,2026-12-28T01:14:02Z,39.2,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261228.0,OK,line,0,0,,CircleCI,True,False,20.4
 2026-12-28T01:53:12Z,2026-12-28T01:14:32Z,38.7,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261228.0,OK,line,0,0,,CircleCI,True,False,20.4
 2026-12-28T01:53:13Z,2026-12-28T01:05:26Z,47.8,@turbo/windows-arm64,2.11.18-canary.9,OK,line,0,0,,GitHub Actions,True,True,20.4
+2026-12-28T02:32:45Z,2026-12-28T02:04:27Z,28.3,@buoy-gg/highlight-updates,7.0.120,OK,line,0,0,,lovesworking,False,False,27.2
+2026-12-28T02:32:45Z,2026-12-28T02:18:58Z,13.8,html-to-image,2.3.50,OK,line,0,0,,GitHub Actions,True,True,27.2
