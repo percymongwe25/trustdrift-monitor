@@ -24955,3 +24955,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-27T23:32:44Z,2026-12-27T23:18:59Z,13.7,@stryker-mutator/typescript-checker,10.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T23:32:44Z,2026-12-27T23:08:38Z,24.1,verdaccio,9.0.0-next-9.52,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-27T23:32:51Z,2026-12-27T23:07:46Z,25.1,@verdaccio/logger,9.0.0-next-9.52,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:02:44Z,2026-12-27T23:56:05Z,6.7,@next/eslint-plugin-next,16.6.0-canary.38,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:02:45Z,2026-12-27T23:55:51Z,6.9,eslint-config-next,16.6.0-canary.38,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:02:46Z,2026-12-27T22:11:53Z,110.9,@kubb/plugin-faker,5.7.0-canary.20261227T220849,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:02:46Z,2026-12-27T23:48:48Z,14.0,@kubb/plugin-faker,5.7.0-canary.20261227T234706,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:02:47Z,2026-12-27T22:14:22Z,108.4,@kubb/plugin-client,6.10.0-canary.20261227T220850,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:02:47Z,2026-12-27T23:53:39Z,9.1,@kubb/plugin-client,6.10.0-canary.20261227T234707,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:02:48Z,2026-12-27T23:28:20Z,34.5,@cornerstonejs/dicom-image-loader,6.0.0-beta.43,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:02:49Z,2026-12-27T23:31:33Z,31.3,html-to-image,2.3.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:02:49Z,2026-12-28T00:00:54Z,1.9,html-to-image,2.3.49,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:02:49Z,2026-12-27T23:18:38Z,44.2,@stryker-mutator/api,10.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:02:49Z,2026-12-27T23:58:10Z,4.7,@next/bundle-analyzer,16.6.0-canary.38,OK,line,0,0,,GitHub Actions,True,True,30.0
