@@ -25047,3 +25047,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T05:32:46Z,2026-12-28T05:19:36Z,13.2,playwright,1.67.0-alpha-2026-12-28,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-28T05:32:47Z,2026-12-28T05:19:10Z,13.6,@playwright/test,1.67.0-alpha-2026-12-28,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-28T05:32:49Z,2026-12-28T04:34:05Z,58.7,ng-mocks,14.19.0,OK,line,0,0,,satantime,False,False,30.1
+2026-12-28T06:32:46Z,2026-12-28T06:21:57Z,10.8,@turbo/darwin-arm64,2.11.18-canary.10,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T06:32:46Z,2026-12-28T06:23:12Z,9.6,turbo-ignore,2.11.18-canary.10,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T06:32:47Z,2026-12-28T06:23:00Z,9.8,eslint-config-turbo,2.11.18-canary.10,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T06:32:47Z,2026-12-28T06:22:25Z,10.4,@turbo/windows-64,2.11.18-canary.10,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T06:32:47Z,2026-12-28T06:21:45Z,11.0,@turbo/darwin-64,2.11.18-canary.10,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T06:32:48Z,2026-12-28T06:23:32Z,9.3,@takumi-rs/core,2.24.2,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T06:32:49Z,2026-12-28T06:21:24Z,11.4,@shopify/cli,0.0.0-nightly-20261228061559,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T06:33:11Z,2026-12-28T06:22:34Z,10.6,@turbo/windows-arm64,2.11.18-canary.10,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T06:33:12Z,2026-12-28T06:23:14Z,10.0,@takumi-rs/wasm,2.24.2,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T06:33:12Z,2026-12-28T06:26:27Z,6.8,takumi-js,2.24.2,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T06:33:12Z,2026-12-28T05:45:50Z,47.4,@renovatebot/base-image,14.24.6,OK,line,0,0,,GitHub Actions,True,True,29.7
