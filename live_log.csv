@@ -25419,3 +25419,24 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T16:03:22Z,2026-12-28T14:45:18Z,78.1,@oxc-parser/binding-win32-ia32-msvc,0.165.1,OK,overall,0,0,,GitHub Actions,True,True,30.2
 2026-12-28T16:03:22Z,2026-12-28T14:46:52Z,76.5,@oxc-parser/binding-linux-ppc64-gnu,0.165.1,OK,overall,0,0,,GitHub Actions,True,True,30.2
 2026-12-28T16:03:22Z,2026-12-28T14:49:02Z,74.3,@oxc-parser/binding-linux-riscv64-musl,0.165.1,OK,overall,0,0,,GitHub Actions,True,True,30.2
+2026-12-28T16:32:46Z,2026-12-28T16:09:01Z,23.7,@typescript-eslint/types,8.77.1-alpha.35,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:46Z,2026-12-28T16:08:24Z,24.4,@typescript-eslint/typescript-estree,8.77.1-alpha.35,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:48Z,2026-12-28T16:09:39Z,23.2,@typescript-eslint/visitor-keys,8.77.1-alpha.35,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:48Z,2026-12-28T16:09:51Z,23.0,@typescript-eslint/scope-manager,8.77.1-alpha.35,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:49Z,2026-12-28T16:08:55Z,23.9,@typescript-eslint/utils,8.77.1-alpha.35,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:49Z,2026-12-28T16:08:34Z,24.2,@typescript-eslint/parser,8.77.1-alpha.35,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:50Z,2026-12-28T16:09:01Z,23.8,@typescript-eslint/type-utils,8.77.1-alpha.35,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:51Z,2026-12-28T16:10:08Z,22.7,@typescript-eslint/project-service,8.77.1-alpha.35,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:51Z,2026-12-28T16:10:43Z,22.1,@typescript-eslint/eslint-plugin,8.77.1-alpha.35,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:52Z,2026-12-28T16:08:56Z,23.9,typescript-eslint,8.77.1-alpha.35,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:53Z,2026-12-28T16:04:34Z,28.3,ast-types,0.16.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:53Z,2026-12-28T16:28:29Z,4.4,@sentry/server-utils,10.78.3,OK,line,0,0,,sentry-bot,False,False,29.9
+2026-12-28T16:32:53Z,2026-12-28T14:40:56Z,112.0,@depot/cli,0.0.1-cli.2.103.56,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:53Z,2026-12-28T16:09:05Z,23.8,@prisma/management-api-sdk,1.129.0,OK,line,0,0,,GitHub Actions,True,False,29.9
+2026-12-28T16:32:54Z,2026-12-28T16:26:04Z,6.8,@sentry/angular,10.78.3,OK,line,0,0,,sentry-bot,False,False,29.9
+2026-12-28T16:32:54Z,2026-12-28T16:28:02Z,4.9,@sentry/react-router,10.78.3,OK,line,0,0,,sentry-bot,False,False,29.9
+2026-12-28T16:32:55Z,2026-12-28T16:21:59Z,10.9,@dynamic-labs/sdk-api-core,0.262.0,OK,overall,0,0,,GitHub Actions,True,False,29.9
+2026-12-28T16:32:55Z,2026-12-28T15:15:09Z,77.8,@strapi/logger,0.0.0-experimental.1376888544315a4da2b220b6b4b7d08879b48a3e,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:55Z,2026-12-28T15:57:14Z,35.7,@strapi/logger,0.0.0-experimental.282ca76a84dbf668f01c60c008a89fe257458a30,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:55Z,2026-12-28T15:15:08Z,77.8,@strapi/typescript-utils,0.0.0-experimental.1376888544315a4da2b220b6b4b7d08879b48a3e,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T16:32:55Z,2026-12-28T15:55:13Z,37.7,@strapi/typescript-utils,0.0.0-experimental.282ca76a84dbf668f01c60c008a89fe257458a30,OK,line,0,0,,GitHub Actions,True,True,29.9
