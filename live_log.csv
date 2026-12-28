@@ -25012,3 +25012,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T03:32:48Z,2026-12-28T02:39:40Z,53.1,@intlify/unplugin-vue-i18n,11.3.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T03:32:48Z,2026-12-28T02:40:55Z,51.9,@intlify/unplugin-vue-i18n,12.0.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T03:32:49Z,2026-12-28T03:27:43Z,5.1,remix-utils,11.1.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T04:03:00Z,2026-12-28T03:44:25Z,18.6,@asamuzakjp/css-color,8.1.1,OK,overall,0,0,,asamuzakjp,False,False,30.3
+2026-12-28T04:03:01Z,2026-12-28T03:59:50Z,3.2,@genspark/cli,1.16.11,OK,line,0,0,,kira.mainfunc.ai,False,False,30.3
+2026-12-28T04:03:01Z,2026-12-28T03:38:18Z,24.7,@whatwg-node/server,0.13.5-alpha-20261228033503-cabd568a7d503e28641f1245e52cdafdb23ac47e,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T04:03:01Z,2026-12-28T03:56:23Z,6.6,@whatwg-node/server,0.13.5-alpha-20261228035451-eba55f5c40b8d4825b6269632d68c9d3b9a2e9d2,OK,line,0,0,,GitHub Actions,True,True,30.3
