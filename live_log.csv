@@ -25058,3 +25058,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T06:33:12Z,2026-12-28T06:23:14Z,10.0,@takumi-rs/wasm,2.24.2,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-28T06:33:12Z,2026-12-28T06:26:27Z,6.8,takumi-js,2.24.2,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-28T06:33:12Z,2026-12-28T05:45:50Z,47.4,@renovatebot/base-image,14.24.6,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T07:02:55Z,2026-12-28T06:24:09Z,38.8,turbo,2.11.18-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-28T07:02:57Z,2026-12-28T06:22:06Z,40.9,@turbo/linux-64,2.11.18-canary.10,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-28T07:02:57Z,2026-12-28T06:22:23Z,40.6,takumi-pdf,0.23.2,OK,overall,0,0,,GitHub Actions,True,True,30.2
