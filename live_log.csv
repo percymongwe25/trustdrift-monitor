@@ -25016,3 +25016,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T04:03:01Z,2026-12-28T03:59:50Z,3.2,@genspark/cli,1.16.11,OK,line,0,0,,kira.mainfunc.ai,False,False,30.3
 2026-12-28T04:03:01Z,2026-12-28T03:38:18Z,24.7,@whatwg-node/server,0.13.5-alpha-20261228033503-cabd568a7d503e28641f1245e52cdafdb23ac47e,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-28T04:03:01Z,2026-12-28T03:56:23Z,6.6,@whatwg-node/server,0.13.5-alpha-20261228035451-eba55f5c40b8d4825b6269632d68c9d3b9a2e9d2,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T04:32:49Z,2026-12-28T04:20:05Z,12.7,@react-native/normalize-colors,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-28T04:32:50Z,2026-12-28T04:21:26Z,11.4,@react-native/codegen,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-28T04:32:50Z,2026-12-28T04:17:38Z,15.2,@react-native/js-polyfills,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-28T04:32:50Z,2026-12-28T04:16:17Z,16.6,@react-native/babel-plugin-codegen,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-28T04:32:51Z,2026-12-28T04:16:46Z,16.1,@react-native/eslint-plugin,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-28T04:32:51Z,2026-12-28T04:21:40Z,11.2,@react-native/typescript-config,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-28T04:32:51Z,2026-12-28T04:16:41Z,16.2,@react-native/eslint-config,0.90.0-nightly-20261228-487484e8c,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-28T04:32:52Z,2026-12-28T04:24:40Z,8.2,react-native-css,0.0.0-nightly.077aebe,OK,line,0,0,,onlydans,False,False,29.8
