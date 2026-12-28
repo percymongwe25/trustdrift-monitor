@@ -24966,3 +24966,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T00:02:49Z,2026-12-28T00:00:54Z,1.9,html-to-image,2.3.49,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T00:02:49Z,2026-12-27T23:18:38Z,44.2,@stryker-mutator/api,10.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T00:02:49Z,2026-12-27T23:58:10Z,4.7,@next/bundle-analyzer,16.6.0-canary.38,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T00:33:19Z,2026-12-27T23:55:16Z,38.1,@next/env,16.6.0-canary.38,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T00:33:20Z,2026-12-28T00:05:07Z,28.2,next,16.6.0-canary.38,OK,line,0,0,,GitHub Actions,True,True,30.3
