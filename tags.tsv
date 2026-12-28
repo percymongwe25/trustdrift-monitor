@@ -1601,9 +1601,9 @@
 @nuxt/vite-server	c0738a5a04	2026-12-23T22:10:18.764Z
 @nuxtjs/eslint-config	aa2e535413	2026-11-29T01:35:38Z
 @nuxtjs/eslint-module	f97c2cc858	2026-11-27T05:00:24Z
-@nx/angular	51e763552d	2026-12-24T20:41:07.311Z
+@nx/angular	890b25518b	2026-12-28T16:46:22.064Z
 @nx/eslint-plugin	890b25518b	2026-12-28T16:44:34.602Z
-@nx/webpack	51e763552d	2026-12-24T20:38:47.839Z
+@nx/webpack	890b25518b	2026-12-28T16:45:25.244Z
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
@@ -2045,8 +2045,8 @@
 @sanity-labs/groq-wasm	a573a96489	2026-12-22T16:34:37.193Z
 @sanity/bifur-client	80145a1128	2026-11-29T01:35:38Z
 @sanity/blueprints-parser	d55890442d	2026-12-03T15:00:47Z
-@sanity/cli	60b53841a9	2026-12-22T21:13:27.417Z
-@sanity/cli-core	f4d78508a7	2026-12-22T21:11:48.826Z
+@sanity/cli	179cfd0bd2	2026-12-28T16:34:17.711Z
+@sanity/cli-core	4e5d719d2a	2026-12-28T16:34:13.054Z
 @sanity/client	643a013508	2026-12-04T12:39:48Z
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
 @sanity/color-input	0b67053b84	2026-12-22T17:09:52.258Z
@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	0316e369fa	2026-12-28T17:13:44.935Z
 @typescript-eslint/project-service	5f316cb8f4	2026-12-28T17:14:25.862Z
-@typescript-eslint/rule-tester	a5d9b72178	2026-12-28T15:54:27.714Z
+@typescript-eslint/rule-tester	42b5166ebe	2026-12-28T17:13:52.741Z
 @typescript-eslint/scope-manager	2460881d4c	2026-12-28T17:13:37.911Z
 @typescript-eslint/type-utils	172f6f88f2	2026-12-28T17:13:53.237Z
 @typescript-eslint/types	2460881d4c	2026-12-28T17:12:30.151Z
@@ -6794,7 +6794,7 @@ util	06cf1c6058	2026-11-28T01:43:37Z
 util-deprecate	63498e83a9	2026-11-29T01:35:38Z
 utile	b3a51962bf	2026-11-29T01:35:38Z
 utility-types	464e519480	2026-11-29T01:35:38Z
-utilium	3826af8bd2	2026-12-14T20:08:04.346Z
+utilium	18927a6d14	2026-12-28T17:19:40.472Z
 uuid	1954530fb9	2026-11-29T01:35:38Z
 uuid-by-string	90147a7ff5	2026-12-04T22:04:17Z
 uuid-mongodb	ada7a57f4e	2026-12-18T17:06:58.367Z

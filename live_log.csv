@@ -25477,3 +25477,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T17:32:57Z,2026-12-28T16:44:34Z,48.4,@nx/eslint-plugin,24.2.0-canary.20261228-1678f26,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T17:32:58Z,2026-12-28T17:24:57Z,8.0,juice,12.3.1,OK,line,0,0,,cossssmin,False,False,29.9
 2026-12-28T17:32:58Z,2026-12-28T16:03:52Z,89.1,@whatwg-node/server,0.13.5-alpha-20261228160227-2ad12f306c688af8603f9b9fcec3d637642043aa,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T18:02:43Z,2026-12-28T16:08:41Z,114.0,@typescript-eslint/rule-tester,8.77.1-alpha.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T18:02:43Z,2026-12-28T17:08:06Z,54.6,@typescript-eslint/rule-tester,8.78.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T18:02:43Z,2026-12-28T17:13:52Z,48.9,@typescript-eslint/rule-tester,8.78.1-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T18:02:44Z,2026-12-28T16:45:25Z,77.3,@nx/webpack,24.2.0-canary.20261228-1678f26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T18:02:45Z,2026-12-28T16:17:46Z,105.0,@sanity/cli,8.44.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T18:02:45Z,2026-12-28T16:34:17Z,88.5,@sanity/cli,8.45.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T18:02:57Z,2026-12-28T17:19:40Z,43.3,utilium,3.17.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T18:02:58Z,2026-12-28T16:46:22Z,76.6,@nx/angular,24.2.0-canary.20261228-1678f26,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T18:02:59Z,2026-12-28T16:34:13Z,88.8,@sanity/cli-core,3.21.0,OK,line,0,0,,GitHub Actions,True,True,30.0
