@@ -24968,3 +24968,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T00:02:49Z,2026-12-27T23:58:10Z,4.7,@next/bundle-analyzer,16.6.0-canary.38,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T00:33:19Z,2026-12-27T23:55:16Z,38.1,@next/env,16.6.0-canary.38,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-28T00:33:20Z,2026-12-28T00:05:07Z,28.2,next,16.6.0-canary.38,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-28T01:02:44Z,2026-12-27T23:56:09Z,66.6,verdaccio,6.11.6,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T01:02:54Z,2026-12-28T00:31:20Z,31.6,@renovatebot/base-image,14.24.3,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T01:02:55Z,2026-12-28T00:17:14Z,45.7,react-native-audio-api,1.1.0-nightly-b13f69c-20261228,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-28T01:02:55Z,2026-12-28T00:57:38Z,5.3,@vue/apollo-composable,5.0.0-beta.2,OK,line,0,0,,akryum,False,False,29.7
+2026-12-28T01:02:55Z,2026-12-28T00:24:39Z,38.3,@angular/fire,22.0.1-canary.20261226213419.sha-fdf50d9,OK,line,0,0,,google-wombot,False,False,29.7

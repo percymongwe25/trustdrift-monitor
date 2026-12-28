@@ -127,7 +127,7 @@
 @angular/compiler-cli	4dcf4035e1	2026-12-17T18:43:33.800Z
 @angular/core	4dcf4035e1	2026-12-17T18:42:36.318Z
 @angular/elements	933532543a	2026-12-17T18:42:06.216Z
-@angular/fire	2bca5a6a45	2026-12-19T12:01:48.689Z
+@angular/fire	e1fb802f32	2026-12-28T00:24:39.692Z
 @angular/forms	4dcf4035e1	2026-12-17T18:43:10.149Z
 @angular/google-maps	0bd90414f2	2026-12-23T15:23:06.530Z
 @angular/language-service	4dcf4035e1	2026-12-17T18:43:12.217Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	2202b09262	2026-12-21T11:22:55.379Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	380e3930c3	2026-12-27T16:41:03.176Z
+@renovatebot/base-image	62324891d6	2026-12-28T00:31:20.145Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -3022,7 +3022,7 @@
 @vue-leaflet/vue-leaflet	d2d5f293eb	2026-11-27T08:52:51Z
 @vue-macros/common	e936cbdfb2	2026-12-23T11:13:09.916Z
 @vue-macros/short-vmodel	b712dd6c9c	2026-11-27T08:52:51Z
-@vue/apollo-composable	3a12f18f07	2026-11-29T01:35:38Z
+@vue/apollo-composable	0c07f210a0	2026-12-28T00:57:38.673Z
 @vue/babel-helper-vue-jsx-merge-props	315464c71e	2026-11-27T08:52:51Z
 @vue/babel-plugin-jsx	a95aa20735	2026-11-27T08:52:51Z
 @vue/babel-plugin-resolve-type	ada7a57f4e	2026-11-27T08:52:51Z
@@ -5885,7 +5885,7 @@ react-native	608c5182cf	2026-12-27T04:07:22.602Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
-react-native-audio-api	aaac1fc672	2026-12-27T00:16:58.590Z
+react-native-audio-api	2740117129	2026-12-28T00:17:14.959Z
 react-native-base64	7752b9f2a2	2026-11-28T01:43:37Z
 react-native-builder-bob	3299f1800a	2026-12-20T20:22:32.448Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z
@@ -6828,7 +6828,7 @@ vega-scale	abc7a09f56	2026-12-26T01:30:15.513Z
 vega-time	38d8394c98	2026-12-26T01:30:12.990Z
 velite	273db6c343	2026-11-28T01:43:37Z
 velocityjs	1f79afc252	2026-11-28T01:43:37Z
-verdaccio	30c93634ee	2026-12-27T23:08:38.229Z
+verdaccio	be742fae33	2026-12-27T23:56:09.777Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
