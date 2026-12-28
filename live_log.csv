@@ -25569,3 +25569,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T20:02:52Z,2026-12-28T19:34:53Z,28.0,@astryxdesign/cli,0.7.37-canary.g9f624f5,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T20:02:54Z,2026-12-28T19:53:57Z,8.9,@aws-sdk/util-create-request,3.972.54,OK,line,0,0,,aws-sdk-bot,False,False,29.9
 2026-12-28T20:02:54Z,2026-12-28T19:48:18Z,14.6,@eslint-zod/utils,9.0.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T20:15:38Z,2026-12-28T19:55:50Z,19.8,@aws-sdk/token-providers,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,12.9
+2026-12-28T20:15:41Z,2026-12-28T19:51:57Z,23.7,@aws-sdk/credential-provider-http,3.973.3,OK,line,0,0,,aws-sdk-bot,False,False,12.9
+2026-12-28T20:15:41Z,2026-12-28T19:53:54Z,21.8,@aws-sdk/credential-provider-sso,3.974.3,OK,line,0,0,,aws-sdk-bot,False,False,12.9
+2026-12-28T20:15:41Z,2026-12-28T19:53:39Z,22.0,@aws-sdk/client-s3,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,12.9
+2026-12-28T20:15:46Z,2026-12-28T19:54:27Z,21.3,@aws-sdk/util-endpoints,3.996.65,OK,line,0,0,,aws-sdk-bot,False,False,12.9
+2026-12-28T20:15:46Z,2026-12-28T19:56:25Z,19.4,@aws-sdk/region-config-resolver,3.972.70,OK,line,0,0,,aws-sdk-bot,False,False,12.9
+2026-12-28T20:15:46Z,2026-12-28T20:00:43Z,15.1,turbo,2.11.18-canary.12,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-28T20:15:48Z,2026-12-28T19:52:57Z,22.9,@aws-sdk/dsql-signer,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,12.9
+2026-12-28T20:15:49Z,2026-12-28T19:21:51Z,54.0,@angular/fire,22.0.1-canary.20261228191054.sha-5e92d5f,OK,line,0,0,,google-wombot,False,False,12.9
+2026-12-28T20:15:50Z,2026-12-28T19:35:40Z,40.2,@whatwg-node/cookie-store,0.3.1-alpha-20261228193416-87eef68961a0dea2dcbcafd408892f6e0ed32d5f,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-28T20:15:50Z,2026-12-28T19:38:29Z,37.4,@whatwg-node/cookie-store,0.3.1-alpha-20261228193617-6eb889b1ce888241ac5741e58fda37578cd19f00,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-28T20:15:50Z,2026-12-28T20:11:47Z,4.1,@kubb/plugin-faker,5.7.0-canary.20261228T200922,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-28T20:15:51Z,2026-12-28T20:10:57Z,4.9,@kubb/plugin-client,6.10.0-canary.20261228T200922,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-28T20:15:52Z,2026-12-28T19:34:16Z,41.6,@cornerstonejs/dicom-image-loader,6.0.0-beta.44,OK,line,0,0,,GitHub Actions,True,True,12.9
