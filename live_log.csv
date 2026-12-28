@@ -25583,3 +25583,95 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T20:15:50Z,2026-12-28T20:11:47Z,4.1,@kubb/plugin-faker,5.7.0-canary.20261228T200922,OK,line,0,0,,GitHub Actions,True,True,12.9
 2026-12-28T20:15:51Z,2026-12-28T20:10:57Z,4.9,@kubb/plugin-client,6.10.0-canary.20261228T200922,OK,line,0,0,,GitHub Actions,True,True,12.9
 2026-12-28T20:15:52Z,2026-12-28T19:34:16Z,41.6,@cornerstonejs/dicom-image-loader,6.0.0-beta.44,OK,line,0,0,,GitHub Actions,True,True,12.9
+2026-12-28T20:32:42Z,2026-12-28T20:05:44Z,27.0,@typescript-eslint/types,8.78.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:42Z,2026-12-28T20:09:48Z,22.9,@typescript-eslint/types,8.78.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:42Z,2026-12-28T20:16:03Z,16.7,@typescript-eslint/types,8.78.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:43Z,2026-12-28T20:06:17Z,26.4,@typescript-eslint/typescript-estree,8.78.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:43Z,2026-12-28T20:12:52Z,19.8,@typescript-eslint/typescript-estree,8.78.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:43Z,2026-12-28T20:14:52Z,17.8,@typescript-eslint/typescript-estree,8.78.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:44Z,2026-12-28T20:07:12Z,25.5,@typescript-eslint/visitor-keys,8.78.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:44Z,2026-12-28T20:11:14Z,21.5,@typescript-eslint/visitor-keys,8.78.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:44Z,2026-12-28T20:17:39Z,15.1,@typescript-eslint/visitor-keys,8.78.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:45Z,2026-12-28T20:07:24Z,25.3,@typescript-eslint/scope-manager,8.78.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:45Z,2026-12-28T20:10:26Z,22.3,@typescript-eslint/scope-manager,8.78.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:45Z,2026-12-28T20:15:49Z,16.9,@typescript-eslint/scope-manager,8.78.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:45Z,2026-12-28T20:06:08Z,26.6,@typescript-eslint/utils,8.78.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:45Z,2026-12-28T20:10:12Z,22.5,@typescript-eslint/utils,8.78.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:45Z,2026-12-28T20:16:25Z,16.3,@typescript-eslint/utils,8.78.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:46Z,2026-12-28T20:07:00Z,25.8,@typescript-eslint/parser,8.78.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:46Z,2026-12-28T20:10:11Z,22.6,@typescript-eslint/parser,8.78.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:46Z,2026-12-28T20:16:28Z,16.3,@typescript-eslint/parser,8.78.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:48Z,2026-12-28T20:08:06Z,24.7,@typescript-eslint/type-utils,8.78.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:48Z,2026-12-28T20:10:36Z,22.2,@typescript-eslint/type-utils,8.78.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:48Z,2026-12-28T20:15:32Z,17.3,@typescript-eslint/type-utils,8.78.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:48Z,2026-12-28T20:06:40Z,26.1,@typescript-eslint/project-service,8.78.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:48Z,2026-12-28T20:13:46Z,19.0,@typescript-eslint/project-service,8.78.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:48Z,2026-12-28T20:18:38Z,14.2,@typescript-eslint/project-service,8.78.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:49Z,2026-12-28T20:06:46Z,26.1,@typescript-eslint/eslint-plugin,8.78.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:49Z,2026-12-28T20:12:19Z,20.5,@typescript-eslint/eslint-plugin,8.78.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:49Z,2026-12-28T20:15:43Z,17.1,@typescript-eslint/eslint-plugin,8.78.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:50Z,2026-12-28T20:07:51Z,25.0,typescript-eslint,8.78.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:50Z,2026-12-28T20:11:23Z,21.4,typescript-eslint,8.78.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:50Z,2026-12-28T20:16:49Z,16.0,typescript-eslint,8.78.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:51Z,2026-12-28T19:52:35Z,40.3,@aws-sdk/util-user-agent-node,3.973.82,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:32:51Z,2026-12-28T19:53:43Z,39.1,@aws-sdk/middleware-logger,3.972.66,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:32:51Z,2026-12-28T19:53:57Z,38.9,@aws-sdk/util-user-agent-browser,3.972.67,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:32:52Z,2026-12-28T18:47:04Z,105.8,@materializeinc/sql-pretty,26.57.0-dev.0.26195,OK,line,0,0,,def-,False,False,17.1
+2026-12-28T20:32:52Z,2026-12-28T19:57:52Z,35.0,@aws-sdk/client-secrets-manager,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:32:55Z,2026-12-28T19:56:09Z,36.8,@aws-sdk/client-sqs,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:32:56Z,2026-12-28T19:53:57Z,39.0,@aws-sdk/util-format-url,3.972.68,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:32:56Z,2026-12-28T19:56:22Z,36.6,@aws-sdk/client-lambda,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:32:57Z,2026-12-28T19:53:39Z,39.3,@aws-sdk/client-dynamodb,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:32:57Z,2026-12-28T20:25:39Z,7.3,eslint-plugin-jest,29.18.15,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:58Z,2026-12-28T19:57:59Z,35.0,@aws-sdk/client-cognito-identity,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:32:59Z,2026-12-28T20:01:59Z,31.0,@aws-sdk/client-ssm,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:32:59Z,2026-12-28T19:37:07Z,55.9,html-to-image,2.3.65,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:32:59Z,2026-12-28T19:56:14Z,36.8,@aws-sdk/client-kms,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:00Z,2026-12-28T19:59:20Z,33.7,@aws-sdk/client-sesv2,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:00Z,2026-12-28T19:56:47Z,36.2,@aws-sdk/client-cloudwatch-logs,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:00Z,2026-12-28T19:55:10Z,37.8,@aws-sdk/client-cloudwatch,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:00Z,2026-12-28T19:56:35Z,36.4,@aws-sdk/client-cloudfront,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:01Z,2026-12-28T19:58:26Z,34.6,@aws-sdk/client-sns,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:01Z,2026-12-28T19:55:38Z,37.4,@aws-sdk/client-ecs,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:01Z,2026-12-28T20:00:02Z,33.0,@aws-sdk/client-sso-oidc,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:01Z,2026-12-28T19:57:00Z,36.0,@aws-sdk/client-cognito-identity-provider,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:02Z,2026-12-28T19:56:13Z,36.8,@aws-sdk/client-iam,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:02Z,2026-12-28T19:58:42Z,34.3,@aws-sdk/client-ec2,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:02Z,2026-12-28T19:57:45Z,35.3,@turbo/linux-arm64,2.11.18-canary.12,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:02Z,2026-12-28T20:01:51Z,31.2,@aws-sdk/client-ses,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:02Z,2026-12-28T19:56:28Z,36.6,@aws-sdk/client-firehose,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:03Z,2026-12-28T19:53:23Z,39.7,@aws-sdk/rds-signer,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:03Z,2026-12-28T19:57:54Z,35.1,@aws-sdk/client-eventbridge,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:03Z,2026-12-28T19:55:08Z,37.9,@aws-sdk/client-ecr,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:04Z,2026-12-28T19:54:59Z,38.1,@nx/eslint-plugin,24.3.0-canary.20261228-9845cf9,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:04Z,2026-12-28T19:23:01Z,70.1,@whatwg-node/server,0.13.5-alpha-20261228191745-ce288f0a04c629ac4dfa287acc781027b3926520,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:04Z,2026-12-28T19:36:02Z,57.0,@whatwg-node/server,0.13.5-alpha-20261228193416-87eef68961a0dea2dcbcafd408892f6e0ed32d5f,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:04Z,2026-12-28T19:37:40Z,55.4,@whatwg-node/server,0.13.5-alpha-20261228193617-6eb889b1ce888241ac5741e58fda37578cd19f00,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:04Z,2026-12-28T20:27:16Z,5.8,@whatwg-node/server,0.13.5-alpha-20261228202201-ef3466323f4e790acf033645750a9669bfd37f01,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:05Z,2026-12-28T19:56:35Z,36.5,@aws-sdk/client-cloudformation,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:05Z,2026-12-28T19:58:51Z,34.2,@aws-sdk/client-sfn,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:06Z,2026-12-28T19:56:38Z,36.5,@aws-sdk/client-kinesis,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:06Z,2026-12-28T20:00:30Z,32.6,eslint-plugin-turbo,2.11.18-canary.12,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:06Z,2026-12-28T19:47:31Z,45.6,@openclaw/brave-plugin,2026.12.24-beta.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:07Z,2026-12-28T20:00:06Z,33.0,@aws-sdk/client-rds,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:07Z,2026-12-28T20:06:34Z,26.5,@typescript-eslint/rule-tester,8.78.1-alpha.3,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:07Z,2026-12-28T20:11:08Z,22.0,@typescript-eslint/rule-tester,8.78.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:07Z,2026-12-28T20:16:34Z,16.5,@typescript-eslint/rule-tester,8.78.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:07Z,2026-12-28T19:58:06Z,35.0,@aws-sdk/client-scheduler,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:08Z,2026-12-28T19:54:15Z,38.9,@aws-sdk/client-bedrock,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:08Z,2026-12-28T19:59:52Z,33.3,@aws-sdk/client-personalize-events,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:08Z,2026-12-28T19:12:34Z,80.6,eslint-plugin-jest-dom,5.12.7,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:08Z,2026-12-28T19:53:28Z,39.7,@nx/webpack,24.3.0-canary.20261228-9845cf9,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:09Z,2026-12-28T19:53:33Z,39.6,@aws-sdk/client-athena,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:09Z,2026-12-28T19:03:47Z,89.4,@ag-ui/encoder,1.0.9,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:10Z,2026-12-28T19:54:09Z,39.0,@aws-sdk/client-api-gateway,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:10Z,2026-12-28T19:52:58Z,40.2,@aws-sdk/middleware-sdk-api-gateway,3.972.42,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:10Z,2026-12-28T19:54:35Z,38.6,@aws-sdk/client-acm,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:10Z,2026-12-28T19:56:39Z,36.5,@aws-sdk/client-eks,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:11Z,2026-12-28T20:00:36Z,32.6,@turbo/darwin-arm64,2.11.18-canary.12,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:11Z,2026-12-28T19:56:39Z,36.5,@aws-sdk/client-kendra,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:11Z,2026-12-28T19:55:17Z,37.9,@aws-sdk/client-codebuild,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:11Z,2026-12-28T19:58:45Z,34.4,turbo-ignore,2.11.18-canary.12,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:11Z,2026-12-28T19:57:26Z,35.8,@nx/angular,24.3.0-canary.20261228-9845cf9,OK,line,0,0,,GitHub Actions,True,True,17.1
+2026-12-28T20:33:12Z,2026-12-28T19:55:40Z,37.5,@aws-sdk/client-cloudtrail,3.1198.0,OK,line,0,0,,aws-sdk-bot,False,False,17.1
+2026-12-28T20:33:13Z,2026-12-28T19:59:33Z,33.7,eslint-config-turbo,2.11.18-canary.12,OK,line,0,0,,GitHub Actions,True,True,17.1
