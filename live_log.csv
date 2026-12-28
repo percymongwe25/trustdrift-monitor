@@ -25214,3 +25214,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T12:02:51Z,2026-12-28T11:59:35Z,3.3,@oxc-parser/binding-win32-ia32-msvc,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T12:02:51Z,2026-12-28T12:00:39Z,2.2,@oxc-parser/binding-linux-ppc64-gnu,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T12:02:52Z,2026-12-28T12:00:18Z,2.6,@oxc-parser/binding-linux-riscv64-musl,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T12:32:42Z,2026-12-28T12:07:34Z,25.1,oxc-parser,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T12:32:42Z,2026-12-28T12:03:20Z,29.4,@oxc-parser/binding-linux-x64-gnu,0.165.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T12:32:42Z,2026-12-28T11:32:37Z,60.1,@react-three/postprocessing,3.2.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T12:32:43Z,2026-12-28T11:38:26Z,54.3,hyperframes,0.10.80,OK,line,0,0,,GitHub Actions,True,True,29.9

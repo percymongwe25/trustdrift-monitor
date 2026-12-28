@@ -1697,7 +1697,7 @@
 @oxc-parser/binding-linux-riscv64-gnu	d36cd24d1e	2026-12-28T11:59:43.804Z
 @oxc-parser/binding-linux-riscv64-musl	d36cd24d1e	2026-12-28T12:00:18.801Z
 @oxc-parser/binding-linux-s390x-gnu	d36cd24d1e	2026-12-28T11:59:00.929Z
-@oxc-parser/binding-linux-x64-gnu	379e6570b1	2026-12-22T00:17:52.806Z
+@oxc-parser/binding-linux-x64-gnu	d36cd24d1e	2026-12-28T12:03:20.565Z
 @oxc-parser/binding-linux-x64-musl	d36cd24d1e	2026-12-28T11:59:31.044Z
 @oxc-parser/binding-openharmony-arm64	d36cd24d1e	2026-12-28T11:59:17.564Z
 @oxc-parser/binding-wasm32-wasi	d36cd24d1e	2026-12-28T12:02:01.863Z
@@ -1922,7 +1922,7 @@
 @react-stately/utils	5ed186f015	2026-11-27T08:52:51Z
 @react-three/drei	61196dfe04	2026-12-03T18:11:36Z
 @react-three/fiber	83edc04a25	2026-12-06T14:44:47Z
-@react-three/postprocessing	304b066dc7	2026-11-27T08:52:51Z
+@react-three/postprocessing	48aaa5b816	2026-12-28T11:32:37.099Z
 @react-three/test-renderer	bcf2d09f51	2026-12-06T14:44:07Z
 @react-types/button	50c077b98a	2026-11-29T01:35:38Z
 @react-types/checkbox	bf974879ab	2026-11-29T01:35:38Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	e8e18de671	2026-12-21T08:12:34.338Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	2be2bb3d28	2026-12-27T15:05:07.980Z
+hyperframes	07b81c1f9e	2026-12-28T11:38:26.109Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	8b5e3f5cf2	2026-12-25T08:21:28.285Z
@@ -5471,7 +5471,7 @@ os-filter-obj	0ff4cd303a	2026-11-28T01:43:37Z
 outdent	69ec026f6f	2026-11-28T01:43:37Z
 output-file-sync	8ba95b50ef	2026-11-28T01:43:37Z
 overlayscrollbars-react	a016eebe3d	2026-11-28T01:43:37Z
-oxc-parser	379e6570b1	2026-12-22T00:22:59.829Z
+oxc-parser	d36cd24d1e	2026-12-28T12:07:34.949Z
 oxc-resolver	e071c57d27	2026-12-23T09:21:58.650Z
 oxc-transform-react	379e6570b1	2026-12-21T20:46:46.800Z
 oxlint-plugin-eslint	8b5e3f5cf2	2026-12-28T10:09:27.247Z
