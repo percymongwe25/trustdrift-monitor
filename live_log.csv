@@ -25231,3 +25231,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T13:02:48Z,2026-12-28T12:45:04Z,17.7,html-to-image,2.3.59,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T13:33:00Z,2026-12-28T13:17:26Z,15.6,fast-json-stringify,8.0.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-28T13:33:00Z,2026-12-28T13:17:36Z,15.4,fast-json-stringify,7.4.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T14:02:50Z,2026-12-28T13:44:19Z,18.5,adm-zip,0.7.2,OK,overall,0,0,,cthackers,False,False,30.1
+2026-12-28T14:02:50Z,2026-12-28T13:56:07Z,6.7,needle,3.5.3,OK,line,0,0,,tomas,False,False,30.1
+2026-12-28T14:02:50Z,2026-12-28T13:56:29Z,6.4,needle,4.0.1,OK,overall,0,0,,tomas,False,False,30.1
+2026-12-28T14:02:51Z,2026-12-28T12:34:33Z,88.3,flmngr,2.0.22,OK,line,0,0,,dmitriy-komarov,False,False,30.1
+2026-12-28T14:02:51Z,2026-12-28T12:43:01Z,79.8,@angular-eslint/bundled-angular-compiler,22.9.1-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:51Z,2026-12-28T12:43:45Z,79.1,@angular-eslint/eslint-plugin,22.9.1-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:52Z,2026-12-28T12:43:46Z,79.1,@angular-eslint/eslint-plugin-template,22.9.1-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:53Z,2026-12-28T12:03:24Z,119.5,@whatwg-node/server,0.13.5-alpha-20261228120101-b9528118706a2ac06287768d01327e553422fc4e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:53Z,2026-12-28T12:20:32Z,102.4,@whatwg-node/server,0.13.5-alpha-20261228121807-370b8873e87f5ba1a34090adc7765abf441ed2f8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:53Z,2026-12-28T12:33:50Z,89.0,@whatwg-node/server,0.13.5-alpha-20261228122926-e90ba8dc82f38053224304ec13509201693b567a,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:54Z,2026-12-28T12:42:34Z,80.3,@angular-eslint/utils,22.9.1-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:55Z,2026-12-28T12:42:34Z,80.3,@angular-eslint/template-parser,22.9.1-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:55Z,2026-12-28T12:43:32Z,79.4,@angular-eslint/builder,22.9.1-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:56Z,2026-12-28T12:42:49Z,80.1,@angular-eslint/schematics,22.9.1-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:57Z,2026-12-28T12:44:27Z,78.5,angular-eslint,22.9.1-alpha.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:58Z,2026-12-28T12:59:29Z,63.5,@aws-amplify/auth,6.22.1-unstable-cafdbdc-20261228125426,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:02:59Z,2026-12-28T12:57:56Z,65.1,@aws-amplify/api-graphql,4.10.4-unstable-cafdbdc-20261228125426,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:03:01Z,2026-12-28T12:57:26Z,65.6,@aws-amplify/api-rest,4.7.3-unstable-cafdbdc-20261228125426,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T14:03:01Z,2026-12-28T12:57:25Z,65.6,@aws-amplify/api,6.4.5-unstable-cafdbdc-20261228125426,OK,line,0,0,,GitHub Actions,True,True,30.1
