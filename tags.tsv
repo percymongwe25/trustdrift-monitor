@@ -4303,7 +4303,7 @@ fast-formula-parser	637799285c	2026-11-29T01:35:38Z
 fast-json-parse	8a9376301d	2026-11-27T18:37:23Z
 fast-json-patch	10b0e1f922	2026-12-26T22:46:03.641Z
 fast-json-stable-stringify	1acd5deb30	2026-11-27T18:37:23Z
-fast-json-stringify	201d651eae	2026-12-25T22:05:27.786Z
+fast-json-stringify	9723e20770	2026-12-28T13:17:36.698Z
 fast-jwt	3a661c09cc	2026-12-10T11:24:53.094Z
 fast-png	9d856d435e	2026-11-27T18:37:23Z
 fast-stream-to-buffer	b642f7bd9c	2026-11-27T18:37:23Z
