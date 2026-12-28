@@ -1262,8 +1262,8 @@
 @koa/router	a93f2d592b	2026-12-19T23:52:51.975Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	2a86222f43	2026-12-28T14:02:34.311Z
-@kubb/plugin-faker	4831b1e0d7	2026-12-28T14:02:35.166Z
+@kubb/plugin-client	89d056135d	2026-12-28T16:39:34.281Z
+@kubb/plugin-faker	f82fb33f5d	2026-12-28T16:39:35.379Z
 @kubernetes/client-node	b9661705b7	2026-12-15T16:57:08.993Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -4384,7 +4384,7 @@ follow-redirects	88094522d0	2026-11-29T01:35:38Z
 foreachasync	2cb92278a5	2026-11-29T01:35:38Z
 fork-stream	31f857e27b	2026-11-29T01:35:38Z
 fork-ts-checker-webpack-plugin	25048eacaa	2026-12-27T13:17:06.831Z
-form-data-encoder	8f4770fd37	2026-11-29T01:35:38Z
+form-data-encoder	26269812bf	2026-12-28T16:37:22.764Z
 format	05a4b223f2	2026-11-29T01:35:38Z
 format-si-prefix	35a3e69dd0	2026-11-27T18:37:23Z
 format-si-unit	0b8f76cd6d	2026-11-27T18:37:23Z
@@ -6287,7 +6287,7 @@ shuffle-array	05a4b223f2	2026-11-28T01:43:37Z
 signal-exit	4703c59602	2026-11-28T01:43:37Z
 signal-promise	8a9376301d	2026-11-28T01:43:37Z
 signale	315464c71e	2026-11-28T01:43:37Z
-simli-client	234ed9807b	2026-11-28T01:43:37Z
+simli-client	9237664d18	2026-12-28T16:07:02.077Z
 simple-concat	05a4b223f2	2026-11-28T01:43:37Z
 simple-lru-cache	5c98550de0	2026-11-28T01:43:37Z
 simple-markdown	f7825f48a8	2026-11-28T01:43:37Z
@@ -6637,7 +6637,7 @@ trpc-cli	24980c6456	2026-11-28T01:43:37Z
 true-case-path	5ad5df61e6	2026-11-28T01:43:37Z
 truncate-json	246b46aea8	2026-11-28T01:43:37Z
 truncate-utf8-bytes	63498e83a9	2026-11-28T01:43:37Z
-ts-api-utils	79b3197407	2026-11-29T01:35:38Z
+ts-api-utils	ab17fc1e0d	2026-12-28T16:50:52.683Z
 ts-config-single-spa	547c0ab471	2026-11-28T01:43:37Z
 ts-debounce	9a34bce565	2026-11-29T01:35:38Z
 ts-deepmerge	9d856d435e	2026-11-28T01:43:37Z

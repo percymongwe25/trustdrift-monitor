@@ -25440,3 +25440,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T16:32:55Z,2026-12-28T15:57:14Z,35.7,@strapi/logger,0.0.0-experimental.282ca76a84dbf668f01c60c008a89fe257458a30,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T16:32:55Z,2026-12-28T15:15:08Z,77.8,@strapi/typescript-utils,0.0.0-experimental.1376888544315a4da2b220b6b4b7d08879b48a3e,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-28T16:32:55Z,2026-12-28T15:55:13Z,37.7,@strapi/typescript-utils,0.0.0-experimental.282ca76a84dbf668f01c60c008a89fe257458a30,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-28T17:02:54Z,2026-12-28T16:46:03Z,16.8,ts-api-utils,3.0.0-rc.2,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T17:02:54Z,2026-12-28T16:50:52Z,12.0,ts-api-utils,2.5.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T17:02:54Z,2026-12-28T16:37:22Z,25.5,form-data-encoder,4.1.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.1
+2026-12-28T17:02:54Z,2026-12-28T16:39:35Z,23.3,@kubb/plugin-faker,5.7.0-canary.20261228T163701,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T17:02:55Z,2026-12-28T16:39:34Z,23.3,@kubb/plugin-client,6.10.0-canary.20261228T163702,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-28T17:02:55Z,2026-12-28T16:07:02Z,55.9,simli-client,3.2.1,OK,line,0,0,,polarpenguin,False,False,30.1
