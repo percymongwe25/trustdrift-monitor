@@ -25143,3 +25143,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T09:32:57Z,2026-12-28T09:05:06Z,27.9,vega-scale,8.1.7,OK,line,0,0,,hydrosquall,False,False,17.0
 2026-12-28T09:32:58Z,2026-12-28T09:05:36Z,27.4,vega-format,2.1.7,OK,line,0,0,,hydrosquall,False,False,17.0
 2026-12-28T09:32:58Z,2026-12-28T09:04:59Z,28.0,vega-canvas,2.0.2,OK,overall,0,0,,hydrosquall,False,False,17.0
+2026-12-28T10:02:46Z,2026-12-28T09:31:44Z,31.0,verdaccio,7.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-28T10:02:53Z,2026-12-28T10:01:31Z,1.4,stream-chat,9.56.2,OK,line,0,0,,GitHub Actions,True,True,30.0
