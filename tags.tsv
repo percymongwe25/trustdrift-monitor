@@ -680,7 +680,7 @@
 @ctrl/tinycolor	d1c4991a7f	2026-12-28T17:02:58.803Z
 @cubejs-backend/api-gateway	ba1994e54c	2026-11-27T17:12:53Z
 @cubejs-backend/server	ba1994e54c	2026-11-27T17:13:12Z
-@cubejs-client/core	ad3cb3ecd8	2026-12-27T04:11:35.604Z
+@cubejs-client/core	98ed67b625	2026-12-29T07:34:21.860Z
 @cucumber/gherkin	e297191238	2026-12-19T18:11:14.337Z
 @currents/mcp	c3651a1299	2026-11-27T05:00:24Z
 @cush/relative	b642f7bd9c	2026-11-27T05:00:24Z
@@ -4439,7 +4439,7 @@ get-source	45af723e65	2026-11-27T18:37:23Z
 get-stdin	10ec22d2f7	2026-11-27T18:37:23Z
 get-stream	2118dc9761	2026-11-27T18:37:23Z
 get-tsconfig	e87b2708f1	2026-12-18T01:29:51.311Z
-get-uri	31b516564e	2026-12-29T01:21:59.083Z
+get-uri	c1e39675aa	2026-12-29T07:34:42.465Z
 get-uv-event-loop-napi-h	e1f5b0ca88	2026-11-27T18:37:23Z
 getopts	25e75b9266	2026-11-27T18:37:23Z
 git-config-path	0ff4cd303a	2026-11-27T18:37:23Z
@@ -4634,7 +4634,7 @@ http-vary	7b736f5fec	2026-12-22T00:54:47.062Z
 http-z	8c5e74d4fb	2026-11-27T18:37:23Z
 http2-proxy	4c555a2d51	2026-11-27T18:37:23Z
 http_ece	d6dc4b8c41	2026-12-17T10:44:30.512Z
-https-proxy-agent	62ccbc88dc	2026-12-26T10:14:31.225Z
+https-proxy-agent	9c4c062123	2026-12-29T07:45:14.264Z
 httpxy	66a60f5c9d	2026-11-27T18:37:23Z
 httpyac	faad89fdbb	2026-11-27T18:37:23Z
 humanize-string	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -5118,7 +5118,7 @@ math-random	8ba95b50ef	2026-11-27T18:37:23Z
 math.gl	4fc1d353d1	2026-11-27T18:37:23Z
 mathjax	877176bf22	2026-11-27T18:37:23Z
 mathjs	70a7740f1f	2026-11-27T18:37:23Z
-mathlive	677bd6c362	2026-11-27T18:37:23Z
+mathlive	7bbcd0e3cc	2026-12-29T07:32:44.790Z
 mathml-to-latex	b9b0a8a169	2026-11-29T01:35:38Z
 matrix-widget-api	e479e97469	2026-11-29T01:35:38Z
 maxstache	3fc7e1f357	2026-11-29T01:35:38Z
@@ -5498,7 +5498,7 @@ p-throttle	8c5e74d4fb	2026-11-28T01:43:37Z
 p-timeout	e20a6a5ecf	2026-11-28T01:43:37Z
 p-try	ada7a57f4e	2026-11-28T01:43:37Z
 p-waterfall	ada7a57f4e	2026-11-28T01:43:37Z
-pac-proxy-agent	c2a8037eef	2026-12-29T01:19:36.634Z
+pac-proxy-agent	e70a1a3e63	2026-12-29T07:42:46.621Z
 pac-resolver	81c0ec5fec	2026-12-29T01:20:02.637Z
 package-config	db20a940e3	2026-11-29T01:35:38Z
 pad-left	1acd5deb30	2026-11-28T01:43:37Z
@@ -5731,7 +5731,7 @@ proto3-json-serializer	4112fa29ad	2026-12-08T00:20:57Z
 protobufjs	e870a6ece5	2026-11-28T01:43:37Z
 proxy	c366a58e90	2026-12-29T01:20:23.567Z
 proxy-addr	9ea910fb13	2026-11-29T01:35:38Z
-proxy-agent	f76e51cb0c	2026-12-29T01:19:19.523Z
+proxy-agent	205659a177	2026-12-29T07:43:21.391Z
 proxy-agent-negotiate	62c215752a	2026-12-26T10:10:21.838Z
 proxy-chain	81d9d43406	2026-12-28T06:57:21.724Z
 proxy-compare	246b46aea8	2026-11-28T01:43:37Z
