@@ -26304,3 +26304,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T18:58:28Z,2026-12-29T18:47:44Z,10.7,@formatjs/icu-messageformat-parser,3.5.24,OK,line,0,0,,GitHub Actions,True,True,25.7
 2026-12-29T18:58:28Z,2026-12-29T18:56:58Z,1.5,@formatjs/cli,7.0.0,OK,overall,0,0,,GitHub Actions,True,True,25.7
 2026-12-29T18:58:32Z,2026-12-29T18:57:07Z,1.4,eslint-plugin-formatjs,8.6.2,OK,line,0,0,,GitHub Actions,True,True,25.7
+2026-12-29T19:11:00Z,2026-12-29T18:58:03Z,13.0,intl-messageformat,13.1.0,OK,overall,0,0,,GitHub Actions,True,True,12.5
+2026-12-29T19:11:01Z,2026-12-29T18:56:02Z,15.0,@formatjs/cli-lib,11.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.5

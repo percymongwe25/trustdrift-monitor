@@ -1018,7 +1018,7 @@
 @forge/api	7fcba8e5cf	2026-12-29T05:35:37.850Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
 @formatjs/cli	6082d43859	2026-12-29T18:56:58.937Z
-@formatjs/cli-lib	78003847c9	2026-12-22T16:28:27.918Z
+@formatjs/cli-lib	dcf940c42e	2026-12-29T18:56:02.541Z
 @formatjs/icu-messageformat-parser	11d4405490	2026-12-29T18:47:44.689Z
 @formkit/vue	8ba2749a57	2026-11-29T01:35:38Z
 @fortaine/fetch-event-source	68fe4db304	2026-11-27T05:00:24Z
@@ -4694,7 +4694,7 @@ int64-buffer	2b95b3e664	2026-11-29T01:35:38Z
 interpret	05c24e7178	2026-11-27T18:37:23Z
 interweave	b737fe0f7b	2026-11-27T18:37:23Z
 intl-format-cache	1ce7e8eba6	2026-11-27T18:37:23Z
-intl-messageformat	9d429e95ed	2026-12-19T16:35:09.974Z
+intl-messageformat	d1e2e872bb	2026-12-29T18:58:03.881Z
 into-stream	797e5869a2	2026-11-27T18:37:23Z
 invert-color	ada7a57f4e	2026-11-27T18:37:23Z
 ioredis	a795172fb7	2026-12-14T13:33:30.387Z
