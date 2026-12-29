@@ -190,8 +190,8 @@
 @apollo/utils.logger	ada7a57f4e	2026-11-29T01:35:38Z
 @apollo/utils.withrequired	ada7a57f4e	2026-11-27T05:00:24Z
 @appium/base-plugin	9e3147311e	2026-11-27T07:36:42Z
-@appium/logger	1429bdefab	2026-11-27T05:00:24Z
-@appium/tsconfig	79d32c915a	2026-11-29T01:35:38Z
+@appium/logger	7b2826801e	2026-12-29T16:19:47.542Z
+@appium/tsconfig	d564f631f0	2026-12-29T16:21:25.184Z
 @apple/app-store-server-library	1e2a2dc6ff	2026-12-18T22:11:05.410Z
 @applitools/image	52feb3c58c	2026-12-01T11:36:02Z
 @applitools/logger	4797723dd8	2026-12-01T11:36:44Z
@@ -1032,7 +1032,7 @@
 @fullcalendar/interaction	2dfdca3ca6	2026-11-27T05:00:24Z
 @fullcalendar/vue	2dfdca3ca6	2026-11-27T05:00:24Z
 @fullstory/babel-plugin-react-native	a2cc83fc84	2026-11-27T05:00:24Z
-@fumari/image-size	5a1457dcf9	2026-12-26T08:02:20.914Z
+@fumari/image-size	7a5203dff2	2026-12-29T15:34:58.721Z
 @funkit/api-base	c0df97b429	2026-11-27T05:00:24Z
 @gar/promise-retry	8a9376301d	2026-11-27T05:00:24Z
 @gatsbyjs/reach-router	dfccf26693	2026-11-27T05:00:24Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	4554d84c7b	2026-12-28T10:41:51.695Z
-@supabase/cli-linux-x64-musl	4554d84c7b	2026-12-28T10:41:17.351Z
+@supabase/cli-linux-x64	86ed0b3609	2026-12-29T16:09:38.921Z
+@supabase/cli-linux-x64-musl	86ed0b3609	2026-12-29T16:09:57.215Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	60a02b4f2c	2026-12-23T13:20:51.188Z
 @supabase/postgrest-js	d56398f550	2026-12-21T13:10:24.158Z
@@ -3120,7 +3120,7 @@
 @whatwg-node/cookie-store	a00ed18207	2026-12-29T16:30:24.824Z
 @whatwg-node/events	d966508858	2026-11-27T08:52:51Z
 @whatwg-node/promise-helpers	f2ad907c4c	2026-11-27T08:52:51Z
-@whatwg-node/server	7f7351c36e	2026-12-29T15:30:52.274Z
+@whatwg-node/server	fd3e2c6325	2026-12-29T17:02:22.434Z
 @wmhilton/crypto-hash	63498e83a9	2026-11-27T08:52:51Z
 @wojtekmaj/date-utils	3de527eb58	2026-11-27T08:52:51Z
 @wojtekmaj/react-daterange-picker	856ec0bef2	2026-11-27T08:52:51Z
@@ -4375,7 +4375,7 @@ flatted	8e7b3939b0	2026-12-04T19:07:31Z
 flatten-vertex-data	63498e83a9	2026-11-29T01:35:38Z
 flmngr	9bb5c55fd1	2026-12-28T12:34:33.974Z
 floating-vue	d15d30c42d	2026-11-29T01:35:38Z
-flow-parser	c86f2aa739	2026-12-23T22:06:49.577Z
+flow-parser	6f469b0947	2026-12-29T16:48:38.575Z
 flru	63498e83a9	2026-11-29T01:35:38Z
 flush-write-stream	0ff4cd303a	2026-11-29T01:35:38Z
 fn-args	d36d1dd956	2026-11-29T01:35:38Z
@@ -4917,7 +4917,7 @@ jss-plugin-template	7b14629865	2026-11-27T18:37:23Z
 jss-plugin-vendor-prefixer	7b14629865	2026-11-27T18:37:23Z
 jsx-email	0cd4ed481f	2026-11-27T18:37:23Z
 jszip	0e493d250d	2026-11-27T18:37:23Z
-juice	ae545f6e9e	2026-12-28T17:24:57.270Z
+juice	6dfef0645b	2026-12-29T16:29:38.926Z
 junit2json	47ecd3a38e	2026-12-26T12:56:27.246Z
 just-unique	c366a58e90	2026-11-27T18:37:23Z
 jws	292975deb0	2026-11-29T01:35:38Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	7ddcafdfaf	2026-12-18T07:37:46.433Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	013588395b	2026-12-28T10:50:59.913Z
+supabase	b4c9cc457c	2026-12-29T16:13:32.646Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6516,7 +6516,7 @@ svg-pathdata	6a5a71c0f3	2026-11-28T01:43:37Z
 svg.pathmorphing.js	43b379714c	2026-11-28T01:43:37Z
 svgo-loader	db20a940e3	2026-11-28T01:43:37Z
 sw-precache-webpack-plugin	b642f7bd9c	2026-11-28T01:43:37Z
-swagger-client	677fe42e42	2026-11-28T01:43:37Z
+swagger-client	1eb4a9e6c1	2026-12-29T16:11:21.937Z
 swagger-parser	e93e58cfef	2026-11-28T01:43:37Z
 swagger-typescript-api	6bf544bc8a	2026-11-28T01:43:37Z
 swc-loader	58fc342d15	2026-11-28T01:43:37Z
@@ -6655,7 +6655,7 @@ ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
 ts-morph	940e5d4215	2026-12-25T17:10:57.077Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
-ts-proto	22565e8540	2026-12-29T15:12:12.693Z
+ts-proto	1eab015d7c	2026-12-29T15:50:28.086Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
 tsconfig-paths-webpack-plugin	c366a58e90	2026-11-29T01:35:38Z
 tsconfig-to-swcconfig	8fa006f410	2026-11-28T01:43:37Z

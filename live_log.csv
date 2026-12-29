@@ -26222,3 +26222,27 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T16:32:49Z,2026-12-29T15:03:08Z,89.7,@kubb/plugin-client,6.10.0-canary.20261229T150129,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T16:32:49Z,2026-12-29T15:08:47Z,84.0,@kubb/plugin-client,6.9.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T16:32:50Z,2026-12-29T16:07:46Z,25.1,@materializeinc/sql-pretty,26.57.0-dev.0.26200,OK,line,0,0,,def-,False,False,30.0
+2026-12-29T17:02:45Z,2026-12-29T16:48:38Z,14.1,flow-parser,0.354.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:45Z,2026-12-29T16:13:10Z,49.6,supabase,3.9.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:45Z,2026-12-29T16:13:32Z,49.2,supabase,4.0.0-next.169,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:49Z,2026-12-29T16:09:28Z,53.4,@supabase/cli-linux-x64,4.0.0-next.169,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:49Z,2026-12-29T16:09:38Z,53.2,@supabase/cli-linux-x64,3.9.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:50Z,2026-12-29T16:29:38Z,33.2,juice,12.4.0,OK,line,0,0,,cossssmin,False,False,30.0
+2026-12-29T17:02:52Z,2026-12-29T15:39:07Z,83.8,@whatwg-node/server,0.13.5-alpha-20261229153644-a66a00191afa9e6c80a0e9475023a5670e1346e2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:52Z,2026-12-29T16:15:06Z,47.8,@whatwg-node/server,0.13.5-alpha-20261229161050-0379c75615f39f4dfcfb90b3d98fcd0fb72caa13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:52Z,2026-12-29T16:29:57Z,32.9,@whatwg-node/server,0.13.5-alpha-20261229162709-5ec6c65038491d8eab89bde7372bfebd5bf1e205,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:52Z,2026-12-29T16:40:03Z,22.8,@whatwg-node/server,0.13.5-alpha-20261229163813-9b0e0161b64c160706dc25dd7fe35e791a1162e3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:52Z,2026-12-29T16:44:11Z,18.7,@whatwg-node/server,0.13.5-alpha-20261229164247-315125de62d6b84fe3481ba1ac13761c9f539212,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:52Z,2026-12-29T16:53:36Z,9.3,@whatwg-node/server,0.13.5-alpha-20261229165051-06ae1e38ef3fa892939bac8ce69880d559f81268,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:52Z,2026-12-29T16:53:51Z,9.0,@whatwg-node/server,0.13.5-alpha-20261229165132-59a0ecc93767a77be0eed26c2312d957f3fd3cb5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:52Z,2026-12-29T16:58:19Z,4.5,@whatwg-node/server,0.13.5-alpha-20261229165202-d8de43814aa05c454594cd501b73ae79c7239ade,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:52Z,2026-12-29T17:01:21Z,1.5,@whatwg-node/server,0.13.5-alpha-20261229165947-52320e55adb74c15c931256ec14c9c5646f5ceb3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:52Z,2026-12-29T17:02:22Z,0.5,@whatwg-node/server,0.13.5-alpha-20261229165756-31b0a227e8a92119500f8145e4e7d639e3eed430,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:54Z,2026-12-29T15:47:51Z,75.1,ts-proto,2.25.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:54Z,2026-12-29T15:50:28Z,72.4,ts-proto,2.25.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:56Z,2026-12-29T16:09:38Z,53.3,@supabase/cli-linux-x64-musl,3.9.0-beta.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:56Z,2026-12-29T16:09:57Z,53.0,@supabase/cli-linux-x64-musl,4.0.0-next.169,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:56Z,2026-12-29T16:19:47Z,43.1,@appium/logger,3.0.1,OK,line,3,0,att_dropped,GitHub Actions,True,False,30.0
+2026-12-29T17:02:57Z,2026-12-29T15:34:58Z,88.0,@fumari/image-size,0.1.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:02:57Z,2026-12-29T16:11:21Z,51.6,swagger-client,3.39.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-29T17:03:06Z,2026-12-29T16:21:25Z,41.7,@appium/tsconfig,2.0.1,OK,line,3,0,att_dropped,GitHub Actions,True,False,30.0
