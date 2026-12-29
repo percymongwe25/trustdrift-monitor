@@ -26419,3 +26419,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T22:32:47Z,2026-12-29T21:57:51Z,34.9,@astrojs/runtime,0.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T22:32:47Z,2026-12-29T21:02:49Z,90.0,posthtml-render,4.0.1,OK,overall,0,0,,voischev,False,False,30.0
 2026-12-29T22:32:47Z,2026-12-29T21:55:13Z,37.6,ts-proto,2.25.22,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:02:44Z,2026-12-29T22:59:15Z,3.5,appium-uiautomator2-server,11.10.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:02:44Z,2026-12-29T22:12:43Z,50.0,@prismicio/client,7.24.0-pr.527.6d22110,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:02:44Z,2026-12-29T22:20:51Z,41.9,@prismicio/client,7.24.0-canary.2269dcc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:02:44Z,2026-12-29T22:26:58Z,35.8,@prismicio/client,7.24.0-pr.527.9fcacce,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:02:44Z,2026-12-29T22:51:21Z,11.4,@prismicio/client,7.24.0-canary.91d5332,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:02:46Z,2026-12-29T22:45:14Z,17.5,@oh-my-pi/pi-coding-agent,19.9.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:02:51Z,2026-12-29T22:31:32Z,31.3,@whatwg-node/cookie-store,0.3.1-alpha-20261229222847-11640b4e363368a664b7101460c720618609ef19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:02:51Z,2026-12-29T22:50:36Z,12.2,@whatwg-node/cookie-store,0.3.1-alpha-20261229224851-54afdc3216fd8b5d32b3fa9bc4e341089b7ccf32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:02:52Z,2026-12-29T22:19:09Z,43.7,@buoy-gg/highlight-updates,7.0.121,OK,line,0,0,,lovesworking,False,False,30.0

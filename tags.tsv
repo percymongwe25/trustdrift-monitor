@@ -471,7 +471,7 @@
 @bundle-stats/plugin-webpack-validate	440720549f	2026-12-29T14:01:05.930Z
 @bundled-es-modules/cookie	8ba95b50ef	2026-11-27T05:00:24Z
 @bundled-es-modules/tough-cookie	54cb2f2d8b	2026-11-29T01:35:38Z
-@buoy-gg/highlight-updates	5e63a5d9d6	2026-12-28T02:04:27.061Z
+@buoy-gg/highlight-updates	c3d18dbe0e	2026-12-29T22:19:09.853Z
 @bytedance/doudian-open-cli	7367370aeb	2026-11-29T01:35:38Z
 @c15t/astro	e741a01051	2026-11-27T05:00:24Z
 @c15t/nextjs	4a256a8f07	2026-12-23T12:50:30.110Z
@@ -1624,7 +1624,7 @@
 @octokit/rest	3866f77f62	2026-11-29T01:35:38Z
 @octokit/types	f5ced7a1f0	2026-12-05T23:04:45Z
 @odata/parser	d3c7c0323e	2026-11-28T09:41:03Z
-@oh-my-pi/pi-coding-agent	3abeb23a86	2026-12-29T04:23:21.754Z
+@oh-my-pi/pi-coding-agent	80038c3a90	2026-12-29T22:45:14.260Z
 @okta/okta-angular	9d856d435e	2026-11-28T09:41:03Z
 @okta/okta-auth-js	a92e2408fe	2026-11-28T09:41:03Z
 @one-ini/wasm	195efb7492	2026-11-28T09:41:03Z
@@ -1794,7 +1794,7 @@
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	740454f064	2026-12-29T21:35:18.050Z
+@prismicio/client	9a162a8e28	2026-12-29T22:51:21.190Z
 @privy-io/api-types	8246cdd3d5	2026-12-11T16:26:36.348Z
 @privy-io/expo	ac94a4f366	2026-12-18T19:26:26.635Z
 @privy-io/js-sdk-core	1d78bcdd73	2026-12-18T19:25:53.280Z
@@ -3117,7 +3117,7 @@
 @webpack-cli/info	dce049b919	2026-11-27T08:52:51Z
 @webpack-contrib/schema-utils	77523543f5	2026-11-29T01:35:38Z
 @webref/css	1ed5f2f2b1	2026-11-28T14:42:08Z
-@whatwg-node/cookie-store	d5902d8f45	2026-12-29T21:26:41.933Z
+@whatwg-node/cookie-store	31f3ed2e2d	2026-12-29T22:50:36.639Z
 @whatwg-node/events	d966508858	2026-11-27T08:52:51Z
 @whatwg-node/promise-helpers	f2ad907c4c	2026-11-27T08:52:51Z
 @whatwg-node/server	88ef5ac39c	2026-12-29T22:30:19.726Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	daa3f23ceb	2026-12-29T21:20:53.576Z
-appium-uiautomator2-server	ef2cfc3e03	2026-12-29T13:01:26.210Z
+appium-uiautomator2-server	ee1ed53bc7	2026-12-29T22:59:15.772Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	f51bf6461a	2026-12-29T14:52:13.516Z
