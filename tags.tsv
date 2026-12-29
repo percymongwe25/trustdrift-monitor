@@ -596,7 +596,7 @@
 @comunica/actor-function-factory-term-str-uuid	c1e52fa9d2	2026-11-27T13:19:54Z
 @comunica/actor-function-factory-term-uuid	c1e52fa9d2	2026-11-27T13:07:23Z
 @comunica/actor-http-fetch	c1e52fa9d2	2026-11-27T13:09:06Z
-@comunica/actor-http-proxy	93c6c4ad4e	2026-12-19T11:55:41.022Z
+@comunica/actor-http-proxy	feff1d85d2	2026-12-29T06:11:40.401Z
 @comunica/actor-query-operation-path-alt	c1e52fa9d2	2026-11-27T13:07:11Z
 @comunica/actor-query-operation-path-inv	c1e52fa9d2	2026-11-27T13:07:12Z
 @comunica/actor-query-operation-path-link	c1e52fa9d2	2026-11-27T13:07:10Z
@@ -604,7 +604,7 @@
 @comunica/actor-query-operation-path-one-or-more	c1e52fa9d2	2026-11-27T13:07:08Z
 @comunica/actor-query-operation-path-seq	c1e52fa9d2	2026-11-27T13:07:08Z
 @comunica/actor-query-operation-path-zero-or-more	c1e52fa9d2	2026-11-27T13:07:07Z
-@comunica/bus-http	93c6c4ad4e	2026-12-19T11:53:32.989Z
+@comunica/bus-http	feff1d85d2	2026-12-29T05:59:33.372Z
 @comunica/logger-pretty	c1e52fa9d2	2026-11-27T13:18:51Z
 @comunica/utils-iterator	c1e52fa9d2	2026-11-27T13:18:53Z
 @config-plugins/detox	dcf940c42e	2026-11-27T05:00:24Z
@@ -1015,7 +1015,7 @@
 @fluentui/keyboard-key	84ccc78c6f	2026-11-29T01:35:38Z
 @fluentui/react-image	99aa0f3b1c	2026-12-24T05:11:06.842Z
 @fontsource/stix-two-math	d36d1dd956	2026-12-25T16:30:37.416Z
-@forge/api	4548d097d4	2026-12-29T04:43:41.465Z
+@forge/api	7fcba8e5cf	2026-12-29T05:35:37.850Z
 @forge/events	9c5bd949db	2026-11-27T05:00:24Z
 @formatjs/cli	72f745a9fc	2026-12-22T16:24:00.711Z
 @formatjs/cli-lib	78003847c9	2026-12-22T16:28:27.918Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	b8d786f337	2026-12-29T05:22:02.730Z
+html-to-image	33fab59c38	2026-12-29T06:36:08.437Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -6832,7 +6832,7 @@ verdaccio	b6f2984ef5	2026-12-28T09:31:44.983Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	7476623b4a	2026-12-29T02:22:13.438Z
+viem	23b5d6386b	2026-12-29T06:32:19.199Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
