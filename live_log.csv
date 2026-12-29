@@ -26134,3 +26134,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T13:33:07Z,2026-12-29T13:17:10Z,15.9,@deepseek-ai/dsh-experimental-translator,0.4.1-alpha.1,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
 2026-12-29T13:33:07Z,2026-12-29T12:47:57Z,45.2,@rstest/core,1.0.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T13:33:07Z,2026-12-29T13:18:32Z,14.6,@deepseek-ai/dsh-experimental-forge-session,0.4.1-alpha.1,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
+2026-12-29T14:02:43Z,2026-12-29T12:34:57Z,87.8,@whatwg-node/cookie-store,0.3.1-alpha-20261229123212-22126d88cb93c5a4c387c444b0ed809dff1e66b6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:02:43Z,2026-12-29T13:01:34Z,61.2,@whatwg-node/cookie-store,0.3.1-alpha-20261229130012-03dd111ed8010b918ac7249454a7f8bf79c6e094,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:02:44Z,2026-12-29T13:40:10Z,22.6,windmill-client,1.922.2,OK,line,0,0,,GitHub Actions,True,True,30.0
