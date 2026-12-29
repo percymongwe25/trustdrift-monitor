@@ -26306,3 +26306,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T18:58:32Z,2026-12-29T18:57:07Z,1.4,eslint-plugin-formatjs,8.6.2,OK,line,0,0,,GitHub Actions,True,True,25.7
 2026-12-29T19:11:00Z,2026-12-29T18:58:03Z,13.0,intl-messageformat,13.1.0,OK,overall,0,0,,GitHub Actions,True,True,12.5
 2026-12-29T19:11:01Z,2026-12-29T18:56:02Z,15.0,@formatjs/cli-lib,11.0.0,OK,overall,0,0,,GitHub Actions,True,True,12.5
+2026-12-29T19:32:44Z,2026-12-29T18:38:14Z,54.5,@renovatebot/base-image,14.26.4,OK,line,0,0,,GitHub Actions,True,True,21.7
+2026-12-29T19:32:45Z,2026-12-29T19:26:10Z,6.6,@vercel/cli-support,69.11.0-snapshot-e9fe3b8dfa7f,OK,line,0,0,,GitHub Actions,True,False,21.7
+2026-12-29T19:32:45Z,2026-12-29T19:23:10Z,9.6,@whatwg-node/cookie-store,0.3.1-alpha-20261229192055-6a2751e2895e39680f55c4450f190d72e04a6ca2,OK,line,0,0,,GitHub Actions,True,True,21.7
+2026-12-29T19:32:45Z,2026-12-29T19:24:58Z,7.8,@whatwg-node/cookie-store,0.3.1-alpha-20261229192336-4402c6a455f66f99861b25898f777eb9f656da9d,OK,line,0,0,,GitHub Actions,True,True,21.7
+2026-12-29T19:32:45Z,2026-12-29T19:27:35Z,5.2,@whatwg-node/cookie-store,0.3.1-alpha-20261229192550-3109b8a5521f50c83892b0454d5246f67a0b4687,OK,line,0,0,,GitHub Actions,True,True,21.7
+2026-12-29T19:32:46Z,2026-12-29T18:41:01Z,51.7,html-to-image,2.3.80,OK,line,0,0,,GitHub Actions,True,True,21.7
+2026-12-29T19:32:46Z,2026-12-29T18:34:36Z,58.2,viem,0.0.0-pr-6074-4b1009c,OK,line,0,0,,GitHub Actions,True,True,21.7
+2026-12-29T19:32:48Z,2026-12-29T19:22:28Z,10.3,@whatwg-node/server,0.13.5-alpha-20261229192055-6a2751e2895e39680f55c4450f190d72e04a6ca2,OK,line,0,0,,GitHub Actions,True,True,21.7
+2026-12-29T19:32:48Z,2026-12-29T19:25:00Z,7.8,@whatwg-node/server,0.13.5-alpha-20261229192336-4402c6a455f66f99861b25898f777eb9f656da9d,OK,line,0,0,,GitHub Actions,True,True,21.7
+2026-12-29T19:32:48Z,2026-12-29T19:28:45Z,4.1,@whatwg-node/server,0.13.5-alpha-20261229192550-3109b8a5521f50c83892b0454d5246f67a0b4687,OK,line,0,0,,GitHub Actions,True,True,21.7
+2026-12-29T19:32:49Z,2026-12-29T19:01:10Z,31.7,react-intl,13.0.1,OK,overall,0,0,,GitHub Actions,True,True,21.7
