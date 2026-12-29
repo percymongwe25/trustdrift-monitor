@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	133fa329b8	2026-12-29T00:07:27.467Z
+@materializeinc/sql-pretty	a4d4d14618	2026-12-29T03:53:34.524Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	2f48f427b1	2026-12-28T19:47:31.367Z
+@openclaw/brave-plugin	e224d87692	2026-12-29T05:01:19.161Z
 @openclaw/proxyline	830ff5fb74	2026-12-22T22:10:29.985Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -3054,7 +3054,7 @@
 @vue/component-compiler	e1a34bd377	2026-11-29T01:35:38Z
 @vue/component-compiler-utils	4b3291d985	2026-11-27T08:52:51Z
 @vue/composition-api	b51fed414b	2026-11-27T08:52:51Z
-@vue/devtools-api	fc9c360c92	2026-12-11T04:29:10.404Z
+@vue/devtools-api	a2ff0cf2b6	2026-12-29T04:34:29.989Z
 @vue/devtools-core	04fbd1c0ea	2026-11-27T08:52:51Z
 @vue/devtools-shared	04fbd1c0ea	2026-11-27T08:52:51Z
 @vue/eslint-config-airbnb	9d856d435e	2026-11-27T08:52:51Z
@@ -3177,7 +3177,7 @@
 @zip.js/zip.js	a54ec4583e	2026-12-28T13:48:12.806Z
 @zkochan/js-yaml	faccda8d0e	2026-11-27T08:52:51Z
 @zkochan/rimraf	8f45c62e9a	2026-11-27T08:52:51Z
-@zone-eu/mailsplit	f39fca7d27	2026-12-23T16:25:16.825Z
+@zone-eu/mailsplit	9501838098	2026-12-29T04:35:42.801Z
 @zxing/library	8051cc287d	2026-11-27T08:52:51Z
 a-sync-waterfall	05a4b223f2	2026-11-29T01:35:38Z
 abitype	35fef34cb8	2026-11-27T08:52:51Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	8097e51598	2026-12-29T01:42:02.340Z
+html-to-image	15ef4770e4	2026-12-29T03:12:07.323Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -4836,7 +4836,7 @@ jsc-android	a091ddadfa	2026-11-27T18:37:23Z
 jscrypto	4d7fc3b99a	2026-11-27T18:37:23Z
 jsdoc-babel	a0afeacd18	2026-11-27T18:37:23Z
 jsdoc-to-markdown	c2a8037eef	2026-11-27T18:37:23Z
-jsdoc-type-pratt-parser	2f74a72b60	2026-12-27T10:32:35.811Z
+jsdoc-type-pratt-parser	605af2a7c8	2026-12-29T04:55:57.292Z
 jsep	7929ed16dc	2026-11-27T18:37:23Z
 json	dcf940c42e	2026-11-27T18:37:23Z
 json-2-csv	9c12519f3b	2026-12-27T05:52:27.050Z
