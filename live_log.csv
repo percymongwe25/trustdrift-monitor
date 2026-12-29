@@ -26428,3 +26428,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T23:02:51Z,2026-12-29T22:31:32Z,31.3,@whatwg-node/cookie-store,0.3.1-alpha-20261229222847-11640b4e363368a664b7101460c720618609ef19,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T23:02:51Z,2026-12-29T22:50:36Z,12.2,@whatwg-node/cookie-store,0.3.1-alpha-20261229224851-54afdc3216fd8b5d32b3fa9bc4e341089b7ccf32,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T23:02:52Z,2026-12-29T22:19:09Z,43.7,@buoy-gg/highlight-updates,7.0.121,OK,line,0,0,,lovesworking,False,False,30.0
+2026-12-29T23:32:46Z,2026-12-29T22:19:35Z,73.2,@materializeinc/sql-pretty,26.57.0-dev.0.26202,OK,line,0,0,,def-,False,False,30.0
+2026-12-29T23:32:46Z,2026-12-29T22:20:53Z,71.9,@materializeinc/sql-pretty,26.57.0-dev.0.26203,OK,line,0,0,,def-,False,False,30.0
+2026-12-29T23:32:46Z,2026-12-29T23:21:46Z,11.0,@materializeinc/sql-pretty,26.57.0-dev.0.26204,OK,line,0,0,,def-,False,False,30.0
+2026-12-29T23:32:47Z,2026-12-29T23:01:28Z,31.3,@open-pencil/fig,0.20.0-nightly.20261229.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:32:48Z,2026-12-29T22:37:28Z,55.3,@cloudflare/workers-types,5.20261227.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:32:48Z,2026-12-29T22:11:25Z,81.4,bullmq,6.9.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:32:48Z,2026-12-29T22:35:28Z,57.3,html-to-image,2.3.83,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:32:48Z,2026-12-29T22:05:46Z,87.0,@graphql-codegen/typescript,7.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:32:49Z,2026-12-29T22:50:24Z,42.4,@whatwg-node/server,0.13.5-alpha-20261229224851-54afdc3216fd8b5d32b3fa9bc4e341089b7ccf32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T23:32:49Z,2026-12-29T23:22:55Z,9.9,@whatwg-node/server,0.13.5-alpha-20261229232034-53e08b688e205a6f647888d302bfa4c334ad4b74,OK,line,0,0,,GitHub Actions,True,True,30.0
