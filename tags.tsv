@@ -1045,7 +1045,7 @@
 @giphy/js-fetch-api	33e8128e64	2026-11-29T01:35:38Z
 @git-diff-view/file	8459eeb1a2	2026-11-27T05:00:24Z
 @git-diff-view/vue	85c5ca8dfb	2026-11-27T05:00:24Z
-@gitbeaker/core	9a44e49229	2026-12-27T03:14:30.399Z
+@gitbeaker/core	84155fa405	2026-12-29T03:02:30.926Z
 @gitbook/api	728534fe4b	2026-11-27T19:22:59Z
 @github/browserslist-config	b642f7bd9c	2026-11-27T05:00:24Z
 @github/copilot-language-server-darwin-arm64	022787b76e	2026-12-23T05:46:04.593Z
@@ -1358,7 +1358,7 @@
 @markuplint/config-presets	baa4e2354f	2026-11-27T05:00:24Z
 @markuplint/file-resolver	00a1354d6d	2026-11-27T05:00:24Z
 @markuplint/html-parser	1476bd7b9b	2026-11-27T05:00:24Z
-@marsidev/react-turnstile	7498adc58a	2026-12-08T21:35:58.380Z
+@marsidev/react-turnstile	b9b0a8a169	2026-12-29T02:55:20.804Z
 @maschwenk/tsrslint	54cb2f2d8b	2026-11-27T05:00:24Z
 @maskito/angular	2ae322e419	2026-12-09T07:26:07.605Z
 @mastra/clickhouse	a412aba0c3	2026-11-27T15:03:46Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	e8e18de671	2026-12-21T08:12:34.338Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	07b81c1f9e	2026-12-28T11:38:26.109Z
+hyperframes	16147968f6	2026-12-29T02:11:59.551Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	326a1c5a42	2026-12-28T23:50:55.292Z
