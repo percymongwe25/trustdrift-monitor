@@ -26175,3 +26175,22 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T14:33:03Z,2026-12-29T14:10:32Z,22.5,groq,7.2.0-next.84,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T14:33:04Z,2026-12-29T13:53:40Z,39.4,@sentry/rollup-plugin,11.30.0,OK,line,0,0,,sentry-bot,False,False,30.0
 2026-12-29T14:33:04Z,2026-12-29T14:25:57Z,7.1,@mantine/dates,9.9.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:45Z,2026-12-29T14:25:21Z,37.4,@base44/sdk,0.8.74,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:45Z,2026-12-29T13:54:38Z,68.1,@sentry/esbuild-plugin,11.30.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-29T15:02:47Z,2026-12-29T13:36:27Z,86.3,@deepseek-ai/dsh-session-log-export,0.4.1-alpha.1,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
+2026-12-29T15:02:48Z,2026-12-29T13:33:42Z,89.1,@deepseek-ai/dsh-client-ui-permission-presets,0.4.1-alpha.1,OK,line,3,0,publisher_new,GitHub Actions,True,False,30.0
+2026-12-29T15:02:48Z,2026-12-29T13:51:32Z,71.3,@sentry/angular,11.30.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-29T15:02:49Z,2026-12-29T14:52:13Z,10.6,apps,0.0.1-beta.167,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-29T15:02:51Z,2026-12-29T13:54:01Z,68.8,@sentry/react-router,11.30.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-29T15:02:51Z,2026-12-29T14:01:08Z,61.7,@bundle-stats/plugin-webpack-filter,5.0.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:52Z,2026-12-29T14:01:05Z,61.8,@bundle-stats/plugin-webpack-validate,5.0.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:52Z,2026-12-29T14:01:41Z,61.2,@bundle-stats/cli-utils,5.0.0-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:53Z,2026-12-29T14:39:35Z,23.3,@astryxdesign/cli,0.7.37-canary.g2e0e46b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:55Z,2026-12-29T14:03:44Z,59.2,@limrun/api,0.109.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:55Z,2026-12-29T14:10:38Z,52.3,@whatwg-node/cookie-store,0.3.1-alpha-20261229140917-0f55dd1ba17874702fc35c732bd10d92df23c950,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:55Z,2026-12-29T14:17:41Z,45.2,@whatwg-node/cookie-store,0.3.1-alpha-20261229141619-9e6646dfe63979b50d6b90d6c57e6e64d8f6b175,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:55Z,2026-12-29T14:24:02Z,38.9,@whatwg-node/cookie-store,0.3.1-alpha-20261229142147-d5bf058ddbd78a06ce96e3f42b789d367619dc67,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:55Z,2026-12-29T14:36:50Z,26.1,@whatwg-node/cookie-store,0.3.1-alpha-20261229143527-77b5fe94f37a4d2961191139141f655cccffd1e1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:55Z,2026-12-29T14:42:36Z,20.3,@whatwg-node/cookie-store,0.3.1-alpha-20261229144112-c19b5fcbd97442973ea8473253cfebd73c4e360b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:56Z,2026-12-29T14:55:22Z,7.6,@kubb/plugin-faker,5.7.0-canary.20261229T145346,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T15:02:57Z,2026-12-29T14:58:14Z,4.7,@kubb/plugin-client,6.10.0-canary.20261229T145346,OK,line,0,0,,GitHub Actions,True,True,30.0
