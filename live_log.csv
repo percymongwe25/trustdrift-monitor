@@ -26399,3 +26399,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T21:32:44Z,2026-12-29T20:24:29Z,68.2,openapi-path-templating,2.3.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T21:32:44Z,2026-12-29T20:03:56Z,88.8,@neon/config,1.20.2,OK,line,0,0,,GitHub Actions,True,False,30.0
 2026-12-29T21:32:44Z,2026-12-29T21:20:53Z,11.8,appium-remote-debugger,19.3.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T22:02:47Z,2026-12-29T20:05:03Z,117.7,babel-plugin-relay,0.0.0-main-bddd0690,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-29T22:02:47Z,2026-12-29T20:27:53Z,94.9,@vercel/cli-support,69.11.0-snapshot-847a5a172cd1,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-29T22:02:47Z,2026-12-29T21:35:31Z,27.3,@astryxdesign/cli,0.7.37-canary.g8b1632e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-29T22:02:49Z,2026-12-29T21:35:18Z,27.5,@prismicio/client,7.24.0-pr.527.86ccec0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-29T22:02:51Z,2026-12-29T21:11:19Z,51.5,@whatwg-node/cookie-store,0.3.1-alpha-20261229210937-45ba902aa663b7f2c5ca552b0c48fe36580d8d46,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-29T22:02:51Z,2026-12-29T21:26:41Z,36.2,@whatwg-node/cookie-store,0.3.1-alpha-20261229212459-c61ef3c27eff8749bc3df9a1e9300903117318dd,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-29T22:02:51Z,2026-12-29T20:44:48Z,78.1,@materializeinc/sql-pretty,26.57.0-dev.0.26201,OK,line,0,0,,def-,False,False,30.1
+2026-12-29T22:02:52Z,2026-12-29T21:01:16Z,61.6,html-to-image,2.3.82,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-29T22:02:52Z,2026-12-29T20:38:57Z,83.9,electron,46.0.0-beta.8,OK,line,0,0,,electron-nightly,False,False,30.1
+2026-12-29T22:02:53Z,2026-12-29T20:59:00Z,63.9,viem,0.0.0-82764e64f61b974f0d8edab9f3352ff48be38f3e,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-29T22:02:55Z,2026-12-29T21:15:40Z,47.2,markdown-to-jsx,9.12.2,OK,line,0,0,,GitHub Actions,True,True,30.1
