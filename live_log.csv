@@ -26207,3 +26207,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T15:32:49Z,2026-12-29T14:48:18Z,44.5,ts-proto,2.25.15,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T15:32:49Z,2026-12-29T15:12:12Z,20.6,ts-proto,2.25.16,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T16:02:45Z,2026-12-29T15:40:39Z,22.1,prettier-eslint,17.1.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:44Z,2026-12-29T15:33:46Z,59.0,@neondatabase/auth,0.8.1-beta,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-29T16:32:45Z,2026-12-29T15:20:54Z,71.9,@whatwg-node/cookie-store,0.3.1-alpha-20261229151810-5c466c48b8ef4113e216b2e159c3fd7c83f8d86e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:45Z,2026-12-29T15:32:24Z,60.4,@whatwg-node/cookie-store,0.3.1-alpha-20261229152908-01fc33a8bbcb971912b5e97b8c8175c0e488892c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:45Z,2026-12-29T15:38:29Z,54.3,@whatwg-node/cookie-store,0.3.1-alpha-20261229153644-a66a00191afa9e6c80a0e9475023a5670e1346e2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:45Z,2026-12-29T16:13:35Z,19.2,@whatwg-node/cookie-store,0.3.1-alpha-20261229161050-0379c75615f39f4dfcfb90b3d98fcd0fb72caa13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:45Z,2026-12-29T16:30:24Z,2.3,@whatwg-node/cookie-store,0.3.1-alpha-20261229162709-5ec6c65038491d8eab89bde7372bfebd5bf1e205,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:46Z,2026-12-29T15:33:41Z,59.1,@neondatabase/auth-ui,0.5.1-beta,OK,overall,0,0,,GitHub Actions,True,False,30.0
+2026-12-29T16:32:47Z,2026-12-29T15:10:05Z,82.7,@prisma/orm-family-sql,8.1.0-dev.31,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:47Z,2026-12-29T15:29:59Z,62.8,@prisma/orm-family-sql,8.1.0-dev.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:47Z,2026-12-29T15:55:41Z,37.1,@prisma/orm-family-sql,8.1.0-dev.33,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:47Z,2026-12-29T15:03:26Z,89.3,@kubb/plugin-faker,5.7.0-canary.20261229T150128,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:47Z,2026-12-29T15:08:55Z,83.9,@kubb/plugin-faker,5.6.18,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:49Z,2026-12-29T15:03:08Z,89.7,@kubb/plugin-client,6.10.0-canary.20261229T150129,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:49Z,2026-12-29T15:08:47Z,84.0,@kubb/plugin-client,6.9.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:32:50Z,2026-12-29T16:07:46Z,25.1,@materializeinc/sql-pretty,26.57.0-dev.0.26200,OK,line,0,0,,def-,False,False,30.0
