@@ -4882,7 +4882,7 @@ json-schema-migrate	db5dc263a3	2026-11-27T18:37:23Z
 json-schema-ref-resolver	1e2a2dc6ff	2026-12-06T22:19:27Z
 json-schema-spec-types	c944e07909	2026-11-27T18:37:23Z
 json-schema-to-ts	558d05707a	2026-11-27T18:37:23Z
-json-schema-to-typescript	f7787e3388	2026-12-28T14:04:08.690Z
+json-schema-to-typescript	8496bf2c24	2026-12-29T01:35:12.735Z
 json-schema-to-typescript-lite	fecabafb61	2026-11-27T18:37:23Z
 json-schema-to-zod	01b18166a9	2026-11-27T18:37:23Z
 json-schema-traverse	b642f7bd9c	2026-11-27T18:37:23Z

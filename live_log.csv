@@ -25819,3 +25819,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T03:03:04Z,2026-12-29T02:22:13Z,40.8,viem,0.0.0-pr-6057-812d4cc,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-29T03:03:06Z,2026-12-29T02:49:44Z,13.4,@lexical/markdown,0.54.1-nightly.20261229.0,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-29T03:03:06Z,2026-12-29T02:49:36Z,13.5,@lexical/react,0.54.1-nightly.20261229.0,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-29T03:15:59Z,2026-12-29T01:35:12Z,100.8,json-schema-to-typescript,18.0.0-rc.5,OK,line,0,0,,GitHub Actions,True,True,12.7
