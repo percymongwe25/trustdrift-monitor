@@ -26017,3 +26017,35 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T12:02:59Z,2026-12-29T11:43:07Z,19.9,@deepseek-ai/dsh-schedule,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
 2026-12-29T12:03:00Z,2026-12-29T11:35:34Z,27.4,@deepseek-ai/dsh-session-title-first-prompt-llm,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
 2026-12-29T12:03:00Z,2026-12-29T11:33:01Z,30.0,@deepseek-ai/dsh-command-goal,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:45Z,2026-12-29T11:56:27Z,36.3,ansis,4.6.2-node10,OK,line,0,0,,webdiscus,False,False,30.0
+2026-12-29T12:32:45Z,2026-12-29T12:04:17Z,28.5,ansis,4.6.2,OK,line,0,0,,webdiscus,False,False,30.0
+2026-12-29T12:32:45Z,2026-12-29T11:35:31Z,57.2,@deepseek-ai/dsh-session-log-deepseek,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:45Z,2026-12-29T11:36:45Z,56.0,@deepseek-ai/dsh-web-fetch-http,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:46Z,2026-12-29T11:45:20Z,47.4,@deepseek-ai/dsh-client-ui-approval,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:46Z,2026-12-29T11:42:35Z,50.2,@deepseek-ai/dsh-sdk-jsonrpc-server,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:46Z,2026-12-29T11:41:34Z,51.2,@deepseek-ai/dsh-client-file-upload,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:46Z,2026-12-29T11:47:11Z,45.6,@deepseek-ai/dsh-client-ui-open-in-app,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:46Z,2026-12-29T11:40:09Z,52.6,@deepseek-ai/dsh-api-terminal-controller,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:47Z,2026-12-29T11:32:39Z,60.1,@deepseek-ai/dsh-llm-deepseek-api-key,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:47Z,2026-12-29T11:32:47Z,60.0,@deepseek-ai/dsh-otel,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:47Z,2026-12-29T11:45:38Z,47.2,@deepseek-ai/dsh-client-product-analytics,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:47Z,2026-12-29T11:48:25Z,44.4,@deepseek-ai/dsh-client-ui-settings-session-log,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:48Z,2026-12-29T11:43:48Z,49.0,@deepseek-ai/dsh-tool-schedule,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:48Z,2026-12-29T11:41:50Z,51.0,@deepseek-ai/dsh-session-title-all-prompts-llm,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:48Z,2026-12-29T11:38:27Z,54.3,@deepseek-ai/dsh-experimental-worktree,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:48Z,2026-12-29T11:41:11Z,51.6,@deepseek-ai/dsh-tool-session-query,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:49Z,2026-12-29T11:43:54Z,48.9,@deepseek-ai/dsh-experimental-session-titles-bundle,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:49Z,2026-12-29T11:39:45Z,53.1,@deepseek-ai/dsh-experimental-inspector-profile,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:49Z,2026-12-29T11:38:36Z,54.2,@deepseek-ai/dsh-experimental-client-ui-cot-translation,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:50Z,2026-12-29T11:40:11Z,52.6,@deepseek-ai/dsh-experimental-session-inspector,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:50Z,2026-12-29T11:39:34Z,53.3,@deepseek-ai/dsh-experimental-translator,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:50Z,2026-12-29T11:39:38Z,53.2,@deepseek-ai/dsh-experimental-forge-session,0.4.0-rc.2,OK,line,0,1,maint_added,imccyu,False,False,30.0
+2026-12-29T12:32:50Z,2026-12-29T11:50:50Z,42.0,@whatwg-node/cookie-store,0.3.1-alpha-20261229114835-cd3eea19fb42e4827f54dbda17b2fa9e4d9b80e8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T12:32:50Z,2026-12-29T11:51:57Z,40.9,@whatwg-node/cookie-store,0.3.1-alpha-20261229114913-79d886c14e688279e3dae5a3ffb26565194ce53b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T12:32:50Z,2026-12-29T11:55:20Z,37.5,@whatwg-node/cookie-store,0.3.1-alpha-20261229115105-00d562567385f421213e1aaf02559ea9bd92ea8d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T12:32:50Z,2026-12-29T12:01:29Z,31.4,@whatwg-node/cookie-store,0.3.1-alpha-20261229120005-e333225b49386d61a7e29918a6e4b1255e9cb7c4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T12:32:50Z,2026-12-29T12:08:28Z,24.4,@whatwg-node/cookie-store,0.3.1-alpha-20261229120614-a3e9a7f219fc801bfcaebfb60b21ef220567c315,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T12:32:50Z,2026-12-29T12:13:32Z,19.3,@whatwg-node/cookie-store,0.3.1-alpha-20261229121148-6b2d76a2afebc4dd19efd4b28eb3749872ed4226,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T12:32:50Z,2026-12-29T12:20:55Z,11.9,@whatwg-node/cookie-store,0.3.1-alpha-20261229121931-db4d93047bd85de98432cd890f8428f31fc10a0d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T12:32:50Z,2026-12-29T12:26:53Z,5.9,@whatwg-node/cookie-store,0.3.1-alpha-20261229122438-52bdefd4001e80972a5a59c69884a488832f8c4b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T12:32:50Z,2026-12-29T12:30:29Z,2.4,@whatwg-node/cookie-store,0.3.1-alpha-20261229122815-a5f434917cc9b4d0a9ec3defa0823e6e76f993d9,OK,line,0,0,,GitHub Actions,True,True,30.0
