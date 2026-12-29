@@ -26137,3 +26137,41 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T14:02:43Z,2026-12-29T12:34:57Z,87.8,@whatwg-node/cookie-store,0.3.1-alpha-20261229123212-22126d88cb93c5a4c387c444b0ed809dff1e66b6,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T14:02:43Z,2026-12-29T13:01:34Z,61.2,@whatwg-node/cookie-store,0.3.1-alpha-20261229130012-03dd111ed8010b918ac7249454a7f8bf79c6e094,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T14:02:44Z,2026-12-29T13:40:10Z,22.6,windmill-client,1.922.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:44Z,2026-12-29T13:56:04Z,36.7,@typescript-eslint/types,8.79.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:44Z,2026-12-29T14:16:02Z,16.7,@typescript-eslint/types,8.79.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:45Z,2026-12-29T13:55:23Z,37.4,@typescript-eslint/typescript-estree,8.79.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:45Z,2026-12-29T14:16:37Z,16.1,@typescript-eslint/typescript-estree,8.79.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:47Z,2026-12-29T13:56:08Z,36.6,@typescript-eslint/visitor-keys,8.79.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:47Z,2026-12-29T14:17:00Z,15.8,@typescript-eslint/visitor-keys,8.79.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:47Z,2026-12-29T13:57:19Z,35.5,@typescript-eslint/scope-manager,8.79.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:47Z,2026-12-29T14:16:43Z,16.1,@typescript-eslint/scope-manager,8.79.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:48Z,2026-12-29T13:55:34Z,37.2,@typescript-eslint/utils,8.79.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:48Z,2026-12-29T14:17:48Z,15.0,@typescript-eslint/utils,8.79.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:48Z,2026-12-29T13:55:34Z,37.2,@typescript-eslint/parser,8.79.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:48Z,2026-12-29T14:16:48Z,16.0,@typescript-eslint/parser,8.79.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:50Z,2026-12-29T13:56:00Z,36.8,@typescript-eslint/type-utils,8.79.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:50Z,2026-12-29T14:16:53Z,15.9,@typescript-eslint/type-utils,8.79.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:50Z,2026-12-29T13:58:09Z,34.7,@typescript-eslint/project-service,8.79.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:50Z,2026-12-29T14:16:28Z,16.4,@typescript-eslint/project-service,8.79.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:51Z,2026-12-29T13:58:42Z,34.2,@typescript-eslint/eslint-plugin,8.79.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:51Z,2026-12-29T14:18:06Z,14.7,@typescript-eslint/eslint-plugin,8.79.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:52Z,2026-12-29T13:56:45Z,36.1,typescript-eslint,8.79.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:52Z,2026-12-29T14:18:40Z,14.2,typescript-eslint,8.79.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:53Z,2026-12-29T13:53:44Z,39.1,@sentry/webpack-plugin,11.30.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-29T14:32:54Z,2026-12-29T13:33:58Z,58.9,bullmq,6.9.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:54Z,2026-12-29T13:51:56Z,41.0,@sentry/server-runtime-injection,11.30.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-29T14:32:55Z,2026-12-29T14:00:45Z,32.2,@graphql-codegen/typescript,7.0.3-alpha-20261229135816-58eb9ea2b36141b30b211f8c1316a488b667fb93,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:56Z,2026-12-29T13:36:07Z,56.8,@graphql-codegen/typescript-operations,7.0.5-alpha-20261229133429-7f5e3f512d8a158047203ee9ef3c46ce415f006c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:56Z,2026-12-29T13:58:44Z,34.2,@graphql-codegen/typescript-operations,7.0.6-alpha-20261229135616-fb78c8c34a736a7bbfe8e897087513bb4d286b94,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:56Z,2026-12-29T13:53:42Z,39.2,@sentry/vite-plugin,11.30.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-29T14:32:57Z,2026-12-29T13:48:39Z,44.3,viem,0.0.0-pr-6068-cb7e6c0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:57Z,2026-12-29T13:54:55Z,38.0,viem,0.0.0-pr-6070-21e7094,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:32:59Z,2026-12-29T14:02:20Z,30.7,eslint-plugin-jsdoc,65.11.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:33:01Z,2026-12-29T14:13:40Z,19.4,@whatwg-node/server,0.13.5-alpha-20261229140917-0f55dd1ba17874702fc35c732bd10d92df23c950,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:33:01Z,2026-12-29T14:18:02Z,15.0,@whatwg-node/server,0.13.5-alpha-20261229141619-9e6646dfe63979b50d6b90d6c57e6e64d8f6b175,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:33:01Z,2026-12-29T14:23:12Z,9.8,@whatwg-node/server,0.13.5-alpha-20261229142147-d5bf058ddbd78a06ce96e3f42b789d367619dc67,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:33:02Z,2026-12-29T13:57:00Z,36.0,@typescript-eslint/rule-tester,8.79.1-alpha.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:33:02Z,2026-12-29T14:16:52Z,16.2,@typescript-eslint/rule-tester,8.79.1-alpha.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:33:03Z,2026-12-29T14:10:32Z,22.5,groq,7.2.0-next.84,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T14:33:04Z,2026-12-29T13:53:40Z,39.4,@sentry/rollup-plugin,11.30.0,OK,line,0,0,,sentry-bot,False,False,30.0
+2026-12-29T14:33:04Z,2026-12-29T14:25:57Z,7.1,@mantine/dates,9.9.3,OK,line,0,0,,GitHub Actions,True,True,30.0
