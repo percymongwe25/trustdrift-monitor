@@ -731,7 +731,7 @@
 @daytonaio/toolbox-api-client	37fe6bb1d9	2026-12-23T15:23:46.365Z
 @deck.gl/json	bbf00f6315	2026-12-25T11:20:36.288Z
 @deepseek-ai/cordis-plugin-loader	b5cc6b957a	2026-12-27T14:11:36.953Z
-@deepseek-ai/dsh-agent-preset	eae90fa959	2026-12-27T15:29:08.704Z
+@deepseek-ai/dsh-agent-preset	58d4543417	2026-12-29T11:29:41.660Z
 @deepseek-ai/dsh-agent-presets	a3398f4874	2026-11-27T05:00:24Z
 @deepseek-ai/dsh-api-gateway	eae90fa959	2026-12-27T15:01:20.822Z
 @deepseek-ai/dsh-api-remotes	eae90fa959	2026-12-27T15:01:35.553Z
@@ -754,7 +754,7 @@
 @deepseek-ai/dsh-command-feedback	eae90fa959	2026-12-27T15:22:19.755Z
 @deepseek-ai/dsh-command-goal	eae90fa959	2026-12-27T15:23:36.882Z
 @deepseek-ai/dsh-compaction-basic	eae90fa959	2026-12-27T15:10:52.907Z
-@deepseek-ai/dsh-compaction-image-offload	eae90fa959	2026-12-27T15:10:58.090Z
+@deepseek-ai/dsh-compaction-image-offload	58d4543417	2026-12-29T11:28:18.722Z
 @deepseek-ai/dsh-experimental-client-ui-cot-translation	eae90fa959	2026-12-27T15:19:46.300Z
 @deepseek-ai/dsh-experimental-forge-session	eae90fa959	2026-12-27T15:18:38.486Z
 @deepseek-ai/dsh-experimental-inspector-profile	eae90fa959	2026-12-27T15:18:49.941Z
@@ -766,7 +766,7 @@
 @deepseek-ai/dsh-goal	eae90fa959	2026-12-27T15:23:47.313Z
 @deepseek-ai/dsh-goal-round-driver	eae90fa959	2026-12-27T15:23:21.673Z
 @deepseek-ai/dsh-home-paths	eae90fa959	2026-12-27T15:38:52.186Z
-@deepseek-ai/dsh-http-proxy	eae90fa959	2026-12-27T15:38:26.453Z
+@deepseek-ai/dsh-http-proxy	58d4543417	2026-12-29T11:27:59.760Z
 @deepseek-ai/dsh-llm-deepseek-api-key	eae90fa959	2026-12-27T15:26:45.055Z
 @deepseek-ai/dsh-otel	eae90fa959	2026-12-27T15:36:06.786Z
 @deepseek-ai/dsh-sandbox-windows-acl	eae90fa959	2026-12-27T15:30:39.879Z
@@ -774,11 +774,11 @@
 @deepseek-ai/dsh-sdk-jsonrpc-server	eae90fa959	2026-12-27T15:28:18.733Z
 @deepseek-ai/dsh-session	eae90fa959	2026-12-27T15:14:48.809Z
 @deepseek-ai/dsh-session-checkpoint-policy	eae90fa959	2026-12-27T15:30:20.362Z
-@deepseek-ai/dsh-session-format	eae90fa959	2026-12-27T15:31:00.576Z
+@deepseek-ai/dsh-session-format	58d4543417	2026-12-29T11:30:58.866Z
 @deepseek-ai/dsh-session-format-catalog	eae90fa959	2026-12-27T15:30:04.751Z
-@deepseek-ai/dsh-session-format-v0-to-v1	eae90fa959	2026-12-27T15:29:19.738Z
-@deepseek-ai/dsh-session-format-v1-to-v2	eae90fa959	2026-12-27T15:29:44.756Z
-@deepseek-ai/dsh-session-format-v3-to-v4	eae90fa959	2026-12-27T15:29:34.828Z
+@deepseek-ai/dsh-session-format-v0-to-v1	58d4543417	2026-12-29T11:30:14.804Z
+@deepseek-ai/dsh-session-format-v1-to-v2	58d4543417	2026-12-29T11:30:18.829Z
+@deepseek-ai/dsh-session-format-v3-to-v4	58d4543417	2026-12-29T11:30:26.559Z
 @deepseek-ai/dsh-session-log-deepseek	eae90fa959	2026-12-27T15:30:34.880Z
 @deepseek-ai/dsh-session-log-export	eae90fa959	2026-12-27T15:33:16.375Z
 @deepseek-ai/dsh-session-persistence	eae90fa959	2026-12-27T15:32:51.114Z
@@ -804,7 +804,7 @@
 @deepseek-ai/dsh-util-crypto	eae90fa959	2026-12-27T15:36:54.912Z
 @deepseek-ai/dsh-util-workspace-path	eae90fa959	2026-12-27T15:39:18.509Z
 @deepseek-ai/dsh-web-fetch-http	eae90fa959	2026-12-27T15:38:42.165Z
-@deepseek-ai/dsh-working-directory	eae90fa959	2026-12-27T15:32:15.439Z
+@deepseek-ai/dsh-working-directory	58d4543417	2026-12-29T11:29:00.279Z
 @deepseek-ai/dsh-workspace	eae90fa959	2026-12-27T15:39:49.022Z
 @deepseek-ai/libreoffice-kit	169378ebcb	2026-12-29T10:30:09.628Z
 @definitelytyped/typescript-versions	849e4d1b40	2026-11-27T05:00:24Z
@@ -1262,8 +1262,8 @@
 @koa/router	a93f2d592b	2026-12-19T23:52:51.975Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	76194c9f5b	2026-12-28T23:59:12.033Z
-@kubb/plugin-faker	f5c24b5dd8	2026-12-28T23:58:52.326Z
+@kubb/plugin-client	3b4ecef215	2026-12-29T10:54:50.025Z
+@kubb/plugin-faker	a2b5a3f06f	2026-12-29T10:54:53.547Z
 @kubernetes/client-node	b9661705b7	2026-12-15T16:57:08.993Z
 @kurkle/color	84f6d55bbd	2026-11-27T05:00:24Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1305,7 +1305,7 @@
 @liff/util	bfd5339e42	2026-12-08T02:49:05Z
 @liff/verify-id-token	bfd5339e42	2026-12-08T02:49:04Z
 @likashefqet/react-native-image-zoom	27787c6c11	2026-11-27T05:00:24Z
-@limrun/api	0722e23e1d	2026-12-27T00:38:40.036Z
+@limrun/api	b5a19f7012	2026-12-29T10:51:51.040Z
 @lingui/babel-plugin-extract-messages	bcc30215dc	2026-12-11T15:19:35.825Z
 @lingui/babel-plugin-lingui-macro	bcc30215dc	2026-12-11T15:25:26.815Z
 @lingui/cli	bcc30215dc	2026-12-11T15:20:31.002Z
@@ -2581,7 +2581,7 @@
 @tryghost/admin-api	b95fee790b	2026-11-27T08:52:51Z
 @tryvital/vital-core-react-native	5f29517976	2026-12-12T11:56:04.415Z
 @ts-jison/lexer	edecdc7962	2026-11-27T08:52:51Z
-@ts-safeql/sql-tag	8795968f77	2026-12-20T16:32:22.736Z
+@ts-safeql/sql-tag	e86d595027	2026-12-29T11:10:58.522Z
 @ts-stack/markdown	bdb8d6c656	2026-11-27T08:52:51Z
 @tscircuit/image-utils	c99e1c3469	2026-11-27T08:52:51Z
 @tsd/typescript	6b198ed66b	2026-11-27T08:52:51Z
@@ -3278,7 +3278,7 @@ appium-remote-debugger	8aba764953	2026-12-29T10:45:56.096Z
 appium-uiautomator2-server	2ec5b4c4ac	2026-12-29T01:01:09.659Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
-apps	98a0e7d622	2026-12-25T23:06:08.362Z
+apps	f5cbb1cefa	2026-12-29T10:25:30.936Z
 archiver-zip-encrypted	0ff4cd303a	2026-11-29T01:35:38Z
 archy	b642f7bd9c	2026-11-27T08:52:51Z
 arg	d1e793fb35	2026-11-29T01:35:38Z
@@ -3631,7 +3631,7 @@ case-sensitive-paths-webpack-plugin	8faa8c5798	2026-11-27T18:37:23Z
 cashaddrjs	6488e364fd	2026-11-27T18:37:23Z
 cbor-extract	e1763e8a44	2026-11-27T18:37:23Z
 ccount	8ba95b50ef	2026-11-29T01:35:38Z
-ccusage	7a37ff1a80	2026-12-29T05:26:27.571Z
+ccusage	f2718e4d5a	2026-12-29T11:13:01.460Z
 cdktf-cli	550196780d	2026-11-27T18:37:23Z
 centra	cdfa6954e3	2026-11-27T18:37:23Z
 cf	315464c71e	2026-12-23T16:22:04.480Z
@@ -5733,7 +5733,7 @@ proxy	c366a58e90	2026-12-29T01:20:23.567Z
 proxy-addr	9ea910fb13	2026-11-29T01:35:38Z
 proxy-agent	205659a177	2026-12-29T07:43:21.391Z
 proxy-agent-negotiate	62c215752a	2026-12-26T10:10:21.838Z
-proxy-chain	81d9d43406	2026-12-28T06:57:21.724Z
+proxy-chain	1ee5386530	2026-12-29T10:43:57.342Z
 proxy-compare	246b46aea8	2026-11-28T01:43:37Z
 proxy-from-env	1acd5deb30	2026-11-28T01:43:37Z
 proxy-memoize	246b46aea8	2026-11-28T01:43:37Z
