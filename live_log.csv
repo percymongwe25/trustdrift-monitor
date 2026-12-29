@@ -26206,3 +26206,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T15:32:49Z,2026-12-29T14:59:09Z,33.7,@langfuse/client,6.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T15:32:49Z,2026-12-29T14:48:18Z,44.5,ts-proto,2.25.15,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T15:32:49Z,2026-12-29T15:12:12Z,20.6,ts-proto,2.25.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T16:02:45Z,2026-12-29T15:40:39Z,22.1,prettier-eslint,17.1.4,OK,line,0,0,,GitHub Actions,True,True,30.0
