@@ -25749,3 +25749,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-28T23:33:08Z,2026-12-28T22:21:49Z,71.3,@turbo/linux-arm64,2.11.18,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-28T23:33:09Z,2026-12-28T22:21:37Z,71.5,eslint-plugin-turbo,2.11.18,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-28T23:33:09Z,2026-12-28T22:15:48Z,77.3,@astrojs/runtime,0.1.6,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-29T00:02:44Z,2026-12-28T23:35:49Z,26.9,ast-types,0.17.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,29.7
+2026-12-29T00:02:45Z,2026-12-28T23:45:54Z,16.9,@next/env,16.6.0-canary.39,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-29T00:02:45Z,2026-12-28T23:44:51Z,17.9,@next/eslint-plugin-next,16.6.0-canary.39,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-29T00:02:46Z,2026-12-28T22:15:36Z,107.2,@astrojs/vite-plugin-astro,0.1.9,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-29T00:02:46Z,2026-12-28T23:50:55Z,11.9,i18next-cli,1.100.1,OK,line,0,0,,adrai,False,False,29.7
+2026-12-29T00:02:48Z,2026-12-28T23:06:16Z,56.5,tape,5.12.0,OK,line,0,0,,ljharb,False,False,29.7
