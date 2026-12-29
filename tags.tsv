@@ -154,7 +154,7 @@
 @ant-design/icons-vue	8643b548f9	2026-11-27T05:00:24Z
 @ant-design/react-slick	0ff4cd303a	2026-11-27T05:00:24Z
 @ant-design/x-markdown	ed2aca857c	2026-11-27T05:00:24Z
-@antfu/eslint-config	10ec22d2f7	2026-11-27T05:00:24Z
+@antfu/eslint-config	dcf940c42e	2026-12-29T08:39:53.594Z
 @anthropic-ai/sdk	04e726221a	2026-12-22T18:40:05.220Z
 @antora/expand-path-helper	ada7a57f4e	2026-11-27T05:00:24Z
 @antv/color-util	836a706cf4	2026-11-29T01:35:38Z
@@ -1788,7 +1788,7 @@
 @prisma/client	62a7273ddc	2026-12-27T06:46:08.601Z
 @prisma/client-runtime-utils	5d12f4b687	2026-12-27T06:33:15.565Z
 @prisma/dev	f4ad9db28d	2026-12-24T06:20:55.745Z
-@prisma/management-api-sdk	120909534c	2026-12-29T07:28:57.691Z
+@prisma/management-api-sdk	1eb8d12b5e	2026-12-29T08:31:12.223Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
 @prisma/orm-family-sql	804c18fc0d	2026-12-27T11:36:38.747Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
