@@ -26301,3 +26301,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T18:33:22Z,2026-12-29T17:49:46Z,43.6,@backstage/plugin-auth-react,0.1.35-next.1,OK,line,0,0,,patriko,False,False,30.0
 2026-12-29T18:33:22Z,2026-12-29T18:07:19Z,26.1,@techdocs/cli,1.15.2-next.1,OK,line,0,0,,patriko,False,False,30.0
 2026-12-29T18:33:24Z,2026-12-29T18:31:30Z,1.9,@solid-primitives/event-listener,3.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:58:28Z,2026-12-29T18:47:44Z,10.7,@formatjs/icu-messageformat-parser,3.5.24,OK,line,0,0,,GitHub Actions,True,True,25.7
+2026-12-29T18:58:28Z,2026-12-29T18:56:58Z,1.5,@formatjs/cli,7.0.0,OK,overall,0,0,,GitHub Actions,True,True,25.7
+2026-12-29T18:58:32Z,2026-12-29T18:57:07Z,1.4,eslint-plugin-formatjs,8.6.2,OK,line,0,0,,GitHub Actions,True,True,25.7
