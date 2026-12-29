@@ -26395,3 +26395,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T21:02:59Z,2026-12-29T20:01:26Z,61.5,@aws-sdk/client-sfn,3.1199.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-29T21:02:59Z,2026-12-29T20:31:52Z,31.1,ts-proto,2.25.21,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T21:03:00Z,2026-12-29T20:01:46Z,61.2,@aws-sdk/client-textract,3.1199.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-29T21:32:43Z,2026-12-29T20:26:26Z,66.3,@react-three/postprocessing,3.2.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T21:32:44Z,2026-12-29T20:24:29Z,68.2,openapi-path-templating,2.3.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T21:32:44Z,2026-12-29T20:03:56Z,88.8,@neon/config,1.20.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-29T21:32:44Z,2026-12-29T21:20:53Z,11.8,appium-remote-debugger,19.3.4,OK,line,0,0,,GitHub Actions,True,True,30.0
