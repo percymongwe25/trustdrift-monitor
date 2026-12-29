@@ -25864,3 +25864,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T05:02:47Z,2026-12-29T03:12:07Z,110.7,html-to-image,2.3.71,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T05:02:47Z,2026-12-29T04:35:42Z,27.1,@zone-eu/mailsplit,5.4.34,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T05:02:47Z,2026-12-29T05:01:19Z,1.5,@openclaw/brave-plugin,2026.12.23,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T05:32:47Z,2026-12-29T04:42:45Z,50.0,devtools-protocol,0.0.1783413,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T05:32:47Z,2026-12-29T05:06:31Z,26.3,json-2-csv,5.7.6,OK,line,0,0,,mrodrig,False,False,30.0
+2026-12-29T05:32:47Z,2026-12-29T05:25:31Z,7.3,json-2-csv,5.8.0,OK,line,0,0,,mrodrig,False,False,30.0
+2026-12-29T05:32:47Z,2026-12-29T04:32:33Z,60.2,vite-plugin-vue-devtools,9.0.0-rc.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T05:32:49Z,2026-12-29T04:25:17Z,67.5,@uiw/react-json-view,2.0.0-alpha.47,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T05:32:49Z,2026-12-29T04:43:41Z,49.1,@forge/api,8.7.0-next.3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-29T05:32:50Z,2026-12-29T05:26:27Z,6.4,ccusage,20.1.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T05:32:51Z,2026-12-29T05:17:49Z,15.0,jsdoc-type-pratt-parser,9.5.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T05:32:51Z,2026-12-29T05:22:02Z,10.8,html-to-image,2.3.72,OK,line,0,0,,GitHub Actions,True,True,30.0
