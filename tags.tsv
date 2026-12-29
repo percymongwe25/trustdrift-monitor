@@ -251,7 +251,7 @@
 @aws-amplify/cli-core	c09e465615	2026-11-27T05:00:24Z
 @aws-amplify/client-config	eeac9e2d08	2026-11-27T05:00:24Z
 @aws-amplify/schema-generator	4c8c7fa873	2026-11-27T05:00:24Z
-@aws-cdk/cloud-assembly-api	234ed9807b	2026-12-22T21:53:24.219Z
+@aws-cdk/cloud-assembly-api	4b3291d985	2026-12-29T17:14:05.016Z
 @aws-crypto/crc32	d0318a8cab	2026-12-15T19:04:27.498Z
 @aws-crypto/crc32c	d0318a8cab	2026-12-15T19:04:27.228Z
 @aws-crypto/hkdf-node	d1e793fb35	2026-11-27T05:00:24Z
@@ -385,12 +385,12 @@
 @babel/template	8ff274bf7e	2026-12-02T17:15:39Z
 @babel/traverse	53bce7b291	2026-12-15T15:11:21.230Z
 @babel/types	e10910aba8	2026-12-15T15:11:33.227Z
-@backstage/backend-app-api	ccf4a3fbe2	2026-12-22T13:40:13.177Z
-@backstage/backend-plugin-api	6686849984	2026-12-22T13:40:22.707Z
+@backstage/backend-app-api	b67f4e1977	2026-12-29T17:37:30.504Z
+@backstage/backend-plugin-api	e5332594b7	2026-12-29T17:40:18.834Z
 @backstage/backend-test-utils	1a88c135bf	2026-12-22T13:42:31.066Z
-@backstage/catalog-client	6c0bcb3faf	2026-12-15T20:49:35.814Z
+@backstage/catalog-client	48bf2a86f8	2026-12-29T17:38:59.504Z
 @backstage/cli	d5bf9d6790	2026-12-22T13:40:06.660Z
-@backstage/cli-common	05be8eda1a	2026-12-22T13:41:13.104Z
+@backstage/cli-common	30ea7fd088	2026-12-29T17:39:15.047Z
 @backstage/cli-defaults	e5b9405b24	2026-12-22T13:42:48.338Z
 @backstage/cli-module-auth	5f531d16c2	2026-12-22T13:40:05.948Z
 @backstage/cli-module-build	b092889382	2026-12-22T13:42:01.820Z
@@ -403,8 +403,8 @@
 @backstage/cli-module-new	8f02179756	2026-12-22T13:40:41.059Z
 @backstage/cli-module-test-jest	e5b9405b24	2026-12-22T13:41:04.436Z
 @backstage/cli-module-translations	5f531d16c2	2026-12-22T13:43:59.418Z
-@backstage/config	f26e424292	2026-12-15T20:51:26.773Z
-@backstage/config-loader	96a426a801	2026-12-22T13:47:14.089Z
+@backstage/config	82d68138f9	2026-12-29T17:39:26.990Z
+@backstage/config-loader	94cde12173	2026-12-29T17:39:13.077Z
 @backstage/core-app-api	f74d678905	2026-12-22T13:41:49.255Z
 @backstage/core-plugin-api	33df243cc3	2026-12-15T20:55:08.473Z
 @backstage/e2e-test-utils	743243ccde	2026-12-15T20:53:27.710Z
@@ -414,7 +414,7 @@
 @backstage/plugin-auth-backend-module-microsoft-provider	459e2d0589	2026-11-27T05:00:24Z
 @backstage/plugin-auth-react	be26d918c3	2026-12-22T13:46:36.439Z
 @backstage/plugin-catalog-node	5c4165017d	2026-12-22T13:52:42.098Z
-@backstage/plugin-events-node	752fffeac7	2026-12-22T13:54:22.155Z
+@backstage/plugin-events-node	2b6a58fcc8	2026-12-29T17:51:30.603Z
 @backstage/plugin-proxy-backend	7e07be4f72	2026-12-22T13:56:45.744Z
 @backstage/plugin-proxy-node	030ad90b61	2026-12-22T13:57:52.158Z
 @backstage/test-utils	0d3dd16d3c	2026-12-22T14:05:16.981Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	86ed0b3609	2026-12-29T16:09:38.921Z
-@supabase/cli-linux-x64-musl	86ed0b3609	2026-12-29T16:09:57.215Z
+@supabase/cli-linux-x64	038c573f87	2026-12-29T17:31:21.009Z
+@supabase/cli-linux-x64-musl	038c573f87	2026-12-29T17:25:48.832Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	60a02b4f2c	2026-12-23T13:20:51.188Z
 @supabase/postgrest-js	d56398f550	2026-12-21T13:10:24.158Z
@@ -3120,7 +3120,7 @@
 @whatwg-node/cookie-store	fc5e3d6152	2026-12-29T17:31:46.976Z
 @whatwg-node/events	d966508858	2026-11-27T08:52:51Z
 @whatwg-node/promise-helpers	f2ad907c4c	2026-11-27T08:52:51Z
-@whatwg-node/server	fd3e2c6325	2026-12-29T17:02:22.434Z
+@whatwg-node/server	2858288f3f	2026-12-29T18:02:09.757Z
 @wmhilton/crypto-hash	63498e83a9	2026-11-27T08:52:51Z
 @wojtekmaj/date-utils	3de527eb58	2026-11-27T08:52:51Z
 @wojtekmaj/react-daterange-picker	856ec0bef2	2026-11-27T08:52:51Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	963c61aa47	2026-12-29T15:16:07.708Z
+html-to-image	01d37308e7	2026-12-29T17:24:21.418Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -5062,7 +5062,7 @@ map-visit	b642f7bd9c	2026-11-27T18:37:23Z
 markdown	73e0add001	2026-11-27T18:37:23Z
 markdown-escape	0ff4cd303a	2026-11-27T18:37:23Z
 markdown-escapes	8ba95b50ef	2026-11-27T18:37:23Z
-markdown-exit	d1e44eca1d	2026-11-27T18:37:23Z
+markdown-exit	34b222f6e4	2026-12-29T17:51:47.360Z
 markdown-extensions	0ff4cd303a	2026-11-27T18:37:23Z
 markdown-it	6c5ef30c28	2026-12-27T03:59:10.309Z
 markdown-it-abbr	3de527eb58	2026-12-27T15:23:44.348Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	7ddcafdfaf	2026-12-18T07:37:46.433Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	b4c9cc457c	2026-12-29T16:13:32.646Z
+supabase	1842044d1f	2026-12-29T17:33:18.165Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6655,7 +6655,7 @@ ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
 ts-morph	940e5d4215	2026-12-25T17:10:57.077Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
-ts-proto	1eab015d7c	2026-12-29T15:50:28.086Z
+ts-proto	59fa5ca03e	2026-12-29T17:45:25.652Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
 tsconfig-paths-webpack-plugin	c366a58e90	2026-11-29T01:35:38Z
 tsconfig-to-swcconfig	8fa006f410	2026-11-28T01:43:37Z

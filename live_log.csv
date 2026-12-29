@@ -26259,3 +26259,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T17:32:48Z,2026-12-29T17:04:02Z,28.8,@whatwg-node/cookie-store,0.3.1-alpha-20261229165947-52320e55adb74c15c931256ec14c9c5646f5ceb3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T17:32:48Z,2026-12-29T17:31:46Z,1.0,@whatwg-node/cookie-store,0.3.1-alpha-20261229172932-5d7f1cf402ceae84922fa0137c85391e807cb30e,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T17:32:49Z,2026-12-29T16:53:23Z,39.4,@prisma/orm-family-sql,8.1.0-dev.34,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:47Z,2026-12-29T17:24:21Z,38.4,html-to-image,2.3.79,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:47Z,2026-12-29T17:29:09Z,33.6,supabase,3.9.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:47Z,2026-12-29T17:33:18Z,29.5,supabase,4.0.0-next.170,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:51Z,2026-12-29T17:22:38Z,40.2,@supabase/cli-linux-x64,3.9.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:51Z,2026-12-29T17:31:21Z,31.5,@supabase/cli-linux-x64,4.0.0-next.170,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:51Z,2026-12-29T17:33:48Z,29.1,@whatwg-node/server,0.13.5-alpha-20261229172932-5d7f1cf402ceae84922fa0137c85391e807cb30e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:51Z,2026-12-29T18:02:09Z,0.7,@whatwg-node/server,0.13.5-alpha-20261229175953-6725e910e7de3274ad841bd64efd58cb2702bc96,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:52Z,2026-12-29T17:28:14Z,34.6,ts-proto,2.25.19,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:52Z,2026-12-29T17:45:25Z,17.5,ts-proto,2.25.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:53Z,2026-12-29T17:21:03Z,41.8,@supabase/cli-linux-x64-musl,3.9.0-beta.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:53Z,2026-12-29T17:25:48Z,37.1,@supabase/cli-linux-x64-musl,4.0.0-next.170,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:54Z,2026-12-29T17:14:05Z,48.8,@aws-cdk/cloud-assembly-api,3.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:02:54Z,2026-12-29T17:39:15Z,23.7,@backstage/cli-common,0.4.1-next.1,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-29T18:02:55Z,2026-12-29T17:39:26Z,23.5,@backstage/config,1.3.13-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:02:55Z,2026-12-29T17:40:18Z,22.6,@backstage/backend-plugin-api,1.13.0-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:02:57Z,2026-12-29T17:38:59Z,24.0,@backstage/catalog-client,1.16.6-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:02:57Z,2026-12-29T17:51:47Z,11.2,markdown-exit,2.2.0,OK,line,0,0,,serkodev,False,False,30.0
+2026-12-29T18:02:58Z,2026-12-29T17:39:13Z,23.8,@backstage/config-loader,1.11.7-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:02:59Z,2026-12-29T17:51:30Z,11.5,@backstage/plugin-events-node,0.5.2-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:03:00Z,2026-12-29T17:37:30Z,25.5,@backstage/backend-app-api,1.9.2-next.1,OK,line,0,0,,patriko,False,False,30.0
