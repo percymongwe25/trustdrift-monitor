@@ -30,7 +30,7 @@
 @ag-ui/client	c536977516	2026-12-28T19:00:43.851Z
 @ag-ui/encoder	c536977516	2026-12-28T19:03:47.815Z
 @agent-browser-io/browser	b3a51962bf	2026-11-27T05:00:24Z
-@agora-js/report	f4b3812db4	2026-12-24T12:48:40.337Z
+@agora-js/report	6b60753419	2026-12-29T07:57:15.238Z
 @ai-zen/node-fetch-event-source	25e75b9266	2026-12-10T13:34:23.268Z
 @aikidosec/mcp	be2d0e558f	2026-11-27T15:11:46Z
 @aklinker1/rollup-plugin-visualizer	320dd57238	2026-11-27T05:00:24Z
@@ -3117,7 +3117,7 @@
 @webpack-cli/info	dce049b919	2026-11-27T08:52:51Z
 @webpack-contrib/schema-utils	77523543f5	2026-11-29T01:35:38Z
 @webref/css	1ed5f2f2b1	2026-11-28T14:42:08Z
-@whatwg-node/cookie-store	97b60c75ba	2026-12-28T23:38:40.241Z
+@whatwg-node/cookie-store	a53d77a5fd	2026-12-29T07:04:37.972Z
 @whatwg-node/events	d966508858	2026-11-27T08:52:51Z
 @whatwg-node/promise-helpers	f2ad907c4c	2026-11-27T08:52:51Z
 @whatwg-node/server	e71c57e6e9	2026-12-29T07:04:38.187Z
