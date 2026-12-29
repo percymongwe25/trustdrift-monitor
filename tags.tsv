@@ -3120,7 +3120,7 @@
 @whatwg-node/cookie-store	e88ec1accc	2026-12-29T12:30:29.449Z
 @whatwg-node/events	d966508858	2026-11-27T08:52:51Z
 @whatwg-node/promise-helpers	f2ad907c4c	2026-11-27T08:52:51Z
-@whatwg-node/server	d070aac9ac	2026-12-29T12:01:29.775Z
+@whatwg-node/server	9ee87d36fa	2026-12-29T13:01:34.913Z
 @wmhilton/crypto-hash	63498e83a9	2026-11-27T08:52:51Z
 @wojtekmaj/date-utils	3de527eb58	2026-11-27T08:52:51Z
 @wojtekmaj/react-daterange-picker	856ec0bef2	2026-11-27T08:52:51Z
@@ -3655,7 +3655,7 @@ cheerio-select	1acd5deb30	2026-11-27T18:37:23Z
 chelaile-mcp-server	f24908651f	2026-11-27T18:37:23Z
 chmodrp	63498e83a9	2026-11-27T18:37:23Z
 chokidar	d0318a8cab	2026-12-10T13:08:33.434Z
-chroma-js	be57a6c21b	2026-12-27T18:24:44.347Z
+chroma-js	23f56efb90	2026-12-29T12:29:51.487Z
 chrome-devtools-mcp	0dab1ec6f2	2026-12-17T15:58:41.904Z
 chrome-trace-event	7b736f5fec	2026-11-27T18:37:23Z
 chrono-node	4d779ab8d6	2026-11-27T18:37:23Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	78799dc5b3	2026-12-29T11:22:55.225Z
+html-to-image	f9f9b152d2	2026-12-29T12:37:32.120Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -5371,7 +5371,7 @@ node-git-server	b642f7bd9c	2026-11-28T01:43:37Z
 node-gyp	b5579de02e	2026-12-09T06:56:18.131Z
 node-gyp-build	c54180f291	2026-11-28T01:43:37Z
 node-gyp-build-optional-packages	42d77b4843	2026-11-28T01:43:37Z
-node-html-better-parser	74033e9aee	2026-11-28T01:43:37Z
+node-html-better-parser	c5f119dcf9	2026-12-29T12:37:52.372Z
 node-html-markdown	0ff4cd303a	2026-11-28T01:43:37Z
 node-html-parser	f80974fab5	2026-12-29T00:41:18.372Z
 node-mock-http	0ae94227bd	2026-11-28T01:43:37Z

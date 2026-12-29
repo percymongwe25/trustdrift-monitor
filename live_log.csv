@@ -26049,3 +26049,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T12:32:50Z,2026-12-29T12:20:55Z,11.9,@whatwg-node/cookie-store,0.3.1-alpha-20261229121931-db4d93047bd85de98432cd890f8428f31fc10a0d,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T12:32:50Z,2026-12-29T12:26:53Z,5.9,@whatwg-node/cookie-store,0.3.1-alpha-20261229122438-52bdefd4001e80972a5a59c69884a488832f8c4b,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T12:32:50Z,2026-12-29T12:30:29Z,2.4,@whatwg-node/cookie-store,0.3.1-alpha-20261229122815-a5f434917cc9b4d0a9ec3defa0823e6e76f993d9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T13:02:46Z,2026-12-29T12:37:32Z,25.2,html-to-image,2.3.77,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T13:02:46Z,2026-12-29T12:37:52Z,24.9,node-html-better-parser,1.6.0,OK,line,0,0,,sharcoux,False,False,30.0
+2026-12-29T13:02:46Z,2026-12-29T12:08:29Z,54.3,@whatwg-node/server,0.13.5-alpha-20261229120614-a3e9a7f219fc801bfcaebfb60b21ef220567c315,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T13:02:46Z,2026-12-29T12:14:04Z,48.7,@whatwg-node/server,0.13.5-alpha-20261229121148-6b2d76a2afebc4dd19efd4b28eb3749872ed4226,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T13:02:46Z,2026-12-29T12:20:55Z,41.9,@whatwg-node/server,0.13.5-alpha-20261229121931-db4d93047bd85de98432cd890f8428f31fc10a0d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T13:02:46Z,2026-12-29T12:26:11Z,36.6,@whatwg-node/server,0.13.5-alpha-20261229122438-52bdefd4001e80972a5a59c69884a488832f8c4b,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T13:02:46Z,2026-12-29T12:31:00Z,31.8,@whatwg-node/server,0.13.5-alpha-20261229122815-a5f434917cc9b4d0a9ec3defa0823e6e76f993d9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T13:02:46Z,2026-12-29T12:34:27Z,28.3,@whatwg-node/server,0.13.5-alpha-20261229123212-22126d88cb93c5a4c387c444b0ed809dff1e66b6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T13:02:46Z,2026-12-29T13:01:34Z,1.2,@whatwg-node/server,0.13.5-alpha-20261229130012-03dd111ed8010b918ac7249454a7f8bf79c6e094,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T13:02:48Z,2026-12-29T12:29:51Z,32.9,chroma-js,3.3.2,OK,line,0,0,,gka,False,False,30.0
