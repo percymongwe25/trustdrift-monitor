@@ -26279,3 +26279,25 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T18:02:58Z,2026-12-29T17:39:13Z,23.8,@backstage/config-loader,1.11.7-next.1,OK,line,0,0,,patriko,False,False,30.0
 2026-12-29T18:02:59Z,2026-12-29T17:51:30Z,11.5,@backstage/plugin-events-node,0.5.2-next.1,OK,line,0,0,,patriko,False,False,30.0
 2026-12-29T18:03:00Z,2026-12-29T17:37:30Z,25.5,@backstage/backend-app-api,1.9.2-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:32:47Z,2026-12-29T17:50:42Z,42.1,@backstage/plugin-catalog-node,5.0.0-next.1,OK,overall,0,0,,patriko,False,False,30.0
+2026-12-29T18:32:49Z,2026-12-29T17:39:53Z,52.9,@backstage/core-plugin-api,1.13.2-next.0,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:32:50Z,2026-12-29T17:38:09Z,54.7,@backstage/cli,0.37.1-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:06Z,2026-12-29T18:05:03Z,28.1,@limrun/api,0.109.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:33:08Z,2026-12-29T17:39:24Z,53.7,@backstage/core-app-api,1.20.10-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:09Z,2026-12-29T18:04:50Z,28.3,@backstage/test-utils,1.8.2-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:13Z,2026-12-29T17:40:27Z,52.8,@backstage/cli-module-new,0.1.11-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:14Z,2026-12-29T17:40:03Z,53.2,@backstage/cli-module-build,0.2.1-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:14Z,2026-12-29T17:40:09Z,53.1,@backstage/cli-module-config,0.1.11-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:14Z,2026-12-29T17:42:47Z,50.4,@backstage/cli-module-test-jest,0.1.10-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:15Z,2026-12-29T17:39:17Z,54.0,@backstage/cli-module-maintenance,0.1.9-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:15Z,2026-12-29T17:38:50Z,54.4,@backstage/cli-module-migrate,0.2.5-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:16Z,2026-12-29T18:01:20Z,31.9,@whatwg-node/cookie-store,0.3.1-alpha-20261229175953-6725e910e7de3274ad841bd64efd58cb2702bc96,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:33:16Z,2026-12-29T17:39:26Z,53.8,@backstage/cli-module-auth,0.1.8-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:16Z,2026-12-29T17:54:47Z,38.5,@backstage/plugin-proxy-backend,0.6.22-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:17Z,2026-12-29T18:03:15Z,30.0,@prisma/orm-family-sql,8.1.0-dev.35,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T18:33:18Z,2026-12-29T17:47:51Z,45.5,@backstage/plugin-auth-backend-module-guest-provider,0.2.27-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:18Z,2026-12-29T17:43:48Z,49.5,@backstage/plugin-auth-backend-module-github-provider,0.5.11-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:19Z,2026-12-29T17:39:26Z,53.9,@backstage/backend-test-utils,1.14.0-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:22Z,2026-12-29T17:49:46Z,43.6,@backstage/plugin-auth-react,0.1.35-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:22Z,2026-12-29T18:07:19Z,26.1,@techdocs/cli,1.15.2-next.1,OK,line,0,0,,patriko,False,False,30.0
+2026-12-29T18:33:24Z,2026-12-29T18:31:30Z,1.9,@solid-primitives/event-listener,3.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
