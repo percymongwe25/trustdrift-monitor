@@ -1,3 +1,8 @@
+citty
+@smithy/url-parser
+promise
+@clack/prompts
+async-retry
 mitt
 universal-user-agent
 @octokit/graphql
@@ -81,7 +86,4 @@ stringify-object
 @vue/compiler-dom
 faye-websocket
 c12
-markdown-it
-d3-scale-chromatic
-vscode-languageserver-types
-socket.io-parser
+@smithy/querystring-parser
