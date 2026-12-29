@@ -25825,3 +25825,35 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T03:32:42Z,2026-12-29T02:40:56Z,51.8,@gitbeaker/core,44.2.3,OK,line,0,0,,CircleCI,True,False,17.0
 2026-12-29T03:32:42Z,2026-12-29T03:02:30Z,30.2,@gitbeaker/core,44.2.4,OK,line,0,0,,CircleCI,True,False,17.0
 2026-12-29T03:32:43Z,2026-12-29T02:11:59Z,80.7,hyperframes,0.10.81,OK,line,0,0,,GitHub Actions,True,True,17.0
+2026-12-29T04:32:45Z,2026-12-29T04:13:03Z,19.7,marked,18.4.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:32:45Z,2026-12-29T03:30:06Z,62.6,@neon/config,1.20.1,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-29T04:32:45Z,2026-12-29T04:05:15Z,27.5,@uiw/color-convert,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:32:45Z,2026-12-29T04:06:58Z,25.8,@uiw/react-drag-event-interactive,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:32:45Z,2026-12-29T02:53:21Z,99.4,@salesforce/cli,2.164.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:32:57Z,2026-12-29T03:15:50Z,77.1,@atlaskit/css,1.1.14,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-29T04:32:58Z,2026-12-29T04:08:34Z,24.4,@uiw/react-color-saturation,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:32:58Z,2026-12-29T04:05:06Z,27.9,@uiw/react-color-alpha,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:32:58Z,2026-12-29T04:06:21Z,26.6,@uiw/react-color-hue,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:32:58Z,2026-12-29T04:06:50Z,26.1,@uiw/react-color-swatch,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:32:58Z,2026-12-29T04:05:39Z,27.3,@uiw/react-color-editable-input,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:32:59Z,2026-12-29T02:46:54Z,106.1,@renovatebot/base-image,14.26.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:32:59Z,2026-12-29T04:06:47Z,26.2,@uiw/react-color-editable-input-rgba,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:32:59Z,2026-12-29T04:05:51Z,27.1,@uiw/react-color-sketch,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:00Z,2026-12-29T03:06:28Z,86.5,@shikijs/markdown-it,4.8.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:00Z,2026-12-29T04:23:21Z,9.6,@oh-my-pi/pi-coding-agent,19.8.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:05Z,2026-12-29T04:06:04Z,27.0,@uiw/react-color-wheel,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:06Z,2026-12-29T04:26:30Z,6.6,@slidev/parser,53.6.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:06Z,2026-12-29T04:05:11Z,27.9,@uiw/react-color-github,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:06Z,2026-12-29T04:05:22Z,27.7,@uiw/react-color-editable-input-hsla,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:06Z,2026-12-29T04:05:15Z,27.9,@uiw/react-color-chrome,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:07Z,2026-12-29T04:05:02Z,28.1,@uiw/react-color-colorful,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:07Z,2026-12-29T04:05:47Z,27.3,@uiw/react-color-shade-slider,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:07Z,2026-12-29T04:05:38Z,27.5,@uiw/react-color-material,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:08Z,2026-12-29T04:05:28Z,27.7,@uiw/react-color-circle,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:08Z,2026-12-29T04:06:42Z,26.4,@uiw/react-color-block,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:08Z,2026-12-29T04:06:19Z,26.8,@uiw/react-color-compact,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:09Z,2026-12-29T04:04:41Z,28.5,@uiw/react-color,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:10Z,2026-12-29T04:07:16Z,25.9,@uiw/react-color-slider,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:10Z,2026-12-29T04:05:54Z,27.3,@uiw/react-color-name,2.10.17,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:10Z,2026-12-29T03:57:05Z,36.1,@catladder/cli,5.24.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T04:33:12Z,2026-12-29T03:55:19Z,37.9,@forge/api,8.5.1-next.2-experimental-79d39ab,OK,line,0,0,,GitHub Actions,True,False,30.0
