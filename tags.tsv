@@ -1481,8 +1481,8 @@
 @modelcontextprotocol/server-memory	3a798c0221	2026-12-18T07:21:35.732Z
 @modelcontextprotocol/server-pdf	4492737c0e	2026-12-16T20:12:05.069Z
 @modelcontextprotocol/server-sequential-thinking	f7af49a963	2026-12-18T07:22:01.258Z
-@module-federation/cli	259ba6cf7b	2026-12-25T13:47:34.869Z
-@module-federation/manifest	259ba6cf7b	2026-12-25T13:47:01.185Z
+@module-federation/cli	a0d74086ac	2026-12-29T09:20:45.858Z
+@module-federation/manifest	a0d74086ac	2026-12-29T09:21:54.465Z
 @module-federation/webpack-bundler-runtime	6420446ad4	2026-12-29T08:44:23.256Z
 @modyfi/vite-plugin-yaml	62c215752a	2026-11-27T05:00:24Z
 @mollie/api-client	c80b675fad	2026-11-27T09:49:41Z
