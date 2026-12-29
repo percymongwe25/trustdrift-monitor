@@ -1,3 +1,10 @@
+@tokenizer/inflate
+drizzle-orm
+katex
+@smithy/util-defaults-mode-node
+@tokenizer/token
+@babel/plugin-transform-react-jsx-development
+loader-runner
 @types/d3-time-format
 google-gax
 @aws-crypto/sha256-browser
@@ -65,9 +72,5 @@ standard-as-callback
 @angular-devkit/core
 stack-trace
 @react-native/normalize-colors
-@formatjs/icu-messageformat-parser
-@tanstack/react-table
-crypto-random-string
-file-uri-to-path
-vscode-jsonrpc
-@szmarczak/http-timer
+@babel/preset-react
+bindings

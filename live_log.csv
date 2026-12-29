@@ -25944,3 +25944,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T10:32:51Z,2026-12-29T09:23:30Z,69.3,html-to-image,2.3.75,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T10:32:51Z,2026-12-29T09:21:58Z,70.9,@module-federation/webpack-bundler-runtime,0.0.0-feat-enhanced-runtime-unification-20261229091636,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T10:32:52Z,2026-12-29T09:03:30Z,89.4,viem,0.0.0-pr-6062-ee1dd84,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T11:12:46Z,2026-12-29T10:38:31Z,34.2,@uiw/react-json-view,2.0.0-alpha.48,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-29T11:12:46Z,2026-12-29T10:08:27Z,64.3,@microlink/react-json-view,1.31.67,OK,line,0,0,,kikobeats,False,False,12.3
+2026-12-29T11:12:46Z,2026-12-29T10:45:56Z,26.8,appium-remote-debugger,19.3.3,OK,line,0,0,,GitHub Actions,True,True,12.3
+2026-12-29T11:12:47Z,2026-12-29T10:30:09Z,42.6,@deepseek-ai/libreoffice-kit,0.3.1,OK,overall,0,0,,GitHub Actions,True,False,12.3
