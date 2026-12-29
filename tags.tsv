@@ -1788,7 +1788,7 @@
 @prisma/client	62a7273ddc	2026-12-27T06:46:08.601Z
 @prisma/client-runtime-utils	5d12f4b687	2026-12-27T06:33:15.565Z
 @prisma/dev	f4ad9db28d	2026-12-24T06:20:55.745Z
-@prisma/management-api-sdk	924dd3aad3	2026-12-28T16:09:05.524Z
+@prisma/management-api-sdk	120909534c	2026-12-29T07:28:57.691Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
 @prisma/orm-family-sql	804c18fc0d	2026-12-27T11:36:38.747Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
@@ -1834,7 +1834,7 @@
 @protobufjs/eventemitter	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/fetch	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/path	0fff78a841	2026-11-27T08:52:51Z
-@pulumi/docker-build	0a2d4f079d	2026-12-26T06:23:10.058Z
+@pulumi/docker-build	a11b843c29	2026-12-29T06:22:31.074Z
 @pushforge/builder	049f1cb6f1	2026-11-27T08:52:51Z
 @qdrant/openapi-typescript-fetch	6abaa09dce	2026-11-27T08:52:51Z
 @quasar/vite-plugin	3de527eb58	2026-11-27T08:52:51Z
@@ -3001,7 +3001,7 @@
 @vitejs/plugin-rsc	aa04470604	2026-12-01T03:48:43Z
 @vitejs/plugin-vue	349e7fcb7a	2026-12-18T03:06:42.408Z
 @vitejs/plugin-vue-jsx	c330ab31b8	2026-12-18T03:07:58.558Z
-@vitest/eslint-plugin	0386c50b4c	2026-12-25T09:51:52.728Z
+@vitest/eslint-plugin	64d5b8fa42	2026-12-29T07:10:27.842Z
 @vitest/pretty-format	b72e0a5bf8	2026-12-16T10:29:51.357Z
 @vitest/runner	cba40fe2e5	2026-11-27T08:52:51Z
 @vladfrangu/async_event_emitter	ebc9c64884	2026-11-27T08:52:51Z
@@ -3120,7 +3120,7 @@
 @whatwg-node/cookie-store	97b60c75ba	2026-12-28T23:38:40.241Z
 @whatwg-node/events	d966508858	2026-11-27T08:52:51Z
 @whatwg-node/promise-helpers	f2ad907c4c	2026-11-27T08:52:51Z
-@whatwg-node/server	021d0e6806	2026-12-28T23:38:10.547Z
+@whatwg-node/server	e71c57e6e9	2026-12-29T07:04:38.187Z
 @wmhilton/crypto-hash	63498e83a9	2026-11-27T08:52:51Z
 @wojtekmaj/date-utils	3de527eb58	2026-11-27T08:52:51Z
 @wojtekmaj/react-daterange-picker	856ec0bef2	2026-11-27T08:52:51Z

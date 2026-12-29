@@ -25889,3 +25889,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T07:02:49Z,2026-12-29T06:36:08Z,26.7,html-to-image,2.3.73,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T07:02:49Z,2026-12-29T05:44:58Z,77.9,viem,0.0.0-81a3894cbb534c5654bd1556c27e880fee53e974,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T07:02:49Z,2026-12-29T06:32:19Z,30.5,viem,2.58.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T07:32:46Z,2026-12-29T07:10:27Z,22.3,@vitest/eslint-plugin,1.6.30,OK,line,0,0,,veritemm,False,False,30.0
+2026-12-29T07:32:47Z,2026-12-29T07:04:38Z,28.1,@whatwg-node/server,0.13.5-alpha-20261229070313-47d5864aae0c6d661ebdf3aaf4d3a3a928879730,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T07:32:47Z,2026-12-29T06:22:31Z,70.3,@pulumi/docker-build,0.1.0-alpha.1798523970,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T07:32:48Z,2026-12-29T07:28:57Z,3.8,@prisma/management-api-sdk,1.130.0,OK,line,0,0,,GitHub Actions,True,False,30.0
