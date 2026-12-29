@@ -25904,3 +25904,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T08:02:48Z,2026-12-29T07:32:44Z,30.1,mathlive,0.112.1,OK,overall,0,0,,arnog,False,False,30.0
 2026-12-29T08:32:51Z,2026-12-29T07:57:15Z,35.6,@agora-js/report,4.24.10-400,OK,line,0,0,,GitHub Actions,True,False,30.1
 2026-12-29T08:32:51Z,2026-12-29T07:04:37Z,88.2,@whatwg-node/cookie-store,0.3.1-alpha-20261229070313-47d5864aae0c6d661ebdf3aaf4d3a3a928879730,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-29T09:02:43Z,2026-12-29T08:54:59Z,7.7,webpack-dev-middleware,8.10.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-29T09:02:45Z,2026-12-29T07:47:32Z,75.2,@blazediff/core,2.0.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-29T09:02:45Z,2026-12-29T07:27:53Z,94.9,probe-image-size,7.6.0,OK,line,3,0,publisher_new,GitHub Actions,True,True,29.9
+2026-12-29T09:02:46Z,2026-12-29T08:17:06Z,45.7,bullmq,6.9.5,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-29T09:02:46Z,2026-12-29T08:54:19Z,8.4,bullmq,6.9.6,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-29T09:02:47Z,2026-12-29T08:15:36Z,47.2,html-to-image,2.3.74,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-29T09:02:47Z,2026-12-29T08:44:23Z,18.4,@module-federation/webpack-bundler-runtime,0.0.0-feat-enhanced-runtime-unification-20261229084002,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-29T09:02:48Z,2026-12-29T08:00:30Z,62.3,viem,0.0.0-pr-6060-450eb22,OK,line,0,0,,GitHub Actions,True,True,29.9
