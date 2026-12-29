@@ -1790,11 +1790,11 @@
 @prisma/dev	f4ad9db28d	2026-12-24T06:20:55.745Z
 @prisma/management-api-sdk	da7dca1d2a	2026-12-29T12:01:32.285Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	98d9159641	2026-12-29T15:55:41.401Z
+@prisma/orm-family-sql	8cbdc7312c	2026-12-29T16:53:23.949Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	d8971b9b55	2026-12-28T23:13:58.653Z
+@prismicio/client	670ad1393a	2026-12-29T17:18:32.351Z
 @privy-io/api-types	8246cdd3d5	2026-12-11T16:26:36.348Z
 @privy-io/expo	ac94a4f366	2026-12-18T19:26:26.635Z
 @privy-io/js-sdk-core	1d78bcdd73	2026-12-18T19:25:53.280Z
@@ -3117,7 +3117,7 @@
 @webpack-cli/info	dce049b919	2026-11-27T08:52:51Z
 @webpack-contrib/schema-utils	77523543f5	2026-11-29T01:35:38Z
 @webref/css	1ed5f2f2b1	2026-11-28T14:42:08Z
-@whatwg-node/cookie-store	a00ed18207	2026-12-29T16:30:24.824Z
+@whatwg-node/cookie-store	fc5e3d6152	2026-12-29T17:31:46.976Z
 @whatwg-node/events	d966508858	2026-11-27T08:52:51Z
 @whatwg-node/promise-helpers	f2ad907c4c	2026-11-27T08:52:51Z
 @whatwg-node/server	fd3e2c6325	2026-12-29T17:02:22.434Z
@@ -4885,7 +4885,7 @@ json-schema-to-ts	558d05707a	2026-11-27T18:37:23Z
 json-schema-to-typescript	8496bf2c24	2026-12-29T01:35:12.735Z
 json-schema-to-typescript-lite	fecabafb61	2026-11-27T18:37:23Z
 json-schema-to-zod	01b18166a9	2026-11-27T18:37:23Z
-json-schema-traverse	b642f7bd9c	2026-11-27T18:37:23Z
+json-schema-traverse	f24908651f	2026-12-29T17:06:43.836Z
 json-schema-typed	6a5a71c0f3	2026-11-27T18:37:23Z
 json-server	9f8c9dda89	2026-12-18T20:01:28.162Z
 json-source-map	a2bef8a4c4	2026-11-29T01:35:38Z
@@ -6179,7 +6179,7 @@ rollup-plugin-sass	1e41d00886	2026-11-28T01:43:37Z
 rollup-plugin-styler	246b46aea8	2026-11-28T01:43:37Z
 rollup-plugin-styles	1e2a2dc6ff	2026-11-28T01:43:37Z
 rollup-plugin-vue	770cc3520d	2026-11-28T01:43:37Z
-rollup-plugin-webpack-stats	8a80f9eb3d	2026-11-29T11:26:59Z
+rollup-plugin-webpack-stats	973ff82049	2026-12-29T17:04:58.274Z
 rotating-file-stream	1e2a2dc6ff	2026-11-29T01:35:38Z
 rou3	b642f7bd9c	2026-11-29T01:35:38Z
 router	4f6fe0fed2	2026-11-28T01:43:37Z

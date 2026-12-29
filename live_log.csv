@@ -26246,3 +26246,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-29T17:02:57Z,2026-12-29T15:34:58Z,88.0,@fumari/image-size,0.1.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-29T17:02:57Z,2026-12-29T16:11:21Z,51.6,swagger-client,3.39.1,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
 2026-12-29T17:03:06Z,2026-12-29T16:21:25Z,41.7,@appium/tsconfig,2.0.1,OK,line,3,0,att_dropped,GitHub Actions,True,False,30.0
+2026-12-29T17:32:45Z,2026-12-29T17:06:43Z,26.0,json-schema-traverse,1.1.0,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.0
+2026-12-29T17:32:46Z,2026-12-29T17:04:58Z,27.8,rollup-plugin-webpack-stats,4.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:32:46Z,2026-12-29T17:13:54Z,18.9,@prismicio/client,7.24.0-pr.525.d809758,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:32:46Z,2026-12-29T17:18:32Z,14.2,@prismicio/client,7.24.0-canary.cded7ff,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:32:48Z,2026-12-29T16:40:26Z,52.4,@whatwg-node/cookie-store,0.3.1-alpha-20261229163813-9b0e0161b64c160706dc25dd7fe35e791a1162e3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:32:48Z,2026-12-29T16:44:11Z,48.6,@whatwg-node/cookie-store,0.3.1-alpha-20261229164247-315125de62d6b84fe3481ba1ac13761c9f539212,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:32:48Z,2026-12-29T16:54:47Z,38.0,@whatwg-node/cookie-store,0.3.1-alpha-20261229165202-d8de43814aa05c454594cd501b73ae79c7239ade,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:32:48Z,2026-12-29T16:54:49Z,38.0,@whatwg-node/cookie-store,0.3.1-alpha-20261229165132-59a0ecc93767a77be0eed26c2312d957f3fd3cb5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:32:48Z,2026-12-29T16:55:07Z,37.7,@whatwg-node/cookie-store,0.3.1-alpha-20261229165051-06ae1e38ef3fa892939bac8ce69880d559f81268,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:32:48Z,2026-12-29T16:59:19Z,33.5,@whatwg-node/cookie-store,0.3.1-alpha-20261229165756-31b0a227e8a92119500f8145e4e7d639e3eed430,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:32:48Z,2026-12-29T17:04:02Z,28.8,@whatwg-node/cookie-store,0.3.1-alpha-20261229165947-52320e55adb74c15c931256ec14c9c5646f5ceb3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:32:48Z,2026-12-29T17:31:46Z,1.0,@whatwg-node/cookie-store,0.3.1-alpha-20261229172932-5d7f1cf402ceae84922fa0137c85391e807cb30e,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-29T17:32:49Z,2026-12-29T16:53:23Z,39.4,@prisma/orm-family-sql,8.1.0-dev.34,OK,line,0,0,,GitHub Actions,True,True,30.0
