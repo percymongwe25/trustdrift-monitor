@@ -26770,3 +26770,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T15:32:45Z,2026-12-30T14:55:59Z,36.8,viem,0.0.0-pr-6092-12aa8d8,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-30T15:32:45Z,2026-12-30T15:17:23Z,15.4,viem,0.0.0-pr-6095-211e29c,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-30T15:45:12Z,2026-12-30T15:09:06Z,36.1,@graphql-inspector/logger,7.0.1-alpha-20261230150537-0abf8ab7f3ebffba8a20a30ab8c6b0e3abcbeb85,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-30T16:02:56Z,2026-12-30T16:00:24Z,2.5,eslint-mdx,3.10.3,OK,line,0,0,,GitHub Actions,True,True,17.7
+2026-12-30T16:02:57Z,2026-12-30T15:22:35Z,40.4,@prisma/orm-family-sql,8.1.0-dev.42,OK,line,0,0,,GitHub Actions,True,True,17.7
+2026-12-30T16:02:57Z,2026-12-30T16:02:50Z,0.1,@prisma/orm-family-sql,8.1.0-dev.43,OK,line,0,0,,GitHub Actions,True,True,17.7

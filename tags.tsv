@@ -1790,7 +1790,7 @@
 @prisma/dev	f4ad9db28d	2026-12-24T06:20:55.745Z
 @prisma/management-api-sdk	6615d0a4e8	2026-12-30T07:26:25.010Z
 @prisma/orm-family-mongo	3ce025919b	2026-11-28T07:20:03Z
-@prisma/orm-family-sql	4877d0f864	2026-12-30T14:24:18.208Z
+@prisma/orm-family-sql	d892960988	2026-12-30T16:02:50.610Z
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
@@ -4110,7 +4110,7 @@ eslint-import-resolver-typescript	74a6cdaba3	2026-12-04T07:15:12Z
 eslint-import-resolver-webpack	bd796cd01d	2026-11-27T18:37:23Z
 eslint-interactive	792f8a3129	2026-11-27T18:37:23Z
 eslint-json-compat-utils	195efb7492	2026-11-27T18:37:23Z
-eslint-mdx	514e8c4e84	2026-12-12T11:01:58.501Z
+eslint-mdx	58bab6728a	2026-12-30T16:00:24.321Z
 eslint-merge-processors	0ff4cd303a	2026-11-27T18:37:23Z
 eslint-module-utils	024cf51adb	2026-11-27T18:37:23Z
 eslint-node-test	05a4b223f2	2026-11-27T18:37:23Z
