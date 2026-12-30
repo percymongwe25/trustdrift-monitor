@@ -26805,3 +26805,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T18:02:50Z,2026-12-30T16:57:55Z,64.9,@remotion/bundler,4.0.553,OK,line,0,0,,jonny,False,False,29.7
 2026-12-30T18:02:52Z,2026-12-30T16:56:34Z,66.3,@remotion/web-renderer,4.0.553,OK,line,0,0,,jonny,False,False,29.7
 2026-12-30T18:02:52Z,2026-12-30T16:56:43Z,66.2,@remotion/studio-server,4.0.553,OK,line,0,0,,jonny,False,False,29.7
+2026-12-30T18:32:44Z,2026-12-30T17:04:25Z,88.3,@takumi-rs/core,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T18:32:44Z,2026-12-30T17:09:27Z,83.3,@shopify/cli,5.2.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T18:33:00Z,2026-12-30T17:02:29Z,90.5,@takumi-rs/wasm,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T18:33:01Z,2026-12-30T17:16:05Z,76.9,@alwaysmeticulous/api,3.21.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T18:33:01Z,2026-12-30T17:03:39Z,89.4,takumi-js,2.25.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T18:33:01Z,2026-12-30T16:48:06Z,104.9,@feathersjs/hooks,6.0.0-pre.4,OK,overall,0,0,,daffl,False,False,30.0
+2026-12-30T18:33:02Z,2026-12-30T16:34:16Z,118.8,@ts-safeql/sql-tag,6.2.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T18:33:02Z,2026-12-30T16:57:26Z,95.6,@remotion/lambda,4.0.553,OK,line,0,0,,jonny,False,False,30.0
