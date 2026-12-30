@@ -26823,3 +26823,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T19:03:06Z,2026-12-30T17:58:38Z,64.5,@prisma/orm-family-sql,8.1.0-dev.47,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T19:03:06Z,2026-12-30T18:20:14Z,42.9,@prisma/orm-family-sql,8.1.0-dev.48,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T19:03:06Z,2026-12-30T18:51:05Z,12.0,@prisma/orm-family-sql,8.1.0-dev.49,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:32:46Z,2026-12-30T19:25:28Z,7.3,takumi-pdf,0.26.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:32:46Z,2026-12-30T18:24:20Z,68.4,@payloadcms/plugin-search,4.0.0-internal.6e89cd9,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-30T19:32:47Z,2026-12-30T17:36:31Z,116.3,@materializeinc/sql-pretty,26.57.0-dev.0.26222,OK,line,0,0,,def-,False,False,30.0
+2026-12-30T19:32:47Z,2026-12-30T19:05:19Z,27.5,@materializeinc/sql-pretty,26.57.0-dev.0.26223,OK,line,0,0,,def-,False,False,30.0
+2026-12-30T19:32:48Z,2026-12-30T18:41:54Z,50.9,html-to-image,2.3.97,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:32:48Z,2026-12-30T19:23:40Z,9.1,html-to-image,2.3.98,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:32:48Z,2026-12-30T18:56:43Z,36.1,viem,0.0.0-pr-6097-891c5e0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:32:50Z,2026-12-30T19:11:00Z,21.8,nitro,3.0.26123000,OK,line,0,0,,GitHub Actions,True,True,30.0
