@@ -26503,3 +26503,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T03:02:47Z,2026-12-30T02:21:24Z,41.4,json-schema-to-typescript,18.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T03:02:49Z,2026-12-30T02:19:11Z,43.6,chrono-node,2.10.4,OK,line,0,0,,wanasit,False,False,30.0
 2026-12-30T03:02:50Z,2026-12-30T02:43:02Z,19.8,@salesforce/cli,2.164.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T03:32:44Z,2026-12-30T02:52:31Z,40.2,effect,4.2.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T03:32:47Z,2026-12-30T02:46:00Z,46.8,@renovatebot/base-image,14.27.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T03:32:48Z,2026-12-30T02:56:54Z,35.9,@prismicio/client,7.24.0-pr.533.ebce450,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T03:32:50Z,2026-12-30T03:06:22Z,26.5,windmill-client,1.923.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T03:32:51Z,2026-12-30T03:05:51Z,27.0,node-html-parser,9.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T03:32:51Z,2026-12-30T02:36:35Z,56.3,@lexical/markdown,0.54.1-nightly.20261230.0,OK,line,0,0,,GitHub Actions,True,True,30.0
