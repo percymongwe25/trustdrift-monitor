@@ -26764,3 +26764,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T15:02:52Z,2026-12-30T14:32:18Z,30.6,takumi-js,2.25.0,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-30T15:02:52Z,2026-12-30T14:51:12Z,11.7,@adonisjs/http-server,9.4.4,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-30T15:02:53Z,2026-12-30T14:52:38Z,10.2,@expressots/cli,4.6.5,OK,line,0,0,,rsaz,False,False,29.8
+2026-12-30T15:32:44Z,2026-12-30T14:32:20Z,60.4,takumi-pdf,0.24.0,OK,overall,0,0,,GitHub Actions,True,True,29.9
+2026-12-30T15:32:45Z,2026-12-30T15:31:36Z,1.1,vue-component-type-helpers,4.0.0-alpha.21,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-30T15:32:45Z,2026-12-30T14:39:22Z,53.4,viem,0.0.0-pr-6090-de29376,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-30T15:32:45Z,2026-12-30T14:55:59Z,36.8,viem,0.0.0-pr-6092-12aa8d8,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-30T15:32:45Z,2026-12-30T15:17:23Z,15.4,viem,0.0.0-pr-6095-211e29c,OK,line,0,0,,GitHub Actions,True,True,29.9
