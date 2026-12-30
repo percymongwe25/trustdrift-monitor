@@ -26786,3 +26786,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T16:32:49Z,2026-12-30T16:12:26Z,20.4,@bundle-stats/plugin-webpack-filter,5.0.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-30T16:32:50Z,2026-12-30T16:15:17Z,17.5,@bundle-stats/plugin-webpack-validate,5.0.0-beta.2,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-30T16:32:50Z,2026-12-30T16:03:29Z,29.4,eslint-plugin-mdx,3.10.3,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T17:02:47Z,2026-12-30T16:25:19Z,37.5,nitro-nightly,3.0.1-20261230-162301-0e631b2d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T17:02:47Z,2026-12-30T16:26:34Z,36.2,nitro-nightly,3.0.1-20261230-162316-099e8bc0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T17:02:54Z,2026-12-30T16:55:50Z,7.1,@better-auth/infra,0.4.39,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-30T17:02:55Z,2026-12-30T16:27:24Z,35.5,@daytonaio/api-client,0.245.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T17:02:55Z,2026-12-30T16:28:55Z,34.0,@daytonaio/toolbox-api-client,0.245.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T17:02:56Z,2026-12-30T16:08:34Z,54.4,@prisma/orm-family-sql,8.1.0-dev.44,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T17:02:56Z,2026-12-30T16:40:39Z,22.3,@prisma/orm-family-sql,8.1.0-dev.45,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T17:02:56Z,2026-12-30T17:01:19Z,1.6,@kubb/plugin-faker,5.7.0-canary.20261230T165819,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T17:02:56Z,2026-12-30T17:02:21Z,0.6,@kubb/plugin-faker,5.7.0-canary.20261230T170040,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T17:02:57Z,2026-12-30T17:01:19Z,1.6,@kubb/plugin-client,6.10.0-canary.20261230T165819,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T17:02:57Z,2026-12-30T17:02:20Z,0.6,@kubb/plugin-client,6.10.0-canary.20261230T170040,OK,line,0,0,,GitHub Actions,True,True,30.0
