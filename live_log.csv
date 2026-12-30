@@ -26484,3 +26484,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T02:02:58Z,2026-12-30T01:27:27Z,35.5,@analogjs/vitest-angular,3.2.2-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-30T02:02:59Z,2026-12-30T01:31:28Z,31.5,@textlint/source-code-fixer,16.2.5,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-30T02:02:59Z,2026-12-30T01:32:55Z,30.1,@textlint/textlint-plugin-markdown,16.2.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-30T02:32:44Z,2026-12-30T01:35:50Z,56.9,babel-plugin-relay,0.0.0-main-8005c813,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T02:32:45Z,2026-12-30T01:39:55Z,52.8,@renovatebot/base-image,14.27.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T02:32:45Z,2026-12-30T02:09:01Z,23.7,@vercel/cli-support,69.11.1-snapshot-9bd016f61bdd,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-30T02:32:46Z,2026-12-30T01:31:35Z,61.2,@textlint/config-loader,16.2.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T02:32:46Z,2026-12-30T01:10:34Z,82.2,@prismicio/client,7.24.0-pr.533.b3edfa8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T02:32:46Z,2026-12-30T01:23:49Z,68.9,@prismicio/client,7.24.0-pr.533.24d3f0f,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T02:32:46Z,2026-12-30T01:49:34Z,43.2,@prismicio/client,7.24.0-pr.533.26d7d73,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T02:32:46Z,2026-12-30T02:24:26Z,8.3,@prismicio/client,7.24.0-pr.533.eef799a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T02:32:48Z,2026-12-30T01:14:28Z,78.3,@rushstack/eslint-plugin,0.25.0,OK,overall,0,0,,microsoft1es,False,False,30.0
+2026-12-30T02:32:49Z,2026-12-30T01:14:26Z,78.4,@microsoft/api-documenter,7.30.25,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-30T02:32:50Z,2026-12-30T01:15:49Z,77.0,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261230.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-30T02:32:51Z,2026-12-30T01:43:49Z,49.0,@materializeinc/sql-pretty,26.57.0-dev.0.26208,OK,line,0,0,,def-,False,False,30.0
+2026-12-30T02:32:52Z,2026-12-30T00:56:23Z,96.5,html-to-image,2.3.85,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T02:32:52Z,2026-12-30T02:17:30Z,15.4,html-to-image,2.3.86,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	96177c785e	2026-12-30T01:15:11.894Z
-@ckeditor/ckeditor5-format-painter	1395f2e140	2026-12-29T01:16:27.722Z
+@ckeditor/ckeditor5-format-painter	96177c785e	2026-12-30T01:15:49.182Z
 @ckeditor/ckeditor5-image	96177c785e	2026-12-30T01:16:38.216Z
 @ckeditor/ckeditor5-markdown-gfm	96177c785e	2026-12-30T01:13:33.436Z
 @ckeditor/ckeditor5-remove-format	96177c785e	2026-12-30T01:15:13.240Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	d5df5bf5e9	2026-12-30T00:06:40.047Z
+@materializeinc/sql-pretty	fed38f1153	2026-12-30T01:43:49.533Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1424,7 +1424,7 @@
 @metaplex-foundation/umi-http-fetch	c7446e15b0	2026-11-27T05:00:24Z
 @micham/sftp-mock-server	84ecd06228	2026-11-27T05:00:24Z
 @microlink/react-json-view	f0d152740e	2026-12-29T10:08:27.264Z
-@microsoft/api-documenter	4ce5d12cc6	2026-12-21T03:04:43.307Z
+@microsoft/api-documenter	c93c7a2e33	2026-12-30T01:14:26.880Z
 @microsoft/api-extractor	b04466b895	2026-12-30T01:15:33.876Z
 @microsoft/api-extractor-model	43ac35d8e9	2026-12-30T01:14:05.193Z
 @microsoft/eslint-formatter-sarif	2cf98bf3cc	2026-11-27T05:00:24Z
@@ -1794,7 +1794,7 @@
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	f09a81c80e	2026-12-29T23:54:42.186Z
+@prismicio/client	fd89936e18	2026-12-30T02:24:26.505Z
 @privy-io/api-types	8246cdd3d5	2026-12-11T16:26:36.348Z
 @privy-io/expo	ac94a4f366	2026-12-18T19:26:26.635Z
 @privy-io/js-sdk-core	1d78bcdd73	2026-12-18T19:25:53.280Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	3630eb0d08	2026-12-28T09:29:08.387Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	6d3c654087	2026-12-29T18:38:14.607Z
+@renovatebot/base-image	6d45cc5d97	2026-12-30T01:39:55.847Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2019,7 +2019,7 @@
 @rspack/plugin-react-refresh	90fb1c1b26	2026-12-04T02:13:20Z
 @rstest/core	e70fb14349	2026-12-29T12:47:57.090Z
 @rushstack/eslint-patch	0618f618e1	2026-11-27T08:52:51Z
-@rushstack/eslint-plugin	eb896e2844	2026-11-27T08:52:51Z
+@rushstack/eslint-plugin	561ea1a78c	2026-12-30T01:14:28.070Z
 @rushstack/heft-config-file	3e069004c7	2026-12-30T01:15:40.750Z
 @rushstack/heft-sass-plugin	6286e55269	2026-11-27T08:52:51Z
 @rushstack/heft-typescript-plugin	4f69926eb9	2026-11-27T08:52:51Z
@@ -2523,7 +2523,7 @@
 @testing-library/vue	1777814ea8	2026-11-27T08:52:51Z
 @testmo/testmo-api	6877d6b51d	2026-11-29T01:35:38Z
 @textea/json-viewer	26c03db57c	2026-11-27T08:52:51Z
-@textlint/config-loader	8f1678b84d	2026-12-28T11:10:48.552Z
+@textlint/config-loader	9be24f4323	2026-12-30T01:31:35.102Z
 @textlint/markdown-to-ast	ead2875dd6	2026-12-30T01:32:12.322Z
 @textlint/regexp-string-matcher	ed4de2be20	2026-11-29T01:35:38Z
 @textlint/source-code-fixer	d38888829d	2026-12-30T01:31:28.475Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	de6b0de924	2026-12-21T21:47:21.279Z
-@vercel/cli-support	c044206249	2026-12-29T23:06:34.603Z
+@vercel/cli-support	def5082439	2026-12-30T02:09:01.222Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	4bd698513c	2026-12-22T20:55:38.640Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -3453,7 +3453,7 @@ babel-plugin-react-native-web	9371f5f3cd	2026-12-14T08:48:30.015Z
 babel-plugin-react-require	67b5029d59	2026-11-27T08:52:51Z
 babel-plugin-react-svg	06bb481017	2026-11-27T08:52:51Z
 babel-plugin-react-transform	94abbb5242	2026-11-27T08:52:51Z
-babel-plugin-relay	dde2b7c392	2026-12-29T20:05:03.620Z
+babel-plugin-relay	5951c186a7	2026-12-30T01:35:50.809Z
 babel-plugin-replace-ts-export-assignment	5c98550de0	2026-11-29T01:35:38Z
 babel-plugin-require-context-hook	b642f7bd9c	2026-11-27T08:52:51Z
 babel-plugin-rewrite-require	7a28e0e16c	2026-11-27T08:52:51Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	7fe25f87a9	2026-12-29T23:42:08.996Z
+html-to-image	866fca472f	2026-12-30T02:17:30.331Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
