@@ -26864,3 +26864,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T20:33:18Z,2026-12-30T20:04:44Z,28.6,@aws-sdk/client-codebuild,3.1200.0,OK,line,0,0,,aws-sdk-bot,False,False,30.3
 2026-12-30T20:33:18Z,2026-12-30T20:04:36Z,28.7,@aws-sdk/client-cloudtrail,3.1200.0,OK,line,0,0,,aws-sdk-bot,False,False,30.3
 2026-12-30T20:33:18Z,2026-12-30T18:30:11Z,123.1,@sanity/blueprints-parser,0.5.2,OK,overall,0,0,,GitHub Actions,True,True,30.3
+2026-12-30T21:02:44Z,2026-12-30T19:25:03Z,97.7,@takumi-rs/core,2.26.0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-30T21:02:44Z,2026-12-30T19:27:56Z,94.8,@takumi-rs/wasm,2.26.0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-30T21:02:44Z,2026-12-30T19:25:58Z,96.8,takumi-js,2.26.0,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-30T21:02:44Z,2026-12-30T20:05:27Z,57.3,@aws-sdk/client-config-service,3.1200.0,OK,line,0,0,,aws-sdk-bot,False,False,29.7
+2026-12-30T21:02:48Z,2026-12-30T19:30:03Z,92.7,@ts-safeql/sql-tag,6.2.3,OK,line,0,0,,GitHub Actions,True,True,29.7
