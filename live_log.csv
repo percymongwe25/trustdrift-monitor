@@ -26465,3 +26465,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T00:33:26Z,2026-12-30T00:06:40Z,26.8,@materializeinc/sql-pretty,26.57.0-dev.0.26207,OK,line,0,0,,def-,False,False,30.3
 2026-12-30T00:46:29Z,2026-12-29T23:42:08Z,64.3,html-to-image,2.3.84,OK,line,0,0,,GitHub Actions,True,True,13.2
 2026-12-30T00:46:30Z,2026-12-30T00:15:16Z,31.2,electron,45.8.3,OK,line,0,0,,electron-nightly,False,False,13.2
+2026-12-30T01:32:43Z,2026-12-30T00:14:19Z,78.4,@upstash/redis,0.0.0-ci.42be3f192b9bd40bb5e14a12129c05ba4badcfdb-20261230001122,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-30T01:32:44Z,2026-12-30T01:14:05Z,18.7,@microsoft/api-extractor-model,7.33.21,OK,line,0,0,,microsoft1es,False,False,29.7
+2026-12-30T01:32:44Z,2026-12-30T01:15:33Z,17.2,@microsoft/api-extractor,7.61.3,OK,line,0,0,,microsoft1es,False,False,29.7
+2026-12-30T01:32:45Z,2026-12-29T23:47:13Z,105.5,@next/bundle-analyzer,16.6.0-canary.40,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-30T01:32:46Z,2026-12-30T00:05:34Z,87.2,@whatwg-node/server,0.13.5,OK,line,0,0,,GitHub Actions,True,True,29.7
