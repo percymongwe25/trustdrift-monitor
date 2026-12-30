@@ -26578,3 +26578,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T06:32:45Z,2026-12-30T05:40:39Z,52.1,html-to-image,2.3.88,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T06:32:45Z,2026-12-30T06:11:04Z,21.7,html-to-image,2.3.89,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T06:32:45Z,2026-12-30T05:04:19Z,88.4,json-schema-to-typescript,18.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T07:02:45Z,2026-12-30T05:48:57Z,73.8,json-2-csv,5.8.1,OK,line,0,0,,mrodrig,False,False,30.0
+2026-12-30T07:02:45Z,2026-12-30T06:12:06Z,50.6,doc-path,4.3.1,OK,line,0,0,,mrodrig,False,False,30.0
