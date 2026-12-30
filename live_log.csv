@@ -26509,3 +26509,16 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T03:32:50Z,2026-12-30T03:06:22Z,26.5,windmill-client,1.923.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T03:32:51Z,2026-12-30T03:05:51Z,27.0,node-html-parser,9.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T03:32:51Z,2026-12-30T02:36:35Z,56.3,@lexical/markdown,0.54.1-nightly.20261230.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:46Z,2026-12-30T03:06:54Z,55.9,@openclaw/brave-plugin,2026.12.24,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:46Z,2026-12-30T03:34:20Z,28.4,@docusaurus/logger,4.0.0-canary-7317-b6e584a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:47Z,2026-12-30T03:38:33Z,24.2,@docusaurus/plugin-content-docs,4.0.0-canary-7317-b6e584a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:49Z,2026-12-30T03:36:48Z,26.0,@docusaurus/plugin-content-pages,4.0.0-canary-7317-b6e584a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:49Z,2026-12-30T03:35:58Z,26.9,@docusaurus/plugin-content-blog,4.0.0-canary-7317-b6e584a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:50Z,2026-12-30T03:35:43Z,27.1,@docusaurus/plugin-sitemap,4.0.0-canary-7317-b6e584a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:50Z,2026-12-30T03:35:08Z,27.7,@docusaurus/plugin-google-gtag,4.0.0-canary-7317-b6e584a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:51Z,2026-12-30T03:35:55Z,26.9,@docusaurus/plugin-debug,4.0.0-canary-7317-b6e584a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:51Z,2026-12-30T03:34:38Z,28.2,@docusaurus/bundler,4.0.0-canary-7317-b6e584a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:52Z,2026-12-30T03:35:21Z,27.5,@docusaurus/babel,4.0.0-canary-7317-b6e584a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:52Z,2026-12-30T03:35:26Z,27.4,@docusaurus/plugin-svgr,4.0.0-canary-7317-b6e584a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:52Z,2026-12-30T03:35:00Z,27.9,@docusaurus/plugin-css-cascade-layers,4.0.0-canary-7317-b6e584a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T04:02:52Z,2026-12-30T03:29:59Z,32.9,@uiw/react-json-view,2.0.0-alpha.49,OK,line,0,0,,GitHub Actions,True,True,30.0
