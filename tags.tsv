@@ -2429,7 +2429,7 @@
 @tailwindcss/postcss	2282090132	2026-12-09T17:40:48.483Z
 @tailwindcss/vite	2282090132	2026-12-09T17:42:03.915Z
 @tailwindcss/webpack	1f40ef4cf2	2026-12-09T17:40:06.826Z
-@takumi-rs/core	c2550b514a	2026-12-30T19:25:03.048Z
+@takumi-rs/core	8e49acd146	2026-12-30T22:20:14.049Z
 @takumi-rs/wasm	8e49acd146	2026-12-30T22:20:12.072Z
 @tamagui/build	2ea5666c82	2026-11-27T08:52:51Z
 @tannin/sprintf	6524ffde2d	2026-11-27T08:52:51Z
@@ -6375,7 +6375,7 @@ standalone-single-spa-webpack-plugin	d36d1dd956	2026-11-28T01:43:37Z
 standard-as-callback	1acd5deb30	2026-11-29T01:35:38Z
 standard-navigation	c64aead384	2026-11-29T01:35:38Z
 standardwebhooks	1664e228ea	2026-12-04T16:25:59Z
-start-server-and-test	b710992edd	2026-11-28T01:43:37Z
+start-server-and-test	9a6570fb3d	2026-12-30T22:15:37.896Z
 statuses	ada7a57f4e	2026-11-30T21:19:08Z
 stdout-stderr	167afa92e0	2026-11-28T01:43:37Z
 stdout-stream	0ff4cd303a	2026-11-28T01:43:37Z
