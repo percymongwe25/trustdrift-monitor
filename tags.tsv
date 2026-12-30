@@ -1968,11 +1968,11 @@
 @remix-run/session-storage-redis	05a4b223f2	2026-11-27T08:52:51Z
 @remix-run/test	845d7d0f5a	2026-11-27T08:52:51Z
 @remix-run/web-file	8b306ab28e	2026-11-29T01:35:38Z
-@remotion/bundler	faa2b7a917	2026-12-28T09:30:43.901Z
+@remotion/bundler	42786eb3ba	2026-12-30T16:57:55.251Z
 @remotion/lambda	faa2b7a917	2026-12-28T09:30:10.649Z
-@remotion/renderer	faa2b7a917	2026-12-28T09:29:47.788Z
-@remotion/studio-server	3630eb0d08	2026-12-28T09:29:23.861Z
-@remotion/web-renderer	3630eb0d08	2026-12-28T09:29:08.387Z
+@remotion/renderer	42786eb3ba	2026-12-30T16:57:03.893Z
+@remotion/studio-server	15ed894fa6	2026-12-30T16:56:43.096Z
+@remotion/web-renderer	15ed894fa6	2026-12-30T16:56:34.218Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
 @renovatebot/base-image	76611fc50e	2026-12-30T11:39:33.480Z
@@ -7063,7 +7063,7 @@ yaml-diff-patch	0ff4cd303a	2026-11-29T01:35:38Z
 yaml-eslint-parser	9e2d3ebfcc	2026-11-28T09:41:03Z
 yaml-front-matter	69424e01c9	2026-11-28T09:41:03Z
 yaml-js	acb6110978	2026-11-28T09:41:03Z
-yaml-language-server	d514a36ca8	2026-12-30T15:35:13.863Z
+yaml-language-server	2dd119c2ea	2026-12-30T16:33:20.071Z
 yaml-lint	7498adc58a	2026-11-28T09:41:03Z
 yaml-loader	18ce6c8279	2026-11-28T09:41:03Z
 yaml-to-momoa	32e66ce198	2026-11-28T09:41:03Z
