@@ -26740,3 +26740,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T13:32:48Z,2026-12-30T12:49:00Z,43.8,@upstash/redis,0.0.0-ci.c4cf4e48dc101bcb6102968d57bd45167a440dd9-20261230124325,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T13:32:48Z,2026-12-30T13:00:28Z,32.3,@upstash/redis,0.0.0-ci.251b9be67ecec32b343a6c70201b0a4a58e6e56e-20261230125550,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T13:32:49Z,2026-12-30T12:40:48Z,52.0,@tanstack/vue-virtual,3.14.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T14:02:44Z,2026-12-30T13:48:26Z,14.3,unist-util-is,6.0.2,OK,overall,0,0,,wooorm,False,False,30.0
+2026-12-30T14:02:44Z,2026-12-30T12:10:44Z,112.0,@mdx-js/loader,3.2.0,OK,line,0,0,,wooorm,False,False,30.0
+2026-12-30T14:02:45Z,2026-12-30T13:33:20Z,29.4,groq,7.2.0-next.101,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T14:02:46Z,2026-12-30T13:31:01Z,31.7,@graphql-codegen/typescript-resolvers,7.0.2-alpha-20261230132916-4da8e4ccaf80df812249f68a2586a91cce08cd63,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T14:02:47Z,2026-12-30T12:42:25Z,80.4,@rsbuild/plugin-react,2.1.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T14:02:47Z,2026-12-30T13:56:20Z,6.4,@graphql-inspector/logger,7.0.1-alpha-20261230135256-6c716ff5a832959ae6a6a38613630963044358ba,OK,overall,0,0,,GitHub Actions,True,True,30.0
