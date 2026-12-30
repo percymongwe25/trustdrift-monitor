@@ -26624,3 +26624,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T08:32:45Z,2026-12-30T08:31:40Z,1.1,@standard-server/aws-lambda,0.17.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T08:32:45Z,2026-12-30T08:30:43Z,2.0,@standard-server/fastify,0.17.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T08:32:46Z,2026-12-30T07:38:56Z,53.8,@astryxdesign/cli,0.7.37-canary.g80022d1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T09:02:44Z,2026-12-30T08:12:47Z,49.9,@angular/aria,22.3.6,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T09:02:44Z,2026-12-30T08:16:22Z,46.4,@angular/aria,22.4.0-next.5,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T09:02:45Z,2026-12-30T09:00:54Z,1.8,@medusajs/test-utils,2.25.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T09:02:45Z,2026-12-30T08:46:50Z,15.9,@gatsbyjs/reach-router,2.0.2,OK,line,0,1,maint_added,pieh,False,False,30.0
+2026-12-30T09:02:45Z,2026-12-30T08:59:33Z,3.2,@limrun/api,0.110.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T09:02:46Z,2026-12-30T08:13:20Z,49.4,@angular/cdk-experimental,22.3.6,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T09:02:46Z,2026-12-30T08:16:28Z,46.3,@angular/cdk-experimental,22.4.0-next.5,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T09:02:47Z,2026-12-30T08:12:09Z,50.6,@angular/material-luxon-adapter,22.3.6,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T09:02:47Z,2026-12-30T08:17:36Z,45.2,@angular/material-luxon-adapter,22.4.0-next.5,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T09:02:47Z,2026-12-30T08:13:57Z,48.8,@angular/material-date-fns-adapter,22.3.6,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T09:02:47Z,2026-12-30T08:15:31Z,47.3,@angular/material-date-fns-adapter,22.4.0-next.5,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T09:02:48Z,2026-12-30T07:32:15Z,90.5,@materializeinc/sql-pretty,26.57.0-dev.0.26210,OK,line,0,0,,def-,False,False,30.0
+2026-12-30T09:02:49Z,2026-12-30T07:54:04Z,68.7,vite-plugin-eslint2,6.1.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T09:02:49Z,2026-12-30T08:36:14Z,26.6,viem,0.0.0-pr-6081-1b16312,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T09:02:49Z,2026-12-30T08:36:24Z,26.4,viem,0.0.0-pr-6079-1288a54,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T09:02:49Z,2026-12-30T08:49:15Z,13.6,viem,0.0.0-pr-6082-39cf7f4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T09:02:52Z,2026-12-30T08:14:50Z,48.0,@angular/cdk,22.3.6,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T09:02:52Z,2026-12-30T08:15:24Z,47.5,@angular/cdk,22.4.0-next.5,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T09:02:52Z,2026-12-30T08:12:55Z,50.0,@angular/material,22.3.6,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T09:02:52Z,2026-12-30T08:18:32Z,44.3,@angular/material,22.4.0-next.5,OK,line,0,0,,google-wombot,False,False,30.0
