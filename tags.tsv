@@ -465,10 +465,10 @@
 @bugsnag/plugin-browser-session	5bafa76444	2026-11-27T05:00:24Z
 @bugsnag/plugin-react-native-event-sync	891de779aa	2026-11-27T05:00:24Z
 @bugsnag/plugin-react-native-session	891de779aa	2026-11-27T05:00:24Z
-@bull-board/api	077475eb5a	2026-12-30T09:11:05.642Z
+@bull-board/api	19d4758b35	2026-12-30T15:36:47.669Z
 @bundle-stats/cli-utils	cfa335e96f	2026-12-29T14:01:41.981Z
-@bundle-stats/plugin-webpack-filter	440720549f	2026-12-29T14:01:08.067Z
-@bundle-stats/plugin-webpack-validate	440720549f	2026-12-29T14:01:05.930Z
+@bundle-stats/plugin-webpack-filter	ec36cbc989	2026-12-30T16:12:26.127Z
+@bundle-stats/plugin-webpack-validate	ec36cbc989	2026-12-30T16:15:17.581Z
 @bundled-es-modules/cookie	8ba95b50ef	2026-11-27T05:00:24Z
 @bundled-es-modules/tough-cookie	54cb2f2d8b	2026-11-29T01:35:38Z
 @buoy-gg/highlight-updates	a703d597c2	2026-12-30T13:44:34.256Z
@@ -724,9 +724,9 @@
 @daveyplate/better-auth-tanstack	051818d427	2026-11-27T05:00:24Z
 @daveyplate/better-auth-ui	938d55a48c	2026-11-27T05:00:24Z
 @daypicker/react	a7fa7a12e3	2026-12-13T11:48:48.379Z
-@daytona/analytics-api-client	dee7c42722	2026-12-23T15:24:09.165Z
-@daytona/api-client	dee7c42722	2026-12-23T15:23:41.949Z
-@daytona/toolbox-api-client	dee7c42722	2026-12-23T15:23:20.077Z
+@daytona/analytics-api-client	db34213173	2026-12-30T16:28:48.785Z
+@daytona/api-client	db34213173	2026-12-30T16:27:18.600Z
+@daytona/toolbox-api-client	db34213173	2026-12-30T16:27:48.921Z
 @daytonaio/api-client	318d303b54	2026-12-23T15:24:18.970Z
 @daytonaio/toolbox-api-client	37fe6bb1d9	2026-12-23T15:23:46.365Z
 @deck.gl/json	bbf00f6315	2026-12-25T11:20:36.288Z
@@ -4158,7 +4158,7 @@ eslint-plugin-jsonc	b53eb5fff1	2026-11-27T18:37:23Z
 eslint-plugin-lingui	cab2782eb7	2026-12-18T09:29:03.511Z
 eslint-plugin-lit	659f7c4acd	2026-12-05T16:35:46Z
 eslint-plugin-lodash	e20a6a5ecf	2026-11-29T01:35:38Z
-eslint-plugin-mdx	4085777e13	2026-12-12T11:02:09.810Z
+eslint-plugin-mdx	fad42a1a1f	2026-12-30T16:03:29.232Z
 eslint-plugin-mocha	d10e503087	2026-11-27T18:37:23Z
 eslint-plugin-monorepo	35a3e69dd0	2026-11-27T18:37:23Z
 eslint-plugin-no-async-array-methods	32e66ce198	2026-11-27T18:37:23Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	44bda3f0fd	2026-12-30T13:30:17.719Z
+html-to-image	682071616d	2026-12-30T16:22:30.502Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -6655,7 +6655,7 @@ ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
 ts-morph	940e5d4215	2026-12-25T17:10:57.077Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
-ts-proto	b92156d14d	2026-12-29T21:55:13.484Z
+ts-proto	b8d1208736	2026-12-30T15:52:35.480Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
 tsconfig-paths-webpack-plugin	c366a58e90	2026-11-29T01:35:38Z
 tsconfig-to-swcconfig	8fa006f410	2026-11-28T01:43:37Z
@@ -6903,7 +6903,7 @@ vue-clipboard3	0ff4cd303a	2026-11-28T01:43:37Z
 vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	1a5ea12694	2026-12-26T03:36:38.889Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
-vue-component-meta	dcba58fb82	2026-12-26T18:29:05.095Z
+vue-component-meta	e0e6c309bb	2026-12-30T15:34:45.413Z
 vue-component-type-helpers	e0e6c309bb	2026-12-30T15:31:36.865Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
@@ -7063,7 +7063,7 @@ yaml-diff-patch	0ff4cd303a	2026-11-29T01:35:38Z
 yaml-eslint-parser	9e2d3ebfcc	2026-11-28T09:41:03Z
 yaml-front-matter	69424e01c9	2026-11-28T09:41:03Z
 yaml-js	acb6110978	2026-11-28T09:41:03Z
-yaml-language-server	f12cd59a14	2026-12-24T15:49:41.852Z
+yaml-language-server	d514a36ca8	2026-12-30T15:35:13.863Z
 yaml-lint	7498adc58a	2026-11-28T09:41:03Z
 yaml-loader	18ce6c8279	2026-11-28T09:41:03Z
 yaml-to-momoa	32e66ce198	2026-11-28T09:41:03Z
