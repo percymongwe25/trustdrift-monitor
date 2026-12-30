@@ -26813,3 +26813,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T18:33:01Z,2026-12-30T16:48:06Z,104.9,@feathersjs/hooks,6.0.0-pre.4,OK,overall,0,0,,daffl,False,False,30.0
 2026-12-30T18:33:02Z,2026-12-30T16:34:16Z,118.8,@ts-safeql/sql-tag,6.2.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T18:33:02Z,2026-12-30T16:57:26Z,95.6,@remotion/lambda,4.0.553,OK,line,0,0,,jonny,False,False,30.0
+2026-12-30T19:02:44Z,2026-12-30T18:25:27Z,37.3,@payloadcms/plugin-seo,4.0.0-internal.6e89cd9,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-30T19:02:46Z,2026-12-30T17:57:33Z,65.2,nitro-nightly,3.0.1-20261230-175445-bb20bb29,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:02:56Z,2026-12-30T18:02:03Z,60.9,imagescript,3.20.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:02:56Z,2026-12-30T19:02:42Z,0.2,imagescript,4.6.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:02:56Z,2026-12-30T18:24:15Z,38.7,@payloadcms/plugin-redirects,4.0.0-internal.6e89cd9,OK,line,0,0,,elliotpayload,False,False,30.0
+2026-12-30T19:02:57Z,2026-12-30T17:20:54Z,102.0,@alwaysmeticulous/cli,3.21.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:03:06Z,2026-12-30T17:27:18Z,95.8,@prisma/orm-family-sql,8.1.0-dev.46,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:03:06Z,2026-12-30T17:58:38Z,64.5,@prisma/orm-family-sql,8.1.0-dev.47,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:03:06Z,2026-12-30T18:20:14Z,42.9,@prisma/orm-family-sql,8.1.0-dev.48,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T19:03:06Z,2026-12-30T18:51:05Z,12.0,@prisma/orm-family-sql,8.1.0-dev.49,OK,line,0,0,,GitHub Actions,True,True,30.0
