@@ -26797,3 +26797,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T17:02:56Z,2026-12-30T17:02:21Z,0.6,@kubb/plugin-faker,5.7.0-canary.20261230T170040,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T17:02:57Z,2026-12-30T17:01:19Z,1.6,@kubb/plugin-client,6.10.0-canary.20261230T165819,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T17:02:57Z,2026-12-30T17:02:20Z,0.6,@kubb/plugin-client,6.10.0-canary.20261230T170040,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T17:33:14Z,2026-12-30T16:38:25Z,54.8,katex,0.19.6,OK,line,0,0,,edemaine,False,False,30.3
+2026-12-30T17:33:14Z,2026-12-30T17:03:41Z,29.5,takumi-pdf,0.25.0,OK,overall,0,0,,GitHub Actions,True,True,30.3
+2026-12-30T17:33:14Z,2026-12-30T17:19:55Z,13.3,@alwaysmeticulous/session-filters,3.21.0,OK,line,0,0,,GitHub Actions,True,True,30.3

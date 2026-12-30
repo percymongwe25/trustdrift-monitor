@@ -81,7 +81,7 @@
 @allurereport/static-server	9b83c1141f	2026-12-09T14:49:43.541Z
 @alwaysmeticulous/api	edf0d93c46	2026-12-21T16:19:45.795Z
 @alwaysmeticulous/cli	edf0d93c46	2026-12-21T16:23:00.356Z
-@alwaysmeticulous/session-filters	2df700a806	2026-12-21T16:21:53.357Z
+@alwaysmeticulous/session-filters	50f297a3ce	2026-12-30T17:19:55.393Z
 @alwaysmeticulous/tunnels-client	990351a65f	2026-11-27T05:00:24Z
 @amplitude/ampli	f7dbec10ff	2026-12-23T23:36:26.537Z
 @amplitude/experiment-js-client	f86ab3481c	2026-12-11T22:12:50.567Z
@@ -4926,7 +4926,7 @@ karma	3e481cb158	2026-11-27T18:37:23Z
 karma-junit-reporter	8ba95b50ef	2026-11-27T18:37:23Z
 karma-typescript	793445cc52	2026-11-27T18:37:23Z
 karma-webpack	b8c64d92e0	2026-11-27T18:37:23Z
-katex	80fb34f62e	2026-12-29T21:43:54.238Z
+katex	a8c1a07a65	2026-12-30T16:38:25.314Z
 kew	3e0ecdd3a7	2026-11-27T18:37:23Z
 keycloak-angular	ed6c9381ae	2026-11-27T18:37:23Z
 keyv	ae1ed5cedf	2026-12-07T18:45:07Z
@@ -6534,7 +6534,7 @@ tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
 tailwindcss	c56ed5e70a	2026-12-09T17:40:28.892Z
 takumi-js	9e5f5a7531	2026-12-30T14:32:18.930Z
-takumi-pdf	eb896e2844	2026-12-30T14:32:20.389Z
+takumi-pdf	561ea1a78c	2026-12-30T17:03:41.510Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
 tap	08d0acaa3f	2026-12-15T04:26:47.958Z
 tap-parser	3dff27a4ed	2026-11-28T01:43:37Z
