@@ -26470,3 +26470,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T01:32:44Z,2026-12-30T01:15:33Z,17.2,@microsoft/api-extractor,7.61.3,OK,line,0,0,,microsoft1es,False,False,29.7
 2026-12-30T01:32:45Z,2026-12-29T23:47:13Z,105.5,@next/bundle-analyzer,16.6.0-canary.40,OK,line,0,0,,GitHub Actions,True,True,29.7
 2026-12-30T01:32:46Z,2026-12-30T00:05:34Z,87.2,@whatwg-node/server,0.13.5,OK,line,0,0,,GitHub Actions,True,True,29.7
+2026-12-30T02:02:46Z,2026-12-30T01:24:21Z,38.4,markdown-it,15.3.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-30T02:02:46Z,2026-12-30T02:01:51Z,0.9,markdown-it,14.5.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-30T02:02:47Z,2026-12-30T00:34:44Z,88.0,hyperframes,0.10.82,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-30T02:02:48Z,2026-12-30T01:26:48Z,36.0,@analogjs/vite-plugin-angular,3.2.2-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-30T02:02:50Z,2026-12-30T01:16:38Z,46.2,@ckeditor/ckeditor5-image,0.0.0-nightly-20261230.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-30T02:02:52Z,2026-12-30T01:15:13Z,47.7,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20261230.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-30T02:02:53Z,2026-12-30T01:15:18Z,47.6,@rushstack/lookup-by-path,0.10.26,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-30T02:02:53Z,2026-12-30T01:32:12Z,30.7,@textlint/markdown-to-ast,16.2.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-30T02:02:54Z,2026-12-30T01:13:33Z,49.4,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20261230.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-30T02:02:56Z,2026-12-30T01:15:11Z,47.8,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20261230.0,OK,line,0,0,,CircleCI,True,False,30.1
+2026-12-30T02:02:58Z,2026-12-30T01:15:40Z,47.3,@rushstack/heft-config-file,0.20.23,OK,line,0,0,,microsoft1es,False,False,30.1
+2026-12-30T02:02:58Z,2026-12-30T01:27:27Z,35.5,@analogjs/vitest-angular,3.2.2-beta.1,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-30T02:02:59Z,2026-12-30T01:31:28Z,31.5,@textlint/source-code-fixer,16.2.5,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-30T02:02:59Z,2026-12-30T01:32:55Z,30.1,@textlint/textlint-plugin-markdown,16.2.5,OK,line,0,0,,GitHub Actions,True,True,30.1
