@@ -26732,3 +26732,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T13:02:51Z,2026-12-30T12:20:41Z,42.2,@grafana/e2e-selectors,13.4.0-52644204902,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T13:02:52Z,2026-12-30T12:42:50Z,20.0,@upstash/vector,0.0.0-ci.21f011f3eff0ee0dc22c4d20d8807a48dca12451-20261230124025,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T13:02:53Z,2026-12-30T12:03:57Z,58.9,@redocly/mock-server,0.16.0-next.3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-30T13:32:46Z,2026-12-30T12:10:14Z,82.5,remark-mdx,3.2.0,OK,line,0,0,,wooorm,False,False,30.0
+2026-12-30T13:32:46Z,2026-12-30T11:37:15Z,115.5,bullmq,6.9.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:32:47Z,2026-12-30T11:35:39Z,117.1,html-to-image,2.3.93,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:32:47Z,2026-12-30T13:30:17Z,2.5,html-to-image,2.3.94,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:32:47Z,2026-12-30T13:17:38Z,15.2,eslint-plugin-jsdoc,65.12.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:32:48Z,2026-12-30T12:49:00Z,43.8,@upstash/redis,0.0.0-ci.c4cf4e48dc101bcb6102968d57bd45167a440dd9-20261230124325,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:32:48Z,2026-12-30T13:00:28Z,32.3,@upstash/redis,0.0.0-ci.251b9be67ecec32b343a6c70201b0a4a58e6e56e-20261230125550,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:32:49Z,2026-12-30T12:40:48Z,52.0,@tanstack/vue-virtual,3.14.6,OK,line,0,0,,GitHub Actions,True,True,30.0
