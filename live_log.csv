@@ -26717,3 +26717,18 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T12:32:49Z,2026-12-30T11:15:29Z,77.3,@textlint/markdown-to-ast,16.2.6,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T12:32:50Z,2026-12-30T11:03:08Z,89.7,@univerjs/sheets-numfmt-ui,1.8.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T12:32:50Z,2026-12-30T12:30:58Z,1.9,@base44/sdk,0.8.75,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:02:43Z,2026-12-30T11:16:58Z,105.8,@textlint/source-code-fixer,16.2.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:02:43Z,2026-12-30T11:15:43Z,107.0,@textlint/textlint-plugin-markdown,16.2.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:02:44Z,2026-12-30T12:40:32Z,22.2,@ts-safeql/sql-tag,6.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:02:44Z,2026-12-30T11:39:33Z,83.2,@renovatebot/base-image,14.27.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:02:44Z,2026-12-30T11:17:35Z,105.2,@textlint/config-loader,16.2.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:02:44Z,2026-12-30T12:54:04Z,8.7,upath2,4.0.0,OK,overall,0,0,,bluelovers,False,False,30.0
+2026-12-30T13:02:45Z,2026-12-30T12:54:23Z,8.4,path-strip-sep,2.0.0,OK,overall,0,0,,bluelovers,False,False,30.0
+2026-12-30T13:02:46Z,2026-12-30T12:53:30Z,9.3,@contentful/f36-image,6.37.3,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-30T13:02:46Z,2026-12-30T11:16:35Z,106.2,@univerjs-pro/collaboration-client,1.8.0-alpha.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-30T13:02:50Z,2026-12-30T11:15:40Z,107.2,@univerjs-pro/exchange-client,1.8.0-alpha.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-30T13:02:50Z,2026-12-30T11:17:05Z,105.7,@univerjs-pro/sheets-exchange-client,1.8.0-alpha.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-30T13:02:50Z,2026-12-30T11:15:39Z,107.2,@univerjs-pro/docs-exchange-client,1.8.0-alpha.0,OK,line,0,0,,GitHub Actions,True,False,30.0
+2026-12-30T13:02:51Z,2026-12-30T12:20:41Z,42.2,@grafana/e2e-selectors,13.4.0-52644204902,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:02:52Z,2026-12-30T12:42:50Z,20.0,@upstash/vector,0.0.0-ci.21f011f3eff0ee0dc22c4d20d8807a48dca12451-20261230124025,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T13:02:53Z,2026-12-30T12:03:57Z,58.9,@redocly/mock-server,0.16.0-next.3,OK,line,0,0,,GitHub Actions,True,False,30.0
