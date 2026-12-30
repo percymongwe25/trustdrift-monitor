@@ -242,9 +242,9 @@
 @auth0/auth0-angular	1281f1329c	2026-12-18T10:51:11.777Z
 @aws-amplify/amplify-cli-logger	71c10aaef5	2026-11-27T05:00:24Z
 @aws-amplify/api	20cfabbb8c	2026-12-28T12:57:25.052Z
-@aws-amplify/api-graphql	11edc4d9b1	2026-12-28T12:57:56.544Z
-@aws-amplify/api-rest	f2c3e48403	2026-12-28T12:57:26.156Z
-@aws-amplify/auth	829926820b	2026-12-28T12:59:29.370Z
+@aws-amplify/api-graphql	e73ddb2afa	2026-12-30T11:22:56.707Z
+@aws-amplify/api-rest	f4007e9283	2026-12-30T11:20:25.299Z
+@aws-amplify/auth	744d7e04f5	2026-12-30T11:20:27.735Z
 @aws-amplify/backend-auth	3f26ffdf08	2026-11-27T05:00:24Z
 @aws-amplify/cache	ff6e58e891	2026-11-27T05:00:24Z
 @aws-amplify/cli	8f060e741b	2026-12-04T11:51:06Z
@@ -5233,7 +5233,7 @@ ml-array-median	0ff4cd303a	2026-11-27T18:37:23Z
 ml-array-min	0ff4cd303a	2026-11-27T18:37:23Z
 ml-array-rescale	0ff4cd303a	2026-11-29T01:35:38Z
 ml-array-sum	0ff4cd303a	2026-11-27T18:37:23Z
-mmdb-lib	91bde58963	2026-11-29T01:35:38Z
+mmdb-lib	68fe4db304	2026-12-30T11:43:51.447Z
 mobx-react	cc88f39e1e	2026-11-27T18:37:23Z
 mocha	64b7aa232f	2026-12-21T02:34:34.949Z
 mock-aws-s3	a2eab543d5	2026-11-27T18:37:23Z
@@ -6880,10 +6880,10 @@ vitest-websocket-mock	69ec026f6f	2026-11-28T01:43:37Z
 vitest-when	b642f7bd9c	2026-11-28T01:43:37Z
 vkbeautify	0fa30b6158	2026-11-28T01:43:37Z
 void-elements	2cf98bf3cc	2026-11-28T01:43:37Z
-volar-service-css	aef039dd42	2026-12-23T07:58:45.868Z
+volar-service-css	f18a67f6ee	2026-12-30T10:56:41.857Z
 volar-service-typescript	4e1920f5ac	2026-12-23T07:59:15.685Z
 volar-service-typescript-twoslash-queries	4e1920f5ac	2026-12-23T07:59:20.442Z
-volar-service-yaml	df6fc4053a	2026-12-23T07:58:55.180Z
+volar-service-yaml	176bf7b26b	2026-12-30T10:51:49.499Z
 vow-queue	7a24385a7a	2026-11-28T01:43:37Z
 vscode-css-languageservice	9a5cec6de1	2026-11-28T01:43:37Z
 vscode-json-languageservice	5f50df3916	2026-11-28T01:43:37Z
