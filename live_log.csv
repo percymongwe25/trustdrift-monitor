@@ -26693,3 +26693,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T11:02:48Z,2026-12-30T10:42:37Z,20.2,qase-api-client,1.1.20,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T11:02:48Z,2026-12-30T10:58:00Z,4.8,@limrun/api,0.110.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T11:02:49Z,2026-12-30T10:11:21Z,51.5,openapi-format,1.34.2,OK,line,0,0,,trinix,False,False,30.0
+2026-12-30T11:32:47Z,2026-12-30T10:23:06Z,69.7,@expressots/cli,5.0.0,OK,overall,0,0,,rsaz,False,False,30.0
+2026-12-30T11:32:48Z,2026-12-30T10:21:41Z,71.1,@prisma/orm-family-sql,8.1.0-dev.38,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T11:32:48Z,2026-12-30T11:00:56Z,31.9,@prisma/orm-family-sql,8.1.0-dev.39,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T11:32:49Z,2026-12-30T10:06:29Z,86.3,@materializeinc/sql-pretty,26.57.0-dev.0.26218,OK,line,0,0,,def-,False,False,30.0
+2026-12-30T11:32:49Z,2026-12-30T10:07:33Z,85.3,@materializeinc/sql-pretty,26.57.0-dev.0.26217,OK,line,0,0,,def-,False,False,30.0
+2026-12-30T11:32:49Z,2026-12-30T10:26:18Z,66.5,@materializeinc/sql-pretty,26.57.0-dev.0.26219,OK,line,0,0,,def-,False,False,30.0
+2026-12-30T11:32:49Z,2026-12-30T10:42:02Z,50.8,@materializeinc/sql-pretty,26.57.0-dev.0.26220,OK,line,0,0,,def-,False,False,30.0
+2026-12-30T11:32:49Z,2026-12-30T11:24:28Z,8.4,@materializeinc/sql-pretty,26.57.0-dev.0.26221,OK,line,0,0,,def-,False,False,30.0
+2026-12-30T11:32:50Z,2026-12-30T10:46:08Z,46.7,bullmq,6.9.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T11:32:51Z,2026-12-30T10:15:59Z,76.9,html-to-image,2.3.92,OK,line,0,0,,GitHub Actions,True,True,30.0
