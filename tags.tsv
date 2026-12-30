@@ -2014,7 +2014,7 @@
 @rsbuild/plugin-vue	d5e815a27a	2026-11-27T08:52:51Z
 @rsdoctor/rspack-plugin	176e97fc45	2026-12-08T09:09:10Z
 @rsdoctor/webpack-plugin	d45966acce	2026-11-27T08:52:51Z
-@rspack/cli	c17e46198f	2026-12-22T13:57:19.714Z
+@rspack/cli	2e0006ae24	2026-12-30T08:59:00.659Z
 @rspack/dev-server	0e156071c0	2026-12-24T13:30:59.214Z
 @rspack/plugin-react-refresh	90fb1c1b26	2026-12-04T02:13:20Z
 @rstest/core	e70fb14349	2026-12-29T12:47:57.090Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	daa3f23ceb	2026-12-29T21:20:53.576Z
-appium-uiautomator2-server	ee1ed53bc7	2026-12-29T22:59:15.772Z
+appium-uiautomator2-server	f991e1247c	2026-12-30T09:09:27.007Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	f51bf6461a	2026-12-29T14:52:13.516Z
