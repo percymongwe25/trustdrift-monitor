@@ -26608,3 +26608,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T07:26:54Z,2026-12-30T07:11:13Z,15.7,@kubb/plugin-client,6.10.0-canary.20261230T070841,OK,line,0,0,,GitHub Actions,True,True,23.9
 2026-12-30T07:26:55Z,2026-12-30T07:01:43Z,25.2,@materializeinc/sql-pretty,26.57.0-dev.0.26209,OK,line,0,0,,def-,False,False,23.9
 2026-12-30T07:39:59Z,2026-12-30T07:32:41Z,7.3,html-to-image,2.3.90,OK,line,0,0,,GitHub Actions,True,True,13.0
+2026-12-30T08:02:43Z,2026-12-30T07:06:59Z,55.7,json-schema-to-typescript,18.2.0,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-30T08:02:45Z,2026-12-30T07:06:03Z,56.7,@typescript-eslint/rule-tester,8.79.1-alpha.4,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-30T08:02:45Z,2026-12-30T07:10:09Z,52.6,@typescript-eslint/rule-tester,8.79.1-alpha.5,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-30T08:02:46Z,2026-12-30T07:10:54Z,51.9,groq,7.2.0-next.92,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-30T08:02:47Z,2026-12-30T07:51:52Z,10.9,@uiw/react-markdown-preview,5.2.2,OK,line,0,0,,GitHub Actions,True,True,23.0
+2026-12-30T08:02:48Z,2026-12-30T07:26:25Z,36.4,@prisma/management-api-sdk,1.134.0,OK,line,0,0,,GitHub Actions,True,False,23.0
