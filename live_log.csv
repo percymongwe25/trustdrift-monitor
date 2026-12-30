@@ -26755,3 +26755,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T14:33:16Z,2026-12-30T13:44:34Z,48.7,@buoy-gg/highlight-updates,7.0.122,OK,line,0,0,,lovesworking,False,False,30.3
 2026-12-30T14:33:16Z,2026-12-30T14:25:23Z,7.9,@cfworker/json-schema,4.2.1,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-30T14:33:17Z,2026-12-30T14:21:01Z,12.3,viem,0.0.0-pr-6088-1161367,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-30T15:02:49Z,2026-12-30T13:33:15Z,89.6,@zip.js/zip.js,2.31.1,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T15:02:49Z,2026-12-30T14:10:58Z,51.9,groq,7.2.0-next.104,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T15:02:50Z,2026-12-30T14:30:53Z,32.0,@takumi-rs/core,2.25.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T15:02:51Z,2026-12-30T14:30:10Z,32.7,@takumi-rs/wasm,2.25.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T15:02:51Z,2026-12-30T14:08:40Z,54.2,@graphql-inspector/logger,7.0.1-alpha-20261230140704-d65e902e6acc8dd391847594ae5b567c10bd8543,OK,overall,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T15:02:51Z,2026-12-30T14:14:27Z,48.4,@graphql-inspector/logger,7.0.1-alpha-20261230141203-7a1eb7c9aed43cc3c0f18b52ffbdfb960577ec84,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T15:02:52Z,2026-12-30T14:32:18Z,30.6,takumi-js,2.25.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T15:02:52Z,2026-12-30T14:51:12Z,11.7,@adonisjs/http-server,9.4.4,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T15:02:53Z,2026-12-30T14:52:38Z,10.2,@expressots/cli,4.6.5,OK,line,0,0,,rsaz,False,False,29.8
