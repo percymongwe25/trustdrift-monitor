@@ -26498,3 +26498,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T02:32:51Z,2026-12-30T01:43:49Z,49.0,@materializeinc/sql-pretty,26.57.0-dev.0.26208,OK,line,0,0,,def-,False,False,30.0
 2026-12-30T02:32:52Z,2026-12-30T00:56:23Z,96.5,html-to-image,2.3.85,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T02:32:52Z,2026-12-30T02:17:30Z,15.4,html-to-image,2.3.86,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T03:02:44Z,2026-12-30T02:38:49Z,23.9,@lexical/react,0.54.1-nightly.20261230.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T03:02:47Z,2026-12-30T02:07:36Z,55.2,json-schema-to-typescript,18.0.0-rc.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T03:02:47Z,2026-12-30T02:21:24Z,41.4,json-schema-to-typescript,18.0.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T03:02:49Z,2026-12-30T02:19:11Z,43.6,chrono-node,2.10.4,OK,line,0,0,,wanasit,False,False,30.0
+2026-12-30T03:02:50Z,2026-12-30T02:43:02Z,19.8,@salesforce/cli,2.164.13,OK,line,0,0,,GitHub Actions,True,True,30.0

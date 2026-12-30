@@ -1283,7 +1283,7 @@
 @ledgerhq/cryptoassets-evm-signatures	5be3363583	2026-11-27T05:00:24Z
 @lexical/file	69445a3aec	2026-11-27T05:00:24Z
 @lexical/markdown	56134311fb	2026-12-29T02:49:44.208Z
-@lexical/react	56134311fb	2026-12-29T02:49:36.943Z
+@lexical/react	14c404b09f	2026-12-30T02:38:49.222Z
 @lezer/common	a07c57332c	2026-11-27T05:00:24Z
 @lezer/css	25639a8cb1	2026-11-27T05:00:24Z
 @lezer/generator	2a6bcb38bf	2026-11-27T05:00:24Z
@@ -2035,7 +2035,7 @@
 @rx-angular/template	2271cb7dea	2026-11-27T08:52:51Z
 @sagold/json-pointer	b1b9f7da5d	2026-11-27T08:52:51Z
 @sagold/json-query	e86d595027	2026-11-27T08:52:51Z
-@salesforce/cli	ae07fe9bd3	2026-12-29T02:53:21.584Z
+@salesforce/cli	4f1b9c8106	2026-12-30T02:43:02.339Z
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
@@ -3658,7 +3658,7 @@ chokidar	d0318a8cab	2026-12-10T13:08:33.434Z
 chroma-js	23f56efb90	2026-12-29T12:29:51.487Z
 chrome-devtools-mcp	0dab1ec6f2	2026-12-17T15:58:41.904Z
 chrome-trace-event	7b736f5fec	2026-11-27T18:37:23Z
-chrono-node	4d779ab8d6	2026-11-27T18:37:23Z
+chrono-node	9dfdbb3247	2026-12-30T02:19:11.111Z
 cipher-base	3fc7e1f357	2026-11-27T18:37:23Z
 circ-json	7b736f5fec	2026-11-27T18:37:23Z
 circuit-json	b2deb70f83	2026-12-22T06:06:30.316Z
@@ -4882,7 +4882,7 @@ json-schema-migrate	db5dc263a3	2026-11-27T18:37:23Z
 json-schema-ref-resolver	1e2a2dc6ff	2026-12-06T22:19:27Z
 json-schema-spec-types	c944e07909	2026-11-27T18:37:23Z
 json-schema-to-ts	558d05707a	2026-11-27T18:37:23Z
-json-schema-to-typescript	8496bf2c24	2026-12-29T01:35:12.735Z
+json-schema-to-typescript	e4e950f94e	2026-12-30T02:21:24.439Z
 json-schema-to-typescript-lite	fecabafb61	2026-11-27T18:37:23Z
 json-schema-to-zod	01b18166a9	2026-11-27T18:37:23Z
 json-schema-traverse	f24908651f	2026-12-29T17:06:43.836Z
