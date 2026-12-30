@@ -465,7 +465,7 @@
 @bugsnag/plugin-browser-session	5bafa76444	2026-11-27T05:00:24Z
 @bugsnag/plugin-react-native-event-sync	891de779aa	2026-11-27T05:00:24Z
 @bugsnag/plugin-react-native-session	891de779aa	2026-11-27T05:00:24Z
-@bull-board/api	9ad75791c9	2026-12-23T09:54:36.831Z
+@bull-board/api	077475eb5a	2026-12-30T09:11:05.642Z
 @bundle-stats/cli-utils	cfa335e96f	2026-12-29T14:01:41.981Z
 @bundle-stats/plugin-webpack-filter	440720549f	2026-12-29T14:01:08.067Z
 @bundle-stats/plugin-webpack-validate	440720549f	2026-12-29T14:01:05.930Z
@@ -2006,7 +2006,7 @@
 @rollup/plugin-typescript	bd1ad5a7f9	2026-12-10T12:20:53.718Z
 @rollup/plugin-yaml	3939af18b8	2026-12-04T12:38:10Z
 @ronradtke/react-native-markdown-display	e5283e6ea6	2026-11-27T08:52:51Z
-@rsbuild/core	4e95fe5f79	2026-12-23T05:55:49.159Z
+@rsbuild/core	3993628191	2026-12-30T09:52:28.256Z
 @rsbuild/plugin-babel	ec7d28a0ca	2026-11-27T08:52:51Z
 @rsbuild/plugin-react	d69268675b	2026-11-27T08:52:51Z
 @rsbuild/plugin-sass	46f723c6a8	2026-12-23T10:31:14.356Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	038c573f87	2026-12-29T17:31:21.009Z
-@supabase/cli-linux-x64-musl	038c573f87	2026-12-29T17:25:48.832Z
+@supabase/cli-linux-x64	3ad53f1220	2026-12-30T09:57:32.117Z
+@supabase/cli-linux-x64-musl	3ad53f1220	2026-12-30T09:57:32.934Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	60a02b4f2c	2026-12-23T13:20:51.188Z
 @supabase/postgrest-js	d56398f550	2026-12-21T13:10:24.158Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	7ddcafdfaf	2026-12-18T07:37:46.433Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	1842044d1f	2026-12-29T17:33:18.165Z
+supabase	17c8245849	2026-12-30T09:59:56.962Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	b6f2984ef5	2026-12-28T09:31:44.983Z
 vfile	6b198ed66b	2026-11-28T01:43:37Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	20c7b71f57	2026-12-30T08:49:15.089Z
+viem	3aeb28954c	2026-12-30T09:46:56.455Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

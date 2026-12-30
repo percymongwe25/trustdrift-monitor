@@ -26673,3 +26673,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T10:02:59Z,2026-12-30T09:53:44Z,9.3,@materializeinc/sql-pretty,26.57.0-dev.0.26216,OK,line,0,0,,def-,False,False,30.2
 2026-12-30T10:03:01Z,2026-12-30T09:59:31Z,3.5,@kurkle/color,0.6.7,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-30T10:03:01Z,2026-12-30T09:33:51Z,29.2,html-to-image,2.3.91,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-30T10:32:43Z,2026-12-30T09:13:03Z,79.7,viem,0.0.0-pr-6084-f44ee28,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T10:32:43Z,2026-12-30T09:15:31Z,77.2,viem,0.0.0-pr-6082-f5350d7,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T10:32:43Z,2026-12-30T09:31:07Z,61.6,viem,0.0.0-pr-6086-fb6f7c4,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T10:32:43Z,2026-12-30T09:46:56Z,45.8,viem,0.0.0-pr-6086-8074264,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T10:32:46Z,2026-12-30T09:59:34Z,33.2,supabase,3.9.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T10:32:46Z,2026-12-30T09:59:56Z,32.8,supabase,4.0.0-next.171,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T10:32:49Z,2026-12-30T09:54:06Z,38.7,@supabase/cli-linux-x64,3.9.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T10:32:49Z,2026-12-30T09:57:32Z,35.3,@supabase/cli-linux-x64,4.0.0-next.171,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T10:32:50Z,2026-12-30T09:11:05Z,81.7,@bull-board/api,9.15.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T10:32:50Z,2026-12-30T09:52:28Z,40.4,@rsbuild/core,2.4.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T10:32:51Z,2026-12-30T09:54:34Z,38.3,@supabase/cli-linux-x64-musl,3.9.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T10:32:51Z,2026-12-30T09:57:32Z,35.3,@supabase/cli-linux-x64-musl,4.0.0-next.171,OK,line,0,0,,GitHub Actions,True,True,29.8
