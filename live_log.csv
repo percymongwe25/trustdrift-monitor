@@ -26685,3 +26685,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T10:32:50Z,2026-12-30T09:52:28Z,40.4,@rsbuild/core,2.4.0,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-30T10:32:51Z,2026-12-30T09:54:34Z,38.3,@supabase/cli-linux-x64-musl,3.9.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,29.8
 2026-12-30T10:32:51Z,2026-12-30T09:57:32Z,35.3,@supabase/cli-linux-x64-musl,4.0.0-next.171,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-30T11:02:45Z,2026-12-30T10:28:34Z,34.2,@uiw/react-json-view,2.0.0-alpha.50,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T11:02:45Z,2026-12-30T10:38:45Z,24.0,@renovatebot/base-image,14.27.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T11:02:46Z,2026-12-30T10:20:55Z,41.8,@microsoft/teamsfx-api,0.24.6-alpha.8b883f10ae.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-30T11:02:47Z,2026-12-30T10:20:09Z,42.6,@microsoft/m365-spec-parser,0.3.6-alpha.8b883f10ae.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-30T11:02:47Z,2026-12-30T10:23:26Z,39.3,@microsoft/m365agentstoolkit-cli,1.1.21-alpha.8b883f10ae.0,OK,line,0,0,,microsoft1es,False,False,30.0
+2026-12-30T11:02:48Z,2026-12-30T10:42:37Z,20.2,qase-api-client,1.1.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T11:02:48Z,2026-12-30T10:58:00Z,4.8,@limrun/api,0.110.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T11:02:49Z,2026-12-30T10:11:21Z,51.5,openapi-format,1.34.2,OK,line,0,0,,trinix,False,False,30.0

@@ -1305,7 +1305,7 @@
 @liff/util	bfd5339e42	2026-12-08T02:49:05Z
 @liff/verify-id-token	bfd5339e42	2026-12-08T02:49:04Z
 @likashefqet/react-native-image-zoom	27787c6c11	2026-11-27T05:00:24Z
-@limrun/api	af54a40e6d	2026-12-30T08:59:33.781Z
+@limrun/api	3c1bb34b5b	2026-12-30T10:58:00.225Z
 @lingui/babel-plugin-extract-messages	bcc30215dc	2026-12-11T15:19:35.825Z
 @lingui/babel-plugin-lingui-macro	bcc30215dc	2026-12-11T15:25:26.815Z
 @lingui/cli	bcc30215dc	2026-12-11T15:20:31.002Z
@@ -1431,12 +1431,12 @@
 @microsoft/fast-colors	5b1b77c2d6	2026-11-27T05:00:24Z
 @microsoft/fetch-event-source	144c6bd50b	2026-11-27T05:00:24Z
 @microsoft/kiota-serialization-json	fcbc166e19	2026-12-16T00:56:45.607Z
-@microsoft/m365-spec-parser	753847d236	2026-12-28T10:21:25.912Z
-@microsoft/m365agentstoolkit-cli	3555857662	2026-12-28T11:15:20.328Z
+@microsoft/m365-spec-parser	6fa6b72316	2026-12-30T10:20:09.749Z
+@microsoft/m365agentstoolkit-cli	0079ed4c32	2026-12-30T10:23:26.903Z
 @microsoft/microsoft-graph-client	4ecd46e1db	2026-11-27T05:00:24Z
 @microsoft/recognizers-text-date-time	65c8f5065e	2026-11-27T05:00:24Z
 @microsoft/sp-image-helper	88f62e0a3f	2026-11-27T05:00:24Z
-@microsoft/teamsfx-api	6f925a5daf	2026-12-28T10:25:13.969Z
+@microsoft/teamsfx-api	a7a9796166	2026-12-30T10:20:55.479Z
 @microsoft/tsdoc	cab2782eb7	2026-11-27T05:00:24Z
 @microsoft/tsdoc-config	850d648b90	2026-11-27T05:00:24Z
 @microsoft/vally-cli	b2f66bbf69	2026-12-10T23:02:54.062Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	3630eb0d08	2026-12-28T09:29:08.387Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	b3eb32edaf	2026-12-30T05:48:12.081Z
+@renovatebot/base-image	1a8550da4f	2026-12-30T10:38:45.799Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2915,7 +2915,7 @@
 @uiw/react-color-swatch	24aa018ab5	2026-12-30T04:24:25.827Z
 @uiw/react-color-wheel	24aa018ab5	2026-12-30T04:25:27.245Z
 @uiw/react-drag-event-interactive	24aa018ab5	2026-12-30T04:25:01.559Z
-@uiw/react-json-view	c0ec239de8	2026-12-30T03:29:59.933Z
+@uiw/react-json-view	9e6a19fef0	2026-12-30T10:28:34.279Z
 @uiw/react-markdown-preview	42d77b4843	2026-12-30T07:51:52.899Z
 @umijs/babel-preset-umi	d6681e3b1f	2026-11-28T15:25:27Z
 @umijs/bundler-webpack	d6681e3b1f	2026-11-28T15:26:56Z
@@ -5453,7 +5453,7 @@ open-color	8d6dbc581c	2026-11-28T01:43:37Z
 openai	c6a52bf1f2	2026-12-23T03:12:49.783Z
 openapi-backend	27d8e7c932	2026-12-01T07:35:14Z
 openapi-client-axios	b51c4b3d86	2026-11-29T01:35:38Z
-openapi-format	a547977c88	2026-12-24T15:13:54.735Z
+openapi-format	e73c34e83d	2026-12-30T10:11:21.239Z
 openapi-jsonschema-parameters	cc8e90bf22	2026-12-19T20:44:48.093Z
 openapi-merge-cli	ed4de2be20	2026-12-16T10:07:05.475Z
 openapi-path-templating	722536920d	2026-12-29T20:24:29.442Z
@@ -5751,7 +5751,7 @@ pure-uuid	0ff4cd303a	2026-11-28T01:43:37Z
 purgecss	df20639e4c	2026-11-28T01:43:37Z
 pusher-js-mock	c0c10bca57	2026-11-28T01:43:37Z
 python-struct	2b95b3e664	2026-11-28T01:43:37Z
-qase-api-client	1f5c642b69	2026-12-18T11:17:54.101Z
+qase-api-client	3955cb019f	2026-12-30T10:42:37.139Z
 qase-api-v2-client	f09ade2c9a	2026-11-28T01:43:37Z
 qjobs	845d7d0f5a	2026-11-29T01:35:38Z
 qoa-format	05a4b223f2	2026-11-28T01:43:37Z
