@@ -26574,3 +26574,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T05:33:05Z,2026-12-30T04:56:41Z,36.4,@fluentui/react-image,0.0.0-nightly-20261230-0409.1,OK,line,0,0,,microsoft1es,False,False,30.3
 2026-12-30T05:33:07Z,2026-12-30T04:25:01Z,68.1,@uiw/react-drag-event-interactive,2.10.18,OK,line,0,0,,GitHub Actions,True,True,30.3
 2026-12-30T05:33:07Z,2026-12-30T04:40:45Z,52.4,react-native-css,0.0.0-nightly.c0672e9,OK,line,0,0,,onlydans,False,False,30.3
+2026-12-30T06:32:45Z,2026-12-30T06:18:12Z,14.5,lucide-react,1.97.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T06:32:45Z,2026-12-30T05:40:39Z,52.1,html-to-image,2.3.88,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T06:32:45Z,2026-12-30T06:11:04Z,21.7,html-to-image,2.3.89,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T06:32:45Z,2026-12-30T05:04:19Z,88.4,json-schema-to-typescript,18.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
