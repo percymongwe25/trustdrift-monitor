@@ -26709,3 +26709,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T12:02:47Z,2026-12-30T11:43:51Z,18.9,mmdb-lib,3.0.6,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T12:02:47Z,2026-12-30T11:22:56Z,39.8,@aws-amplify/api-graphql,4.10.4-unstable-182c4c5-20261230111643,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-30T12:02:48Z,2026-12-30T11:20:25Z,42.4,@aws-amplify/api-rest,4.7.3-unstable-182c4c5-20261230111643,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T12:32:44Z,2026-12-30T12:11:40Z,21.1,@mdx-js/react,3.2.0,OK,line,0,0,,wooorm,False,False,30.0
+2026-12-30T12:32:44Z,2026-12-30T12:12:06Z,20.6,fast-json-stringify,8.0.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T12:32:45Z,2026-12-30T11:19:23Z,73.4,@aws-amplify/api,6.4.5-unstable-182c4c5-20261230111643,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T12:32:47Z,2026-12-30T12:07:05Z,25.7,appium-uiautomator2-server,11.10.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T12:32:47Z,2026-12-30T11:02:11Z,90.6,@univerjs/sheets-numfmt,1.8.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T12:32:49Z,2026-12-30T11:15:29Z,77.3,@textlint/markdown-to-ast,16.2.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T12:32:50Z,2026-12-30T11:03:08Z,89.7,@univerjs/sheets-numfmt-ui,1.8.0-alpha.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T12:32:50Z,2026-12-30T12:30:58Z,1.9,@base44/sdk,0.8.75,OK,line,0,0,,GitHub Actions,True,True,30.0

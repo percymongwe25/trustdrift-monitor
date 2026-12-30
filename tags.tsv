@@ -241,7 +241,7 @@
 @auth0/angular-jwt	2a1b7082a9	2026-11-27T05:00:24Z
 @auth0/auth0-angular	1281f1329c	2026-12-18T10:51:11.777Z
 @aws-amplify/amplify-cli-logger	71c10aaef5	2026-11-27T05:00:24Z
-@aws-amplify/api	20cfabbb8c	2026-12-28T12:57:25.052Z
+@aws-amplify/api	655053c98a	2026-12-30T11:19:23.815Z
 @aws-amplify/api-graphql	e73ddb2afa	2026-12-30T11:22:56.707Z
 @aws-amplify/api-rest	f4007e9283	2026-12-30T11:20:25.299Z
 @aws-amplify/auth	744d7e04f5	2026-12-30T11:20:27.735Z
@@ -421,7 +421,7 @@
 @bacons/xcode	687e75a99c	2026-11-29T01:35:38Z
 @balena/abstract-sql-compiler	c53a40870c	2026-11-28T07:56:02Z
 @balena/abstract-sql-to-typescript	2042165420	2026-11-28T01:01:20Z
-@base44/sdk	07d5427d64	2026-12-29T14:25:21.481Z
+@base44/sdk	0120fb5a62	2026-12-30T12:30:58.875Z
 @base44/vite-plugin	036b309337	2026-12-27T09:50:57.603Z
 @bcherny/json-schema-ref-parser	92b3104e6f	2026-11-27T05:00:24Z
 @better-auth-ui/core	31ca1888f9	2026-11-27T05:00:24Z
@@ -1382,7 +1382,7 @@
 @mdit-vue/types	1e2a2dc6ff	2026-11-27T05:00:24Z
 @mdit/plugin-alert	6296925495	2026-11-27T05:00:24Z
 @mdx-js/loader	2d3aee24ff	2026-11-27T05:00:24Z
-@mdx-js/react	2d3aee24ff	2026-11-27T05:00:24Z
+@mdx-js/react	1e7e0980f0	2026-12-30T12:11:40.051Z
 @mdxeditor/editor	6ad6f6305f	2026-12-28T18:03:12.876Z
 @medplum/fhir-router	7a0b1a58ca	2026-11-27T05:00:24Z
 @medplum/mock	7a0b1a58ca	2026-11-27T05:00:24Z
@@ -2524,7 +2524,7 @@
 @testmo/testmo-api	6877d6b51d	2026-11-29T01:35:38Z
 @textea/json-viewer	26c03db57c	2026-11-27T08:52:51Z
 @textlint/config-loader	9be24f4323	2026-12-30T01:31:35.102Z
-@textlint/markdown-to-ast	ead2875dd6	2026-12-30T01:32:12.322Z
+@textlint/markdown-to-ast	e007be1190	2026-12-30T11:15:29.112Z
 @textlint/regexp-string-matcher	ed4de2be20	2026-11-29T01:35:38Z
 @textlint/source-code-fixer	d38888829d	2026-12-30T01:31:28.475Z
 @textlint/textlint-plugin-markdown	028794a3ef	2026-12-30T01:32:55.304Z
@@ -2934,8 +2934,8 @@
 @univerjs-pro/exchange-client	fb2f180881	2026-12-23T11:26:45.699Z
 @univerjs-pro/pivot-cache	6f4240397c	2026-11-27T08:52:51Z
 @univerjs-pro/sheets-exchange-client	fb2f180881	2026-12-23T11:26:46.280Z
-@univerjs/sheets-numfmt	fb2f180881	2026-12-23T11:08:12.318Z
-@univerjs/sheets-numfmt-ui	fb2f180881	2026-12-23T11:11:30.936Z
+@univerjs/sheets-numfmt	41c737e1be	2026-12-30T11:02:11.012Z
+@univerjs/sheets-numfmt-ui	41c737e1be	2026-12-30T11:03:08.019Z
 @unkey/api	0a7ca8d589	2026-12-09T17:55:51.455Z
 @unlighthouse/cli	71fcc1c8c8	2026-11-27T08:52:51Z
 @unlighthouse/client	71fcc1c8c8	2026-11-27T08:52:51Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	6b380163c0	2026-12-30T09:27:53.002Z
-appium-uiautomator2-server	f991e1247c	2026-12-30T09:09:27.007Z
+appium-uiautomator2-server	16dc107553	2026-12-30T12:07:05.999Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	f51bf6461a	2026-12-29T14:52:13.516Z
@@ -4303,7 +4303,7 @@ fast-formula-parser	637799285c	2026-11-29T01:35:38Z
 fast-json-parse	8a9376301d	2026-11-27T18:37:23Z
 fast-json-patch	10b0e1f922	2026-12-26T22:46:03.641Z
 fast-json-stable-stringify	1acd5deb30	2026-11-27T18:37:23Z
-fast-json-stringify	9723e20770	2026-12-28T13:17:36.698Z
+fast-json-stringify	2bb02408ec	2026-12-30T12:12:06.641Z
 fast-jwt	3a661c09cc	2026-12-10T11:24:53.094Z
 fast-png	9d856d435e	2026-11-27T18:37:23Z
 fast-stream-to-buffer	b642f7bd9c	2026-11-27T18:37:23Z
