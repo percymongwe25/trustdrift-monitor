@@ -26614,3 +26614,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T08:02:46Z,2026-12-30T07:10:54Z,51.9,groq,7.2.0-next.92,OK,line,0,0,,GitHub Actions,True,True,23.0
 2026-12-30T08:02:47Z,2026-12-30T07:51:52Z,10.9,@uiw/react-markdown-preview,5.2.2,OK,line,0,0,,GitHub Actions,True,True,23.0
 2026-12-30T08:02:48Z,2026-12-30T07:26:25Z,36.4,@prisma/management-api-sdk,1.134.0,OK,line,0,0,,GitHub Actions,True,False,23.0
+2026-12-30T08:32:44Z,2026-12-30T08:14:57Z,17.8,@angular/google-maps,22.4.0-next.5,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T08:32:44Z,2026-12-30T08:16:54Z,15.8,@angular/google-maps,22.3.6,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-30T08:32:44Z,2026-12-30T08:31:51Z,0.9,@standard-server/shared,0.17.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T08:32:44Z,2026-12-30T08:30:54Z,1.8,@standard-server/core,0.17.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T08:32:45Z,2026-12-30T08:31:58Z,0.8,@standard-server/fetch,0.17.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T08:32:45Z,2026-12-30T08:31:02Z,1.7,@standard-server/peer,0.17.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T08:32:45Z,2026-12-30T08:31:36Z,1.1,@standard-server/node,0.17.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T08:32:45Z,2026-12-30T08:31:40Z,1.1,@standard-server/aws-lambda,0.17.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T08:32:45Z,2026-12-30T08:30:43Z,2.0,@standard-server/fastify,0.17.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-30T08:32:46Z,2026-12-30T07:38:56Z,53.8,@astryxdesign/cli,0.7.37-canary.g80022d1,OK,line,0,0,,GitHub Actions,True,True,30.0
