@@ -967,8 +967,8 @@
 @expressots/cli	0464cc2d3a	2026-12-30T14:52:38.926Z
 @factorialco/specbandit	c5f119dcf9	2026-11-27T05:00:24Z
 @fal-ai/client	43e96273a9	2026-11-29T01:35:38Z
-@fallow-cli/linux-x64-gnu	45e6fc071a	2026-12-27T15:26:54.698Z
-@fallow-cli/linux-x64-musl	45e6fc071a	2026-12-27T15:24:12.203Z
+@fallow-cli/linux-x64-gnu	f16374766d	2026-12-30T21:52:31.822Z
+@fallow-cli/linux-x64-musl	f16374766d	2026-12-30T21:53:21.924Z
 @farcaster/miniapp-core	d0a953d6c1	2026-11-27T05:00:24Z
 @farcaster/miniapp-sdk	a11014c12e	2026-11-27T05:00:24Z
 @farcaster/quick-auth	32e66ce198	2026-11-27T05:00:24Z
@@ -1857,7 +1857,7 @@
 @react-aria/ssr	37e0bfde15	2026-11-27T08:52:51Z
 @react-aria/utils	c0495aa7b9	2026-11-27T08:52:51Z
 @react-dnd/asap	d1e793fb35	2026-11-27T08:52:51Z
-@react-email/render	c17ca31c35	2026-12-10T22:15:15.464Z
+@react-email/render	0f3f5baa9c	2026-12-30T22:01:14.806Z
 @react-google-maps/api	1d2aca84e5	2026-11-29T01:35:38Z
 @react-grab/cli	c3de29c170	2026-12-11T21:39:02.720Z
 @react-hook/event	6abaa09dce	2026-11-27T08:52:51Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	b489b02697	2026-12-30T20:30:46.537Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	00a3b98204	2026-12-30T00:34:44.397Z
+hyperframes	b13e71b7cf	2026-12-30T21:50:23.180Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	326a1c5a42	2026-12-28T23:50:55.292Z
@@ -5233,7 +5233,7 @@ ml-array-median	0ff4cd303a	2026-11-27T18:37:23Z
 ml-array-min	0ff4cd303a	2026-11-27T18:37:23Z
 ml-array-rescale	0ff4cd303a	2026-11-29T01:35:38Z
 ml-array-sum	0ff4cd303a	2026-11-27T18:37:23Z
-mmdb-lib	68fe4db304	2026-12-30T11:43:51.447Z
+mmdb-lib	a7e4c10260	2026-12-30T20:34:56.067Z
 mobx-react	cc88f39e1e	2026-11-27T18:37:23Z
 mocha	64b7aa232f	2026-12-21T02:34:34.949Z
 mock-aws-s3	a2eab543d5	2026-11-27T18:37:23Z

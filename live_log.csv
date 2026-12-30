@@ -26930,3 +26930,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-30T21:33:24Z,2026-12-30T20:04:28Z,88.9,@aws-sdk/client-ecr,3.1200.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-30T21:33:25Z,2026-12-30T20:04:00Z,89.4,@aws-sdk/client-cloudformation,3.1200.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
 2026-12-30T21:33:25Z,2026-12-30T20:08:54Z,84.5,@aws-sdk/client-sfn,3.1200.0,OK,line,0,0,,aws-sdk-bot,False,False,30.0
+2026-12-30T22:04:19Z,2026-12-30T22:01:14Z,3.1,@react-email/render,2.3.3,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-30T22:04:20Z,2026-12-30T20:34:56Z,89.4,mmdb-lib,3.0.7,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-30T22:04:20Z,2026-12-30T21:52:31Z,11.8,@fallow-cli/linux-x64-gnu,4.2.0,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-30T22:04:20Z,2026-12-30T21:53:21Z,11.0,@fallow-cli/linux-x64-musl,4.2.0,OK,line,0,0,,GitHub Actions,True,True,12.6
+2026-12-30T22:04:20Z,2026-12-30T21:50:23Z,14.0,hyperframes,0.10.83,OK,line,0,0,,GitHub Actions,True,True,12.6
