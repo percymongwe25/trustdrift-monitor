@@ -27151,3 +27151,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T09:31:17Z,2026-12-31T09:23:17Z,8.0,@turbo/linux-64,2.11.19,OK,line,0,0,,GitHub Actions,True,True,28.5
 2026-12-31T09:31:17Z,2026-12-31T08:36:24Z,54.9,@astryxdesign/cli,0.7.37-canary.g6cdd510,OK,line,0,0,,GitHub Actions,True,True,28.5
 2026-12-31T09:31:18Z,2026-12-31T09:29:36Z,1.7,node-opcua-crypto,6.9.1,OK,line,0,0,,GitHub Actions,True,True,28.5
+2026-12-31T09:43:44Z,2026-12-31T09:23:49Z,19.9,turbo,2.11.19,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-31T09:43:46Z,2026-12-31T09:21:24Z,22.4,@sveltejs/adapter-server,0.3.0,OK,overall,0,0,,GitHub Actions,True,True,12.5
+2026-12-31T09:43:46Z,2026-12-31T08:55:39Z,48.1,@alwaysmeticulous/cli,3.22.0,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-31T09:43:51Z,2026-12-31T08:56:51Z,47.0,@kubb/plugin-faker,5.7.0-canary.20261231T085419,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-31T09:43:51Z,2026-12-31T08:56:20Z,47.5,@kubb/plugin-client,6.10.0-canary.20261231T085420,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-31T09:43:52Z,2026-12-31T08:56:52Z,47.0,takumi-pdf,0.26.2,OK,overall,0,0,,GitHub Actions,True,True,12.5
+2026-12-31T09:43:52Z,2026-12-31T09:11:58Z,31.9,html-to-image,2.3.101,OK,line,0,0,,GitHub Actions,True,True,12.5
