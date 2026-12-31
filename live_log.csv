@@ -27365,3 +27365,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T21:32:45Z,2026-12-31T21:25:11Z,7.6,discord-api-types,0.38.66-next.4bc4b6a8.1798752186,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T22:02:44Z,2026-12-31T21:18:42Z,44.0,@sanity/cli,8.46.1,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-31T22:02:59Z,2026-12-31T21:47:58Z,15.0,apps,0.0.1-beta.169,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-31T22:32:44Z,2026-12-31T22:09:30Z,23.2,@angular/fire,22.0.1-canary.20261231215913.sha-f66a3ba,OK,line,0,0,,google-wombot,False,False,30.0
