@@ -27319,3 +27319,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T16:32:50Z,2026-12-31T16:29:10Z,3.7,ccusage,20.1.8,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-31T16:32:51Z,2026-12-31T16:03:28Z,29.4,html-to-image,2.3.105,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-31T16:32:51Z,2026-12-31T16:31:08Z,1.7,vue-component-type-helpers,4.0.0-alpha.22,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T17:02:39Z,2026-12-31T15:44:54Z,77.8,@astrojs/react,7.1.12,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T17:02:40Z,2026-12-31T16:30:14Z,32.4,vue-component-meta,4.0.0-alpha.22,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T17:02:41Z,2026-12-31T16:34:29Z,28.2,@sanity/cli,8.45.4,OK,line,0,0,,GitHub Actions,True,True,29.9
