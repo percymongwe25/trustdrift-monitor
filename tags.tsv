@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	fe96be53be	2026-12-28T22:15:36.072Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	708df902e8	2026-12-30T21:34:40.348Z
+@astryxdesign/cli	a7a51d028f	2026-12-30T23:35:20.178Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -467,8 +467,8 @@
 @bugsnag/plugin-react-native-session	891de779aa	2026-11-27T05:00:24Z
 @bull-board/api	19d4758b35	2026-12-30T15:36:47.669Z
 @bundle-stats/cli-utils	cfa335e96f	2026-12-29T14:01:41.981Z
-@bundle-stats/plugin-webpack-filter	ec36cbc989	2026-12-30T16:12:26.127Z
-@bundle-stats/plugin-webpack-validate	ec36cbc989	2026-12-30T16:15:17.581Z
+@bundle-stats/plugin-webpack-filter	61156bd4c3	2026-12-30T23:56:39.088Z
+@bundle-stats/plugin-webpack-validate	61156bd4c3	2026-12-30T23:57:28.960Z
 @bundled-es-modules/cookie	8ba95b50ef	2026-11-27T05:00:24Z
 @bundled-es-modules/tough-cookie	54cb2f2d8b	2026-11-29T01:35:38Z
 @buoy-gg/highlight-updates	9c5ec118fb	2026-12-30T21:46:57.111Z
@@ -1262,8 +1262,8 @@
 @koa/router	a93f2d592b	2026-12-19T23:52:51.975Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	1f45a3825a	2026-12-30T22:17:44.605Z
-@kubb/plugin-faker	d4d28b10bc	2026-12-30T22:17:44.834Z
+@kubb/plugin-client	be4784606d	2026-12-30T23:27:07.789Z
+@kubb/plugin-faker	e440362ae3	2026-12-30T23:28:01.798Z
 @kubernetes/client-node	b9661705b7	2026-12-15T16:57:08.993Z
 @kurkle/color	296a85db13	2026-12-30T09:59:31.999Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1548,8 +1548,8 @@
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	c0c59632bb	2026-12-29T23:47:13.809Z
-@next/env	c0c59632bb	2026-12-29T23:46:20.988Z
-@next/eslint-plugin-next	c0c59632bb	2026-12-29T23:44:17.734Z
+@next/env	958a2caba6	2026-12-30T23:42:15.165Z
+@next/eslint-plugin-next	958a2caba6	2026-12-30T23:42:24.199Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -1711,7 +1711,7 @@
 @pandacss/cli	d38a1be4e1	2026-12-21T15:21:26.370Z
 @pandacss/config	ed138cea88	2026-12-21T15:23:54.614Z
 @panva/hkdf	3da1a629af	2026-11-27T05:00:24Z
-@parcel/transformer-babel	2723663dba	2026-11-29T18:41:26Z
+@parcel/transformer-babel	ed3a144724	2026-12-30T22:55:23.706Z
 @parke.dev/arbiter	f24908651f	2026-11-27T05:00:24Z
 @payloadcms/plugin-redirects	d25f0a5cbb	2026-12-30T18:24:15.982Z
 @payloadcms/plugin-search	d25f0a5cbb	2026-12-30T18:24:20.084Z
@@ -1794,7 +1794,7 @@
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	6ee10091df	2026-12-30T22:30:08.911Z
+@prismicio/client	8eddcc8143	2026-12-30T23:56:36.558Z
 @privy-io/api-types	8246cdd3d5	2026-12-11T16:26:36.348Z
 @privy-io/expo	ac94a4f366	2026-12-18T19:26:26.635Z
 @privy-io/js-sdk-core	1d78bcdd73	2026-12-18T19:25:53.280Z
@@ -2973,7 +2973,7 @@
 @vaadin/markdown	fe0eff7b04	2026-11-27T14:47:09Z
 @valibot/to-json-schema	c05b122846	2026-12-04T06:57:57Z
 @vercel/cli-exec	de6b0de924	2026-12-21T21:47:21.279Z
-@vercel/cli-support	3cd750f740	2026-12-30T03:50:55.584Z
+@vercel/cli-support	7069875d9f	2026-12-30T23:11:38.229Z
 @vercel/cosmosdb-server	05a4b223f2	2026-11-29T01:35:38Z
 @vercel/gatsby-plugin-vercel-builder	4bd698513c	2026-12-22T20:55:38.640Z
 @vercel/global-config-fs	32e66ce198	2026-11-29T01:35:38Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	c0c59632bb	2026-12-29T23:45:54.804Z
+eslint-config-next	958a2caba6	2026-12-30T23:42:49.104Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
