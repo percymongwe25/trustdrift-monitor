@@ -27119,3 +27119,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T08:02:40Z,2026-12-31T07:48:32Z,14.1,jest-html-reporter,4.5.0,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
 2026-12-31T08:02:42Z,2026-12-31T07:55:28Z,7.2,@iconify/json,2.2.575,OK,line,0,0,,cyberalien,False,False,30.0
 2026-12-31T08:02:42Z,2026-12-31T07:41:10Z,21.5,@iconify-json/tabler,1.2.56,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-31T08:32:39Z,2026-12-31T07:41:16Z,51.4,@iconify-json/vscode-icons,1.2.112,OK,line,0,0,,cyberalien,False,False,30.0
+2026-12-31T08:32:39Z,2026-12-31T07:58:43Z,33.9,@limrun/api,0.110.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T08:32:40Z,2026-12-31T07:35:24Z,57.3,@infisical/cli,0.46.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T08:32:40Z,2026-12-31T08:05:41Z,27.0,windmill-client,1.924.0,OK,line,0,0,,GitHub Actions,True,True,30.0
