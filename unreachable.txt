@@ -1,3 +1,12 @@
+arrify
+@babel/plugin-transform-regenerator
+@babel/plugin-transform-template-literals
+@aws-sdk/util-endpoints
+@typescript/typescript-linux-x64
+@webassemblyjs/helper-api-error
+@webassemblyjs/wast-printer
+resolve-cwd
+@webassemblyjs/wasm-parser
 babel-plugin-polyfill-regenerator
 @babel/plugin-transform-private-methods
 unicode-property-aliases-ecmascript
@@ -80,5 +89,4 @@ react-transition-group
 token-types
 validate-npm-package-license
 cssom
-react-day-picker
-@next/eslint-plugin-next
+is-unsafe

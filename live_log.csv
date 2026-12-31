@@ -27277,3 +27277,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T14:32:50Z,2026-12-31T13:41:28Z,51.4,@typescript-eslint/rule-tester,8.79.1-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T14:32:50Z,2026-12-31T13:03:28Z,89.4,@tiptap/vue-3,3.35.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T14:32:51Z,2026-12-31T13:03:45Z,89.1,@tiptap/html,3.35.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T15:02:46Z,2026-12-31T13:03:04Z,119.7,@tiptap/extension-file-handler,3.35.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T15:02:47Z,2026-12-31T13:03:36Z,119.2,@tiptap/extension-mathematics,3.35.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T15:02:47Z,2026-12-31T14:02:19Z,60.5,appium-uiautomator2-server,11.10.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T15:02:47Z,2026-12-31T14:22:45Z,40.0,appium-remote-debugger,19.3.11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T15:02:47Z,2026-12-31T14:56:35Z,6.2,appium-remote-debugger,19.3.12,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T15:02:48Z,2026-12-31T13:03:15Z,119.6,@tiptap/static-renderer,3.35.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T15:02:48Z,2026-12-31T13:24:06Z,98.7,@uiw/color-convert,2.10.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T15:02:48Z,2026-12-31T13:12:30Z,110.3,@percy/cli-command,1.33.3-beta.0,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-31T15:02:49Z,2026-12-31T13:12:34Z,110.2,@percy/cli,1.33.3-beta.0,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-31T15:02:49Z,2026-12-31T13:13:16Z,109.6,@percy/logger,1.33.3-beta.0,OK,line,0,0,,percy-admin,False,False,30.0
+2026-12-31T15:02:49Z,2026-12-31T13:26:35Z,96.2,@uiw/react-drag-event-interactive,2.10.20,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T15:02:50Z,2026-12-31T13:32:25Z,90.4,@renovatebot/base-image,14.27.7,OK,line,0,0,,GitHub Actions,True,True,30.0
