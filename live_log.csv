@@ -27265,3 +27265,15 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T14:02:58Z,2026-12-31T13:24:44Z,38.2,@uiw/react-color-name,2.10.20,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-31T14:02:59Z,2026-12-31T12:58:15Z,64.7,windmill-client,1.924.1,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-31T14:02:59Z,2026-12-31T12:04:32Z,118.4,takumi-pdf,0.26.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T14:32:44Z,2026-12-31T13:02:45Z,90.0,@tiptap/extension-image,3.35.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T14:32:44Z,2026-12-31T14:17:41Z,15.1,html-to-image,2.3.104,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T14:32:44Z,2026-12-31T13:44:18Z,48.4,viem,0.0.0-pr-6115-c7128ea,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T14:32:44Z,2026-12-31T13:56:33Z,36.2,viem,0.0.0-pr-6117-e6e41fd,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T14:32:46Z,2026-12-31T13:04:54Z,87.9,@zip.js/zip.js,2.33.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T14:32:47Z,2026-12-31T13:33:25Z,59.4,eslint-plugin-jsdoc,65.12.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T14:32:49Z,2026-12-31T13:07:45Z,85.1,@tiptap/markdown,3.35.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T14:32:49Z,2026-12-31T13:03:05Z,89.7,@tiptap/extension-color,3.35.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T14:32:50Z,2026-12-31T13:35:08Z,57.7,@typescript-eslint/rule-tester,8.79.1-alpha.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T14:32:50Z,2026-12-31T13:41:28Z,51.4,@typescript-eslint/rule-tester,8.79.1-alpha.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T14:32:50Z,2026-12-31T13:03:28Z,89.4,@tiptap/vue-3,3.35.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T14:32:51Z,2026-12-31T13:03:45Z,89.1,@tiptap/html,3.35.4,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -2541,16 +2541,16 @@
 @tinymce/tinymce-angular	bd0f818e12	2026-11-27T08:52:51Z
 @tinymce/tinymce-vue	ddc795fb56	2026-11-27T08:52:51Z
 @tippyjs/react	328e6a18a6	2026-11-27T08:52:51Z
-@tiptap/extension-color	0361b38817	2026-12-18T18:06:06.361Z
+@tiptap/extension-color	83126a6a7d	2026-12-31T13:03:05.314Z
 @tiptap/extension-file-handler	09bb2c8dd4	2026-12-18T18:06:56.400Z
-@tiptap/extension-image	0361b38817	2026-12-18T18:05:47.266Z
+@tiptap/extension-image	83126a6a7d	2026-12-31T13:02:45.578Z
 @tiptap/extension-mathematics	09bb2c8dd4	2026-12-18T18:05:45.719Z
-@tiptap/html	0361b38817	2026-12-18T18:09:45.840Z
-@tiptap/markdown	f10a1de1e2	2026-12-18T18:07:46.790Z
+@tiptap/html	83126a6a7d	2026-12-31T13:03:45.025Z
+@tiptap/markdown	088d506306	2026-12-31T13:07:45.738Z
 @tiptap/react	83126a6a7d	2026-12-31T13:05:59.368Z
 @tiptap/static-renderer	40a86caf6e	2026-12-18T18:07:45.667Z
 @tiptap/vue-2	a85ee7de0e	2026-11-27T08:52:51Z
-@tiptap/vue-3	0361b38817	2026-12-18T18:07:00.521Z
+@tiptap/vue-3	83126a6a7d	2026-12-31T13:03:28.244Z
 @tmcp/transport-http	640324ea27	2026-12-15T16:37:40.807Z
 @tokenizer/inflate	a2bef8a4c4	2026-11-29T01:35:38Z
 @tokenizer/token	b642f7bd9c	2026-12-16T18:00:45.829Z
@@ -2846,7 +2846,7 @@
 @typescript-eslint/experimental-utils	75dadfa42d	2026-11-27T08:52:51Z
 @typescript-eslint/parser	5c14d42266	2026-12-31T13:41:24.001Z
 @typescript-eslint/project-service	739c89a1a1	2026-12-31T13:41:55.355Z
-@typescript-eslint/rule-tester	ac630769a9	2026-12-30T07:10:09.662Z
+@typescript-eslint/rule-tester	9d473997ab	2026-12-31T13:41:28.687Z
 @typescript-eslint/scope-manager	c6e8c5fc3e	2026-12-31T13:43:08.431Z
 @typescript-eslint/type-utils	4235fd92ef	2026-12-31T13:41:28.665Z
 @typescript-eslint/types	c6e8c5fc3e	2026-12-31T13:41:20.152Z
@@ -3174,7 +3174,7 @@
 @zencoderai/slack-mcp-server	16d68b32f5	2026-11-27T08:52:51Z
 @zenstackhq/server	927e077325	2026-11-27T08:52:51Z
 @ziloen/remark-math	5a1e02faea	2026-11-27T08:52:51Z
-@zip.js/zip.js	ec427fcdbe	2026-12-31T12:03:49.228Z
+@zip.js/zip.js	efb2163e41	2026-12-31T13:04:54.830Z
 @zkochan/js-yaml	faccda8d0e	2026-11-27T08:52:51Z
 @zkochan/rimraf	8f45c62e9a	2026-11-27T08:52:51Z
 @zone-eu/mailsplit	9501838098	2026-12-29T04:35:42.801Z
@@ -4151,7 +4151,7 @@ eslint-plugin-jest	4a3c8728f9	2026-12-28T20:25:39.200Z
 eslint-plugin-jest-dom	2ca44861c8	2026-12-28T19:12:34.318Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
-eslint-plugin-jsdoc	a0b749f0e3	2026-12-30T13:17:38.049Z
+eslint-plugin-jsdoc	f11cfb930a	2026-12-31T13:33:25.922Z
 eslint-plugin-json	d2cf622039	2026-11-29T01:35:38Z
 eslint-plugin-json-format	8ba95b50ef	2026-11-27T18:37:23Z
 eslint-plugin-jsonc	b53eb5fff1	2026-11-27T18:37:23Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	59783c22e3	2026-12-31T11:34:10.866Z
+html-to-image	de18eb1464	2026-12-31T14:17:41.351Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -6832,7 +6832,7 @@ verdaccio	b6f2984ef5	2026-12-28T09:31:44.983Z
 vfile	cb1f431460	2026-12-30T14:14:44.954Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	0d7a45a60c	2026-12-31T11:54:11.938Z
+viem	5daffdf70e	2026-12-31T13:56:33.774Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
