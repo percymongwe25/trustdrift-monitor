@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	577589cf2c	2026-12-31T06:15:08.839Z
+@ionic/angular	235b48e19b	2026-12-31T10:51:46.167Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1262,8 +1262,8 @@
 @koa/router	a93f2d592b	2026-12-19T23:52:51.975Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	762eaa4fa3	2026-12-31T08:56:20.305Z
-@kubb/plugin-faker	8ad1e7fc53	2026-12-31T08:56:51.199Z
+@kubb/plugin-client	1f578e7a5a	2026-12-31T11:14:21.417Z
+@kubb/plugin-faker	4d34250f30	2026-12-31T11:14:25.948Z
 @kubernetes/client-node	b9661705b7	2026-12-15T16:57:08.993Z
 @kurkle/color	296a85db13	2026-12-30T09:59:31.999Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	a6ba144a84	2026-12-31T09:11:58.076Z
+html-to-image	1b5962b1a1	2026-12-31T10:34:44.726Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -5376,14 +5376,14 @@ node-html-markdown	0ff4cd303a	2026-11-28T01:43:37Z
 node-html-parser	cd24c6c5d2	2026-12-30T03:05:51.729Z
 node-mock-http	0ae94227bd	2026-11-28T01:43:37Z
 node-mocks-http	3819b69441	2026-11-29T01:35:38Z
-node-opcua-alarm-condition	fcdc898a0b	2026-12-30T21:25:09.518Z
+node-opcua-alarm-condition	8051f59d4c	2026-12-31T10:49:35.664Z
 node-opcua-binary-stream	fcdc898a0b	2026-12-30T21:20:45.858Z
-node-opcua-client	12633e1db3	2026-12-30T21:26:05.577Z
-node-opcua-client-proxy	906f43cbc4	2026-12-30T21:28:10.701Z
+node-opcua-client	50a7a9b1d6	2026-12-31T10:49:39.957Z
+node-opcua-client-proxy	19d0585c84	2026-12-31T10:50:12.766Z
 node-opcua-crypto	55e9d0222b	2026-12-31T09:29:36.885Z
 node-opcua-date-time	7f0b9c803a	2026-12-30T21:22:43.970Z
-node-opcua-pseudo-session	a7d958909c	2026-12-30T21:26:31.175Z
-node-opcua-server	5e66c1c781	2026-12-30T21:28:13.887Z
+node-opcua-pseudo-session	3967f045c9	2026-12-31T10:48:11.954Z
+node-opcua-server	ed363c77c7	2026-12-31T10:50:48.820Z
 node-opcua-service-session	b253d2a055	2026-12-30T21:22:57.847Z
 node-opcua-service-translate-browse-path	fcdc898a0b	2026-12-30T21:23:26.347Z
 node-polyfill-webpack-plugin	90147a7ff5	2026-11-28T01:43:37Z
@@ -6832,7 +6832,7 @@ verdaccio	b6f2984ef5	2026-12-28T09:31:44.983Z
 vfile	cb1f431460	2026-12-30T14:14:44.954Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	4e295ac73f	2026-12-31T09:56:32.765Z
+viem	5fe74ec46a	2026-12-31T11:05:22.590Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
