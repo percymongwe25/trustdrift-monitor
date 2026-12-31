@@ -27366,3 +27366,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T22:02:44Z,2026-12-31T21:18:42Z,44.0,@sanity/cli,8.46.1,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-31T22:02:59Z,2026-12-31T21:47:58Z,15.0,apps,0.0.1-beta.169,OK,line,0,0,,GitHub Actions,True,False,30.1
 2026-12-31T22:32:44Z,2026-12-31T22:09:30Z,23.2,@angular/fire,22.0.1-canary.20261231215913.sha-f66a3ba,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-31T23:02:30Z,2026-12-31T22:21:35Z,40.9,viem,0.0.0-pr-6113-39a1664,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T23:02:30Z,2026-12-31T22:22:17Z,40.2,viem,0.0.0-pr-6110-12f5fb7,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T23:02:30Z,2026-12-31T22:24:28Z,38.0,viem,0.0.0-pr-6108-beddeab,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T23:02:30Z,2026-12-31T22:26:11Z,36.3,viem,0.0.0-pr-6105-6a4a9ed,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T23:02:30Z,2026-12-31T22:29:02Z,33.5,viem,0.0.0-pr-6115-4d45d6a,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T23:02:30Z,2026-12-31T22:30:09Z,32.4,viem,0.0.0-pr-6117-3cf4859,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T23:02:30Z,2026-12-31T22:38:42Z,23.8,viem,0.0.0-pr-6122-6a6c8c8,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T23:02:30Z,2026-12-31T22:40:04Z,22.4,viem,0.0.0-ebb1b3530dc33b04be789f55c90b5d2eb56786eb,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T23:02:30Z,2026-12-31T22:56:11Z,6.3,viem,0.0.0-pr-6105-38cd93a,OK,line,0,0,,GitHub Actions,True,True,29.8
