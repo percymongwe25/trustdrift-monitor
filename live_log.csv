@@ -27332,3 +27332,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T18:02:40Z,2026-12-31T17:06:58Z,55.7,tslog,4.11.1,OK,line,0,0,,eterehov,False,False,17.5
 2026-12-31T18:02:41Z,2026-12-31T17:21:44Z,40.9,@base44/sdk,0.8.77,OK,line,0,0,,GitHub Actions,True,True,17.5
 2026-12-31T18:02:41Z,2026-12-31T17:45:25Z,17.3,markdown-exit,2.3.0,OK,line,0,0,,serkodev,False,False,17.5
+2026-12-31T19:02:44Z,2026-12-31T18:05:19Z,57.4,react-redux,9.4.0-alpha.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T19:02:46Z,2026-12-31T17:48:13Z,74.5,@archildata/api-types,0.0.131,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-31T19:02:46Z,2026-12-31T18:28:37Z,34.1,@cfworker/json-schema,4.6.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T19:02:46Z,2026-12-31T18:41:14Z,21.5,eslint-plugin-testing-library,7.16.4,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T19:02:47Z,2026-12-31T18:51:19Z,11.5,viem,0.0.0-pr-6120-8d468ae,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T19:02:49Z,2026-12-31T17:45:07Z,77.7,supabase,3.9.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T19:02:49Z,2026-12-31T17:48:34Z,74.2,supabase,4.0.0-next.173,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T19:02:51Z,2026-12-31T17:59:09Z,63.7,json-schema-to-typescript,18.4.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T19:02:53Z,2026-12-31T18:05:49Z,57.1,workflow,5.13.3,OK,line,0,0,,GitHub Actions,True,True,30.1
