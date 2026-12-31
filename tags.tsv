@@ -964,7 +964,7 @@
 @expo/template-file	80beaadb9f	2026-11-27T05:00:24Z
 @expo/turtle-spawn	bf2390e93e	2026-12-16T14:19:59.657Z
 @expo/xcpretty	6e06eec5ac	2026-11-27T05:00:24Z
-@expressots/cli	0464cc2d3a	2026-12-30T14:52:38.926Z
+@expressots/cli	984cb72570	2026-12-31T15:47:07.170Z
 @factorialco/specbandit	c5f119dcf9	2026-11-27T05:00:24Z
 @fal-ai/client	43e96273a9	2026-11-29T01:35:38Z
 @fallow-cli/linux-x64-gnu	f16374766d	2026-12-30T21:52:31.822Z
@@ -3631,7 +3631,7 @@ case-sensitive-paths-webpack-plugin	8faa8c5798	2026-11-27T18:37:23Z
 cashaddrjs	6488e364fd	2026-11-27T18:37:23Z
 cbor-extract	e1763e8a44	2026-11-27T18:37:23Z
 ccount	8ba95b50ef	2026-11-29T01:35:38Z
-ccusage	f2718e4d5a	2026-12-29T11:13:01.460Z
+ccusage	c7b3b530c4	2026-12-31T16:29:10.875Z
 cdktf-cli	550196780d	2026-11-27T18:37:23Z
 centra	cdfa6954e3	2026-11-27T18:37:23Z
 cf	315464c71e	2026-12-23T16:22:04.480Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	de18eb1464	2026-12-31T14:17:41.351Z
+html-to-image	995a3dc561	2026-12-31T16:03:28.523Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -6904,7 +6904,7 @@ vue-codemirror	5f29517976	2026-11-28T01:43:37Z
 vue-codemirror6	1a5ea12694	2026-12-26T03:36:38.889Z
 vue-color	3834688cfc	2026-11-28T01:43:37Z
 vue-component-meta	e0e6c309bb	2026-12-30T15:34:45.413Z
-vue-component-type-helpers	e0e6c309bb	2026-12-30T15:31:36.865Z
+vue-component-type-helpers	fdc70b8f40	2026-12-31T16:31:08.055Z
 vue-cropper	1f57058841	2026-11-28T01:43:37Z
 vue-demi	4fb79a8181	2026-11-28T01:43:37Z
 vue-docgen-api	0534ca642a	2026-11-28T01:43:37Z
