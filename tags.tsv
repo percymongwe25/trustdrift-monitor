@@ -2045,7 +2045,7 @@
 @sanity-labs/groq-wasm	d8c34dd3ed	2026-12-30T13:38:32.499Z
 @sanity/bifur-client	80145a1128	2026-11-29T01:35:38Z
 @sanity/blueprints-parser	ff07071f9c	2026-12-30T18:30:11.114Z
-@sanity/cli	e12dc1bfdd	2026-12-31T20:55:29.053Z
+@sanity/cli	8b900c177b	2026-12-31T21:18:42.473Z
 @sanity/cli-core	5aa362a4c7	2026-12-31T20:55:18.916Z
 @sanity/client	643a013508	2026-12-04T12:39:48Z
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
@@ -3278,7 +3278,7 @@ appium-remote-debugger	849118f741	2026-12-31T14:56:35.974Z
 appium-uiautomator2-server	950af4e326	2026-12-31T14:02:19.119Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
-apps	627006fea6	2026-12-31T19:38:54.920Z
+apps	8de92e1b19	2026-12-31T21:47:58.809Z
 archiver-zip-encrypted	0ff4cd303a	2026-11-29T01:35:38Z
 archy	b642f7bd9c	2026-11-27T08:52:51Z
 arg	d1e793fb35	2026-11-29T01:35:38Z
