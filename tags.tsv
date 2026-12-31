@@ -127,7 +127,7 @@
 @angular/compiler-cli	4dcf4035e1	2026-12-17T18:43:33.800Z
 @angular/core	4dcf4035e1	2026-12-17T18:42:36.318Z
 @angular/elements	933532543a	2026-12-17T18:42:06.216Z
-@angular/fire	88bbaf5140	2026-12-28T21:41:00.354Z
+@angular/fire	118224c25a	2026-12-31T02:24:46.124Z
 @angular/forms	4dcf4035e1	2026-12-17T18:43:10.149Z
 @angular/google-maps	136ac61892	2026-12-30T08:16:54.879Z
 @angular/language-service	4dcf4035e1	2026-12-17T18:43:12.217Z
@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	fe96be53be	2026-12-28T22:15:36.072Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	7cd2f9ed59	2026-12-31T00:51:19.763Z
+@astryxdesign/cli	9d6ea110e3	2026-12-31T02:36:15.610Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
