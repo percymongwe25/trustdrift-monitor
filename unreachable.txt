@@ -1,3 +1,5 @@
+@aws-sdk/util-user-agent-node
+bare-fs
 ts-interface-checker
 msgpackr-extract
 devtools-protocol
@@ -106,15 +108,3 @@ postcss-js
 component-emitter
 @unrs/resolver-binding-linux-x64-musl
 @aws-sdk/util-locate-window
-error-stack-parser-es
-rou3
-sass
-jest-pnp-resolver
-@jsonjoy.com/util
-@octokit/plugin-rest-endpoint-methods
-@electric-sql/pglite
-@google-cloud/projectify
-redis-errors
-toml
-stringify-object
-@jsonjoy.com/json-pointer
