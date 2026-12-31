@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	fe96be53be	2026-12-28T22:15:36.072Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	3367ee7e21	2026-12-31T04:37:02.905Z
+@astryxdesign/cli	e6bfa1537b	2026-12-31T08:36:24.406Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -2598,7 +2598,7 @@
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
 @turbo/darwin-64	a90f24fec4	2026-12-28T22:22:23.211Z
 @turbo/darwin-arm64	a90f24fec4	2026-12-28T22:23:31.585Z
-@turbo/linux-64	a90f24fec4	2026-12-28T22:21:38.383Z
+@turbo/linux-64	0df8500ffa	2026-12-31T09:23:17.070Z
 @turbo/linux-arm64	a90f24fec4	2026-12-28T22:21:49.393Z
 @turbo/windows-64	a90f24fec4	2026-12-28T22:21:55.592Z
 @turbo/windows-arm64	a90f24fec4	2026-12-28T22:22:03.115Z
@@ -5380,7 +5380,7 @@ node-opcua-alarm-condition	fcdc898a0b	2026-12-30T21:25:09.518Z
 node-opcua-binary-stream	fcdc898a0b	2026-12-30T21:20:45.858Z
 node-opcua-client	12633e1db3	2026-12-30T21:26:05.577Z
 node-opcua-client-proxy	906f43cbc4	2026-12-30T21:28:10.701Z
-node-opcua-crypto	9f2ba7e015	2026-12-22T22:17:37.256Z
+node-opcua-crypto	55e9d0222b	2026-12-31T09:29:36.885Z
 node-opcua-date-time	7f0b9c803a	2026-12-30T21:22:43.970Z
 node-opcua-pseudo-session	a7d958909c	2026-12-30T21:26:31.175Z
 node-opcua-server	5e66c1c781	2026-12-30T21:28:13.887Z
