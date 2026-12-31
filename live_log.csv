@@ -27211,3 +27211,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T12:32:59Z,2026-12-31T12:25:15Z,7.7,@apidevtools/json-schema-ref-parser,16.1.15,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T12:33:00Z,2026-12-31T11:54:11Z,38.8,viem,0.0.0-pr-6113-67be8e3,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T12:33:02Z,2026-12-31T12:03:49Z,29.2,@zip.js/zip.js,2.32.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T13:02:45Z,2026-12-31T12:14:35Z,48.2,@openclaw/brave-plugin,2026.11.36,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T13:02:45Z,2026-12-31T12:03:21Z,59.4,@discordjs/formatters,1.0.0-dev.1798718516-8e6d76a16,OK,line,0,0,,crawl,False,True,30.1
+2026-12-31T13:02:46Z,2026-12-31T12:54:44Z,8.0,json-diff,1.1.1,OK,line,0,0,,andreyvit,False,False,30.1
+2026-12-31T13:02:46Z,2026-12-31T12:04:25Z,58.3,@takumi-rs/core,2.26.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T13:02:47Z,2026-12-31T12:02:27Z,60.3,appium-remote-debugger,19.3.9,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T13:02:47Z,2026-12-31T12:35:06Z,27.7,appium-remote-debugger,19.3.10,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T13:02:48Z,2026-12-31T12:03:22Z,59.4,@takumi-rs/wasm,2.26.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T13:02:48Z,2026-12-31T12:05:22Z,57.4,takumi-js,2.26.3,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T13:02:48Z,2026-12-31T12:32:27Z,30.4,@hono/trpc-server,0.5.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
