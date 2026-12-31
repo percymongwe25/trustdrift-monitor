@@ -169,7 +169,7 @@
 @antv/path-util	246b46aea8	2026-11-27T05:00:24Z
 @antv/util	5630c1716d	2026-12-14T06:34:17.907Z
 @aparajita/capacitor-biometric-auth	dcf940c42e	2026-12-23T20:45:26.939Z
-@apidevtools/json-schema-ref-parser	8808f4de3a	2026-12-31T11:48:33.298Z
+@apidevtools/json-schema-ref-parser	95a7762835	2026-12-31T12:25:15.250Z
 @apidevtools/swagger-methods	d6a3a85be4	2026-11-27T05:00:24Z
 @apidevtools/swagger-parser	cc8e90bf22	2026-12-27T19:12:28.216Z
 @apimatic/convert-to-stream	fe96be53be	2026-11-27T05:00:24Z
@@ -3174,7 +3174,7 @@
 @zencoderai/slack-mcp-server	16d68b32f5	2026-11-27T08:52:51Z
 @zenstackhq/server	927e077325	2026-11-27T08:52:51Z
 @ziloen/remark-math	5a1e02faea	2026-11-27T08:52:51Z
-@zip.js/zip.js	08784741e5	2026-12-30T13:33:15.207Z
+@zip.js/zip.js	ec427fcdbe	2026-12-31T12:03:49.228Z
 @zkochan/js-yaml	faccda8d0e	2026-11-27T08:52:51Z
 @zkochan/rimraf	8f45c62e9a	2026-11-27T08:52:51Z
 @zone-eu/mailsplit	9501838098	2026-12-29T04:35:42.801Z
@@ -6832,7 +6832,7 @@ verdaccio	b6f2984ef5	2026-12-28T09:31:44.983Z
 vfile	cb1f431460	2026-12-30T14:14:44.954Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	5fe74ec46a	2026-12-31T11:05:22.590Z
+viem	0d7a45a60c	2026-12-31T11:54:11.938Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
