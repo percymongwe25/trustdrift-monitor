@@ -169,7 +169,7 @@
 @antv/path-util	246b46aea8	2026-11-27T05:00:24Z
 @antv/util	5630c1716d	2026-12-14T06:34:17.907Z
 @aparajita/capacitor-biometric-auth	dcf940c42e	2026-12-23T20:45:26.939Z
-@apidevtools/json-schema-ref-parser	85c1f031b5	2026-12-31T10:53:18.018Z
+@apidevtools/json-schema-ref-parser	8808f4de3a	2026-12-31T11:48:33.298Z
 @apidevtools/swagger-methods	d6a3a85be4	2026-11-27T05:00:24Z
 @apidevtools/swagger-parser	cc8e90bf22	2026-12-27T19:12:28.216Z
 @apimatic/convert-to-stream	fe96be53be	2026-11-27T05:00:24Z
@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	235b48e19b	2026-12-31T10:51:46.167Z
+@ionic/angular	32ac1bfbbc	2026-12-31T11:51:55.713Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1633,7 +1633,7 @@
 @open-draft/deferred-promise	ada7a57f4e	2026-11-28T09:41:03Z
 @open-draft/logger	b3a51962bf	2026-11-28T09:41:03Z
 @open-draft/until	246b46aea8	2026-11-28T09:41:03Z
-@open-pencil/fig	8a1d07a5fa	2026-12-29T23:01:28.542Z
+@open-pencil/fig	6603a89d21	2026-12-31T11:56:44.651Z
 @open-turo/commitlint-config-conventional	f24908651f	2026-11-28T09:41:03Z
 @openai/codex-responses-api-proxy	04353568b6	2026-12-28T18:09:05.148Z
 @openapi-codegen/cli	292975deb0	2026-11-28T09:41:03Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	5e4fd74b38	2026-12-30T03:06:54.520Z
+@openclaw/brave-plugin	38c04fcd9e	2026-12-31T11:56:50.270Z
 @openclaw/proxyline	830ff5fb74	2026-12-22T22:10:29.985Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -2045,7 +2045,7 @@
 @sanity-labs/groq-wasm	d8c34dd3ed	2026-12-30T13:38:32.499Z
 @sanity/bifur-client	80145a1128	2026-11-29T01:35:38Z
 @sanity/blueprints-parser	ff07071f9c	2026-12-30T18:30:11.114Z
-@sanity/cli	a937ab3dc3	2026-12-28T22:41:15.527Z
+@sanity/cli	b7af3925e1	2026-12-31T11:48:45.667Z
 @sanity/cli-core	6be3f30890	2026-12-28T21:54:04.886Z
 @sanity/client	643a013508	2026-12-04T12:39:48Z
 @sanity/color	3a09fae08f	2026-11-27T08:52:51Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	24f3cd10cf	2026-12-31T09:17:54.509Z
-appium-uiautomator2-server	16dc107553	2026-12-30T12:07:05.999Z
+appium-uiautomator2-server	11937c4216	2026-12-31T11:56:54.006Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	f51bf6461a	2026-12-29T14:52:13.516Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	1b5962b1a1	2026-12-31T10:34:44.726Z
+html-to-image	59783c22e3	2026-12-31T11:34:10.866Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
