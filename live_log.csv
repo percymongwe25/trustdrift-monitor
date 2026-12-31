@@ -27220,3 +27220,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T13:02:48Z,2026-12-31T12:03:22Z,59.4,@takumi-rs/wasm,2.26.3,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-31T13:02:48Z,2026-12-31T12:05:22Z,57.4,takumi-js,2.26.3,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-31T13:02:48Z,2026-12-31T12:32:27Z,30.4,@hono/trpc-server,0.5.0,OK,overall,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T13:32:41Z,2026-12-31T13:05:59Z,26.7,@tiptap/react,3.35.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T13:32:42Z,2026-12-31T13:26:44Z,6.0,@uiw/react-color-saturation,2.10.20,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T13:32:42Z,2026-12-31T13:23:58Z,8.7,@uiw/react-color-alpha,2.10.20,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T13:32:42Z,2026-12-31T13:13:21Z,19.4,@percy/cli-config,1.33.3-beta.0,OK,line,0,0,,percy-admin,False,False,29.9
+2026-12-31T13:32:43Z,2026-12-31T13:14:24Z,18.3,@percy/cli-app,1.33.3-beta.0,OK,line,0,0,,percy-admin,False,False,29.9
+2026-12-31T13:32:43Z,2026-12-31T13:24:41Z,8.0,@uiw/react-color-hue,2.10.20,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T13:32:43Z,2026-12-31T13:25:27Z,7.3,@uiw/react-color-swatch,2.10.20,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T13:32:44Z,2026-12-31T13:25:21Z,7.4,@uiw/react-color-editable-input,2.10.20,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T13:32:44Z,2026-12-31T13:25:28Z,7.3,@uiw/react-color-editable-input-rgba,2.10.20,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T13:32:44Z,2026-12-31T13:24:59Z,7.7,@uiw/react-color-sketch,2.10.20,OK,line,0,0,,GitHub Actions,True,True,29.9
