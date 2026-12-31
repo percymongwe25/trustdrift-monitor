@@ -106,10 +106,3 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-@octokit/endpoint
-strtok3
-@bramus/specificity
-stream-shift
-@babel/plugin-transform-modules-systemjs
-@babel/preset-modules
-@next/eslint-plugin-next
