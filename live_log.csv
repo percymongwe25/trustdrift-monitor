@@ -27358,3 +27358,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T21:03:01Z,2026-12-31T20:42:41Z,20.3,hyperframes,0.10.85,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T21:03:02Z,2026-12-31T20:55:18Z,7.7,@sanity/cli-core,3.21.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T21:03:03Z,2026-12-31T19:38:54Z,84.1,apps,2.0.0-next.5,OK,line,0,0,,rhyssullivan,False,False,30.0
+2026-12-31T21:32:40Z,2026-12-31T20:51:16Z,41.4,@limrun/api,0.110.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T21:32:41Z,2026-12-31T21:05:40Z,27.0,@angular/fire,22.0.1-canary.20261231205524.sha-f59596b,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-31T21:32:42Z,2026-12-31T20:35:06Z,57.6,@genspark/cli,1.16.12,OK,line,0,0,,kira.mainfunc.ai,False,False,30.0
+2026-12-31T21:32:43Z,2026-12-31T21:14:40Z,18.0,less,4.10.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T21:32:45Z,2026-12-31T21:25:11Z,7.6,discord-api-types,0.38.66-next.4bc4b6a8.1798752186,OK,line,0,0,,GitHub Actions,True,True,30.0

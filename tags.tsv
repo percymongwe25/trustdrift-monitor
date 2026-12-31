@@ -127,7 +127,7 @@
 @angular/compiler-cli	4dcf4035e1	2026-12-17T18:43:33.800Z
 @angular/core	4dcf4035e1	2026-12-17T18:42:36.318Z
 @angular/elements	933532543a	2026-12-17T18:42:06.216Z
-@angular/fire	118224c25a	2026-12-31T02:24:46.124Z
+@angular/fire	18833b28ed	2026-12-31T21:05:40.663Z
 @angular/forms	4dcf4035e1	2026-12-17T18:43:10.149Z
 @angular/google-maps	136ac61892	2026-12-30T08:16:54.879Z
 @angular/language-service	4dcf4035e1	2026-12-17T18:43:12.217Z
@@ -1038,7 +1038,7 @@
 @gatsbyjs/reach-router	4583182038	2026-12-30T08:46:50.744Z
 @gatsbyjs/webpack-hot-middleware	096fff135d	2026-11-27T05:00:24Z
 @generaltranslation/api	9907726ecb	2026-12-26T19:55:01.862Z
-@genspark/cli	99250e2667	2026-12-28T03:59:50.623Z
+@genspark/cli	55206f6fc7	2026-12-31T20:35:06.369Z
 @getpaseo/client	f510b0fff5	2026-11-27T17:47:40Z
 @getpaseo/server	f510b0fff5	2026-11-27T18:02:06Z
 @ghostery/url-parser	551f503d8e	2026-11-29T01:35:38Z
@@ -1305,7 +1305,7 @@
 @liff/util	bfd5339e42	2026-12-08T02:49:05Z
 @liff/verify-id-token	bfd5339e42	2026-12-08T02:49:04Z
 @likashefqet/react-native-image-zoom	27787c6c11	2026-11-27T05:00:24Z
-@limrun/api	662d21c297	2026-12-31T10:25:05.079Z
+@limrun/api	4971f62b8f	2026-12-31T20:51:16.690Z
 @lingui/babel-plugin-extract-messages	bcc30215dc	2026-12-11T15:19:35.825Z
 @lingui/babel-plugin-lingui-macro	bcc30215dc	2026-12-11T15:25:26.815Z
 @lingui/cli	bcc30215dc	2026-12-11T15:20:31.002Z
@@ -3963,7 +3963,7 @@ dinero.js	917691d6f6	2026-11-29T01:35:38Z
 dingtalk-stream	ec9bc80383	2026-11-27T18:37:23Z
 director	a32b878191	2026-11-27T18:37:23Z
 dirty-chai	7bd9245c23	2026-11-27T18:37:23Z
-discord-api-types	4072bc2698	2026-12-24T18:47:10.535Z
+discord-api-types	2b15e68edc	2026-12-31T21:25:11.117Z
 dmd	c77fe0b58f	2026-11-27T18:37:23Z
 dmg-builder	e42e757e2d	2026-12-18T18:07:28.830Z
 dns-over-http-resolver	66e12d5943	2026-11-27T18:37:23Z
@@ -4964,7 +4964,7 @@ launchdarkly-node-client-sdk	7486347fb1	2026-11-27T18:37:23Z
 launchdarkly-react-client-sdk	e01a0ded59	2026-11-27T18:37:23Z
 lazy-cache	3de527eb58	2026-11-27T18:37:23Z
 ldapts	b2cf57afee	2026-12-22T21:46:22.054Z
-less	aa9c142ce0	2026-12-22T20:39:44.826Z
+less	cd21fdf56a	2026-12-31T21:14:40.516Z
 less-loader	df1e23b836	2026-12-18T06:13:40.944Z
 less-openui5	599a9432bd	2026-11-27T18:37:23Z
 level-iterator-stream	db20a940e3	2026-11-27T18:37:23Z

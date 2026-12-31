@@ -106,4 +106,6 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-strtok3
+got
+@babel/plugin-transform-modules-systemjs
+v8-compile-cache-lib
