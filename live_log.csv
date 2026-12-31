@@ -27008,3 +27008,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T01:02:54Z,2026-12-31T00:29:38Z,33.3,@strapi/typescript-utils,0.0.0-next.34eb4370b8ca2eabd707bc86f076c7dd3397a937,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T01:02:54Z,2026-12-31T00:05:50Z,57.1,@prismicio/client,7.24.1-pr.527.d94e543,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T01:02:54Z,2026-12-31T00:12:11Z,50.7,@prismicio/client,7.24.1-pr.536.1fe6c14,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T01:32:43Z,2026-12-31T01:17:59Z,14.7,@sap-cloud-sdk/http-client,4.10.1-20261231011452.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T01:32:43Z,2026-12-31T00:31:15Z,61.5,@upstash/vector,0.0.0-ci.21f011f3eff0ee0dc22c4d20d8807a48dca12451-20261231002924,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T01:32:43Z,2026-12-31T01:15:46Z,17.0,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20261231.0,OK,line,0,0,,CircleCI,True,False,30.0

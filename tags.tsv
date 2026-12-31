@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	b5a3b778a8	2026-12-31T00:14:34.447Z
-@ckeditor/ckeditor5-format-painter	b5a3b778a8	2026-12-31T00:15:39.288Z
+@ckeditor/ckeditor5-format-painter	1a3f0f3f5d	2026-12-31T01:15:46.343Z
 @ckeditor/ckeditor5-image	b5a3b778a8	2026-12-31T00:21:35.876Z
 @ckeditor/ckeditor5-markdown-gfm	b5a3b778a8	2026-12-31T00:13:47.899Z
 @ckeditor/ckeditor5-remove-format	b5a3b778a8	2026-12-31T00:15:08.612Z
@@ -2054,7 +2054,7 @@
 @sanity/runtime-cli	f046082ef9	2026-12-30T19:18:37.567Z
 @sanity/template-validator	f80ef0ae9b	2026-11-27T08:52:51Z
 @sanity/uuid	d8c756f1c7	2026-11-27T08:52:51Z
-@sap-cloud-sdk/http-client	487646f587	2026-12-25T01:16:55.813Z
+@sap-cloud-sdk/http-client	638d5890ce	2026-12-31T01:17:59.280Z
 @sap-ux/fiori-mcp-server	3819b69441	2026-11-27T08:52:51Z
 @sap-ux/yaml	8a9376301d	2026-11-27T08:52:51Z
 @sap/approuter	96c3acf9d4	2026-11-27T08:52:51Z
@@ -2958,7 +2958,7 @@
 @upstash/core-analytics	20d422dda4	2026-11-27T08:52:51Z
 @upstash/realtime	02c7e7c019	2026-11-27T08:52:51Z
 @upstash/redis	e8ccfe2f21	2026-12-31T00:12:29.528Z
-@upstash/vector	0ff01ee6fd	2026-12-30T13:47:49.904Z
+@upstash/vector	2dafe7fec6	2026-12-31T00:31:15.414Z
 @urql/exchange-auth	7ac2d25a2d	2026-11-27T08:52:51Z
 @urql/exchange-graphcache	898614463c	2026-12-05T04:49:00Z
 @use-gesture/react	586e5e6265	2026-11-29T01:35:38Z
