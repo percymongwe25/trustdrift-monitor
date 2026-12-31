@@ -27289,3 +27289,23 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T15:02:49Z,2026-12-31T13:13:16Z,109.6,@percy/logger,1.33.3-beta.0,OK,line,0,0,,percy-admin,False,False,30.0
 2026-12-31T15:02:49Z,2026-12-31T13:26:35Z,96.2,@uiw/react-drag-event-interactive,2.10.20,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T15:02:50Z,2026-12-31T13:32:25Z,90.4,@renovatebot/base-image,14.27.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T15:33:02Z,2026-12-31T13:50:29Z,102.5,@medusajs/cache-redis,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:02Z,2026-12-31T13:50:34Z,102.5,@medusajs/event-bus-redis,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:03Z,2026-12-31T13:50:30Z,102.6,@medusajs/cache-inmemory,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:03Z,2026-12-31T13:51:26Z,101.6,@medusajs/event-bus-local,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:03Z,2026-12-31T13:50:44Z,102.3,@medusajs/file-s3,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:03Z,2026-12-31T13:50:49Z,102.2,@medusajs/api-key,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:04Z,2026-12-31T13:51:50Z,101.2,@medusajs/auth,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:04Z,2026-12-31T13:50:54Z,102.2,@medusajs/workflow-engine-redis,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:04Z,2026-12-31T13:51:37Z,101.4,@medusajs/locking-redis,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:05Z,2026-12-31T13:51:35Z,101.5,@medusajs/file-local,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:05Z,2026-12-31T13:50:34Z,102.5,@medusajs/file,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:05Z,2026-12-31T13:51:35Z,101.5,@medusajs/caching-redis,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:05Z,2026-12-31T14:54:04Z,39.0,@ionic/angular,9.1.3-dev.11798728445.1f40d36c,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:05Z,2026-12-31T15:21:16Z,11.8,@ionic/angular,9.1.3-dev.11798730088.124b61a4,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:07Z,2026-12-31T13:50:27Z,102.7,@medusajs/test-utils,2.25.2-snapshot-20261231133924,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:07Z,2026-12-31T15:20:23Z,12.7,windmill-client,1.924.2,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:07Z,2026-12-31T15:11:34Z,21.6,@kubb/plugin-faker,5.7.0-canary.20261231T150934,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:08Z,2026-12-31T15:12:36Z,20.5,@kubb/plugin-client,6.10.0-canary.20261231T150934,OK,line,0,0,,GitHub Actions,True,True,30.3
+2026-12-31T15:33:08Z,2026-12-31T14:24:58Z,68.2,@buoy-gg/highlight-updates,7.0.125,OK,line,0,0,,lovesworking,False,False,30.3
+2026-12-31T15:33:08Z,2026-12-31T15:01:37Z,31.5,@tanstack/vue-virtual,3.14.7,OK,line,0,0,,GitHub Actions,True,True,30.3
