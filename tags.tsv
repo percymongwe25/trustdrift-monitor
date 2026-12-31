@@ -204,7 +204,7 @@
 @arco-design/color	c2f7a112b8	2026-11-27T05:00:24Z
 @arethetypeswrong/cli	fc456fb8e9	2026-12-12T17:21:47.685Z
 @argos-ci/api-client	0ded31e6ce	2026-12-18T17:29:44.492Z
-@argos-ci/cli	223f4be677	2026-12-24T10:06:15.055Z
+@argos-ci/cli	1a2e300ac1	2026-12-31T19:41:22.981Z
 @ariakit/react-components	a0606cdb43	2026-12-26T02:24:06.158Z
 @ariakit/react-store	59f64c1410	2026-12-26T02:24:00.438Z
 @ariakit/react-utils	6e08e30cfc	2026-12-26T02:24:27.052Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	be76c78bbb	2026-12-31T17:19:14.893Z
+@materializeinc/sql-pretty	811d2ad3a4	2026-12-31T20:18:11.679Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z

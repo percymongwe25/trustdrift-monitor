@@ -27349,3 +27349,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T19:32:42Z,2026-12-31T18:08:28Z,84.2,apps,0.0.1-beta.168,OK,line,3,0,publisher_new,GitHub Actions,True,False,29.9
 2026-12-31T19:32:43Z,2026-12-31T19:11:24Z,21.3,proxy,4.2.1,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-31T19:32:43Z,2026-12-31T18:46:35Z,46.1,jest-html-reporter,4.5.1,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T20:32:42Z,2026-12-31T19:41:22Z,51.3,@argos-ci/cli,7.5.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T20:32:43Z,2026-12-31T20:18:11Z,14.5,@materializeinc/sql-pretty,26.57.0-dev.0.26234,OK,line,0,0,,def-,False,False,29.8
