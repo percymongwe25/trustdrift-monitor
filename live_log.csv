@@ -27158,3 +27158,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T09:43:51Z,2026-12-31T08:56:20Z,47.5,@kubb/plugin-client,6.10.0-canary.20261231T085420,OK,line,0,0,,GitHub Actions,True,True,12.5
 2026-12-31T09:43:52Z,2026-12-31T08:56:52Z,47.0,takumi-pdf,0.26.2,OK,overall,0,0,,GitHub Actions,True,True,12.5
 2026-12-31T09:43:52Z,2026-12-31T09:11:58Z,31.9,html-to-image,2.3.101,OK,line,0,0,,GitHub Actions,True,True,12.5
+2026-12-31T10:02:44Z,2026-12-31T09:25:26Z,37.3,@turbo/linux-arm64,2.11.19,OK,line,0,0,,GitHub Actions,True,True,19.0
+2026-12-31T10:02:44Z,2026-12-31T09:23:32Z,39.2,@sveltejs/kit,3.7.1,OK,line,0,0,,GitHub Actions,True,True,19.0
+2026-12-31T10:02:47Z,2026-12-31T09:24:57Z,37.8,eslint-plugin-turbo,2.11.19,OK,line,0,0,,GitHub Actions,True,True,19.0
+2026-12-31T10:02:48Z,2026-12-31T09:23:06Z,39.7,@turbo/darwin-arm64,2.11.19,OK,line,0,0,,GitHub Actions,True,True,19.0
+2026-12-31T10:02:48Z,2026-12-31T09:23:35Z,39.2,turbo-ignore,2.11.19,OK,line,0,0,,GitHub Actions,True,True,19.0
+2026-12-31T10:02:48Z,2026-12-31T09:23:58Z,38.8,eslint-config-turbo,2.11.19,OK,line,0,0,,GitHub Actions,True,True,19.0
+2026-12-31T10:02:49Z,2026-12-31T09:24:39Z,38.2,@turbo/windows-64,2.11.19,OK,line,0,0,,GitHub Actions,True,True,19.0
+2026-12-31T10:02:49Z,2026-12-31T09:25:03Z,37.8,@turbo/darwin-64,2.11.19,OK,line,0,0,,GitHub Actions,True,True,19.0
+2026-12-31T10:02:49Z,2026-12-31T09:24:45Z,38.1,@turbo/windows-arm64,2.11.19,OK,line,0,0,,GitHub Actions,True,True,19.0
+2026-12-31T10:02:49Z,2026-12-31T09:17:54Z,44.9,appium-remote-debugger,19.3.8,OK,line,0,0,,GitHub Actions,True,True,19.0
+2026-12-31T10:02:51Z,2026-12-31T09:30:50Z,32.0,telnet-client,2.2.17,OK,line,0,0,,mkozjak,False,False,19.0

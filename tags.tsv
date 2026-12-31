@@ -2371,7 +2371,7 @@
 @svar-ui/lib-state	3708ae22d3	2026-11-27T08:52:51Z
 @sveltejs/acorn-typescript	02554255f3	2026-11-27T08:52:51Z
 @sveltejs/adapter-server	b3a51962bf	2026-12-31T09:21:24.237Z
-@sveltejs/kit	6f1f2b869f	2026-12-22T22:26:47.427Z
+@sveltejs/kit	f94abe3ae0	2026-12-31T09:23:32.877Z
 @sveltejs/load-config	cb34599f50	2026-12-11T20:31:35.209Z
 @sveltejs/package	7fe6281941	2026-12-22T02:11:13.800Z
 @sveltejs/vite-plugin-svelte	ae0c9015ff	2026-12-21T19:26:45.006Z
@@ -2596,12 +2596,12 @@
 @tsparticles/plugin-rgb-color	af9fbb7139	2026-11-29T01:35:38Z
 @tsparticles/shape-image	2d6b40b5d9	2026-11-27T08:52:51Z
 @tufjs/canonical-json	0ff4cd303a	2026-11-29T01:35:38Z
-@turbo/darwin-64	a90f24fec4	2026-12-28T22:22:23.211Z
-@turbo/darwin-arm64	a90f24fec4	2026-12-28T22:23:31.585Z
+@turbo/darwin-64	0df8500ffa	2026-12-31T09:25:03.511Z
+@turbo/darwin-arm64	0df8500ffa	2026-12-31T09:23:06.775Z
 @turbo/linux-64	0df8500ffa	2026-12-31T09:23:17.070Z
-@turbo/linux-arm64	a90f24fec4	2026-12-28T22:21:49.393Z
-@turbo/windows-64	a90f24fec4	2026-12-28T22:21:55.592Z
-@turbo/windows-arm64	a90f24fec4	2026-12-28T22:22:03.115Z
+@turbo/linux-arm64	0df8500ffa	2026-12-31T09:25:26.901Z
+@turbo/windows-64	0df8500ffa	2026-12-31T09:24:39.165Z
+@turbo/windows-arm64	0df8500ffa	2026-12-31T09:24:45.590Z
 @turf/shortest-path	d2cf3f738e	2026-12-01T21:19:58Z
 @turnkey/api-key-stamper	8ee74b0316	2026-12-29T19:37:59.008Z
 @turnkey/http	cdb7be590f	2026-12-29T19:39:28.290Z
@@ -3274,7 +3274,7 @@ apollo3-cache-persist	fe458c28da	2026-11-27T08:52:51Z
 app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
-appium-remote-debugger	c0dbbd47e9	2026-12-31T08:35:22.552Z
+appium-remote-debugger	24f3cd10cf	2026-12-31T09:17:54.509Z
 appium-uiautomator2-server	16dc107553	2026-12-30T12:07:05.999Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
@@ -4091,7 +4091,7 @@ eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
 eslint-config-standard	ed8744433b	2026-11-27T18:37:23Z
 eslint-config-standard-jsx	2fac17364a	2026-11-27T18:37:23Z
-eslint-config-turbo	a191d6269e	2026-12-28T22:21:41.477Z
+eslint-config-turbo	8eacf0f7ba	2026-12-31T09:23:58.949Z
 eslint-config-universe	fb253037da	2026-12-09T22:11:37.221Z
 eslint-config-xo	6a5a71c0f3	2026-12-12T22:46:41.461Z
 eslint-config-xo-react	410c6d5e26	2026-11-27T18:37:23Z
@@ -4203,7 +4203,7 @@ eslint-plugin-svelte	4f04f9adaa	2026-12-31T05:04:24.316Z
 eslint-plugin-testing-library	06a385ffc7	2026-11-29T01:35:38Z
 eslint-plugin-toml	48b14efd73	2026-11-28T09:35:03Z
 eslint-plugin-tsdoc	60a80b924d	2026-11-27T18:37:23Z
-eslint-plugin-turbo	a191d6269e	2026-12-28T22:21:37.392Z
+eslint-plugin-turbo	8eacf0f7ba	2026-12-31T09:24:57.065Z
 eslint-plugin-typescript-enum	1acd5deb30	2026-11-27T18:37:23Z
 eslint-plugin-unicorn	1501c9c42c	2026-12-13T15:50:14.762Z
 eslint-plugin-vitest	60a80b924d	2026-11-29T01:35:38Z
@@ -6544,7 +6544,7 @@ tar-fs	797c0b46a0	2026-12-23T16:37:17.361Z
 tar-mini	86216e164a	2026-11-28T01:43:37Z
 tar-stream	4b3291d985	2026-11-28T01:43:37Z
 teex	05a4b223f2	2026-11-28T01:43:37Z
-telnet-client	9c1064b9d0	2026-12-17T13:14:00.751Z
+telnet-client	d1afabe662	2026-12-31T09:30:50.914Z
 temp-dir	ada7a57f4e	2026-11-28T01:43:37Z
 temp-file	938d55a48c	2026-11-28T01:43:37Z
 tempfile	d0318a8cab	2026-11-28T01:43:37Z
@@ -6674,7 +6674,7 @@ tunnel-agent	cca4616641	2026-11-28T01:43:37Z
 turbo	28545f1750	2026-12-31T09:23:49.765Z
 turbo-darwin-64	365fe55447	2026-11-28T01:43:37Z
 turbo-darwin-arm64	365fe55447	2026-11-28T01:43:37Z
-turbo-ignore	a191d6269e	2026-12-28T22:21:43.734Z
+turbo-ignore	8eacf0f7ba	2026-12-31T09:23:35.602Z
 turbo-linux-64	365fe55447	2026-11-28T01:43:37Z
 turbo-linux-arm64	365fe55447	2026-11-29T01:35:38Z
 turbo-windows-64	365fe55447	2026-11-28T01:43:37Z
