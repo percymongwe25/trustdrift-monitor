@@ -48,6 +48,7 @@ resolve-cwd
 babel-plugin-polyfill-regenerator
 @babel/plugin-transform-private-methods
 unicode-property-aliases-ecmascript
+@aws-crypto/util
 language-subtag-registry
 node-gyp-build-optional-packages
 chrome-trace-event
@@ -105,3 +106,5 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
+got
+@babel/plugin-transform-modules-systemjs

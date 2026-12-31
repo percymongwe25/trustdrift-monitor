@@ -169,7 +169,7 @@
 @antv/path-util	246b46aea8	2026-11-27T05:00:24Z
 @antv/util	5630c1716d	2026-12-14T06:34:17.907Z
 @aparajita/capacitor-biometric-auth	dcf940c42e	2026-12-23T20:45:26.939Z
-@apidevtools/json-schema-ref-parser	78557de0f6	2026-12-28T17:28:20.737Z
+@apidevtools/json-schema-ref-parser	85c1f031b5	2026-12-31T10:53:18.018Z
 @apidevtools/swagger-methods	d6a3a85be4	2026-11-27T05:00:24Z
 @apidevtools/swagger-parser	cc8e90bf22	2026-12-27T19:12:28.216Z
 @apimatic/convert-to-stream	fe96be53be	2026-11-27T05:00:24Z
@@ -421,7 +421,7 @@
 @bacons/xcode	687e75a99c	2026-11-29T01:35:38Z
 @balena/abstract-sql-compiler	c53a40870c	2026-11-28T07:56:02Z
 @balena/abstract-sql-to-typescript	2042165420	2026-11-28T01:01:20Z
-@base44/sdk	0120fb5a62	2026-12-30T12:30:58.875Z
+@base44/sdk	e51f074da1	2026-12-31T10:04:07.172Z
 @base44/vite-plugin	036b309337	2026-12-27T09:50:57.603Z
 @bcherny/json-schema-ref-parser	92b3104e6f	2026-11-27T05:00:24Z
 @better-auth-ui/core	31ca1888f9	2026-11-27T05:00:24Z
@@ -730,7 +730,7 @@
 @daytonaio/api-client	3cefd67631	2026-12-30T16:27:24.740Z
 @daytonaio/toolbox-api-client	964b3c4ee2	2026-12-30T16:28:55.002Z
 @deck.gl/json	bbf00f6315	2026-12-25T11:20:36.288Z
-@deepseek-ai/cordis-plugin-loader	a9d4812a91	2026-12-29T12:39:47.081Z
+@deepseek-ai/cordis-plugin-loader	58b0b21693	2026-12-31T10:36:06.291Z
 @deepseek-ai/dsh-agent-preset	0965ebaa66	2026-12-29T13:05:25.253Z
 @deepseek-ai/dsh-agent-presets	a3398f4874	2026-11-27T05:00:24Z
 @deepseek-ai/dsh-api-gateway	0965ebaa66	2026-12-29T13:07:16.932Z
@@ -1383,7 +1383,7 @@
 @mdit/plugin-alert	6296925495	2026-11-27T05:00:24Z
 @mdx-js/loader	1e7e0980f0	2026-12-30T12:10:44.773Z
 @mdx-js/react	1e7e0980f0	2026-12-30T12:11:40.051Z
-@mdxeditor/editor	6ad6f6305f	2026-12-28T18:03:12.876Z
+@mdxeditor/editor	579e784d7c	2026-12-31T10:07:13.025Z
 @medplum/fhir-router	7a0b1a58ca	2026-11-27T05:00:24Z
 @medplum/mock	7a0b1a58ca	2026-11-27T05:00:24Z
 @medusajs/api-key	3182a8293c	2026-12-31T09:48:28.885Z
