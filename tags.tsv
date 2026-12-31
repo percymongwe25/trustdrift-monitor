@@ -107,14 +107,14 @@
 @angular-devkit/core	0b31efb045	2026-12-17T18:10:58.307Z
 @angular-devkit/schematics	0b31efb045	2026-12-17T18:11:19.047Z
 @angular-devkit/schematics-cli	50d46a4a85	2026-12-17T18:11:20.863Z
-@angular-eslint/builder	e96adfa84d	2026-12-28T12:43:32.089Z
-@angular-eslint/bundled-angular-compiler	16463cec05	2026-12-28T12:43:01.082Z
-@angular-eslint/eslint-plugin	e96adfa84d	2026-12-28T12:43:45.596Z
-@angular-eslint/eslint-plugin-template	e96adfa84d	2026-12-28T12:43:46.173Z
-@angular-eslint/schematics	e96adfa84d	2026-12-28T12:42:49.857Z
-@angular-eslint/template-parser	e96adfa84d	2026-12-28T12:42:34.680Z
+@angular-eslint/builder	98f06cbe06	2026-12-31T08:42:28.226Z
+@angular-eslint/bundled-angular-compiler	3b0e464c5e	2026-12-31T08:41:37.624Z
+@angular-eslint/eslint-plugin	98f06cbe06	2026-12-31T08:41:53.470Z
+@angular-eslint/eslint-plugin-template	98f06cbe06	2026-12-31T08:41:53.969Z
+@angular-eslint/schematics	98f06cbe06	2026-12-31T08:41:58.965Z
+@angular-eslint/template-parser	98f06cbe06	2026-12-31T08:41:42.482Z
 @angular-eslint/test-utils	be74597f0c	2026-11-27T05:00:24Z
-@angular-eslint/utils	16463cec05	2026-12-28T12:42:34.855Z
+@angular-eslint/utils	3b0e464c5e	2026-12-31T08:42:34.082Z
 @angular-slider/ngx-slider	cde0dff7d6	2026-11-29T01:35:38Z
 @angular/animations	4dcf4035e1	2026-12-17T18:41:34.018Z
 @angular/aria	126a76f5a0	2026-12-30T08:16:22.400Z
@@ -210,7 +210,7 @@
 @ariakit/react-utils	6e08e30cfc	2026-12-26T02:24:27.052Z
 @arizeai/phoenix-client	b3e983dd01	2026-11-27T05:00:24Z
 @asamuzakjp/css-color	8e1ab2fc30	2026-12-28T03:44:25.601Z
-@asamuzakjp/dom-selector	e5b7eec348	2026-12-18T13:35:45.911Z
+@asamuzakjp/dom-selector	e34cd7649f	2026-12-31T08:36:42.869Z
 @asamuzakjp/generational-cache	06203882e6	2026-11-27T05:00:24Z
 @asamuzakjp/nwsapi	eff5d0d0cc	2026-11-27T05:00:24Z
 @assistant-ui/react-markdown	41c7785b4c	2026-12-24T09:52:25.564Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	6ea1dfe4ba	2026-12-31T07:30:07.441Z
+@materializeinc/sql-pretty	eb5ce8d1a4	2026-12-31T08:26:52.215Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -2359,8 +2359,8 @@
 @subsquid/util-timeout	bc96660375	2026-11-27T08:52:51Z
 @supabase/auth-js	d56398f550	2026-12-21T13:09:59.017Z
 @supabase/auth-ui-react	77ad91c7d5	2026-11-27T08:52:51Z
-@supabase/cli-linux-x64	3ad53f1220	2026-12-30T09:57:32.117Z
-@supabase/cli-linux-x64-musl	3ad53f1220	2026-12-30T09:57:32.934Z
+@supabase/cli-linux-x64	2f2927587c	2026-12-31T08:54:42.759Z
+@supabase/cli-linux-x64-musl	2f2927587c	2026-12-31T08:55:13.441Z
 @supabase/gotrue-js	433a131bc3	2026-12-21T13:09:49.302Z
 @supabase/mcp-server-supabase	60a02b4f2c	2026-12-23T13:20:51.188Z
 @supabase/postgrest-js	d56398f550	2026-12-21T13:10:24.158Z
@@ -2429,8 +2429,8 @@
 @tailwindcss/postcss	2282090132	2026-12-09T17:40:48.483Z
 @tailwindcss/vite	2282090132	2026-12-09T17:42:03.915Z
 @tailwindcss/webpack	1f40ef4cf2	2026-12-09T17:40:06.826Z
-@takumi-rs/core	8e49acd146	2026-12-30T22:20:14.049Z
-@takumi-rs/wasm	8e49acd146	2026-12-30T22:20:12.072Z
+@takumi-rs/core	f7afa6f9d7	2026-12-31T08:57:47.225Z
+@takumi-rs/wasm	f7afa6f9d7	2026-12-31T08:54:44.984Z
 @tamagui/build	2ea5666c82	2026-11-27T08:52:51Z
 @tannin/sprintf	6524ffde2d	2026-11-27T08:52:51Z
 @tanstack/ai-event-client	845d7d0f5a	2026-11-30T12:07:57Z
@@ -3216,7 +3216,7 @@ android-string-resource	8faa8c5798	2026-11-27T08:52:51Z
 angular-auth-oidc-client	5c4e8e453b	2026-12-20T08:56:58.801Z
 angular-calendar	3df811fdbe	2026-11-29T01:35:38Z
 angular-draggable-droppable	ab5451b5d1	2026-11-27T08:52:51Z
-angular-eslint	ab8bf5a7e3	2026-12-28T12:44:27.307Z
+angular-eslint	4ea88138b2	2026-12-31T08:42:23.607Z
 angular-expressions	45e92f02fa	2026-11-27T08:52:51Z
 angular-fusioncharts	db20a940e3	2026-11-27T08:52:51Z
 angular-gridster2	65e3c9bf6a	2026-12-26T23:10:32.835Z
@@ -3274,7 +3274,7 @@ apollo3-cache-persist	fe458c28da	2026-11-27T08:52:51Z
 app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
-appium-remote-debugger	53032cc3c3	2026-12-31T04:41:25.793Z
+appium-remote-debugger	c0dbbd47e9	2026-12-31T08:35:22.552Z
 appium-uiautomator2-server	16dc107553	2026-12-30T12:07:05.999Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
@@ -3591,7 +3591,7 @@ builder-util	1430b92a96	2026-12-18T18:07:13.631Z
 buildkite-test-collector	0167ef30e0	2026-12-24T00:48:12.219Z
 builtin-status-codes	ada7a57f4e	2026-11-27T18:37:23Z
 bull-arena	b69d78c627	2026-11-27T18:37:23Z
-bullmq	8caa3dcb81	2026-12-30T23:35:09.828Z
+bullmq	0e5d2a804d	2026-12-31T07:42:07.884Z
 bundle-require	3939af18b8	2026-11-29T01:35:38Z
 bunyamin	6c1513a85d	2026-11-29T01:35:38Z
 byline	db20a940e3	2026-11-29T01:35:38Z
@@ -4594,7 +4594,7 @@ html-dom-parser	40d512c2cd	2026-12-26T21:47:35.954Z
 html-encoding-sniffer	5fe2261681	2026-11-27T18:37:23Z
 html-loader	08f2dc9b11	2026-11-27T18:37:23Z
 html-react-parser	34f9469421	2026-12-27T19:56:41.566Z
-html-to-image	0f26d2e370	2026-12-30T20:07:39.202Z
+html-to-image	d157caffb3	2026-12-31T08:03:44.119Z
 html-to-json-parser	8ba95b50ef	2026-11-27T18:37:23Z
 html-tokenize	8ba95b50ef	2026-11-29T01:35:38Z
 html-webpack-plugin	bcc46fa3ff	2026-11-27T18:37:23Z
@@ -6497,7 +6497,7 @@ stylelint-webpack-plugin	7b648e9068	2026-11-28T01:43:37Z
 stylis	65df83df6a	2026-11-28T01:43:37Z
 stylus-loader	7ddcafdfaf	2026-12-18T07:37:46.433Z
 sucrase	d2dfbff986	2026-11-28T01:43:37Z
-supabase	17c8245849	2026-12-30T09:59:56.962Z
+supabase	91f2d6b4fc	2026-12-31T09:01:05.303Z
 superagent	d008e9ebf3	2026-11-28T01:43:37Z
 superagent-proxy	ada7a57f4e	2026-11-29T01:35:38Z
 superlock	1771c19517	2026-11-28T01:43:37Z
@@ -6533,7 +6533,7 @@ tailwind-api-utils	8a9376301d	2026-11-28T01:43:37Z
 tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
 tailwindcss	c56ed5e70a	2026-12-09T17:40:28.892Z
-takumi-js	8e49acd146	2026-12-30T22:21:09.403Z
+takumi-js	f7afa6f9d7	2026-12-31T08:54:50.920Z
 takumi-pdf	92be6a693a	2026-12-30T22:23:11.259Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
 tap	08d0acaa3f	2026-12-15T04:26:47.958Z
@@ -6832,7 +6832,7 @@ verdaccio	b6f2984ef5	2026-12-28T09:31:44.983Z
 vfile	cb1f431460	2026-12-30T14:14:44.954Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	c15d9bc922	2026-12-31T03:44:47.570Z
+viem	d213fb491b	2026-12-31T07:53:09.230Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
@@ -6986,7 +6986,7 @@ webpack-config-single-spa-ts	e3a36c98c9	2026-11-28T01:43:37Z
 webpack-core	bb1b390509	2026-11-29T01:35:38Z
 webpack-deadcode-plugin	4af8b3f75a	2026-11-28T01:43:37Z
 webpack-dev-middleware	d6853c98f9	2026-12-29T08:54:59.976Z
-webpack-dev-server	f1637530d9	2026-12-17T06:57:20.445Z
+webpack-dev-server	5c62e0d783	2026-12-31T07:41:42.926Z
 webpack-filter-warnings-plugin	903898807b	2026-11-28T01:43:37Z
 webpack-font-preload-plugin	1a30522974	2026-11-28T01:43:37Z
 webpack-format-messages	246b46aea8	2026-11-28T01:43:37Z

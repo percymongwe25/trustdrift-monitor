@@ -27123,3 +27123,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T08:32:39Z,2026-12-31T07:58:43Z,33.9,@limrun/api,0.110.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T08:32:40Z,2026-12-31T07:35:24Z,57.3,@infisical/cli,0.46.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T08:32:40Z,2026-12-31T08:05:41Z,27.0,windmill-client,1.924.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T09:02:44Z,2026-12-31T08:36:42Z,26.0,@asamuzakjp/dom-selector,10.0.11,OK,line,0,0,,asamuzakjp,False,False,30.1
+2026-12-31T09:02:45Z,2026-12-31T07:44:07Z,78.6,@materializeinc/sql-pretty,26.57.0-dev.0.26230,OK,line,0,0,,def-,False,False,30.1
+2026-12-31T09:02:45Z,2026-12-31T08:26:52Z,35.9,@materializeinc/sql-pretty,26.57.0-dev.0.26231,OK,line,0,0,,def-,False,False,30.1
+2026-12-31T09:02:46Z,2026-12-31T07:41:42Z,81.1,webpack-dev-server,6.5.0,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:48Z,2026-12-31T07:42:07Z,80.7,bullmq,6.9.12,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:49Z,2026-12-31T08:03:44Z,59.1,html-to-image,2.3.100,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:49Z,2026-12-31T07:53:09Z,69.7,viem,0.0.0-pr-6108-818854a,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:51Z,2026-12-31T08:57:19Z,5.5,supabase,3.9.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:51Z,2026-12-31T09:01:05Z,1.8,supabase,4.0.0-next.172,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:53Z,2026-12-31T08:52:50Z,10.0,@supabase/cli-linux-x64,3.9.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:53Z,2026-12-31T08:54:42Z,8.2,@supabase/cli-linux-x64,4.0.0-next.172,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:53Z,2026-12-31T08:41:37Z,21.3,@angular-eslint/bundled-angular-compiler,22.9.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:53Z,2026-12-31T08:41:53Z,21.0,@angular-eslint/eslint-plugin,22.9.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:54Z,2026-12-31T08:41:53Z,21.0,@angular-eslint/eslint-plugin-template,22.9.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:55Z,2026-12-31T08:42:34Z,20.3,@angular-eslint/utils,22.9.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:55Z,2026-12-31T08:41:42Z,21.2,@angular-eslint/template-parser,22.9.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:55Z,2026-12-31T08:42:28Z,20.5,@angular-eslint/builder,22.9.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:56Z,2026-12-31T08:41:58Z,21.0,@angular-eslint/schematics,22.9.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:56Z,2026-12-31T08:42:23Z,20.6,angular-eslint,22.9.1-alpha.11,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:57Z,2026-12-31T08:54:19Z,8.6,@supabase/cli-linux-x64-musl,3.9.0-beta.8,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:57Z,2026-12-31T08:55:13Z,7.7,@supabase/cli-linux-x64-musl,4.0.0-next.172,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:57Z,2026-12-31T08:57:47Z,5.2,@takumi-rs/core,2.26.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:58Z,2026-12-31T08:35:22Z,27.6,appium-remote-debugger,19.3.7,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:58Z,2026-12-31T08:54:44Z,8.2,@takumi-rs/wasm,2.26.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2026-12-31T09:02:58Z,2026-12-31T08:54:50Z,8.1,takumi-js,2.26.2,OK,line,0,0,,GitHub Actions,True,True,30.1
