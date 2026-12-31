@@ -26994,3 +26994,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T00:33:03Z,2026-12-30T23:35:09Z,57.9,bullmq,6.9.11,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T00:33:03Z,2026-12-31T00:08:16Z,24.8,react-window,2.5.8,OK,line,0,0,,brianvaughn,False,False,30.0
 2026-12-31T00:33:03Z,2026-12-31T00:12:29Z,20.6,@upstash/redis,0.0.0-ci.c4cf4e48dc101bcb6102968d57bd45167a440dd9-20261231000756,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T01:02:44Z,2026-12-30T23:43:28Z,79.3,@next/bundle-analyzer,16.6.0-canary.41,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T01:02:45Z,2026-12-31T00:03:49Z,58.9,@discordjs/formatters,1.0.0-dev.1798675320-4235dffa4,OK,line,0,0,,crawl,False,True,30.0
+2026-12-31T01:02:45Z,2026-12-31T00:05:20Z,57.4,@pulumi/docker-build,0.1.0-alpha.1798674143,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T01:02:45Z,2026-12-31T00:21:35Z,41.2,@ckeditor/ckeditor5-image,49.3.3-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-31T01:02:47Z,2026-12-31T00:15:08Z,47.6,@ckeditor/ckeditor5-remove-format,49.3.3-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-31T01:02:47Z,2026-12-31T00:13:47Z,49.0,@ckeditor/ckeditor5-markdown-gfm,49.3.3-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-31T01:02:49Z,2026-12-31T00:14:34Z,48.2,@ckeditor/ckeditor5-easy-image,49.3.3-alpha.0,OK,line,0,0,,CircleCI,True,False,30.0
+2026-12-31T01:02:49Z,2026-12-31T00:14:43Z,48.1,@google/gemini-cli,0.76.0-nightly.20261230.g4b0312ccb,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-31T01:02:52Z,2026-12-31T00:16:20Z,46.5,react-native-audio-api,1.1.0-nightly-e6e93df-20261231,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T01:02:52Z,2026-12-31T00:51:19Z,11.5,@astryxdesign/cli,0.7.37-canary.gac82bc1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T01:02:53Z,2026-12-31T00:28:15Z,34.6,@strapi/logger,0.0.0-next.34eb4370b8ca2eabd707bc86f076c7dd3397a937,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T01:02:54Z,2026-12-31T00:29:38Z,33.3,@strapi/typescript-utils,0.0.0-next.34eb4370b8ca2eabd707bc86f076c7dd3397a937,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T01:02:54Z,2026-12-31T00:05:50Z,57.1,@prismicio/client,7.24.1-pr.527.d94e543,OK,line,0,0,,GitHub Actions,True,True,30.0
+2026-12-31T01:02:54Z,2026-12-31T00:12:11Z,50.7,@prismicio/client,7.24.1-pr.536.1fe6c14,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	fe96be53be	2026-12-28T22:15:36.072Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	a7a51d028f	2026-12-30T23:35:20.178Z
+@astryxdesign/cli	7cd2f9ed59	2026-12-31T00:51:19.763Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	96177c785e	2026-12-30T01:15:11.894Z
+@ckeditor/ckeditor5-easy-image	b5a3b778a8	2026-12-31T00:14:34.447Z
 @ckeditor/ckeditor5-format-painter	b5a3b778a8	2026-12-31T00:15:39.288Z
-@ckeditor/ckeditor5-image	96177c785e	2026-12-30T01:16:38.216Z
-@ckeditor/ckeditor5-markdown-gfm	96177c785e	2026-12-30T01:13:33.436Z
-@ckeditor/ckeditor5-remove-format	96177c785e	2026-12-30T01:15:13.240Z
+@ckeditor/ckeditor5-image	b5a3b778a8	2026-12-31T00:21:35.876Z
+@ckeditor/ckeditor5-markdown-gfm	b5a3b778a8	2026-12-31T00:13:47.899Z
+@ckeditor/ckeditor5-remove-format	b5a3b778a8	2026-12-31T00:15:08.612Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	9b47a0ff21	2026-12-27T18:33:27.689Z
@@ -820,7 +820,7 @@
 @digitalbazaar/http-client	65df83df6a	2026-11-27T05:00:24Z
 @directus/schema	b7239f2d62	2026-11-27T05:00:24Z
 @discord/markdown-wasm	01e4a70ebf	2026-11-27T05:00:24Z
-@discordjs/formatters	50643174d7	2026-12-24T00:04:00.939Z
+@discordjs/formatters	333d022a39	2026-12-31T00:03:49.121Z
 @discourse/lint-configs	914ca935b2	2026-11-27T05:00:24Z
 @discoveryjs/json-ext	f24908651f	2026-11-27T05:00:24Z
 @docusaurus/babel	a96b3abf1c	2026-12-30T03:35:21.045Z
@@ -1071,7 +1071,7 @@
 @google-cloud/sql	fc73175904	2026-12-17T00:12:09.585Z
 @google-cloud/storage	9a8f6e30d7	2026-12-14T20:42:12.393Z
 @google-cloud/tasks	c9a5f3171f	2026-12-17T00:11:49.582Z
-@google/gemini-cli	95517c848b	2026-12-18T01:17:16.983Z
+@google/gemini-cli	b395f0af13	2026-12-31T00:14:43.413Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	52806bc8a5	2026-12-21T14:23:07.110Z
 @grafana/e2e-selectors	690c24095f	2026-12-30T12:20:41.461Z
@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	324dcd63cc	2026-12-21T21:54:34.504Z
 @nevware21/ts-async	3e0ecdd3a7	2026-12-03T14:41:38Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	c0c59632bb	2026-12-29T23:47:13.809Z
+@next/bundle-analyzer	958a2caba6	2026-12-30T23:43:28.884Z
 @next/env	958a2caba6	2026-12-30T23:42:15.165Z
 @next/eslint-plugin-next	958a2caba6	2026-12-30T23:42:24.199Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -1794,7 +1794,7 @@
 @prisma/orm-mongo	3ce025919b	2026-11-28T07:20:42Z
 @prisma/orm-target-mongo	3ce025919b	2026-11-28T07:21:45Z
 @prisma/sqlcommenter	bfedd79991	2026-11-27T08:52:51Z
-@prismicio/client	8eddcc8143	2026-12-30T23:56:36.558Z
+@prismicio/client	f0c9523689	2026-12-31T00:12:11.760Z
 @privy-io/api-types	8246cdd3d5	2026-12-11T16:26:36.348Z
 @privy-io/expo	ac94a4f366	2026-12-18T19:26:26.635Z
 @privy-io/js-sdk-core	1d78bcdd73	2026-12-18T19:25:53.280Z
@@ -1834,7 +1834,7 @@
 @protobufjs/eventemitter	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/fetch	62c215752a	2026-11-27T08:52:51Z
 @protobufjs/path	0fff78a841	2026-11-27T08:52:51Z
-@pulumi/docker-build	0286b3264c	2026-12-30T04:33:35.931Z
+@pulumi/docker-build	842f049f1e	2026-12-31T00:05:20.956Z
 @pushforge/builder	049f1cb6f1	2026-11-27T08:52:51Z
 @qdrant/openapi-typescript-fetch	6abaa09dce	2026-11-27T08:52:51Z
 @quasar/vite-plugin	3de527eb58	2026-11-27T08:52:51Z
@@ -2335,8 +2335,8 @@
 @storybook/tanstack-react	2fe60de2a6	2026-12-28T14:10:34.027Z
 @storybook/test-runner	0a0cd2238f	2026-11-29T01:35:38Z
 @storybook/vue3	da99497c77	2026-12-28T14:09:18.314Z
-@strapi/logger	525e75f5d2	2026-12-30T00:29:16.509Z
-@strapi/typescript-utils	525e75f5d2	2026-12-30T00:28:25.490Z
+@strapi/logger	1524ad83c2	2026-12-31T00:28:15.887Z
+@strapi/typescript-utils	1524ad83c2	2026-12-31T00:29:38.967Z
 @streamdown/math	f24908651f	2026-12-09T10:17:08.730Z
 @streamparser/json	0cc59223bc	2026-11-29T01:35:38Z
 @streetsidesoftware/unindent	612938a9be	2026-11-27T08:52:51Z
@@ -5885,7 +5885,7 @@ react-native	2d86019d07	2026-12-30T04:38:43.951Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
-react-native-audio-api	46486feb35	2026-12-30T00:17:04.938Z
+react-native-audio-api	e656b573e0	2026-12-31T00:16:20.710Z
 react-native-base64	7752b9f2a2	2026-11-28T01:43:37Z
 react-native-builder-bob	3299f1800a	2026-12-20T20:22:32.448Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z
