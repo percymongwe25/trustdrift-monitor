@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	fe96be53be	2026-12-28T22:15:36.072Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	9d6ea110e3	2026-12-31T02:36:15.610Z
+@astryxdesign/cli	a9a152d9c9	2026-12-31T03:38:42.499Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -826,7 +826,7 @@
 @docusaurus/babel	a96b3abf1c	2026-12-30T03:35:21.045Z
 @docusaurus/bundler	a96b3abf1c	2026-12-30T03:34:38.204Z
 @docusaurus/logger	95c86bd01d	2026-12-30T03:34:20.436Z
-@docusaurus/plugin-client-redirects	95c86bd01d	2026-12-30T03:34:53.372Z
+@docusaurus/plugin-client-redirects	269194851f	2026-12-31T03:34:11.833Z
 @docusaurus/plugin-content-blog	95c86bd01d	2026-12-30T03:35:58.281Z
 @docusaurus/plugin-content-docs	95c86bd01d	2026-12-30T03:38:33.666Z
 @docusaurus/plugin-content-pages	95c86bd01d	2026-12-30T03:36:48.337Z
@@ -6832,7 +6832,7 @@ verdaccio	b6f2984ef5	2026-12-28T09:31:44.983Z
 vfile	cb1f431460	2026-12-30T14:14:44.954Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	a48c683560	2026-12-31T03:25:46.983Z
+viem	c15d9bc922	2026-12-31T03:44:47.570Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

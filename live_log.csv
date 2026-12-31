@@ -27039,3 +27039,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T04:02:54Z,2026-12-31T03:28:46Z,34.1,@atlaskit/css,1.1.15,OK,line,0,0,,GitHub Actions,True,False,30.1
 2026-12-31T04:02:55Z,2026-12-31T02:47:31Z,75.4,@renovatebot/base-image,14.27.5,OK,line,0,0,,GitHub Actions,True,True,30.1
 2026-12-31T04:02:55Z,2026-12-31T03:29:20Z,33.6,@atlaskit/primitives,23.3.0,OK,line,0,0,,GitHub Actions,True,False,30.1
+2026-12-31T04:32:58Z,2026-12-31T03:38:42Z,54.3,@astryxdesign/cli,0.7.37-canary.gcb86ad8,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-31T04:33:00Z,2026-12-31T03:34:11Z,58.8,@docusaurus/plugin-client-redirects,4.0.0-canary-7330-bcf8972,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-31T04:33:01Z,2026-12-31T03:44:47Z,48.2,viem,0.0.0-pr-6105-ff67eb5,OK,line,0,0,,GitHub Actions,True,True,30.2
