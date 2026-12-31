@@ -27378,3 +27378,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T23:15:14Z,2026-12-31T22:33:09Z,42.1,@astrojs/react,7.1.13,OK,line,0,0,,GitHub Actions,True,True,12.8
 2026-12-31T23:15:15Z,2026-12-31T22:34:50Z,40.4,@astrojs/runtime,0.1.9,OK,line,0,0,,GitHub Actions,True,True,12.8
 2026-12-31T23:15:15Z,2026-12-31T22:05:10Z,70.1,babel-plugin-relay,0.0.0-main-a387b1fe,OK,line,0,0,,GitHub Actions,True,True,12.8
+2026-12-31T23:32:42Z,2026-12-31T22:35:49Z,56.9,@astryxdesign/cli,0.7.37-canary.gf4b8f4d,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-31T23:32:44Z,2026-12-31T22:58:41Z,34.1,eslint-plugin-jest,29.18.16,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-31T23:32:45Z,2026-12-31T22:50:14Z,42.5,electron,46.0.0-beta.9,OK,line,0,0,,electron-nightly,False,False,17.5
+2026-12-31T23:32:46Z,2026-12-31T23:02:41Z,30.1,viem,0.0.0-pr-6122-f8ca02b,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-31T23:32:46Z,2026-12-31T23:15:06Z,17.7,viem,0.0.0-aaba35a0e0b320a65d6375cefcdc5f4fbb4335c1,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-31T23:32:46Z,2026-12-31T23:30:41Z,2.1,viem,0.0.0-7b5b0b09d40f1047eb92cc57c3a62d21ef36e89e,OK,line,0,0,,GitHub Actions,True,True,17.5
