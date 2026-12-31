@@ -27322,3 +27322,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T17:02:39Z,2026-12-31T15:44:54Z,77.8,@astrojs/react,7.1.12,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-31T17:02:40Z,2026-12-31T16:30:14Z,32.4,vue-component-meta,4.0.0-alpha.22,OK,line,0,0,,GitHub Actions,True,True,29.9
 2026-12-31T17:02:41Z,2026-12-31T16:34:29Z,28.2,@sanity/cli,8.45.4,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T17:32:46Z,2026-12-31T16:34:58Z,57.8,@materializeinc/sql-pretty,26.57.0-dev.0.26232,OK,line,0,0,,def-,False,False,30.1
+2026-12-31T17:32:46Z,2026-12-31T17:19:14Z,13.5,@materializeinc/sql-pretty,26.57.0-dev.0.26233,OK,line,0,0,,def-,False,False,30.1
