@@ -27026,3 +27026,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T03:02:43Z,2026-12-31T01:33:09Z,89.6,@astryxdesign/cli,0.7.37-canary.gba44c7f,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T03:02:43Z,2026-12-31T02:36:15Z,26.5,@astryxdesign/cli,0.7.37-canary.g6dff202,OK,line,0,0,,GitHub Actions,True,True,30.0
 2026-12-31T03:02:46Z,2026-12-31T02:24:46Z,38.0,@angular/fire,22.0.1-canary.20261231021140.sha-a2c31fc,OK,line,0,0,,google-wombot,False,False,30.0
+2026-12-31T03:32:39Z,2026-12-31T02:42:08Z,50.5,@materializeinc/sql-pretty,26.57.0-dev.0.26227,OK,line,0,0,,def-,False,False,29.9
+2026-12-31T03:32:40Z,2026-12-31T03:02:48Z,29.9,viem,0.0.0-pr-6105-d6d589e,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T03:32:40Z,2026-12-31T03:03:50Z,28.8,viem,0.0.0-pr-6106-71cbfcb,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T03:32:40Z,2026-12-31T03:25:46Z,6.9,viem,0.0.0-pr-6105-b015445,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T03:32:42Z,2026-12-31T02:39:24Z,53.3,@lexical/markdown,0.54.1-nightly.20261231.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T03:32:43Z,2026-12-31T02:39:20Z,53.4,@lexical/react,0.54.1-nightly.20261231.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2026-12-31T03:32:45Z,2026-12-31T02:24:51Z,67.9,hyperframes,0.10.84,OK,line,0,0,,GitHub Actions,True,True,29.9
