@@ -825,7 +825,7 @@
 @discoveryjs/json-ext	f24908651f	2026-11-27T05:00:24Z
 @docusaurus/babel	a96b3abf1c	2026-12-30T03:35:21.045Z
 @docusaurus/bundler	a96b3abf1c	2026-12-30T03:34:38.204Z
-@docusaurus/logger	95c86bd01d	2026-12-30T03:34:20.436Z
+@docusaurus/logger	269194851f	2026-12-31T03:33:34.873Z
 @docusaurus/plugin-client-redirects	269194851f	2026-12-31T03:34:11.833Z
 @docusaurus/plugin-content-blog	95c86bd01d	2026-12-30T03:35:58.281Z
 @docusaurus/plugin-content-docs	95c86bd01d	2026-12-30T03:38:33.666Z
@@ -1869,11 +1869,11 @@
 @react-native-community/netinfo	213c1f190a	2026-12-29T22:15:00.665Z
 @react-native-community/template	84f432ed93	2026-11-27T08:52:51Z
 @react-native-masked-view/masked-view	35a3e69dd0	2026-11-27T08:52:51Z
-@react-native/asset-utils	585b5ab9af	2026-12-30T04:24:36.325Z
+@react-native/asset-utils	ae5cb63574	2026-12-31T04:40:02.322Z
 @react-native/assets-registry	6cc27ea75a	2026-12-07T12:48:48Z
-@react-native/babel-plugin-codegen	a68cf4d816	2026-12-30T04:25:10.407Z
+@react-native/babel-plugin-codegen	955a95736c	2026-12-31T04:40:05.342Z
 @react-native/babel-preset	a68cf4d816	2026-12-30T04:25:40.423Z
-@react-native/codegen	a68cf4d816	2026-12-30T04:25:21.672Z
+@react-native/codegen	955a95736c	2026-12-31T04:41:19.594Z
 @react-native/community-cli-plugin	a68cf4d816	2026-12-30T04:24:13.631Z
 @react-native/debugger-frontend	a68cf4d816	2026-12-30T04:27:53.333Z
 @react-native/debugger-shell	2e82217d5b	2026-12-30T04:24:05.040Z
@@ -1881,8 +1881,8 @@
 @react-native/eslint-config	a68cf4d816	2026-12-30T04:24:13.070Z
 @react-native/eslint-plugin	a68cf4d816	2026-12-30T04:25:36.940Z
 @react-native/gradle-plugin	a68cf4d816	2026-12-30T04:25:16.529Z
-@react-native/jest-preset	3dca06b51a	2026-12-30T04:27:20.655Z
-@react-native/js-polyfills	a68cf4d816	2026-12-30T04:25:36.934Z
+@react-native/jest-preset	191f7ee50c	2026-12-31T04:42:18.014Z
+@react-native/js-polyfills	955a95736c	2026-12-31T04:41:33.891Z
 @react-native/metro-babel-transformer	a68cf4d816	2026-12-30T04:24:53.842Z
 @react-native/metro-config	a68cf4d816	2026-12-30T04:25:24.361Z
 @react-native/normalize-color	1acd5deb30	2026-11-27T08:52:51Z
@@ -4167,7 +4167,7 @@ eslint-plugin-no-null	63498e83a9	2026-11-27T18:37:23Z
 eslint-plugin-no-only-tests	938d55a48c	2026-11-27T18:37:23Z
 eslint-plugin-no-unsanitized	390c70291b	2026-11-27T18:37:23Z
 eslint-plugin-office-addins	bb435e0ee3	2026-11-27T18:37:23Z
-eslint-plugin-perfectionist	1db7ddbd70	2026-11-27T18:37:23Z
+eslint-plugin-perfectionist	93add53ef0	2026-12-31T04:34:16.464Z
 eslint-plugin-pii	63498e83a9	2026-11-27T18:37:23Z
 eslint-plugin-playwright	aca0c5fa90	2026-12-14T18:47:00.681Z
 eslint-plugin-pnpm	845be22990	2026-12-22T13:09:06.359Z

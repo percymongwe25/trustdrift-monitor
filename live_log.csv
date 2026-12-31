@@ -27042,3 +27042,10 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T04:32:58Z,2026-12-31T03:38:42Z,54.3,@astryxdesign/cli,0.7.37-canary.gcb86ad8,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-31T04:33:00Z,2026-12-31T03:34:11Z,58.8,@docusaurus/plugin-client-redirects,4.0.0-canary-7330-bcf8972,OK,line,0,0,,GitHub Actions,True,True,30.2
 2026-12-31T04:33:01Z,2026-12-31T03:44:47Z,48.2,viem,0.0.0-pr-6105-ff67eb5,OK,line,0,0,,GitHub Actions,True,True,30.2
+2026-12-31T05:02:44Z,2026-12-31T04:41:19Z,21.4,@react-native/codegen,0.90.0-nightly-20261231-200393e31,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T05:02:45Z,2026-12-31T04:41:33Z,21.2,@react-native/js-polyfills,0.90.0-nightly-20261231-200393e31,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T05:02:45Z,2026-12-31T04:40:05Z,22.7,@react-native/babel-plugin-codegen,0.90.0-nightly-20261231-200393e31,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T05:02:45Z,2026-12-31T04:40:02Z,22.7,@react-native/asset-utils,0.90.0-nightly-20261231-200393e31,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T05:02:46Z,2026-12-31T04:42:18Z,20.5,@react-native/jest-preset,0.90.0-nightly-20261231-200393e31,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T05:02:46Z,2026-12-31T04:34:16Z,28.5,eslint-plugin-perfectionist,5.15.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2026-12-31T05:02:46Z,2026-12-31T03:33:34Z,89.2,@docusaurus/logger,4.0.0-canary-7330-bcf8972,OK,line,0,0,,GitHub Actions,True,True,29.8
