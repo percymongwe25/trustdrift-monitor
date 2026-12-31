@@ -27326,3 +27326,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T17:32:46Z,2026-12-31T17:19:14Z,13.5,@materializeinc/sql-pretty,26.57.0-dev.0.26233,OK,line,0,0,,def-,False,False,30.1
 2026-12-31T17:45:10Z,2026-12-31T17:39:38Z,5.5,@supabase/cli-linux-x64,3.9.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,12.4
 2026-12-31T17:45:10Z,2026-12-31T17:40:59Z,4.2,@supabase/cli-linux-x64,4.0.0-next.173,OK,line,0,0,,GitHub Actions,True,True,12.4
+2026-12-31T18:02:39Z,2026-12-31T17:39:40Z,23.0,@supabase/cli-linux-x64-musl,3.9.0-beta.9,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-31T18:02:39Z,2026-12-31T17:44:03Z,18.6,@supabase/cli-linux-x64-musl,4.0.0-next.173,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-31T18:02:40Z,2026-12-31T17:02:46Z,59.9,tslog,5.5.2,OK,line,0,0,,eterehov,False,False,17.5
+2026-12-31T18:02:40Z,2026-12-31T17:06:58Z,55.7,tslog,4.11.1,OK,line,0,0,,eterehov,False,False,17.5
+2026-12-31T18:02:41Z,2026-12-31T17:21:44Z,40.9,@base44/sdk,0.8.77,OK,line,0,0,,GitHub Actions,True,True,17.5
+2026-12-31T18:02:41Z,2026-12-31T17:45:25Z,17.3,markdown-exit,2.3.0,OK,line,0,0,,serkodev,False,False,17.5
