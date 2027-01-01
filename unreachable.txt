@@ -1,5 +1,4 @@
 fb-watchman
-@supabase/auth-js
 color
 json-schema-to-ts
 fast-string-truncated-width
@@ -36,7 +35,6 @@ atomic-sleep
 babel-plugin-polyfill-corejs2
 @babel/plugin-transform-class-properties
 react-hook-form
-arrify
 @babel/plugin-transform-regenerator
 @babel/plugin-transform-template-literals
 @aws-sdk/util-endpoints
@@ -106,5 +104,17 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-strtok3
-@bramus/specificity
+memfs
+node-gyp
+@deepseek-ai/dsh-client-ui-open-in-app
+ngx-cookie-service
+babel-extract-comments
+addons-scanner-utils
+@types/accept-language-parser
+@turnkey/http
+github-markdown-css
+cookie-session
+@percy/cli
+@deepseek-ai/dsh-working-directory
+@deepseek-ai/dsh-agent-preset
+nice-grpc-client-middleware-retry

@@ -27754,3 +27754,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T11:32:52Z,2027-01-01T10:18:00Z,74.9,@deepseek-ai/dsh-client-ui-schedule,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
 2027-01-01T11:32:52Z,2027-01-01T10:12:35Z,80.3,@deepseek-ai/dsh-session-reference,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
 2027-01-01T11:32:52Z,2027-01-01T10:10:42Z,82.2,@deepseek-ai/dsh-schedule,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T12:02:59Z,2027-01-01T11:32:53Z,30.1,@csstools/selector-specificity,6.0.2,OK,overall,0,0,,romainmenke,False,False,30.1
+2027-01-01T12:02:59Z,2027-01-01T10:14:57Z,108.0,@deepseek-ai/dsh-client-ui-approval,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.1
+2027-01-01T12:02:59Z,2027-01-01T10:11:21Z,111.6,@deepseek-ai/dsh-sdk-jsonrpc-server,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.1
+2027-01-01T12:03:00Z,2027-01-01T10:13:33Z,109.4,@deepseek-ai/dsh-client-file-upload,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.1
