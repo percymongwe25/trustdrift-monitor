@@ -4147,7 +4147,7 @@ eslint-plugin-html	a92627931f	2026-11-27T18:37:23Z
 eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
-eslint-plugin-jest	edccbe9d3b	2027-01-01T03:11:44.719Z
+eslint-plugin-jest	c3eb8560ed	2027-01-01T21:23:36.731Z
 eslint-plugin-jest-dom	7102fedac5	2026-12-31T23:49:04.805Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -5939,7 +5939,7 @@ react-redux	5b7d65fd9a	2026-12-31T18:05:19.201Z
 react-refresh	74c3b7a638	2026-12-22T16:20:34.382Z
 react-refresh-typescript	45af723e65	2026-11-29T01:35:38Z
 react-render-to-markdown	d129ba4521	2026-11-28T01:43:37Z
-react-resizable-panels	ca80560663	2026-12-28T20:33:31.385Z
+react-resizable-panels	cfd907cbe8	2027-01-01T21:26:32.820Z
 react-resize-detector	a5e08a6763	2026-12-17T07:40:15.562Z
 react-responsive	db4f061181	2026-11-29T01:35:38Z
 react-responsive-carousel	2999df319e	2026-11-28T01:43:37Z
