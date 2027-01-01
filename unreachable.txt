@@ -1,5 +1,10 @@
+fb-watchman
+@supabase/auth-js
+color
 json-schema-to-ts
 fast-string-truncated-width
+fast-string-width
+reflect-metadata
 rrweb-cssom
 effect
 mdast-util-mdx-jsx
@@ -33,7 +38,9 @@ babel-plugin-polyfill-corejs2
 react-hook-form
 arrify
 @babel/plugin-transform-regenerator
+@babel/plugin-transform-template-literals
 @aws-sdk/util-endpoints
+@typescript/typescript-linux-x64
 @webassemblyjs/helper-api-error
 @webassemblyjs/wast-printer
 resolve-cwd
@@ -71,6 +78,7 @@ style-to-js
 v8-to-istanbul
 @types/esrecurse
 @aws-crypto/sha256-js
+@oxc-resolver/binding-linux-x64-gnu
 @tailwindcss/postcss
 co
 @tootallnate/once
@@ -98,16 +106,5 @@ cluster-key-slot
 @polka/url
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
-memfs
-@octokit/endpoint
-hoist-non-react-statics
-@babel/plugin-transform-modules-umd
-node-gyp
+strtok3
 @bramus/specificity
-w3c-keyname
-@aws-sdk/util-user-agent-browser
-stylehacks
-buildcheck
-goober
-@types/http-proxy
-@better-auth/core
