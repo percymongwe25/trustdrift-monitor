@@ -27800,3 +27800,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T15:30:47Z,2027-01-01T15:10:37Z,20.2,minimizer-webpack-plugin,5.17.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T15:30:47Z,2027-01-01T15:22:05Z,8.7,http-message-signatures,1.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T15:30:47Z,2027-01-01T15:28:37Z,2.2,http-message-signatures,2.0.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T16:02:55Z,2027-01-01T15:37:45Z,25.2,@astryxdesign/cli,0.7.37-canary.g882f9ff,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T16:02:56Z,2027-01-01T15:45:03Z,17.9,upath2,4.0.2,OK,overall,0,0,,bluelovers,False,False,30.0
+2027-01-01T16:02:56Z,2027-01-01T15:33:18Z,29.6,@jetstreamapp/soql-parser-js,8.1.7,OK,line,0,0,,GitHub Actions,True,True,30.0
