@@ -27384,3 +27384,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2026-12-31T23:32:46Z,2026-12-31T23:02:41Z,30.1,viem,0.0.0-pr-6122-f8ca02b,OK,line,0,0,,GitHub Actions,True,True,17.5
 2026-12-31T23:32:46Z,2026-12-31T23:15:06Z,17.7,viem,0.0.0-aaba35a0e0b320a65d6375cefcdc5f4fbb4335c1,OK,line,0,0,,GitHub Actions,True,True,17.5
 2026-12-31T23:32:46Z,2026-12-31T23:30:41Z,2.1,viem,0.0.0-7b5b0b09d40f1047eb92cc57c3a62d21ef36e89e,OK,line,0,0,,GitHub Actions,True,True,17.5
+2027-01-01T00:02:39Z,2026-12-31T23:43:55Z,18.7,@next/env,16.6.0-canary.42,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T00:02:39Z,2026-12-31T23:43:44Z,18.9,@next/eslint-plugin-next,16.6.0-canary.42,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T00:02:40Z,2026-12-31T23:44:28Z,18.2,eslint-config-next,16.6.0-canary.42,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T00:02:41Z,2026-12-31T23:49:04Z,13.6,eslint-plugin-jest-dom,5.12.8,OK,line,0,0,,GitHub Actions,True,True,30.0

@@ -1548,8 +1548,8 @@
 @nevware21/ts-async	69ec026f6f	2026-12-31T01:57:22.544Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	958a2caba6	2026-12-30T23:43:28.884Z
-@next/env	958a2caba6	2026-12-30T23:42:15.165Z
-@next/eslint-plugin-next	958a2caba6	2026-12-30T23:42:24.199Z
+@next/env	7d0ad61b76	2026-12-31T23:43:55.888Z
+@next/eslint-plugin-next	7d0ad61b76	2026-12-31T23:43:44.088Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	958a2caba6	2026-12-30T23:42:49.104Z
+eslint-config-next	7d0ad61b76	2026-12-31T23:44:28.974Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
@@ -4148,7 +4148,7 @@ eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
 eslint-plugin-jest	006964678c	2026-12-31T22:58:41.082Z
-eslint-plugin-jest-dom	2ca44861c8	2026-12-28T19:12:34.318Z
+eslint-plugin-jest-dom	7102fedac5	2026-12-31T23:49:04.805Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
 eslint-plugin-jsdoc	f11cfb930a	2026-12-31T13:33:25.922Z
