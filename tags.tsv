@@ -1191,7 +1191,7 @@
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
 @iobroker/js-controller-common-db	b17975890b	2026-11-27T16:23:08Z
-@ionic/angular	9f7572c78f	2026-12-31T15:21:16.828Z
+@ionic/angular	38a5116937	2027-01-01T06:15:28.784Z
 @ionic/angular-toolkit	816c1fcfdd	2026-11-27T05:00:24Z
 @ionic/cli-framework	f17d848795	2026-11-27T05:00:24Z
 @ionic/cli-framework-output	0ae21a35e8	2026-11-27T05:00:24Z
@@ -1607,8 +1607,8 @@
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
-@oclif/plugin-plugins	910d455519	2027-01-01T02:26:11.974Z
-@oclif/plugin-update	497092724c	2027-01-01T02:47:30.294Z
+@oclif/plugin-plugins	79d00ba045	2027-01-01T05:21:32.382Z
+@oclif/plugin-update	1a94733b8f	2027-01-01T05:47:33.886Z
 @oclif/test	aa16173b23	2026-11-27T05:00:24Z
 @octokit/auth-action	470ddfb862	2026-11-29T01:35:38Z
 @octokit/auth-token	d116c77fe0	2026-11-27T05:00:24Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	15ed894fa6	2026-12-30T16:56:34.218Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	8d317ee5c5	2026-12-31T13:32:25.859Z
+@renovatebot/base-image	21cf639fb0	2027-01-01T05:44:50.217Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -2136,7 +2136,7 @@
 @shanghaikid/parquetjs	dac7ca7c61	2026-11-29T01:35:38Z
 @shikijs/markdown-it	27ddef7f2b	2026-12-29T03:06:28.745Z
 @shopify/admin-api-client	8ba95b50ef	2026-11-27T08:52:51Z
-@shopify/cli	5f82e78cf9	2026-12-31T06:19:06.254Z
+@shopify/cli	0c3e83d486	2027-01-01T06:22:28.332Z
 @shopify/eslint-plugin	2c218eebda	2026-11-29T01:35:38Z
 @shopify/graphql-client	8ba95b50ef	2026-11-27T08:52:51Z
 @shopify/liquid-html-parser	6cea8f700e	2026-12-14T19:30:52.950Z
@@ -3216,7 +3216,7 @@ android-string-resource	8faa8c5798	2026-11-27T08:52:51Z
 angular-auth-oidc-client	5c4e8e453b	2026-12-20T08:56:58.801Z
 angular-calendar	3df811fdbe	2026-11-29T01:35:38Z
 angular-draggable-droppable	ab5451b5d1	2026-11-27T08:52:51Z
-angular-eslint	781416dcde	2027-01-01T04:24:31.827Z
+angular-eslint	9b24a225bf	2027-01-01T06:11:01.357Z
 angular-expressions	45e92f02fa	2026-11-27T08:52:51Z
 angular-fusioncharts	db20a940e3	2026-11-27T08:52:51Z
 angular-gridster2	65e3c9bf6a	2026-12-26T23:10:32.835Z
@@ -4876,7 +4876,7 @@ json-rules-engine	0aa8ffd660	2026-11-27T18:37:23Z
 json-schema	c2f7a112b8	2026-11-27T18:37:23Z
 json-schema-compare	7752b9f2a2	2026-11-27T18:37:23Z
 json-schema-deref-sync	6737dd0b51	2026-11-27T18:37:23Z
-json-schema-faker	180b334e1a	2026-11-27T18:37:23Z
+json-schema-faker	6919011d79	2027-01-01T06:01:40.616Z
 json-schema-library	9e0203d86c	2026-11-27T18:37:23Z
 json-schema-migrate	db5dc263a3	2026-11-27T18:37:23Z
 json-schema-ref-resolver	1e2a2dc6ff	2026-12-06T22:19:27Z
@@ -6844,7 +6844,7 @@ vite-plugin-babel	8f3fa6c687	2026-11-28T01:43:37Z
 vite-plugin-babel-macros	e1f5b0ca88	2026-11-28T01:43:37Z
 vite-plugin-checker	d2b2d3d4c6	2026-12-25T12:51:57.841Z
 vite-plugin-compression	d55890442d	2026-11-29T01:35:38Z
-vite-plugin-compression2	6ffb8561d9	2026-11-28T01:43:37Z
+vite-plugin-compression2	b1f6642275	2027-01-01T05:07:49.644Z
 vite-plugin-dts	d7682d3862	2026-11-28T01:43:37Z
 vite-plugin-eslint	2a6bcb38bf	2026-11-28T01:43:37Z
 vite-plugin-eslint2	8795968f77	2026-12-30T07:54:04.896Z
