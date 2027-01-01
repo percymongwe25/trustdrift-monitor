@@ -27850,3 +27850,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T19:02:44Z,2027-01-01T18:07:48Z,54.9,@kubb/plugin-client,6.10.0-canary.20270101T180314,OK,line,0,0,,GitHub Actions,True,True,29.7
 2027-01-01T19:02:44Z,2027-01-01T18:44:53Z,17.9,@kubb/plugin-client,6.10.0-canary.20270101T184255,OK,line,0,0,,GitHub Actions,True,True,29.7
 2027-01-01T19:02:45Z,2027-01-01T18:56:52Z,5.9,viem,0.0.0-pr-6126-c358861,OK,line,0,0,,GitHub Actions,True,True,29.7
+2027-01-01T19:33:00Z,2027-01-01T19:00:39Z,32.4,js-yaml,4.4.0,OK,line,3,0,publisher_new,GitHub Actions,True,True,30.0
+2027-01-01T19:33:00Z,2027-01-01T19:09:47Z,23.2,browserslist,4.30.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T19:33:01Z,2027-01-01T19:27:15Z,5.8,webpack-dev-middleware,8.10.1,OK,line,0,0,,GitHub Actions,True,True,30.0
