@@ -1383,7 +1383,7 @@
 @mdit/plugin-alert	6296925495	2026-11-27T05:00:24Z
 @mdx-js/loader	1e7e0980f0	2026-12-30T12:10:44.773Z
 @mdx-js/react	1e7e0980f0	2026-12-30T12:11:40.051Z
-@mdxeditor/editor	579e784d7c	2026-12-31T10:07:13.025Z
+@mdxeditor/editor	acd9feb208	2027-01-01T07:53:41.557Z
 @medplum/fhir-router	7a0b1a58ca	2026-11-27T05:00:24Z
 @medplum/mock	7a0b1a58ca	2026-11-27T05:00:24Z
 @medusajs/api-key	6a4d0e1272	2026-12-31T13:50:49.804Z
@@ -1608,7 +1608,7 @@
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
 @oclif/plugin-plugins	79d00ba045	2027-01-01T05:21:32.382Z
-@oclif/plugin-update	1a94733b8f	2027-01-01T05:47:33.886Z
+@oclif/plugin-update	711776a319	2027-01-01T08:48:00.652Z
 @oclif/test	aa16173b23	2026-11-27T05:00:24Z
 @octokit/auth-action	470ddfb862	2026-11-29T01:35:38Z
 @octokit/auth-token	d116c77fe0	2026-11-27T05:00:24Z

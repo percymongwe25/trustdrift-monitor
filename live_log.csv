@@ -27633,3 +27633,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T08:32:44Z,2027-01-01T07:22:01Z,70.7,angular-eslint,22.9.1,OK,line,0,0,,GitHub Actions,True,True,29.9
 2027-01-01T08:32:44Z,2027-01-01T07:28:35Z,64.1,angular-eslint,22.9.2-alpha.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2027-01-01T08:32:44Z,2027-01-01T07:11:09Z,81.6,groq,7.2.0-next.117,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T09:02:41Z,2027-01-01T07:53:41Z,69.0,@mdxeditor/editor,5.1.2,OK,line,0,0,,GitHub Actions,True,True,30.1
+2027-01-01T09:02:43Z,2027-01-01T08:48:00Z,14.7,@oclif/plugin-update,5.0.24,OK,line,0,0,,GitHub Actions,True,True,30.1
