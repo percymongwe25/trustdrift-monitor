@@ -27825,3 +27825,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T17:32:40Z,2027-01-01T17:14:49Z,17.8,@prismicio/client,7.24.1-pr.537.fff1b4d,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T17:32:40Z,2027-01-01T17:17:06Z,15.6,@prismicio/client,7.24.1-canary.9716377,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T17:32:42Z,2027-01-01T17:09:15Z,23.5,node-telegram-bot-api,2.5.2,OK,line,0,0,,yagop,False,False,30.0
+2027-01-01T18:02:40Z,2027-01-01T17:30:27Z,32.2,js-yaml,5.7.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T18:02:41Z,2027-01-01T17:40:12Z,22.5,postgres-bytea,3.0.2,OK,overall,0,0,,bendrucker,False,False,30.0
+2027-01-01T18:02:41Z,2027-01-01T17:34:15Z,28.4,nth-check,3.0.2,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T18:02:41Z,2027-01-01T17:59:27Z,3.2,turbo,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T18:02:42Z,2027-01-01T17:57:56Z,4.8,@turbo/linux-64,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T18:02:43Z,2027-01-01T17:35:05Z,27.6,encoding-sniffer,1.0.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T18:02:43Z,2027-01-01T16:24:28Z,98.2,@clerk/react-router,3.7.25-canary.v20270101161823,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T18:02:43Z,2027-01-01T17:48:03Z,14.7,json-schema-to-typescript,19.0.0-rc.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T18:02:45Z,2027-01-01T17:58:01Z,4.7,@turbo/linux-arm64,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T18:02:45Z,2027-01-01T16:43:21Z,79.4,mssql,12.8.10,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T18:02:45Z,2027-01-01T17:58:12Z,4.6,eslint-plugin-turbo,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
