@@ -531,7 +531,7 @@
 @clerc/plugin-completions	202f4136e3	2026-12-28T11:29:52.264Z
 @clerc/plugin-help	551f503d8e	2026-11-29T01:35:38Z
 @clerc/plugin-version	551f503d8e	2026-11-27T05:00:24Z
-@clerk/react	75377b2b23	2026-12-18T22:43:48.866Z
+@clerk/react	5bd7ec3dcc	2027-01-01T16:25:00.319Z
 @clerk/react-router	0107251888	2026-12-18T22:44:10.216Z
 @clerk/themes	06930eef4f	2026-11-29T01:35:38Z
 @clerk/vue	efdfbbccd7	2026-11-27T20:07:49Z
@@ -4550,7 +4550,7 @@ hast-util-is-event-handler	246b46aea8	2026-11-27T18:37:23Z
 hast-util-parse-selector	1e2a2dc6ff	2026-11-29T01:35:38Z
 hast-util-phrasing	246b46aea8	2026-11-27T18:37:23Z
 hast-util-raw	ffc851cb52	2026-12-05T13:19:05Z
-hast-util-sanitize	d1e793fb35	2026-11-27T18:37:23Z
+hast-util-sanitize	3939af18b8	2027-01-01T16:15:37.232Z
 hast-util-select	5fe2261681	2026-12-05T14:26:51Z
 hast-util-to-estree	948ec9dbaa	2026-12-05T14:10:05Z
 hast-util-to-html	2b5899a171	2026-11-27T18:37:23Z
@@ -4618,7 +4618,7 @@ http-post-message	b3a51962bf	2026-11-27T18:37:23Z
 http-proxy	3819b69441	2026-11-27T18:37:23Z
 http-proxy-3	3de527eb58	2026-11-27T18:37:23Z
 http-proxy-agent	62ccbc88dc	2026-12-26T10:11:25.598Z
-http-proxy-middleware	da205a7191	2026-11-27T18:37:23Z
+http-proxy-middleware	b6c4f03b74	2027-01-01T16:03:39.948Z
 http-proxy-node16	e1f5b0ca88	2026-11-27T18:37:23Z
 http-reasons	32e66ce198	2026-11-27T18:37:23Z
 http-response-object	d6a3a85be4	2026-11-27T18:37:23Z
