@@ -503,7 +503,7 @@
 @cedarjs/router	dfad07b488	2026-11-27T05:00:24Z
 @cedarjs/web-server	e39b591e66	2026-11-27T05:00:24Z
 @cesium/core	43b379714c	2026-12-02T22:40:54Z
-@cfworker/json-schema	11013b3dd1	2026-12-31T18:28:37.624Z
+@cfworker/json-schema	598afe9232	2027-01-01T14:24:06.349Z
 @chakra-ui/css-reset	03933ce8e5	2026-11-27T05:00:24Z
 @chakra-ui/image	f4bc1384e0	2026-11-27T05:00:24Z
 @chakra-ui/menu	9bb4db84ca	2026-11-27T05:00:24Z
@@ -1186,7 +1186,7 @@
 @internationalized/date	6f697b876d	2026-11-27T05:00:24Z
 @internationalized/string	8948ca8eb0	2026-11-27T05:00:24Z
 @intlify/eslint-plugin-vue-i18n	08a8fa8463	2026-11-27T05:00:24Z
-@intlify/unplugin-vue-i18n	06ab0f79ea	2026-12-28T02:40:55.945Z
+@intlify/unplugin-vue-i18n	18b6820fcf	2027-01-01T14:00:44.979Z
 @intlify/vue-devtools	df487f63d8	2026-11-27T05:00:24Z
 @intlify/vue-i18n-extensions	797e5869a2	2026-11-27T05:00:24Z
 @inversifyjs/plugin	9bd3d15123	2026-12-04T19:27:21Z
@@ -1641,7 +1641,7 @@
 @openapi-contrib/openapi-schema-to-json-schema	64796b076e	2026-11-28T09:41:03Z
 @openapi-spec/router	69ec026f6f	2026-11-28T09:41:03Z
 @opencensus/propagation-b3	32e66ce198	2026-11-29T01:35:38Z
-@openclaw/brave-plugin	c4b3c47187	2027-01-01T11:26:02.072Z
+@openclaw/brave-plugin	4b8e75da16	2027-01-01T15:01:16.658Z
 @openclaw/proxyline	830ff5fb74	2026-12-22T22:10:29.985Z
 @opendocsg/pdf2md	0aa0e0fd6e	2026-12-07T03:03:30Z
 @openfeature/core	0fc5e6edb5	2026-11-27T05:00:24Z
@@ -1738,7 +1738,7 @@
 @plasmohq/consolidate	3871819c75	2026-11-27T05:00:24Z
 @plasmohq/init	3e0ecdd3a7	2026-11-29T01:35:38Z
 @platejs/date	5cbc3c5e7c	2026-11-27T05:00:24Z
-@platejs/markdown	25cd8dd73e	2026-12-16T12:12:08.244Z
+@platejs/markdown	d63a64dc5b	2027-01-01T14:33:28.058Z
 @platejs/math	3cd04985c9	2026-12-21T14:07:07.432Z
 @playwright/cli	abbe575b67	2026-12-17T23:35:03.346Z
 @playwright/test	086cf93c24	2027-01-01T05:18:20.899Z
@@ -3010,7 +3010,7 @@
 @vltpkg/git	3708ae22d3	2026-12-17T03:38:41.099Z
 @vltpkg/promise-spawn	3708ae22d3	2026-12-17T03:38:23.002Z
 @void/isr	a4293421f1	2026-11-27T08:52:51Z
-@volar/kit	9a19de0b88	2026-12-23T23:38:20.884Z
+@volar/kit	34cac21ec1	2027-01-01T14:30:20.049Z
 @vonage/auth	7472c95926	2026-12-03T14:22:23Z
 @vscode-logging/logger	d9371edd50	2026-11-27T08:52:51Z
 @vscode-logging/types	d9371edd50	2026-11-27T08:52:51Z
@@ -3963,7 +3963,7 @@ dinero.js	917691d6f6	2026-11-29T01:35:38Z
 dingtalk-stream	ec9bc80383	2026-11-27T18:37:23Z
 director	a32b878191	2026-11-27T18:37:23Z
 dirty-chai	7bd9245c23	2026-11-27T18:37:23Z
-discord-api-types	088918ee22	2027-01-01T10:29:15.583Z
+discord-api-types	2aa23a3417	2027-01-01T14:08:08.061Z
 dmd	c77fe0b58f	2026-11-27T18:37:23Z
 dmg-builder	e42e757e2d	2026-12-18T18:07:28.830Z
 dns-over-http-resolver	66e12d5943	2026-11-27T18:37:23Z
@@ -4047,7 +4047,7 @@ end-or-error	05a4b223f2	2026-11-29T01:35:38Z
 end-stream	32e66ce198	2026-11-27T18:37:23Z
 engine.io-client	4548adb83d	2026-12-11T15:47:39.581Z
 engine.io-parser	8de740b227	2026-11-27T18:37:23Z
-enhanced-resolve	9608d27252	2026-12-15T12:39:09.603Z
+enhanced-resolve	ad67bee599	2027-01-01T14:21:49.134Z
 ensure-posix-path	62c215752a	2026-11-27T18:37:23Z
 env-path-key	49c39a328f	2026-11-27T18:37:23Z
 env-paths	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -4151,7 +4151,7 @@ eslint-plugin-jest	edccbe9d3b	2027-01-01T03:11:44.719Z
 eslint-plugin-jest-dom	7102fedac5	2026-12-31T23:49:04.805Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
-eslint-plugin-jsdoc	f11cfb930a	2026-12-31T13:33:25.922Z
+eslint-plugin-jsdoc	7b28f0072b	2027-01-01T14:01:00.445Z
 eslint-plugin-json	d2cf622039	2026-11-29T01:35:38Z
 eslint-plugin-json-format	8ba95b50ef	2026-11-27T18:37:23Z
 eslint-plugin-jsonc	b53eb5fff1	2026-11-27T18:37:23Z
@@ -4612,7 +4612,7 @@ http-headers	d6a3a85be4	2026-11-29T01:35:38Z
 http-https	b642f7bd9c	2026-11-27T18:37:23Z
 http-link-header	0ff4cd303a	2026-11-30T22:10:51Z
 http-message-sig	c2f7a112b8	2026-12-09T14:47:55.164Z
-http-message-signatures	85673e9d47	2026-12-25T02:10:12.352Z
+http-message-signatures	9322790f5c	2027-01-01T14:02:46.179Z
 http-parser-js	aab655fac3	2026-11-27T18:37:23Z
 http-post-message	b3a51962bf	2026-11-27T18:37:23Z
 http-proxy	3819b69441	2026-11-27T18:37:23Z
@@ -6880,10 +6880,10 @@ vitest-websocket-mock	69ec026f6f	2026-11-28T01:43:37Z
 vitest-when	b642f7bd9c	2026-11-28T01:43:37Z
 vkbeautify	0fa30b6158	2026-11-28T01:43:37Z
 void-elements	2cf98bf3cc	2026-11-28T01:43:37Z
-volar-service-css	f18a67f6ee	2026-12-30T10:56:41.857Z
-volar-service-typescript	4e1920f5ac	2026-12-23T07:59:15.685Z
-volar-service-typescript-twoslash-queries	4e1920f5ac	2026-12-23T07:59:20.442Z
-volar-service-yaml	176bf7b26b	2026-12-30T10:51:49.499Z
+volar-service-css	061e996c09	2027-01-01T14:29:15.100Z
+volar-service-typescript	de291e4f86	2027-01-01T14:29:22.247Z
+volar-service-typescript-twoslash-queries	de291e4f86	2027-01-01T14:29:25.536Z
+volar-service-yaml	7c1e95147c	2027-01-01T14:29:42.519Z
 vow-queue	7a24385a7a	2026-11-28T01:43:37Z
 vscode-css-languageservice	9a5cec6de1	2026-11-28T01:43:37Z
 vscode-json-languageservice	5f50df3916	2026-11-28T01:43:37Z

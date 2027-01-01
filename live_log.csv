@@ -27783,3 +27783,17 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T14:32:56Z,2027-01-01T12:38:21Z,114.6,@kubb/plugin-faker,5.7.0-canary.20270101T123354,OK,line,0,0,,GitHub Actions,True,True,30.3
 2027-01-01T14:32:57Z,2027-01-01T12:36:21Z,116.6,@kubb/plugin-client,6.10.0-canary.20270101T123354,OK,line,0,0,,GitHub Actions,True,True,30.3
 2027-01-01T14:32:58Z,2027-01-01T12:58:50Z,94.1,takumi-pdf,0.27.0,OK,overall,0,0,,GitHub Actions,True,True,30.3
+2027-01-01T15:02:40Z,2027-01-01T14:21:49Z,40.9,enhanced-resolve,5.28.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:40Z,2027-01-01T14:02:46Z,59.9,http-message-signatures,1.2.0,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:40Z,2027-01-01T14:24:06Z,38.6,@cfworker/json-schema,4.6.1,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:41Z,2027-01-01T14:01:00Z,61.7,eslint-plugin-jsdoc,65.12.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:42Z,2027-01-01T14:29:22Z,33.3,volar-service-typescript,0.0.73-alpha.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:42Z,2027-01-01T14:30:20Z,32.4,@volar/kit,2.5.0-alpha.4,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:43Z,2027-01-01T14:29:15Z,33.5,volar-service-css,0.0.73-alpha.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:43Z,2027-01-01T14:29:25Z,33.3,volar-service-typescript-twoslash-queries,0.0.73-alpha.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:43Z,2027-01-01T14:29:42Z,33.0,volar-service-yaml,0.0.73-alpha.2,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:43Z,2027-01-01T15:01:16Z,1.4,@openclaw/brave-plugin,2026.12.27,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:43Z,2027-01-01T14:08:08Z,54.6,discord-api-types,0.38.66-next.31eb833f.1798812266,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:44Z,2027-01-01T13:59:51Z,62.9,@intlify/unplugin-vue-i18n,12.0.0-alpha.6,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:44Z,2027-01-01T14:00:44Z,62.0,@intlify/unplugin-vue-i18n,11.3.1,OK,line,0,0,,GitHub Actions,True,True,29.8
+2027-01-01T15:02:45Z,2027-01-01T14:33:28Z,29.3,@platejs/markdown,53.6.10,OK,line,0,0,,zbeyens,False,False,29.8
