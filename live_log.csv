@@ -27797,3 +27797,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T15:02:44Z,2027-01-01T13:59:51Z,62.9,@intlify/unplugin-vue-i18n,12.0.0-alpha.6,OK,line,0,0,,GitHub Actions,True,True,29.8
 2027-01-01T15:02:44Z,2027-01-01T14:00:44Z,62.0,@intlify/unplugin-vue-i18n,11.3.1,OK,line,0,0,,GitHub Actions,True,True,29.8
 2027-01-01T15:02:45Z,2027-01-01T14:33:28Z,29.3,@platejs/markdown,53.6.10,OK,line,0,0,,zbeyens,False,False,29.8
+2027-01-01T15:30:47Z,2027-01-01T15:10:37Z,20.2,minimizer-webpack-plugin,5.17.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T15:30:47Z,2027-01-01T15:22:05Z,8.7,http-message-signatures,1.2.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T15:30:47Z,2027-01-01T15:28:37Z,2.2,http-message-signatures,2.0.0-alpha.5,OK,line,0,0,,GitHub Actions,True,True,30.0

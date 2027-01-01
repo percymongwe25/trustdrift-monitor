@@ -4612,7 +4612,7 @@ http-headers	d6a3a85be4	2026-11-29T01:35:38Z
 http-https	b642f7bd9c	2026-11-27T18:37:23Z
 http-link-header	0ff4cd303a	2026-11-30T22:10:51Z
 http-message-sig	c2f7a112b8	2026-12-09T14:47:55.164Z
-http-message-signatures	9322790f5c	2027-01-01T14:02:46.179Z
+http-message-signatures	3f67c246c8	2027-01-01T15:28:37.174Z
 http-parser-js	aab655fac3	2026-11-27T18:37:23Z
 http-post-message	b3a51962bf	2026-11-27T18:37:23Z
 http-proxy	3819b69441	2026-11-27T18:37:23Z
@@ -5216,7 +5216,7 @@ minecraft-folder-path	845d7d0f5a	2026-11-27T18:37:23Z
 mini-css-extract-plugin	588a874a18	2026-11-27T18:37:23Z
 mini-html-webpack-plugin	9334e41592	2026-11-27T18:37:23Z
 minimalistic-crypto-utils	05a4b223f2	2026-11-27T18:37:23Z
-minimizer-webpack-plugin	bc7d9f81ae	2026-12-28T02:50:18.153Z
+minimizer-webpack-plugin	1a9cccf29d	2027-01-01T15:10:37.231Z
 minipass	26e5653f0e	2026-11-29T01:35:38Z
 minipass-collect	8ba95b50ef	2026-11-29T01:35:38Z
 minipass-flush	d7c9b02acc	2026-11-27T18:37:23Z
