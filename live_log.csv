@@ -27437,3 +27437,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T03:57:34Z,2027-01-01T02:41:17Z,76.3,ts-json-schema-generator,3.1.0-next.14,OK,line,0,0,,GitHub Actions,True,True,24.9
 2027-01-01T03:57:36Z,2027-01-01T02:26:11Z,91.4,@oclif/plugin-plugins,7.0.25,OK,line,0,0,,GitHub Actions,True,True,24.9
 2027-01-01T03:57:37Z,2027-01-01T02:47:30Z,70.1,@oclif/plugin-update,5.0.22,OK,line,0,0,,GitHub Actions,True,True,24.9
+2027-01-01T04:09:50Z,2027-01-01T02:43:31Z,86.3,@salesforce/cli,2.164.15,OK,line,0,0,,GitHub Actions,True,True,12.3
+2027-01-01T04:10:04Z,2027-01-01T02:28:43Z,101.3,oclif,6.0.23,OK,line,0,0,,GitHub Actions,True,True,12.3
+2027-01-01T04:10:06Z,2027-01-01T02:37:48Z,92.3,cache-parser,1.2.7,OK,line,0,0,,GitHub Actions,True,True,12.3
+2027-01-01T04:10:07Z,2027-01-01T02:33:53Z,96.2,@azure/msal-angular,6.4.2,OK,line,0,0,,azuread,False,False,12.3
+2027-01-01T04:10:07Z,2027-01-01T02:38:45Z,91.4,@astryxdesign/cli,0.7.37-canary.gcd08e2b,OK,line,0,0,,GitHub Actions,True,True,12.3
+2027-01-01T04:10:09Z,2027-01-01T02:31:04Z,99.1,@materializeinc/sql-pretty,26.58.0-dev.0.26238,OK,line,0,0,,def-,False,False,12.3
+2027-01-01T04:10:09Z,2027-01-01T02:42:19Z,87.8,@materializeinc/sql-pretty,26.57.0-rc.1.26239,OK,line,0,0,,def-,False,False,12.3
+2027-01-01T04:10:10Z,2027-01-01T03:11:44Z,58.4,eslint-plugin-jest,29.19.0,OK,line,0,0,,GitHub Actions,True,True,12.3
+2027-01-01T04:10:11Z,2027-01-01T02:35:18Z,94.9,less,4.11.0,OK,line,0,0,,GitHub Actions,True,True,12.3
