@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	290ea7befe	2026-12-31T15:44:13.782Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	06e25a651a	2027-01-01T02:38:45.519Z
+@astryxdesign/cli	1317f49573	2027-01-01T08:36:28.657Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -650,10 +650,10 @@
 @css-render/plugin-bem	730f6f425b	2026-11-27T05:00:24Z
 @csstools/cascade-layer-name-parser	69d6b79081	2026-11-29T01:35:38Z
 @csstools/color-helpers	e2fd1a2ce5	2026-11-27T05:00:24Z
-@csstools/css-calc	218b5c9b75	2026-11-27T05:00:24Z
+@csstools/css-calc	7486347fb1	2027-01-01T09:12:14.147Z
 @csstools/css-color-parser	7da77a2851	2026-11-27T05:00:24Z
-@csstools/css-parser-algorithms	67b5029d59	2026-11-29T01:35:38Z
-@csstools/css-syntax-patches-for-csstree	99f03a3935	2026-11-27T05:00:24Z
+@csstools/css-parser-algorithms	e173e1adac	2027-01-01T09:09:22.220Z
+@csstools/css-syntax-patches-for-csstree	45b8ae0694	2027-01-01T09:09:45.279Z
 @csstools/css-tokenizer	67b5029d59	2026-11-27T05:00:24Z
 @csstools/media-query-list-parser	3b7edb5b7d	2026-11-27T05:00:24Z
 @csstools/normalize.css	171ce1cf47	2026-11-27T05:00:24Z
@@ -666,9 +666,9 @@
 @csstools/postcss-contrast-color-function	5ee92cfc18	2026-11-27T05:00:24Z
 @csstools/postcss-font-format-keywords	db20a940e3	2026-11-27T05:00:24Z
 @csstools/postcss-hwb-function	c388df0b79	2026-11-27T05:00:24Z
-@csstools/postcss-image-function	c15d0194dc	2026-11-27T05:00:24Z
+@csstools/postcss-image-function	886b91b3b2	2027-01-01T09:23:52.043Z
 @csstools/postcss-light-dark-function	c664ef3d37	2026-11-29T01:35:38Z
-@csstools/postcss-mixins	845d7d0f5a	2026-11-29T01:35:38Z
+@csstools/postcss-mixins	3da1a629af	2027-01-01T09:23:57.266Z
 @csstools/postcss-nested-calc	d1e793fb35	2026-11-27T05:00:24Z
 @csstools/postcss-oklab-function	c388df0b79	2026-11-27T05:00:24Z
 @csstools/postcss-random-function	daeb07c966	2026-11-27T05:00:24Z
@@ -730,7 +730,7 @@
 @daytonaio/api-client	3cefd67631	2026-12-30T16:27:24.740Z
 @daytonaio/toolbox-api-client	964b3c4ee2	2026-12-30T16:28:55.002Z
 @deck.gl/json	bbf00f6315	2026-12-25T11:20:36.288Z
-@deepseek-ai/cordis-plugin-loader	58b0b21693	2026-12-31T10:36:06.291Z
+@deepseek-ai/cordis-plugin-loader	cf43aa53fc	2027-01-01T09:26:38.654Z
 @deepseek-ai/dsh-agent-preset	0965ebaa66	2026-12-29T13:05:25.253Z
 @deepseek-ai/dsh-agent-presets	a3398f4874	2026-11-27T05:00:24Z
 @deepseek-ai/dsh-api-gateway	0965ebaa66	2026-12-29T13:07:16.932Z
@@ -2429,8 +2429,8 @@
 @tailwindcss/postcss	2282090132	2026-12-09T17:40:48.483Z
 @tailwindcss/vite	2282090132	2026-12-09T17:42:03.915Z
 @tailwindcss/webpack	1f40ef4cf2	2026-12-09T17:40:06.826Z
-@takumi-rs/core	602e70d44b	2026-12-31T12:04:25.842Z
-@takumi-rs/wasm	602e70d44b	2026-12-31T12:03:22.721Z
+@takumi-rs/core	adf854f012	2027-01-01T08:50:15.161Z
+@takumi-rs/wasm	adf854f012	2027-01-01T08:52:04.857Z
 @tamagui/build	2ea5666c82	2026-11-27T08:52:51Z
 @tannin/sprintf	6524ffde2d	2026-11-27T08:52:51Z
 @tanstack/ai-event-client	845d7d0f5a	2026-11-30T12:07:57Z
@@ -4603,7 +4603,7 @@ http-auth	777ad0dfe6	2026-11-29T01:35:38Z
 http-auth-connect	e1f5b0ca88	2026-11-27T18:37:23Z
 http-browserify	7498adc58a	2026-11-27T18:37:23Z
 http-cache-semantics	20099464bb	2026-11-27T18:37:23Z
-http-cookie-agent	7efb6a87af	2026-12-17T06:05:31.376Z
+http-cookie-agent	148bd780ec	2027-01-01T08:32:37.059Z
 http-deceiver	8d484fba7b	2026-11-27T18:37:23Z
 http-encoding	4492737c0e	2026-11-27T18:37:23Z
 http-errors	8ba95b50ef	2026-11-27T18:37:23Z
@@ -6533,8 +6533,8 @@ tailwind-api-utils	8a9376301d	2026-11-28T01:43:37Z
 tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
 tailwindcss	c56ed5e70a	2026-12-09T17:40:28.892Z
-takumi-js	602e70d44b	2026-12-31T12:05:22.083Z
-takumi-pdf	77edf771cb	2026-12-31T12:04:32.636Z
+takumi-js	adf854f012	2027-01-01T08:50:19.560Z
+takumi-pdf	6b687e8b23	2027-01-01T08:50:20.383Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
 tap	08d0acaa3f	2026-12-15T04:26:47.958Z
 tap-parser	3dff27a4ed	2026-11-28T01:43:37Z
@@ -6962,7 +6962,7 @@ walk-sync	a2eab543d5	2026-11-28T01:43:37Z
 walk-up-path	1e2a2dc6ff	2026-11-28T01:43:37Z
 wasmbuilder	fc2aa203bc	2026-12-09T16:49:20.856Z
 watch	63498e83a9	2026-11-28T01:43:37Z
-watchpack	39a63a2179	2026-12-17T06:44:09.381Z
+watchpack	abf7aa0abe	2027-01-01T09:07:33.083Z
 wav-encoder	35fef34cb8	2026-11-28T01:43:37Z
 weak-lru-cache	d6dc4b8c41	2026-11-28T01:43:37Z
 weaviate-client	f62f5ca6e1	2026-12-08T12:29:05.289Z
