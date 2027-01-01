@@ -27866,3 +27866,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T20:32:49Z,2027-01-01T20:28:21Z,4.5,vue-component-type-helpers,4.0.0-alpha.23,OK,line,0,0,,GitHub Actions,True,True,29.9
 2027-01-01T20:32:49Z,2027-01-01T19:23:48Z,69.0,@zip.js/zip.js,2.34.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2027-01-01T20:32:50Z,2027-01-01T20:28:29Z,4.3,vue-component-meta,4.0.0-alpha.23,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T21:02:12Z,2027-01-01T20:34:40Z,27.5,js-yaml,3.16.0,OK,line,3,0,publisher_new,GitHub Actions,True,True,29.6
