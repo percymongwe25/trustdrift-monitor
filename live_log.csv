@@ -27648,3 +27648,79 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T09:32:43Z,2027-01-01T08:50:19Z,42.4,takumi-js,2.26.4,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T09:32:43Z,2027-01-01T08:36:28Z,56.2,@astryxdesign/cli,0.7.37-canary.g3b78dfc,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T09:32:45Z,2027-01-01T08:50:20Z,42.4,takumi-pdf,0.26.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:39Z,2027-01-01T09:39:49Z,22.8,@typescript-eslint/types,8.79.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:40Z,2027-01-01T09:40:02Z,22.6,@typescript-eslint/typescript-estree,8.79.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:42Z,2027-01-01T09:41:18Z,21.4,@typescript-eslint/visitor-keys,8.79.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:42Z,2027-01-01T09:40:07Z,22.6,@typescript-eslint/scope-manager,8.79.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:43Z,2027-01-01T09:40:13Z,22.5,@typescript-eslint/utils,8.79.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:43Z,2027-01-01T09:40:13Z,22.5,@typescript-eslint/parser,8.79.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:44Z,2027-01-01T09:40:19Z,22.4,@typescript-eslint/type-utils,8.79.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:45Z,2027-01-01T09:39:55Z,22.8,@typescript-eslint/project-service,8.79.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:45Z,2027-01-01T09:41:53Z,20.9,@typescript-eslint/eslint-plugin,8.79.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:47Z,2027-01-01T09:25:37Z,37.2,@csstools/css-color-parser,4.2.9,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:47Z,2027-01-01T09:40:35Z,22.2,typescript-eslint,8.79.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:47Z,2027-01-01T09:42:58Z,19.8,react-i18next,18.0.6,OK,line,0,0,,adrai,False,False,30.0
+2027-01-01T10:02:48Z,2027-01-01T09:12:26Z,50.4,@csstools/media-query-list-parser,5.0.4,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:49Z,2027-01-01T09:23:00Z,39.8,postcss-custom-media,12.0.5,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:49Z,2027-01-01T09:23:05Z,39.7,postcss-custom-properties,15.0.6,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:50Z,2027-01-01T09:24:30Z,38.3,postcss-custom-selectors,9.0.6,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:50Z,2027-01-01T09:35:42Z,27.1,postcss-color-functional-notation,8.0.18,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:50Z,2027-01-01T09:35:24Z,27.4,postcss-lab-function,8.0.18,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:51Z,2027-01-01T09:10:31Z,52.3,css-has-pseudo,8.0.3,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:51Z,2027-01-01T09:26:10Z,36.7,postcss-double-position-gradients,7.0.7,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:51Z,2027-01-01T09:36:11Z,26.7,@csstools/postcss-hwb-function,5.0.18,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:51Z,2027-01-01T09:34:43Z,28.1,@csstools/postcss-color-function,5.0.18,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:52Z,2027-01-01T09:35:28Z,27.4,@csstools/postcss-oklab-function,5.0.18,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:52Z,2027-01-01T09:12:40Z,50.2,@csstools/cascade-layer-name-parser,3.0.4,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:52Z,2027-01-01T09:35:33Z,27.3,@csstools/postcss-relative-color-syntax,4.0.18,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:52Z,2027-01-01T09:34:59Z,27.9,@csstools/postcss-color-mix-function,4.0.18,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:52Z,2027-01-01T09:23:37Z,39.3,@csstools/postcss-light-dark-function,3.0.10,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:52Z,2027-01-01T09:47:02Z,15.8,i18next-http-backend,4.1.4,OK,line,0,0,,adrai,False,False,30.0
+2027-01-01T10:02:53Z,2027-01-01T09:24:05Z,38.8,@csstools/postcss-random-function,4.0.7,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:53Z,2027-01-01T09:35:03Z,27.8,@csstools/postcss-color-mix-variadic-function-arguments,2.0.18,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:53Z,2027-01-01T09:42:10Z,20.7,@typescript-eslint/rule-tester,8.79.1-alpha.8,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:54Z,2027-01-01T09:34:38Z,28.3,@csstools/postcss-alpha-function,2.0.19,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:54Z,2027-01-01T09:35:07Z,27.8,@csstools/postcss-color-function-display-p3-linear,2.0.18,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:54Z,2027-01-01T09:35:06Z,27.8,@csstools/postcss-contrast-color-function,3.0.18,OK,line,0,0,,romainmenke,False,False,30.0
+2027-01-01T10:02:54Z,2027-01-01T10:00:28Z,2.4,@mdxeditor/editor,5.1.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T10:02:56Z,2027-01-01T09:46:51Z,16.1,i18next-cli,1.101.0,OK,line,0,0,,adrai,False,False,30.0
+2027-01-01T10:02:57Z,2027-01-01T09:48:43Z,14.2,@deepseek-ai/dsh-session,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:02:58Z,2027-01-01T09:49:25Z,13.6,@deepseek-ai/dsh-session-projection,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:02:58Z,2027-01-01T09:47:36Z,15.4,@deepseek-ai/dsh-util-crypto,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:02:58Z,2027-01-01T09:48:15Z,14.7,@deepseek-ai/dsh-session-persistence,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:02:58Z,2027-01-01T09:52:45Z,10.2,@deepseek-ai/dsh-home-paths,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:02:59Z,2027-01-01T09:49:54Z,13.1,@deepseek-ai/dsh-workspace,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:02:59Z,2027-01-01T09:54:36Z,8.4,@deepseek-ai/dsh-session-title,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:02:59Z,2027-01-01T09:54:47Z,8.2,@deepseek-ai/dsh-session-query,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:00Z,2027-01-01T09:54:38Z,8.4,@deepseek-ai/dsh-api-gateway,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:00Z,2027-01-01T09:59:36Z,3.4,@deepseek-ai/dsh-session-persistence-jsonl,0.4.1-alpha.2,OK,line,0,2,young_dep,GitHub Actions,True,False,30.0
+2027-01-01T10:03:01Z,2027-01-01T09:51:06Z,11.9,@deepseek-ai/dsh-token-meter,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:01Z,2027-01-01T09:53:20Z,9.7,@deepseek-ai/dsh-tool-todo,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:01Z,2027-01-01T09:55:07Z,7.9,@deepseek-ai/dsh-compaction-basic,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:01Z,2027-01-01T09:53:39Z,9.4,@deepseek-ai/dsh-session-format-v0-to-v1,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:02Z,2027-01-01T09:54:15Z,8.8,@deepseek-ai/dsh-session-format-v1-to-v2,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:02Z,2027-01-01T09:56:43Z,6.3,@deepseek-ai/dsh-goal,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:02Z,2027-01-01T09:53:10Z,9.9,@deepseek-ai/dsh-session-format-catalog,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:02Z,2027-01-01T09:52:57Z,10.1,@deepseek-ai/dsh-session-format,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:03Z,2027-01-01T09:59:04Z,4.0,@deepseek-ai/dsh-session-projection-cache,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:03Z,2027-01-01T09:56:16Z,6.8,@deepseek-ai/dsh-goal-round-driver,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:03Z,2027-01-01T09:54:55Z,8.1,@deepseek-ai/dsh-command-compact,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:03Z,2027-01-01T09:59:22Z,3.7,@deepseek-ai/dsh-session-title-llm,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:03Z,2027-01-01T09:49:59Z,13.1,@deepseek-ai/dsh-compaction-image-offload,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:03Z,2027-01-01T09:59:38Z,3.4,@deepseek-ai/dsh-session-telemetry-otel,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:04Z,2027-01-01T10:00:45Z,2.3,@deepseek-ai/dsh-spill-local,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:04Z,2027-01-01T09:59:31Z,3.5,@deepseek-ai/dsh-session-telemetry,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:04Z,2027-01-01T09:53:25Z,9.7,@deepseek-ai/dsh-session-format-v3-to-v4,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:04Z,2027-01-01T09:59:12Z,3.9,@deepseek-ai/dsh-sandbox-windows-acl,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:05Z,2027-01-01T09:58:07Z,5.0,@deepseek-ai/dsh-session-checkpoint-policy,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:05Z,2027-01-01T10:01:04Z,2.0,@deepseek-ai/dsh-tool-goal,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:05Z,2027-01-01T09:55:06Z,8.0,@deepseek-ai/dsh-command-feedback,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:05Z,2027-01-01T09:59:27Z,3.6,@deepseek-ai/dsh-session-title-first-prompt-llm,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:06Z,2027-01-01T09:54:55Z,8.2,@deepseek-ai/dsh-command-goal,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:06Z,2027-01-01T09:58:34Z,4.5,@deepseek-ai/dsh-session-log-deepseek,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:06Z,2027-01-01T10:02:25Z,0.7,@deepseek-ai/dsh-web-fetch-http,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:06Z,2027-01-01T09:49:52Z,13.2,@deepseek-ai/dsh-http-proxy,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:07Z,2027-01-01T09:50:59Z,12.1,@deepseek-ai/dsh-working-directory,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:07Z,2027-01-01T09:52:49Z,10.3,@deepseek-ai/dsh-agent-preset,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:07Z,2027-01-01T09:56:23Z,6.7,@deepseek-ai/dsh-llm-deepseek-api-key,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:03:07Z,2027-01-01T09:56:55Z,6.2,@deepseek-ai/dsh-otel,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
