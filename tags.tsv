@@ -964,7 +964,7 @@
 @expo/template-file	80beaadb9f	2026-11-27T05:00:24Z
 @expo/turtle-spawn	bf2390e93e	2026-12-16T14:19:59.657Z
 @expo/xcpretty	6e06eec5ac	2026-11-27T05:00:24Z
-@expressots/cli	15fcad10ab	2027-01-01T11:46:43.969Z
+@expressots/cli	9751410d2b	2027-01-01T11:46:43.969Z
 @factorialco/specbandit	c5f119dcf9	2026-11-27T05:00:24Z
 @fal-ai/client	43e96273a9	2026-11-29T01:35:38Z
 @fallow-cli/linux-x64-gnu	f16374766d	2026-12-30T21:52:31.822Z
@@ -1262,8 +1262,8 @@
 @koa/router	9c2e0fb0e8	2027-01-01T07:46:30.229Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	ff9be5004f	2026-12-31T15:12:36.945Z
-@kubb/plugin-faker	4f6d37249d	2026-12-31T15:11:34.095Z
+@kubb/plugin-client	9e6a58404d	2027-01-01T12:36:21.425Z
+@kubb/plugin-faker	e064e22f07	2027-01-01T12:38:21.246Z
 @kubernetes/client-node	b9661705b7	2026-12-15T16:57:08.993Z
 @kurkle/color	296a85db13	2026-12-30T09:59:31.999Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -6534,7 +6534,7 @@ tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
 tailwindcss	c56ed5e70a	2026-12-09T17:40:28.892Z
 takumi-js	5b7b6555dc	2027-01-01T12:57:50.563Z
-takumi-pdf	6b687e8b23	2027-01-01T08:50:20.383Z
+takumi-pdf	5aa2d924fa	2027-01-01T12:58:50.814Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
 tap	08d0acaa3f	2026-12-15T04:26:47.958Z
 tap-parser	3dff27a4ed	2026-11-28T01:43:37Z
@@ -6962,7 +6962,7 @@ walk-sync	a2eab543d5	2026-11-28T01:43:37Z
 walk-up-path	1e2a2dc6ff	2026-11-28T01:43:37Z
 wasmbuilder	fc2aa203bc	2026-12-09T16:49:20.856Z
 watch	63498e83a9	2026-11-28T01:43:37Z
-watchpack	abf7aa0abe	2027-01-01T09:07:33.083Z
+watchpack	fc5279b043	2027-01-01T14:05:44.111Z
 wav-encoder	35fef34cb8	2026-11-28T01:43:37Z
 weak-lru-cache	d6dc4b8c41	2026-11-28T01:43:37Z
 weaviate-client	f62f5ca6e1	2026-12-08T12:29:05.289Z

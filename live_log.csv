@@ -27779,3 +27779,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T14:02:40Z,2027-01-01T12:57:50Z,64.8,takumi-js,2.27.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T14:02:40Z,2027-01-01T12:57:30Z,65.2,@hono/trpc-server,0.5.1,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T14:02:40Z,2027-01-01T10:17:28Z,225.2,@deepseek-ai/dsh-client-ui-open-in-app,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T14:32:55Z,2027-01-01T14:05:44Z,27.2,watchpack,2.9.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2027-01-01T14:32:56Z,2027-01-01T12:38:21Z,114.6,@kubb/plugin-faker,5.7.0-canary.20270101T123354,OK,line,0,0,,GitHub Actions,True,True,30.3
+2027-01-01T14:32:57Z,2027-01-01T12:36:21Z,116.6,@kubb/plugin-client,6.10.0-canary.20270101T123354,OK,line,0,0,,GitHub Actions,True,True,30.3
+2027-01-01T14:32:58Z,2027-01-01T12:58:50Z,94.1,takumi-pdf,0.27.0,OK,overall,0,0,,GitHub Actions,True,True,30.3
