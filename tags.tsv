@@ -841,7 +841,7 @@
 @dprint/json	0cae5c15c5	2026-11-27T05:00:24Z
 @dprint/markdown	1bdb8ba460	2026-12-09T04:44:07.684Z
 @dprint/typescript	4a3b346bf6	2026-12-13T01:31:51.813Z
-@dsnp/parquetjs	aca83c8577	2026-11-29T01:35:38Z
+@dsnp/parquetjs	edd12db848	2027-01-01T22:27:32.250Z
 @duckdb/node-api	27cc58f9fc	2026-12-21T02:17:54.827Z
 @duffel/api	40b6c144ff	2026-12-18T16:55:21.767Z
 @durable-streams/client	58fc342d15	2026-11-27T05:00:24Z
@@ -1477,7 +1477,7 @@
 @modelcontextprotocol/sdk	b38a899ae7	2026-12-17T18:51:28.171Z
 @modelcontextprotocol/server	b1f6642275	2026-12-17T18:55:56.646Z
 @modelcontextprotocol/server-everything	5b2129b066	2026-12-25T23:47:34.847Z
-@modelcontextprotocol/server-filesystem	b1f6642275	2026-12-25T23:46:43.479Z
+@modelcontextprotocol/server-filesystem	ada7a57f4e	2027-01-01T21:25:05.244Z
 @modelcontextprotocol/server-memory	3a798c0221	2026-12-18T07:21:35.732Z
 @modelcontextprotocol/server-pdf	4492737c0e	2026-12-16T20:12:05.069Z
 @modelcontextprotocol/server-sequential-thinking	f7af49a963	2026-12-18T07:22:01.258Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	849118f741	2026-12-31T14:56:35.974Z
-appium-uiautomator2-server	ec628cb3a4	2027-01-01T12:21:01.381Z
+appium-uiautomator2-server	f825d9b6e3	2027-01-01T22:23:16.406Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	8de92e1b19	2026-12-31T21:47:58.809Z
