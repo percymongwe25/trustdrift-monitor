@@ -27836,3 +27836,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T18:02:45Z,2027-01-01T17:58:01Z,4.7,@turbo/linux-arm64,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T18:02:45Z,2027-01-01T16:43:21Z,79.4,mssql,12.8.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T18:02:45Z,2027-01-01T17:58:12Z,4.6,eslint-plugin-turbo,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T18:32:56Z,2027-01-01T17:58:48Z,34.1,@turbo/darwin-arm64,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2027-01-01T18:32:56Z,2027-01-01T18:00:31Z,32.4,turbo-ignore,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2027-01-01T18:32:57Z,2027-01-01T17:58:47Z,34.2,eslint-config-turbo,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2027-01-01T18:32:57Z,2027-01-01T17:58:13Z,34.7,@turbo/windows-64,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2027-01-01T18:32:57Z,2027-01-01T18:02:42Z,30.2,@turbo/darwin-64,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2027-01-01T18:32:57Z,2027-01-01T17:58:52Z,34.1,@turbo/windows-arm64,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.3
