@@ -27396,3 +27396,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T00:33:18Z,2027-01-01T00:14:21Z,19.0,@ckeditor/ckeditor5-markdown-gfm,49.3.3-alpha.1,OK,line,0,0,,CircleCI,True,False,30.4
 2027-01-01T00:33:19Z,2027-01-01T00:15:06Z,18.2,@ckeditor/ckeditor5-easy-image,49.3.3-alpha.1,OK,line,0,0,,CircleCI,True,False,30.4
 2027-01-01T00:33:20Z,2027-01-01T00:17:42Z,15.6,react-native-audio-api,1.1.0-nightly-e6e93df-20270101,OK,line,0,0,,GitHub Actions,True,True,30.4
+2027-01-01T01:02:39Z,2027-01-01T00:38:49Z,23.8,@buoy-gg/highlight-updates,7.0.126,OK,line,0,0,,lovesworking,False,False,29.6
+2027-01-01T01:02:40Z,2027-01-01T00:16:31Z,46.1,@ckeditor/ckeditor5-format-painter,49.3.3-alpha.1,OK,line,0,0,,CircleCI,True,False,29.6
+2027-01-01T01:02:41Z,2027-01-01T00:06:13Z,56.5,@materializeinc/sql-pretty,26.57.0-dev.0.26235,OK,line,0,0,,def-,False,False,29.6
+2027-01-01T01:02:41Z,2027-01-01T00:09:11Z,53.5,@materializeinc/sql-pretty,26.57.0-dev.0.26236,OK,line,0,0,,def-,False,False,29.6
+2027-01-01T01:02:42Z,2027-01-01T00:11:17Z,51.4,eslint-plugin-jest,29.18.17,OK,line,0,0,,GitHub Actions,True,True,29.6
+2027-01-01T01:02:42Z,2027-01-01T00:33:33Z,29.2,eslint-plugin-jest,29.18.18,OK,line,0,0,,GitHub Actions,True,True,29.6
+2027-01-01T01:02:44Z,2027-01-01T00:11:53Z,50.8,viem,2.58.19,OK,line,0,0,,GitHub Actions,True,True,29.6
+2027-01-01T01:02:46Z,2027-01-01T00:10:42Z,52.1,@upstash/redis,0.0.0-ci.c4cf4e48dc101bcb6102968d57bd45167a440dd9-20270101000806,OK,line,0,0,,GitHub Actions,True,True,29.6
+2027-01-01T01:02:47Z,2026-12-31T23:44:07Z,78.7,@next/bundle-analyzer,16.6.0-canary.42,OK,line,0,0,,GitHub Actions,True,True,29.6

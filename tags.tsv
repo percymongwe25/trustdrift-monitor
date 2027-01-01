@@ -471,7 +471,7 @@
 @bundle-stats/plugin-webpack-validate	61156bd4c3	2026-12-30T23:57:28.960Z
 @bundled-es-modules/cookie	8ba95b50ef	2026-11-27T05:00:24Z
 @bundled-es-modules/tough-cookie	54cb2f2d8b	2026-11-29T01:35:38Z
-@buoy-gg/highlight-updates	bc57ec7fab	2026-12-31T14:24:58.289Z
+@buoy-gg/highlight-updates	dfabf3c734	2027-01-01T00:38:49.234Z
 @bytedance/doudian-open-cli	7367370aeb	2026-11-29T01:35:38Z
 @c15t/astro	e741a01051	2026-11-27T05:00:24Z
 @c15t/nextjs	4a256a8f07	2026-12-23T12:50:30.110Z
@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	6c2523ed99	2027-01-01T00:15:06.118Z
-@ckeditor/ckeditor5-format-painter	1a3f0f3f5d	2026-12-31T01:15:46.343Z
+@ckeditor/ckeditor5-format-painter	6c2523ed99	2027-01-01T00:16:31.349Z
 @ckeditor/ckeditor5-image	6c2523ed99	2027-01-01T00:14:02.835Z
 @ckeditor/ckeditor5-markdown-gfm	6c2523ed99	2027-01-01T00:14:21.239Z
 @ckeditor/ckeditor5-remove-format	6c2523ed99	2027-01-01T00:14:40.505Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	811d2ad3a4	2026-12-31T20:18:11.679Z
+@materializeinc/sql-pretty	db7327f804	2027-01-01T00:09:11.808Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -1547,7 +1547,7 @@
 @netlify/zip-it-and-ship-it	324dcd63cc	2026-12-21T21:54:34.504Z
 @nevware21/ts-async	69ec026f6f	2026-12-31T01:57:22.544Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
-@next/bundle-analyzer	958a2caba6	2026-12-30T23:43:28.884Z
+@next/bundle-analyzer	7d0ad61b76	2026-12-31T23:44:07.162Z
 @next/env	7d0ad61b76	2026-12-31T23:43:55.888Z
 @next/eslint-plugin-next	7d0ad61b76	2026-12-31T23:43:44.088Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
@@ -2957,7 +2957,7 @@
 @uppy/image-editor	3d36edff53	2026-12-24T12:21:39.249Z
 @upstash/core-analytics	20d422dda4	2026-11-27T08:52:51Z
 @upstash/realtime	02c7e7c019	2026-11-27T08:52:51Z
-@upstash/redis	e8ccfe2f21	2026-12-31T00:12:29.528Z
+@upstash/redis	2972c8efc8	2027-01-01T00:10:42.386Z
 @upstash/vector	2dafe7fec6	2026-12-31T00:31:15.414Z
 @urql/exchange-auth	7ac2d25a2d	2026-11-27T08:52:51Z
 @urql/exchange-graphcache	898614463c	2026-12-05T04:49:00Z
@@ -4147,7 +4147,7 @@ eslint-plugin-html	a92627931f	2026-11-27T18:37:23Z
 eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
-eslint-plugin-jest	006964678c	2026-12-31T22:58:41.082Z
+eslint-plugin-jest	1e6b830b0f	2027-01-01T00:33:33.487Z
 eslint-plugin-jest-dom	7102fedac5	2026-12-31T23:49:04.805Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
@@ -6832,7 +6832,7 @@ verdaccio	b6f2984ef5	2026-12-28T09:31:44.983Z
 vfile	cb1f431460	2026-12-30T14:14:44.954Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	40b3d45e8b	2026-12-31T23:30:41.107Z
+viem	2db1b8f59a	2027-01-01T00:11:53.471Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
