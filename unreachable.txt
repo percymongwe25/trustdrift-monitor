@@ -42,6 +42,7 @@ arrify
 @aws-sdk/util-endpoints
 @typescript/typescript-linux-x64
 @webassemblyjs/helper-api-error
+@webassemblyjs/wast-printer
 resolve-cwd
 @webassemblyjs/wasm-parser
 babel-plugin-polyfill-regenerator
@@ -106,8 +107,13 @@ cluster-key-slot
 @babel/plugin-transform-react-jsx
 @smithy/node-config-provider
 memfs
-node-gyp
-got
+hoist-non-react-statics
+strtok3
 util
-@aws-sdk/util-user-agent-browser
+hast-util-parse-selector
+string-argv
+tunnel-agent
+@babel/plugin-transform-modules-systemjs
 react-transition-group
+@babel/plugin-transform-modules-amd
+v8-compile-cache-lib

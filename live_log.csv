@@ -27605,3 +27605,5 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T07:02:51Z,2027-01-01T06:59:48Z,3.1,angular-eslint,22.9.1-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T07:02:52Z,2027-01-01T06:52:25Z,10.4,@supabase/cli-linux-x64-musl,3.9.0-beta.10,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T07:02:52Z,2027-01-01T06:54:43Z,8.2,@supabase/cli-linux-x64-musl,4.0.0-next.174,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T07:32:40Z,2027-01-01T07:21:53Z,10.8,katex,0.19.8,OK,line,0,0,,edemaine,False,False,30.0
+2027-01-01T07:32:40Z,2027-01-01T06:34:00Z,58.7,@renovatebot/base-image,14.28.0,OK,line,0,0,,GitHub Actions,True,True,30.0
