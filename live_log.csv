@@ -27821,3 +27821,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T17:02:43Z,2027-01-01T16:54:50Z,7.9,@milkdown/plugin-upload,8.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T17:02:43Z,2027-01-01T15:34:42Z,88.0,@depot/cli,0.0.1-cli.2.103.57,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T17:02:43Z,2027-01-01T17:00:29Z,2.2,@graphql-inspector/logger,7.0.1-alpha-20270101165738-4132c217997b19ff1dca5b4237917f927674b1bc,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T17:32:38Z,2027-01-01T17:05:26Z,27.2,@symfony/webpack-encore,7.3.0,OK,line,0,0,,kocal,False,False,30.0
+2027-01-01T17:32:40Z,2027-01-01T17:14:49Z,17.8,@prismicio/client,7.24.1-pr.537.fff1b4d,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T17:32:40Z,2027-01-01T17:17:06Z,15.6,@prismicio/client,7.24.1-canary.9716377,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T17:32:42Z,2027-01-01T17:09:15Z,23.5,node-telegram-bot-api,2.5.2,OK,line,0,0,,yagop,False,False,30.0
