@@ -27486,3 +27486,13 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T04:32:56Z,2027-01-01T03:44:24Z,48.5,angular-eslint,22.9.1-alpha.13,OK,line,0,0,,GitHub Actions,True,True,22.9
 2027-01-01T04:32:56Z,2027-01-01T03:50:43Z,42.2,angular-eslint,22.9.1-alpha.14,OK,line,0,0,,GitHub Actions,True,True,22.9
 2027-01-01T04:32:56Z,2027-01-01T04:24:31Z,8.4,angular-eslint,22.9.1-alpha.15,OK,line,0,0,,GitHub Actions,True,True,22.9
+2027-01-01T05:02:39Z,2027-01-01T04:40:09Z,22.5,@react-native/normalize-colors,0.90.0-nightly-20270101-42aff710c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:02:39Z,2027-01-01T04:41:00Z,21.7,@react-native/codegen,0.90.0-nightly-20270101-42aff710c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:02:40Z,2027-01-01T04:40:14Z,22.4,@react-native/js-polyfills,0.90.0-nightly-20270101-42aff710c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:02:40Z,2027-01-01T04:40:14Z,22.4,@react-native/babel-plugin-codegen,0.90.0-nightly-20270101-42aff710c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:02:41Z,2027-01-01T04:04:57Z,57.7,doc-path,4.3.2,OK,line,0,0,,mrodrig,False,False,30.0
+2027-01-01T05:02:41Z,2027-01-01T04:40:15Z,22.4,@react-native/eslint-plugin,0.90.0-nightly-20270101-42aff710c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:02:42Z,2027-01-01T04:39:53Z,22.8,@react-native/typescript-config,0.90.0-nightly-20270101-42aff710c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:02:42Z,2027-01-01T04:39:09Z,23.6,@react-native/eslint-config,0.90.0-nightly-20270101-42aff710c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:02:42Z,2027-01-01T04:39:07Z,23.6,@analogjs/vite-plugin-angular,3.2.2-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:02:44Z,2027-01-01T04:47:37Z,15.1,prettier-eslint,17.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
