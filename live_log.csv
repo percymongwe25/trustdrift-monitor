@@ -27857,3 +27857,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T20:02:44Z,2027-01-01T19:25:52Z,36.9,@astryxdesign/cli,0.7.37,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T20:02:46Z,2027-01-01T19:47:53Z,14.9,@eslint-zod/utils,9.1.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T20:02:47Z,2027-01-01T19:25:53Z,36.9,@oh-my-pi/pi-coding-agent,19.9.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T20:32:39Z,2027-01-01T20:10:27Z,22.2,inline-style-parser,0.2.12,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T20:32:39Z,2027-01-01T19:04:41Z,88.0,node-opcua-alarm-condition,2.199.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T20:32:40Z,2027-01-01T19:03:17Z,89.4,node-opcua-pseudo-session,2.199.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T20:32:42Z,2027-01-01T19:06:35Z,86.1,node-opcua-client,2.199.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T20:32:46Z,2027-01-01T19:05:11Z,87.6,node-opcua-server,2.199.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T20:32:48Z,2027-01-01T19:04:17Z,88.5,node-opcua-client-proxy,2.199.3,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T20:32:49Z,2027-01-01T20:28:21Z,4.5,vue-component-type-helpers,4.0.0-alpha.23,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T20:32:49Z,2027-01-01T19:23:48Z,69.0,@zip.js/zip.js,2.34.0,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T20:32:50Z,2027-01-01T20:28:29Z,4.3,vue-component-meta,4.0.0-alpha.23,OK,line,0,0,,GitHub Actions,True,True,29.9
