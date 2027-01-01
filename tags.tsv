@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	290ea7befe	2026-12-31T15:44:13.782Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	e9241f3c91	2027-01-01T19:25:52.084Z
+@astryxdesign/cli	ac9aaf666d	2027-01-01T22:31:40.501Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1262,8 +1262,8 @@
 @koa/router	9c2e0fb0e8	2027-01-01T07:46:30.229Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	3faeafc091	2027-01-01T18:44:53.292Z
-@kubb/plugin-faker	818acdf679	2027-01-01T18:45:53.529Z
+@kubb/plugin-client	b96df57f56	2027-01-01T22:33:40.101Z
+@kubb/plugin-faker	f0b4ab4d58	2027-01-01T22:33:19.342Z
 @kubernetes/client-node	b9661705b7	2026-12-15T16:57:08.993Z
 @kurkle/color	296a85db13	2026-12-30T09:59:31.999Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1478,7 +1478,7 @@
 @modelcontextprotocol/server	b1f6642275	2026-12-17T18:55:56.646Z
 @modelcontextprotocol/server-everything	5b2129b066	2026-12-25T23:47:34.847Z
 @modelcontextprotocol/server-filesystem	ada7a57f4e	2027-01-01T21:25:05.244Z
-@modelcontextprotocol/server-memory	3a798c0221	2026-12-18T07:21:35.732Z
+@modelcontextprotocol/server-memory	abd44d7795	2027-01-01T21:25:07.601Z
 @modelcontextprotocol/server-pdf	4492737c0e	2026-12-16T20:12:05.069Z
 @modelcontextprotocol/server-sequential-thinking	f7af49a963	2026-12-18T07:22:01.258Z
 @module-federation/cli	a0d74086ac	2026-12-29T09:20:45.858Z
@@ -2425,10 +2425,10 @@
 @szmarczak/http-timer	9a34bce565	2026-11-27T08:52:51Z
 @tableau/embedding-api	7ffa872fcb	2026-11-27T08:52:51Z
 @tailwindcss/language-server	29c6778280	2026-11-27T08:52:51Z
-@tailwindcss/node	f3d4c19492	2026-12-09T17:40:37.268Z
+@tailwindcss/node	e3d72ca1b0	2027-01-01T22:58:40.888Z
 @tailwindcss/postcss	2282090132	2026-12-09T17:40:48.483Z
-@tailwindcss/vite	2282090132	2026-12-09T17:42:03.915Z
-@tailwindcss/webpack	1f40ef4cf2	2026-12-09T17:40:06.826Z
+@tailwindcss/vite	162e4226a0	2027-01-01T22:59:49.123Z
+@tailwindcss/webpack	aee114a79d	2027-01-01T22:59:51.442Z
 @takumi-rs/core	5b7b6555dc	2027-01-01T12:59:16.864Z
 @takumi-rs/wasm	5b7b6555dc	2027-01-01T13:00:21.657Z
 @tamagui/build	2ea5666c82	2026-11-27T08:52:51Z
@@ -3213,7 +3213,7 @@ amplify-velocity-template	0d9804c981	2026-11-27T08:52:51Z
 an-array	b642f7bd9c	2026-11-27T08:52:51Z
 anchor-markdown-header	78f2a13ac4	2026-11-27T08:52:51Z
 android-string-resource	8faa8c5798	2026-11-27T08:52:51Z
-angular-auth-oidc-client	5c4e8e453b	2026-12-20T08:56:58.801Z
+angular-auth-oidc-client	4aeaf2e61c	2027-01-01T21:56:09.656Z
 angular-calendar	3df811fdbe	2026-11-29T01:35:38Z
 angular-draggable-droppable	ab5451b5d1	2026-11-27T08:52:51Z
 angular-eslint	7bbe3c5b19	2027-01-01T07:28:35.916Z
@@ -3274,7 +3274,7 @@ apollo3-cache-persist	fe458c28da	2026-11-27T08:52:51Z
 app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
-appium-remote-debugger	849118f741	2026-12-31T14:56:35.974Z
+appium-remote-debugger	8216f34890	2027-01-01T21:36:38.869Z
 appium-uiautomator2-server	f825d9b6e3	2027-01-01T22:23:16.406Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
@@ -4612,7 +4612,7 @@ http-headers	d6a3a85be4	2026-11-29T01:35:38Z
 http-https	b642f7bd9c	2026-11-27T18:37:23Z
 http-link-header	0ff4cd303a	2026-11-30T22:10:51Z
 http-message-sig	c2f7a112b8	2026-12-09T14:47:55.164Z
-http-message-signatures	2ad9ed1c62	2027-01-01T15:28:37.174Z
+http-message-signatures	62d8290d73	2027-01-01T22:43:30.966Z
 http-parser-js	aab655fac3	2026-11-27T18:37:23Z
 http-post-message	b3a51962bf	2026-11-27T18:37:23Z
 http-proxy	3819b69441	2026-11-27T18:37:23Z
@@ -6532,7 +6532,7 @@ tagged-comment-parser	25639a8cb1	2026-11-29T01:35:38Z
 tailwind-api-utils	8a9376301d	2026-11-28T01:43:37Z
 tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
-tailwindcss	c56ed5e70a	2026-12-09T17:40:28.892Z
+tailwindcss	5065f8134c	2027-01-01T23:02:26.912Z
 takumi-js	5b7b6555dc	2027-01-01T12:57:50.563Z
 takumi-pdf	5aa2d924fa	2027-01-01T12:58:50.814Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
@@ -6962,7 +6962,7 @@ walk-sync	a2eab543d5	2026-11-28T01:43:37Z
 walk-up-path	1e2a2dc6ff	2026-11-28T01:43:37Z
 wasmbuilder	fc2aa203bc	2026-12-09T16:49:20.856Z
 watch	63498e83a9	2026-11-28T01:43:37Z
-watchpack	fc5279b043	2027-01-01T14:05:44.111Z
+watchpack	3d37d7d60f	2027-01-01T22:33:33.633Z
 wav-encoder	35fef34cb8	2026-11-28T01:43:37Z
 weak-lru-cache	d6dc4b8c41	2026-11-28T01:43:37Z
 weaviate-client	f62f5ca6e1	2026-12-08T12:29:05.289Z

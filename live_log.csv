@@ -27879,3 +27879,20 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T22:32:39Z,2027-01-01T21:25:05Z,67.6,@modelcontextprotocol/server-filesystem,3.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T22:32:39Z,2027-01-01T22:27:32Z,5.1,@dsnp/parquetjs,1.9.5,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T22:32:41Z,2027-01-01T22:23:16Z,9.4,appium-uiautomator2-server,11.10.15,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:39Z,2027-01-01T22:32:21Z,30.3,tailwindcss,0.0.0-insiders.X32da6ab,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:39Z,2027-01-01T23:02:26Z,0.2,tailwindcss,0.0.0-insiders.X5d0a9a6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:42Z,2027-01-01T22:32:59Z,29.7,@tailwindcss/node,0.0.0-insiders.X32da6ab,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:42Z,2027-01-01T22:58:40Z,4.0,@tailwindcss/node,0.0.0-insiders.X5d0a9a6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:43Z,2027-01-01T22:33:33Z,29.2,watchpack,2.9.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:43Z,2027-01-01T22:31:55Z,30.8,@tailwindcss/vite,0.0.0-insiders.X32da6ab,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:43Z,2027-01-01T22:59:49Z,2.9,@tailwindcss/vite,0.0.0-insiders.X5d0a9a6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:44Z,2027-01-01T21:36:38Z,86.1,appium-remote-debugger,19.3.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:45Z,2027-01-01T22:32:49Z,29.9,@tailwindcss/webpack,0.0.0-insiders.X32da6ab,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:45Z,2027-01-01T22:59:51Z,2.9,@tailwindcss/webpack,0.0.0-insiders.X5d0a9a6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:45Z,2027-01-01T21:32:11Z,90.6,@astryxdesign/cli,0.7.38-canary.g40f0d2a,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:45Z,2027-01-01T22:31:40Z,31.1,@astryxdesign/cli,0.7.38-canary.g464e105,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:47Z,2027-01-01T21:56:09Z,66.6,angular-auth-oidc-client,22.1.0,OK,line,0,0,,damienbod,False,False,30.0
+2027-01-01T23:02:48Z,2027-01-01T21:25:07Z,97.7,@modelcontextprotocol/server-memory,2.2.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:48Z,2027-01-01T22:33:19Z,29.5,@kubb/plugin-faker,5.7.0-canary.20270101T223159,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:49Z,2027-01-01T22:33:40Z,29.2,@kubb/plugin-client,6.10.0-canary.20270101T223200,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T23:02:50Z,2027-01-01T22:43:30Z,19.3,http-message-signatures,2.0.0-alpha.6,OK,line,0,0,,GitHub Actions,True,True,30.0
