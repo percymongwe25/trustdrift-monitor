@@ -27724,3 +27724,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T10:03:07Z,2027-01-01T09:52:49Z,10.3,@deepseek-ai/dsh-agent-preset,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
 2027-01-01T10:03:07Z,2027-01-01T09:56:23Z,6.7,@deepseek-ai/dsh-llm-deepseek-api-key,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
 2027-01-01T10:03:07Z,2027-01-01T09:56:55Z,6.2,@deepseek-ai/dsh-otel,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.0
+2027-01-01T10:33:10Z,2027-01-01T10:12:26Z,20.7,@deepseek-ai/dsh-tool-schedule,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.3
+2027-01-01T10:33:10Z,2027-01-01T10:07:08Z,26.0,@deepseek-ai/dsh-session-title-all-prompts-llm,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.3
+2027-01-01T10:33:10Z,2027-01-01T10:06:48Z,26.4,@deepseek-ai/dsh-experimental-worktree,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.3
+2027-01-01T10:33:10Z,2027-01-01T10:07:49Z,25.4,@deepseek-ai/dsh-tool-session-query,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.3
+2027-01-01T10:33:10Z,2027-01-01T10:07:14Z,25.9,@deepseek-ai/dsh-experimental-session-titles-bundle,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.3
+2027-01-01T10:33:10Z,2027-01-01T10:06:18Z,26.9,@deepseek-ai/dsh-experimental-inspector-profile,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.3
+2027-01-01T10:33:11Z,2027-01-01T10:04:39Z,28.5,@deepseek-ai/dsh-experimental-client-ui-cot-translation,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.3
+2027-01-01T10:33:11Z,2027-01-01T10:06:13Z,27.0,@deepseek-ai/dsh-experimental-session-inspector,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.3
+2027-01-01T10:33:11Z,2027-01-01T10:08:28Z,24.7,@deepseek-ai/dsh-experimental-translator,0.4.1-alpha.2,OK,line,0,0,,GitHub Actions,True,False,30.3
