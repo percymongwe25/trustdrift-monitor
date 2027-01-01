@@ -27496,3 +27496,7 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T05:02:42Z,2027-01-01T04:39:09Z,23.6,@react-native/eslint-config,0.90.0-nightly-20270101-42aff710c,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T05:02:42Z,2027-01-01T04:39:07Z,23.6,@analogjs/vite-plugin-angular,3.2.2-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-01T05:02:44Z,2027-01-01T04:47:37Z,15.1,prettier-eslint,17.1.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:32:39Z,2027-01-01T05:17:55Z,14.7,playwright,1.67.0-alpha-2027-01-01,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:32:41Z,2027-01-01T05:18:20Z,14.3,@playwright/test,1.67.0-alpha-2027-01-01,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:32:43Z,2027-01-01T04:38:52Z,53.9,@analogjs/vitest-angular,3.2.2-beta.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T05:32:44Z,2027-01-01T05:01:54Z,30.8,react-native-css,0.0.0-nightly.d1b3ec9,OK,line,0,0,,onlydans,False,False,30.0

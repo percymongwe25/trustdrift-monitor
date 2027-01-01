@@ -91,7 +91,7 @@
 @amplitude/session-replay-dom-privacy	d697f9a1a0	2026-12-21T17:22:04.890Z
 @amplitude/unified	c3abc921bd	2026-12-23T00:10:26.721Z
 @analogjs/vite-plugin-angular	f636c46803	2027-01-01T04:39:07.614Z
-@analogjs/vitest-angular	a4458649c2	2026-12-30T01:27:27.183Z
+@analogjs/vitest-angular	f636c46803	2027-01-01T04:38:52.590Z
 @analytics/cookie-utils	d3c7c0323e	2026-11-27T05:00:24Z
 @anatine/zod-mock	20879a5f01	2026-11-27T05:00:24Z
 @angular-architects/module-federation	5dc576620b	2026-11-27T05:00:24Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	25cd8dd73e	2026-12-16T12:12:08.244Z
 @platejs/math	3cd04985c9	2026-12-21T14:07:07.432Z
 @playwright/cli	abbe575b67	2026-12-17T23:35:03.346Z
-@playwright/test	35a924df32	2026-12-31T05:20:07.076Z
+@playwright/test	a5fb2592c5	2027-01-01T05:18:20.899Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	5f37e0ef27	2026-12-31T05:20:03.073Z
+playwright	b8331ce612	2027-01-01T05:17:55.297Z
 playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
@@ -5891,7 +5891,7 @@ react-native-builder-bob	3299f1800a	2026-12-20T20:22:32.448Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z
 react-native-config	45e92f02fa	2026-11-28T01:43:37Z
 react-native-crypto	5ad5df61e6	2026-11-28T01:43:37Z
-react-native-css	79b4206f7c	2026-12-31T04:48:27.637Z
+react-native-css	803bcc28ef	2027-01-01T05:01:54.810Z
 react-native-css-interop	51636524d5	2026-11-28T01:43:37Z
 react-native-drawer-layout	0c5602fc11	2026-12-21T21:15:28.570Z
 react-native-enriched-markdown	ee80b59967	2026-12-31T23:41:09.447Z
