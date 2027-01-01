@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	290ea7befe	2026-12-31T15:44:13.782Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	1317f49573	2027-01-01T08:36:28.657Z
+@astryxdesign/cli	6f40f5a653	2027-01-01T09:33:46.688Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -756,7 +756,7 @@
 @deepseek-ai/dsh-compaction-basic	d57a058a00	2027-01-01T09:55:07.059Z
 @deepseek-ai/dsh-compaction-image-offload	d57a058a00	2027-01-01T09:49:59.395Z
 @deepseek-ai/dsh-experimental-client-ui-cot-translation	d57a058a00	2027-01-01T10:04:39.891Z
-@deepseek-ai/dsh-experimental-forge-session	0965ebaa66	2026-12-29T13:18:32.658Z
+@deepseek-ai/dsh-experimental-forge-session	d57a058a00	2027-01-01T10:05:24.850Z
 @deepseek-ai/dsh-experimental-inspector-profile	d57a058a00	2027-01-01T10:06:18.378Z
 @deepseek-ai/dsh-experimental-session-inspector	d57a058a00	2027-01-01T10:06:13.460Z
 @deepseek-ai/dsh-experimental-session-titles-bundle	d57a058a00	2027-01-01T10:07:14.426Z
