@@ -2425,10 +2425,10 @@
 @szmarczak/http-timer	9a34bce565	2026-11-27T08:52:51Z
 @tableau/embedding-api	7ffa872fcb	2026-11-27T08:52:51Z
 @tailwindcss/language-server	29c6778280	2026-11-27T08:52:51Z
-@tailwindcss/node	e3d72ca1b0	2027-01-01T22:58:40.888Z
+@tailwindcss/node	b2f57c42e2	2027-01-01T23:09:18.951Z
 @tailwindcss/postcss	2282090132	2026-12-09T17:40:48.483Z
-@tailwindcss/vite	162e4226a0	2027-01-01T22:59:49.123Z
-@tailwindcss/webpack	aee114a79d	2027-01-01T22:59:51.442Z
+@tailwindcss/vite	d9cd68732b	2027-01-01T23:10:26.901Z
+@tailwindcss/webpack	f823ba388c	2027-01-01T23:09:39.378Z
 @takumi-rs/core	5b7b6555dc	2027-01-01T12:59:16.864Z
 @takumi-rs/wasm	5b7b6555dc	2027-01-01T13:00:21.657Z
 @tamagui/build	2ea5666c82	2026-11-27T08:52:51Z
@@ -3174,7 +3174,7 @@
 @zencoderai/slack-mcp-server	16d68b32f5	2026-11-27T08:52:51Z
 @zenstackhq/server	927e077325	2026-11-27T08:52:51Z
 @ziloen/remark-math	5a1e02faea	2026-11-27T08:52:51Z
-@zip.js/zip.js	a17d526df4	2027-01-01T21:26:51.406Z
+@zip.js/zip.js	66770115e2	2027-01-01T23:13:33.831Z
 @zkochan/js-yaml	faccda8d0e	2026-11-27T08:52:51Z
 @zkochan/rimraf	8f45c62e9a	2026-11-27T08:52:51Z
 @zone-eu/mailsplit	9501838098	2026-12-29T04:35:42.801Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	8216f34890	2027-01-01T21:36:38.869Z
-appium-uiautomator2-server	f825d9b6e3	2027-01-01T22:23:16.406Z
+appium-uiautomator2-server	f7e91b138c	2027-01-01T22:39:20.719Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	8de92e1b19	2026-12-31T21:47:58.809Z
@@ -4964,7 +4964,7 @@ launchdarkly-node-client-sdk	7486347fb1	2026-11-27T18:37:23Z
 launchdarkly-react-client-sdk	e01a0ded59	2026-11-27T18:37:23Z
 lazy-cache	3de527eb58	2026-11-27T18:37:23Z
 ldapts	b2cf57afee	2026-12-22T21:46:22.054Z
-less	0c4250e952	2027-01-01T02:35:18.393Z
+less	51505f2ea2	2027-01-01T23:24:27.636Z
 less-loader	df1e23b836	2026-12-18T06:13:40.944Z
 less-openui5	599a9432bd	2026-11-27T18:37:23Z
 level-iterator-stream	db20a940e3	2026-11-27T18:37:23Z
@@ -6532,7 +6532,7 @@ tagged-comment-parser	25639a8cb1	2026-11-29T01:35:38Z
 tailwind-api-utils	8a9376301d	2026-11-28T01:43:37Z
 tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
-tailwindcss	5065f8134c	2027-01-01T23:02:26.912Z
+tailwindcss	079c188e15	2027-01-01T23:09:12.351Z
 takumi-js	5b7b6555dc	2027-01-01T12:57:50.563Z
 takumi-pdf	5aa2d924fa	2027-01-01T12:58:50.814Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
@@ -7051,7 +7051,7 @@ xdate	75fd4f7aa5	2026-11-28T09:41:03Z
 xdg-app-paths	d46148ceee	2026-11-28T09:41:03Z
 xdg-trashdir	2cf98bf3cc	2026-11-28T09:41:03Z
 xhr-request-promise	43b379714c	2026-11-28T09:41:03Z
-xml-crypto	f11a8a70a2	2027-01-01T21:05:56.589Z
+xml-crypto	4425e526ca	2027-01-01T22:12:04.488Z
 xml-parser	3da1a629af	2026-11-28T09:41:03Z
 xmldom-format	0ff4cd303a	2026-11-28T09:41:03Z
 xmldsigjs	44441d0148	2026-11-28T09:41:03Z
