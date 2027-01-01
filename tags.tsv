@@ -421,7 +421,7 @@
 @bacons/xcode	687e75a99c	2026-11-29T01:35:38Z
 @balena/abstract-sql-compiler	c53a40870c	2026-11-28T07:56:02Z
 @balena/abstract-sql-to-typescript	2042165420	2026-11-28T01:01:20Z
-@base44/sdk	9a09dd916f	2026-12-31T17:21:44.633Z
+@base44/sdk	d53abf68e0	2027-01-01T13:19:28.251Z
 @base44/vite-plugin	036b309337	2026-12-27T09:50:57.603Z
 @bcherny/json-schema-ref-parser	92b3104e6f	2026-11-27T05:00:24Z
 @better-auth-ui/core	31ca1888f9	2026-11-27T05:00:24Z
@@ -743,7 +743,7 @@
 @deepseek-ai/dsh-client-ui-attachment	d57a058a00	2027-01-01T10:15:04.424Z
 @deepseek-ai/dsh-client-ui-goal	d57a058a00	2027-01-01T10:16:34.367Z
 @deepseek-ai/dsh-client-ui-jobs	d57a058a00	2027-01-01T10:18:06.579Z
-@deepseek-ai/dsh-client-ui-open-in-app	0965ebaa66	2026-12-29T13:31:06.122Z
+@deepseek-ai/dsh-client-ui-open-in-app	d57a058a00	2027-01-01T10:17:28.108Z
 @deepseek-ai/dsh-client-ui-permission-presets	d57a058a00	2027-01-01T10:19:04.756Z
 @deepseek-ai/dsh-client-ui-reference	d57a058a00	2027-01-01T10:19:03.854Z
 @deepseek-ai/dsh-client-ui-schedule	d57a058a00	2027-01-01T10:18:00.165Z
@@ -1133,7 +1133,7 @@
 @hocuspocus/extension-redis	3568a36e29	2026-12-16T07:43:38.676Z
 @hono/clerk-auth	97aac7ab45	2026-11-27T05:00:24Z
 @hono/structured-logger	b642f7bd9c	2026-11-27T05:00:24Z
-@hono/trpc-server	73e0add001	2026-12-31T12:32:27.824Z
+@hono/trpc-server	d55890442d	2027-01-01T12:57:30.728Z
 @hono/vite-build	cdeaef8fd7	2026-12-08T00:22:10Z
 @hono/vite-dev-server	5aa2d924fa	2026-12-28T11:02:27.460Z
 @hotwired/stimulus-webpack-helpers	05a4b223f2	2026-11-27T05:00:24Z
@@ -2430,7 +2430,7 @@
 @tailwindcss/vite	2282090132	2026-12-09T17:42:03.915Z
 @tailwindcss/webpack	1f40ef4cf2	2026-12-09T17:40:06.826Z
 @takumi-rs/core	5b7b6555dc	2027-01-01T12:59:16.864Z
-@takumi-rs/wasm	adf854f012	2027-01-01T08:52:04.857Z
+@takumi-rs/wasm	5b7b6555dc	2027-01-01T13:00:21.657Z
 @tamagui/build	2ea5666c82	2026-11-27T08:52:51Z
 @tannin/sprintf	6524ffde2d	2026-11-27T08:52:51Z
 @tanstack/ai-event-client	845d7d0f5a	2026-11-30T12:07:57Z
@@ -3275,7 +3275,7 @@ app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
 appium-remote-debugger	849118f741	2026-12-31T14:56:35.974Z
-appium-uiautomator2-server	950af4e326	2026-12-31T14:02:19.119Z
+appium-uiautomator2-server	ec628cb3a4	2027-01-01T12:21:01.381Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
 apps	8de92e1b19	2026-12-31T21:47:58.809Z
@@ -6533,7 +6533,7 @@ tailwind-api-utils	8a9376301d	2026-11-28T01:43:37Z
 tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
 tailwindcss	c56ed5e70a	2026-12-09T17:40:28.892Z
-takumi-js	adf854f012	2027-01-01T08:50:19.560Z
+takumi-js	5b7b6555dc	2027-01-01T12:57:50.563Z
 takumi-pdf	6b687e8b23	2027-01-01T08:50:20.383Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
 tap	08d0acaa3f	2026-12-15T04:26:47.958Z
