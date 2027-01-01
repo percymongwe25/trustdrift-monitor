@@ -27432,3 +27432,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T02:02:54Z,2027-01-01T01:55:10Z,7.7,eslint-plugin-jest,29.18.21,OK,line,0,0,,GitHub Actions,True,True,29.9
 2027-01-01T02:32:58Z,2027-01-01T02:26:51Z,6.1,comment-json,6.0.2,OK,overall,3,0,publisher_new,GitHub Actions,True,True,30.0
 2027-01-01T03:32:59Z,2027-01-01T03:00:02Z,32.9,lru-cache,11.6.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-01T03:57:32Z,2026-12-31T22:48:57Z,308.6,react-hook-form,7.95.0,OK,line,0,0,,GitHub Actions,True,True,24.9
+2027-01-01T03:57:32Z,2026-12-31T23:20:24Z,277.1,react-hook-form,8.0.0-beta.7,OK,line,0,0,,GitHub Actions,True,True,24.9
+2027-01-01T03:57:34Z,2027-01-01T02:41:17Z,76.3,ts-json-schema-generator,3.1.0-next.14,OK,line,0,0,,GitHub Actions,True,True,24.9
+2027-01-01T03:57:36Z,2027-01-01T02:26:11Z,91.4,@oclif/plugin-plugins,7.0.25,OK,line,0,0,,GitHub Actions,True,True,24.9
+2027-01-01T03:57:37Z,2027-01-01T02:47:30Z,70.1,@oclif/plugin-update,5.0.22,OK,line,0,0,,GitHub Actions,True,True,24.9

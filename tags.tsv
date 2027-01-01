@@ -1607,8 +1607,8 @@
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
-@oclif/plugin-plugins	fcb1350277	2026-12-24T05:20:02.981Z
-@oclif/plugin-update	9c19557431	2026-12-23T05:47:45.818Z
+@oclif/plugin-plugins	910d455519	2027-01-01T02:26:11.974Z
+@oclif/plugin-update	497092724c	2027-01-01T02:47:30.294Z
 @oclif/test	aa16173b23	2026-11-27T05:00:24Z
 @octokit/auth-action	470ddfb862	2026-11-29T01:35:38Z
 @octokit/auth-token	d116c77fe0	2026-11-27T05:00:24Z
@@ -5848,7 +5848,7 @@ react-google-charts	c36f65e990	2026-11-28T01:43:37Z
 react-google-recaptcha	6ca8fc8178	2026-11-28T01:43:37Z
 react-helmet	28fbd8c31f	2026-11-28T01:43:37Z
 react-helmet-async	c6f0c7ce65	2026-11-28T01:43:37Z
-react-hook-form	868389dc16	2026-12-19T00:06:17.518Z
+react-hook-form	d1583d1f03	2026-12-31T23:20:24.235Z
 react-hotkeys-hook	05d8ca8199	2026-11-28T01:43:37Z
 react-i18next	5b94bc3fcd	2026-12-25T08:10:58.353Z
 react-icons	ea560cb9b0	2026-11-28T01:43:37Z
@@ -6646,7 +6646,7 @@ ts-interface-checker	63498e83a9	2026-11-29T01:35:38Z
 ts-invariant	04993ca843	2026-11-28T01:43:37Z
 ts-jest	b59cae005f	2026-12-26T09:51:32.801Z
 ts-jest-mock-import-meta	e4fafcf5f3	2026-11-28T01:43:37Z
-ts-json-schema-generator	1dee99ce59	2026-12-22T19:40:23.915Z
+ts-json-schema-generator	7064fd992a	2027-01-01T02:41:17.089Z
 ts-loader	d97ce55ea0	2026-12-29T11:25:34.823Z
 ts-log	69d6b79081	2026-11-28T01:43:37Z
 ts-luxon	6ae3d07f08	2026-11-28T01:43:37Z
