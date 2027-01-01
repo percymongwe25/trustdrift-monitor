@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	1a3f0f3f5d	2026-12-31T01:14:16.817Z
+@ckeditor/ckeditor5-easy-image	6c2523ed99	2027-01-01T00:15:06.118Z
 @ckeditor/ckeditor5-format-painter	1a3f0f3f5d	2026-12-31T01:15:46.343Z
-@ckeditor/ckeditor5-image	1a3f0f3f5d	2026-12-31T01:14:32.700Z
-@ckeditor/ckeditor5-markdown-gfm	1a3f0f3f5d	2026-12-31T01:14:20.980Z
-@ckeditor/ckeditor5-remove-format	1a3f0f3f5d	2026-12-31T01:15:08.752Z
+@ckeditor/ckeditor5-image	6c2523ed99	2027-01-01T00:14:02.835Z
+@ckeditor/ckeditor5-markdown-gfm	6c2523ed99	2027-01-01T00:14:21.239Z
+@ckeditor/ckeditor5-remove-format	6c2523ed99	2027-01-01T00:14:40.505Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	9b47a0ff21	2026-12-27T18:33:27.689Z
@@ -4850,7 +4850,7 @@ json-custom-numbers	97aac7ab45	2026-11-27T18:37:23Z
 json-cycle	bdb8d6c656	2026-11-27T18:37:23Z
 json-diff	62c215752a	2026-12-31T12:54:44.658Z
 json-diff-kit	ed9994d4ac	2026-11-27T18:37:23Z
-json-diff-ts	f53ce70efa	2026-12-27T11:49:05.333Z
+json-diff-ts	c0407a70df	2026-12-31T23:21:50.823Z
 json-e	c54180f291	2026-11-27T18:37:23Z
 json-edit-react	65032abdc6	2026-11-27T18:37:23Z
 json-fixer	419e7f6bbe	2026-11-27T18:37:23Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	958a2caba6	2026-12-30T23:54:59.910Z
+next	7d0ad61b76	2026-12-31T23:54:40.004Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -5885,7 +5885,7 @@ react-native	426006ff28	2026-12-31T04:52:23.641Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
-react-native-audio-api	e656b573e0	2026-12-31T00:16:20.710Z
+react-native-audio-api	5fc18778e1	2027-01-01T00:17:42.095Z
 react-native-base64	7752b9f2a2	2026-11-28T01:43:37Z
 react-native-builder-bob	3299f1800a	2026-12-20T20:22:32.448Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z
@@ -5894,7 +5894,7 @@ react-native-crypto	5ad5df61e6	2026-11-28T01:43:37Z
 react-native-css	79b4206f7c	2026-12-31T04:48:27.637Z
 react-native-css-interop	51636524d5	2026-11-28T01:43:37Z
 react-native-drawer-layout	0c5602fc11	2026-12-21T21:15:28.570Z
-react-native-enriched-markdown	9c3a0f85aa	2026-12-29T23:40:40.446Z
+react-native-enriched-markdown	ee80b59967	2026-12-31T23:41:09.447Z
 react-native-fast-image	e5af0649c9	2026-11-28T01:43:37Z
 react-native-file-logger	d580e0fd77	2026-11-28T01:43:37Z
 react-native-file-viewer	5bb453f600	2026-11-28T01:43:37Z
