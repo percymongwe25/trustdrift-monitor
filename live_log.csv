@@ -27842,3 +27842,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T18:32:57Z,2027-01-01T17:58:13Z,34.7,@turbo/windows-64,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.3
 2027-01-01T18:32:57Z,2027-01-01T18:02:42Z,30.2,@turbo/darwin-64,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.3
 2027-01-01T18:32:57Z,2027-01-01T17:58:52Z,34.1,@turbo/windows-arm64,2.11.20-canary.1,OK,line,0,0,,GitHub Actions,True,True,30.3
+2027-01-01T19:02:40Z,2027-01-01T18:42:39Z,20.0,@astryxdesign/cli,0.7.37-canary.g2fa74c3,OK,line,0,0,,GitHub Actions,True,True,29.7
+2027-01-01T19:02:41Z,2027-01-01T18:41:31Z,21.2,fumadocs-typescript,6.0.3,OK,line,0,0,,GitHub Actions,True,True,29.7
+2027-01-01T19:02:42Z,2027-01-01T18:59:49Z,2.9,@libp2p/crypto,5.2.2-8bffb8e0e,OK,line,0,0,,GitHub Actions,True,True,29.7
+2027-01-01T19:02:43Z,2027-01-01T18:04:54Z,57.8,@kubb/plugin-faker,5.7.0-canary.20270101T180313,OK,line,0,0,,GitHub Actions,True,True,29.7
+2027-01-01T19:02:43Z,2027-01-01T18:45:53Z,16.8,@kubb/plugin-faker,5.7.0-canary.20270101T184254,OK,line,0,0,,GitHub Actions,True,True,29.7
+2027-01-01T19:02:44Z,2027-01-01T18:07:48Z,54.9,@kubb/plugin-client,6.10.0-canary.20270101T180314,OK,line,0,0,,GitHub Actions,True,True,29.7
+2027-01-01T19:02:44Z,2027-01-01T18:44:53Z,17.9,@kubb/plugin-client,6.10.0-canary.20270101T184255,OK,line,0,0,,GitHub Actions,True,True,29.7
+2027-01-01T19:02:45Z,2027-01-01T18:56:52Z,5.9,viem,0.0.0-pr-6126-c358861,OK,line,0,0,,GitHub Actions,True,True,29.7
