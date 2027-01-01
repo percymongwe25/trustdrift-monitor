@@ -27771,3 +27771,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T12:33:05Z,2027-01-01T11:45:05Z,48.0,node-opcua-client-proxy,2.199.2,OK,line,0,0,,GitHub Actions,True,True,30.3
 2027-01-01T12:33:06Z,2027-01-01T11:57:16Z,35.8,@open-pencil/fig,0.20.0-nightly.20270101,OK,line,0,0,,GitHub Actions,True,True,30.3
 2027-01-01T12:54:59Z,2027-01-01T12:20:47Z,34.2,ts-loader,10.0.2,OK,line,0,0,,GitHub Actions,True,True,21.7
+2027-01-01T13:32:39Z,2027-01-01T12:59:16Z,33.4,@takumi-rs/core,2.27.0,OK,line,0,0,,GitHub Actions,True,True,25.4
