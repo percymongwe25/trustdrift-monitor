@@ -3174,7 +3174,7 @@
 @zencoderai/slack-mcp-server	16d68b32f5	2026-11-27T08:52:51Z
 @zenstackhq/server	927e077325	2026-11-27T08:52:51Z
 @ziloen/remark-math	5a1e02faea	2026-11-27T08:52:51Z
-@zip.js/zip.js	6a3d074c7c	2027-01-01T19:23:48.838Z
+@zip.js/zip.js	a17d526df4	2027-01-01T21:26:51.406Z
 @zkochan/js-yaml	faccda8d0e	2026-11-27T08:52:51Z
 @zkochan/rimraf	8f45c62e9a	2026-11-27T08:52:51Z
 @zone-eu/mailsplit	9501838098	2026-12-29T04:35:42.801Z
@@ -4148,7 +4148,7 @@ eslint-plugin-i18next	27a98788fe	2026-11-29T01:35:38Z
 eslint-plugin-import-lite	cca4616641	2026-11-27T18:37:23Z
 eslint-plugin-jasmine	00cd4dcd55	2026-11-27T18:37:23Z
 eslint-plugin-jest	c3eb8560ed	2027-01-01T21:23:36.731Z
-eslint-plugin-jest-dom	7102fedac5	2026-12-31T23:49:04.805Z
+eslint-plugin-jest-dom	2985b160b5	2027-01-01T21:52:04.420Z
 eslint-plugin-jest-extended	8449dde6ae	2026-11-27T18:37:23Z
 eslint-plugin-jest-formatting	1e2a2dc6ff	2026-11-27T18:37:23Z
 eslint-plugin-jsdoc	7b28f0072b	2027-01-01T14:01:00.445Z
@@ -5979,7 +5979,7 @@ react-universal-interface	264dba5eb1	2026-11-28T01:43:37Z
 react-use	ab51db55d8	2026-11-29T01:35:38Z
 react-virtualized-auto-sizer	b0b165340c	2026-12-27T14:00:22.314Z
 react-webcam	0bee654e9a	2026-11-28T01:43:37Z
-react-window	4b3de0ca94	2026-12-31T00:08:16.552Z
+react-window	dbe77001ad	2027-01-01T21:33:07.351Z
 react-with-styles-interface-css	d57dd9831c	2026-11-28T01:43:37Z
 react18-json-view	3308ee8c80	2026-11-28T01:43:37Z
 read-all-stream	2cf98bf3cc	2026-11-28T01:43:37Z
@@ -6655,7 +6655,7 @@ ts-markdown-builder	3e0ecdd3a7	2026-11-28T01:43:37Z
 ts-md5	8ba95b50ef	2026-11-29T01:35:38Z
 ts-morph	940e5d4215	2026-12-25T17:10:57.077Z
 ts-pnp	845d7d0f5a	2026-11-28T01:43:37Z
-ts-proto	3071bc4bb1	2026-12-31T15:35:22.279Z
+ts-proto	33914bcde8	2027-01-01T20:55:47.684Z
 ts-retry-promise	3f387c31b2	2026-11-28T01:43:37Z
 tsconfig-paths-webpack-plugin	c366a58e90	2026-11-29T01:35:38Z
 tsconfig-to-swcconfig	8fa006f410	2026-11-28T01:43:37Z
@@ -7051,7 +7051,7 @@ xdate	75fd4f7aa5	2026-11-28T09:41:03Z
 xdg-app-paths	d46148ceee	2026-11-28T09:41:03Z
 xdg-trashdir	2cf98bf3cc	2026-11-28T09:41:03Z
 xhr-request-promise	43b379714c	2026-11-28T09:41:03Z
-xml-crypto	c61c15a3a3	2026-11-28T09:41:03Z
+xml-crypto	f11a8a70a2	2027-01-01T21:05:56.589Z
 xml-parser	3da1a629af	2026-11-28T09:41:03Z
 xmldom-format	0ff4cd303a	2026-11-28T09:41:03Z
 xmldsigjs	44441d0148	2026-11-28T09:41:03Z
