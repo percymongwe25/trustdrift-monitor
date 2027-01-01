@@ -27405,3 +27405,28 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-01T01:02:44Z,2027-01-01T00:11:53Z,50.8,viem,2.58.19,OK,line,0,0,,GitHub Actions,True,True,29.6
 2027-01-01T01:02:46Z,2027-01-01T00:10:42Z,52.1,@upstash/redis,0.0.0-ci.c4cf4e48dc101bcb6102968d57bd45167a440dd9-20270101000806,OK,line,0,0,,GitHub Actions,True,True,29.6
 2027-01-01T01:02:47Z,2026-12-31T23:44:07Z,78.7,@next/bundle-analyzer,16.6.0-canary.42,OK,line,0,0,,GitHub Actions,True,True,29.6
+2027-01-01T02:02:42Z,2027-01-01T01:38:47Z,23.9,@vue/shared,3.5.49,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:42Z,2027-01-01T01:38:31Z,24.2,@vue/compiler-core,3.5.49,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:42Z,2027-01-01T01:41:08Z,21.6,@vue/compiler-dom,3.5.49,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:42Z,2027-01-01T01:39:12Z,23.5,@vue/compiler-sfc,3.5.49,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:43Z,2027-01-01T01:39:15Z,23.5,@vue/compiler-ssr,3.5.49,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:43Z,2027-01-01T01:38:29Z,24.2,@vue/reactivity,3.5.49,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:43Z,2027-01-01T01:39:18Z,23.4,vue,3.5.49,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:44Z,2027-01-01T01:38:58Z,23.8,@vue/runtime-dom,3.5.49,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:44Z,2027-01-01T01:38:55Z,23.8,@vue/runtime-core,3.5.49,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:44Z,2027-01-01T01:41:35Z,21.2,@vue/server-renderer,3.5.49,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:44Z,2027-01-01T00:03:45Z,119.0,@discordjs/formatters,1.0.0-dev.1798761736-492409d88,OK,line,0,0,,crawl,False,True,29.9
+2027-01-01T02:02:44Z,2027-01-01T01:00:14Z,62.5,@pulumi/docker-build,0.1.0-alpha.1798763907,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:45Z,2027-01-01T01:15:37Z,47.1,@ckeditor/ckeditor5-image,0.0.0-nightly-20270101.0,OK,line,0,0,,CircleCI,True,False,29.9
+2027-01-01T02:02:47Z,2027-01-01T01:13:51Z,48.9,@ckeditor/ckeditor5-remove-format,0.0.0-nightly-20270101.0,OK,line,0,0,,CircleCI,True,False,29.9
+2027-01-01T02:02:47Z,2027-01-01T01:14:03Z,48.7,@ckeditor/ckeditor5-markdown-gfm,0.0.0-nightly-20270101.0,OK,line,0,0,,CircleCI,True,False,29.9
+2027-01-01T02:02:49Z,2027-01-01T01:14:51Z,48.0,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20270101.0,OK,line,0,0,,CircleCI,True,False,29.9
+2027-01-01T02:02:50Z,2027-01-01T01:59:01Z,3.8,@google/gemini-cli,0.76.0-nightly.20270101.g4b0312ccb,OK,line,0,0,,google-wombot,False,False,29.9
+2027-01-01T02:02:52Z,2027-01-01T00:41:45Z,81.1,babel-plugin-relay,0.0.0-main-5ee76786,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:53Z,2027-01-01T01:40:13Z,22.7,@vue/compat,3.5.49,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:53Z,2027-01-01T00:35:13Z,87.7,@upstash/vector,0.0.0-ci.21f011f3eff0ee0dc22c4d20d8807a48dca12451-20270101003318,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:53Z,2027-01-01T01:17:37Z,45.3,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20270101.0,OK,line,0,0,,CircleCI,True,False,29.9
+2027-01-01T02:02:53Z,2027-01-01T01:07:25Z,55.5,@materializeinc/sql-pretty,26.57.0-dev.0.26237,OK,line,0,0,,def-,False,False,29.9
+2027-01-01T02:02:54Z,2027-01-01T01:12:56Z,50.0,eslint-plugin-jest,29.18.19,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:54Z,2027-01-01T01:24:38Z,38.3,eslint-plugin-jest,29.18.20,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-01T02:02:54Z,2027-01-01T01:55:10Z,7.7,eslint-plugin-jest,29.18.21,OK,line,0,0,,GitHub Actions,True,True,29.9
