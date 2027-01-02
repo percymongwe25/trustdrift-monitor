@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	290ea7befe	2026-12-31T15:44:13.782Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	ac9aaf666d	2027-01-01T22:31:40.501Z
+@astryxdesign/cli	19a745ea6d	2027-01-01T23:32:15.076Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -1548,8 +1548,8 @@
 @nevware21/ts-async	69ec026f6f	2026-12-31T01:57:22.544Z
 @next-auth/prisma-adapter	3bd933d958	2026-11-29T01:35:38Z
 @next/bundle-analyzer	7d0ad61b76	2026-12-31T23:44:07.162Z
-@next/env	7d0ad61b76	2026-12-31T23:43:55.888Z
-@next/eslint-plugin-next	7d0ad61b76	2026-12-31T23:43:44.088Z
+@next/env	215d79a3c3	2027-01-01T23:44:19.265Z
+@next/eslint-plugin-next	215d79a3c3	2027-01-01T23:43:14.541Z
 @nextcloud/eslint-config	968cc51f5c	2026-11-27T05:00:24Z
 @nextcloud/vue	41c3b59507	2026-11-27T05:00:24Z
 @nextui-org/use-image	210195c20c	2026-11-27T05:00:24Z
@@ -3278,7 +3278,7 @@ appium-remote-debugger	8216f34890	2027-01-01T21:36:38.869Z
 appium-uiautomator2-server	f7e91b138c	2027-01-01T22:39:20.719Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
-apps	8de92e1b19	2026-12-31T21:47:58.809Z
+apps	82b42f4e4e	2027-01-01T23:44:02.862Z
 archiver-zip-encrypted	0ff4cd303a	2026-11-29T01:35:38Z
 archy	b642f7bd9c	2026-11-27T08:52:51Z
 arg	d1e793fb35	2026-11-29T01:35:38Z
@@ -4085,7 +4085,7 @@ eslint-config-expo	5fbd709b2f	2026-12-09T22:21:52.927Z
 eslint-config-flat-gitignore	8faa8c5798	2026-11-27T18:37:23Z
 eslint-config-google	4b1e9e9fcf	2026-11-29T01:35:38Z
 eslint-config-love	57eb0892ca	2026-11-27T18:37:23Z
-eslint-config-next	7d0ad61b76	2026-12-31T23:44:28.974Z
+eslint-config-next	215d79a3c3	2027-01-01T23:45:54.868Z
 eslint-config-react-app	a01fb7ffa3	2026-11-27T18:37:23Z
 eslint-config-riot	d0318a8cab	2026-11-27T18:37:23Z
 eslint-config-semistandard	059267af77	2026-11-27T18:37:23Z
