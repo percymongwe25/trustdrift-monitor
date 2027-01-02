@@ -27957,3 +27957,8 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-02T02:03:00Z,2027-01-02T01:26:11Z,36.8,flat-cache,7.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T02:03:00Z,2027-01-02T01:25:49Z,37.2,xml-crypto,6.4.3,OK,line,0,0,,cjbarth,False,False,30.0
 2027-01-02T02:03:01Z,2027-01-02T01:04:12Z,58.8,@zip.js/zip.js,2.39.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T02:15:16Z,2027-01-01T22:32:06Z,223.2,@tailwindcss/postcss,0.0.0-insiders.X32da6ab,OK,line,0,0,,GitHub Actions,True,True,12.6
+2027-01-02T02:15:16Z,2027-01-01T23:01:39Z,193.6,@tailwindcss/postcss,0.0.0-insiders.X5d0a9a6,OK,line,0,0,,GitHub Actions,True,True,12.6
+2027-01-02T02:15:16Z,2027-01-01T23:09:26Z,185.8,@tailwindcss/postcss,0.0.0-insiders.Xd98d256,OK,line,0,0,,GitHub Actions,True,True,12.6
+2027-01-02T02:15:16Z,2027-01-01T23:59:37Z,135.6,@tailwindcss/postcss,0.0.0-insiders.X9320d0b,OK,line,0,0,,GitHub Actions,True,True,12.6
+2027-01-02T02:15:16Z,2027-01-02T00:15:11Z,120.1,@tailwindcss/postcss,0.0.0-insiders.X8a3dafa,OK,line,0,0,,GitHub Actions,True,True,12.6
