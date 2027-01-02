@@ -28040,3 +28040,31 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-02T11:02:41Z,2027-01-02T09:21:12Z,101.5,i18next-http-middleware,3.12.0,OK,line,0,0,,adrai,False,False,30.0
 2027-01-02T11:02:41Z,2027-01-02T10:43:51Z,18.8,windmill-client,1.926.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T11:02:41Z,2027-01-02T09:54:29Z,68.2,node-opcua-alarm-condition,2.199.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:40Z,2027-01-02T09:53:40Z,99.0,node-opcua-pseudo-session,2.199.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:40Z,2027-01-02T09:55:31Z,97.2,node-opcua-client,2.199.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:42Z,2027-01-02T09:51:43Z,101.0,node-opcua-service-translate-browse-path,2.199.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:42Z,2027-01-02T09:52:05Z,100.6,node-opcua-service-session,2.199.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:42Z,2027-01-02T09:57:08Z,95.6,node-opcua-server,2.199.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:43Z,2027-01-02T10:11:33Z,81.2,@materializeinc/sql-pretty,26.58.0-dev.0.26245,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T11:32:43Z,2027-01-02T10:11:49Z,80.9,@materializeinc/sql-pretty,26.58.0-dev.0.26246,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T11:32:43Z,2027-01-02T10:12:09Z,80.6,@materializeinc/sql-pretty,26.58.0-dev.0.26247,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T11:32:43Z,2027-01-02T10:16:07Z,76.6,@materializeinc/sql-pretty,26.58.0-dev.0.26248,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T11:32:43Z,2027-01-02T10:17:00Z,75.7,@materializeinc/sql-pretty,26.58.0-dev.0.26251,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T11:32:43Z,2027-01-02T10:17:39Z,75.1,@materializeinc/sql-pretty,26.58.0-dev.0.26250,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T11:32:43Z,2027-01-02T10:17:54Z,74.8,@materializeinc/sql-pretty,26.58.0-dev.0.26249,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T11:32:43Z,2027-01-02T10:23:26Z,69.3,@materializeinc/sql-pretty,26.58.0-dev.0.26253,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T11:32:43Z,2027-01-02T10:23:38Z,69.1,@materializeinc/sql-pretty,26.58.0-dev.0.26255,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T11:32:43Z,2027-01-02T10:24:15Z,68.5,@materializeinc/sql-pretty,26.58.0-dev.0.26252,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T11:32:43Z,2027-01-02T10:24:29Z,68.2,@materializeinc/sql-pretty,26.58.0-dev.0.26254,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T11:32:45Z,2027-01-02T09:54:15Z,98.5,node-opcua-client-proxy,2.199.4,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:45Z,2027-01-02T10:48:54Z,43.9,hast-util-to-estree,3.2.0,OK,line,0,0,,wooorm,False,False,30.0
+2027-01-02T11:32:45Z,2027-01-02T10:24:03Z,68.7,@vue/language-core,3.4.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:46Z,2027-01-02T11:24:13Z,8.5,fast-json-patch,3.2.2,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:46Z,2027-01-02T10:23:38Z,69.1,vue-component-type-helpers,3.4.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:46Z,2027-01-02T10:24:11Z,68.6,vue-tsc,3.4.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:47Z,2027-01-02T10:45:25Z,47.4,hast-util-select,7.1.0,OK,overall,0,0,,wooorm,False,False,30.0
+2027-01-02T11:32:47Z,2027-01-02T10:24:35Z,68.2,vue-component-meta,3.4.6,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:48Z,2027-01-02T11:25:41Z,7.1,@textlint/markdown-to-ast,16.2.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:48Z,2027-01-02T10:34:30Z,58.3,appium-remote-debugger,19.3.16,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:49Z,2027-01-02T11:24:46Z,8.1,@textlint/source-code-fixer,16.2.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T11:32:49Z,2027-01-02T11:23:22Z,9.5,@textlint/textlint-plugin-markdown,16.2.7,OK,line,0,0,,GitHub Actions,True,True,30.0
