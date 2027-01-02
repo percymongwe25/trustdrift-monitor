@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	a1ca2b8ee8	2027-01-01T01:14:51.089Z
-@ckeditor/ckeditor5-format-painter	a1ca2b8ee8	2027-01-01T01:17:37.157Z
+@ckeditor/ckeditor5-format-painter	f8094f5806	2027-01-02T00:15:55.534Z
 @ckeditor/ckeditor5-image	a1ca2b8ee8	2027-01-01T01:15:37.377Z
 @ckeditor/ckeditor5-markdown-gfm	a1ca2b8ee8	2027-01-01T01:14:03.666Z
 @ckeditor/ckeditor5-remove-format	a1ca2b8ee8	2027-01-01T01:13:51.870Z
@@ -1262,8 +1262,8 @@
 @koa/router	9c2e0fb0e8	2027-01-01T07:46:30.229Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	b96df57f56	2027-01-01T22:33:40.101Z
-@kubb/plugin-faker	f0b4ab4d58	2027-01-01T22:33:19.342Z
+@kubb/plugin-client	b02607b4f1	2027-01-01T23:37:57.669Z
+@kubb/plugin-faker	1f58159cdf	2027-01-01T23:37:36.998Z
 @kubernetes/client-node	b9661705b7	2026-12-15T16:57:08.993Z
 @kurkle/color	296a85db13	2026-12-30T09:59:31.999Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	ab9e9248f5	2027-01-01T05:18:27.643Z
+@materializeinc/sql-pretty	f4082577c3	2027-01-02T00:04:27.024Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -2425,9 +2425,9 @@
 @szmarczak/http-timer	9a34bce565	2026-11-27T08:52:51Z
 @tableau/embedding-api	7ffa872fcb	2026-11-27T08:52:51Z
 @tailwindcss/language-server	29c6778280	2026-11-27T08:52:51Z
-@tailwindcss/node	b2f57c42e2	2027-01-01T23:09:18.951Z
+@tailwindcss/node	ee0fc7e8c2	2027-01-02T00:15:55.526Z
 @tailwindcss/postcss	2282090132	2026-12-09T17:40:48.483Z
-@tailwindcss/vite	d9cd68732b	2027-01-01T23:10:26.901Z
+@tailwindcss/vite	33f2cc81be	2027-01-02T00:15:22.410Z
 @tailwindcss/webpack	f823ba388c	2027-01-01T23:09:39.378Z
 @takumi-rs/core	5b7b6555dc	2027-01-01T12:59:16.864Z
 @takumi-rs/wasm	5b7b6555dc	2027-01-01T13:00:21.657Z
@@ -4828,7 +4828,7 @@ js-priority-queue	0ff471f5e2	2026-11-27T18:37:23Z
 js-queue	97aac7ab45	2026-11-27T18:37:23Z
 js-sql-parser	c5f119dcf9	2026-11-27T18:37:23Z
 js-string-escape	05a4b223f2	2026-11-27T18:37:23Z
-js-yaml	9428455c5f	2027-01-01T20:34:40.932Z
+js-yaml	64656feb2c	2027-01-02T00:04:49.613Z
 js-yaml-cloudformation-schema	b642f7bd9c	2026-11-27T18:37:23Z
 js-yaml-js-types	05a4b223f2	2026-11-27T18:37:23Z
 jsbn	f24908651f	2026-11-29T01:35:38Z
@@ -5318,7 +5318,7 @@ netrc-parser	4c878dcb8a	2026-11-28T01:43:37Z
 new-array	b642f7bd9c	2026-11-28T01:43:37Z
 new-date	8a9376301d	2026-11-28T01:43:37Z
 new-find-package-json	0ff4cd303a	2026-11-28T01:43:37Z
-next	7d0ad61b76	2026-12-31T23:54:40.004Z
+next	215d79a3c3	2027-01-01T23:54:11.460Z
 next-build-id	64abb08387	2026-11-28T01:43:37Z
 next-http-proxy-middleware	a32b878191	2026-11-28T01:43:37Z
 next-i18n-router	eebf57b2db	2026-11-28T01:43:37Z
@@ -6532,7 +6532,7 @@ tagged-comment-parser	25639a8cb1	2026-11-29T01:35:38Z
 tailwind-api-utils	8a9376301d	2026-11-28T01:43:37Z
 tailwind-config-viewer	ed4de2be20	2026-11-28T01:43:37Z
 tailwind-merge	58954c5ad3	2026-12-02T21:46:22Z
-tailwindcss	079c188e15	2027-01-01T23:09:12.351Z
+tailwindcss	4e2408228a	2027-01-02T00:14:57.386Z
 takumi-js	5b7b6555dc	2027-01-01T12:57:50.563Z
 takumi-pdf	5aa2d924fa	2027-01-01T12:58:50.814Z
 talt	f94495ddd3	2026-11-28T01:43:37Z
@@ -7018,7 +7018,7 @@ which	5fe2261681	2026-11-28T01:43:37Z
 which-command	32e66ce198	2026-11-28T01:43:37Z
 which-typed-array	b51410bae2	2026-11-28T01:43:37Z
 wif	db20a940e3	2026-11-28T01:43:37Z
-windmill-client	598578cda5	2026-12-31T15:20:23.411Z
+windmill-client	5e6afd1e45	2027-01-01T23:21:18.682Z
 wink-tokenizer	f862809e8c	2026-11-29T01:35:38Z
 winston	a0163a256d	2026-11-28T01:43:37Z
 winston-daily-rotate-file	ad8eb9bfa2	2026-11-28T01:43:37Z
