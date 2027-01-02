@@ -28068,3 +28068,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-02T11:32:48Z,2027-01-02T10:34:30Z,58.3,appium-remote-debugger,19.3.16,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T11:32:49Z,2027-01-02T11:24:46Z,8.1,@textlint/source-code-fixer,16.2.7,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T11:32:49Z,2027-01-02T11:23:22Z,9.5,@textlint/textlint-plugin-markdown,16.2.7,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T12:32:39Z,2027-01-02T10:38:52Z,113.8,hast-util-to-jsx-runtime,2.4.0,OK,line,0,0,,wooorm,False,False,29.6
+2027-01-02T12:32:40Z,2027-01-02T11:23:53Z,68.8,@textlint/config-loader,16.2.7,OK,line,0,0,,GitHub Actions,True,True,29.6
+2027-01-02T12:32:40Z,2027-01-02T12:16:33Z,16.1,eslint-parser-plain,0.1.2,NO-BASELINE,none,0,0,,so1ve,False,False,29.6

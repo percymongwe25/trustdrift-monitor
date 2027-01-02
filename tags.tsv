@@ -2523,7 +2523,7 @@
 @testing-library/vue	1777814ea8	2026-11-27T08:52:51Z
 @testmo/testmo-api	6877d6b51d	2026-11-29T01:35:38Z
 @textea/json-viewer	26c03db57c	2026-11-27T08:52:51Z
-@textlint/config-loader	a461ecfb8c	2026-12-30T11:17:35.187Z
+@textlint/config-loader	79759e68cc	2027-01-02T11:23:53.276Z
 @textlint/markdown-to-ast	0c055bf3ee	2027-01-02T11:25:41.202Z
 @textlint/regexp-string-matcher	ed4de2be20	2026-11-29T01:35:38Z
 @textlint/source-code-fixer	3e19de438d	2027-01-02T11:24:46.649Z
@@ -4114,7 +4114,7 @@ eslint-mdx	58bab6728a	2026-12-30T16:00:24.321Z
 eslint-merge-processors	0ff4cd303a	2026-11-27T18:37:23Z
 eslint-module-utils	024cf51adb	2026-11-27T18:37:23Z
 eslint-node-test	05a4b223f2	2026-11-27T18:37:23Z
-eslint-parser-plain	045f1e29ca	2026-11-27T18:37:23Z
+eslint-parser-plain	c944e07909	2027-01-02T12:16:33.522Z
 eslint-plugin-angular	3939af18b8	2026-11-27T18:37:23Z
 eslint-plugin-antfu	23f56efb90	2026-12-07T06:42:33Z
 eslint-plugin-array-func	64796b076e	2026-11-27T18:37:23Z
@@ -4554,7 +4554,7 @@ hast-util-sanitize	3939af18b8	2027-01-01T16:15:37.232Z
 hast-util-select	856ec0bef2	2027-01-02T10:45:25.805Z
 hast-util-to-estree	234ed9807b	2027-01-02T10:48:54.073Z
 hast-util-to-html	797e5869a2	2027-01-02T10:40:24.329Z
-hast-util-to-jsx-runtime	a6a77a6554	2026-11-27T18:37:23Z
+hast-util-to-jsx-runtime	8faa8c5798	2027-01-02T10:38:52.799Z
 hast-util-to-parse5	e20a6a5ecf	2027-01-02T10:44:13.017Z
 hast-util-to-text	b23dda9e03	2026-11-27T18:37:23Z
 hast-util-whitespace	ada7a57f4e	2026-11-27T18:37:23Z
