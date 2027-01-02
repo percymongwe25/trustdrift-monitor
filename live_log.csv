@@ -27978,3 +27978,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-02T04:02:40Z,2027-01-02T03:07:52Z,54.8,viem,0.0.0-pr-6130-1a4d11c,OK,line,0,0,,GitHub Actions,True,True,29.9
 2027-01-02T04:02:42Z,2027-01-02T03:46:02Z,16.7,@tanstack/markdown,1.2.6,OK,line,0,0,,GitHub Actions,True,True,29.9
 2027-01-02T04:02:42Z,2027-01-02T03:47:39Z,15.1,eslint-plugin-react-perf,3.4.1,OK,line,0,0,,cvazac,False,False,29.9
+2027-01-02T04:32:39Z,2027-01-02T04:03:54Z,28.8,@react-native/normalize-colors,0.90.0-nightly-20270102-4b531d861,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T04:32:40Z,2027-01-02T04:04:33Z,28.1,@react-native/codegen,0.90.0-nightly-20270102-4b531d861,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T04:32:40Z,2027-01-02T04:01:48Z,30.9,@isaacs/ttlcache,3.0.4,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T04:32:41Z,2027-01-02T04:04:49Z,27.9,@react-native/js-polyfills,0.90.0-nightly-20270102-4b531d861,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T04:32:41Z,2027-01-02T04:02:56Z,29.7,@react-native/babel-plugin-codegen,0.90.0-nightly-20270102-4b531d861,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T04:32:41Z,2027-01-02T04:02:43Z,30.0,windmill-client,1.925.0,OK,line,0,0,,GitHub Actions,True,True,30.0
