@@ -28020,3 +28020,4 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-02T07:32:40Z,2027-01-02T07:20:48Z,11.9,slate-react,0.148.8-20270102071833,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T07:32:42Z,2027-01-02T07:21:33Z,11.1,@fallow-cli/linux-x64-gnu,4.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T07:32:42Z,2027-01-02T07:21:50Z,10.9,@fallow-cli/linux-x64-musl,4.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T08:02:43Z,2027-01-02T07:36:22Z,26.3,pngjs,8.0.0,OK,overall,0,0,,lukeapage,False,False,30.1
