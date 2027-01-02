@@ -519,11 +519,11 @@
 @chenshuai2144/sketch-color	886b91b3b2	2026-11-27T05:00:24Z
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
-@ckeditor/ckeditor5-easy-image	f8094f5806	2027-01-02T00:14:30.336Z
+@ckeditor/ckeditor5-easy-image	043d1a3610	2027-01-02T01:14:00.518Z
 @ckeditor/ckeditor5-format-painter	043d1a3610	2027-01-02T01:15:26.416Z
-@ckeditor/ckeditor5-image	f8094f5806	2027-01-02T00:13:57.764Z
-@ckeditor/ckeditor5-markdown-gfm	f8094f5806	2027-01-02T00:15:38.752Z
-@ckeditor/ckeditor5-remove-format	f8094f5806	2027-01-02T00:13:55.407Z
+@ckeditor/ckeditor5-image	043d1a3610	2027-01-02T01:13:50.147Z
+@ckeditor/ckeditor5-markdown-gfm	043d1a3610	2027-01-02T01:13:17.388Z
+@ckeditor/ckeditor5-remove-format	043d1a3610	2027-01-02T01:14:56.990Z
 @ckeditor/ckeditor5-template	f32c196ad9	2026-11-28T01:16:14Z
 @ckpack/vue-color	c5f119dcf9	2026-11-29T01:35:38Z
 @clack/prompts	9b47a0ff21	2026-12-27T18:33:27.689Z
@@ -1071,7 +1071,7 @@
 @google-cloud/sql	fc73175904	2026-12-17T00:12:09.585Z
 @google-cloud/storage	9a8f6e30d7	2026-12-14T20:42:12.393Z
 @google-cloud/tasks	c9a5f3171f	2026-12-17T00:11:49.582Z
-@google/gemini-cli	3752e893a5	2027-01-01T01:59:01.084Z
+@google/gemini-cli	1c62dc501d	2027-01-02T01:33:52.626Z
 @googlemaps/js-api-loader	d6f8c358fa	2026-11-27T05:00:24Z
 @gql.tada/cli-utils	52806bc8a5	2026-12-21T14:23:07.110Z
 @grafana/e2e-selectors	690c24095f	2026-12-30T12:20:41.461Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	f4082577c3	2027-01-02T00:04:27.024Z
+@materializeinc/sql-pretty	edc6762e78	2027-01-02T02:25:45.340Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -2310,7 +2310,7 @@
 @storybook/addon-a11y	e67258f9ee	2026-12-28T14:06:37.015Z
 @storybook/addon-interactions	b764f10483	2026-12-17T12:59:00.876Z
 @storybook/addon-mdx-gfm	49ad94a9be	2026-12-17T12:57:26.418Z
-@storybook/addon-ondevice-actions	1b3a520e89	2026-12-01T23:40:14Z
+@storybook/addon-ondevice-actions	7c4279533b	2027-01-02T02:23:09.861Z
 @storybook/addon-queryparams	004b5fa67b	2026-11-27T08:52:51Z
 @storybook/addon-styling-webpack	58af04915e	2026-12-01T13:29:47Z
 @storybook/addon-webpack5-compiler-babel	c56cd25309	2026-11-27T08:52:51Z
