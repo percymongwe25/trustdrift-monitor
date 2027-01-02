@@ -2448,7 +2448,7 @@
 @tanstack/eslint-plugin-start	045f1e29ca	2026-12-23T18:19:30.581Z
 @tanstack/expo-db-sqlite-persistence	d629ff4127	2026-12-16T16:31:13.849Z
 @tanstack/history	1f27d2db43	2026-12-23T18:21:31.520Z
-@tanstack/markdown	6386c43a5a	2026-12-30T05:22:57.229Z
+@tanstack/markdown	6abaa09dce	2027-01-02T03:46:02.724Z
 @tanstack/nitro-v2-vite-plugin	4a785bd963	2026-11-27T08:52:51Z
 @tanstack/offline-transactions	3da1a629af	2026-11-27T08:52:51Z
 @tanstack/query-db-collection	04a578ba2e	2026-12-16T16:31:33.525Z
@@ -4183,7 +4183,7 @@ eslint-plugin-react-jsx	85dd85bd8b	2026-12-23T12:32:01.810Z
 eslint-plugin-react-naming-convention	d096de8108	2026-12-23T12:32:37.443Z
 eslint-plugin-react-native	db20a940e3	2026-11-27T18:37:23Z
 eslint-plugin-react-native-globals	c944e07909	2026-11-27T18:37:23Z
-eslint-plugin-react-perf	938d55a48c	2026-11-27T18:37:23Z
+eslint-plugin-react-perf	d35d1fdbc5	2027-01-02T03:47:39.170Z
 eslint-plugin-react-rsc	85dd85bd8b	2026-12-23T12:33:14.009Z
 eslint-plugin-react-web-api	d096de8108	2026-12-23T12:32:24.381Z
 eslint-plugin-redux-saga	a573a96489	2026-11-27T18:37:23Z
@@ -6832,7 +6832,7 @@ verdaccio	b6f2984ef5	2026-12-28T09:31:44.983Z
 vfile	cb1f431460	2026-12-30T14:14:44.954Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	7bad6c28fe	2027-01-02T01:43:29.524Z
+viem	9a7f75dc03	2027-01-02T03:07:52.330Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z
