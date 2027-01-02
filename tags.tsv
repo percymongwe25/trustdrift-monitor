@@ -1089,7 +1089,7 @@
 @graphql-hive/cli	ab1c661a46	2026-12-24T14:53:08.761Z
 @graphql-inspector/logger	0d328b5352	2027-01-01T17:00:29.086Z
 @graphql-mesh/string-interpolation	5f87cfb114	2026-12-24T15:13:21.283Z
-@graphql-tools/graphql-tag-pluck	13193d44e8	2026-12-20T19:32:19.114Z
+@graphql-tools/graphql-tag-pluck	ec94b842be	2027-01-02T02:35:13.646Z
 @graphql-tools/webpack-loader-runtime	8a705994f2	2026-11-27T05:00:24Z
 @graphql-yoga/logger	9e75725588	2026-11-29T01:35:38Z
 @graphql-yoga/plugin-defer-stream	a155005864	2026-12-23T13:11:08.604Z
@@ -2035,7 +2035,7 @@
 @rx-angular/template	2271cb7dea	2026-11-27T08:52:51Z
 @sagold/json-pointer	b1b9f7da5d	2026-11-27T08:52:51Z
 @sagold/json-query	e86d595027	2026-11-27T08:52:51Z
-@salesforce/cli	9359a22e44	2027-01-01T02:43:31.910Z
+@salesforce/cli	3fa492ab18	2027-01-02T02:41:52.504Z
 @salesforce/eslint-config-lwc	62e867b2c9	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-aura	cfaaa90744	2026-11-27T08:52:51Z
 @salesforce/eslint-plugin-lightning	74f4f136dd	2026-11-27T08:52:51Z
@@ -6832,7 +6832,7 @@ verdaccio	b6f2984ef5	2026-12-28T09:31:44.983Z
 vfile	cb1f431460	2026-12-30T14:14:44.954Z
 vfile-matter	9a34bce565	2026-11-28T01:43:37Z
 victory-shared-events	3ba0d4b545	2026-12-17T19:40:45.544Z
-viem	73c1fdecae	2027-01-01T18:56:52.458Z
+viem	7bad6c28fe	2027-01-02T01:43:29.524Z
 viewerjs	6d3701b60c	2026-11-28T01:43:37Z
 vinyl	246b46aea8	2026-11-29T01:35:38Z
 vinyl-file	db20a940e3	2026-11-29T01:35:38Z

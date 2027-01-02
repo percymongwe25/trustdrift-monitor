@@ -27969,3 +27969,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-02T02:32:46Z,2027-01-02T01:14:00Z,78.8,@ckeditor/ckeditor5-easy-image,0.0.0-nightly-20270102.0,OK,line,0,0,,CircleCI,True,False,17.4
 2027-01-02T02:32:47Z,2027-01-02T01:33:52Z,58.9,@google/gemini-cli,0.76.0-nightly.20270102.g4b0312ccb,OK,line,0,0,,google-wombot,False,False,17.4
 2027-01-02T02:32:52Z,2027-01-02T02:25:45Z,7.1,@materializeinc/sql-pretty,26.58.0-dev.0.26243,OK,line,0,0,,def-,False,False,17.4
+2027-01-02T03:02:40Z,2027-01-02T02:35:13Z,27.4,@graphql-tools/graphql-tag-pluck,9.0.13,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T03:02:41Z,2027-01-02T01:43:29Z,79.2,viem,0.0.0-pr-6128-1c39b11,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T03:02:43Z,2027-01-02T02:41:52Z,20.8,@salesforce/cli,2.164.16,OK,line,0,0,,GitHub Actions,True,True,30.0
