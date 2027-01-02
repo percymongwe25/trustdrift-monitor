@@ -680,7 +680,7 @@
 @ctrl/tinycolor	d1c4991a7f	2026-12-28T17:02:58.803Z
 @cubejs-backend/api-gateway	ba1994e54c	2026-11-27T17:12:53Z
 @cubejs-backend/server	ba1994e54c	2026-11-27T17:13:12Z
-@cubejs-client/core	3e23ab8655	2026-12-29T23:55:50.749Z
+@cubejs-client/core	f50b6905fa	2027-01-02T04:42:23.157Z
 @cucumber/gherkin	e297191238	2026-12-19T18:11:14.337Z
 @currents/mcp	c3651a1299	2026-11-27T05:00:24Z
 @cush/relative	b642f7bd9c	2026-11-27T05:00:24Z
@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	15ed894fa6	2026-12-30T16:56:34.218Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	e59160d76d	2027-01-02T02:44:17.892Z
+@renovatebot/base-image	953f781cef	2027-01-02T05:44:12.516Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -6962,7 +6962,7 @@ walk-sync	a2eab543d5	2026-11-28T01:43:37Z
 walk-up-path	1e2a2dc6ff	2026-11-28T01:43:37Z
 wasmbuilder	fc2aa203bc	2026-12-09T16:49:20.856Z
 watch	63498e83a9	2026-11-28T01:43:37Z
-watchpack	3d37d7d60f	2027-01-01T22:33:33.633Z
+watchpack	924d6dc4a0	2027-01-02T06:20:44.510Z
 wav-encoder	35fef34cb8	2026-11-28T01:43:37Z
 weak-lru-cache	d6dc4b8c41	2026-11-28T01:43:37Z
 weaviate-client	f62f5ca6e1	2026-12-08T12:29:05.289Z

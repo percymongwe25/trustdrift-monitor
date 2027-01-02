@@ -28007,3 +28007,6 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-02T06:02:46Z,2027-01-02T04:03:48Z,119.0,@react-native/eslint-plugin,0.90.0-nightly-20270102-4b531d861,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T06:02:46Z,2027-01-02T04:05:18Z,117.5,@react-native/typescript-config,0.90.0-nightly-20270102-4b531d861,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T06:02:46Z,2027-01-02T04:04:44Z,118.0,@react-native/eslint-config,0.90.0-nightly-20270102-4b531d861,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T06:32:39Z,2027-01-02T06:20:44Z,11.9,watchpack,2.9.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T06:32:39Z,2027-01-02T04:42:23Z,110.3,@cubejs-client/core,1.8.51,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T06:32:39Z,2027-01-02T05:44:12Z,48.5,@renovatebot/base-image,14.28.2,OK,line,0,0,,GitHub Actions,True,True,30.0
