@@ -1607,7 +1607,7 @@
 @nylas/identity	f5cce0db24	2026-11-27T05:00:24Z
 @oclif/color	02554255f3	2026-11-27T05:00:24Z
 @oclif/plugin-autocomplete	f1f616b021	2026-11-27T05:00:24Z
-@oclif/plugin-plugins	79d00ba045	2027-01-01T05:21:32.382Z
+@oclif/plugin-plugins	2ba4b7c60a	2027-01-02T05:19:51.809Z
 @oclif/plugin-update	711776a319	2027-01-01T08:48:00.652Z
 @oclif/test	aa16173b23	2026-11-27T05:00:24Z
 @octokit/auth-action	470ddfb862	2026-11-29T01:35:38Z
@@ -1741,7 +1741,7 @@
 @platejs/markdown	d63a64dc5b	2027-01-01T14:33:28.058Z
 @platejs/math	3cd04985c9	2026-12-21T14:07:07.432Z
 @playwright/cli	abbe575b67	2026-12-17T23:35:03.346Z
-@playwright/test	4254215dee	2027-01-02T05:16:08.456Z
+@playwright/test	038b8cd433	2027-01-02T05:16:08.456Z
 @pm2/js-api	ba44b557ca	2026-11-29T01:35:38Z
 @pmmmwh/react-refresh-webpack-plugin	1858227219	2026-11-29T01:35:38Z
 @pnpm/crypto.polyfill	74253e02b8	2026-11-27T05:00:24Z
@@ -1878,16 +1878,16 @@
 @react-native/debugger-frontend	cfc115342a	2027-01-02T04:07:03.289Z
 @react-native/debugger-shell	98ab498be6	2027-01-02T04:04:05.708Z
 @react-native/dev-middleware	cfc115342a	2027-01-02T04:03:39.540Z
-@react-native/eslint-config	1b2e8c08eb	2027-01-01T04:39:09.103Z
-@react-native/eslint-plugin	1b2e8c08eb	2027-01-01T04:40:15.286Z
+@react-native/eslint-config	cfc115342a	2027-01-02T04:04:44.699Z
+@react-native/eslint-plugin	cfc115342a	2027-01-02T04:03:48.149Z
 @react-native/gradle-plugin	cfc115342a	2027-01-02T04:03:36.711Z
-@react-native/jest-preset	556a721981	2027-01-01T04:41:58.080Z
+@react-native/jest-preset	beeb89a6d6	2027-01-02T04:03:40.534Z
 @react-native/js-polyfills	cfc115342a	2027-01-02T04:04:49.101Z
 @react-native/metro-babel-transformer	cfc115342a	2027-01-02T04:04:07.540Z
 @react-native/metro-config	cfc115342a	2027-01-02T04:03:45.382Z
 @react-native/normalize-color	1acd5deb30	2026-11-27T08:52:51Z
 @react-native/normalize-colors	cfc115342a	2027-01-02T04:03:54.272Z
-@react-native/typescript-config	1b2e8c08eb	2027-01-01T04:39:53.922Z
+@react-native/typescript-config	cfc115342a	2027-01-02T04:05:18.279Z
 @react-native/virtualized-lists	cfc115342a	2027-01-02T04:04:32.119Z
 @react-navigation/elements	561e073983	2026-12-21T21:15:16.798Z
 @react-navigation/native	9d1217f383	2026-12-21T21:15:35.190Z
@@ -4642,7 +4642,7 @@ humanparser	cdfa6954e3	2026-11-27T18:37:23Z
 hyparquet	b489b02697	2026-12-30T20:30:46.537Z
 hypercore-crypto	d6887b1b8a	2026-11-27T18:37:23Z
 hyperdyperid	845d7d0f5a	2026-11-29T01:35:38Z
-hyperframes	a82328ea21	2027-01-01T19:53:05.671Z
+hyperframes	68f1b98b26	2027-01-02T04:08:56.264Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	4bebf14d02	2027-01-01T09:46:51.016Z
@@ -5591,7 +5591,7 @@ pino-test	0ff4cd303a	2026-11-28T01:43:37Z
 pixelmatch	9d856d435e	2026-11-28T01:43:37Z
 pizzip	4b3291d985	2026-11-28T01:43:37Z
 pkgroll	a15fd5058b	2026-11-28T01:43:37Z
-playwright	87ad4cabb3	2027-01-02T05:16:35.271Z
+playwright	b6065810f9	2027-01-02T05:16:35.271Z
 playwright-ctrf-json-reporter	298a6e2564	2026-12-05T10:22:05Z
 playwright-msw	6f42d727a7	2026-11-28T01:43:37Z
 plimit-lit	938d55a48c	2026-11-28T01:43:37Z
@@ -6303,7 +6303,7 @@ sitemap	ac96a18dcd	2026-11-28T01:43:37Z
 size-limit	c8ab3b7f8d	2026-11-28T01:43:37Z
 sjcl	886b91b3b2	2026-11-28T01:43:37Z
 slackify-markdown	db20a940e3	2026-11-29T01:35:38Z
-slate-react	6cba9a26f2	2026-12-23T05:44:37.057Z
+slate-react	4b453d1304	2027-01-02T05:36:30.055Z
 slate-react-placeholder	439094ab5d	2026-11-29T01:35:38Z
 sleep-promise	797e5869a2	2026-11-28T01:43:37Z
 slice-ansi	a829943a45	2026-11-28T01:43:37Z
