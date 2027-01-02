@@ -27938,3 +27938,11 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-02T01:02:44Z,2027-01-02T00:14:30Z,48.2,@ckeditor/ckeditor5-easy-image,49.3.3-alpha.2,OK,line,0,0,,CircleCI,True,False,30.0
 2027-01-02T01:02:44Z,2027-01-02T00:01:43Z,61.0,@tailwindcss/webpack,0.0.0-insiders.X9320d0b,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T01:02:44Z,2027-01-02T00:19:17Z,43.5,@tailwindcss/webpack,0.0.0-insiders.X8a3dafa,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T01:32:56Z,2027-01-02T00:15:24Z,77.5,react-native-audio-api,1.1.0-nightly-e6e93df-20270102,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T01:32:56Z,2027-01-02T00:48:14Z,44.7,@astryxdesign/cli,0.7.38-canary.g5a6123c,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T01:32:57Z,2027-01-02T00:53:36Z,39.4,@limrun/api,0.110.5,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T01:32:58Z,2027-01-02T00:33:55Z,59.1,@upstash/vector,0.0.0-ci.21f011f3eff0ee0dc22c4d20d8807a48dca12451-20270102002726,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T01:32:58Z,2027-01-02T01:30:03Z,2.9,@kubb/plugin-faker,5.7.0-canary.20270102T012738,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T01:32:59Z,2027-01-02T01:31:04Z,1.9,@kubb/plugin-client,6.10.0-canary.20270102T012738,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T01:32:59Z,2027-01-02T01:15:26Z,17.6,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20270102.0,OK,line,0,0,,CircleCI,True,False,30.0
+2027-01-02T01:33:01Z,2027-01-02T01:21:45Z,11.3,less,4.11.1,OK,line,0,0,,GitHub Actions,True,True,30.0

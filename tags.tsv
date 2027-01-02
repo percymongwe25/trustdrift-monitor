@@ -220,7 +220,7 @@
 @astrojs/starlight	39cb3ab7bb	2026-12-21T18:05:36.765Z
 @astrojs/vite-plugin-astro	290ea7befe	2026-12-31T15:44:13.782Z
 @astrojs/vue	73b2cac4eb	2026-12-10T11:49:14.633Z
-@astryxdesign/cli	19a745ea6d	2027-01-01T23:32:15.076Z
+@astryxdesign/cli	00e4a6039f	2027-01-02T00:48:14.690Z
 @asyncapi/avro-schema-parser	5c44f2b77e	2026-11-27T05:00:24Z
 @asyncapi/cli	4381af1b92	2026-11-27T05:00:24Z
 @asyncapi/html-template	8a93d0ab35	2026-11-27T05:00:24Z
@@ -520,7 +520,7 @@
 @citation-js/date	d55890442d	2026-11-29T01:35:38Z
 @ckeditor/ckeditor5-angular	f3990e087b	2026-11-27T05:00:24Z
 @ckeditor/ckeditor5-easy-image	f8094f5806	2027-01-02T00:14:30.336Z
-@ckeditor/ckeditor5-format-painter	f8094f5806	2027-01-02T00:15:55.534Z
+@ckeditor/ckeditor5-format-painter	043d1a3610	2027-01-02T01:15:26.416Z
 @ckeditor/ckeditor5-image	f8094f5806	2027-01-02T00:13:57.764Z
 @ckeditor/ckeditor5-markdown-gfm	f8094f5806	2027-01-02T00:15:38.752Z
 @ckeditor/ckeditor5-remove-format	f8094f5806	2027-01-02T00:13:55.407Z
@@ -1262,8 +1262,8 @@
 @koa/router	9c2e0fb0e8	2027-01-01T07:46:30.229Z
 @kong-ui-public/analytics-config-store	d8b51d02c5	2026-11-27T05:00:24Z
 @kong-ui-public/dashboard-renderer	40b4da55f4	2026-11-27T05:00:24Z
-@kubb/plugin-client	b02607b4f1	2027-01-01T23:37:57.669Z
-@kubb/plugin-faker	1f58159cdf	2027-01-01T23:37:36.998Z
+@kubb/plugin-client	5733e7256f	2027-01-02T01:31:04.230Z
+@kubb/plugin-faker	54aa2900b7	2027-01-02T01:30:03.731Z
 @kubernetes/client-node	b9661705b7	2026-12-15T16:57:08.993Z
 @kurkle/color	296a85db13	2026-12-30T09:59:31.999Z
 @kwsites/file-exists	62c215752a	2026-11-27T05:00:24Z
@@ -1305,7 +1305,7 @@
 @liff/util	bfd5339e42	2026-12-08T02:49:05Z
 @liff/verify-id-token	bfd5339e42	2026-12-08T02:49:04Z
 @likashefqet/react-native-image-zoom	27787c6c11	2026-11-27T05:00:24Z
-@limrun/api	4971f62b8f	2026-12-31T20:51:16.690Z
+@limrun/api	2e33ad62a9	2027-01-02T00:53:36.425Z
 @lingui/babel-plugin-extract-messages	bcc30215dc	2026-12-11T15:19:35.825Z
 @lingui/babel-plugin-lingui-macro	bcc30215dc	2026-12-11T15:25:26.815Z
 @lingui/cli	bcc30215dc	2026-12-11T15:20:31.002Z
@@ -2958,7 +2958,7 @@
 @upstash/core-analytics	20d422dda4	2026-11-27T08:52:51Z
 @upstash/realtime	02c7e7c019	2026-11-27T08:52:51Z
 @upstash/redis	7c11502e9e	2027-01-02T00:10:48.750Z
-@upstash/vector	41d48f3518	2027-01-01T00:35:13.095Z
+@upstash/vector	ba1b906b8a	2027-01-02T00:33:55.254Z
 @urql/exchange-auth	7ac2d25a2d	2026-11-27T08:52:51Z
 @urql/exchange-graphcache	898614463c	2026-12-05T04:49:00Z
 @use-gesture/react	586e5e6265	2026-11-29T01:35:38Z
@@ -4964,7 +4964,7 @@ launchdarkly-node-client-sdk	7486347fb1	2026-11-27T18:37:23Z
 launchdarkly-react-client-sdk	e01a0ded59	2026-11-27T18:37:23Z
 lazy-cache	3de527eb58	2026-11-27T18:37:23Z
 ldapts	b2cf57afee	2026-12-22T21:46:22.054Z
-less	51505f2ea2	2027-01-01T23:24:27.636Z
+less	87418e0616	2027-01-02T01:21:45.054Z
 less-loader	df1e23b836	2026-12-18T06:13:40.944Z
 less-openui5	599a9432bd	2026-11-27T18:37:23Z
 level-iterator-stream	db20a940e3	2026-11-27T18:37:23Z
@@ -5885,7 +5885,7 @@ react-native	cb2aba6492	2027-01-01T04:54:14.929Z
 react-native-aes-crypto	4b3291d985	2026-11-28T01:43:37Z
 react-native-android-widget	b5cf1f2531	2026-12-04T21:37:51Z
 react-native-appsflyer	a479bc9015	2026-11-29T01:35:38Z
-react-native-audio-api	5fc18778e1	2027-01-01T00:17:42.095Z
+react-native-audio-api	15c808fc18	2027-01-02T00:15:24.686Z
 react-native-base64	7752b9f2a2	2026-11-28T01:43:37Z
 react-native-builder-bob	3299f1800a	2026-12-20T20:22:32.448Z
 react-native-compressor	15d2db333f	2026-11-28T01:43:37Z
