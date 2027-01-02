@@ -28025,3 +28025,12 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-02T08:32:40Z,2027-01-02T08:18:17Z,14.4,@secretlint/secretlint-formatter-sarif,15.6.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2027-01-02T08:32:40Z,2027-01-02T08:22:10Z,10.5,@secretlint/walker,15.6.0,OK,line,0,0,,GitHub Actions,True,True,29.9
 2027-01-02T08:32:40Z,2027-01-02T08:30:29Z,2.2,@cubejs-client/core,1.8.52,OK,line,0,0,,GitHub Actions,True,True,29.9
+2027-01-02T09:02:39Z,2027-01-02T08:45:10Z,17.5,schema-utils,4.8.9,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T09:02:40Z,2027-01-02T08:42:43Z,19.9,@materializeinc/sql-pretty,26.58.0-dev.0.26244,OK,line,0,0,,def-,False,False,30.0
+2027-01-02T09:02:40Z,2027-01-02T08:07:58Z,54.7,i18next-http-backend,4.1.5,OK,line,0,0,,adrai,False,False,30.0
+2027-01-02T09:02:40Z,2027-01-02T08:03:36Z,59.1,reka-ui,2.13.3,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T09:02:41Z,2027-01-02T08:17:50Z,44.8,@secretlint/config-loader,15.6.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T09:02:41Z,2027-01-02T08:17:44Z,44.9,@secretlint/config-creator,15.6.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T09:02:41Z,2027-01-02T08:27:52Z,34.8,@assistant-ui/react-markdown,0.14.32,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T09:02:42Z,2027-01-02T08:27:52Z,34.8,json-diff,1.2.0,OK,line,0,0,,andreyvit,False,False,30.0
+2027-01-02T09:02:42Z,2027-01-02T08:51:15Z,11.4,appium-remote-debugger,19.3.14,OK,line,0,0,,GitHub Actions,True,True,30.0

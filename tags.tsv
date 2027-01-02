@@ -213,7 +213,7 @@
 @asamuzakjp/dom-selector	e34cd7649f	2026-12-31T08:36:42.869Z
 @asamuzakjp/generational-cache	06203882e6	2026-11-27T05:00:24Z
 @asamuzakjp/nwsapi	eff5d0d0cc	2026-11-27T05:00:24Z
-@assistant-ui/react-markdown	41c7785b4c	2026-12-24T09:52:25.564Z
+@assistant-ui/react-markdown	fde8bbe56c	2027-01-02T08:27:52.792Z
 @astrojs/language-server	4ad116ff51	2026-12-21T21:26:04.018Z
 @astrojs/react	8a987878c7	2026-12-31T22:33:09.056Z
 @astrojs/runtime	fe96be53be	2026-12-31T22:34:50.801Z
@@ -1369,7 +1369,7 @@
 @mastra/redis	a0162d6852	2026-11-27T15:04:49Z
 @material/image-list	66855b3e65	2026-11-27T05:00:24Z
 @material/material-color-utilities	c2f7a112b8	2026-11-29T01:35:38Z
-@materializeinc/sql-pretty	edc6762e78	2027-01-02T02:25:45.340Z
+@materializeinc/sql-pretty	165d670864	2027-01-02T08:42:43.382Z
 @math.gl/types	4fc1d353d1	2026-11-27T05:00:24Z
 @matrix-org/matrix-sdk-crypto-nodejs	69ec026f6f	2026-12-17T08:15:12.748Z
 @matrix-org/matrix-sdk-crypto-wasm	610c7938ce	2026-12-17T07:56:54.896Z
@@ -2083,8 +2083,8 @@
 @schedule-x/event-modal	42925b22a4	2026-11-27T08:52:51Z
 @schematics/angular	0b31efb045	2026-12-17T18:11:26.761Z
 @schummar/icu-type-parser	2efbdc07b4	2026-11-29T01:35:38Z
-@secretlint/config-creator	1c61709f33	2026-12-28T12:53:36.961Z
-@secretlint/config-loader	1c61709f33	2026-12-28T12:53:12.160Z
+@secretlint/config-creator	ecd3b8c830	2027-01-02T08:17:44.892Z
+@secretlint/config-loader	ecd3b8c830	2027-01-02T08:17:50.398Z
 @secretlint/secretlint-formatter-sarif	eb48b0720e	2027-01-02T08:18:17.647Z
 @secretlint/walker	86a076a170	2027-01-02T08:22:10.134Z
 @segment/analytics.js-video-plugins	2945ae7976	2026-11-27T08:52:51Z
@@ -3274,7 +3274,7 @@ apollo3-cache-persist	fe458c28da	2026-11-27T08:52:51Z
 app-path	1e2a2dc6ff	2026-11-27T08:52:51Z
 app-root-path	4c6f827d2f	2026-11-27T08:52:51Z
 appdirsjs	a32b878191	2026-11-27T08:52:51Z
-appium-remote-debugger	8216f34890	2027-01-01T21:36:38.869Z
+appium-remote-debugger	2c30bc0ab9	2027-01-02T08:51:15.669Z
 appium-uiautomator2-server	1de1e8fdbd	2027-01-02T00:59:47.011Z
 application-config-path	b642f7bd9c	2026-11-29T01:35:38Z
 approx-string-match	5a169d1af2	2026-11-27T08:52:51Z
@@ -4646,7 +4646,7 @@ hyperframes	68f1b98b26	2027-01-02T04:08:56.264Z
 hyperx	246b46aea8	2026-11-27T18:37:23Z
 hyphenate-style-name	f24908651f	2026-11-29T01:35:38Z
 i18next-cli	4bebf14d02	2027-01-01T09:46:51.016Z
-i18next-http-backend	a229a707ac	2027-01-01T09:47:02.191Z
+i18next-http-backend	390c70291b	2027-01-02T08:07:58.380Z
 i18next-http-middleware	f35a22df9b	2026-12-04T12:19:53Z
 i18next-icu	d9bfb8a513	2026-11-27T18:37:23Z
 i18next-vue	0be1cb19b4	2026-11-27T18:37:23Z
@@ -4848,7 +4848,7 @@ json-colorizer	246b46aea8	2026-11-27T18:37:23Z
 json-crawl	35fef34cb8	2026-12-05T15:31:26Z
 json-custom-numbers	97aac7ab45	2026-11-27T18:37:23Z
 json-cycle	bdb8d6c656	2026-11-27T18:37:23Z
-json-diff	62c215752a	2026-12-31T12:54:44.658Z
+json-diff	845d7d0f5a	2027-01-02T08:27:52.235Z
 json-diff-kit	ed9994d4ac	2026-11-27T18:37:23Z
 json-diff-ts	c0407a70df	2026-12-31T23:21:50.823Z
 json-e	c54180f291	2026-11-27T18:37:23Z
@@ -6041,7 +6041,7 @@ rehype-katex	8643b548f9	2026-11-29T01:35:38Z
 rehype-mathjax	856ec0bef2	2026-11-29T01:35:38Z
 rehype-mermaid	ada7a57f4e	2026-11-29T01:35:38Z
 rehype-sanitize	d36d1dd956	2026-11-28T01:43:37Z
-reka-ui	d731229185	2026-12-31T01:47:08.707Z
+reka-ui	b786da3241	2027-01-02T08:03:36.880Z
 relative	d6a3a85be4	2026-11-28T01:43:37Z
 relaxed-json	8a9376301d	2026-11-28T01:43:37Z
 relay-commit-mutation-promise	845d7d0f5a	2026-11-28T01:43:37Z
@@ -6244,7 +6244,7 @@ satteri	f303d6216c	2026-12-21T16:39:36.477Z
 sax	4f55d5cec5	2026-12-27T04:05:42.803Z
 saxes	d9295e36e8	2026-11-28T01:43:37Z
 sb-promise-queue	2872c2eec4	2026-11-28T01:43:37Z
-schema-utils	01a2015041	2026-12-28T02:50:43.095Z
+schema-utils	6ed8a4d905	2027-01-02T08:45:10.676Z
 scss-tokenizer	7a24385a7a	2026-11-28T01:43:37Z
 scule	35fef34cb8	2026-11-28T01:43:37Z
 sdp-transform	ada7a57f4e	2026-11-28T01:43:37Z
