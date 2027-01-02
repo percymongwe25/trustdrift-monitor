@@ -28014,3 +28014,9 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-02T07:02:41Z,2027-01-02T04:39:22Z,143.3,windmill-client,1.925.1,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T07:02:41Z,2027-01-02T05:58:42Z,64.0,marked-react,4.2.0,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T07:02:41Z,2027-01-02T05:47:17Z,75.4,less,5.0.0-alpha.25,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T07:32:40Z,2027-01-02T06:13:05Z,79.6,slate-react,0.148.8-20270102061019,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T07:32:40Z,2027-01-02T06:42:50Z,49.8,slate-react,0.148.8-20270102064035,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T07:32:40Z,2027-01-02T07:00:20Z,32.3,slate-react,0.148.8-20270102065855,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T07:32:40Z,2027-01-02T07:20:48Z,11.9,slate-react,0.148.8-20270102071833,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T07:32:42Z,2027-01-02T07:21:33Z,11.1,@fallow-cli/linux-x64-gnu,4.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T07:32:42Z,2027-01-02T07:21:50Z,10.9,@fallow-cli/linux-x64-musl,4.3.0,OK,line,0,0,,GitHub Actions,True,True,30.0

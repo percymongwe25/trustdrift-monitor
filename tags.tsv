@@ -967,8 +967,8 @@
 @expressots/cli	9751410d2b	2027-01-01T11:46:43.969Z
 @factorialco/specbandit	c5f119dcf9	2026-11-27T05:00:24Z
 @fal-ai/client	43e96273a9	2026-11-29T01:35:38Z
-@fallow-cli/linux-x64-gnu	f16374766d	2026-12-30T21:52:31.822Z
-@fallow-cli/linux-x64-musl	f16374766d	2026-12-30T21:53:21.924Z
+@fallow-cli/linux-x64-gnu	22699c3ea5	2027-01-02T07:21:33.563Z
+@fallow-cli/linux-x64-musl	22699c3ea5	2027-01-02T07:21:50.699Z
 @farcaster/miniapp-core	d0a953d6c1	2026-11-27T05:00:24Z
 @farcaster/miniapp-sdk	a11014c12e	2026-11-27T05:00:24Z
 @farcaster/quick-auth	32e66ce198	2026-11-27T05:00:24Z
@@ -6303,7 +6303,7 @@ sitemap	ac96a18dcd	2026-11-28T01:43:37Z
 size-limit	c8ab3b7f8d	2026-11-28T01:43:37Z
 sjcl	886b91b3b2	2026-11-28T01:43:37Z
 slackify-markdown	db20a940e3	2026-11-29T01:35:38Z
-slate-react	4b453d1304	2027-01-02T05:36:30.055Z
+slate-react	217741abcd	2027-01-02T07:20:48.663Z
 slate-react-placeholder	439094ab5d	2026-11-29T01:35:38Z
 sleep-promise	797e5869a2	2026-11-28T01:43:37Z
 slice-ansi	a829943a45	2026-11-28T01:43:37Z
