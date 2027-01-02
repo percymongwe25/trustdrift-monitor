@@ -1975,7 +1975,7 @@
 @remotion/web-renderer	15ed894fa6	2026-12-30T16:56:34.218Z
 @remusao/smaz	bb2cc5cc14	2026-11-27T08:52:51Z
 @remusao/smaz-compress	bb2cc5cc14	2026-11-27T08:52:51Z
-@renovatebot/base-image	60987531ef	2027-01-01T06:34:00.793Z
+@renovatebot/base-image	e59160d76d	2027-01-02T02:44:17.892Z
 @renovatebot/osv-offline-db	64ee97690b	2026-12-04T11:20:23Z
 @reown/appkit	c39c36a78a	2026-12-15T18:14:14.514Z
 @reown/appkit-common	c39c36a78a	2026-12-15T18:11:48.425Z
@@ -3982,7 +3982,7 @@ dom-parser	5b4584953b	2026-11-27T18:37:23Z
 dom-serialize	5ad5df61e6	2026-11-27T18:37:23Z
 dom-serializer	234ed9807b	2026-12-03T11:38:35Z
 dom-to-image	b1f6642275	2026-11-27T18:37:23Z
-dom-to-image-more	df694001c0	2026-11-27T18:37:23Z
+dom-to-image-more	3aba60980a	2027-01-02T02:47:50.528Z
 domtagger	b820f439ba	2026-11-27T18:37:23Z
 dot-prop	777359f970	2026-11-27T18:37:23Z
 dotenv	a7175680b2	2026-11-27T18:37:23Z
@@ -4375,7 +4375,7 @@ flatted	8e7b3939b0	2026-12-04T19:07:31Z
 flatten-vertex-data	63498e83a9	2026-11-29T01:35:38Z
 flmngr	9bb5c55fd1	2026-12-28T12:34:33.974Z
 floating-vue	d15d30c42d	2026-11-29T01:35:38Z
-flow-parser	6f469b0947	2026-12-29T16:48:38.575Z
+flow-parser	26259cdb77	2027-01-02T03:14:02.739Z
 flru	63498e83a9	2026-11-29T01:35:38Z
 flush-write-stream	0ff4cd303a	2026-11-29T01:35:38Z
 fn-args	d36d1dd956	2026-11-29T01:35:38Z
