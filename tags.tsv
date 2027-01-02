@@ -680,7 +680,7 @@
 @ctrl/tinycolor	d1c4991a7f	2026-12-28T17:02:58.803Z
 @cubejs-backend/api-gateway	ba1994e54c	2026-11-27T17:12:53Z
 @cubejs-backend/server	ba1994e54c	2026-11-27T17:13:12Z
-@cubejs-client/core	f50b6905fa	2027-01-02T04:42:23.157Z
+@cubejs-client/core	bcd3fb8755	2027-01-02T08:30:29.900Z
 @cucumber/gherkin	e297191238	2026-12-19T18:11:14.337Z
 @currents/mcp	c3651a1299	2026-11-27T05:00:24Z
 @cush/relative	b642f7bd9c	2026-11-27T05:00:24Z
@@ -2085,8 +2085,8 @@
 @schummar/icu-type-parser	2efbdc07b4	2026-11-29T01:35:38Z
 @secretlint/config-creator	1c61709f33	2026-12-28T12:53:36.961Z
 @secretlint/config-loader	1c61709f33	2026-12-28T12:53:12.160Z
-@secretlint/secretlint-formatter-sarif	1a9c444c02	2026-12-28T12:52:48.797Z
-@secretlint/walker	c23ec8daf4	2026-12-28T12:53:39.928Z
+@secretlint/secretlint-formatter-sarif	eb48b0720e	2027-01-02T08:18:17.647Z
+@secretlint/walker	86a076a170	2027-01-02T08:22:10.134Z
 @segment/analytics.js-video-plugins	2945ae7976	2026-11-27T08:52:51Z
 @segment/isodate	8a9376301d	2026-11-27T08:52:51Z
 @segment/loosely-validate-event	0ff4cd303a	2026-11-27T08:52:51Z
@@ -4047,7 +4047,7 @@ end-or-error	05a4b223f2	2026-11-29T01:35:38Z
 end-stream	32e66ce198	2026-11-27T18:37:23Z
 engine.io-client	4548adb83d	2026-12-11T15:47:39.581Z
 engine.io-parser	8de740b227	2026-11-27T18:37:23Z
-enhanced-resolve	ad67bee599	2027-01-01T14:21:49.134Z
+enhanced-resolve	bd22188293	2027-01-02T08:09:52.997Z
 ensure-posix-path	62c215752a	2026-11-27T18:37:23Z
 env-path-key	49c39a328f	2026-11-27T18:37:23Z
 env-paths	1e2a2dc6ff	2026-11-27T18:37:23Z
