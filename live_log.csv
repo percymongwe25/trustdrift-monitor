@@ -27946,3 +27946,14 @@ detected_utc,published_utc,lag_minutes,package,version,tier,baseline,path_score,
 2027-01-02T01:32:59Z,2027-01-02T01:31:04Z,1.9,@kubb/plugin-client,6.10.0-canary.20270102T012738,OK,line,0,0,,GitHub Actions,True,True,30.0
 2027-01-02T01:32:59Z,2027-01-02T01:15:26Z,17.6,@ckeditor/ckeditor5-format-painter,0.0.0-nightly-20270102.0,OK,line,0,0,,CircleCI,True,False,30.0
 2027-01-02T01:33:01Z,2027-01-02T01:21:45Z,11.3,less,4.11.1,OK,line,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T02:02:58Z,2027-01-02T01:24:23Z,38.6,@cacheable/memory,3.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T02:02:58Z,2027-01-02T01:25:02Z,37.9,@cacheable/net,3.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T02:02:59Z,2027-01-02T01:25:37Z,37.4,@cacheable/node-cache,4.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T02:02:59Z,2027-01-02T01:23:18Z,39.7,@cacheable/utils,3.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T02:02:59Z,2027-01-02T01:25:56Z,37.1,cache-manager,8.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T02:02:59Z,2027-01-02T01:23:49Z,39.2,cacheable,3.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T02:03:00Z,2027-01-02T01:24:41Z,38.3,cacheable-request,15.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T02:03:00Z,2027-01-02T01:26:26Z,36.6,file-entry-cache,12.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T02:03:00Z,2027-01-02T01:26:11Z,36.8,flat-cache,7.0.0,OK,overall,0,0,,GitHub Actions,True,True,30.0
+2027-01-02T02:03:00Z,2027-01-02T01:25:49Z,37.2,xml-crypto,6.4.3,OK,line,0,0,,cjbarth,False,False,30.0
+2027-01-02T02:03:01Z,2027-01-02T01:04:12Z,58.8,@zip.js/zip.js,2.39.0,OK,line,0,0,,GitHub Actions,True,True,30.0
